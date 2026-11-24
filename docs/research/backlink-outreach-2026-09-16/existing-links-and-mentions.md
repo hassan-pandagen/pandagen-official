@@ -36,6 +36,38 @@ The owner confirmed on 3 Nov that `ciogrid.com` (the 20 Oct expert quotation) no
 
 The strategic gap is therefore narrower than “get directory links.” PandaCodeGen already has profile, review, press, syndication and developer-community domains. The higher-value next work is earning **independent, relevant pages about the actual services and implementations**, pointing to the matching case study, technical resource or service page rather than adding more repeated homepage links.
 
+## GSC update, 24 November 2026
+
+The owner supplied the full **Top linking sites** list: **41 linking sites and 620 total external links**, against 32 sites and 546 links on 3 November. [Raw transcription](captures/gsc-top-linking-sites-owner-supplied-2026-11-24.json)
+
+Most of the extra 74 links are the `astepabovemed.com` footer credit, which went from 188 to 270 pages. That's still one site. None of the 318 domains disavowed on 15 Nov appear in the list.
+
+### Blog posts now earning links
+
+The owner opened six sites to see which page each one links to. Five of them link to a blog post, not the homepage. None of these sites is named or linked in our own posts, so they chose to cite us.
+
+| Blog post | Linking sites |
+| --- | --- |
+| [/blog/wordpress-vs-nextjs](https://www.pandacodegen.com/blog/wordpress-vs-nextjs) | `dr-webstudio.com` (2 links), `authect.com` (1) |
+| [/blog/top-nextjs-agencies-2026](https://www.pandacodegen.com/blog/top-nextjs-agencies-2026) | `dawloom.com` (1), `antransolutions.com` (1) |
+| [/blog/webflow-user-accounts-sunset-date-2026](https://www.pandacodegen.com/blog/webflow-user-accounts-sunset-date-2026) | `zeroic.in` (1) |
+
+`vercel.com` links to the homepage and [/work/panda-patches](https://www.pandacodegen.com/work/panda-patches) (the self-posted community showcase above).
+
+On 17 Sep the only deep link was the Store Owner Tips citation error. These are the first independent links to articles. Each post answers one checkable question: which of two platforms to pick, which agencies build on Next.js, and when a Webflow feature shuts down. That's the kind of page other writers cite as a source, so new articles should follow the same pattern. The other 35 sites have not been opened yet, so more deep links may exist.
+
+### Other changes since 3 November
+
+| Change | Sites |
+| --- | --- |
+| New review and press | `clutch.co` (3), `techbullion.com` (2, the 5 Nov quotation), `consumercourier.com` (1), `ratedhonest.com` (1), `startupvoyager.com` (1) |
+| New small sites, one or two links each | `dr-webstudio.com`, `authect.com`, `dawloom.com`, `antransolutions.com`, `zeroic.in`, `greeto.studio`, `huppen.com.np`, `meant.space`, `readdy.ai`, `storefleet.io.vn`. Harmless; no disavow needed |
+| Now visible, possibly in the rows missing on 3 Nov | `ciogrid.com`, `connectively.us`, `delphi.ai`, `edverise.com`, `farabiulder.com`, `mapquest.com`, `northdeckgroup.com` |
+| Dropped off | `dardo.studio`, `startdigitalnomad.com`. Against 18 Oct also `dev.to`, `f6s.com`, `seznam.cz` |
+| Small moves | `goodfirms.co` 60 to 53, `trustpilot.com` 11 to 8, `vercel.com` 4 to 2, `msn.com` and `yahoo.com` 2 each, `g2.com` 2 to 3, `crunchbase.com` 3 to 2 |
+
+The Tech Magazine quotation (published 18 Nov) is not in the list yet.
+
 ## Existing footprint
 
 | Source | Actual destination | Classification | Action |
