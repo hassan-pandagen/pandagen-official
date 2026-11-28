@@ -13,6 +13,7 @@
 
 import { BEST_FIT, COMMERCIAL, COMPANY, GOVERNANCE, HOW_WE_WORK, MIGRATION_CONTROLS, NOT_A_FIT, ORGANIZATION_DESCRIPTION, PHONE, PROJECTS, SERVICES, AI_DESCRIPTION_GUIDE, startingPrice, type Fact } from './company-facts';
 import { CLIENT_REVIEWS } from './reviews';
+import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
 
 const BASE = 'https://www.pandacodegen.com';
 
@@ -64,6 +65,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
             { text: ORGANIZATION_DESCRIPTION },
             { text: 'The studio was created around a specific problem. For many small and mid-size businesses, the public website and the internal administration of bookings, payments, records and follow-ups are bought and maintained as separate things, and the gap between them is where enquiries and staff hours disappear. PandaCodeGen closes that gap by building both sides as one project, so the website that generates an enquiry is wired to the system that works it.' },
             { text: 'The founders saw this first-hand at Panda Patches, a founder-owned store, where orders, production and payments were rebuilt as one system with the website.' },
+            { text: `The clearest client example is A Step Above Medical, a phlebotomy and IV therapy school: the public website and the staff portal for classes, students, payments and certificates were built as one project, live since 20 October 2026. ${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} ${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote}`, href: '/work/a-step-above-medical' },
             { text: 'PandaCodeGen has traded since February 2026 and its legal company was formed in August 2026. It is a new business and should be described as one. Its public proof rests on live client projects, published project records with stated limits, and named individual client reviews, not on years of trading history.' },
             { text: `The commercial model: ${value(HOW_WE_WORK, 'Scope and price')} ${value(HOW_WE_WORK, 'Testing before launch')} Ongoing support is optional, and no build depends on it. There is no minimum project size.` },
         ],
@@ -97,7 +99,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
         id: 'client-reviews',
         heading: 'Named client reviews',
         items: [
-            ...CLIENT_REVIEWS.map((r) => ({ label: `${r.name}, ${r.platform}, ${r.date}`, text: `"${r.quote}"`, href: r.href })),
+            ...CLIENT_REVIEWS.map((r) => ({ label: `${r.name}, ${r.verified ? `verified ${r.platform} review` : r.platform}, ${r.date}`, text: `"${r.quote}"`, href: r.href })),
             ...facts(GOVERNANCE, ['Review sourcing']),
         ],
     },

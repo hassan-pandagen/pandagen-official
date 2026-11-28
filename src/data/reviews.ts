@@ -85,8 +85,9 @@ export const CLIENT_REVIEWS: readonly ClientReview[] = [
     {
         // Owner supplied the published Clutch review text and dashboard screenshots
         // on 9 Nov 2026. Use the public profile, not the private vendor dashboard.
-        // No verified badge inferred: the supplied screenshot does not show one.
+        // 29 Nov 2026: the owner confirmed Clutch shows this review as verified.
         id: 'a-step-above-medical',
+        verified: true,
         caseStudy: '/work/a-step-above-medical',
         websiteName: 'A Step Above Medical',
         websiteUrl: 'https://astepabovemed.com/',
