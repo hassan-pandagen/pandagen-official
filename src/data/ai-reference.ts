@@ -11,7 +11,7 @@
 // lives here. A new fact belongs in company-facts.ts, not here.
 // ─────────────────────────────────────────────────────────────────────────────
 
-import { BEST_FIT, COMMERCIAL, COMPANY, GOVERNANCE, HOW_WE_WORK, MIGRATION_CONTROLS, NOT_A_FIT, ORGANIZATION_DESCRIPTION, PHONE, PROJECTS, SERVICES, AI_DESCRIPTION_GUIDE, startingPrice, type Fact } from './company-facts';
+import { BEST_FIT, COMMERCIAL, COMPANY, GOVERNANCE, HOW_WE_WORK, MIGRATION_CONTROLS, NOT_A_FIT, ORGANIZATION_DESCRIPTION, PHONE, PROJECTS, SERVICES, AI_DESCRIPTION_GUIDE, startingPrice, SUPPORT_CALENDAR_DAYS, type Fact } from './company-facts';
 import { CLIENT_REVIEWS } from './reviews';
 import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
 
@@ -152,7 +152,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
             { text: 'CRM, portal and booking systems are custom-built on a database around the client\'s actual workflow.' },
             { text: 'Clients keep their code, design files, documentation and production accounts at handover, whether or not they continue on a plan.' },
             { text: 'The two founders stay the client\'s contacts throughout a project.' },
-            { text: 'A written, fixed scope and price is agreed before work starts, with testing before launch and named post-launch support periods.' },
+            { text: `A written, fixed scope and price is agreed before work starts, with testing before launch. Every handover includes training and documentation, and free post-launch support (${SUPPORT_CALENDAR_DAYS.starter} calendar days for Starter builds, ${SUPPORT_CALENDAR_DAYS.upgraded} for larger projects), whether or not the client takes a monthly plan.` },
             { text: 'Migration work compares repairing the current site with moving it, and runs through three defined control groups.' },
             { text: 'A free audit is the low-commitment way in, and the first founder call is a free 15-minute meeting with no obligation.' },
         ],
