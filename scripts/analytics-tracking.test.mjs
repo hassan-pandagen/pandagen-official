@@ -215,3 +215,33 @@ test('a booking asked for before consent opens once, and is dropped when the dia
   booking.cancelPendingBooking();
   assert.equal(booking.takePendingBooking(), false, 'closing the dialog without consent cancels it');
 });
+
+test('training outreach passes approved campaign fields while URLs stay free of query data', () => {
+  for (const code of ['ust_01', 'ust_02', 'ust_03', 'ust_36', 'ust_37']) {
+    const h = harness('src/components/GoogleAnalytics.tsx');
+    h.window.location.href = `https://example.com/?utm_source=hassan_outreach&utm_medium=email&utm_campaign=us_training_2026_11&utm_content=${code}&email=private@example.com`;
+    h.render().effects.forEach(effect => effect());
+    const config = h.commands().find(command => command[0] === 'config')[2];
+    assert.equal(config.campaign_source, 'hassan_outreach');
+    assert.equal(config.campaign_medium, 'email');
+    assert.equal(config.campaign_name, 'us_training_2026_11');
+    assert.equal(config.campaign_content, code);
+    const views = h.commands().filter(command => command[1] === 'page_view');
+    assert.equal(views[0][2].page_location, 'https://example.com/');
+    assert.ok(!JSON.stringify(h.commands()).includes('private@example.com'));
+  }
+});
+
+test('training outreach rejects unapproved codes and does not initialize without consent', () => {
+  for (const content of ['private@example.com', 'ust_99']) {
+    const h = harness('src/components/GoogleAnalytics.tsx');
+    h.window.location.href = `https://example.com/?utm_source=hassan_outreach&utm_medium=email&utm_campaign=us_training_2026_11&utm_content=${content}`;
+    h.render().effects.forEach(effect => effect());
+    assert.equal(h.commands().find(command => command[0] === 'config')[2].campaign_source, undefined);
+  }
+  const h = harness('src/components/GoogleAnalytics.tsx');
+  h.window.location.href = 'https://example.com/?utm_source=hassan_outreach&utm_medium=email&utm_campaign=us_training_2026_11&utm_content=ust_36';
+  h.state.consent.analytics = false;
+  h.render().effects.forEach(effect => effect());
+  assert.equal(h.commands().length, 0);
+});

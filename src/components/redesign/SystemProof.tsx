@@ -37,7 +37,7 @@ export default function SystemProof() {
               </div>
               <Image src="/work/a-step-above-medical-preview-homepage.png" alt="A Step Above Medical website showing medical courses, upcoming classes and online seat reservations" width={1912} height={914} sizes="(min-width: 1024px) 48vw, 100vw" className="h-auto w-full" />
               <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-2 pb-1 pt-3" style={{ fontFamily: UI }}>
-                <p className="text-xs leading-relaxed" style={{ color: T.quiet }}>Screenshot captured before launch; project now live.</p>
+                <p className="text-xs leading-relaxed" style={{ color: T.quiet }}>Course website with online class booking.</p>
                 <span className="inline-flex min-h-9 items-center gap-2 text-sm font-semibold" style={{ color: T.accentText }}>
                   View case study <ArrowUpRight size={16} aria-hidden="true" />
                 </span>

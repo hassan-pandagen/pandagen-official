@@ -541,7 +541,7 @@ export const blogPosts: BlogPost[] = [
       cardStat: "3 changes",
       cardStatLabel: "Primary-source billing watchlist",
       title: "SaaS Price Changes in 2026: A Verified Watchlist",
-      excerpt: "A primary-source watchlist for Microsoft 365, Webflow and Klaviyo billing changes, with effective-date, renewal, unit and invoice checks.",
+      excerpt: "Compare old and new Microsoft 365 and Webflow prices, see the dollar and percentage changes by plan, and check how Klaviyo's billing rules affect your invoice.",
     category: "Pricing",
       readTime: "11 min",
     date: "May 31",
@@ -549,13 +549,13 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "saas",
-      lastModified: "2026-10-20",
+      lastModified: "2026-11-27",
       faqs: [
         { question: "Which SaaS changes are verified in this watchlist?", answer: "The page covers Microsoft's July 1, 2026 commercial Microsoft 365 changes, Webflow's phased May 2026 Site-plan restructure, and Klaviyo's February 2025 active-profile billing policy because it can still affect 2026 invoices. Each row links to a primary vendor source." },
-        { question: "How much did SaaS prices increase in 2026?", answer: "There is no universal percentage. The result depends on vendor, SKU, region, channel, contract, renewal, billed units, usage and discounts. Calculate each change from the account's current invoice and dated renewal quote." },
+        { question: "How much did SaaS prices increase in 2026?", answer: "It depends on the plan. Microsoft raised its commercial Business Basic and Standard list prices with Teams and held Business Premium steady. Webflow raised its Basic list price, and the move to Premium raised the base price for CMS customers and lowered it for Business customers on standard list prices. The table gives dollar and percentage changes for each plan and billing term." },
         { question: "What is a billing-unit change?", answer: "It changes which users, profiles, contacts, messages, transactions or other units count toward a plan. The published price can stay the same while the billed quantity changes. Verify the vendor definition and your actual invoice rather than applying a generic impact percentage." },
         { question: "How do I protect my business from SaaS price changes?", answer: "Maintain an owner, invoice, renewal date, SKU, billed-unit definition and usage export for every tool. Remove unused seats through supported processes, right-size features, review notice and exit terms, and compare alternatives on equivalent total cost." },
-        { question: "Is Microsoft 365 going up in price in 2026?", answer: "Microsoft's official U.S. commercial table lists selected changes effective July 1, 2026. Business Basic with Teams moves from $6 to $7 and Business Standard with Teams from $12.50 to $14, while Business Premium remains $22. Existing-customer timing, market, currency, channel and configuration can affect the invoice." },
+        { question: "Did Microsoft 365 go up in price in 2026?", answer: "Yes. Microsoft raised list prices for selected commercial plans on July 1, 2026. Existing customers move to the new price at renewal. Check the plan comparison above and make sure the Teams or Copilot options match what is on your renewal quote." },
         { question: "Why did my Webflow plan change in 2026?", answer: "Webflow began a phased Site-plan restructure for new purchases on May 13, 2026 and published later transition dates for existing accounts. CMS and Business move to Premium under account-specific renewal and billable-change rules. Check the official FAQ and the site's billing screen because bandwidth and add-ons can make the total lower, unchanged or higher." }
       ]
   },

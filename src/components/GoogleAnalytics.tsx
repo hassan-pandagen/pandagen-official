@@ -27,6 +27,25 @@ declare global {
   }
 }
 
+// Only approved, opaque outreach codes go to GA4. Keep personal details and
+// arbitrary query strings out of page_location and campaign fields.
+function trainingOutreachCampaign(): Record<string, string> {
+  try {
+    const query = new URL(window.location.href).searchParams;
+    const content = query.get("utm_content") ?? "";
+    if (query.get("utm_source") !== "hassan_outreach" ||
+        query.get("utm_medium") !== "email" ||
+        query.get("utm_campaign") !== "us_training_2026_11" ||
+        !["ust_01", "ust_02", "ust_03", "ust_36", "ust_37"].includes(content)) return {};
+    return {
+      campaign_source: "hassan_outreach",
+      campaign_medium: "email",
+      campaign_name: "us_training_2026_11",
+      campaign_content: content,
+    };
+  } catch { return {}; }
+}
+
 export default function GoogleAnalytics() {
   const pathname = usePathname();
   const initialized = useRef(false);
@@ -41,7 +60,7 @@ export default function GoogleAnalytics() {
 
     if (!initialized.current) {
       gtag("js", new Date());
-      gtag("config", GA_ID, { send_page_view: false });
+      gtag("config", GA_ID, { send_page_view: false, ...trainingOutreachCampaign() });
       initialized.current = true;
     }
 

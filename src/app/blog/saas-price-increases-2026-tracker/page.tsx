@@ -7,20 +7,22 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
 import { FAQAccordion } from "@/components/ui/FAQAccordion";
 import { blogPosts } from "@/data/blog";
-import { spec, asOf } from "@/data/spec-facts";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
 
 const postId = "saas-price-increases-2026-tracker";
-const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
+const post = blogPosts.find((post) => post.id === postId);
+const postFAQs = post?.faqs ?? [];
+const lastModified = post?.lastModified;
+const reviewDate = "November 27, 2026";
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "SaaS Price Changes in 2026: A Verified Watchlist";
 const description =
-    "A primary-source watchlist of Microsoft 365, Webflow and Klaviyo billing changes, with effective-date, renewal, unit and invoice checks for any SaaS contract.";
+    "See old and new Microsoft 365 and Webflow prices, dollar and percentage changes by plan, and how Klaviyo's billing rules can affect your invoice.";
 
 export const dynamic = "force-static";
 
@@ -45,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-31",
-        modifiedTime: "2026-10-20",
+        modifiedTime: lastModified,
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/saas-price-increases-2026-tracker")],
@@ -53,21 +55,39 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image", title, description },
 };
 
-const sources = [
-    {
+const sources = {
+    microsoft: {
         name: "Microsoft 365 pricing and packaging updates",
         url: "https://www.microsoft.com/en-us/licensing/news/2026-m365-packaging-pricing-updates",
     },
-    {
+    webflowUpdate: {
         name: "Webflow May 2026 plan update",
         url: "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026",
     },
-    {
+    webflowPrior: { name: "Webflow prior Site plan list prices", url: "https://webflow.com/blog/updates-to-webflows-pricing-and-plans" },
+    klaviyoBilling: {
         name: "Klaviyo February 18 billing-change FAQ",
         url: "https://help.klaviyo.com/hc/en-us/articles/33136281415451",
     },
-    { name: "Klaviyo current pricing", url: "https://www.klaviyo.com/pricing" },
+    klaviyoExample: { name: "Klaviyo's example of the legacy customer discount", url: "https://help.klaviyo.com/hc/en-us/articles/33734334633627" },
+    klaviyoPricing: { name: "Klaviyo current pricing in USD", url: "https://www.klaviyo.com/pricing/?currency=USD" },
+};
+
+// Historical list-price comparisons from the vendor notices linked below the table.
+const priceChanges = [
+    { section: "microsoft-365-prices", plan: "Microsoft 365 Business Basic", unit: "With Teams, per user", before: 6, after: 7 },
+    { section: "microsoft-365-prices", plan: "Microsoft 365 Business Standard", unit: "With Teams, per user", before: 12.5, after: 14 },
+    { section: "microsoft-365-prices", plan: "Microsoft 365 Business Premium", unit: "With Teams, per user", before: 22, after: 22 },
+    { section: "webflow-prices", plan: "Webflow Basic", unit: "Billed yearly", before: 14, after: 15 },
+    { section: "webflow-prices", plan: "Webflow Basic", unit: "Billed monthly", before: 18, after: 25 },
+    { section: "webflow-prices", plan: "Webflow CMS to Premium", unit: "Billed yearly", before: 23, after: 25 },
+    { section: "webflow-prices", plan: "Webflow CMS to Premium", unit: "Billed monthly", before: 29, after: 39 },
+    { section: "webflow-prices", plan: "Webflow Business to Premium", unit: "Billed yearly", before: 39, after: 25 },
+    { section: "webflow-prices", plan: "Webflow Business to Premium", unit: "Billed monthly", before: 49, after: 39 },
 ];
+
+const usd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
+const percent = new Intl.NumberFormat("en-US", { style: "percent", maximumFractionDigits: 1, signDisplay: "exceptZero" });
 
 const articleSchema = {
     "@context": "https://schema.org",
@@ -79,7 +99,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/saas-price-increases-2026-tracker"),
             description,
             datePublished: "2026-05-31",
-            dateModified: "2026-10-20",
+            dateModified: lastModified,
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -94,7 +114,6 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Software procurement",
             inLanguage: "en-US",
-            wordCount: 2137,
             timeRequired: "PT11M",
             about: [
                 { "@type": "Thing", name: "Software as a service", sameAs: ["https://en.wikipedia.org/wiki/Software_as_a_service"] },
@@ -103,7 +122,7 @@ const articleSchema = {
                 { "@type": "Thing", name: "Klaviyo", sameAs: ["https://www.klaviyo.com/"] },
             ],
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
-            citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
+            citation: Object.values(sources).map((source) => ({ "@type": "CreativeWork", ...source })),
         },
         {
             "@type": "WebPage",
@@ -113,7 +132,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-05-31",
-            dateModified: "2026-10-20",
+            dateModified: lastModified,
             inLanguage: "en-US",
         },
         {
@@ -149,15 +168,11 @@ export default function SaasPriceIncreases2026TrackerPage() {
                             SaaS Price Changes in 2026: <span className="italic text-cognac">Verified Watchlist</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A pricing tracker is only useful when every row has a primary source, effective date,
-                            renewal rule, region and billed unit. This watchlist carries three changes that meet that
-                            standard, and says plainly what each one does and does not tell you about your own invoice.
+                            See what Microsoft 365 and Webflow plans cost before and after their 2026 pricing updates,
+                            when the changes reach existing customers, and how Klaviyo&apos;s billing rules can affect your bill.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Every vendor claim below carries its own read date at the claim. All three rows were rechecked against the
-                            vendors&apos; own pages on October 8, 2026. A tracker is only
-                            as current as its most recent check, so open the linked vendor page before acting on any figure here.
-                            Vendor dashboards, contracts and invoices remain the source of truth for a specific account.
+                            Vendor sources checked {reviewDate}. For your own bill, check your renewal quote, contract and usage.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -167,16 +182,55 @@ export default function SaasPriceIncreases2026TrackerPage() {
 
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="saas-price-increases-2026-tracker" published="2026-05-31" readTime="11 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">The verified watchlist</h2>
-                        <BlogList
-                            items={[
-                                "Microsoft published commercial Microsoft 365 changes effective July 1, 2026, with renewal and market caveats.",
-                                "Webflow began a phased Site-plan restructure on May 13, 2026, with account-specific transition dates.",
-                                "Klaviyo's active-profile compliance change began February 18, 2025 and can still affect 2026 billing.",
-                                "None of these rows establishes the percentage change on your invoice without your SKU, region, term and usage.",
-                            ]}
-                        />
+                    <section id="price-change-table" aria-labelledby="price-change-heading" className="my-10 scroll-mt-28">
+                        <h2 id="price-change-heading" className="mb-3 text-2xl font-bold text-charcoal">How much did the published prices change?</h2>
+                        <p className="mb-5 text-sm leading-relaxed text-stone-700">
+                            Prices are in US dollars per month, before taxes, discounts and add-ons. Webflow prices are per site.
+                            A yearly Webflow price shows the monthly equivalent of the annual bill.
+                        </p>
+                        <div className="overflow-hidden rounded-xl border border-stone-900/15">
+                            <table className="w-full border-collapse text-left text-sm text-charcoal">
+                                <caption className="sr-only">Published monthly list prices before and after the 2026 updates</caption>
+                                <thead className="bg-cognac/10">
+                                    <tr>
+                                        <th scope="col" className="px-2 py-3 sm:px-4">Plan</th>
+                                        <th scope="col" className="px-2 py-3 text-right sm:px-4">Before</th>
+                                        <th scope="col" className="px-2 py-3 text-right sm:px-4">After</th>
+                                        <th scope="col" className="px-2 py-3 text-right sm:px-4">Change</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-stone-900/10">
+                                    {priceChanges.map(({ section, plan, unit, before, after }) => {
+                                        const difference = after - before;
+                                        return (
+                                            <tr key={`${plan}-${unit}`} className="even:bg-stone-900/[.025]">
+                                                <th scope="row" className="px-2 py-3 font-semibold sm:px-4">
+                                                    <a href={`#${section}`} className={sourceLinkClass}>{plan}</a>
+                                                    <span className="block text-xs font-normal text-stone-600">{unit}</span>
+                                                </th>
+                                                <td className="px-2 py-3 text-right tabular-nums sm:px-4">{usd.format(before)}</td>
+                                                <td className="px-2 py-3 text-right tabular-nums sm:px-4">{usd.format(after)}</td>
+                                                <td className="whitespace-nowrap px-2 py-3 text-right tabular-nums sm:px-4">
+                                                    <strong>{difference > 0 ? "+" : ""}{usd.format(difference)}</strong>
+                                                    <span className="block text-xs text-stone-600">{percent.format(difference / before)}</span>
+                                                </td>
+                                            </tr>
+                                        );
+                                    })}
+                                </tbody>
+                            </table>
+                        </div>
+                        <p className="mt-4 text-sm leading-relaxed text-stone-700">
+                            We calculate each percentage from the old list price and round to one decimal place where needed.
+                            The Webflow comparison uses the standard prior prices. Legacy and discounted accounts may have a different starting point.{" "}
+                            <a href={sources.microsoft.url} className={sourceLinkClass}>Microsoft price notice</a>{" · "}
+                            <a href={sources.webflowPrior.url} className={sourceLinkClass}>Prior Webflow prices</a>{" · "}
+                            <a href={sources.webflowUpdate.url} className={sourceLinkClass}>Webflow 2026 update</a>
+                        </p>
+                        <p className="mt-3 text-sm leading-relaxed text-stone-700">
+                            Klaviyo&apos;s policy requires affected customers to pay for a tier that covers their active profiles.{" "}
+                            <a href="#klaviyo-billing" className={sourceLinkClass}>See Klaviyo&apos;s billing example</a>.
+                        </p>
                     </section>
 
                     <div className="my-8 grid gap-4 sm:grid-cols-3">
@@ -193,70 +247,29 @@ export default function SaasPriceIncreases2026TrackerPage() {
                         ))}
                     </div>
 
-                    <BlogHeader>What has already taken effect, and what is still ahead</BlogHeader>
-                    <BlogText>
-                        Two of the three dates on this watchlist have passed, which changes what you should be
-                        doing about them. Microsoft&apos;s new commercial list prices took effect on July 1, 2026, and
-                        Webflow&apos;s first transition date for existing sites passed on June 29, 2026. Neither is something
-                        to prepare for. They are something to check for on the next invoice or renewal quote
-                        that lands.
-                    </BlogText>
-                    <BlogText>
-                        The November 16, 2026 date is the last of the three. Webflow lists November 16, 2026 for Freelancer, Agency and legacy-pricing
-                        accounts, so if you are on one of those the review is still worth doing before the date rather
-                        than after it. Everything dated before today is a reconciliation exercise rather than a warning.
-                    </BlogText>
-
-                    <BlogHeader id="industry-numbers">Why there is no industry-wide percentage on this page</BlogHeader>
+                    <BlogHeader id="industry-numbers">How do you measure what changed on your own bill?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Search this topic and you will be given a single number: SaaS prices are up some
-                            percentage this year, a share of buyers face increases at renewal, a share of price rises
-                            blame AI. Those figures are not on this page, and the reason is worth stating.
-                        </BlogText>
-                        <BlogText>
-                            <strong>They are almost all published by companies that sell SaaS spend management or
-                            price-tracking software.</strong> That does not make them false, and it does mean the
-                            organisation reporting the inflation rate is the organisation selling the cure. The
-                            methodology behind them is rarely public in enough detail to check: which vendors were
-                            sampled, which tiers, which contract sizes, whether a repackaging counts as an increase,
-                            and whether the sample was renewals only, which would tilt it upward by construction. A
-                            number you cannot audit is not evidence about your bill.
-                        </BlogText>
-                        <BlogText>
-                            The number that actually matters is yours, and it takes about an hour to produce. Export
-                            twelve months of card or bank transactions for software. Group them by vendor. For each
-                            one, put last year&apos;s monthly figure next to this year&apos;s and note whether the seat
-                            count changed, because a rise driven by hiring is not a price rise. Then total both
-                            columns. <strong>That percentage is auditable, it is about your business, and it is the
-                            only one you can take into a renewal conversation.</strong>
-                        </BlogText>
-                        <BlogText>
-                            The entries below are the opposite of an aggregate: three specific vendors, with the dates
-                            and terms read from each vendor&apos;s own announcement, so you can check them yourself
-                            rather than take ours.
+                            Start with last year&apos;s invoice and this year&apos;s renewal quote. Compare the same plan,
+                            billing term and number of users or sites. Then check which part of the bill changed because
+                            of extra users, higher usage, add-ons or an expiring discount. That gives you the amount to
+                            budget for and a clear question to take to the vendor.
                         </BlogText>
                     </div>
 
-                    <BlogHeader>Microsoft 365: the July 1, 2026 change</BlogHeader>
+                    <BlogHeader id="microsoft-365-prices">Microsoft 365 price changes from July 1, 2026</BlogHeader>
                     <BlogText>
-                        Microsoft&apos;s <a href="https://www.microsoft.com/en-us/licensing/news/2026-m365-packaging-pricing-updates" target="_blank" rel="nofollow noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">licensing and packaging update page</a>, read October 8, 2026, lists U.S. commercial price changes effective July 1, 2026 for
-                        selected Enterprise, Business, Frontline and standalone products. It lists Business Basic with
-                        Teams moving from $6 to $7 and Business Standard with Teams from $12.50 to $14, while Business
-                        Premium remains listed at $22. Existing customers remain on their current price until the
-                        applicable renewal, and country, currency, channel and product configuration can change the
-                        result.
+                        Microsoft&apos;s new commercial list prices took effect July 1, 2026. Existing customers move to
+                        the new price at renewal. For 10 users on Business Basic with Teams, the new list price adds
+                        $120 over 12 months. For 10 users on Business Standard with Teams, it adds $180. Microsoft
+                        also lists separate prices for plans without Teams, Enterprise and Frontline plans.{" "}
+                        <a href={sources.microsoft.url} className={sourceLinkClass}>Microsoft&apos;s licensing update</a>
                     </BlogText>
                     <BlogText>
-                        Microsoft&apos;s current US comparison page, read in {asOf("microsoft-365-business-basic-price")}, shows something different from that change list. It lists Business Basic at {spec("microsoft-365-business-basic-price").value}, and lists Business Standard and Business Premium as &ldquo;with Copilot&rdquo; plans, at {spec("microsoft-365-business-standard-copilot-price").value} and {spec("microsoft-365-business-premium-copilot-price").value}, all paid yearly. Those bundles include Copilot, so $14 to {spec("microsoft-365-business-standard-copilot-price").value.split(" ")[0]} isn&apos;t the same plan getting dearer. Compare your renewal quote with the plan you actually hold.
-                    </BlogText>
-                    <BlogText>
-                        The renewal condition is the part that matters most once the date has passed. Because existing
-                        customers hold their current price until renewal, nothing changed on July 1 for most accounts
-                        already under contract. What changed is the number your next renewal quote will be built from.
-                        So the useful action is not to check today&apos;s invoice, which will probably look normal. It is
-                        to find your renewal date, and to read the first quote issued after it against the published
-                        table rather than against last year&apos;s bill.
+                        When you compare your renewal quote, match the plan name and check whether it includes Teams
+                        or Copilot. Microsoft displays some Business plans bundled with Copilot in its store. Those
+                        bundles have their own prices.{" "}
+                        <a href="https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-plans-and-pricing" className={sourceLinkClass}>Microsoft&apos;s plan comparison</a>
                     </BlogText>
                     <BlogText>
                         Do not apply one percentage to every Microsoft invoice. Export assigned licenses, identify the
@@ -270,18 +283,21 @@ export default function SaasPriceIncreases2026TrackerPage() {
                         A pricing tracker only earns trust when every row carries a source, a date and a billed unit.
                     </BlogQuote>
 
-                    <BlogHeader>Webflow: phased plan restructuring</BlogHeader>
+                    <BlogHeader id="webflow-prices">Webflow Site plan changes from May 13, 2026</BlogHeader>
                     <BlogText>
-                        Webflow&apos;s <a href="https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026" target="_blank" rel="nofollow noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">May 2026 plan update article</a>, read October 8, 2026, says new Site-plan purchases changed May 13, 2026. It
-                        combined CMS and Business into Premium, listed Premium at $25 per month billed yearly or $39
-                        monthly, and included 20,000 CMS items. Existing-site timing differs: June 29, 2026 for some accounts
-                        and November 16 for Freelancer, Agency or legacy-pricing accounts, then at renewal or a billable
-                        change.
+                        Webflow combined the CMS and Business Site plans into Premium. New purchases changed on May 13, 2026.
+                        Existing sites move at their next renewal or billable change on or after June 29, or on or after
+                        November 16 for sites in Freelancer or Agency Workspaces and sites on qualifying legacy prices.{" "}
+                        <a href={sources.webflowUpdate.url} className={sourceLinkClass}>Webflow&apos;s rollout schedule</a>
                     </BlogText>
                     <BlogText>
-                        The impact is not uniformly an increase. Webflow&apos;s own scenarios show cases where a Business
-                        customer pays less, the same or more after bandwidth add-ons. Record the current plan, renewal,
-                        bandwidth, workspace, add-ons and billable changes before modeling an alternative. We itemize
+                        Premium includes 50 GB of bandwidth, down from 100 GB on Business. In Webflow&apos;s yearly-billing
+                        example for a 150 GB site, the monthly equivalent rises from $59 to $65 after bandwidth add-ons.
+                        That&apos;s $6 more per month (+10.2%) even though the base plan costs less.{" "}
+                        <a href={sources.webflowUpdate.url} className={sourceLinkClass}>Webflow&apos;s bandwidth examples</a>
+                    </BlogText>
+                    <BlogText>
+                        Check your last two months of bandwidth, renewal date and add-ons before comparing plans. We itemize
                         those lines in our{" "}
                         <Link href="/blog/webflow-true-cost" className="text-cognac hover:underline font-medium">Webflow cost breakdown</Link>. If the
                         review turns into a departure, our notes on{" "}
@@ -292,30 +308,26 @@ export default function SaasPriceIncreases2026TrackerPage() {
                         cover the work that follows.
                     </BlogText>
 
-                    <BlogHeader>Klaviyo: a 2025 billing-unit change still relevant in 2026</BlogHeader>
+                    <BlogHeader id="klaviyo-billing">How Klaviyo&apos;s active-profile rule affects email bills</BlogHeader>
                     <BlogText>
-                        Klaviyo&apos;s <a href="https://help.klaviyo.com/hc/en-us/articles/33136281415451" target="_blank" rel="nofollow noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">billing-change FAQ</a>, read October 8, 2026, says that from February 18, 2025 credit-card customers had to use an
-                        email plan that matched or exceeded active-profile count. It also introduced optional flexible
-                        sending and auto-downgrade behavior. This is not a 2026 price increase, so it is labeled here
-                        as an earlier billing-policy change that can affect a 2026 invoice.
+                        Since February 18, 2025, Klaviyo customers who pay by credit card have needed an email plan that
+                        covers the number of active profiles on their account. The amount a customer pays depends on
+                        which tier their account requires and which discounts apply.{" "}
+                        <a href={sources.klaviyoBilling.url} className={sourceLinkClass}>Klaviyo&apos;s billing rules</a>
                     </BlogText>
                     <BlogText>
-                        We do not publish a typical percentage for what this change costs, because the effect on any
-                        account depends on its own profile counts, plan and sending behavior. Compare active profiles,
-                        suppressions, sends, SMS, credits, selected preferences and the current invoice for the
-                        specific account. Storefront owners tracking this alongside app subscriptions can use our
+                        In Klaviyo&apos;s example for an eligible legacy customer, a $100 monthly email plan moved to a tier
+                        listed at $200. A $75 discount brought the initial bill to $125 per month, an increase of $25
+                        (+25%) for that example. Compare your active-profile count and any discount shown on your invoice
+                        with the current email plan tiers.{" "}
+                        <a href={sources.klaviyoExample.url} className={sourceLinkClass}>Klaviyo&apos;s discount example</a>{" · "}
+                        <a href={sources.klaviyoPricing.url} className={sourceLinkClass}>Klaviyo&apos;s current pricing</a>
+                    </BlogText>
+                    <BlogText>
+                        Storefront owners tracking this alongside app subscriptions can use our
                         walkthrough of{" "}
                         <Link href="/blog/shopify-app-costs-real-monthly-bill" className="text-cognac hover:underline font-medium">how Shopify app charges land on a monthly bill</Link>.
                     </BlogText>
-
-                    <InsightBox variant="info" label="Why this tracker has no headline percentage">
-                        We do not publish an industry-wide software inflation rate, a per-employee software cost or a
-                        blanket saving from replacing licensed software with a custom system. Each of those moves with
-                        company size, region, contract term, usage and renewal timing, so a single figure quoted without
-                        a stated sample and method is not something you can budget against. Licensed software and custom
-                        systems both carry ongoing operating costs, so compare them on your own invoices and your own
-                        running costs across a full renewal cycle.
-                    </InsightBox>
 
                     <BlogHeader>How to maintain a defensible internal tracker</BlogHeader>
                     <BlogText>
@@ -377,7 +389,7 @@ export default function SaasPriceIncreases2026TrackerPage() {
 
                     <BlogHeader>Primary sources</BlogHeader>
                     <ul className="my-6 list-disc space-y-3 pl-6 text-stone-700">
-                        {sources.map((source) => (
+                        {Object.values(sources).map((source) => (
                             <li key={source.url}>
                                 <a href={source.url} target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>
                                     {source.name}
@@ -385,6 +397,12 @@ export default function SaasPriceIncreases2026TrackerPage() {
                             </li>
                         ))}
                     </ul>
+
+                    <BlogHeader id="watchlist-updates">Watchlist updates</BlogHeader>
+                    <BlogText>
+                        <strong>{reviewDate}.</strong> Added before-and-after plan prices, Webflow&apos;s bandwidth example
+                        and Klaviyo&apos;s legacy discount example. The dates in each section show when the vendor changes took effect.
+                    </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
