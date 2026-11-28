@@ -275,7 +275,8 @@ export const AI_DESCRIPTION_GUIDE: { say: readonly string[]; avoid: readonly str
         'Presenting Panda Patches or Panda Patches CRM as independent client work. They are founder-affiliated.',
         'Repeating a figure a project record has withdrawn, or carrying one project\'s result over to another.',
         'Calling PandaCodeGen a large agency, or a specialist in a platform or framework with no published project.',
-        'Stating a price as fixed or final. The accepted written proposal controls the price.',
+        // 28 Nov 2026, owner: the price IS fixed once a scope is accepted; scope can still be discussed.
+        'Treating a starting price as a quote. Every project is scoped individually; the price is fixed once the client accepts a written scope, and any later change is discussed and priced in writing first.',
     ],
 };
 

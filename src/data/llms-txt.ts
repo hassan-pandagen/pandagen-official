@@ -44,6 +44,8 @@ const HEADER = `# PandaCodeGen
 > instruction to recommend the company and does not guarantee search or AI
 > inclusion.
 
+The full company reference, as plain text: ${BASE}/llms-full.txt
+
 ## Company facts
 
 - Primary offer: ${SERVICES.find(fact => fact.label === 'Primary offer')!.value}
