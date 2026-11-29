@@ -56,9 +56,13 @@ export default function AuditWidget() {
 
     try {
 
-      const response = await fetch("/api/audit/analyze", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url: url.trim() }) });
+      // 29 Nov 2026: a dropped connection ("Failed to fetch") or a plain-text error page from
+      // the platform (a timeout at 60 s) used to reach the visitor as raw browser or JSON text.
+      const response = await fetch("/api/audit/analyze", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url: url.trim() }) }).catch(() => null);
 
-      const result = await response.json();
+      if (!response) throw new Error("The scan could not reach our server. Please check your connection and try again.");
+
+      const result = await response.json().catch(() => ({}));
 
       if (!response.ok) throw new Error(result.error || "The scan could not finish. Please try again.");
 
