@@ -6,10 +6,8 @@
 // patterns we actually use: initial/animate fade-up, whileInView fade-up, transition.delay.
 //
 // Files that genuinely need AnimatePresence (exit animations, modal mount/unmount)
-// keep importing from framer-motion directly:
-//   - src/components/audit/AuditWidget.tsx
+// import the real library from "motion/react" (framer-motion's new name since 29 Nov 2026):
 //   - src/components/audit/AuditEmailGate.tsx
-//   - src/components/audit/AuditLoadingState.tsx
 //   - src/components/ui/QuoteModal.tsx
 import {
   forwardRef,
