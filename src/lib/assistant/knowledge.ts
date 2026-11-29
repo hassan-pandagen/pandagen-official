@@ -352,20 +352,6 @@ const TOPICS: Topic[] = [
     probe: "How long does a website take?",
   },
   {
-    name: "work",
-    ask: (q) =>
-      /\b(portfolio|examples?|case stud(y|ies)|past (work|projects?|clients?)|previous (work|projects?|clients?)|your (work|projects?|clients?)|work (you'?ve|you have)? ?done|(sites?|websites?|stores?) you('ve| have)? built|who have you (built|worked)|show me|samples?|references?|testimonials?|reviews?)\b/i.test(
-        q,
-      ) ||
-      // "Do you have an ecommerce client I can talk to?" (3 Oct 2026 persona test)
-      /\b((\w+ )?clients? (i|we) (can|could) (talk|speak)|(talk|speak) (to|with) (a |an |one of )?(your )?(\w+ )?(clients?|customers?)|(do you have|have you had) (any |an? )?(\w+ )?clients?)\b/i.test(q),
-    pin: (p, q) =>
-      /^project records$/i.test(p.title) ||
-      p.id.startsWith("work-") ||
-      (/review|testimonial/i.test(q) && /^evidence policy$/i.test(p.title)),
-    probe: "Can I see your portfolio?",
-  },
-  {
     name: "platform pricing",
     ask: (q) => (COST.test(q) || PRODUCT_COUNT.test(q)) && platformsIn(q).length > 0,
     pin: (p, q) =>
@@ -427,14 +413,32 @@ const TOPICS: Topic[] = [
     pin: (p) => p.id.startsWith("svc-cms-development-") && /^which cms should/i.test(p.title),
     probe: "Can you build a CMS website my team can edit?",
   },
+  // 29 Nov 2026: "work" pins up to about twenty passages (project records, every
+  // project, and the evidence policy for review questions), so it comes last: placed
+  // earlier it took every slot, and "Do you have reviews? How do I get started?" lost
+  // all four getting-started answers. Earlier topics now pin first; work gets the rest.
+  {
+    name: "work",
+    ask: (q) =>
+      /\b(portfolio|examples?|case stud(y|ies)|past (work|projects?|clients?)|previous (work|projects?|clients?)|your (work|projects?|clients?)|work (you'?ve|you have)? ?done|(sites?|websites?|stores?) you('ve| have)? built|who have you (built|worked)|show me|samples?|references?|testimonials?|reviews?)\b/i.test(
+        q,
+      ) ||
+      // "Do you have an ecommerce client I can talk to?" (3 Oct 2026 persona test)
+      /\b((\w+ )?clients? (i|we) (can|could) (talk|speak)|(talk|speak) (to|with) (a |an |one of )?(your )?(\w+ )?(clients?|customers?)|(do you have|have you had) (any |an? )?(\w+ )?clients?)\b/i.test(q),
+    pin: (p, q) =>
+      /^project records$/i.test(p.title) ||
+      p.id.startsWith("work-") ||
+      (/review|testimonial/i.test(q) && /^evidence policy$/i.test(p.title)),
+    probe: "Can I see your portfolio?",
+  },
 ];
 
-// Fourteen pinned passages is about 9,000 characters, comfortably inside the
-// model's prompt; the cap stops a question that touches every topic from
-// crowding out the keyword results. A "show me your work" question pins the
-// four project-record chunks plus every PROJECTS entry, so the cap has to
-// grow with that list.
-const MAX_PINNED = 14;
+// The cap stops a question that touches every topic from crowding out the keyword
+// results. 29 Nov 2026: raised from 14 to 24 (about 15,000 characters, still well
+// inside the prompt), because "Can I see your portfolio?" alone pins the project-record
+// chunks plus every PROJECTS entry and its figures, which no longer fit in 14.
+// The cap still has to grow with the PROJECTS list.
+const MAX_PINNED = 24;
 
 export interface Retrieval {
   passages: Passage[];
