@@ -4,7 +4,7 @@ import FadeIn from "@/components/ui/FadeIn";
 
 export const metadata: Metadata = {
   title: { absolute: "Privacy Policy | PandaCodeGen" },
-  description: "How PandaCodeGen collects, uses, shares and protects your data from forms, chat and cookies, and your GDPR and CCPA rights. Last updated November 13, 2026.",
+  description: "How PandaCodeGen collects, uses, shares and protects your data from forms, chat and cookies, and your GDPR and CCPA rights. Last updated November 29, 2026.",
   alternates: { canonical: "/privacy" },
   openGraph: {
     title: "Privacy Policy | PandaCodeGen",
@@ -56,7 +56,7 @@ export default function PrivacyPage() {
 
           <div className="mb-16 animate-fade-in-up">
             <h1 className="text-5xl font-bold text-charcoal mb-4">Privacy Policy</h1>
-            <p className="text-stone-600">Last updated: November 13, 2026</p>
+            <p className="text-stone-600">Last updated: November 29, 2026</p>
           </div>
 
           <div className="space-y-8 text-stone-600 leading-relaxed">
@@ -141,7 +141,7 @@ export default function PrivacyPage() {
                 We do not sell, trade, or rent your personal information. We may share information in the following circumstances:
               </p>
               <ul className="list-disc list-inside space-y-2 text-stone-600 mt-4">
-                <li><strong>Service Providers:</strong> Vendors that help us host the site, count page views without cookies (Vercel Web Analytics), process email and payments, answer website-assistant questions through Vercel AI Gateway, deliver live-chat messages to our team through Slack, and deliver requested services.</li>
+                <li><strong>Service Providers:</strong> Vendors that help us host the site, count page views without cookies (Vercel Web Analytics), process email and payments, answer website-assistant questions through Anthropic&apos;s Claude API, deliver live-chat messages to our team through Slack, and deliver requested services.</li>
                 <li><strong>Optional Website Providers:</strong> When a provider is configured for the deployment and you allow its category, Google Analytics and Microsoft Clarity may provide analytics; Meta Pixel may provide advertising measurement; and Cal.com may provide scheduling.</li>
                 <li><strong>Advertising Measurement:</strong> When you send an enquiry through a form or the website assistant, our customer system may send Meta and Google a record that an enquiry happened. It includes coded (hashed) versions of your email address, phone number and name, your country and state, your IP address and browser details, the advertising click identifiers captured if you arrived from an ad, and, if you later become a client, the value of the project. Your message is not included. We do not send this for visitors in the EU, EEA, UK or Switzerland unless they have allowed marketing, or for anyone who has Global Privacy Control turned on or has used our <a href="/privacy/do-not-share" className="text-cognac hover:underline">opt-out form</a>.</li>
                 <li><strong>Legal Requirements:</strong> When required by law, court order, or government request.</li>
