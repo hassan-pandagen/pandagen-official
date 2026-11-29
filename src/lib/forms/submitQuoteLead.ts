@@ -63,7 +63,16 @@ export async function submitQuoteLead(formData: FormData, options: QuoteLeadOpti
   // The same id goes to the server with the lead and to the Pixel below, so Meta counts it once.
   const { eventId } = appendLeadTracking(formData, options.source);
 
-  const response = await fetch("/api/submit-quote", { method: "POST", body: formData, signal: options.signal });
+  let response: Response;
+  try {
+    response = await fetch("/api/submit-quote", { method: "POST", body: formData, signal: options.signal });
+  } catch {
+    if (options.signal?.aborted) return;
+    // 29 Nov 2026: a dropped connection threw the browser's own "Failed to fetch" or "Load
+    // failed", and every form showed that text instead of its fallback with our email and
+    // phone. Status 0: no answer from the server at all.
+    throw new QuoteLeadError(options.fallbackError, 0);
+  }
   if (options.signal?.aborted) return;
   if (!response.ok) throw new QuoteLeadError(await quoteErrorMessage(response, options.fallbackError), response.status);
 
