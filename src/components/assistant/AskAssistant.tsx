@@ -109,6 +109,15 @@ const LEAD_THANKS =
 const LEAD_FAILED =
   `Sorry, I couldn't send that just now. Please use the form below, email info@pandacodegen.com or call ${PHONE.display}.`;
 const WATCH_IDLE_MS = 30 * 60_000;
+// The quote route refuses "details" over 5,000 characters (src/lib/forms/quoteRequest.ts),
+// and a long chat passed that, so the warmest leads failed with a message the visitor
+// couldn't fix (29 Nov 2026). The oldest part is cut; the newest messages are kept.
+const DETAILS_MAX = 4_900;
+function fitDetails(text: string): string {
+  if (text.length <= DETAILS_MAX) return text;
+  const note = "(earlier messages cut)\n…";
+  return note + text.slice(text.length - (DETAILS_MAX - note.length));
+}
 const URGENT_NOTE = "Done, I've flagged it to Hassan as urgent.";
 
 const URGENT = /\b(urgent|urgently|asap|emergency|right away|today|immediately)\b/i;
@@ -499,7 +508,7 @@ export default function AskAssistant() {
 
   function handoff() {
     const lines = messages.filter((m) => m.role === "user").map((m) => `- ${m.content}`);
-    setQuotePrefill(`From my conversation with the website assistant:\n${lines.join("\n")}`);
+    setQuotePrefill(fitDetails(`From my conversation with the website assistant:\n${lines.join("\n")}`));
     track("assistant_handoff");
     setOpen(false);
     window.dispatchEvent(new Event("open-quote-modal"));
@@ -580,14 +589,14 @@ export default function AskAssistant() {
     if (found.phone) formData.append("phone", found.phone);
     formData.append(
       "details",
-      [
+      fitDetails([
         "Left in the website assistant chat.",
         found.url ? `Website: ${found.url}` : "",
         asked.length ? `They asked the assistant:\n${asked.join("\n")}` : "",
         `Their message: ${text}`,
       ]
         .filter(Boolean)
-        .join("\n\n"),
+        .join("\n\n")),
     );
     let reply = LEAD_THANKS;
     try {
@@ -672,7 +681,7 @@ export default function AskAssistant() {
       return;
     }
     const lines = messages.filter((m) => m.role === "user").map((m) => `- ${m.content}`);
-    formData.append("details", `From my conversation with the website assistant:\n${lines.join("\n")}`);
+    formData.append("details", fitDetails(`From my conversation with the website assistant:\n${lines.join("\n")}`));
     setLeadState("sending");
     setLeadError("");
     try {

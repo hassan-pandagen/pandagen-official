@@ -156,12 +156,17 @@ for (const method of ['captureLead', 'submitLead']) {
     const source = fs.readFileSync('src/components/assistant/AskAssistant.tsx', 'utf8');
     const ast = ts.createSourceFile('assistant.tsx', source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
     let fn;
+    // fitDetails and its limit (29 Nov 2026) come along, so the real trimming runs too.
+    const helpers = [];
     function visit(node) {
       if (ts.isFunctionDeclaration(node) && node.name?.text === method) fn = node.getText(ast);
+      if (ts.isFunctionDeclaration(node) && node.name?.text === 'fitDetails') helpers.push(node.getText(ast));
+      if (ts.isVariableStatement(node) && node.getText(ast).includes('DETAILS_MAX =')) helpers.push(node.getText(ast).replace(/^const /, 'var '));
       ts.forEachChild(node, visit);
     }
     visit(ast);
     assert.ok(fn);
+    assert.equal(helpers.length, 2, 'fitDetails and DETAILS_MAX');
     for (const ok of [true, false]) {
       const events = [];
       const requests = [];
@@ -178,7 +183,7 @@ for (const method of ['captureLead', 'submitLead']) {
         trackGAEvent: (...args) => events.push(args),
       };
       vm.createContext(context);
-      vm.runInContext(ts.transpileModule(fn, { compilerOptions: { target: ts.ScriptTarget.ES2020 } }).outputText, context);
+      vm.runInContext(ts.transpileModule([...helpers, fn].join('\n'), { compilerOptions: { target: ts.ScriptTarget.ES2020 } }).outputText, context);
       if (method === 'captureLead') await context[method]('test', { email: 'test@example.com' });
       else await context[method]({ preventDefault: noop, currentTarget: {} });
 
