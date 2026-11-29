@@ -538,7 +538,16 @@ export default function AskAssistant() {
     if (!t || !live || liveStarting) return;
     setPanelInput("");
     setLiveError("");
-    setMessages((m) => [...m, { role: "user", content: t, live: true }]);
+    const sent = { role: "user" as const, content: t, live: true };
+    setMessages((m) => [...m, sent]);
+    // 29 Nov 2026: a failed message stayed in the chat as if it had gone, and the visitor had
+    // to type it again. It now leaves the chat and goes back in the box, unless they've
+    // already started typing something else.
+    const unsend = (error: string) => {
+      setLiveError(error);
+      setMessages((m) => m.filter((message) => message !== sent));
+      setPanelInput((current) => current || t);
+    };
     const starting = mode === "liveOpening";
     if (starting) setLiveStarting(true);
     try {
@@ -553,7 +562,7 @@ export default function AskAssistant() {
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        setLiveError(typeof data.error === "string" ? data.error : "That message didn't send. Please try again.");
+        unsend(typeof data.error === "string" ? data.error : "That message didn't send. Please try again.");
       } else if (starting && typeof data.thread === "string") {
         afterRef.current = data.thread;
         setLive({ thread: data.thread, key: data.key, after: data.thread, kind: "live" });
@@ -561,7 +570,7 @@ export default function AskAssistant() {
         setLive((l) => (l ? { ...l, mention: false } : l));
       }
     } catch {
-      setLiveError("That message didn't send. Please check your connection and try again.");
+      unsend("That message didn't send. Please check your connection and try again.");
     } finally {
       if (starting) setLiveStarting(false);
     }
