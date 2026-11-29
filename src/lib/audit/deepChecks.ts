@@ -52,15 +52,100 @@ async function safeFetch(
   }
 }
 
+/* ------------------------------------------------------------------ */
+/*  Reading tags without slow patterns                                 */
+/* ------------------------------------------------------------------ */
+// 29 Nov 2026: the audit reads any page a visitor names, up to 1.5 MB. Patterns such
+// as /<link[^>]*rel=...[^>]*href=/ backtrack on broken HTML: 33 KB of unclosed
+// <link rel="canonical" tags took 12 s and blocked the server instance. These helpers
+// walk the HTML with indexOf instead, so time grows with page size, whatever it holds.
+
+interface ScannedTag {
+  /** Text between the tag name and its closing ">". */
+  attrs: string;
+  /** Element content, for scanElements only. */
+  inner: string;
+  /** Where the opening "<" is, and where the element ends. */
+  at: number;
+  end: number;
+}
+
+const MAX_ATTRS = 4_000;
+
+/** Position of the next case-insensitive match of a fixed string, or -1. */
+function findFrom(html: string, pattern: RegExp, from: number): number {
+  pattern.lastIndex = from;
+  return pattern.exec(html)?.index ?? -1;
+}
+
+function scanTags(html: string, name: string, withInner: boolean): ScannedTag[] {
+  // Searched case-insensitively in the original text: a toLowerCase() copy can be a
+  // different length (some Unicode letters lowercase to two characters), and its
+  // positions then point at the wrong place in the original.
+  const openPattern = new RegExp(`<${name}`, 'gi');
+  const closePattern = new RegExp(`</${name}`, 'gi');
+  const openLength = name.length + 1;
+  const closeLength = name.length + 2;
+  const found: ScannedTag[] = [];
+  // Next ">" and next closing tag, reused while still ahead, so each part of the
+  // page is searched once however many unclosed tags it contains.
+  let gt = -1;
+  let closeAt = -1;
+  let i = 0;
+  while ((i = findFrom(html, openPattern, i)) !== -1) {
+    const next = html[i + openLength];
+    if (next !== undefined && !/[\s/>]/.test(next)) {
+      i += openLength;
+      continue;
+    }
+    if (gt < i) gt = html.indexOf('>', i);
+    if (gt === -1) break;
+    const attrs = html.slice(i + openLength, gt);
+    if (!withInner) {
+      if (attrs.length <= MAX_ATTRS) found.push({ attrs, inner: '', at: i, end: gt + 1 });
+      i = gt + 1;
+      continue;
+    }
+    if (closeAt < gt) closeAt = findFrom(html, closePattern, gt);
+    if (closeAt === -1) break;
+    if (attrs.length <= MAX_ATTRS) {
+      found.push({ attrs, inner: html.slice(gt + 1, closeAt), at: i, end: closeAt + closeLength });
+    }
+    i = closeAt + closeLength;
+  }
+  return found;
+}
+
+/** Attribute text of every <name ...> tag. */
+function openTags(html: string, name: string): string[] {
+  return scanTags(html, name, false).map((tag) => tag.attrs);
+}
+
+/** Every <name ...>...</name> element. */
+function scanElements(html: string, name: string): ScannedTag[] {
+  return scanTags(html, name, true);
+}
+
+/** Tags removed; `<[^<>]*>` stops at the next "<", so it can't backtrack across the page. */
+function stripTags(text: string): string {
+  return text.replace(/<[^<>]*>/g, '');
+}
+
+function jsonLdBlocks(html: string): string[] {
+  return scanElements(html, 'script')
+    .filter((tag) => /\btype\s*=\s*["']application\/ld\+json["']/i.test(tag.attrs))
+    .map((tag) => tag.inner);
+}
+
 /* extract all heading tags from HTML */
 function extractHeadings(html: string): { level: number; text: string }[] {
-  const re = /<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi;
-  const results: { level: number; text: string }[] = [];
-  let m: RegExpExecArray | null;
-  while ((m = re.exec(html)) !== null) {
-    results.push({ level: parseInt(m[1], 10), text: m[2].replace(/<[^>]*>/g, '').trim() });
+  const found: { level: number; text: string; at: number }[] = [];
+  for (let level = 1; level <= 6; level++) {
+    for (const tag of scanElements(html, `h${level}`)) {
+      found.push({ level, text: stripTags(tag.inner).trim(), at: tag.at });
+    }
   }
-  return results;
+  return found.sort((a, b) => a.at - b.at).map(({ level, text }) => ({ level, text }));
 }
 
 /* ------------------------------------------------------------------ */
@@ -127,7 +212,8 @@ function checkMobileFirstUX(html: string, pageSpeed: PageSpeedResult | null): De
   let score = 100;
 
   // Viewport meta
-  const hasViewport = /<meta[^>]*name=["']viewport["'][^>]*>/i.test(html);
+  const metaTags = openTags(html, 'meta');
+  const hasViewport = metaTags.some((tag) => /name=["']viewport["']/i.test(tag));
   if (hasViewport) {
     findings.push('Viewport meta tag present');
   } else {
@@ -136,7 +222,7 @@ function checkMobileFirstUX(html: string, pageSpeed: PageSpeedResult | null): De
   }
 
   // Fixed width inline styles that may cause horizontal scroll
-  const fixedWidthMatches = html.match(/style=["'][^"']*width\s*:\s*\d{4,}px/gi) || [];
+  const fixedWidthMatches = html.match(/style=["'][^"']{0,1000}?width\s*:\s*\d{4,}px/gi) || [];
   if (fixedWidthMatches.length > 0) {
     findings.push(`${fixedWidthMatches.length} inline style(s) with large fixed widths detected`);
     score -= fixedWidthMatches.length * 10;
@@ -145,7 +231,7 @@ function checkMobileFirstUX(html: string, pageSpeed: PageSpeedResult | null): De
   }
 
   // Check for responsive meta
-  const hasResponsive = /content=["'][^"']*width=device-width/i.test(html);
+  const hasResponsive = metaTags.some((tag) => /content=["'][^"']*width\s*=\s*device-width/i.test(tag));
   if (hasResponsive) {
     findings.push('Responsive width=device-width set');
   } else if (hasViewport) {
@@ -177,38 +263,26 @@ function checkCTAPlacement(html: string): DeepCheckResult {
   const findings: string[] = [];
   let score = 60; // baseline
 
-  const bodyMatch = html.match(/<body[^>]*>([\s\S]*)<\/body>/i);
-  const body = bodyMatch ? bodyMatch[1] : html;
+  const bodyTag = scanTags(html, 'body', false)[0];
+  let bodyEnd = -1;
+  for (let at = findFrom(html, /<\/body/gi, 0); at !== -1; at = findFrom(html, /<\/body/gi, at + 1)) bodyEnd = at;
+  const body = bodyTag && bodyEnd > bodyTag.end ? html.slice(bodyTag.end, bodyEnd) : html;
   const halfPoint = Math.floor(body.length / 2);
   const firstHalf = body.substring(0, halfPoint);
 
   const ctaKeywords = /\b(buy|get started|start|contact|book|schedule|free|try|sign\s*up|subscribe|download|order|request|call\s+now|get\s+a?\s*quote|learn\s+more|shop\s+now)\b/gi;
 
-  // Scan buttons and links in first half
-  const buttonLinkPattern = /<(button|a)\b[^>]*>([\s\S]*?)<\/\1>/gi;
-  let ctaCount = 0;
-  let totalButtons = 0;
-  let match: RegExpExecArray | null;
-
-  while ((match = buttonLinkPattern.exec(firstHalf)) !== null) {
-    totalButtons++;
-    const innerText = match[2].replace(/<[^>]*>/g, '').trim();
-    if (ctaKeywords.test(innerText)) {
-      ctaCount++;
-      ctaKeywords.lastIndex = 0;
-    }
-  }
-
-  // Also check full page for CTAs
-  let fullPageCTAs = 0;
-  buttonLinkPattern.lastIndex = 0;
-  while ((match = buttonLinkPattern.exec(body)) !== null) {
-    const innerText = match[2].replace(/<[^>]*>/g, '').trim();
-    if (ctaKeywords.test(innerText)) {
-      fullPageCTAs++;
-      ctaKeywords.lastIndex = 0;
-    }
-  }
+  // Buttons and links: their text, in the first half and on the whole page
+  const actionTexts = (part: string) =>
+    [...scanElements(part, 'button'), ...scanElements(part, 'a')].map((tag) => stripTags(tag.inner).trim());
+  const isCta = (text: string) => {
+    ctaKeywords.lastIndex = 0;
+    return ctaKeywords.test(text);
+  };
+  const firstHalfActions = actionTexts(firstHalf);
+  const totalButtons = firstHalfActions.length;
+  const ctaCount = firstHalfActions.filter(isCta).length;
+  const fullPageCTAs = actionTexts(body).filter(isCta).length;
 
   if (ctaCount > 0) {
     findings.push(`${ctaCount} CTA element(s) found in the first half of the HTML (not a viewport measurement)`);
@@ -299,13 +373,11 @@ function checkStructuredData(html: string): DeepCheckResult {
   const findings: string[] = [];
   let score = 0;
 
-  const ldJsonPattern = /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
   const schemas: string[] = [];
-  let m: RegExpExecArray | null;
 
-  while ((m = ldJsonPattern.exec(html)) !== null) {
+  for (const block of jsonLdBlocks(html)) {
     try {
-      const parsed = JSON.parse(m[1].trim());
+      const parsed = JSON.parse(block.trim());
 
       const extractTypes = (obj: any): void => {
         if (Array.isArray(obj)) {
@@ -393,9 +465,12 @@ function checkCrawlBudget(html: string, robotsTxt: string, robotsOk: boolean): D
   }
 
   // Canonical tag
-  const canonicalMatch = html.match(/<link[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/i);
-  if (canonicalMatch) {
-    findings.push(`Canonical URL set: ${canonicalMatch[1].substring(0, 80)}`);
+  const linkTags = openTags(html, 'link');
+  const canonicalHref = linkTags
+    .find((tag) => /rel=["']canonical["']/i.test(tag))
+    ?.match(/href=["']([^"']+)["']/i)?.[1];
+  if (canonicalHref) {
+    findings.push(`Canonical URL set: ${canonicalHref.substring(0, 80)}`);
     score += 10;
   } else {
     findings.push('No canonical tag found');
@@ -403,7 +478,7 @@ function checkCrawlBudget(html: string, robotsTxt: string, robotsOk: boolean): D
   }
 
   // Meta refresh redirects
-  const metaRefresh = /<meta[^>]*http-equiv=["']refresh["']/i.test(html);
+  const metaRefresh = openTags(html, 'meta').some((tag) => /http-equiv=["']refresh["']/i.test(tag));
   if (metaRefresh) {
     findings.push('Meta refresh redirect detected (bad for crawl budget)');
     score -= 15;
@@ -420,7 +495,9 @@ function checkIndexingSpeed(html: string, robotsTxt: string, robotsOk: boolean, 
   let score = 60;
 
   // Meta robots
-  const metaRobots = html.match(/<meta[^>]*name=["']robots["'][^>]*content=["']([^"']+)["']/i);
+  const metaRobots = openTags(html, 'meta')
+    .find((tag) => /name=["']robots["']/i.test(tag))
+    ?.match(/content=["']([^"']+)["']/i);
   if (metaRobots) {
     const content = metaRobots[1].toLowerCase();
     if (content.includes('noindex')) {
@@ -436,7 +513,7 @@ function checkIndexingSpeed(html: string, robotsTxt: string, robotsOk: boolean, 
   }
 
   // Canonical
-  const hasCanonical = /<link[^>]*rel=["']canonical["']/i.test(html);
+  const hasCanonical = openTags(html, 'link').some((tag) => /rel=["']canonical["']/i.test(tag));
   if (hasCanonical) {
     findings.push('Canonical tag present');
     score += 10;
@@ -489,18 +566,18 @@ function checkTrustSignals(html: string, url: string): DeepCheckResult {
   }
 
   // Privacy policy
-  const hasPrivacy = /privacy[\s-]*policy/i.test(html) || /href=["'][^"']*privacy/i.test(html);
+  const hasPrivacy = /privacy[\s-]*policy/i.test(html) || /href=["'][^"']{0,500}?privacy/i.test(html);
   if (hasPrivacy) { findings.push('Privacy policy link found (presence only; content not legally verified)'); score += 20; }
   else { findings.push('No privacy policy link detected'); }
 
   // Terms
-  const hasTerms = /terms[\s-]*(of|&amp;|and)?\s*(service|use|conditions)/i.test(html) || /href=["'][^"']*terms/i.test(html);
+  const hasTerms = /terms[\s-]*(of|&amp;|and)?\s*(service|use|conditions)/i.test(html) || /href=["'][^"']{0,500}?terms/i.test(html);
   if (hasTerms) { findings.push('Terms link found (presence only; content not legally verified)'); score += 15; }
   else { findings.push('No terms of service link detected'); }
 
   // Contact info
   const hasPhone = /(\+?1?[\s.-]?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4})/i.test(html) || /tel:/i.test(html);
-  const hasEmail = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/i.test(html) || /mailto:/i.test(html);
+  const hasEmail = /[a-zA-Z0-9._%+-]{1,64}@[a-zA-Z0-9.-]{1,253}\.[a-zA-Z]{2,24}/i.test(html) || /mailto:/i.test(html);
   if (hasPhone) findings.push('Phone number found');
   if (hasEmail) findings.push('Email address found');
   if (hasPhone || hasEmail) score += 15;
@@ -517,7 +594,7 @@ function checkTrustSignals(html: string, url: string): DeepCheckResult {
     findings.push('No social media links detected');
   }
 
-  const hasAbout = /href=["'][^"']*(about|company|team)/i.test(html);
+  const hasAbout = /href=["'][^"']{0,500}?(about|company|team)/i.test(html);
   if (hasAbout) {
     findings.push('About/company information link found (identity not independently verified)');
     score += 15;
@@ -588,13 +665,13 @@ function checkMobileCheckout(html: string): DeepCheckResult {
   // Detect e-commerce by STRUCTURE, not by mere word mentions. An agency site that
   // writes about Shopify/WooCommerce is not a store. Require real storefront signals:
   // a cart/checkout link or button, Product/Offer schema, or an add-to-cart control.
-  const hasCartLink = /href=["'][^"']*\/(cart|checkout|basket)\b/i.test(html);
+  const hasCartLink = /href=["'][^"']{0,500}?\/(cart|checkout|basket)\b/i.test(html);
   // 22 Nov 2026: our own homepage was flagged as a store because a blog title read
   // "Add to Cart" and a services list read "WooCommerce". Both signals now need markup:
   // the words inside a button or link, and the platform inside an asset URL.
-  const hasAddToCart = /<(button|a)\b[^>]*>\s*(<[^>]+>\s*)*add[\s-]*to[\s-]*(cart|bag|basket)|value=["']add[\s-]*to[\s-]*(cart|bag|basket)|class=["'][^"']*(add-to-cart|product-form)/i.test(html);
+  const hasAddToCart = /<(button|a)\b[^>]{0,2000}>\s*(?:<[^<>]{0,500}>\s*){0,10}add[\s-]*to[\s-]*(cart|bag|basket)|value=["']add[\s-]*to[\s-]*(cart|bag|basket)|class=["'][^"']{0,500}?(add-to-cart|product-form)/i.test(html);
   const hasProductSchema = /"@type"\s*:\s*"(Product|Offer|AggregateOffer)"/i.test(html);
-  const hasStorePlatform = /(src|href)=["'][^"']*(cdn\.shopify\.com|shopify\.com\/s\/|wp-content\/plugins\/woocommerce|cdn\.bigcommerce|squarespace[^"']*commerce)/i.test(html);
+  const hasStorePlatform = /(src|href)=["'][^"']{0,500}?(cdn\.shopify\.com|shopify\.com\/s\/|wp-content\/plugins\/woocommerce|cdn\.bigcommerce|squarespace[^"']{0,200}commerce)/i.test(html);
   const ecomSignals = [hasCartLink, hasAddToCart, hasProductSchema, hasStorePlatform].filter(Boolean).length;
   const isEcommerce = ecomSignals >= 1;
 
@@ -709,7 +786,7 @@ export function checkSearchAndAIFoundations(
     score += 10;
   }
 
-  const metaTags = html.match(/<meta\b[^>]*>/gi) || [];
+  const metaTags = openTags(html, 'meta');
   const hasNoindex = metaTags.some((tag) =>
     /\bname\s*=\s*["']robots["']/i.test(tag)
       && /\bcontent\s*=\s*["'][^"']*\bnoindex\b/i.test(tag)
@@ -721,7 +798,7 @@ export function checkSearchAndAIFoundations(
     findings.push('Page has a general noindex directive');
   }
 
-  const hasCanonical = /<link\b(?=[^>]*\brel\s*=\s*["'][^"']*\bcanonical\b)[^>]*>/i.test(html);
+  const hasCanonical = openTags(html, 'link').some((tag) => /\brel\s*=\s*["'][^"']*\bcanonical\b/i.test(tag));
   if (hasCanonical) {
     findings.push('Canonical link present');
     score += 5;
@@ -730,7 +807,7 @@ export function checkSearchAndAIFoundations(
   }
 
   // 2. Extractable on-page content (30 points).
-  const titleText = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1].replace(/<[^>]*>/g, '').trim() || '';
+  const titleText = stripTags(scanElements(html, 'title')[0]?.inner ?? '').trim();
   if (titleText) {
     findings.push('Descriptive page title available');
     score += 5;
@@ -758,9 +835,21 @@ export function checkSearchAndAIFoundations(
     findings.push('No H1 found');
   }
 
-  const visibleText = html
-    .replace(/<(script|style|template|noscript)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
-    .replace(/<[^>]+>/g, ' ')
+  let textOnly = html;
+  for (const hidden of ['script', 'style', 'template', 'noscript']) {
+    let kept = '';
+    let from = 0;
+    for (const tag of scanElements(textOnly, hidden)) {
+      if (tag.at < from) continue;
+      kept += textOnly.slice(from, tag.at) + ' ';
+      // The scan ends at "</name"; skip the rest of that closing tag too.
+      const gt = textOnly.indexOf('>', tag.end);
+      from = gt === -1 ? textOnly.length : gt + 1;
+    }
+    textOnly = kept + textOnly.slice(from);
+  }
+  const visibleText = textOnly
+    .replace(/<[^<>]*>/g, ' ')
     .replace(/&(?:[a-z]+|#\d+|#x[\da-f]+);/gi, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -787,15 +876,13 @@ export function checkSearchAndAIFoundations(
   }
 
   // 3. Identity and provenance evidence (25 points).
-  const ldJsonPattern = /<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
   let rawSchemaBlob = '';
   let validSchemaBlob = '';
   let invalidSchemaCount = 0;
-  let m: RegExpExecArray | null;
-  while ((m = ldJsonPattern.exec(html)) !== null) {
-    rawSchemaBlob += m[1];
+  for (const block of jsonLdBlocks(html)) {
+    rawSchemaBlob += block;
     try {
-      validSchemaBlob += JSON.stringify(JSON.parse(m[1].trim()));
+      validSchemaBlob += JSON.stringify(JSON.parse(block.trim()));
     } catch {
       invalidSchemaCount++;
     }
@@ -812,7 +899,7 @@ export function checkSearchAndAIFoundations(
     findings.push(`${invalidSchemaCount} invalid JSON-LD block${invalidSchemaCount === 1 ? '' : 's'} detected`);
   }
 
-  const hasAccountabilityLink = /href=["'][^"']*\/(?:about|contact)(?:[\/?#"']|$)/i.test(html);
+  const hasAccountabilityLink = /href=["'][^"']{0,500}?\/(?:about|contact)(?:[\/?#"']|$)/i.test(html);
   if (hasAccountabilityLink) {
     findings.push('Visible About or Contact path found');
     score += 5;
@@ -820,7 +907,7 @@ export function checkSearchAndAIFoundations(
     findings.push('No visible About or Contact path found');
   }
 
-  const hasPolicyLink = /href=["'][^"']*\/(?:privacy|terms)(?:[\/?#"']|$)/i.test(html);
+  const hasPolicyLink = /href=["'][^"']{0,500}?\/(?:privacy|terms)(?:[\/?#"']|$)/i.test(html);
   if (hasPolicyLink) {
     findings.push('Visible privacy or terms path found');
     score += 5;
@@ -828,10 +915,10 @@ export function checkSearchAndAIFoundations(
     findings.push('No visible privacy or terms path found');
   }
 
-  const hasProvenance = /<meta\b[^>]*\bname\s*=\s*["']author["']/i.test(html)
-    || /<a\b[^>]*\brel\s*=\s*["'][^"']*\bauthor\b/i.test(html)
+  const hasProvenance = metaTags.some((tag) => /\bname\s*=\s*["']author["']/i.test(tag))
+    || openTags(html, 'a').some((tag) => /\brel\s*=\s*["'][^"']*\bauthor\b/i.test(tag))
     || /<(?:address|cite)\b/i.test(html)
-    || /<time\b[^>]*\bdatetime\s*=/i.test(html)
+    || openTags(html, 'time').some((tag) => /\bdatetime\s*=/i.test(tag))
     || /"(?:datePublished|dateModified|author)"\s*:/i.test(validSchemaBlob);
   if (hasProvenance) {
     findings.push('Authorship, date, or citation provenance marker found; factual accuracy is not verified');
@@ -842,7 +929,7 @@ export function checkSearchAndAIFoundations(
 
   // Experimental or provider-specific signals below are reported for context
   // only. They never add points or imply discovery, citation, or eligibility.
-  const aiHubPattern = /href=["'][^"']*\/(ai-info|ai-faq|llms?|for-ai|ai-overview|knowledge-base)\b/i;
+  const aiHubPattern = /href=["'][^"']{0,500}?\/(ai-info|ai-faq|llms?|for-ai|ai-overview|knowledge-base)\b/i;
   const mentionsAiHub = aiHubPattern.test(html);
   if (mentionsAiHub) {
     findings.push('Informational only: an AI-focused resource path is linked; its label/path has no score impact');
@@ -864,7 +951,7 @@ export function checkSearchAndAIFoundations(
       : 'Informational only: no llms.txt or ai.txt detected; their absence has no score impact'
   );
 
-  const namedCrawlerRules = (robotsTxt.match(/^\s*user-agent\s*:\s*[^\r\n#]+/gim) || [])
+  const namedCrawlerRules = (robotsTxt.match(/^[ \t]*user-agent[ \t]*:[ \t]*[^\r\n#]+/gim) || [])
     .map((line) => line.slice(line.indexOf(':') + 1).trim())
     .filter((agent) => agent !== '*');
   if (namedCrawlerRules.length > 0) {
