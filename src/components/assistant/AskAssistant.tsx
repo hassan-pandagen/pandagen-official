@@ -12,6 +12,7 @@ import CalModalButton from "@/components/ui/CalModalButton";
 import { PHONE } from "@/data/company-facts";
 import { trackGAEvent } from "@/components/GoogleAnalytics";
 import { submitQuoteLead } from "@/lib/forms/submitQuoteLead";
+import { contactIn } from "@/lib/assistant/contact";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // The site-wide assistant, also opened by the homepage inline prompt.
@@ -109,25 +110,7 @@ const LEAD_FAILED =
   `Sorry, I couldn't send that just now. Please use the form below, email info@pandacodegen.com or call ${PHONE.display}.`;
 const URGENT_NOTE = "Done, I've flagged it to Hassan as urgent.";
 
-const EMAIL_IN_TEXT = /[^\s@<>()"',;]+@[^\s@<>()"',;]+\.[a-z]{2,}/i;
-const PHONE_IN_TEXT = /\+?\d[\d\s().-]{6,}\d/;
-const URL_IN_TEXT = /\b(?:https?:\/\/)?(?:www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}(?:\/[^\s]*)?/i;
-const PHONE_CUE = /\b(call|phone|whatsapp|number|cell|mobile|tel|text me|reach me|contact me)\b/i;
 const URGENT = /\b(urgent|urgently|asap|emergency|right away|today|immediately)\b/i;
-
-function contactIn(text: string): { email: string; phone: string; url: string } | null {
-  const email = text.match(EMAIL_IN_TEXT)?.[0] ?? "";
-  const rest = email ? text.replace(email, " ") : text;
-  const phoneMatch = rest.match(PHONE_IN_TEXT)?.[0] ?? "";
-  // Budgets and dates ("10000-25000", "2024 2025") look like numbers too, so a number counts
-  // as a phone only with a + prefix, a phone word nearby, or when it is most of the message.
-  const looksLikePhone =
-    phoneMatch.trim().startsWith("+") || PHONE_CUE.test(text) || rest.replace(phoneMatch, "").trim().length <= 20;
-  const phone = phoneMatch.replace(/\D/g, "").length >= 7 && looksLikePhone ? phoneMatch.trim() : "";
-  if (!email && !phone) return null;
-  const url = rest.replace(phoneMatch, " ").match(URL_IN_TEXT)?.[0] ?? "";
-  return { email, phone, url };
-}
 const LIVE_NOTE_START =
   "You're chatting with Hassan now. He can see what you asked the assistant and will reply here. Write your message below.";
 const LIVE_NOTE_END = "Your chat with Hassan has ended. You can keep asking the assistant.";
