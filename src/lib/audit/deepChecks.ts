@@ -131,6 +131,24 @@ function stripTags(text: string): string {
   return text.replace(/<[^<>]*>/g, '');
 }
 
+/** The page without script, style, template and noscript elements. */
+function withoutHiddenElements(html: string): string {
+  let textOnly = html;
+  for (const hidden of ['script', 'style', 'template', 'noscript']) {
+    let kept = '';
+    let from = 0;
+    for (const tag of scanElements(textOnly, hidden)) {
+      if (tag.at < from) continue;
+      kept += textOnly.slice(from, tag.at) + ' ';
+      // The scan ends at "</name"; skip the rest of that closing tag too.
+      const gt = textOnly.indexOf('>', tag.end);
+      from = gt === -1 ? textOnly.length : gt + 1;
+    }
+    textOnly = kept + textOnly.slice(from);
+  }
+  return textOnly;
+}
+
 function jsonLdBlocks(html: string): string[] {
   return scanElements(html, 'script')
     .filter((tag) => /\btype\s*=\s*["']application\/ld\+json["']/i.test(tag.attrs))
@@ -222,7 +240,7 @@ function checkMobileFirstUX(html: string, pageSpeed: PageSpeedResult | null): De
   }
 
   // Fixed width inline styles that may cause horizontal scroll
-  const fixedWidthMatches = html.match(/style=["'][^"']{0,1000}?width\s*:\s*\d{4,}px/gi) || [];
+  const fixedWidthMatches = html.match(/style=["'][^"']{0,1000}?(?<![-\w])width\s*:\s*\d{4,}px/gi) || [];
   if (fixedWidthMatches.length > 0) {
     findings.push(`${fixedWidthMatches.length} inline style(s) with large fixed widths detected`);
     score -= fixedWidthMatches.length * 10;
@@ -619,8 +637,12 @@ function checkTrustSignals(html: string, url: string): DeepCheckResult {
   else { findings.push('No terms of service link detected'); }
 
   // Contact info
-  const hasPhone = /(\+?1?[\s.-]?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4})/i.test(html) || /tel:/i.test(html);
-  const hasEmail = /[a-zA-Z0-9._%+-]{1,64}@[a-zA-Z0-9.-]{1,253}\.[a-zA-Z]{2,24}/i.test(html) || /mailto:/i.test(html);
+  // 29 Nov 2026: read as visible text, without scripts, styles and attributes, where ids and timestamps (1732838400)
+  // looked like phone numbers, and image names (logo@2x.png) are not email addresses.
+  const contactHtml = stripTags(withoutHiddenElements(html));
+  const hasPhone = /(\+?1?[\s.-]?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4})/i.test(contactHtml) || /tel:/i.test(html);
+  const hasEmail = [...contactHtml.matchAll(/[a-zA-Z0-9._%+-]{1,64}@[a-zA-Z0-9.-]{1,253}\.[a-zA-Z]{2,24}/g)]
+    .some(([address]) => !/\.(?:png|jpe?g|gif|webp|svg|avif|ico)$/i.test(address)) || /mailto:/i.test(html);
   if (hasPhone) findings.push('Phone number found');
   if (hasEmail) findings.push('Email address found');
   if (hasPhone || hasEmail) score += 15;
@@ -842,20 +864,7 @@ export function checkSearchAndAIFoundations(
     findings.push('No H1 found');
   }
 
-  let textOnly = html;
-  for (const hidden of ['script', 'style', 'template', 'noscript']) {
-    let kept = '';
-    let from = 0;
-    for (const tag of scanElements(textOnly, hidden)) {
-      if (tag.at < from) continue;
-      kept += textOnly.slice(from, tag.at) + ' ';
-      // The scan ends at "</name"; skip the rest of that closing tag too.
-      const gt = textOnly.indexOf('>', tag.end);
-      from = gt === -1 ? textOnly.length : gt + 1;
-    }
-    textOnly = kept + textOnly.slice(from);
-  }
-  const visibleText = textOnly
+  const visibleText = withoutHiddenElements(html)
     .replace(/<[^<>]*>/g, ' ')
     .replace(/&(?:[a-z]+|#\d+|#x[\da-f]+);/gi, ' ')
     .replace(/\s+/g, ' ')

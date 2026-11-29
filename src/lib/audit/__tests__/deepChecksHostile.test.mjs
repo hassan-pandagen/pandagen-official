@@ -74,3 +74,17 @@ test('a Disallow: / for one AI bot is not reported as blocking all crawling', ()
   const everyone = findings(run('<html></html>', 'User-agent: *\nDisallow: /'), 'crawl-budget');
   assert.match(everyone, /blocks all crawling/);
 });
+
+test('phone, email and fixed-width checks use the right evidence', () => {
+  const noContact = `<html><body><p>Hello</p><script>var t=1732838400;</script><img src="/logo@2x.png" alt="">
+    <div data-id="5551234567" style="max-width:1200px">x</div></body></html>`;
+  const trust = findings(run(noContact), 'trust-signals');
+  assert.doesNotMatch(trust, /Phone number found/);
+  assert.doesNotMatch(trust, /Email address found/);
+  assert.match(findings(run(noContact), 'mobile-first-ux'), /No large fixed-width inline styles/);
+
+  const withContact = `<html><body><p>Call (555) 123-4567 or write to hello@acme.com</p><div style="width:1400px">x</div></body></html>`;
+  assert.match(findings(run(withContact), 'trust-signals'), /Phone number found/);
+  assert.match(findings(run(withContact), 'trust-signals'), /Email address found/);
+  assert.match(findings(run(withContact), 'mobile-first-ux'), /1 inline style\(s\) with large fixed widths/);
+});
