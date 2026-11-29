@@ -66,3 +66,11 @@ test('positions stay right after letters that change length when lowercased', ()
   const html = `<p>${'İ'.repeat(50)}</p><script type="application/ld+json">{"@type":"Organization"}</script>`;
   assert.match(findings(run(html), 'structured-data'), /Organization/);
 });
+
+test('a Disallow: / for one AI bot is not reported as blocking all crawling', () => {
+  const cloudflareStyle = 'User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nSitemap: https://example.com/sitemap.xml';
+  const crawl = findings(run('<html></html>', cloudflareStyle), 'crawl-budget');
+  assert.doesNotMatch(crawl, /blocks all crawling/);
+  const everyone = findings(run('<html></html>', 'User-agent: *\nDisallow: /'), 'crawl-budget');
+  assert.match(everyone, /blocks all crawling/);
+});

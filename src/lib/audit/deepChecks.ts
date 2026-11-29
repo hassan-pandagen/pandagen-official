@@ -428,6 +428,50 @@ function checkStructuredData(html: string): DeepCheckResult {
   return { id, name, score, status: status(score), findings, fix: uniqueSchemas.length === 0 ? 'Add JSON-LD structured data with Organization, WebPage, and a content-type schema.' : 'Expand structured data coverage. Aim for Organization + WebPage + content type.' };
 }
 
+/**
+ * True when robots.txt blocks every crawler: the "User-agent: *" group says
+ * "Disallow: /" without "Allow: /". A "Disallow: /" aimed at one bot (GPTBot, say)
+ * does not count. Shared by the crawl-budget and AI checks (29 Nov 2026), which
+ * used to disagree: crawl budget flagged any "Disallow: /" line at all.
+ */
+function robotsBlocksEveryone(robotsTxt: string): boolean {
+  let appliesToWildcard = false;
+  let directivesStarted = false;
+  let disallowAll = false;
+  let allowAll = false;
+
+  const groupBlocksAll = () => appliesToWildcard && disallowAll && !allowAll;
+
+  for (const rawLine of robotsTxt.split(/\r?\n/)) {
+    const line = rawLine.replace(/#.*$/, '').trim();
+    if (!line) continue;
+
+    const separator = line.indexOf(':');
+    if (separator < 0) continue;
+    const field = line.slice(0, separator).trim().toLowerCase();
+    const value = line.slice(separator + 1).trim();
+
+    if (field === 'user-agent') {
+      if (directivesStarted) {
+        if (groupBlocksAll()) return true;
+        appliesToWildcard = false;
+        directivesStarted = false;
+        disallowAll = false;
+        allowAll = false;
+      }
+      if (value === '*') appliesToWildcard = true;
+      continue;
+    }
+
+    directivesStarted = true;
+    if (!appliesToWildcard) continue;
+    if (field === 'disallow' && value === '/') disallowAll = true;
+    if (field === 'allow' && value === '/') allowAll = true;
+  }
+
+  return groupBlocksAll();
+}
+
 function checkCrawlBudget(html: string, robotsTxt: string, robotsOk: boolean): DeepCheckResult {
   const id = 'crawl-budget';
   const name = 'Crawl Budget';
@@ -448,8 +492,7 @@ function checkCrawlBudget(html: string, robotsTxt: string, robotsOk: boolean): D
       score -= 5;
     }
 
-    const disallowAll = /disallow:\s*\/\s*$/im.test(robotsTxt);
-    if (disallowAll) {
+    if (robotsBlocksEveryone(robotsTxt)) {
       findings.push('WARNING: robots.txt blocks all crawling (Disallow: /)');
       score -= 40;
     }
@@ -738,43 +781,7 @@ export function checkSearchAndAIFoundations(
     findings.push('HTML document could not be inspected');
   }
 
-  const wildcardRobotsBlocksAll = (() => {
-    let appliesToWildcard = false;
-    let directivesStarted = false;
-    let disallowAll = false;
-    let allowAll = false;
-
-    const groupBlocksAll = () => appliesToWildcard && disallowAll && !allowAll;
-
-    for (const rawLine of robotsTxt.split(/\r?\n/)) {
-      const line = rawLine.replace(/#.*$/, '').trim();
-      if (!line) continue;
-
-      const separator = line.indexOf(':');
-      if (separator < 0) continue;
-      const field = line.slice(0, separator).trim().toLowerCase();
-      const value = line.slice(separator + 1).trim();
-
-      if (field === 'user-agent') {
-        if (directivesStarted) {
-          if (groupBlocksAll()) return true;
-          appliesToWildcard = false;
-          directivesStarted = false;
-          disallowAll = false;
-          allowAll = false;
-        }
-        if (value === '*') appliesToWildcard = true;
-        continue;
-      }
-
-      directivesStarted = true;
-      if (!appliesToWildcard) continue;
-      if (field === 'disallow' && value === '/') disallowAll = true;
-      if (field === 'allow' && value === '/') allowAll = true;
-    }
-
-    return groupBlocksAll();
-  })();
+  const wildcardRobotsBlocksAll = robotsBlocksEveryone(robotsTxt);
 
   if (robotsOk && wildcardRobotsBlocksAll) {
     findings.push('robots.txt contains a wildcard Disallow: / rule');
