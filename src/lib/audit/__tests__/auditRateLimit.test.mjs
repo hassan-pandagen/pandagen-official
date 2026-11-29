@@ -279,3 +279,21 @@ test('live chat limits fall back to memory when Redis is misconfigured', async (
     restore();
   }
 });
+
+test('in Redis mode without AUDIT_RATE_LIMIT_SECRET, keys come from the Redis token so every instance agrees', async () => {
+  const restore = preserveEnvironment(['NODE_ENV', 'AUDIT_RATE_LIMIT_SECRET', ...redisVariables]);
+  try {
+    for (const name of redisVariables) delete process.env[name];
+    delete process.env.AUDIT_RATE_LIMIT_SECRET;
+    process.env.NODE_ENV = 'production';
+    process.env.KV_REST_API_URL = 'https://example-db.upstash.io';
+    process.env.KV_REST_API_TOKEN = 'redis-token-for-tests';
+    const { createHmac } = await import('node:crypto');
+    const request = { headers: new Headers() };
+    // An ephemeral per-process secret would differ from this; the Redis token does not.
+    const expected = createHmac('sha256', 'redis-token-for-tests').update('unknown').digest('hex').slice(0, 32);
+    assert.equal(hashedAuditClientIdentifier(request), expected);
+  } finally {
+    restore();
+  }
+});

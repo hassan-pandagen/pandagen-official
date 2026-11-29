@@ -222,9 +222,9 @@ function clientAddress(request: NextRequest): string {
  * another visitor's bucket key. A random per-process value cannot be guessed.
  *
  * The cost is that keys do not match across instances or restarts, which is
- * exactly why this is only acceptable in memory mode -- an in-memory limiter is
- * per-process anyway, so nothing is lost. Redis mode still demands a real
- * configured secret below, because there the keys must agree across instances.
+ * exactly why this is only used in memory mode -- an in-memory limiter is
+ * per-process anyway, so nothing is lost. In Redis mode the Redis token is used
+ * instead when AUDIT_RATE_LIMIT_SECRET is missing (see hashingSecret).
  */
 const EPHEMERAL_HASHING_SECRET = randomBytes(32).toString('hex');
 let warnedAboutEphemeralSecret = false;
@@ -232,6 +232,16 @@ let warnedAboutEphemeralSecret = false;
 function hashingSecret(): string {
   const secret = process.env.AUDIT_RATE_LIMIT_SECRET;
   if (secret && secret.length >= 32) return secret;
+  // 29 Nov 2026: in Redis mode every instance must build the same keys, or an audit
+  // saved by one instance reads as "expired" on another. The Redis token is secret
+  // and identical everywhere, so it stands in when AUDIT_RATE_LIMIT_SECRET is missing.
+  let redisToken: string | undefined;
+  try {
+    redisToken = redisConfig()?.token;
+  } catch {
+    redisToken = undefined;
+  }
+  if (redisToken) return redisToken;
 
   // This threw in production, and it was the second reason both lead forms
   // returned 503: selectMode() was fixed to degrade, then privateKey() reached

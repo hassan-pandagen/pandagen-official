@@ -1,6 +1,7 @@
-import { createHmac, timingSafeEqual } from "node:crypto";
 import type { NextRequest } from "next/server";
+import { chatKey, validChatKey, type ChatKind as Kind } from "@/lib/assistant/chatKeys";
 import { redact } from "@/lib/assistant/log";
+import { isSameOriginRequest as sameSite } from "@/lib/forms/quoteRequest";
 import { enforceLiveChatRateLimit, type LiveChatAction } from "@/lib/audit/auditRateLimit";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -53,8 +54,6 @@ const HASSAN = process.env.SLACK_CHAT_USER || "U0C71JEN9SP";
 const MAX_CHARS = 1000;
 const STATUS_SECONDS = 30;
 
-type Kind = "live" | "watch";
-
 function kindOf(value: unknown): Kind {
   return value === "watch" ? "watch" : "live";
 }
@@ -86,17 +85,8 @@ async function slack(method: string, params: Record<string, string>, post = fals
 
 // ── Keys ────────────────────────────────────────────────────────────────────
 
-function keyFor(thread: string, kind: Kind): string {
-  const scope = kind === "watch" ? `watch:${thread}` : `live-chat:${thread}`;
-  return createHmac("sha256", botToken()).update(scope).digest("base64url").slice(0, 32);
-}
-
-function validKey(thread: string, key: string, kind: Kind): boolean {
-  if (!/^\d+\.\d+$/.test(thread) || typeof key !== "string") return false;
-  const expected = Buffer.from(keyFor(thread, kind));
-  const given = Buffer.from(key);
-  return expected.length === given.length && timingSafeEqual(expected, given);
-}
+const keyFor = (thread: string, kind: Kind) => chatKey(thread, kind, botToken());
+const validKey = (thread: string, key: string, kind: Kind) => validChatKey(thread, key, kind, botToken());
 
 // ── Text in and out of Slack ────────────────────────────────────────────────
 
@@ -150,18 +140,6 @@ function limited(bucket: string, max: number, windowMs: number): boolean {
 
 function ipOf(request: Request): string {
   return (request.headers.get("x-forwarded-for") ?? "local").split(",")[0].trim();
-}
-
-// Same check as /api/assistant: a browser always sends Origin on a POST.
-function fromThisSite(request: Request): boolean {
-  const origin = request.headers.get("origin");
-  const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host");
-  if (!origin || !host) return false;
-  try {
-    return new URL(origin).host === host;
-  } catch {
-    return false;
-  }
 }
 
 // ── Status ──────────────────────────────────────────────────────────────────
@@ -268,7 +246,7 @@ function turnText(watch: Body["watch"]): string[] {
 }
 
 export async function POST(request: Request) {
-  if (!fromThisSite(request)) return Response.json({ error: "forbidden" }, { status: 403 });
+  if (!sameSite(request)) return Response.json({ error: "forbidden" }, { status: 403 });
 
   let body: Body;
   try {

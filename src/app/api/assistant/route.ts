@@ -3,7 +3,9 @@ import Anthropic from "@anthropic-ai/sdk";
 import { after } from "next/server";
 import { asksAboutCost, retrieve, sourceLabel, type Passage } from "@/lib/assistant/knowledge";
 import { logQuestion, pageFrom } from "@/lib/assistant/log";
+import { PRICE, ungroundedNumbers, withoutPrices } from "@/lib/assistant/guard";
 import { enforceAssistantRateLimit } from "@/lib/audit/auditRateLimit";
+import { isSameOriginRequest as sameSite } from "@/lib/forms/quoteRequest";
 import type { NextRequest } from "next/server";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -25,9 +27,8 @@ import type { NextRequest } from "next/server";
 //
 // 29 Sep 2026, after a 30-question test against the running assistant:
 //   - 5 of 30 answers failed after a 19 s wait: the free tier sometimes stalls.
-//     A second request now starts if the first has not answered in 4 s, and
-//     whichever answers first is used (a "hedged" request). At about ten
-//     visitors a day the extra calls cost nothing that matters.
+//     A second request now starts if the first has not answered in time (8 s
+//     since 29 Nov 2026), and whichever answers first is used (a "hedged" request).
 //   - (Removed 10 Oct 2026) The fixed suggestion questions used to be cached
 //     for a week. The chat card no longer offers preset questions, so the
 //     cache and its version hash went with them.
@@ -41,27 +42,19 @@ import type { NextRequest } from "next/server";
 //     not a long chat: a call is where scope, price and dates actually get set.
 // ─────────────────────────────────────────────────────────────────────────────
 
-// Tried in this order, one attempt each, hedged as described above. On the
-// Gemini free tier (23 Sep 2026) most replies took 1-4 s but some stalled for
-// 17-24 s, which is why the hedge exists. The third attempt reuses the first
-// model, since a stall is a property of the request, not the model. Tested
-// 4 Oct 2026 with a real gateway key: the free monthly credit refuses (403)
-// gemini-3.5-flash-lite, deepseek-v4-flash and gpt-5.4-mini, and accepts
-// gemini-2.5-flash-lite and gemini-2.5-flash, both on Vertex with structured
-// JSON and zero data retention. If paid credit is bought later, other models
-// can be listed in ASSISTANT_MODELS without a code change.
-// 4 Oct 2026 comparison (scripts/assistant-eval.mjs + -hard, 151 questions each,
-// rate-limited questions excluded): grok-4.1-fast-non-reasoning 1 wrong,
-// gemini-2.5-flash 1 wrong, gemini-2.5-flash-lite about 6, mistral-medium-3.5 5,
-// gpt-oss-120b 12, gpt-5.4-nano 13 (mostly promising outcomes). The free tier
-// limits each model's request rate, so requests take turns across three models
-// (the rotation was removed 14 Nov 2026, see callModel), each with its own limit.
+// Tried in this order, one attempt each, hedged as described above. The third
+// attempt reuses the first model, since a stall is a property of the request,
+// not the model. Other models can be listed in ASSISTANT_MODELS without a code
+// change.
+// 29 Nov 2026: the hedge waited 4 s, a figure set for the old free tier. Every
+// model here is paid, so a slow Sonnet answer also paid for a Haiku one. 8 s
+// keeps the backup for real stalls and still fits maxDuration (8 + 8 + 10 s).
 const MODELS = (process.env.ASSISTANT_MODELS || "claude-sonnet-5-5,claude-haiku-5-5")
   .split(",")
   .map((m) => m.trim())
   .filter(Boolean);
 const ATTEMPTS = Math.max(MODELS.length, 3);
-const HEDGE_MS = 4_000;
+const HEDGE_MS = 8_000;
 
 // Development only: the eval scripts send x-assistant-models to test a model
 // list without restarting the server. Production always uses MODELS.
@@ -205,20 +198,6 @@ function systemPrompt(context: Passage[], userTurns: number, lang: Language, cos
   ];
 }
 
-// A browser always sends Origin on a POST. Requiring it to match the host stops
-// other websites from calling this endpoint through their visitors' browsers.
-// A script can forge the header, which is what the rate limit is for.
-function fromThisSite(request: Request): boolean {
-  const origin = request.headers.get("origin");
-  const host = request.headers.get("x-forwarded-host") ?? request.headers.get("host");
-  if (!origin || !host) return false;
-  try {
-    return new URL(origin).host === host;
-  } catch {
-    return false;
-  }
-}
-
 // ── Model call ─────────────────────────────────────────────────────────────
 
 interface ModelReply {
@@ -339,33 +318,6 @@ async function callOnce(model: string, system: Anthropic.TextBlockParam[], turns
   };
 }
 
-// ── Number check ───────────────────────────────────────────────────────────
-// Digits only, thousands separators removed, so "$1,500", "1.500 $" (Spanish),
-// "1 500 $" (French, often with a narrow no-break space) and "1500" compare
-// equal, and "30%" compares as 30.
-
-function numbers(text: string): string[] {
-  return (text.replace(/(\d)[\s  ](?=\d{3}(\D|$))/g, "$1").match(/\d[\d.,]*/g) ?? []).map((n) =>
-    n.replace(/[.,](?=\d{3}(\D|$))/g, "").replace(/[.,]+$/, ""),
-  );
-}
-
-// Our pages often write small numbers as words ("two to four weeks", "ten
-// months") and the model writes them as digits, so number words in the
-// passages count as their digits too.
-const NUMBER_WORDS: Record<string, number> = {
-  one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
-  eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17,
-  eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, ninety: 90, hundred: 100,
-};
-
-function ungroundedNumbers(answer: string, context: Passage[], turns: Turn[]): string[] {
-  const source = [...context.map((p) => `${p.title} ${p.text}`), ...turns.map((t) => t.content)].join(" ");
-  const words = (source.toLowerCase().match(/\b[a-z]+\b/g) ?? []).filter((w) => w in NUMBER_WORDS);
-  const allowed = new Set([...numbers(source), ...words.map((w) => String(NUMBER_WORDS[w]))]);
-  return [...new Set(numbers(answer))].filter((n) => !allowed.has(n));
-}
-
 // ── Answering ──────────────────────────────────────────────────────────────
 
 // In the visitor's language where we detect one. Hassan's title follows the
@@ -389,21 +341,7 @@ interface Answer {
   sources: { title: string; url: string }[];
   handoff: boolean;
   // For the evaluation script; only returned outside production.
-  debug: { model: string; lang: string; topics: string[]; context: string[]; ungrounded: string[]; answered: boolean; original?: string; at: number };
-}
-
-// 3 Oct 2026: asked "Will you get us to number one on Google?", the model
-// added "Our monthly AI SEO services start at $500" despite NO_PRICES. The
-// number check can't catch that (the figure is real), so when the visitor
-// hasn't asked about cost, any sentence carrying a price is dropped here.
-const PRICE = /[$€£]\s?\d|\b\d[\d,.]*\s?(usd|dollars?|euros?)\b/i;
-
-function withoutPrices(answer: string): string {
-  return answer
-    .split(/(?<=[.!?])\s+/)
-    .filter((sentence) => !PRICE.test(sentence))
-    .join(" ")
-    .trim();
+  debug: { model: string; lang: string; topics: string[]; context: string[]; ungrounded: string[]; answered: boolean; original?: string };
 }
 
 async function answerTurns(turns: Turn[]): Promise<Answer> {
@@ -436,7 +374,7 @@ async function answerTurns(turns: Turn[]): Promise<Answer> {
     .map((p) => ({ title: sourceLabel(p), url: p.url.replace("https://www.pandacodegen.com", "") }));
 
   const ungrounded = ungroundedNumbers(reply.answer, context, turns);
-  const debug = { model: reply.model, lang: lang.code, topics, context: context.map((p) => p.id), ungrounded, answered: reply.answered, at: Date.now() };
+  const debug = { model: reply.model, lang: lang.code, topics, context: context.map((p) => p.id), ungrounded, answered: reply.answered };
   if (ungrounded.length) {
     console.warn(`[assistant] answer replaced, numbers not in context: ${ungrounded.join(", ")}`);
     return { answer: CALL_OFFER[lang.code], sources: [], handoff: true, debug: { ...debug, original: reply.answer } };
@@ -454,7 +392,7 @@ async function answerTurns(turns: Turn[]): Promise<Answer> {
 const DEV = process.env.NODE_ENV !== "production";
 
 export async function POST(request: Request) {
-  if (!fromThisSite(request)) {
+  if (!sameSite(request)) {
     return Response.json({ error: "forbidden" }, { status: 403 });
   }
 
@@ -493,7 +431,6 @@ export async function POST(request: Request) {
         ? await modelOverride.run(request.headers.get("x-assistant-models")!.split(",").map((m) => m.trim()).filter(Boolean), () => answerTurns(turns))
         : await answerTurns(turns);
     const { debug, ...reply } = result;
-    const cached = debug.at < started;
     after(() =>
       logQuestion({
         ...logBase,
@@ -504,11 +441,10 @@ export async function POST(request: Request) {
         cited: reply.sources.map((s) => s.url),
         handoff: reply.handoff,
         gap: !debug.answered || debug.original !== undefined,
-        cached,
         ms: Date.now() - started,
       }),
     );
-    return Response.json(DEV ? { ...reply, debug: { ...debug, cached } } : reply);
+    return Response.json(DEV ? { ...reply, debug } : reply);
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     console.error("[assistant]", message);
@@ -524,7 +460,6 @@ export async function POST(request: Request) {
         handoff: true,
         // An outage, not a content gap: the report lists errors separately.
         gap: false,
-        cached: false,
         ms: Date.now() - started,
         error: message.slice(0, 200),
       }),

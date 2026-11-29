@@ -217,6 +217,16 @@ export function assertSameOriginQuoteRequest(request: RequestLike): void {
   }
 }
 
+/** The same check as a yes/no, for the assistant and live-chat routes (29 Nov 2026). */
+export function isSameOriginRequest(request: RequestLike): boolean {
+  try {
+    assertSameOriginQuoteRequest(request);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export async function readBoundedQuoteFormData(
   request: RequestLike,
   maxBytes = MAX_QUOTE_REQUEST_BYTES
@@ -418,12 +428,16 @@ export function validateQuoteScalarFields(formData: FormData): QuoteScalarFields
   const trafficSource = scalar(formData, "trafficSource", 100);
   const trafficMedium = scalar(formData, "trafficMedium", 100);
   const trafficCampaign = scalar(formData, "trafficCampaign", 200);
-  const landingPage = scalar(formData, "landingPage", 2_048);
+  // Paths only, the same rule as /api/booking-context (29 Nov 2026): the CRM joins
+  // submittedFrom onto our origin, so "@evil.com/x" would become an evil.com URL. The
+  // browser always sends a path; anything else is dropped, never a reason to refuse.
+  const sitePath = (value: string) => (/^\/(?!\/)/.test(value) ? value : "");
+  const landingPage = sitePath(scalar(formData, "landingPage", 2_048));
   // The page the form was submitted from, which is NOT landingPage. landingPage
   // is where the session started; this is where it converted. A visitor who
   // enters on a WooCommerce post and submits from /pricing produces two
   // different values, and only the pair tells you which page did the selling.
-  const submittedFrom = scalar(formData, "submittedFrom", 2_048);
+  const submittedFrom = sitePath(scalar(formData, "submittedFrom", 2_048));
   const firstVisit = scalar(formData, "firstVisit", 64);
   if (firstVisit && !Number.isFinite(Date.parse(firstVisit))) throw new QuoteRequestError(400, "Invalid first-visit timestamp.");
 

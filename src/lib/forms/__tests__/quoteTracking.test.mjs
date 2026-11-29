@@ -71,3 +71,14 @@ test('the event id is normalised to lower case, matching what the browser Pixel 
 test('an unknown field is still refused: the allowlist was extended, not removed', () => {
   assert.throws(() => validateQuoteScalarFields(form({ somethingElse: 'x' })), /Unexpected form field/);
 });
+
+test('page fields keep plain paths and drop anything that could point off our site', () => {
+  const kept = validateQuoteScalarFields(form({ landingPage: '/blog/x?utm=1', submittedFrom: '/contact' }));
+  assert.equal(kept.landingPage, '/blog/x?utm=1');
+  assert.equal(kept.submittedFrom, '/contact');
+  for (const forged of ['@evil.com/x', '//evil.com/x', 'https://evil.com/']) {
+    const fields = validateQuoteScalarFields(form({ submittedFrom: forged, landingPage: forged }));
+    assert.equal(fields.submittedFrom, '', forged);
+    assert.equal(fields.landingPage, '', forged);
+  }
+});

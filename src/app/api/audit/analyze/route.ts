@@ -22,16 +22,10 @@ import { issueAuditLeadToken } from '@/lib/audit/auditLeadToken';
 import {
   assertSameOriginAuditRequest,
   AuditLeadRequestError,
+  readBoundedAuditLeadJson,
 } from '@/lib/audit/auditLeadRequest';
 const MAX_REQUEST_BYTES = 4_096;
 let activeAudits = 0;
-
-class AuditRequestError extends Error {
-  constructor(public readonly status: number, message: string) {
-    super(message);
-    this.name = 'AuditRequestError';
-  }
-}
 
 function jsonResponse(body: unknown, status: number, extraHeaders?: HeadersInit) {
   return NextResponse.json(body, {
@@ -41,46 +35,6 @@ function jsonResponse(body: unknown, status: number, extraHeaders?: HeadersInit)
       ...Object.fromEntries(new Headers(extraHeaders).entries()),
     },
   });
-}
-
-async function readBoundedJson(request: NextRequest): Promise<unknown> {
-  const contentType = request.headers.get('content-type')?.toLowerCase() || '';
-  if (!contentType.startsWith('application/json')) {
-    throw new AuditRequestError(415, 'Content-Type must be application/json.');
-  }
-
-  const declaredLength = Number(request.headers.get('content-length'));
-  if (Number.isFinite(declaredLength) && declaredLength > MAX_REQUEST_BYTES) {
-    throw new AuditRequestError(413, 'Request body is too large.');
-  }
-  if (!request.body) throw new AuditRequestError(400, 'Request body is required.');
-
-  const reader = request.body.getReader();
-  const chunks: Uint8Array[] = [];
-  let received = 0;
-  while (true) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    received += value.byteLength;
-    if (received > MAX_REQUEST_BYTES) {
-      await reader.cancel('Request exceeded the byte limit.');
-      throw new AuditRequestError(413, 'Request body is too large.');
-    }
-    chunks.push(value);
-  }
-
-  const bytes = new Uint8Array(received);
-  let offset = 0;
-  for (const chunk of chunks) {
-    bytes.set(chunk, offset);
-    offset += chunk.byteLength;
-  }
-
-  try {
-    return JSON.parse(new TextDecoder().decode(bytes));
-  } catch {
-    throw new AuditRequestError(400, 'Request body must contain valid JSON.');
-  }
 }
 
 function maxConcurrentAudits(): number {
@@ -107,13 +61,13 @@ export async function POST(request: NextRequest) {
   let hasConcurrencySlot = false;
   try {
     assertSameOriginAuditRequest(request);
-    const body = await readBoundedJson(request);
+    const body = await readBoundedAuditLeadJson(request, MAX_REQUEST_BYTES);
     const url = body && typeof body === 'object' && 'url' in body
       ? (body as { url?: unknown }).url
       : undefined;
 
     if (!url || typeof url !== 'string') {
-      throw new AuditRequestError(400, 'URL is required.');
+      throw new AuditLeadRequestError(400, 'URL is required.');
     }
 
     const trimmedUrl = url.trim();
@@ -200,9 +154,6 @@ export async function POST(request: NextRequest) {
     return jsonResponse({ success: true, data: result, leadToken, reviewToken }, 200);
   } catch (error) {
     if (error instanceof AuditLeadRequestError) {
-      return jsonResponse({ error: error.message }, error.status);
-    }
-    if (error instanceof AuditRequestError) {
       return jsonResponse({ error: error.message }, error.status);
     }
     if (error instanceof PublicFetchError) {

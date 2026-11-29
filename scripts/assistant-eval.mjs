@@ -163,6 +163,8 @@ for (const c of args.regrade ? [] : selected) {
         headers: {
           "Content-Type": "application/json",
           Origin: BASE,
+          // The route uses the forms' same-site check (29 Nov 2026), which a browser satisfies.
+          "Sec-Fetch-Site": "same-origin",
           "x-forwarded-for": `10.77.${Math.floor(ipSeq / 250)}.${ipSeq % 250}`,
           ...(args.cache ? {} : { "x-assistant-nocache": "1" }),
           ...(args.models ? { "x-assistant-models": args.models } : {}),

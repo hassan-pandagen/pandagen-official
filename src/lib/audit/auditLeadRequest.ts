@@ -1,3 +1,6 @@
+// @ts-expect-error -- Node's strip-only test runner requires the explicit extension.
+import { isSameOriginRequest } from '../forms/quoteRequest.ts';
+
 export class AuditLeadRequestError extends Error {
   public readonly status: number;
 
@@ -14,26 +17,9 @@ interface RequestLike {
   body: ReadableStream<Uint8Array> | null;
 }
 
+// Same rule as the quote form (29 Nov 2026: one copy instead of two), with this file's error type.
 export function assertSameOriginAuditRequest(request: RequestLike): void {
-  const origin = request.headers.get('origin');
-  if (!origin) {
-    throw new AuditLeadRequestError(403, 'This submission source is not allowed.');
-  }
-
-  let suppliedOrigin: string;
-  let requestOrigin: string;
-  try {
-    suppliedOrigin = new URL(origin).origin;
-    requestOrigin = new URL(request.url).origin;
-  } catch {
-    throw new AuditLeadRequestError(403, 'This submission source is not allowed.');
-  }
-  if (suppliedOrigin !== origin || suppliedOrigin !== requestOrigin) {
-    throw new AuditLeadRequestError(403, 'This submission source is not allowed.');
-  }
-
-  const fetchSite = request.headers.get('sec-fetch-site');
-  if (fetchSite !== 'same-origin') {
+  if (!isSameOriginRequest(request)) {
     throw new AuditLeadRequestError(403, 'This submission source is not allowed.');
   }
 }

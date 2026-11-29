@@ -36,7 +36,6 @@ export interface QuestionLogEntry {
   handoff: boolean;
   /** Our pages didn't answer it: the model said so, or the answer was replaced. */
   gap: boolean;
-  cached: boolean;
   ms: number;
   error?: string;
 }
