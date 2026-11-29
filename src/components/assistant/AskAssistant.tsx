@@ -108,6 +108,7 @@ const LEAD_THANKS =
   "Thanks, I've passed this to Hassan, our lead engineer. He usually gets back within one business day, by email or a call, whichever you left. If it's urgent, just tell me here and I'll flag it to him.";
 const LEAD_FAILED =
   `Sorry, I couldn't send that just now. Please use the form below, email info@pandacodegen.com or call ${PHONE.display}.`;
+const WATCH_IDLE_MS = 30 * 60_000;
 const URGENT_NOTE = "Done, I've flagged it to Hassan as urgent.";
 
 const URGENT = /\b(urgent|urgently|asap|emergency|right away|today|immediately)\b/i;
@@ -275,11 +276,25 @@ export default function AskAssistant() {
   const pollThread = polled?.thread;
   const pollKey = polled?.key;
   const pollKind = mode === "live" ? live?.kind ?? "live" : "watch";
+  // 29 Nov 2026: every tab used to ask Slack forever, even hidden, and about 25 idle
+  // tabs reached Slack's rate limit, delaying Hassan's replies to someone chatting now.
+  // Hidden tabs skip the check, and a watched (not live) conversation stops checking
+  // 30 minutes after its last message. The timer keeps ticking without a request, so
+  // checks resume as soon as the tab is visible again or the visitor writes.
+  const lastActivityRef = useRef(Date.now());
+  useEffect(() => {
+    lastActivityRef.current = Date.now();
+  }, [messages]);
   useEffect(() => {
     if (!pollThread || !pollKey) return;
     let stopped = false;
     let timer: ReturnType<typeof setTimeout>;
     const poll = async () => {
+      const idle = !liveRef.current && Date.now() - lastActivityRef.current > WATCH_IDLE_MS;
+      if (document.hidden || idle) {
+        if (!stopped) timer = setTimeout(poll, 5_000);
+        return;
+      }
       try {
         const res = await fetch(
           `/api/live-chat?kind=${pollKind}&thread=${encodeURIComponent(pollThread)}&key=${encodeURIComponent(pollKey)}&after=${encodeURIComponent(afterRef.current || pollThread)}`,
