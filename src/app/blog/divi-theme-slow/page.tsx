@@ -22,9 +22,9 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = "https://www.pandacodegen.com/blog/divi-theme-slow";
 // 30 Nov 2026: title and opening refreshed for click-through (position ~8.6, under 1% CTR).
 // "Divi" and "slow" stay at the front and "Divi theme" stays in the H1 and opening; the URL stays.
-const title = "Why Is Divi Slow? The Setting Most Guides Get Wrong";
+const title = "Why Is Divi Slow? What to Check in Divi 4 and 5";
 const description =
-    "Find why your Divi site is slow. Many guides send Divi 5 users to a Divi 4 setting. Here's what to check first, and how to measure before you spend money.";
+    "Find why your Divi site is slow: what to check in Divi 4 and Divi 5, where Divi 5 moved the performance settings, and how to measure before you spend money.";
 
 export const dynamic = "force-static";
 
@@ -175,7 +175,7 @@ export default function DiviThemeSlowPage() {
                             Divi Theme Slow? <span className="italic text-cognac">What to Check First</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A Divi page Your Divi theme is usually slow for one of three reasons you can find. Divi may be sending more
+                            If your Divi theme feels slow, start by checking three common sources; more than one can affect the same page. Divi may be sending more
                             styling and scripts than a page needs, often because its Performance options were switched off.
                             The server may be building every uncached page from scratch. Or media, fonts, plugins and
                             third-party tags are adding weight the page doesn&apos;t need. Elegant Themes ships a Performance tab
