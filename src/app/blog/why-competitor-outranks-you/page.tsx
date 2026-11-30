@@ -139,13 +139,13 @@ export default function WhyCompetitorOutranksYouPage() {
                             Why Does My Competitor Outrank Me? <span className="italic text-cognac">Find the Actual Gap</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Your competitor outranks you because of a gap in one of seven areas: how well the page
+                            A competitor usually outranks you because of a gap in one of seven areas: how well the page
                             matches the search, the content, whether Google can crawl and index it, internal links,
                             reputation and reviews, page experience, or a change outside your site. Find which one by
                             comparing the same search, place, device and day, then fix the smallest thing the evidence
                             supports. Every search they win is a customer who may never see you.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Updated November 30, 2026. Google and Bing guidance reviewed October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Updated November 30, 2026. Google and Bing AI guidance checked November 30, 2026; other sources reviewed October 8, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="why-competitor-outranks-you" />
@@ -225,10 +225,10 @@ export default function WhyCompetitorOutranksYouPage() {
 
                     <h3 id="technical" className="mb-4 mt-8 text-2xl font-bold text-charcoal">3. Crawl, index and rendered-output health</h3>
                     <BlogText>
-                        Work from the rendered output rather than the editor view. Where the site is a JavaScript app,
-                        the{" "}
+                        Work from the rendered output, not the editor view. Where the site is a JavaScript app, our{" "}
+                        guide to{" "}
                         <Link href="/blog/lovable-site-not-showing-on-google" className="text-cognac hover:underline">
-                            Lovable indexing diagnostic
+                            why an AI-built site may not show on Google
                         </Link>{" "}
                         shows how to confirm what Google actually fetched.
                     </BlogText>
@@ -258,7 +258,8 @@ export default function WhyCompetitorOutranksYouPage() {
                         gap analysis is not permission to buy or automate links.
                     </BlogText>
                     <BlogText>
-                        If the competitor beats you in the map results, the website is only part of it. Google says local
+                        If the competitor beats you in the map results, the website is only part of it.{" "}
+                        <a href="https://support.google.com/business/answer/7091" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Google says</a> local
                         results are based mainly on three things: relevance, distance and prominence. Prominence includes
                         your reviews and how well known the business is. Check that your Google Business Profile has the
                         right categories, hours and address, and ask real customers for reviews. You can&apos;t change
@@ -312,21 +313,27 @@ export default function WhyCompetitorOutranksYouPage() {
                         A competitor rarely wins on everything. Usually it is one gap in one of seven comparable areas.
                     </BlogQuote>
 
-                    <BlogHeader id="gap-fixes">Each gap, and what fixes it</BlogHeader>
+                    <BlogHeader id="gap-fixes">Each gap, its sign and its fix</BlogHeader>
                     <BlogText>
-                        Once you know which gap it is, you can usually fix it without a rebuild:
+                        Once you know which gap it is, you can usually fix it without a rebuild. Here are the seven in one
+                        place:
                     </BlogText>
-                    <BlogList
-                        items={[
-                            "Intent: the searcher wanted a price, a comparison or a booking page and you gave them an article. Build the page the search is asking for.",
-                            "Content: your page says what everyone says. Add what only you know: your prices, your process, your results, your examples.",
-                            "Crawl and indexing: Google can't fetch or doesn't keep the page. Fix status codes, canonicals, rendering and duplicate URLs before writing anything new.",
-                            "Internal links: the page is buried. Link to it from your service pages and related posts, with anchor text that says what it is.",
-                            "Reputation: fewer reviews, mentions and accurate listings. Ask real customers for reviews and fix your business listings. Never buy links.",
-                            "Page experience: slow, jumpy or hard to use on a phone. Fix the specific pages that lose visitors, starting with the ones that take bookings or orders.",
-                            "Market change: demand, a Google update or your own tracking moved. Check those before changing anything on the site.",
-                        ]}
-                    />
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-3">Gap</th><th className="p-3">The sign</th><th className="p-3">The fix</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-3 font-bold">Intent</td><td className="p-3">You rank with an article where the results show prices, comparisons or booking pages</td><td className="p-3">Build the kind of page the search is asking for</td></tr>
+                                <tr><td className="p-3 font-bold">Content</td><td className="p-3">Your page says what everyone says</td><td className="p-3">Add what only you know: prices, process, results, examples</td></tr>
+                                <tr><td className="p-3 font-bold">Crawl and indexing</td><td className="p-3">The page is missing from Google or keeps dropping out</td><td className="p-3">Fix status codes, canonicals, rendering and duplicates first</td></tr>
+                                <tr><td className="p-3 font-bold">Internal links</td><td className="p-3">Few of your own pages link to it</td><td className="p-3">Link it from service pages and related posts with clear anchor text</td></tr>
+                                <tr><td className="p-3 font-bold">Reputation</td><td className="p-3">Fewer reviews, mentions and accurate listings</td><td className="p-3">Ask real customers for reviews and fix listings; never buy links</td></tr>
+                                <tr><td className="p-3 font-bold">Page experience</td><td className="p-3">Slow, jumpy or hard to use on a phone</td><td className="p-3">Fix the pages that lose visitors, starting with bookings or orders</td></tr>
+                                <tr><td className="p-3 font-bold">Market change</td><td className="p-3">Everyone in the search moved, or tracking changed</td><td className="p-3">Check demand, Google updates and your tracking before editing</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
                     <BlogHeader id="links">Links: compare page-level evidence, not a vendor score</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
@@ -352,7 +359,7 @@ export default function WhyCompetitorOutranksYouPage() {
                     <BlogList
                         items={[
                             "Compare the RANKING PAGE, not the domain. Pull the referring domains pointing at the specific competitor URL that outranks you, not at their homepage. A site-wide total says nothing about why one page wins.",
-                            "Count distinct referring domains rather than total links. Fifty links from one directory are one relationship; five links from five industry publications are five.",
+                            "Count distinct referring domains, not total links. Fifty links from one directory are one relationship; five links from five industry publications are five.",
                             "Read what the linking pages are about. A link from a page on the same topic carries context a footer link on an unrelated site does not.",
                             "Check whether the links were earned by something specific (original data, a tool, a case study with numbers), because that tells you what you would have to build rather than who you would have to email.",
                             "Note the ones you cannot replicate. A competitor with a decade of press coverage or a parent company's link equity is not a gap you close this quarter, and knowing that early saves you from a plan that assumes you can.",
@@ -360,8 +367,7 @@ export default function WhyCompetitorOutranksYouPage() {
                     />
                     <BlogText>
                         Two honest cautions. <strong>Buying links is a link-spam policy violation</strong>, and the
-                        pitch usually arrives quoting exactly the third-party score described above, which is a
-                        reliable signal about the seller. And a link gap is the slowest of the seven groups to close,
+                        pitch usually arrives quoting exactly the third-party score described above, which tells you a lot about the seller. And a link gap is the slowest of the seven groups to close,
                         so diagnose it early, not after six months
                         of rewriting content that was never the problem.
                     </BlogText>
@@ -390,17 +396,22 @@ export default function WhyCompetitorOutranksYouPage() {
 
                     <BlogHeader id="ai-discovery">What changes for AEO, GEO and AI search?</BlogHeader>
                     <BlogText>
-                        Google&apos;s July 2026 guidance says its existing SEO fundamentals apply to AI Overviews and AI
-                        Mode, with no additional technical requirement or special schema needed. Eligible pages must be
-                        indexed and able to show a snippet, but inclusion is not guaranteed.
+                        Very little changes.{" "}
+                        <a href="https://developers.google.com/search/docs/appearance/ai-features" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Google says</a>{" "}
+                        there are &ldquo;no additional requirements to appear in AI Overviews or AI Mode, nor other special
+                        optimizations necessary.&rdquo; A page must be indexed and able to show with a snippet, and even
+                        then inclusion isn&apos;t guaranteed.
                     </BlogText>
                     <BlogText>
                         Google's advice is ordinary: let crawlers reach the page, link to it from your own site, make it
-                        decent to use, put the important things in text rather than an image, support them with media,
+                        decent to use, put the important things in text, not an image, support them with media,
                         and keep your structured data matching what a visitor can actually see.
                     </BlogText>
                     <BlogText>
-                        Bing introduced AI Performance in Webmaster Tools public preview in February 2026. Its citation counts do not tell you where you appeared, how much
+                        Bing added an{" "}
+                        <a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AI Performance report</a>{" "}
+                        to Webmaster Tools as a public preview on 10 February 2026. It counts how often your pages are cited
+                        in Copilot and Bing&apos;s AI answers, from a sample of activity. Its citation counts don&apos;t tell you where you appeared, how much
                         authority you have, or how important the page is. Use that
                         product for supported Microsoft surfaces and keep ordinary search, AI citation and business
                         outcome metrics separate. How we structure those signals is set out in our{" "}
@@ -423,15 +434,36 @@ export default function WhyCompetitorOutranksYouPage() {
                         Treat a competitor in Google&apos;s AI Overviews or AI Mode as the same gap as ordinary search.{" "}
                         <a href="https://developers.google.com/search/docs/appearance/ai-features" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Google says</a>{" "}
                         there are no additional requirements and no special optimization for these features: a page must
-                        be indexed and eligible to show with a snippet. Its May 2026{" "}
-                        <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AI optimization guide</a>{" "}
-                        adds that you can skip &ldquo;chunking&rdquo; content and AI text files such as llms.txt for Google Search.
+                        be indexed and eligible to show with a snippet. Its{" "}
+                        <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AI optimization guide</a>,
+                        published in May 2026, adds that you don&apos;t need to break content into tiny pieces or create AI
+                        text files such as llms.txt to appear in Google Search.
                     </BlogText>
                     <BlogText>
                         To see where you stand, open the Generative AI performance report in Search Console. AI Mode traffic
                         is also counted in the Performance report under the &ldquo;Web&rdquo; search type. Then work through
-                        the same gaps above: intent, content, crawling and indexing, internal links, reputation and page experience. Both pages read November
-                        30, 2026.
+                        the same gaps above: intent, content, crawling and indexing, internal links, reputation and page experience.
+                    </BlogText>
+
+                    <BlogHeader id="check-ai-tools">How to check what AI tools say about your competitors</BlogHeader>
+                    <BlogText>
+                        Check AI tools by asking them the same buyer questions on several days and logging the answers. Write
+                        10 to 15 questions a customer would ask, including one with your brand name and one comparison. Run
+                        them in ChatGPT, Perplexity, Gemini, Claude and Google&apos;s AI Mode, logged out, with the same
+                        wording each time.
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Repeat the run on three different days, because AI answers change from one run to the next.",
+                            "Log the date, the tool, the question, the brands named, the sources cited and whether you're mentioned.",
+                            "Open every competitor page an answer cites and note what it has that yours doesn't: a clear answer near the top, a comparison table, a dated price, a named author or a primary source.",
+                            "Fix those gaps on your own page, then run the same questions again a few weeks later.",
+                        ]}
+                    />
+                    <BlogText>
+                        Treat the results as a sample, not a measurement: they shift with the tool version, location,
+                        account history and wording. Search Console&apos;s Generative AI report covers Google&apos;s AI
+                        features and Bing&apos;s report covers Microsoft&apos;s, but neither covers ChatGPT or Perplexity.
                     </BlogText>
 
                     <BlogHeader id="audit-workflow">A practical competitor-gap workflow</BlogHeader>
@@ -537,10 +569,10 @@ export default function WhyCompetitorOutranksYouPage() {
                     </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <h2 className="mb-3 font-serif text-3xl">Find the gap before changing platforms</h2>
+                        <h2 className="mb-3 font-serif text-3xl">Send us the page that&apos;s losing</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            We will separate search evidence from estimates, identify the smallest defensible fix and
-                            scope a migration only when it is justified.
+                            Tell us the search and the competitor that beats you. We&apos;ll tell you which of the seven
+                            gaps it looks like and the smallest fix the evidence supports, whether or not you hire us.
                         </p>
                         <QuoteModalButton cta="competitor_seo_gap_audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us about your site <ArrowRight className="h-4 w-4" />
