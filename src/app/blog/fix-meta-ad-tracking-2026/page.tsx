@@ -194,8 +194,8 @@ export default function MetaAdTrackingGuide() {
                             do, Meta spends your budget on the wrong people.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Updated November 30, 2026. Shopify, Meta and Google details checked November 30, 2026;
-                            WebKit and Apple details reviewed October 8, 2026.
+                            Updated November 30, 2026. Shopify, Meta, Google and WebKit details checked November 30, 2026;
+                            Apple&apos;s App Tracking Transparency details reviewed October 8, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -271,7 +271,7 @@ export default function MetaAdTrackingGuide() {
                             and Firefox does the same. Matching that relied on those cookies stops working.
                         </li>
                         <li>
-                            <strong>Safari&apos;s seven-day limit.</strong> In the same release, WebKit began deleting
+                            <strong>Safari&apos;s seven-day limit.</strong> In the same WebKit update, WebKit began deleting
                             script-written storage for a site after seven days of Safari use without the visitor
                             interacting with that site. Someone who clicks an ad, returns two weeks later and buys may
                             have lost the link back to the click.
@@ -473,8 +473,8 @@ export default function MetaAdTrackingGuide() {
                     </div>
                     <BlogText>
                         In the same announcement, Meta reports an average 17.8% lower cost per result for advertisers
-                        with a Conversions API setup for web events than for those without one, a comparison between
-                        two groups of advertisers, not one account before and after, so don&apos;t write it into a forecast.
+                        using a Conversions API setup for web events. That compares two groups of advertisers, not one
+                        account before and after, so don&apos;t use it in a forecast.
                     </BlogText>
 
                     <h3 className="mt-8 text-xl font-bold text-charcoal">Why isn&apos;t my Shopify sale showing in Meta Ads Manager?</h3>
