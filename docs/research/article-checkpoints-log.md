@@ -45,8 +45,8 @@ position.
 - Likely cause: the same tier, ownership and Lighthouse boilerplate as many other posts, and
   a 2-6 week timing that contradicted our published 1-2 / 2-4 weeks.
 - Change: rewrite (about 1,900 words, was 2,776). Kept what only this page has: Wix export
-  table, the Obare layout-count lesson, Wix URL patterns and the "Wix redirects stop when the
+  table, the layout-count lesson from a Wix magazine rebuild, Wix URL patterns and the "Wix redirects stop when the
   domain moves" point, and the domain-and-email exit order (spec-facts asOf). Timing now
   matches the published figures. 10 FAQs from buyer objections, the domain/email one kept.
-- Open question for the owner: Obare's status (launched?) and permission to name it.
+- 30 Nov 2026: the magazine client is not named anywhere (owner's decision); the lesson stays, unnamed.
 - Check back: 14 Dec 2026 and 28 Dec 2026.

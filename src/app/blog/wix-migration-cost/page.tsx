@@ -19,7 +19,7 @@ const ExportLockAnimation = dynamicImport(() => import("@/components/blog/Export
 // 30 Nov 2026: rewrite. Google crawled this page on 15 Sep and chose not to index it. The old
 // version carried the same tier, ownership and Lighthouse boilerplate as many other posts.
 // This version keeps what only this page has: Wix's export limits, the layout-count lesson from
-// our Obare rebuild, Wix URL patterns, and the domain-and-email exit order. Prices, page counts
+// a Wix magazine rebuild (client not named, owner's decision 30 Nov 2026), Wix URL patterns, and the domain-and-email exit order. Prices, page counts
 // and timings are the published ones (pricing-faqs.ts, preview-faqs.ts). Wix domain and
 // Workspace facts come from spec-facts.json via asOf().
 
@@ -260,9 +260,9 @@ export default function WixMigrationCostPage() {
 
                     <BlogHeader id="page-count">Why page count is the wrong way to price a Wix site</BlogHeader>
                     <BlogText>
-                        Price a Wix site by its distinct layouts, not its page count. We learned this rebuilding Obare,
-                        a magazine published on Wix with eight content categories, on Next.js with Sanity as the
-                        editor. The page count was never the problem. Wix lets you place elements anywhere on a canvas,
+                        Price a Wix site by its distinct layouts, not its page count. We learned this scoping and
+                        rebuilding a magazine published on Wix, with eight content categories, on Next.js with Sanity
+                        as the editor. The page count was never the problem. Wix lets you place elements anywhere on a canvas,
                         which is why it&apos;s pleasant to write in, and it means two pages that look alike often share
                         nothing underneath. Page after page that seemed templated turned out to be one of a kind.
                     </BlogText>
