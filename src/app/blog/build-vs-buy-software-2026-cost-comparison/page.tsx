@@ -307,7 +307,10 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <BlogHeader>A worked example: one school&apos;s booking system</BlogHeader>
                     <BlogText>
-                        A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. The system we built puts course pages, booking, deposits, student emails, certificates and the QuickBooks sync in one place its staff manage. That was the build-versus-buy question in practice: class registration software takes bookings well, but here certificates issued after an administrator&apos;s approval and payments synced to QuickBooks had to sit in the same place as the booking. That is why a custom build suited it, in our judgement.
+                        A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. The system we built puts course pages, booking, deposits, student emails, certificates and the QuickBooks sync in one place its staff manage.
+                    </BlogText>
+                    <BlogText>
+                        That was the build-versus-buy question in practice: class registration software takes bookings well, but here certificates issued after an administrator&apos;s approval and payments synced to QuickBooks had to sit in the same place as the booking. That is why a custom build suited it, in our judgement.
                     </BlogText>
                     <BlogText>
                         {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote} So the system isn&apos;t the only cause. The two options for a school like this are compared in <Link href="/blog/class-registration-software-vs-custom-booking-system" className="text-cognac hover:underline font-medium">class registration software or a custom booking system</Link>, and the project is in the <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">case study</Link>.
