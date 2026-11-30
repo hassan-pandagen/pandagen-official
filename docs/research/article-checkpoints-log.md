@@ -50,3 +50,11 @@ position.
   matches the published figures. 10 FAQs from buyer objections, the domain/email one kept.
 - 30 Nov 2026: the magazine client is not named anywhere (owner's decision); the lesson stays, unnamed.
 - Check back: 14 Dec 2026 and 28 Dec 2026.
+
+## how-to-document-business-workflows (30 Nov 2026), links only
+
+- Baseline: "Discovered - currently not indexed", never crawled (published 18 Nov 2026).
+  No links from any article; only listed in data files.
+- Change: one contextual link from how-to-budget-for-custom-software (indexed sibling).
+  No content change yet. Manual actions checked by the owner: none.
+- Check back: 14 Dec 2026. If still not crawled, run the full checkpoint process.
