@@ -338,6 +338,20 @@ export default function MetaAdTrackingGuide() {
                             "Separate delivery from attribution. An event can reach Meta and still not be credited to an ad.",
                         ]}
                     />
+                    <BlogText>
+                        Keep the comparison in a simple sheet, one row per period. Compare equal, finished windows, in
+                        the same time zone, or the difference column means nothing:
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[620px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-3">Date range</th><th className="p-3">Store orders</th><th className="p-3">Meta-reported purchases</th><th className="p-3">Difference</th><th className="p-3">Notes</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-3">The same finished window in both systems</td><td className="p-3">Paid orders, test orders and cancellations removed</td><td className="p-3">Purchases in Ads Manager for the same window and attribution setting</td><td className="p-3">Store orders minus Meta purchases</td><td className="p-3">Consent changes, site releases, tracking edits, refunds</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
 
                     <BlogHeader>A browser and server diagnostic sequence</BlogHeader>
                     <BlogText>
@@ -405,6 +419,22 @@ export default function MetaAdTrackingGuide() {
                             </tbody>
                         </table>
                     </div>
+
+                    <BlogHeader>A 30-minute purchase test</BlogHeader>
+                    <BlogText>
+                        Test one real purchase from start to finish before you change anything. It takes about half an
+                        hour and shows whether the event leaves the browser, reaches Meta, carries the right details and
+                        is counted once. Run it on the live checkout, not a preview, and write down what you see at each
+                        step.
+                    </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Open Test Events in Events Manager, and the Meta Pixel Helper in your browser.</li>
+                        <li>Accept consent and place a real test order on the live checkout.</li>
+                        <li>In Test Events, check the Purchase event&apos;s name, value, currency and event ID, for the browser copy and the server copy.</li>
+                        <li>Check that both copies share the same event ID, so Meta counts the purchase once.</li>
+                        <li>Repeat the order with consent declined, and check the events follow that choice.</li>
+                        <li>Cancel or refund the test orders, and remove any test_event_code from live payloads.</li>
+                    </ol>
 
                     <BlogHeader>How browser and server deduplication works</BlogHeader>
                     <BlogText>
@@ -513,6 +543,17 @@ export default function MetaAdTrackingGuide() {
                         integration. Be wary of any report that doesn&apos;t say when it was taken, what it covered and
                         what it can&apos;t show.
                     </BlogText>
+                    <div className="my-6 rounded-xl border border-stone-200 bg-stone-50 p-5 text-sm leading-relaxed text-stone-700">
+                        <p className="mb-2 font-bold text-charcoal">A brief you can send your developer</p>
+                        <p>
+                            Please hand over the following for our Meta tracking: a dated event list and a map of where each
+                            event&apos;s data goes; consent test results for the regions and journeys we serve; browser and
+                            server request examples, with secrets and personal data removed; checks for deduplication,
+                            value, currency, timestamps, refunds and test traffic; a report comparing what reached Meta,
+                            which sales Meta credited to ads, and our own orders; and named owners for monitoring, vendor
+                            changes, incidents, retention and deletion.
+                        </p>
+                    </div>
 
                     <BlogHeader>What broken tracking looked like for one school</BlogHeader>
                     <BlogText>
