@@ -52,7 +52,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-07-06",
-        modifiedTime: "2026-11-20",
+        modifiedTime: "2026-11-30",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/fix-meta-ad-tracking-2026")],
@@ -70,7 +70,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/fix-meta-ad-tracking-2026"),
             datePublished: "2026-07-06",
-            dateModified: "2026-11-20",
+            dateModified: "2026-11-30",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -150,7 +150,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-07-06",
-            dateModified: "2026-11-20",
+            dateModified: "2026-11-30",
             inLanguage: "en-US",
         },
         {
@@ -188,18 +188,14 @@ export default function MetaAdTrackingGuide() {
                             Meta Ad Tracking Not Working? <span className="italic text-cognac">Find Where Your Sales Go Missing</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            When ad tracking breaks, you keep paying for ads but can&apos;t see which ones bring
-                            customers. The ad platform then spends your budget on the wrong people, and you may cut
-                            a campaign that was working. If Meta reports fewer sales than your shop admin, the
-                            campaign is often fine and the data path is leaking. The leaks come in two kinds, and the difference decides what you
-                            are allowed to do about them. Some events are missing because the customer declined
-                            tracking, and no tool should recover those. Others are missing for ordinary technical
-                            reasons, an ad blocker, an expired browser cookie, a checkout page that stopped
-                            running your script, and those you can legitimately fix. Sort your losses into those
-                            two piles first. Everything else in this guide follows from which pile you are in.
+                            If Meta shows fewer sales than your store, the campaign is often fine and the tracking is
+                            leaking. Some sales are missing because customers declined tracking, and no tool should
+                            recover those. Others are lost for technical reasons, such as an ad blocker, an expired
+                            cookie or a checkout page that stopped running your script, and those you can fix. Until
+                            you do, Meta spends your budget on the wrong people.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Updated November 20, 2026. Meta, Shopify and WebKit details reviewed October 8, 2026.
+                            Updated November 30, 2026. Meta, Shopify and WebKit details reviewed October 8, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -211,7 +207,7 @@ export default function MetaAdTrackingGuide() {
                         name="Hassan Jamal"
                         role="Co-founder and Lead Engineer"
                         postId="fix-meta-ad-tracking-2026" published="2026-07-06"
-                        readTime="14 min read"
+                        readTime="13 min read"
                         bio="Hassan works on consent-aware measurement integrations and custom commerce systems."
                         linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                     />
@@ -376,7 +372,7 @@ export default function MetaAdTrackingGuide() {
                         affected session should decide the next step.
                     </BlogText>
 
-                    <p className="swipe-hint mb-2 mt-4 text-xs font-bold text-cognac md:hidden">← Swipe to see more →</p>
+                    <p className="swipe-hint mb-2 mt-4 text-xs font-bold text-cognac md:hidden">Swipe to see more</p>
                     <div className="-mx-6 overflow-x-auto px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="responsive-stack-table w-full min-w-[560px] border-collapse text-sm">
                             <thead>
@@ -418,10 +414,11 @@ export default function MetaAdTrackingGuide() {
 
                     <BlogHeader>How browser and server event deduplication works</BlogHeader>
                     <BlogText>
-                        Sending both paths can improve resilience, but two copies of one purchase must not become two
-                        purchases. Meta&apos;s current documentation describes using matching event names and event IDs
-                        so corresponding browser and server events can be deduplicated. Generate one stable ID for the
-                        business occurrence, pass it through both paths, and do not reuse it for a different occurrence.
+                        Deduplication stops one purchase counting twice when both the browser and your server report
+                        it. Meta matches the two copies by event name and event ID, so generate one ID per purchase,
+                        send it through both paths, and never reuse it for a different purchase.
+                    </BlogText>
+                    <BlogText>
                         For what building and operating both paths involves as a project, see our breakdown of a{" "}
                         <Link href="/blog/meta-conversions-api-setup-cost" className="text-cognac hover:underline font-medium">what a Conversions API setup costs, from the free route upward</Link>.
                     </BlogText>
@@ -465,11 +462,14 @@ export default function MetaAdTrackingGuide() {
 
                     <BlogHeader>Conversions API does not remove privacy duties</BlogHeader>
                     <BlogText>
-                        Meta&apos;s Business Tools Terms cover technologies including the Pixel and Conversions API and
-                        impose notice, choice, and data-use obligations. The current Data Processing Terms address
-                        applicable processing arrangements, but legal roles depend on the product, data flow,
-                        jurisdiction, and parties. Hashing an identifier for transmission does not by itself make the
-                        collection anonymous or eliminate consent and disclosure requirements. Where the tracking code
+                        Sending events from your server doesn&apos;t remove your privacy duties. Meta&apos;s Business
+                        Tools Terms cover the Pixel and the Conversions API alike, with the same notice, choice and
+                        data-use rules. Hashing an email before you send it doesn&apos;t make it anonymous or remove the
+                        need for consent.
+                    </BlogText>
+                    <BlogText>
+                        Meta&apos;s Data Processing Terms cover some processing arrangements, but who is responsible for
+                        what depends on the product, the data flow, the country and the parties. Where the tracking code
                         lives and who controls it belongs to the wider question covered in{" "}
                         <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline font-medium">who owns your website and its code</Link>.
                     </BlogText>
@@ -485,11 +485,13 @@ export default function MetaAdTrackingGuide() {
 
                     <BlogHeader>Shopify and other managed integrations</BlogHeader>
                     <BlogText>
-                        A native sales-channel integration may manage parts of browser and server delivery, but labels,
-                        availability, consent behavior, and supported events change. Use the current Shopify and Meta
-                        administration screens and documentation for the installed integration. Verify its data-sharing
-                        setting, test events, IDs, values, deduplication, and privacy behavior. Do not assume that
-                        installing an app reproduces another store&apos;s diagnostics. If you are weighing a managed
+                        Shopify&apos;s Meta sales channel handles much of the browser and server tracking for you, but
+                        test it rather than assume it works. Check its data-sharing setting, then confirm event names,
+                        IDs, values and deduplication in Events Manager. Its labels and supported events change, so use
+                        the current Shopify and Meta screens, not an old tutorial.
+                    </BlogText>
+                    <BlogText>
+                        If you are weighing a managed
                         integration against a storefront you control, compare the two models in{" "}
                         <Link href="/blog/shopify-vs-custom-website" className="text-cognac hover:underline font-medium">Shopify compared with a custom website</Link>{" "}
                         and in our guide to{" "}
@@ -531,8 +533,9 @@ export default function MetaAdTrackingGuide() {
 
                     <h3 className="mt-8 text-xl font-bold text-charcoal">Why aren&apos;t my Shopify sales showing in Meta Ads Manager?</h3>
                     <BlogText>
-                        Work through the short answer at the top of this article in order rather than reinstalling
-                        anything. Confirm the order exists in Shopify admin. Confirm an event was actually sent for it,
+                        Check four things in order before reinstalling anything: the order exists in Shopify admin, an
+                        event was sent for it, Meta accepted it, and how it was attributed. Confirm the order exists in
+                        Shopify admin. Confirm an event was actually sent for it,
                         using Meta&apos;s Test Events tool on a real transaction rather than a preview. Confirm the event
                         was accepted rather than dropped or deduplicated away. Only then look at attribution: the sale may
                         be recorded correctly but assigned outside the reporting window, to a different channel, or to a
@@ -588,9 +591,13 @@ export default function MetaAdTrackingGuide() {
                     </BlogText>
                     <BlogHeader>If you run Google Ads as well</BlogHeader>
                     <BlogText>
-                        Google describes enhanced conversions for web as adding hashed first-party customer data to
-                        your existing conversion tracking. In April 2026 Google began merging the web and lead
-                        settings, so check your current account rather than an older tutorial. Google&apos;s consent
+                        If you run Google Ads too, check enhanced conversions and consent mode. Google describes
+                        enhanced conversions for web as adding hashed first-party customer data to your existing
+                        conversion tracking. In April 2026 Google began merging the web and lead settings, so check your
+                        current account rather than an older tutorial.
+                    </BlogText>
+                    <BlogText>
+                        Google&apos;s consent
                         mode also needs testing: the default consent state must be set before any measurement
                         runs, and updated when a visitor accepts, rejects or changes their choice. Test a first
                         visit, acceptance, rejection, a return visit and a withdrawn choice, and check the actual
@@ -602,7 +609,10 @@ export default function MetaAdTrackingGuide() {
                         control: a third-party checkout page, a payment link sent by email, or a form that only
                         sends an enquiry. When booking and payment run on your own site, your server knows the
                         moment a real sale happens and can report it to Meta and Google directly, with refunds
-                        adjusted. That is how we build{" "}
+                        adjusted.
+                    </BlogText>
+                    <BlogText>
+                        That is how we build{" "}
                         <Link href="/services/training-business-websites" className="text-cognac hover:underline font-medium">websites and booking systems for training providers</Link>{" "}
                         and{" "}
                         <Link href="/services/ecommerce" className="text-cognac hover:underline font-medium">online stores</Link>.
