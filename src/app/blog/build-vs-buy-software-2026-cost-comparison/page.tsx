@@ -15,7 +15,6 @@ import type { Metadata } from "next";
 const postFAQs = blogPosts.find(p => p.id === "build-vs-buy-software-2026-cost-comparison")?.faqs ?? [];
 
 const RelatedPosts = lazyLoad(() => import("@/components/ui/RelatedPosts"));
-const SalesImpactAnimation = lazyLoad(() => import("@/components/blog/SalesImpactAnimation"));
 const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 
 export const dynamic = "force-static";
@@ -143,9 +142,25 @@ export default function BuildVsBuySoftware2026Page() {
                 </div>
             </section>
 
+            {/* 30 Nov 2026: replaced the shared speed-and-conversion animation (a leftover from a
+                performance post) with a build-vs-buy panel. */}
             <section className="px-6 pb-6">
-                <div className="max-w-3xl mx-auto">
-                    <SalesImpactAnimation />
+                <div className="max-w-3xl mx-auto rounded-2xl border border-stone-200 bg-white p-6 md:p-8">
+                    <p className="text-xs font-bold uppercase tracking-wide text-cognac mb-4">Build or buy, in four steps</p>
+                    <div className="grid gap-4 sm:grid-cols-4">
+                        {[
+                            ["List", "Pick one workflow and write down what it does today."],
+                            ["Price", "Get a dated quote for buying and a written scope for building."],
+                            ["Stress", "Run an optimistic, base and adverse case."],
+                            ["Exit", "Test a data export before you commit to either path."],
+                        ].map(([step, text]) => (
+                            <div key={step} className="rounded-xl bg-stone-50 p-4">
+                                <p className="font-bold text-charcoal mb-1">{step}</p>
+                                <p className="text-sm text-stone-600 leading-relaxed">{text}</p>
+                            </div>
+                        ))}
+                    </div>
+                    <p className="mt-4 text-sm font-semibold text-stone-700">A comparison is only as good as the quotes behind it.</p>
                 </div>
             </section>
 
@@ -159,21 +174,15 @@ export default function BuildVsBuySoftware2026Page() {
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Buy when something on the market already fits how you work, connects to your other tools, and lets you leave with your data, for less than a build would cost.</li>
                             <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" /> Build only when the way you work is different from what you can buy, and you are willing to own and run the thing for years afterward.</li>
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Only count the software costs a build would actually replace. Then add the ones people forget: moving the data, hosting it, supporting it, keeping it patched, wiring it to your other tools, and training the team.</li>
-                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Ignore the usual &ldquo;it pays for itself in six to eighteen months&rdquo; rule. Work out your own break-even from real quotes, then check whether it still holds in a bad year.</li>
+                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Don&apos;t rely on a generic payback rule. Work out your own break-even from real quotes, then check whether it still holds in a bad year.</li>
                         </ul>
                     </div>
 
+                    <BlogHeader id="collect-first">What to collect first</BlogHeader>
                     <BlogText>
-                        Start with your actual invoice, not the price you remember seeing on the website. Write down what you pay for seats, contacts and usage, plus onboarding, integrations, support, any discount you are currently on, and when the contract renews. Then list only the jobs a custom system would have to take over, and the data it would have to bring with it.
+                        Start with your invoice, not the price on the vendor&apos;s website. Write down what you pay for seats, contacts and usage, plus onboarding, integrations, support, any discount you are currently on, and when the contract renews. Then list only the jobs a custom system would have to take over, and the data it would have to bring with it.
                     </BlogText>
 
-                    {/* Brand anchor: Version C */}
-                    <div className="my-6 p-5 bg-stone-50 border-l-4 border-cognac rounded-r-xl">
-                        <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-2">About PandaCodeGen</p>
-                        <p className="text-sm text-stone-700 leading-relaxed">
-                            Our website prices don&apos;t apply to a CRM or operations platform. Replacing software gets its own written scope: the data, user roles, integrations, security, migration, acceptance tests, ownership, support and third-party costs. Start with a workflow map, the data to move and a written acceptance test; they define a software quote better than any package price. See the wider inputs in our <Link href="/blog/saas-software-pricing-audit-2026" className="text-cognac hover:underline font-medium">software cost audit</Link>.
-                        </p>
-                    </div>
 
                     <BlogHeader id="the-threshold">Custom software vs off-the-shelf: compare one workflow at a time</BlogHeader>
                     <BlogText>
@@ -184,7 +193,7 @@ export default function BuildVsBuySoftware2026Page() {
                         job with what replacing it would take.
                     </BlogText>
                     <BlogText>
-                        Done this way, the question usually gets smaller. If one workflow carries a large share of cost or frustration, start there. Check shared
+                        Done this way, the question usually gets smaller. If one workflow carries most of the cost or frustration, start there. Check shared
                         licenses and dependencies before treating its cost as avoidable: replacing one workflow may
                         leave the subscription needed for another.
                     </BlogText>
@@ -248,13 +257,19 @@ export default function BuildVsBuySoftware2026Page() {
                         </table>
                     </div>
 
-                    <InsightBox variant="info" label="A worked example: when does building pay back?">
+                    <BlogText>
+                        The adverse case holds the licence price flat on purpose: it removes any saving from future
+                        price rises, which is the harshest test for building.
+                    </BlogText>
+                    <InsightBox variant="info" label="A worked example, cost only: when does building pay back?">
                         Illustrative USD inputs: buying costs $600 a month, with no setup fee. Building costs $12,000
                         upfront plus $200 a month to operate and maintain. Assume equivalent capabilities and equal
                         internal staff time. At 36 months, buying costs $21,600 and building costs $19,200. The $400
                         monthly difference repays the build in 30 months. If the build costs $18,000 instead, break-even
-                        moves to 45 months and building costs $25,200 over three years. That changes the cost decision.
-                        These are constructed figures, not quotes; add unequal training, migration and exit costs.
+                        moves to 45 months and building costs $25,200 over three years. At $18,000 the build no longer
+                        pays back inside three years. The build side here assumes no overruns; the three-scenario
+                        table tests that. These are constructed figures, not quotes; add unequal
+                        training, migration and exit costs.
                     </InsightBox>
 
                     <BlogHeader id="crm-example">How to price a CRM decision: what to collect before you compare</BlogHeader>
@@ -268,22 +283,32 @@ export default function BuildVsBuySoftware2026Page() {
                         "Custom: count the discovery, the build, moving the data, hosting, third-party services, monitoring, security, maintenance, support, the changes you will ask for, and owning it from then on."
                     ]} />
 
+                    <BlogText>
+                        Put what your current system really costs you, and what it won&apos;t do, next to a scoped build:
+                        the migration, hosting, security, maintenance, support, internal capability and exit plan.
+                        Ownership and licensing follow the accepted project terms, and payback isn&apos;t promised.
+                    </BlogText>
                     <BlogQuote>
-                        Almost anything can be built. That is not the question. Put what your current system really costs you, and what it will not do, next to a scoped build: the migration, hosting, security, maintenance, support, internal capability, and exit plan. Ownership and licensing follow the accepted project terms; payback is not promised.
+                        Almost anything can be built. That is not the question.
                     </BlogQuote>
 
-                    {/* Mid CTA */}
-                    <div className="my-6 md:my-10 p-7 bg-stone-50 border border-stone-200 rounded-2xl">
-                        <p className="font-bold text-charcoal text-lg mb-2">Not sure which side of the line you are on?</p>
-                        <p className="text-stone-600 text-sm mb-4 leading-relaxed">Tell us the workflow and what you pay for it monthly. We will run the build-versus-buy math for your specific situation and tell you honestly whether building makes sense. No pitch if it does not.</p>
-                        <CalModalButton className="inline-flex items-center gap-2 px-6 py-2.5 bg-charcoal text-white font-bold rounded-full text-sm hover:bg-stone-800 transition-all">
-                            Book a 15-min call <ArrowRight className="w-4 h-4" />
-                        </CalModalButton>
-                    </div>
+
+                    <BlogHeader id="third-option">A third option: keep the tool and build around it</BlogHeader>
+                    <BlogText>
+                        You don&apos;t always have to choose between buying and building. Many businesses keep the tool
+                        that handles most of the work and build only the part it can&apos;t: an integration between two
+                        systems, a small add-on, or an internal dashboard that reads the vendor&apos;s data through its
+                        API. You keep the vendor&apos;s maintenance and pay to build only what&apos;s different.
+                    </BlogText>
+                    <BlogText>
+                        Check the vendor&apos;s API limits and terms before you plan around them, and price the add-on with
+                        the same three scenarios. If the vendor changes or removes the API, the add-on is the part that
+                        breaks.
+                    </BlogText>
 
                     <BlogHeader>A worked example: one school&apos;s booking system</BlogHeader>
                     <BlogText>
-                        A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. The system we built puts course pages, booking, deposits, student emails, certificates and the QuickBooks sync in one place its staff manage.
+                        A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. The system we built puts course pages, booking, deposits, student emails, certificates and the QuickBooks sync in one place its staff manage. That was the build-versus-buy question in practice: class registration software takes bookings well, but here certificates issued after an administrator&apos;s approval and payments synced to QuickBooks had to sit in the same place as the booking, and that tipped it toward building.
                     </BlogText>
                     <BlogText>
                         {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote} So the system isn&apos;t the only cause. The two options for a school like this are compared in <Link href="/blog/class-registration-software-vs-custom-booking-system" className="text-cognac hover:underline font-medium">class registration software or a custom booking system</Link>, and the project is in the <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">case study</Link>.
@@ -302,18 +327,18 @@ export default function BuildVsBuySoftware2026Page() {
                         <Link href="/work/enterprise-ops" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Enterprise Operations record</Link>: a custom
                         operations platform with order tracking, role-based dashboards and reporting that replaced a
                         spreadsheet process. We built it for our own use, running the Panda Patches business a
-                        co-founder owns, so it is operating experience rather than independent client proof. It shows the implementation and its responsibilities. We have not published a measured build-versus-buy saving for it.
+                        co-founder owns, so it is our own operating experience, not independent client proof. It shows the implementation and its responsibilities. We have not published a measured build-versus-buy saving for it.
                     </BlogText>
 
                     <BlogHeader id="when-buy-wins">When Buying Still Wins (Be Honest About This)</BlogHeader>
                     <BlogText>
-                        Buying still wins when the software you need is standard, already fits your work and lets you leave with your data. Building isn&apos;t always right, and I tell clients when it isn&apos;t. Buy when:
+                        Buying still wins when the software you need is standard, already fits your work and lets you leave with your data. Building isn&apos;t always right, and we tell clients when it isn&apos;t. Buy when:
                     </BlogText>
                     <BlogList items={[
                         "The tool is commodity functionality with no business-specific logic (basic email, file storage, video calls).",
                         "The product you already pay for does the job, connects to what it needs to, is secure enough, meets your compliance rules, is supported, and lets you leave with your data.",
-                        "The vendor runs infrastructure or handles regulated work that you would be unwise to rebuild without a very good reason. Payment processing is the obvious one. Email is the one people misjudge, because the hard part is not the interface for writing a message, it is the sending reputation behind it, which takes years to build and can be lost in a week.",
-                        "Launching soon matters more to you than owning it, and the tool is not what makes you different."
+                        "The vendor runs infrastructure or handles regulated work that you would be unwise to rebuild without a very good reason. Payment processing is the obvious one. Email is the one people misjudge, because the hard part is not the interface for writing a message, it is the sending reputation behind it, which takes time to build and can be damaged quickly.",
+                        "You need it live soon more than you need to own it, and the tool isn't what makes you different."
                     ]} />
                     <BlogText>
                         Our recommendation: make every material renewal earn its place. Before signing for another year,
@@ -324,6 +349,15 @@ export default function BuildVsBuySoftware2026Page() {
                     <BlogText>
                         Revisit the decision when renewal terms, usage, workflow fit, risk, or strategic importance changes. Run the worksheet with dated evidence and assign an owner to every assumption. Our related <Link href="/blog/saas-software-pricing-audit-2026" className="text-cognac hover:underline font-medium">SaaS cost audit</Link> and <Link href="/blog/saas-price-increases-2026-tracker" className="text-cognac hover:underline font-medium">vendor price-change tracker</Link> provide additional inputs, but still require current primary verification.
                     </BlogText>
+
+                    <BlogHeader id="how-we-scope">How we scope software</BlogHeader>
+                    {/* 30 Nov 2026: moved here from the short answer. */}
+                    <div className="my-6 p-5 bg-stone-50 border-l-4 border-cognac rounded-r-xl">
+                        <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-2">About PandaCodeGen</p>
+                        <p className="text-sm text-stone-700 leading-relaxed">
+                            Our website prices don&apos;t apply to a CRM or operations platform. Replacing software gets its own written scope: the data, user roles, integrations, security, migration, acceptance tests, ownership, support and third-party costs. Start with a workflow map, the data to move and a written acceptance test; they define a software quote better than any package price. See more inputs in our <Link href="/blog/saas-software-pricing-audit-2026" className="text-cognac hover:underline font-medium">software cost audit</Link>.
+                        </p>
+                    </div>
 
                     {/* Bottom CTA */}
                     <div className="my-6 md:my-10 p-8 bg-charcoal text-white rounded-2xl text-center">
@@ -336,9 +370,10 @@ export default function BuildVsBuySoftware2026Page() {
                     </div>
 
                     <section className="my-10 rounded-2xl border border-stone-200 bg-stone-50 p-6">
-                        <h2 className="text-xl font-bold text-charcoal mb-3">Mutable vendor references checked October 29, 2026</h2>
+                        <h2 className="text-xl font-bold text-charcoal mb-3">Vendor pricing pages, links checked November 30, 2026</h2>
                         <p className="text-sm text-stone-600 mb-3">These pricing pages are starting evidence only. A signed quote and the account&apos;s actual configuration control the comparison.</p>
                         <ul className="space-y-2 text-sm">
+                            <li><a className="text-cognac underline underline-offset-4" href="https://www.gohighlevel.com/pricing" target="_blank" rel="noreferrer">HighLevel pricing</a></li>
                             <li><a className="text-cognac underline underline-offset-4" href="https://www.hubspot.com/pricing/marketing" target="_blank" rel="noreferrer">HubSpot pricing</a></li>
                             <li><a className="text-cognac underline underline-offset-4" href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noreferrer">Salesforce Sales pricing</a></li>
                         </ul>

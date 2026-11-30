@@ -326,7 +326,6 @@ export const clusters: Cluster[] = [
       'sanity-vs-wordpress', 'sanity-vs-supabase', 'product-catalog-website-without-cart',
       'woocommerce-vs-custom-website',
       'custom-website-5000-whats-included', 'how-long-does-a-custom-website-take', 'do-you-own-your-website',
-      'build-vs-buy-software-2026-cost-comparison',
       'ai-built-website-checklist',
       'is-it-cheaper-to-build-your-own-website', 'meta-conversions-api-setup-cost',
       // 4 Oct 2026: what each platform lets you export. Primary hub is this one
@@ -379,6 +378,8 @@ export const clusters: Cluster[] = [
       'how-much-does-a-website-cost', 'website-redesign-cost', 'website-rebuild-cost-2026',
       // 30 Nov 2026: moved from the agency hub; its readers are buyers choosing a developer.
       'cheap-web-developer',
+      // 30 Nov 2026: moved from the custom hub; it's a software cost decision, not a website build.
+      'build-vs-buy-software-2026-cost-comparison',
       // 8 Oct 2026: the monthly vendor bill for our usual stack, the running-cost
       // companion to how-much-does-a-website-cost.
       'how-to-budget-for-custom-software',
