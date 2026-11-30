@@ -251,7 +251,7 @@ export default function BuildVsBuySoftware2026Page() {
                                 <tr><td className="p-4 font-bold">Build cost</td><td className="p-4">Quoted</td><td className="p-4">Quoted plus contingency</td><td className="p-4">Quoted plus half again</td></tr>
                                 <tr><td className="p-4 font-bold">Time to usable</td><td className="p-4">As scheduled</td><td className="p-4">Schedule plus review cycles</td><td className="p-4">Schedule plus a rebuilt integration</td></tr>
                                 <tr><td className="p-4 font-bold">Annual run cost</td><td className="p-4">Hosting, services, maintenance and support</td><td className="p-4">Expected hosting, services, maintenance and support</td><td className="p-4">Base run costs plus rehiring and handover</td></tr>
-                                <tr><td className="p-4 font-bold">License avoided</td><td className="p-4">Current quote</td><td className="p-4">Current quote plus published increases</td><td className="p-4">Current quote, flat</td></tr>
+                                <tr><td className="p-4 font-bold">License avoided</td><td className="p-4">Current quote</td><td className="p-4">Current quote plus the increases your quote states</td><td className="p-4">Current quote, flat</td></tr>
                                 <tr><td className="p-4 font-bold">Break-even</td><td className="p-4">Month it crosses</td><td className="p-4">Month it crosses</td><td className="p-4">Month it crosses, or never</td></tr>
                             </tbody>
                         </table>
@@ -265,9 +265,8 @@ export default function BuildVsBuySoftware2026Page() {
                         Illustrative USD inputs: buying costs $600 a month, with no setup fee. Building costs $12,000
                         upfront plus $200 a month to operate and maintain. Assume equivalent capabilities and equal
                         internal staff time. At 36 months, buying costs $21,600 and building costs $19,200. The $400
-                        monthly difference repays the build in 30 months. If the build costs $18,000 instead, break-even
-                        moves to 45 months and building costs $25,200 over three years. At $18,000 the build no longer
-                        pays back inside three years. The build side here assumes no overruns; the three-scenario
+                        monthly difference repays the build in 30 months. At $18,000, break-even moves to 45 months,
+                        and building costs $25,200 over three years against $21,600 for buying. The build side here assumes no overruns; the three-scenario
                         table tests that. These are constructed figures, not quotes; add unequal
                         training, migration and exit costs.
                     </InsightBox>
@@ -308,7 +307,7 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <BlogHeader>A worked example: one school&apos;s booking system</BlogHeader>
                     <BlogText>
-                        A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. The system we built puts course pages, booking, deposits, student emails, certificates and the QuickBooks sync in one place its staff manage. That was the build-versus-buy question in practice: class registration software takes bookings well, but here certificates issued after an administrator&apos;s approval and payments synced to QuickBooks had to sit in the same place as the booking, and that tipped it toward building.
+                        A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. The system we built puts course pages, booking, deposits, student emails, certificates and the QuickBooks sync in one place its staff manage. That was the build-versus-buy question in practice: class registration software takes bookings well, but here certificates issued after an administrator&apos;s approval and payments synced to QuickBooks had to sit in the same place as the booking. That is why a custom build suited it, in our judgement.
                     </BlogText>
                     <BlogText>
                         {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote} So the system isn&apos;t the only cause. The two options for a school like this are compared in <Link href="/blog/class-registration-software-vs-custom-booking-system" className="text-cognac hover:underline font-medium">class registration software or a custom booking system</Link>, and the project is in the <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">case study</Link>.
