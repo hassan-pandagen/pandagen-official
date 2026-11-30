@@ -39,7 +39,7 @@ export default function Page() {
       <li>Check that each message reaches the person it&apos;s meant for.</li>
       <li>Check how someone fixes a mistake.</li>
     </ul>
-    <p>Use sample records for the walkthrough if the real ones contain private information. If the workflow is too tangled to test this way, it may need a <Link href="/services/custom-engineering">custom portal or system</Link> rather than more spreadsheets.</p>
+    <p>Use sample records for the walkthrough if the real ones contain private information. If the workflow is too tangled to test this way, it may need a <Link href="/services/custom-engineering">custom portal or system</Link> instead of more spreadsheets.</p>
     <p>At handover, ask somebody who missed the meeting to do one task using the guide. If they have to call the developer, record where they got stuck and update the guide or the screen. A short, tested handoff gives new staff a place to start.</p>
     <p>For the question of when the current tools are worth replacing, <Link href="/blog/when-to-rebuild-an-aging-system">read the rebuild decision guide</Link>. If you&apos;d like help mapping your workflows before an automation project, <Link href="/contact">get in touch</Link>.</p>
   </StackGuide>;
