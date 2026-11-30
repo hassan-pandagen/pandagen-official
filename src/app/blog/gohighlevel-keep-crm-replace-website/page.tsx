@@ -17,9 +17,11 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "gohighlevel-keep-crm-replace-website";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = "https://www.pandacodegen.com/blog/gohighlevel-keep-crm-replace-website";
-const title = "Keep GoHighLevel CRM, Replace the Website: 2026 Architecture";
+// 30 Nov 2026: checkpoint pass. Google crawled this and chose not to index it. Duplicated
+// paragraphs cut, answer-first openers, lead-source (UTM) step added, year out of the title.
+const title = "Keep GoHighLevel as Your CRM and Replace Only the Website";
 const description =
-    "Keep HighLevel contacts, workflows and calendars while replacing the public website: a practical hybrid setup with migration, privacy and acceptance checks.";
+    "Yes, you can keep GoHighLevel for contacts, workflows and calendars and replace only the website. How the hybrid works, what it costs from $1,500, and when to stay native.";
 
 export const dynamic = "force-static";
 
@@ -43,7 +45,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-04",
-        modifiedTime: "2026-11-20",
+        modifiedTime: "2026-11-30",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/gohighlevel-keep-crm-replace-website")],
@@ -67,7 +69,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-05-04",
-            dateModified: "2026-11-20",
+            dateModified: "2026-11-30",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -102,7 +104,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-05-04",
-            dateModified: "2026-11-20",
+            dateModified: "2026-11-30",
             inLanguage: "en-US",
         },
         {
@@ -137,16 +139,14 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                             Keep Your GoHighLevel CRM. <span className="italic text-cognac">Replace Just the Website.</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            If your HighLevel website is slow or hard to rank, it loses leads before they ever reach your CRM. Yes, you can keep GoHighLevel as your CRM and replace only the website it builds.
-                            Keep HighLevel doing the thing it is genuinely good at, and put a faster public
-                            website in front of it. The contacts, workflows, calendars and pipeline stay exactly
-                            where they are. Only the pages your customers and search engines actually see move.
-                            Whether that trade is worth making comes down to what you have measured on the
-                            current site, and to who will own the integration once it exists, because that part
-                            does not end at launch.
+                            Yes, you can keep GoHighLevel as your CRM and replace only the website it builds. Your
+                            contacts, workflows, calendars and pipeline stay in HighLevel. Only the pages customers and
+                            search engines see move to a faster site, which sends each lead into HighLevel through a
+                            secure server connection. Our hybrid builds start at $1,500. It&apos;s worth it when the
+                            current site is costing you leads and someone will own the connection after launch.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 8, 2026 against current HighLevel developer and support documentation.
+                            Reviewed November 30, 2026. HighLevel developer and support documentation last checked October 8, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -158,7 +158,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         name="Hassan Jamal"
                         role="Co-founder and Lead Engineer"
                         postId="gohighlevel-keep-crm-replace-website" published="2026-05-04"
-                        readTime="13 min read"
+                        readTime="11 min read"
                         linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         bio="Hassan designs CRM-connected websites and search-sensitive migrations."
                     />
@@ -222,10 +222,13 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>What stays in GoHighLevel and what moves to a custom site</BlogHeader>
                     <BlogText>
-                        The split is the first thing to agree, because it decides how much integration you are taking
-                        on. Anything the public sees and search engines read moves to the frontend, whether that frontend is Next.js, WordPress or Webflow. The integration questions below are the same in all three; only the build effort differs. Anything that runs
-                        the business stays in HighLevel. Anything that crosses between the two is an integration
-                        somebody has to own after launch. If you are choosing between HighLevel&apos;s own builder and
+                        Everything that runs the business stays in GoHighLevel, and everything visitors and search
+                        engines see moves to the new site. Anything that crosses between the two, such as a form or a
+                        booking, is a connection somebody has to own after launch. The new site can be Next.js,
+                        WordPress or Webflow; the connection questions are the same for all three.
+                    </BlogText>
+                    <BlogText>
+                        If you are choosing between HighLevel&apos;s own builder and
                         WordPress for that frontend, our{" "}
                         <Link href="/blog/gohighlevel-vs-wordpress" className={sourceLinkClass}>GoHighLevel vs WordPress comparison</Link>{" "}
                         sets the two side by side.
@@ -265,7 +268,10 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>When is a GoHighLevel hybrid build worth it?</BlogHeader>
                     <BlogText>
-                        A hybrid is worth considering once you have fixed what you realistically can inside HighLevel and real pages still miss what you agreed, while your team still runs on HighLevel for contacts, workflows and calendars. Stay native when the current website meets the business requirements, or when budget, traffic, content maturity, capacity and integration risk do not justify a separate frontend. Framework preference alone is not a migration case.
+                        A GoHighLevel hybrid is worth it when you&apos;ve fixed what you can inside HighLevel, real pages
+                        still miss your targets for speed, search or design, and your team still runs on HighLevel for
+                        contacts, workflows and calendars. Stay with HighLevel&apos;s own builder when the current site
+                        does its job. Preferring a different framework isn&apos;t a reason on its own.
                     </BlogText>
                     <BlogList
                         items={[
@@ -276,12 +282,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         ]}
                     />
                     <BlogText>
-                        A hybrid is worth considering once you have fixed what you realistically can inside HighLevel
-                        and real pages still miss what you agreed on speed, search or design, and your team still
-                        runs on HighLevel for contacts, workflows and calendars. Our hybrid builds start at $1,500.
-                        Stay native when the current website meets business requirements, or when budget, traffic,
-                        content maturity, operational capacity, and integration risk do not justify a separate frontend.
-                        Framework preference alone is not a migration case.
+                        Our hybrid builds start at $1,500.
                     </BlogText>
                     <BlogText>
                         Work through the measured version of that decision before committing. Our guide to{" "}
@@ -295,9 +296,9 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>Should you keep GoHighLevel or replace it entirely?</BlogHeader>
                     <BlogText>
-                        The architecture is overhead, and overhead only pays when it removes a constraint the business
-                        can actually feel. These are the situations we see most often and the direction each one points
-                        in before any measurement is taken.
+                        Keep GoHighLevel&apos;s own website when work comes through referrals, the account is new, or nobody
+                        can own a connection. Look at a hybrid when search, paid landing pages or many location pages
+                        drive your leads. These are the situations we see most often, and where each one points.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[820px] border-collapse text-left text-sm">
@@ -318,11 +319,14 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>What GoHighLevel officially supports for external sites</BlogHeader>
                     <BlogText>
-                        HighLevel&apos;s current developer portal documents programmatic access to resources including
-                        contacts, conversations, calendars, appointments, payments, and webhooks. It documents OAuth
-                        2.0 with scoped access for marketplace applications and also describes Private Integration
-                        Tokens, sent as a bearer token alongside a Version header such as 2021-07-28, with scopes
-                        chosen at creation. HighLevel&apos;s support documentation states that legacy API keys run on
+                        GoHighLevel officially supports external sites through its API: contacts, conversations,
+                        calendars, appointments, payments and webhooks. A custom site connects with a Private Integration
+                        Token, scoped when you create it, or with OAuth 2.0 for a marketplace app. Never use an old API
+                        key.
+                    </BlogText>
+                    <BlogText>
+                        Private Integration Tokens are sent as a bearer token with a Version header such as 2021-07-28.
+                        HighLevel&apos;s support documentation states that legacy API keys run on
                         {/* 8 Oct 2026: was "keys unused for 90 days are deleted automatically". HighLevel's Private Integrations article now says they "may be marked as Expired". */}
                         API v1.0, which has reached end-of-life, that new v1 key creation is no longer supported, and
                         that keys unused for more than 90 days may be marked as expired. If a tutorial tells you to paste an
@@ -341,7 +345,10 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>How do you send forms into GoHighLevel from a custom site?</BlogHeader>
                     <BlogText>
-                        A custom form has to create the contact as reliably as the native one did, which means the work is mostly server-side rather than in the markup. Collect only approved fields with accurate consent, validate and normalize on the server, use the current approved endpoint and duplicate policy, and record a correlation ID so support can trace a submission that went missing.
+                        Send custom-site forms into GoHighLevel from your server, not the browser. The server checks the
+                        fields, creates or updates the contact under a scoped token, and records a reference so a lost
+                        submission can be traced. Pass the page address and any UTM campaign tags into contact fields
+                        too, so HighLevel still shows where each lead came from.
                     </BlogText>
                     <BlogList
                         items={[
@@ -360,8 +367,8 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader id="lead-path">What actually happens when someone fills in the form</BlogHeader>
                     <BlogText>
-                        This is worth walking through end to end, because it is the part operators are nervous about and it
-                        is simpler than it sounds. A visitor lands on the new site and completes the contact form. The
+                        When someone fills in the form, the lead lands in HighLevel exactly as before. A visitor
+                        completes the contact form on the new site. The
                         form is yours, so it looks how you want and is not a slow embedded widget. When they submit, a
                         spam check runs invisibly, your server validates what was sent, and the lead is written into
                         HighLevel under scoped credentials.
@@ -380,8 +387,8 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>Can you use GoHighLevel calendars on your own site?</BlogHeader>
                     <BlogText>
-                        An approved HighLevel embed can be the smallest integration, but measure its responsive,
-                        accessibility, consent, styling, performance, and failure behavior. A{" "}
+                        Yes. The simplest option is HighLevel&apos;s own calendar embed, which HighLevel keeps working;
+                        check how it looks and loads on a phone before you rely on it. A{" "}
                         <Link href="/services/custom-engineering" className={sourceLinkClass}>custom booking interface</Link>{" "}
                         can use supported calendar and appointment APIs where the account and scopes permit it, but it
                         adds availability, time-zone, conflict, cancellation, rescheduling, retry, and accessibility
@@ -397,7 +404,11 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>How do GoHighLevel webhooks fail, and what catches it?</BlogHeader>
                     <BlogText>
-                        HighLevel&apos;s current webhook guide says to verify authenticity. It identifies{" "}
+                        GoHighLevel webhooks fail quietly when the signature check is wrong or slow work blocks the
+                        reply, so verify every webhook and acknowledge it at once.
+                    </BlogText>
+                    <BlogText>
+                        HighLevel&apos;s webhook guide identifies{" "}
                         <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">X-GHL-Signature</code>{" "}
                         with Ed25519 as the current header, to be used whenever it is present. The legacy
                         RSA-SHA256 header{" "}
@@ -422,10 +433,10 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>Who owns privacy and security in a GoHighLevel hybrid?</BlogHeader>
                     <BlogText>
-                        A separate frontend does not decide who is controller, processor, business, service provider, or
-                        subprocessor. Map the actual parties, fields, purposes, regions, vendors, retention, access, and
-                        deletion path. Align consent behavior, privacy notices, HighLevel settings, messaging rules, and
-                        accepted agreements. Obtain qualified advice for applicable law.
+                        You do, together with your developer: a new website doesn&apos;t change who is responsible for the
+                        personal data you collect. Write down which fields each form collects, where they go, who can see
+                        them and how long you keep them. Keep your privacy notice and consent wording in step with
+                        HighLevel&apos;s settings, and get legal advice where the law requires it.
                     </BlogText>
                     <BlogList
                         items={[
@@ -439,14 +450,16 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>Will replacing your GoHighLevel site hurt SEO?</BlogHeader>
                     <BlogText>
-                        Google can render JavaScript; it is inaccurate to say that crawlers never execute it. Answer
-                        engines are a separate question from Google, and the honest position is narrower than the one
-                        usually sold: Vercel&apos;s crawler analysis, published in December 2024, found that GPTBot and
-                        Claude&apos;s crawler request JavaScript files but do not execute them. That is a dated
-                        observation about specific bots rather than a permanent rule, and it is worth re-checking
-                        rather than repeating. The relevant question either way is what each route returns, renders,
-                        links, and exposes under actual status, robots, canonical, content, and script conditions. A hybrid frontend can make those outputs more
-                        controllable, but it does not guarantee indexing, rankings, AI citations, traffic, or leads.
+                        Replacing your GoHighLevel site can hurt SEO only if page addresses or content change without a
+                        plan. Give every old address a planned destination, its new page or the closest relevant one,
+                        never a blanket redirect to the homepage. A new site gives you more control over what search
+                        engines read, but it doesn&apos;t guarantee rankings or leads.
+                    </BlogText>
+                    <BlogText>
+                        Google can render JavaScript. AI crawlers are a different case: Vercel&apos;s crawler analysis,
+                        published in December 2024, found that GPTBot and Claude&apos;s crawler request JavaScript files but
+                        don&apos;t run them. That&apos;s a dated finding about specific bots, worth re-checking, and one more
+                        reason to serve the main content in the page itself.
                     </BlogText>
                     <BlogList
                         items={[
@@ -466,21 +479,23 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader>What speed should a GoHighLevel replacement hit?</BlogHeader>
                     <BlogText>
-                        HighLevel and Next.js do not have one universal score. Test representative real pages under a
-                        recorded device, network, location, consent state, content state, cache state, and tool version.
+                        A GoHighLevel replacement should hit the speed target you agree in writing, measured on your real
+                        pages. There&apos;s no single score for HighLevel or Next.js, so test the same pages the same way
+                        before and after.
                         Use{" "}
                         <Link href="/blog/core-web-vitals-explained" className={sourceLinkClass}>field Core Web Vitals</Link>{" "}
                         where eligible data exists and repeat lab tests for diagnosis.
                     </BlogText>
                     <BlogText>
-                        PandaCodeGen accepts a 90+ <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> target only when the signed terms name representative
-                        pages, mobile and desktop profiles, the exact environment, three passing runs per page and
-                        profile, exclusions, and remedy. It is not a ranking, traffic, conversion, or revenue guarantee.
+                        We work to a 90+ <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> target on the pages named in the signed scope, on mobile and desktop,
+                        checked across three runs. It&apos;s a speed target, not a promise of rankings or sales.
                     </BlogText>
 
                     <BlogHeader>How to cut over from a GoHighLevel site safely</BlogHeader>
                     <BlogText>
-                        The account-transfer step is the one teams tend to leave vague, and it is the one that matters six months later. Five items: freeze the inventory and record DNS, certificates, redirects and rollback owners; test contacts, workflows, calendars and consent with disposable records; verify the failure behavior as well as the happy path; transfer the repository, deployment and business accounts under the accepted terms; then monitor before closing.
+                        Cut over from a GoHighLevel site by testing every form, workflow and booking with test records
+                        before the domain moves, then checking real submissions after launch. Your HighLevel account keeps
+                        running throughout. Five steps:
                     </BlogText>
                     <BlogList
                         items={[
@@ -492,7 +507,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         ]}
                     />
                     <BlogText>
-                        The account-transfer step is the one teams tend to leave vague.{" "}
+                        The account-transfer step is the one teams tend to leave vague, and it matters six months later.{" "}
                         <Link href="/blog/do-you-own-your-website" className={sourceLinkClass}>Our checklist on website and account ownership</Link>{" "}
                         lists what should be in a client-controlled name before sign-off. For budget planning, the{" "}
                         <Link href="/pricing" className={sourceLinkClass}>published planning tiers</Link> and the{" "}
