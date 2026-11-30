@@ -522,8 +522,9 @@ export default function WordPressAprilEvidencePage() {
                         <CalendarDays className="mb-4 h-7 w-7 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Turn the incident headlines into a site-specific plan</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            We can inventory dependencies and requirements, then compare repair and migration without
-                            treating three April records as a universal verdict.
+                            We can list your plugins and requirements, then compare fixing the site with moving it, without
+                            treating three April records as a verdict on every WordPress site. If the evidence does point
+                            to a rebuild, ours is a fixed price from $1,500, and the code is yours at the end.
                         </p>
                         <QuoteModalButton cta="wordpress_april_evidence_plan" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us about your site <ArrowRight className="h-4 w-4" />
