@@ -58,6 +58,7 @@ const sources = [
     { name: "HighLevel authentication", url: "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/" },
     { name: "HighLevel webhook integration guide", url: "https://marketplace.gohighlevel.com/docs/webhook/WebhookIntegrationGuide/" },
     { name: "HighLevel website builder overview", url: "https://help.gohighlevel.com/support/solutions/articles/155000001633" },
+    { name: "HighLevel MCP server", url: "https://marketplace.gohighlevel.com/docs/other/mcp" },
 ];
 
 const articleSchema = {
@@ -266,6 +267,18 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         they are the real cost of the hybrid, not the frontend build.
                     </InsightBox>
 
+                    <BlogHeader>Keeping HighLevel keeps its AI assistant connection</BlogHeader>
+                    <BlogText>
+                        Keeping HighLevel as your CRM also keeps its AI connection. HighLevel&apos;s MCP server lets an
+                        AI assistant find contacts, book appointments, send messages and update deals in your account.
+                        Its documentation lists more than 700 actions across 38 HighLevel features, connected with your
+                        HighLevel login instead of an API key (checked 30 November 2026).
+                    </BlogText>
+                    <BlogText>
+                        Replacing only the website doesn&apos;t touch that, because the contacts, calendars and
+                        pipelines stay in HighLevel. The new site&apos;s forms just need to keep landing leads there.
+                    </BlogText>
+
                     <BlogHeader>When is a GoHighLevel hybrid build worth it?</BlogHeader>
                     <BlogText>
                         A GoHighLevel hybrid is worth it when you&apos;ve fixed what you can inside HighLevel, real pages
@@ -365,7 +378,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         and a tag change are not interchangeable events.
                     </InsightBox>
 
-                    <BlogHeader id="lead-path">What actually happens when someone fills in the form</BlogHeader>
+                    <BlogHeader id="lead-path">What happens when someone fills in the form</BlogHeader>
                     <BlogText>
                         When someone fills in the form, the lead lands in HighLevel exactly as before. A visitor
                         completes the contact form on the new site. The
@@ -376,11 +389,11 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     <BlogText>
                         HighLevel then does what it always did. The workflow you already built fires, the same message
                         goes out, the same pipeline stage gets set, and the lead appears in the same place your team
-                        already looks. Nobody has to be retrained and no automation is rebuilt. That is the whole point
-                        of the arrangement: the front door changes and the building behind it does not.
+                        already looks. Nobody has to be retrained and no automation is rebuilt. The front door changes and the
+                        building behind it doesn&apos;t.
                     </BlogText>
                     <BlogText>
-                        The honest caveat is the one in the box above. This holds only for the events you actually
+                        One caveat, from the box above: this holds only for the events you actually
                         mapped and tested. A workflow triggered by something the new form no longer produces will stop
                         firing silently, and nobody notices until a month of leads has gone cold.
                     </BlogText>
