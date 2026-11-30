@@ -162,7 +162,7 @@
       "label": "Basic site plan price",
       "value": "$15 a month",
       "qualifier": "USD; billed yearly, per site, plus tax; custom-domain Site plan without CMS. Monthly billing is recorded separately.",
-      "verifiedAt": "2026-09-25",
+      "verifiedAt": "2026-11-30",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -172,7 +172,7 @@
       "label": "Premium site plan price",
       "value": "$25 a month",
       "qualifier": "USD; base rate billed yearly, per site, plus tax; includes CMS. Usage tiers and extras can change the total.",
-      "verifiedAt": "2026-09-25",
+      "verifiedAt": "2026-11-30",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -182,7 +182,7 @@
       "label": "Team platform plan price",
       "value": "$2,500 a month",
       "qualifier": "USD; annual contract required. Includes a site and Workspace. Additional sites and extras must be agreed with Webflow sales; the included site does not require a separate Site plan charge",
-      "verifiedAt": "2026-09-25",
+      "verifiedAt": "2026-11-30",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },

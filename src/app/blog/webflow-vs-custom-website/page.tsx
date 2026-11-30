@@ -283,7 +283,7 @@ export default function WebflowVsCustomWebsitePage() {
                     <BlogText>
                         Most comparisons of this pair describe Webflow&apos;s cost as &quot;monthly subscription fees&quot;
                         and stop there, which is not a number you can put in a budget. These are Webflow&apos;s published
-                        list prices, <strong>read from webflow.com/pricing on 5 August 2026</strong>, annual billing:
+                        list prices, <strong>read from webflow.com/pricing on 5 August 2026</strong>, annual billing. The Starter, Basic, Premium and Team prices were rechecked on 30 November 2026:
                     </BlogText>
                     <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border-collapse text-left text-sm">
@@ -306,7 +306,7 @@ export default function WebflowVsCustomWebsitePage() {
                         </table>
                     </div>
                     <BlogText>
-                        Team&apos;s price and included site and Workspace were rechecked on September 18, 2026.
+                        Team&apos;s price, annual contract and included site and Workspace were rechecked on November 30, 2026.
                         Do not add a separate Site plan charge for the site included in that bundle.
                     </BlogText>
                     <BlogText>
