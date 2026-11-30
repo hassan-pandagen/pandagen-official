@@ -23,9 +23,9 @@ const cheapDevFAQs = blogPosts.find((post) => post.id === "cheap-web-developer")
 const RelatedPosts = lazyLoad(() => import("@/components/ui/RelatedPosts"));
 const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 
-const title = "Cheap Web Developer: How to Hire One Without Getting Burned";
+const title = "Cheap Web Developer? 11 Questions to Ask Before You Pay";
 const description =
-  "A cheap web developer is safe to hire when the pages, ownership, payments and support are in writing first. The checks, questions and red flags to use on every quote.";
+  "Hiring a cheap web developer can backfire. Check ownership, deposits and red flags with these 11 questions before you pay. Custom sites start at $1,500.";
 const modified = "2026-11-30T00:00:00-05:00";
 
 export const metadata: Metadata = {
