@@ -190,7 +190,7 @@ export default function WixMigrationCostPage() {
                                 "Our Wix migrations start at $1,500 for up to 7 pages and $3,500 for 8 to 20 pages.",
                                 "Wix exports your data (CMS items, products, orders, contacts) but not your design or layouts.",
                                 "Price is driven by distinct layouts, data and features like bookings or members, not page count.",
-                                "Every old Wix address needs a redirect on the new host, because Wix's redirects stop when the domain moves.",
+                                "Each changed Wix address needs a redirect to its closest relevant page on the new host, because Wix's redirects stop when the domain moves.",
                                 "Move the domain and email last, after the new site works.",
                             ]}
                         />
@@ -311,7 +311,7 @@ export default function WixMigrationCostPage() {
 
                     <BlogHeader id="seo">How to keep your Google rankings when you leave Wix</BlogHeader>
                     <BlogText>
-                        Keep your rankings by redirecting every old Wix address to its new page. Wix uses address
+                        Keep your rankings by redirecting each changed Wix address to its closest relevant new page, not the homepage. Wix uses address
                         patterns like /post/ and /blog-1/ that rarely survive into a new site, so almost every address
                         changes and almost every one needs a mapped redirect. List them from a crawl and Search
                         Console before the new structure is designed, not after.
@@ -358,7 +358,7 @@ export default function WixMigrationCostPage() {
                     <BlogList
                         items={[
                             "A list of distinct layouts, not just a page count.",
-                            "A redirect for every old Wix address, set up on the new host.",
+                            "A redirect for each changed Wix address to its closest relevant page, set up on the new host.",
                             "Which exports they'll use, and who checks the imported data.",
                             "Who replaces each Wix app, form and booking tool.",
                             "The domain, hosting and code in your name at the end.",

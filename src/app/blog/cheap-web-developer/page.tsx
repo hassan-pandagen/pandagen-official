@@ -128,7 +128,7 @@ const scorecard: [string, string, string][] = [
   ["Domain, hosting and code", "In your name, or moved into your name at handover, with your own admin login", "Hosted on the developer's account with no handover step"],
   ["Payments", "Each payment is tied to something you can open and check", "Most of the money before you see anything"],
   ["Revisions", "A set number of rounds and a sign-off point", "\"Unlimited revisions\""],
-  ["Your existing site", "An old-URL list and a 301 redirect for every page that moves", "Not mentioned"],
+  ["Your existing site", "An old-URL list, with each changed address redirected to its closest relevant page", "Not mentioned, or everything sent to the homepage"],
   ["After launch", "A support period with a start date, and what it covers", "Not mentioned, or \"we're always here\""],
   ["Licences", "Names each paid theme, plugin and font, whose name the licence is in, and what it costs to renew", "Uses the developer's own licences, with no word on transfer"],
   ["Running costs", "Hosting, plugins, subscriptions and the monthly work of updates and backups, itemised", "Only the build price"],
@@ -274,7 +274,7 @@ export default function CheapWebDeveloperPage() {
             <li>Which pages and features are included, and what is excluded?</li>
             <li>How many rounds of changes are included, and how do I sign off?</li>
             <li>Will I be able to edit text, images and prices myself? Will you show me how?</li>
-            <li>If I already have a site, will every old page address redirect to its new one?</li>
+            <li>If I already have a site, how will changed page addresses redirect, and for how long?</li>
             <li>What will the site cost me each month after launch, item by item?</li>
             <li>How long do you support the site after launch, and what happens after that?</li>
             <li>Who will I talk to, in which hours, and how fast do you reply?</li>
@@ -358,8 +358,9 @@ export default function CheapWebDeveloperPage() {
 
           <BlogHeader id="existing-site">If you already have a site, protect its search traffic</BlogHeader>
           <BlogText>
-            Protect your existing search traffic by getting the redirect work into the quote. Every old page
-            address needs a permanent 301 redirect to its new page. Google&apos;s site-move guide says to keep
+            Protect your existing search traffic by getting the redirect work into the quote. Every page
+            address that changes needs a permanent 301 redirect to its closest relevant new page, not the
+            homepage. Google&apos;s site-move guide says to keep
             those redirects &ldquo;for as long as possible, generally at least 1 year&rdquo; and to avoid
             chains of redirects. If a quote doesn&apos;t mention redirects, ask, because missing ones cost
             you traffic weeks after launch. For the full checklist, see{" "}

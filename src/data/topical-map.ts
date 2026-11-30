@@ -343,7 +343,7 @@ export const clusters: Cluster[] = [
     relatedClusterIds: ['custom', 'pricing'],
     postIds: [
       'top-nextjs-agencies-2026', 'website-developer-agency', 'for-agencies-offer-custom-web-development',
-      'top-custom-web-development-agencies-usa-2026', 'pagepro-alternatives', 'cheap-web-developer',
+      'top-custom-web-development-agencies-usa-2026', 'pagepro-alternatives',
     ],
   },
   // ── Cross-cutting concept clusters (no single pillar) ──
@@ -377,6 +377,8 @@ export const clusters: Cluster[] = [
     postIds: [
       'saas-price-increases-2026-tracker', 'saas-software-pricing-audit-2026',
       'how-much-does-a-website-cost', 'website-redesign-cost', 'website-rebuild-cost-2026',
+      // 30 Nov 2026: moved from the agency hub; its readers are buyers choosing a developer.
+      'cheap-web-developer',
       // 8 Oct 2026: the monthly vendor bill for our usual stack, the running-cost
       // companion to how-much-does-a-website-cost.
       'how-to-budget-for-custom-software',
