@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { asOf } from "@/data/spec-facts";
 
@@ -67,6 +67,8 @@ const sources = [
     { name: "Wix order export", url: "https://support.wix.com/en/article/exporting-orders-3126323" },
     { name: "Wix contacts export", url: "https://support.wix.com/en/article/wix-contacts-exporting-your-contacts" },
     { name: "Wix site transfer", url: "https://support.wix.com/en/article/transferring-a-premium-site-to-another-wix-account" },
+    { name: "Wix: transferring your domain away from Wix", url: "https://support.wix.com/en/article/transferring-your-wix-domain-away-from-wix-2477749" },
+    { name: "Wix: Google Workspace FAQs", url: "https://support.wix.com/en/article/google-workspace-faqs" },
     { name: "Google: site moves with URL changes", url: "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" },
 ];
 
@@ -320,7 +322,9 @@ export default function WixMigrationCostPage() {
                         One Wix detail catches people out: redirects you set up inside Wix only work while Wix answers
                         for your domain. Once the domain points at the new host, every redirect has to exist there
                         instead. Google&apos;s site-move guide says to use permanent redirects and keep them &ldquo;for
-                        as long as possible, generally at least 1 year.&rdquo; No one can guarantee rankings after a
+                        as long as possible, generally at least 1 year.&rdquo; If your domain stays the same, you don&apos;t
+                        need Search Console&apos;s Change of Address tool; submit the new sitemap and watch Search Console
+                        for the first month. No one can guarantee rankings after a
                         move, because Google controls them. For the full checklist, see{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className={inlineLinkClass}>will migrating hurt my SEO</Link>.
                     </BlogText>
@@ -332,10 +336,10 @@ export default function WixMigrationCostPage() {
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 text-stone-700 leading-relaxed">
                         <li>Finish and test the new site first. The Wix site disconnects as soon as the domain moves.</li>
-                        <li>If you bought Google Workspace through Wix, ask Wix Customer Care to transfer it to Google. As of {asOf("wix-workspace-transfer")}, Wix says this is irreversible.</li>
-                        <li>Unlock the domain in Wix and use the authorization code Wix emails to the registrant contact. (.uk domains use an IPS tag instead.)</li>
-                        <li>Note Wix&apos;s lock: a domain can&apos;t be transferred within 60 days of purchase, a registrant change or a previous transfer.</li>
-                        <li>Add your email (MX) records at the new DNS provider and test sending and receiving.</li>
+                        <li>If you bought Google Workspace through Wix, ask Wix Customer Care to transfer it to Google. As of {asOf("wix-workspace-transfer")}, <a href="https://support.wix.com/en/article/google-workspace-faqs" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Wix says</a> this is irreversible.</li>
+                        <li>Unlock the domain in Wix and use the authorization code <a href="https://support.wix.com/en/article/transferring-your-wix-domain-away-from-wix-2477749" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Wix emails to the registrant contact</a>. (.uk domains use an IPS tag instead.)</li>
+                        <li>For .com and similar domains, note the lock: a domain can&apos;t be transferred within 60 days of purchase, a registrant change or a previous transfer.</li>
+                        <li>A day before the switch, lower your DNS record TTL so changes spread quickly. Then add your email records (MX, plus SPF, DKIM and DMARC) at the new DNS provider and test sending and receiving.</li>
                         <li>Cancel the Wix plan only after the new site and the email both work.</li>
                     </ol>
 
@@ -390,12 +394,7 @@ export default function WixMigrationCostPage() {
                         Wix lets you export your data, but not your site. That one fact sets the price of leaving.
                     </BlogQuote>
 
-                    {postFAQs.length > 0 && (
-                        <>
-                            <BlogHeader id="faq">Frequently asked questions</BlogHeader>
-                            <FAQAccordion faqs={postFAQs} showHeading={false} />
-                        </>
-                    )}
+                    <BlogFaq faqs={postFAQs} heading="Frequently asked questions" id="faq" />
 
                     <BlogHeader>Primary sources</BlogHeader>
                     <ul className="mb-12 space-y-3 text-sm text-stone-600">
