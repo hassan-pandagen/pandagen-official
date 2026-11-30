@@ -180,7 +180,9 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <BlogHeader id="collect-first">What to collect first</BlogHeader>
                     <BlogText>
-                        Start with your invoice, not the price on the vendor&apos;s website. Write down what you pay for seats, contacts and usage, plus onboarding, integrations, support, any discount you are currently on, and when the contract renews. Then list only the jobs a custom system would have to take over, and the data it would have to bring with it.
+                        Start with your invoice, not the price on the vendor&apos;s website. Write down what you pay for seats, contacts and usage, plus onboarding, integrations, support, any discount you are currently on, and when the contract renews. Then list only the jobs a custom system would have to take over, and the data it would have to bring with it. Start with a workflow map for each job;{" "}
+                        <Link href="/blog/how-to-document-business-workflows" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how to document a business workflow</Link>{" "}
+                        shows the format.
                     </BlogText>
 
 
@@ -270,6 +272,33 @@ export default function BuildVsBuySoftware2026Page() {
                         table tests that. These are constructed figures, not quotes; add unequal
                         training, migration and exit costs.
                     </InsightBox>
+                    <h3 className="mt-8 text-xl font-bold text-charcoal">Your own worksheet</h3>
+                    <BlogText>
+                        Copy this table and fill in one column per scenario from your own quotes. Break-even in months
+                        is the build cost divided by the monthly saving, where the saving is the licence you avoid
+                        minus the build&apos;s monthly run cost. In the worked example above: $12,000 divided by $400
+                        is 30 months.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Line</th><th className="p-4">Optimistic</th><th className="p-4">Base</th><th className="p-4">Adverse</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">A. Build cost</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
+                                <tr><td className="p-4 font-bold">B. Monthly licence avoided</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
+                                <tr><td className="p-4 font-bold">C. Monthly run cost of the build</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
+                                <tr><td className="p-4 font-bold">D. Monthly saving (B minus C)</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
+                                <tr><td className="p-4 font-bold">E. Break-even in months (A divided by D)</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
+                                <tr><td className="p-4 font-bold">F. 36-month cost of buying (B times 36)</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
+                                <tr><td className="p-4 font-bold">G. 36-month cost of building (A plus C times 36)</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        If D is zero or negative, building never pays back on cost alone. Add setup, training,
+                        migration and exit costs on both sides before you compare F and G.
+                    </BlogText>
 
                     <BlogHeader id="crm-example">How to price a CRM decision: what to collect before you compare</BlogHeader>
                     <BlogText>
@@ -331,6 +360,40 @@ export default function BuildVsBuySoftware2026Page() {
                         spreadsheet process. We built it for our own use, running the Panda Patches business a
                         co-founder owns, so it is our own operating experience, not independent client proof. It shows the implementation and its responsibilities. We have not published a measured build-versus-buy saving for it.
                     </BlogText>
+
+                    <BlogHeader id="saas-exit-test">How do you test whether you can leave a SaaS tool?</BlogHeader>
+                    <BlogText>
+                        Test leaving before you renew, not after. A tool you can&apos;t leave cleanly costs more than its
+                        licence, because the exit cost grows every year you stay. Three steps take an afternoon and
+                        tell you what would survive a move, whether you then build, switch vendors or stay.
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Export everything the tool allows: contacts, history, files, and any settings it can export.",
+                            "Open the export and list what's missing: attachments, notes, automations, user permissions, reports.",
+                            "Import a small sample into a spreadsheet or the alternative, and note what you'd have to rebuild by hand.",
+                        ]}
+                    />
+
+                    <BlogHeader id="by-situation">Build, buy or both: by situation</BlogHeader>
+                    <BlogText>
+                        The right answer usually follows from what kind of job the software does. Use this table as a
+                        starting point, then run the worksheet above on the case you&apos;re actually facing. The reasons
+                        come from the sections of this guide, not from a survey.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Situation</th><th className="p-4">Usually</th><th className="p-4">Why</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Commodity tool (email, file storage, video calls)</td><td className="p-4">Buy</td><td className="p-4">No business-specific logic to build</td></tr>
+                                <tr><td className="p-4 font-bold">Standard CRM needs</td><td className="p-4">Buy, or keep it and build around it</td><td className="p-4">Vendors cover contacts and pipelines; build only the workflow that doesn&apos;t fit</td></tr>
+                                <tr><td className="p-4 font-bold">An unusual workflow that sets you apart</td><td className="p-4">Build or hybrid</td><td className="p-4">No tool fits without workarounds, and owning it is the point</td></tr>
+                                <tr><td className="p-4 font-bold">Regulated work such as payment processing</td><td className="p-4">Buy the specialist, build around it</td><td className="p-4">The vendor carries infrastructure and compliance you&apos;d be unwise to rebuild</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
 
                     <BlogHeader id="when-buy-wins">When Buying Still Wins (Be Honest About This)</BlogHeader>
                     <BlogText>
