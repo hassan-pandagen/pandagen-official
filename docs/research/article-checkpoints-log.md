@@ -34,8 +34,10 @@ then the rest. Request indexing for every URL below once the deploy is live.
   without the year, SnippetBrain on 10 answer paragraphs, FAQ fixes from review, new FAQ "How
   long does a Divi migration take?" (published 1-2 weeks for up to 7 pages). Body, tables, URL
   unchanged. Light touch on purpose: no Next Question, Dealbreaker or Entity pass.
+- 1 Dec 2026, additions only (commit 6d2d2e77): "Read your PageSpeed report in this order"
+  triage table and two FAQs (Divi 5 by itself; staying on Divi 4). Nothing existing changed.
 - Watch: CTR above 0.97% and the title Google shows. If it drops and stays down, revert
-  cdd8a62f, bac6491f, d8694560.
+  cdd8a62f, bac6491f, d8694560 (and 6d2d2e77 if the additions are suspected).
 
 **2. cheap-web-developer**
 - Before: discovered, never crawled (live since 8 Sep). 0 impressions.
