@@ -18,9 +18,12 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "wix-vs-custom-website";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Wix vs Custom Website in 2026: A Requirements-Led Comparison";
+// 30 Nov 2026: checkpoint pass (crawled, not indexed). This page is the stay-or-leave
+// decision; the migration mechanics (exports, domain, timing) live on wix-migration-cost and are
+// linked, not repeated. Answer-first openers; refund line per /terms.
+const title = "Wix vs Custom Website: When to Stay on Wix and When to Leave";
 const description =
-    "Compare Wix and a custom website across editing, features, performance, SEO, export, ownership, security, operating cost, scale and migration risk.";
+    "Stay on Wix while its editor, apps and plan cover what you need. Move to a custom website when your team works around Wix by hand. How to tell which one you are.";
 
 export const dynamic = "force-static";
 
@@ -41,7 +44,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-12",
-        modifiedTime: "2026-11-20",
+        modifiedTime: "2026-11-30",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wix-vs-custom-website")],
@@ -67,7 +70,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/wix-vs-custom-website"),
             description,
             datePublished: "2026-04-12",
-            dateModified: "2026-11-20",
+            dateModified: "2026-11-30",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -131,12 +134,16 @@ export default function WixVsCustomWebsitePage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Platform comparison</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Wix vs Custom Website: <span className="italic text-cognac">Choose From Requirements</span>
+                            Wix vs Custom Website: <span className="italic text-cognac">When to Stay and When to Leave</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            The question behind this comparison is usually a business one: is Wix still doing the job, or are your staff working around it? Wix gives you the editor, hosting and business tools in one place. A custom build lets us shape the design and connect bookings, payments or customer records around your business. You will also need a developer to maintain it. Compare the features you need and the full running costs before choosing. Where custom code is the answer, PandaCodeGen builds it from $1,500 at a fixed price, has no minimum project size, and hands you code you own.
+                            Stay on Wix while its editor, apps and plan cover what your business needs. Consider a custom
+                            website when your staff work around Wix by hand, or a feature you need is blocked on your plan.
+                            Wix gives you the editor, hosting and tools in one place. A custom site is built around your
+                            bookings, payments and records, but needs a developer to maintain it. Our custom builds start at
+                            $1,500, at a fixed price, and you own the code.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Reviewed against current primary documentation on October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Reviewed against current primary documentation on November 30, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="wix-vs-custom-website" />
@@ -216,8 +223,9 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="editing">Editing and publishing</BlogHeader>
                     <BlogText>
-                        Wix can be the stronger operational choice when non-technical users need its editor, managed
-                        apps and one dashboard. A custom site needs an intentional CMS and preview workflow. Compare
+                        Wix is easier to edit out of the box: non-technical staff get one visual editor, managed apps
+                        and one dashboard. A custom site can be just as easy, but only if the content editor and preview
+                        are designed for your team as part of the build. Compare
                         roles, approvals, localization, structured fields, page composition, media, scheduling,
                         rollback and training using realistic editorial tasks.
                     </BlogText>
@@ -242,8 +250,9 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="performance">Performance</BlogHeader>
                     <BlogText>
-                        Wix documents real-user Core Web Vitals, a Site Speed dashboard and performance guidance. A
-                        custom stack can choose rendering, caching and data strategies, but custom code and third-party
+                        Neither Wix nor custom is automatically faster: speed depends on the templates, apps, media and
+                        third-party code on each page. Wix gives you real-user Core Web Vitals and a Site Speed
+                        dashboard. A custom site can choose its rendering and caching, but custom code and third-party
                         services can still be slow. Compare representative routes with field evidence where available
                         and repeated lab tests under recorded conditions.
                     </BlogText>
@@ -263,9 +272,9 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="seo">SEO</BlogHeader>
                     <BlogText>
-                        Search performance depends on useful content, crawlability, rendered output, status codes,
-                        titles, internal links, structured data, page experience and external signals. Wix and custom
-                        sites can each implement these well or poorly. Before assuming a limit, establish which of these
+                        Wix isn&apos;t bad for SEO and custom isn&apos;t automatically better: rankings depend on useful
+                        content, crawlable pages, titles, internal links, structured data and page experience, and both
+                        can do these well or poorly. Before assuming a limit, establish which of these
                         controls you actually hold on the plan you are on:
                     </BlogText>
                     <BlogList
@@ -290,11 +299,14 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="export">Export, portability and ownership</BlogHeader>
                     <BlogText>
-                        Checked against Wix&apos;s support documentation on October 8, 2026: Wix documents separate CSV exports for CMS collections, contacts, physical products and orders, says digital-product export is unsupported, and limits each product CSV to 5,000 rows,
-                        plus transfer of eligible sites and services between Wix accounts. Those paths do not establish
-                        one complete importable application for another stack. A custom contract should define the
-                        repository, deliverables, data, domain, provider accounts, pre-existing code and licenses.
-                        We unpack what those terms mean in practice in{" "}
+                        On Wix you own your data but not a portable site: Wix exports CMS collections, contacts,
+                        physical products and orders as separate files, not the design. On a custom site, ownership
+                        depends on the contract, which should name the code repository, domain, accounts and licences.
+                    </BlogText>
+                    <BlogText>
+                        Checked against Wix&apos;s support documentation on October 8, 2026: digital-product export is
+                        unsupported, and each product CSV is limited to 5,000 rows. Eligible sites can also be
+                        transferred between Wix accounts. We unpack what those terms mean in practice in{" "}
                         <Link href="/blog/do-you-own-your-website" className={inlineLinkClass}>do you actually own your website</Link>,
                         and set Wix&apos;s exports beside seven other platforms in{" "}
                         <Link href="/blog/website-portability" className={inlineLinkClass}>what each website platform lets you export</Link>.
@@ -302,15 +314,16 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="security">Security and maintenance</BlogHeader>
                     <BlogText>
-                        Wix manages much of the platform infrastructure while the owner still controls users, apps,
-                        code, content, business data and configuration. A custom system provides more direct
+                        Neither option is maintenance-free. Wix manages the platform infrastructure, while you still
+                        control users, apps, code, content, business data and configuration. A custom system provides more direct
                         architectural control and more direct responsibility for dependencies, secrets, access,
-                        providers, updates, monitoring and incident response. Neither model is maintenance-free.
+                        providers, updates, monitoring and incident response.
                     </BlogText>
 
                     <BlogHeader id="cost">Three-year cost without invented totals</BlogHeader>
                     <BlogText>
-                        There is no published three-year total here because the inputs are yours. Collect six categories from current quotes and equivalent features, then model low, central and high usage. Free or included allowances can change and may not fit a commercial workload, and a lower recurring bill does not prove a payback without measured benefits and every transition cost included.
+                        Compare Wix and custom over three years using your own numbers; any published total would be a
+                        guess about your plan, apps and traffic. Collect six categories from current quotes and equivalent features, then model low, central and high usage. Free or included allowances can change and may not fit a commercial workload, and a lower recurring bill does not prove a payback without measured benefits and every transition cost included.
                     </BlogText>
                     <BlogList
                         items={[
@@ -339,11 +352,9 @@ export default function WixVsCustomWebsitePage() {
                         binding constraint, the honest recommendation is the builder.
                     </BlogText>
                     <BlogText>
-                        A custom build is measured in weeks, and on a Wix migration specifically the reason is worth
-                        knowing: <strong>Wix exports your content but not your site.</strong> The design, the page
-                        layouts and the page-level SEO settings are recreated on the other side rather than
-                        transferred, so the work scales with how many distinct templates sit behind your pages, not
-                        with the page count itself.
+                        A custom build is measured in weeks, because Wix exports your content but not your design. Our{" "}
+                        <Link href="/blog/wix-migration-cost" className={inlineLinkClass}>Wix migration cost guide</Link>{" "}
+                        explains why that turns the move into a rebuild.
                     </BlogText>
                     <BlogText>
                         For a sense of the actual range rather than &ldquo;weeks or months&rdquo;, two of our own
@@ -358,7 +369,7 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="scale">Scale</BlogHeader>
                     <BlogText>
-                        Scale is not just traffic. It includes content volume, markets, editor concurrency, catalog,
+                        Wix and custom both handle growth, but test the limits you'll actually hit: scale is not just traffic. It includes content volume, markets, editor concurrency, catalog,
                         orders, integrations, reliability, release frequency, governance and support. Test the required
                         limits against current Wix documentation and the proposed custom providers. Do not assume
                         custom automatically supports any workload at one price.
@@ -401,16 +412,9 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="migration">If you leave Wix</BlogHeader>
                     <BlogText>
-                        Inventory routes, templates, CMS, contacts, products, orders, apps, members, forms, analytics
-                        and integrations. Validate each export, map data and workflows, keep useful URLs stable where
-                        practical, test relevant redirects, and preserve a rollback path. Search, business and uptime
-                        outcomes remain property-specific.
-                    </BlogText>
-                    <BlogText>
-                        Handle the domain and mailboxes as their own work item. Confirm who holds the registrar account,
-                        where DNS is served and which records carry email, then plan the website switch so your email keeps working while the new settings take effect. Validate every export against the live data rather than
-                        assuming the file is complete, and keep the current site reachable until the replacement has
-                        been checked.
+                        If you decide to leave Wix, list every page, form, app and data type first, give every old
+                        address a planned destination (its new page, or the closest relevant one), and move the domain
+                        and email last, after the new site works. Keep the Wix site running until the new one is checked.
                     </BlogText>
                     <BlogText>
                         <Link href="/blog/wix-migration-cost" className={inlineLinkClass}>How a Wix migration is scoped and priced</Link>{" "}
@@ -428,10 +432,11 @@ export default function WixVsCustomWebsitePage() {
                     </BlogText>
                     <BlogHeader id="offer">PandaCodeGen terms</BlogHeader>
                     <BlogText>
-                        PandaCodeGen planning tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale.
-                        A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. Refund is tied to
-                        failure to deliver the signed scope. Starter includes 15 calendar days of launch defect support and Growth and Scale carry 30, where the accepted terms include it. Ownership and performance acceptance follow the signed
-                        terms, not the framework name.
+                        Our custom builds start at $1,500 (Starter, up to 7 pages), $3,500 (Growth, 8 to 20 pages) and
+                        $5,000 (Scale). The price is fixed in writing, paid 30 percent when we start and 70 percent on
+                        delivery. If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
+                        it. Starter includes 15 days of free support after launch, and Growth and Scale include 30. The
+                        code, domain and hosting are yours at handover.
                     </BlogText>
 
                     {postFAQs.length > 0 && (

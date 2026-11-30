@@ -1247,10 +1247,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "wix-vs-custom-website",
-    cardStat: "5 areas",
-    cardStatLabel: "Compare editing, features, data and operations",
-    title: "Wix vs Custom Website in 2026: A Requirements-Led Comparison",
-    excerpt: "Compare Wix and a custom website across editing, capabilities, performance, SEO, export, security, total cost, scale and ownership before choosing migration.",
+    cardStat: "Stay or leave",
+    cardStatLabel: "Decide from what Wix makes you do by hand",
+    title: "Wix vs Custom Website: When to Stay on Wix and When to Leave",
+    excerpt: "Stay on Wix while it covers what you need; leave when your team works around it by hand. How to decide on editing, features, speed, SEO and three-year cost.",
     category: "Wix",
     readTime: "12 min",
     date: "Apr 12",
@@ -1258,14 +1258,16 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: 'webflow',
-    lastModified: "2026-11-20",
+    lastModified: "2026-11-30",
     faqs: [
-      { question: "Can I export my Wix website to another platform?", answer: "Wix documents separate export or transfer paths for some assets, including CMS collections, contacts, physical products, orders and site ownership. There is no single universal export that reproduces every page, design and app behavior on another platform. Inventory each content and data type before estimating migration." },
-      { question: "How much does it cost to migrate from Wix to a custom website?", answer: "PandaCodeGen planning tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale, with custom scope where needed. Final price depends on pages, templates, CMS data, commerce, apps, design, integrations, SEO, accessibility, QA, launch and support." },
-      { question: "Will I lose my Google rankings if I leave Wix?", answer: "Wix URL patterns rarely survive a rebuild, so budget the redirect map as its own workstream rather than a launch-day task. On the other side you get to control what renders into HTML and what structured data ships, which Wix decides for you. Search engines still control indexing and timing, so verify the mapping rather than expecting a position." },
-      { question: "Is Wix good enough for a small business website in 2026?", answer: "Yes when its current editor, supported features, integrations, data controls, performance and operating cost meet the business requirements. Traffic or one monthly-price threshold does not determine the answer. Migrate only when a documented constraint justifies the added engineering responsibility." },
-      { question: "Why is my Wix website so slow even after optimizing images?", answer: "Because images are usually not the constraint. Run PageSpeed Insights on the page and read the line naming the LCP element: if it is text, the problem is fonts or render-blocking CSS and no amount of image work will move it. Third-party scripts and apps are the other common cause, and both are things you can check in twenty minutes before spending anything." },
-      { question: "What is the difference between Wix and a custom website?", answer: "Wix provides a managed platform, visual editing and supported apps. A custom website can offer more implementation and integration control but requires explicit product, hosting, dependency, security and support ownership. Compare actual requirements rather than assuming either option always wins." }
+      { question: "Should I stay on Wix or switch to a custom website?", answer: "Stay on Wix while its editor, apps and plan do what your business needs. Switch when your staff work around Wix by hand, such as copying bookings into spreadsheets, or a feature you need is blocked on your plan. If neither is true, moving costs money and adds risk without a clear gain." },
+      { question: "Is Wix good enough for a small business website?", answer: "Often, yes. Wix is good enough when its editor, features, integrations and running cost meet what the business needs. Traffic or a monthly price doesn't decide it. Move only when a specific need is blocked on Wix and the gain justifies building and looking after a custom site." },
+      { question: "Will a custom website be harder to edit than Wix?", answer: "Not if it's built for your team. Wix gives everyone one visual editor out of the box. A custom site needs its content editor designed as part of the build: what your team can change, how they preview it and who publishes. On our Starter sites you edit your own words, images and business details." },
+      { question: "Is a custom website cheaper than Wix over time?", answer: "Sometimes, not always. A custom site has a build cost, then hosting and any services it uses; Wix has a monthly plan plus app and transaction fees. Compare three years using your own plan, apps and traffic. Count the staff hours Wix makes you spend on manual work too, because that's often the biggest cost." },
+      { question: "Is a custom website faster than Wix?", answer: "Not automatically. Speed depends on the templates, apps, images and third-party scripts on each page, not on the platform name. Test the pages that bring you money on both options under the same conditions, using PageSpeed Insights and real-user data where it exists, and decide from that." },
+      { question: "Will I lose my Google rankings if I leave Wix?", answer: "You can if old addresses break. Wix URL patterns rarely survive a rebuild, so plan the redirects as their own job: every changed address goes to its closest relevant new page. On a custom site you then control what's in the HTML and the structured data. Google still controls rankings, so nobody can guarantee them." },
+      { question: "Can I export my Wix website to another platform?", answer: "Only your data. Wix exports CMS collections, contacts, products and orders, but not the design or page layouts, so those are rebuilt on the new site. Our Wix migration cost guide lists what comes out and what doesn't." },
+      { question: "How much does it cost to move from Wix to a custom website?", answer: "With us, from $1,500 for up to 7 pages (Starter), $3,500 for 8 to 20 pages (Growth) and $5,000 for larger sites, stores or member areas (Scale). The price depends on distinct layouts, data and apps more than page count, and it's fixed in writing before work starts." },
     ]
   },
   {
