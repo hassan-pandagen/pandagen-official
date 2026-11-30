@@ -70,6 +70,12 @@ const sources = [
     { name: "Wix: transferring your domain away from Wix", url: "https://support.wix.com/en/article/transferring-your-wix-domain-away-from-wix-2477749" },
     { name: "Wix: Google Workspace FAQs", url: "https://support.wix.com/en/article/google-workspace-faqs" },
     { name: "Wix: migrating an existing site to a Wix-managed headless project", url: "https://support.wix.com/en/article/developer-request-migrating-an-existing-wix-site-to-a-wix-managed-headless-project" },
+    { name: "Wix Bookings: managing bookings with the booking list", url: "https://support.wix.com/en/article/wix-bookings-managing-bookings-with-the-booking-list" },
+    { name: "Wix Events: exporting your guest list or order list", url: "https://support.wix.com/en/article/wix-events-exporting-your-guest-list-or-order-list" },
+    { name: "Wix Forms: viewing and managing a submissions table", url: "https://support.wix.com/en/article/wix-forms-viewing-and-managing-a-submissions-table" },
+    { name: "Wix Forms: payment information in exports", url: "https://support.wix.com/en/article/wix-forms-including-order-and-payment-information-in-pdf-exports" },
+    { name: "Site Members: moving members between sites", url: "https://support.wix.com/en/article/request-moving-members-from-one-site-to-another-in-your-wix-account" },
+    { name: "Wix Blog: exporting posts to other platforms (feature request)", url: "https://support.wix.com/en/article/wix-blog-request-exporting-blog-posts-to-other-platforms" },
     { name: "Google: site moves with URL changes", url: "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" },
 ];
 
@@ -141,6 +147,16 @@ const exportRows: [string, string, string][] = [
     ["Design, layouts and page structure", "No", "Rebuilt by hand on the new site"],
     ["Per-page SEO settings", "No", "Titles and descriptions re-entered on the new site"],
     ["Apps and their settings", "No single export", "Listed one by one and replaced or rebuilt"],
+];
+
+// 1 Dec 2026: each row checked in Wix's help center that day; the link is in the last column.
+const appRows: [string, string, string, string][] = [
+    ["Wix Bookings", "Your booking list, as a CSV file. We found no export for the list of services itself.", "A booking tool or custom booking system, with the services set up again", "https://support.wix.com/en/article/wix-bookings-managing-bookings-with-the-booking-list"],
+    ["Wix Stores", "Products and orders, as CSV files", "A new store or checkout; products imported, past orders kept as records", "https://support.wix.com/en/article/wix-stores-exporting-your-product-list"],
+    ["Site members", "No member-list export: Wix cites privacy. Contacts can be exported, and members are among them.", "Members are invited to sign in to the new site", "https://support.wix.com/en/article/request-moving-members-from-one-site-to-another-in-your-wix-account"],
+    ["Wix Events", "Each event's guest list and order list, as CSV files", "An events or ticketing tool; past events kept as records", "https://support.wix.com/en/article/wix-events-exporting-your-guest-list-or-order-list"],
+    ["Wix Forms", "Submissions, as CSV files. For the new Wix Forms, order and payment details aren't included.", "Forms rebuilt on the new site, sending to the same inbox or CRM", "https://support.wix.com/en/article/wix-forms-viewing-and-managing-a-submissions-table"],
+    ["Wix Blog", "Wix lists exporting posts to other platforms as a feature request, not a feature", "Posts copied across and checked one by one", "https://support.wix.com/en/article/wix-blog-request-exporting-blog-posts-to-other-platforms"],
 ];
 
 const routeRows: [string, string, string][] = [
@@ -261,6 +277,36 @@ export default function WixMigrationCostPage() {
                         importer does a real share of the work. Moving Wix, the quote is mostly for the rebuild.
                     </BlogText>
 
+                    <BlogHeader id="wix-apps">What happens to Wix Bookings, Stores, Members, Events, Forms and Blog</BlogHeader>
+                    <BlogText>
+                        Wix apps don&apos;t move to another platform; each one is replaced. What carries across is the
+                        data the app lets you export, and that differs by app. Bookings, Stores, Events and Forms
+                        export lists as files. Site members and blog posts don&apos;t export to other platforms, so
+                        plan those two first. Checked in Wix&apos;s help center on December 1, 2026:
+                    </BlogText>
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th className="p-3 border border-stone-200">Wix app</th>
+                                    <th className="p-3 border border-stone-200">What you can export</th>
+                                    <th className="p-3 border border-stone-200">What replaces it</th>
+                                    <th className="p-3 border border-stone-200">Source</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-700">
+                                {appRows.map(([app, exports, replace, url], i) => (
+                                    <tr key={app} className={i % 2 ? "bg-stone-50" : undefined}>
+                                        <td className="p-3 border border-stone-200 font-semibold">{app}</td>
+                                        <td className="p-3 border border-stone-200">{exports}</td>
+                                        <td className="p-3 border border-stone-200">{replace}</td>
+                                        <td className="p-3 border border-stone-200"><a href={url} target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Wix help</a></td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+
                     <BlogHeader id="page-count">Why page count is the wrong way to price a Wix site</BlogHeader>
                     <BlogText>
                         Price a Wix site by its distinct layouts, not its page count. We learned this scoping and
@@ -312,7 +358,8 @@ export default function WixMigrationCostPage() {
                         A tool that moves a thousand blog posts perfectly still leaves you with a thousand unstyled
                         posts. If you&apos;re weighing a freelancer, our guide to{" "}
                         <Link href="/blog/cheap-web-developer" className={inlineLinkClass}>hiring a cheap web developer</Link>{" "}
-                        covers what to check in the quote.
+                        covers what to check in the quote. If you also want to rethink the structure, not only move it, see{" "}
+                        <Link href="/blog/website-rebuild-cost-2026" className={inlineLinkClass}>what a website rebuild costs</Link>.
                     </BlogText>
 
                     <BlogHeader id="wix-headless">Can you keep Wix behind a custom front end?</BlogHeader>
@@ -338,6 +385,26 @@ export default function WixMigrationCostPage() {
                         Console before the new structure is designed, not after.
                     </BlogText>
                     <BlogText>
+                        A redirect map is a three-column list. The rows below are examples of the pattern; your own
+                        list comes from your site:
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th className="p-3 border border-stone-200">Old Wix address (example)</th>
+                                    <th className="p-3 border border-stone-200">New address</th>
+                                    <th className="p-3 border border-stone-200">Redirect</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-700">
+                                <tr><td className="p-3 border border-stone-200">/post/how-to-choose-a-photographer</td><td className="p-3 border border-stone-200">/blog/how-to-choose-a-photographer</td><td className="p-3 border border-stone-200">Permanent (301)</td></tr>
+                                <tr className="bg-stone-50"><td className="p-3 border border-stone-200">/blog-1</td><td className="p-3 border border-stone-200">/blog</td><td className="p-3 border border-stone-200">Permanent (301)</td></tr>
+                                <tr><td className="p-3 border border-stone-200">A page you&apos;re dropping</td><td className="p-3 border border-stone-200">Its closest relevant page, never the homepage by default</td><td className="p-3 border border-stone-200">Permanent (301)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
                         One Wix detail catches people out: redirects you set up in Wix&apos;s URL Redirect Manager only
                         work while Wix answers for your domain. Once the domain points at the new host, every redirect has to exist there
                         instead. Google&apos;s site-move guide says to use permanent redirects and keep them &ldquo;for
@@ -347,6 +414,23 @@ export default function WixMigrationCostPage() {
                         move, because Google controls them. For the full checklist, see{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className={inlineLinkClass}>will migrating hurt my SEO</Link>.
                     </BlogText>
+
+                    <BlogHeader id="before-you-start">Before you start: a pre-migration checklist</BlogHeader>
+                    <BlogText>
+                        Collect everything Wix holds before anyone starts building. Most of it is exports from your
+                        Wix dashboard, and doing it first means nothing is lost if a plan lapses or a login changes.
+                        It also gives whoever quotes you the real list of apps, pages and data to price.
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Download the original images and files from your media library.",
+                            "Export your CMS collections, products, orders, contacts, form submissions, booking list and event guest lists.",
+                            "List every Wix app you use and what it does for the business.",
+                            "Note where your domain is registered, and who can log in to it.",
+                            "Note how your email is set up, including whether you bought Google Workspace through Wix.",
+                            "Export your pages and their search traffic from Search Console, to build the redirect map.",
+                        ]}
+                    />
 
                     <BlogHeader id="domain-email">How to leave Wix and keep your domain and email</BlogHeader>
                     <BlogText>

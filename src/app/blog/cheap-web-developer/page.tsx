@@ -260,6 +260,27 @@ export default function CheapWebDeveloperPage() {
               </tbody>
             </table>
           </div>
+          <h3 className="mt-8 text-xl font-bold text-charcoal">Score each quote</h3>
+          <BlogText>
+            Score every row 0, 1 or 2: 0 if the quote says nothing about it, 1 if it&apos;s mentioned but
+            vague, and 2 if it says what the left column says. Any 0 on domain, hosting and code, or on
+            payments, means stop: don&apos;t pay a deposit until that line is in writing. Otherwise, the
+            higher total is the safer quote, whatever the price.
+          </BlogText>
+          <pre className="my-6 overflow-x-auto rounded-xl border border-stone-200 bg-stone-50 p-5 text-sm leading-relaxed text-stone-700" aria-label="Quote scorecard to copy">{`Quote from: ____________   Price: ________
+
+Pages and features ........ 0 1 2
+Content ................... 0 1 2
+Domain, hosting and code .. 0 1 2   (0 = stop)
+Payments .................. 0 1 2   (0 = stop)
+Revisions ................. 0 1 2
+Your existing site ........ 0 1 2
+After launch .............. 0 1 2
+Licences .................. 0 1 2
+Running costs ............. 0 1 2
+Who does the work ......... 0 1 2
+
+Total: ____ / 20`}</pre>
 
           <BlogHeader id="questions-to-ask">Questions to ask a web developer before you pay a deposit</BlogHeader>
           <BlogText>
@@ -310,6 +331,23 @@ export default function CheapWebDeveloperPage() {
             it, so your contract is your leverage. On a freelance marketplace, open a dispute through the
             platform. That&apos;s why the domain should be registered in your name from the start.
           </BlogText>
+
+          <BlogHeader id="already-gone-wrong">If it has already gone wrong</BlogHeader>
+          <BlogText>
+            If a developer has gone quiet or won&apos;t hand over your site, secure the accounts before you
+            argue about the work. Start with the domain, because whoever controls it controls where your
+            site and email point. Then get into the hosting and take a backup, so a new developer has
+            something to start from.
+          </BlogText>
+          <BlogList
+            items={[
+              "Check who the domain's registered holder is, and if it's you, ask the registrar for the transfer code.",
+              "Ask the hosting company how to prove the account is yours if you don't have the login.",
+              "Download a backup of the site and its content as soon as you can get in.",
+              "Change the passwords on every account you can reach, and remove logins you don't recognise.",
+              "Ask a new developer to audit what's installed, who has access, which licences are in whose name, whether backups run, and whether old page addresses still redirect.",
+            ]}
+          />
 
           <BlogHeader id="payments">Payments that protect you</BlogHeader>
           <BlogText>
@@ -367,6 +405,9 @@ export default function CheapWebDeveloperPage() {
             chains of redirects. If a quote doesn&apos;t mention redirects, ask, because missing ones cost
             you traffic weeks after launch. For the full checklist, see{" "}
             <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline">will migrating hurt my SEO</Link>.
+            If moving the old site isn&apos;t enough, see{" "}
+            <Link href="/blog/website-rebuild-cost-2026" className="text-cognac hover:underline">what a website rebuild costs</Link>; if it&apos;s on Wix, see{" "}
+            <Link href="/blog/wix-migration-cost" className="text-cognac hover:underline">what moving off Wix costs</Link>.
           </BlogText>
 
           <BlogHeader id="builder-ai-or-developer">Freelancer, website builder or AI generator?</BlogHeader>
