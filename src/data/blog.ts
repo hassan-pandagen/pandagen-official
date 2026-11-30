@@ -347,7 +347,7 @@ export const blogPosts: BlogPost[] = [
     id: "agentic-browsing-pagespeed-score",
     cardStat: "3/3",
     cardStatLabel: "Scored checks in the reviewed snapshot",
-    title: "Lighthouse Agentic Browsing Checks Explained (2026)",
+    title: "Lighthouse Agentic Browsing Score: The 3 Checks and Fixes",
     excerpt: "A dated review of the Agentic Browsing checks shown in the audit snapshot, what was scored, what was marked not applicable, and why no technical score guarantees AI inclusion or sales.",
     category: "AEO",
     readTime: "18 min",

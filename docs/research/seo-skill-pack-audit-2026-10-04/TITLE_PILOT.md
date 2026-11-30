@@ -193,3 +193,8 @@ Revert the title only, in all three places it was changed, and log the date here
   description untouched. Made before the deploy, so it ships on D with everything else and the pair
   stays usable. The blog fact-check (docs/research/blog-fact-check-2026-10-08/README.md) is checking
   the other five pilot pages before the deploy for the same reason.
+- 30 Nov 2026: pilot closed without a read. D was never recorded; Test 1
+  (agentic-browsing-pagespeed-score) fell out of Google's index after its 29 Aug crawl; Controls
+  1 and 3 (fix-meta-ad-tracking-2026, wix-migration-cost) were rewritten in the not-indexed
+  checkpoint pass. The three test titles stay. Follow-up tracking moves to
+  docs/research/article-checkpoints-log.md.

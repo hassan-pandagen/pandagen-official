@@ -19,18 +19,13 @@ const postFAQs = blogPosts.find(p => p.id === "agentic-browsing-pagespeed-score"
 const RelatedPosts = lazyLoad(() => import("@/components/ui/RelatedPosts"));
 const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 
-// TITLE PILOT (4 Oct 2026). The <title>, og:title and twitter:title below are a
-// test page in the 3-page title pilot logged in
-// docs/research/seo-skill-pack-audit-2026-10-04/TITLE_PILOT.md. The headline in
-// the JSON-LD and blog.ts keep the old title on purpose: only the search title is
-// under test. Once the redesign deploys, leave this title, the description and
-// the body alone until the 28-day read. To revert, restore the old title from
-// the ledger.
+// 30 Nov 2026: the 4 Oct title pilot is closed (see TITLE_PILOT.md). This title stays and
+// the JSON-LD headline and the blog card now use it too.
 const pilotTitle = "Lighthouse Agentic Browsing Score: The 3 Checks and Fixes";
 
 export const metadata: Metadata = {
     title: pilotTitle,
-    description: "A source-linked guide to Lighthouse's experimental Agentic Browsing checks, their limits, and a dated PandaCodeGen snapshot.",
+    description: "What Lighthouse's Agentic Browsing score checks, why builder-heavy sites fail it, and how to fix each check, with our dated test results.",
     alternates: { canonical: "/blog/agentic-browsing-pagespeed-score" },
     keywords: [
         "agentic browsing",
@@ -70,7 +65,7 @@ const articleSchema = {
         {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/agentic-browsing-pagespeed-score#article",
-            "headline": "Lighthouse Agentic Browsing Checks Explained (2026)",
+            "headline": pilotTitle,
             "description": "A source-linked guide to Lighthouse's experimental Agentic Browsing category, its pass ratio, WebMCP requirements, and a dated PandaCodeGen snapshot.",
             "image": ogImageUrlForPath("/blog/agentic-browsing-pagespeed-score"),
             "datePublished": "2026-06-19T00:00:00-05:00",
@@ -119,7 +114,7 @@ const articleSchema = {
             "@type": "WebPage",
             "@id": "https://www.pandacodegen.com/blog/agentic-browsing-pagespeed-score#webpage",
             "url": "https://www.pandacodegen.com/blog/agentic-browsing-pagespeed-score",
-            "name": "Lighthouse Agentic Browsing Checks Explained (2026)",
+            "name": pilotTitle,
             "description": "What Lighthouse's experimental Agentic Browsing category checks, what its pass ratio does not prove, and a dated PandaCodeGen snapshot.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-06-19T00:00:00-05:00",
