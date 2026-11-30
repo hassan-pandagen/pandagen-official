@@ -271,6 +271,18 @@ export default function WebsiteRebuildCostPage() {
                         and the platform-move path in the{" "}
                         <Link href="/blog/website-migration-cost-2026" className={linkClass}>website migration cost guide</Link>.
                     </BlogText>
+                    <h3 className="mt-8 text-xl font-bold text-charcoal">Answer the two questions, then read your cell</h3>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[620px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4"></th><th className="p-4">The structure still fits the business</th><th className="p-4">The business has outgrown the structure</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">The platform is the problem</td><td className="p-4">Migration: move it and keep it recognizable</td><td className="p-4">Rebuild: new platform, new structure, new design</td></tr>
+                                <tr><td className="p-4 font-bold">The platform is fine</td><td className="p-4">Redesign, if only the look has gone stale</td><td className="p-4">Restructure and redesign on the platform you have</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
 
                     <BlogHeader id="cost-drivers">Seven line items that drive rebuild cost</BlogHeader>
                     <BlogText>
@@ -453,6 +465,47 @@ export default function WebsiteRebuildCostPage() {
                         is missing before kickoff. We walk through how those phases stack up in{" "}
                         <Link href="/blog/how-long-does-a-custom-website-take" className={linkClass}>how long a custom website takes to build</Link>.
                     </BlogText>
+                    <h3 className="mt-8 text-xl font-bold text-charcoal">What you bring</h3>
+                    <BlogText>
+                        A rebuild moves at the speed of the decisions and content on your side, and late content and
+                        slow sign-offs are the delays that hurt most. Have these ready before kickoff, so the schedule
+                        depends on the work, not on waiting:
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "A content audit: which pages stay, merge, move or go.",
+                            "Brand files: logo, colours, fonts and the photos you own.",
+                            "Access to the current site, hosting, domain and analytics.",
+                            "One named decision-maker who can approve each stage.",
+                            "A feedback turnaround you can keep, agreed in writing.",
+                        ]}
+                    />
+                    <BlogText>
+                        If the new site has to support bookings, orders or approvals, write those steps down first.{" "}
+                        <Link href="/blog/how-to-document-business-workflows" className={linkClass}>How to document a business workflow</Link>{" "}
+                        shows the format.
+                    </BlogText>
+                    <h3 className="mt-8 text-xl font-bold text-charcoal">A phased plan, with what each phase must produce</h3>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[620px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Phase</th><th className="p-4">What happens</th><th className="p-4">Evidence before the next phase starts</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Discovery</td><td className="p-4">Goals, content audit, access</td><td className="p-4">Signed scope and a content inventory</td></tr>
+                                <tr><td className="p-4 font-bold">Structure</td><td className="p-4">Sitemap and navigation</td><td className="p-4">An approved sitemap</td></tr>
+                                <tr><td className="p-4 font-bold">Design</td><td className="p-4">Layouts for each page type</td><td className="p-4">Signed-off layouts</td></tr>
+                                <tr><td className="p-4 font-bold">Build</td><td className="p-4">Templates, editor, forms and integrations</td><td className="p-4">A staging site where every template works</td></tr>
+                                <tr><td className="p-4 font-bold">Content and redirects</td><td className="p-4">Content moved in, redirect map written</td><td className="p-4">Every old address has a planned destination</td></tr>
+                                <tr><td className="p-4 font-bold">Testing and launch</td><td className="p-4">Forms, speed, accessibility and redirects checked</td><td className="p-4">The launch checklist passed</td></tr>
+                                <tr><td className="p-4 font-bold">After launch</td><td className="p-4">The support period</td><td className="p-4">Search Console watched, issues closed</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        The plan has no week counts on purpose. Ask your provider for a dated schedule built on these
+                        phases, with your own deadlines in it.
+                    </BlogText>
 
                     <BlogHeader id="hidden-costs">Hidden costs to make explicit</BlogHeader>
                     <BlogText>
@@ -463,7 +516,7 @@ export default function WebsiteRebuildCostPage() {
                     <BlogList
                         items={[
                             "Content decisions, missing assets, data cleanup and translation. A new sitemap often calls for pages that never existed on the old site, and writing those from scratch is a different job from migrating copy.",
-                            "Extra design revision rounds, and what triggers them. A stakeholder who was not in the first reviews asking for changes afterwards is a common cause, and it is a scope change rather than a defect.",
+                            "Extra design revision rounds, and what triggers them. A stakeholder who was not in the first reviews asking for changes afterwards is a common cause, and it's a scope change, not a defect.",
                             "Information architecture rework after development starts. If testing or internal feedback moves the navigation model mid-build, agree upfront how that gets re-quoted.",
                             "Brand asset gaps. A reimagined design frequently needs photography, iconography or logo files in formats and resolutions the business does not currently hold.",
                             "Provider plans, licenses, usage and transaction costs, plus internal review, legal, training and change management time.",
