@@ -264,9 +264,12 @@ export default function WixMigrationCostPage() {
                     <BlogText>
                         Price a Wix site by its distinct layouts, not its page count. We learned this scoping and
                         rebuilding a magazine published on Wix, with eight content categories, on Next.js with Sanity
-                        as the editor. The page count was never the problem. Wix lets you place elements anywhere on a canvas,
-                        which is why it&apos;s pleasant to write in, and it means two pages that look alike often share
-                        nothing underneath. Page after page that seemed templated turned out to be one of a kind.
+                        as the editor. The page count was never the problem.
+                    </BlogText>
+                    <BlogText>
+                        Wix lets you place elements anywhere on a canvas, which is why it&apos;s pleasant to write in,
+                        and it means two pages that look alike often share nothing underneath. Page after page that
+                        seemed templated turned out to be one of a kind.
                     </BlogText>
                     <BlogText>
                         So an honest estimate counts the genuinely different layouts, then decides which of them
@@ -319,8 +322,8 @@ export default function WixMigrationCostPage() {
                         Console before the new structure is designed, not after.
                     </BlogText>
                     <BlogText>
-                        One Wix detail catches people out: redirects you set up inside Wix only work while Wix answers
-                        for your domain. Once the domain points at the new host, every redirect has to exist there
+                        One Wix detail catches people out: redirects you set up in Wix&apos;s URL Redirect Manager only
+                        work while Wix answers for your domain. Once the domain points at the new host, every redirect has to exist there
                         instead. Google&apos;s site-move guide says to use permanent redirects and keep them &ldquo;for
                         as long as possible, generally at least 1 year.&rdquo; If your domain stays the same, you don&apos;t
                         need Search Console&apos;s Change of Address tool; submit the new sitemap and watch Search Console
@@ -347,7 +350,10 @@ export default function WixMigrationCostPage() {
                     <BlogText>
                         A Wix migration takes about 1 to 2 weeks for a site of up to 7 pages, and about 2 to 4 weeks
                         for 8 to 20 pages with a full redirect map. Bigger sites with stores or bookings get a dated
-                        schedule after scoping. The biggest variables are how many distinct layouts hide behind the
+                        schedule after scoping.
+                    </BlogText>
+                    <BlogText>
+                        The biggest variables are how many distinct layouts hide behind the
                         pages and how quickly you can review. Your Wix site stays live the whole time; only the switch
                         at the end is visible to customers.
                     </BlogText>

@@ -21,6 +21,7 @@ export default function Page() {
     <p>At Panda Patches, I led the engineering work on a system that replaced spreadsheet processes. I spoke with sales agents, production staff and the people who digitize artwork and create mockups. Each group knew a part of the order journey. Seeing those steps together helped us decide what information to carry through the order and when to tell the next person it was ready.</p>
     <p>Panda Patches is owned by my PandaCodeGen co-founder, Imran Raza Ladhani. I described this part of the work in <a href={source.url}>{source.publication}</a> when it asked how teams prevent critical knowledge gaps. <Link href="/work/panda-patches">See the founder-affiliated Panda Patches project</Link>.</p>
     <h2>What should go in a workflow note or SOP?</h2>
+    <p>A workflow note or SOP should record five things for each step: what starts it, the information needed, who owns it and what happens next, what happens when it goes wrong, and how you&apos;ll know it worked. A simple process map or flowchart of the handoffs helps, but the written note comes first.</p>
     <GuideTable caption="A sample workflow note for an artwork handoff" headers={["Record", "Example to test"]} rows={[
       ["Starting event", "Customer confirms the artwork and order details."],
       ["Information needed", "The approved file, order reference and any special instructions."],

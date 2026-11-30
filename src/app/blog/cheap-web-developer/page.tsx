@@ -360,7 +360,9 @@ export default function CheapWebDeveloperPage() {
           <BlogText>
             Protect your existing search traffic by getting the redirect work into the quote. Every page
             address that changes needs a permanent 301 redirect to its closest relevant new page, not the
-            homepage. Google&apos;s site-move guide says to keep
+            homepage.
+          </BlogText>
+          <BlogText> Google&apos;s site-move guide says to keep
             those redirects &ldquo;for as long as possible, generally at least 1 year&rdquo; and to avoid
             chains of redirects. If a quote doesn&apos;t mention redirects, ask, because missing ones cost
             you traffic weeks after launch. For the full checklist, see{" "}

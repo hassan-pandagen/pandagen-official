@@ -76,6 +76,7 @@ export const stackGuidePosts: StackGuidePost[] = [
     faqs: [
       { question: "Who should help document a workflow?", answer: "Invite everyone who performs or receives a handoff, including the people who handle exceptions. Have them walk through a real job using information they are allowed to share." },
       { question: "How do you tell if a workflow is ready to automate?", answer: "Test whether staff can name the trigger, required information, owner, next action and exception path. Use a normal case and a failure case to check that the rules make sense. If they can't explain the failure case, it isn't ready yet." },
+      { question: "What is the difference between a workflow and an SOP?", answer: "A workflow is the sequence of steps and handoffs that gets a job done. An SOP, a standard operating procedure, is the written instructions for doing those steps the same way every time. A good workflow note does both: it shows who hands what to whom, and how each step is done." },
       { question: "Do we need special software to document a workflow?", answer: "No. Start with a shared document or spreadsheet your team can open. The goal is to get the steps out of people's heads and written down so you can test them. Choose software later, once the process is clear." },
     ],
     date: "Nov 18",
