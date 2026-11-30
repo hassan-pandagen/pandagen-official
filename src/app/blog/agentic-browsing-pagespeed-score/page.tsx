@@ -52,7 +52,7 @@ export const metadata: Metadata = {
         description: "What the experimental Lighthouse category checks, what its pass ratio does not prove, and a dated PandaCodeGen snapshot.",
         type: "article",
         publishedTime: "2026-06-19T00:00:00-05:00",
-        modifiedTime: "2026-11-20T00:00:00-05:00",
+        modifiedTime: "2026-11-30T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/agentic-browsing-pagespeed-score",
         images: [ogImageForPath("/blog/agentic-browsing-pagespeed-score")],
@@ -74,7 +74,7 @@ const articleSchema = {
             "description": "A source-linked guide to Lighthouse's experimental Agentic Browsing category, its pass ratio, WebMCP requirements, and a dated PandaCodeGen snapshot.",
             "image": ogImageUrlForPath("/blog/agentic-browsing-pagespeed-score"),
             "datePublished": "2026-06-19T00:00:00-05:00",
-            "dateModified": "2026-11-20T00:00:00-05:00",
+            "dateModified": "2026-11-30T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -123,7 +123,7 @@ const articleSchema = {
             "description": "What Lighthouse's experimental Agentic Browsing category checks, what its pass ratio does not prove, and a dated PandaCodeGen snapshot.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-06-19T00:00:00-05:00",
-            "dateModified": "2026-11-20T00:00:00-05:00",
+            "dateModified": "2026-11-30T00:00:00-05:00",
             "inLanguage": "en-US"
         },
     ]
@@ -148,7 +148,7 @@ export default function AgenticBrowsingPage() {
                             <span className="font-serif italic text-cognac">What They Actually Prove</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
-                            AI assistants that browse for a buyer can only book, buy or recommend from a page they can read and use. In May 2026 the Chrome team documented an experimental Lighthouse category called Agentic Browsing. It does not give you a 0-to-100 score. It tells you how many checks passed out of how many, and what each one found. This guide covers what those checks actually measure, and what they cannot tell you: whether you will rank, whether an AI will recommend you, whether people will complete a purchase, or whether you will sell more.
+                            Lighthouse&apos;s Agentic Browsing category checks whether an AI agent can read and use your page: a well-formed accessibility tree, a layout that holds still and an llms.txt file, plus WebMCP checks most sites haven&apos;t set up. It reports checks passed, such as 2 of 3, not a 0-to-100 score. It doesn&apos;t measure rankings, AI recommendations or sales. Here&apos;s what each check proves, and what it can&apos;t.
                         </p>
                         <BlogAuthor
                             postId="agentic-browsing-pagespeed-score" published="2026-06-19"
@@ -425,11 +425,13 @@ export default function AgenticBrowsingPage() {
                     <BlogHeader id="the-three-checks">Which three checks make up the score?</BlogHeader>
 
                     <BlogText>
-                        {/* 8 Oct 2026: Lighthouse 13.5.0 (18 Sep 2026) added ard-schema as a seventh audit. */}
-                        Seven audits now sit in the category, and most sites are scored on three of them. Lighthouse
+                        {/* 8 Oct 2026: Lighthouse 13.5.0 (18 Sep 2026) added ard-schema as a seventh audit.
+                            30 Nov 2026: PSI API run on pandacodegen.com reports Lighthouse 13.6.0, same seven audits. */}
+                        Seven audits sit in the category, and most sites are scored on three of them. Lighthouse
                         13.5.0, released September 18, 2026, added a seventh that checks an ai-catalog.json file. We
-                        confirmed the count against the PageSpeed Insights API on 29 August and again on 8 October
-                        2026, not from other write-ups, several of which disagree about whether the denominator is
+                        confirmed the count against the PageSpeed Insights API on 29 August, 8 October and again on
+                        30 November 2026, when it was running Lighthouse 13.6.0 with the same seven audits. We
+                        checked it ourselves, not from other write-ups, several of which disagree about whether the denominator is
                         three or four. It isn&apos;t fixed: the three WebMCP audits and the new ai-catalog.json audit
                         report &ldquo;not applicable&rdquo; on any site that hasn&apos;t set them up, which today is
                         nearly every site, so those drop out of the count and the remaining three are what you are
@@ -440,7 +442,7 @@ export default function AgenticBrowsingPage() {
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">
                                 Audits returned by the PageSpeed Insights API under the agentic-browsing category,
-                                verified 29 August 2026 and rechecked 8 October 2026. Audit identifiers are Google&apos;s own.
+                                verified 29 August 2026, rechecked 8 October and 30 November 2026 (Lighthouse 13.6.0). Audit identifiers are Google&apos;s own.
                             </caption>
                             <thead>
                                 <tr className="border-b border-stone-300">
