@@ -19,6 +19,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "why-competitor-outranks-you";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
+// 30 Nov 2026: checkpoint pass. Google crawled this and chose not to index it. Answer-first
+// openers, a local (map results) section from Google's own local ranking page, the booking
+// figures now carry the ad-spend note, FAQs rebuilt from buyer questions.
 const title = "Why Does My Competitor Outrank Me? Find the Gap and Fix It";
 const description =
     "Every search a competitor wins is a customer who never sees you. Find which of seven gaps is costing you, and the fix for each, with one school's rebuild.";
@@ -42,7 +45,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-02-15",
-        modifiedTime: "2026-11-20",
+        modifiedTime: "2026-11-30",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/why-competitor-outranks-you")],
@@ -59,6 +62,7 @@ const sources = [
     // 8 Oct 2026: the "July 2026 guidance" in the AI section is this guide (last updated 2026-07-10). The ai-features page above was last updated 2025-12-10.
     { name: "Google: optimizing for generative AI features", url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" },
     { name: "Bing AI Performance", url: "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" },
+    { name: "Google Business Profile: how Google determines local ranking", url: "https://support.google.com/business/answer/7091" },
 ];
 
 const articleSchema = {
@@ -71,7 +75,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/why-competitor-outranks-you"),
             description,
             datePublished: "2026-02-15",
-            dateModified: "2026-11-20",
+            dateModified: "2026-11-30",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -135,12 +139,13 @@ export default function WhyCompetitorOutranksYouPage() {
                             Why Does My Competitor Outrank Me? <span className="italic text-cognac">Find the Actual Gap</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Every search your competitor wins is a customer who finds them first and may never
-                            see you. A competitor outranks you because of a gap in one of seven comparable areas: query intent, content depth, crawl and indexing health, links, page experience, entity signals, or something that changed outside your site. Ranking below someone tells you that a difference exists; it does not tell you which of the seven it is. Hold everything steady and change one thing at a time: the same search, the same
-                            place, the same device, the same day, the same kind of result. Then make the smallest fix
-                            your evidence actually supports. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
+                            Your competitor outranks you because of a gap in one of seven areas: how well the page
+                            matches the search, the content, whether Google can crawl and index it, internal links,
+                            reputation and reviews, page experience, or a change outside your site. Find which one by
+                            comparing the same search, place, device and day, then fix the smallest thing the evidence
+                            supports. Every search they win is a customer who may never see you.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Updated November 20, 2026. Google and Bing guidance reviewed October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Updated November 30, 2026. Google and Bing guidance reviewed October 8, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="why-competitor-outranks-you" />
@@ -153,10 +158,10 @@ export default function WhyCompetitorOutranksYouPage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "Google uses many systems and signals; no public audit can assign a universal percentage to each cause.",
-                                "Your CMS or framework is not an automatic ranking advantage or penalty.",
-                                "Search Console is the source of truth for your Google Search performance; competitor-tool traffic is an estimate.",
-                                "AI citations and classic rankings are related discovery surfaces, not one interchangeable score.",
+                                "A competitor usually wins on one gap, not everything: find which of the seven it is before you change anything.",
+                                "Your website platform isn't an automatic ranking advantage or penalty.",
+                                "Trust your own Search Console data. Competitor traffic figures from SEO tools are estimates.",
+                                "For Google Maps results, reviews, your Business Profile and distance matter as much as the website.",
                             ]}
                         />
                     </section>
@@ -178,7 +183,10 @@ export default function WhyCompetitorOutranksYouPage() {
 
                     <BlogHeader id="evidence-first">Start with evidence, not a platform verdict</BlogHeader>
                     <BlogText>
-                        Record what you actually saw before you theorize about why. The query, the locale, the device, the date and the result type, then your own Search Console and analytics data, then the indexing and manual-action checks. Label every competitor visibility, link or traffic number as an estimate, because nobody outside their analytics can see the real figure.
+                        Start by recording exactly what you saw: the search, the country and language, the device, the
+                        date and the kind of result. Then check your own Search Console data and your indexing. Treat any
+                        competitor traffic or link number from an SEO tool as an estimate, because nobody outside their
+                        analytics can see the real figure.
                     </BlogText>
                     <BlogList
                         items={[
@@ -202,8 +210,8 @@ export default function WhyCompetitorOutranksYouPage() {
 
                     <h3 id="intent" className="mb-4 mt-8 text-2xl font-bold text-charcoal">1. Query intent and result format</h3>
                     <BlogText>
-                        The competitor&apos;s page may better match the task behind the query or the format currently
-                        shown, such as a local result, product result, guide, comparison or video. Compare the actual
+                        Your competitor&apos;s page may simply match the search better: the task behind it, or the
+                        format Google shows for it, such as a local result, product result, guide, comparison or video. Compare the actual
                         page purpose, completeness and freshness needed for that query. Do not copy its word count or
                         headings by default.
                     </BlogText>
@@ -251,6 +259,13 @@ export default function WhyCompetitorOutranksYouPage() {
                         the same things about yourself everywhere. Check whether each source is any good and whether
                         it is actually about your topic. Google identifies links created mainly to manipulate rankings as link spam, so a
                         gap analysis is not permission to buy or automate links.
+                    </BlogText>
+                    <BlogText>
+                        If the competitor beats you in the map results, the website is only part of it. Google says local
+                        results are based mainly on three things: relevance, distance and prominence. Prominence includes
+                        your reviews and how well known the business is. Check that your Google Business Profile has the
+                        right categories, hours and address, and ask real customers for reviews. You can&apos;t change
+                        the distance from the searcher.
                     </BlogText>
 
                     <h3 id="experience" className="mb-4 mt-8 text-2xl font-bold text-charcoal">6. Page experience and task completion</h3>
@@ -318,11 +333,13 @@ export default function WhyCompetitorOutranksYouPage() {
                     <BlogHeader id="links">Links: compare page-level evidence, not a vendor score</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            If a competitor consistently outranks you on commercial queries and your content and
-                            technical evidence look comparable, its page-level link evidence is worth investigating.
-                            That does not make links the proven cause: Google uses many systems and does not publish a
-                            universal weight you can apply to this query. What will not explain it is the number most
-                            tools put in front of you:{" "}
+                            Compare links page by page, not by a vendor score. If your content and technical health
+                            match the competitor&apos;s, look at the links pointing at the exact page that outranks you.
+                            That still doesn&apos;t prove links are the cause, because Google doesn&apos;t publish a
+                            weight for them.
+                        </BlogText>
+                        <BlogText>
+                            What won&apos;t explain it is the number most tools show you:{" "}
                             <strong>&quot;Domain Authority&quot; is a third-party estimate, not a Google metric.</strong>{" "}
                             Google has said repeatedly that it does not use domain authority. Its ranking systems guide
                             says they are designed to work at the level of individual pages, though site-wide signals
@@ -354,10 +371,9 @@ export default function WhyCompetitorOutranksYouPage() {
 
                     <BlogHeader id="cms">Does framework choice create an automatic Google advantage?</BlogHeader>
                     <BlogText>
-                        Google&apos;s public guidance does not grant a framework-wide ranking bonus. WordPress, Webflow,
-                        Shopify and custom applications can each publish crawlable, useful and fast pages, or fail to
-                        do so. Diagnose rendered output and user experience on representative routes. Migrate only
-                        when measured requirements remain blocked and the business case justifies migration risk.
+                        No. Google doesn&apos;t give any platform a ranking bonus. WordPress, Webflow, Shopify and custom
+                        sites can all publish crawlable, useful, fast pages, or fail to. Check what your real pages
+                        deliver, and move platforms only when the current one blocks something the business needs.
                     </BlogText>
                     <BlogText>
                         Platform-level diagnostics for the common cases are here:{" "}
@@ -379,7 +395,10 @@ export default function WhyCompetitorOutranksYouPage() {
                     <BlogText>
                         Google&apos;s July 2026 guidance says its existing SEO fundamentals apply to AI Overviews and AI
                         Mode, with no additional technical requirement or special schema needed. Eligible pages must be
-                        indexed and able to show a snippet, but inclusion is not guaranteed. Google's advice is ordinary: let crawlers reach the page, link to it from your own site, make it
+                        indexed and able to show a snippet, but inclusion is not guaranteed.
+                    </BlogText>
+                    <BlogText>
+                        Google's advice is ordinary: let crawlers reach the page, link to it from your own site, make it
                         decent to use, put the important things in text rather than an image, support them with media,
                         and keep your structured data matching what a visitor can actually see.
                     </BlogText>
@@ -404,7 +423,9 @@ export default function WhyCompetitorOutranksYouPage() {
 
                     <BlogHeader id="audit-workflow">A practical competitor-gap workflow</BlogHeader>
                     <BlogText>
-                        One query-page pair at a time, with a dated snapshot. Validate it in Search Console, inspect the rendered URL, classify the gap against the seven evidence groups, then separate what you observed from what you estimated, inferred and still do not know. One bounded change, one primary metric, guardrails, and an evidence-appropriate wait before you judge it.
+                        Work on one search and one page at a time. Save a dated snapshot of the results, check your page in
+                        Search Console, decide which of the seven gaps applies, then make one change and measure one
+                        number. Give the change time to show up before you judge it.
                     </BlogText>
                     <BlogList
                         items={[
@@ -424,6 +445,8 @@ export default function WhyCompetitorOutranksYouPage() {
                         the evidence? How much work is it? Can you undo it if it goes wrong? What could it break? Fix
                         anything keeping pages out of the index first, then the serious technical faults. After that,
                         work on whether the page really answers the search, and on the content itself.
+                    </BlogText>
+                    <BlogText>
                         Treat migrations as higher-risk interventions that require URL inventories, redirects,
                         rendered-output parity, monitoring and rollback. The controls behind that are described in{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline">
@@ -443,7 +466,9 @@ export default function WhyCompetitorOutranksYouPage() {
                     <BlogText data-speakable="true">{ASAM_SEARCH_EVIDENCE.summary}</BlogText>
                     <BlogText>
                         The bookings are a separate measurement from the search screenshots, and we keep them apart.{" "}
-                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} The full project, including
+                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult}{" "}
+                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote} So the website isn&apos;t the only
+                        cause. The full project, including
                         how its ads were fixed, is in the{" "}
                         <Link href="/work/a-step-above-medical" className="text-cognac hover:underline">
                             A Step Above Medical case study
@@ -456,7 +481,10 @@ export default function WhyCompetitorOutranksYouPage() {
                         crawl and indexing faults, pages that don&apos;t answer the search, internal links, and the
                         pages that take bookings or orders. When the website itself is what holds the business
                         back, such as no online booking, slow pages or staff doing by hand what the site should do,
-                        we rebuild it. For training providers that means{" "}
+                        we rebuild it.
+                    </BlogText>
+                    <BlogText>
+                        For training providers that means{" "}
                         <Link href="/services/training-business-websites" className="text-cognac hover:underline">
                             a website and booking system in one project
                         </Link>

@@ -2144,7 +2144,7 @@ export const blogPosts: BlogPost[] = [
     cardStat: "7",
     cardStatLabel: "Evidence groups to compare",
     title: "Why Does My Competitor Outrank Me? Find the Gap and Fix It",
-    excerpt: "Seven gaps that let a competitor win the searches your customers make, the fix for each, and what a rebuild changed for one training school.",
+    excerpt: "Seven gaps that let a competitor win the searches your customers make, how to tell which one it is, the fix for each, and what a rebuild changed for one training school.",
     category: "SEO",
     readTime: "11 min",
     date: "Feb 15",
@@ -2152,36 +2152,17 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'ranking',
-    lastModified: "2026-11-20",
+    lastModified: "2026-11-30",
     faqs: [
-      {
-        question: "Why does my competitor rank higher on Google than me?",
-        answer: "Compare the exact query, locale, device, date and result type, then audit intent fit, content evidence, crawl and index health, internal architecture, reputation, page experience and market changes. Google's systems use many signals, so no public audit can assign one universal cause."
-      },
-      {
-        question: "Does framework choice create an automatic Google advantage?",
-        answer: "Google's public guidance does not grant a framework-wide ranking bonus. Evaluate the rendered page, useful content, crawlability, links and experience. WordPress and custom sites can each satisfy or fail those requirements."
-      },
-      {
-        question: "Do ChatGPT and Bing also prefer fast websites?",
-        answer: "AI products have different retrieval, indexing and citation behavior. Fast, accessible pages can improve user experience, but no universal speed threshold guarantees inclusion. Use current provider controls and measure supported citations separately from classic rankings."
-      },
-      {
-        question: "How much more does WordPress hosting cost compared to coded websites?",
-        answer: "There is no universal difference. Compare current quotes for the actual traffic, storage, build, compute, CDN, database, email, monitoring, security, backup, maintenance and support requirements. Do not assume one platform is permanently free."
-      },
-      {
-        question: "Can I improve WordPress SEO without rebuilding my site?",
-        answer: "Often. Improve the measured content, technical, architecture, link or page-experience gap on the current site first. Migrate only when verified requirements remain blocked and the value justifies search, operational and cutover risk."
-      },
-      {
-        question: "Is a competitor outranking me costing me customers?",
-        answer: "Usually, yes. People searching for what you sell tend to contact the businesses they find first. Check which of your queries and pages lost position in Search Console, then find the gap: intent, content, crawl and indexing, internal links, reputation, page experience, or a market change."
-      },
-      {
-        question: "When does a competitor gap mean I need a new website?",
-        answer: "Only when the current site blocks something the business needs, such as online booking and payment, pages Google can render and index, or a site staff can update without a developer. Fix content, links and indexing first when those are the gap."
-      },
+      { question: "Why does my competitor rank higher on Google than me?", answer: "Your competitor ranks higher because of a gap in one of seven areas: how well the page matches the search, the content, crawling and indexing, internal links, reputation and reviews, page experience, or a change outside your site. Compare the same search, place, device and day to find which one." },
+      { question: "Why does my competitor show up in Google Maps and I don't?", answer: "Google says local results depend mainly on relevance, distance and prominence. Make sure your Google Business Profile has the right categories, hours and address, and ask real customers for reviews, which count toward prominence. You can't change the searcher's distance, but you can control the rest." },
+      { question: "Is a competitor outranking me costing me customers?", answer: "Usually, yes. People searching for what you sell tend to contact the businesses they find first. Check which of your searches and pages lost position in Search Console, then find which gap explains it before you change anything." },
+      { question: "How long does it take to outrank a competitor?", answer: "It depends on the gap. Fixing a crawl or indexing fault can show once Google recrawls the page. Better content takes longer to be judged, and a link or reputation gap is the slowest to close. Nobody can promise a date, because Google controls rankings." },
+      { question: "Can I see how much traffic my competitor gets?", answer: "Not exactly. SEO tools estimate a competitor's traffic from samples and assumed click rates, so treat their numbers as rough guides. Only your own Search Console and analytics show real figures, and only for your site." },
+      { question: "Does framework choice create an automatic Google advantage?", answer: "No. Google doesn't give any platform a ranking bonus. WordPress, Webflow, Shopify and custom sites can all publish crawlable, useful, fast pages, or fail to. Judge your real pages, not the platform's reputation." },
+      { question: "Can I improve my SEO without rebuilding my site?", answer: "Often, yes. Fix the gap you found on the current site first: the content, crawling and indexing, internal links or page experience. Rebuild only when the site blocks something the business needs and the gain is worth the risk of moving." },
+      { question: "When does a competitor gap mean I need a new website?", answer: "Only when the current site blocks something the business needs, such as online booking and payment, pages Google can render and index, or a site your staff can update without a developer. Fix content, links and indexing first when those are the gap." },
+      { question: "Do ChatGPT and Bing also prefer fast websites?", answer: "AI search tools find and quote pages differently from Google's rankings. A fast, accessible page helps visitors, but no speed score guarantees an AI citation. Make sure AI crawlers can read your main content as text, and track AI citations separately from rankings." },
     ]
   },
   {
