@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
 
@@ -646,8 +646,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     </section>
 
                     {/* FAQs */}
-                    <BlogHeader id="faqs">Frequently Asked Questions About Website Builders for GoHighLevel Agencies</BlogHeader>
-                    <FAQAccordion faqs={ghlBuilderFAQs} showHeading={false} />
+                    <BlogFaq faqs={ghlBuilderFAQs} heading="Frequently Asked Questions About Website Builders for GoHighLevel Agencies" id="faqs" />
 
                 </div>
             </section>

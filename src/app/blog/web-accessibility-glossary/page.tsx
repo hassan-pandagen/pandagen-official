@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogHighlight, BlogAuthor, StatCard } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { finding } from "@/data/research-facts";
 import type { Metadata } from "next";
@@ -1230,8 +1230,7 @@ export default function WebAccessibilityGlossaryPage() {
                             </CalModalButton>
                         </section>
 
-                        <h2 className="mb-6 mt-16 font-serif text-3xl text-charcoal">Frequently asked questions</h2>
-                        <FAQAccordion faqs={postFAQs} showHeading={false} />
+                        <BlogFaq faqs={postFAQs} heading="Frequently asked questions" />
 
                         <p className="mt-10 leading-relaxed text-stone-600">
                             For the measured picture behind the figures quoted here, read{" "}

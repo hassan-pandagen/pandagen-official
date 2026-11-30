@@ -16,7 +16,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
 
@@ -745,7 +745,7 @@ export default function LeavingWebflow2026Page() {
                         </CalModalButton>
                     </div>
 
-                    {postFAQs.length > 0 && <FAQAccordion faqs={postFAQs} />}
+                    {postFAQs.length > 0 && <BlogFaq faqs={postFAQs} />}
 
                     <section className="mb-10 mt-10">
                         <h2 className="text-xl font-bold text-stone-900 mb-3">Related Reading</h2>

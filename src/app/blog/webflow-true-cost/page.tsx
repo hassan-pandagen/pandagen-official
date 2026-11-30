@@ -9,7 +9,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogText } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { spec } from "@/data/spec-facts";
 
@@ -264,7 +264,7 @@ export default function WebflowTrueCostPage() {
                         Keep the decisions separate: this page covers ongoing cost. Our <Link href="/blog/webflow-migration-cost" className={sourceLinkClass}>Webflow migration cost guide</Link> covers a one-time move; <Link href="/blog/webflow-vs-custom-website" className={sourceLinkClass}>Webflow versus a custom website</Link> compares operating requirements. If you need someone to do the work, see our <Link href="/services/webflow" className={sourceLinkClass}>Webflow optimization and migration services</Link>. A build quote and a subscription price answer different questions.
                     </BlogText>
 
-                    {postFAQs.length > 0 && <><BlogHeader id="faq">Webflow cost questions</BlogHeader><FAQAccordion faqs={postFAQs} showHeading={false} /></>}
+                    <BlogFaq faqs={postFAQs} heading="Webflow cost questions" id="faq" />
                     <BlogHeader id="sources">Sources and method</BlogHeader>
                     <BlogText>We checked the official pages below on September 25, 2026. The worked budget is our illustrative calculation, not a survey of customer bills. We also sell website services, so compare our proposed work and ongoing costs with keeping your existing platform.</BlogText>
                     <ul className="mb-12 space-y-3 text-sm text-stone-600">{sources.map((source) => <li key={source.url}><a href={source.url} className={sourceLinkClass}>{source.name}</a></li>)}</ul>

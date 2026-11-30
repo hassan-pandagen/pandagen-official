@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogHeader, BlogText, BlogList, BlogHighlight, BlogQuote, BlogAuthor, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { asOf, spec, amount } from "@/data/spec-facts";
 import type { Metadata } from "next";
@@ -799,7 +799,7 @@ export default function NextjsHostingZeroCostPage() {
                     </blockquote>
 
                     {/* FAQ Section */}
-                    {hostingFAQs.length > 0 && <FAQAccordion faqs={hostingFAQs} />}
+                    {hostingFAQs.length > 0 && <BlogFaq faqs={hostingFAQs} />}
 
                     {/* Related Posts */}
                     <TopicUpLink postId="nextjs-hosting-zero-cost" />

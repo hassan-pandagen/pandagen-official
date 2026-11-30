@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { finding } from "@/data/research-facts";
 
@@ -398,8 +398,7 @@ export default function WebAccessibilityStatistics2026Page() {
                         </CalModalButton>
                     </section>
 
-                    <BlogHeader>Frequently asked questions</BlogHeader>
-                    <FAQAccordion faqs={postFAQs} showHeading={false} />
+                    <BlogFaq faqs={postFAQs} heading="Frequently asked questions" />
 
                     <BlogText>
                         Related reading:{" "}

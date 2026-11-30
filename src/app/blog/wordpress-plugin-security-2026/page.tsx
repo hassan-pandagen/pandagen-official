@@ -9,7 +9,7 @@ import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
 import { spec, asOf } from "@/data/spec-facts";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import MoveOffer from "@/components/blog/MoveOffer";
 
@@ -619,7 +619,7 @@ export default function WordPressPluginSecurity2026Page() {
                         </CalModalButton>
                     </section>
 
-                    <FAQAccordion faqs={postFAQs} />
+                    <BlogFaq faqs={postFAQs} />
                     <MoveOffer platform="WordPress" />
 
                     <BlogText>

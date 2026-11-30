@@ -9,7 +9,7 @@ import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
 import { spec, asOf } from "@/data/spec-facts";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
@@ -558,7 +558,7 @@ export default function WooCommerceLowConversionRatePage() {
                         </CalModalButton>
                     </section>
 
-                    <FAQAccordion faqs={postFAQs} />
+                    <BlogFaq faqs={postFAQs} />
 
                     <BlogText>
                         Related reading:{" "}

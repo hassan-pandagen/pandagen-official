@@ -5,7 +5,7 @@
 .header h1 { font-family: var(--display), Impact, sans-serif; font-weight: 400; font-size: clamp(2.35rem, 5.2vw, 4.5rem); line-height: 1.08; letter-spacing: -.03em; max-width: 18ch; }
 .summary { font-size: 21px; line-height: 1.6; margin: 24px 0; }
 .body { font-size: 19px; line-height: 1.75; }
-.body h2, .faq h2 { font-family: var(--display), Impact, sans-serif; font-weight: 400; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.2; margin: 48px 0 22px; }
+.body h2 { font-family: var(--display), Impact, sans-serif; font-weight: 400; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.2; margin: 48px 0 22px; }
 .body h3 { font-size: 23px; line-height: 1.35; margin: 30px 0 14px; }
 .body p { margin: 20px 0; }
 .article a { color: #93401c; text-decoration: underline; text-underline-offset: 4px; }

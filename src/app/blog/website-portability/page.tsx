@@ -10,7 +10,7 @@ import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import ArticleContents from "@/components/blog/ArticleContents";
 import { BlogAuthor, BlogHeader, BlogList, BlogText } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import {
     ITEM_LABELS,
@@ -690,8 +690,7 @@ export default function WebsitePortabilityPage() {
                     </ol>
                     <p className="text-xs text-stone-500">Checked <time dateTime={PORTABILITY_CHECKED}>{PORTABILITY_CHECKED_LABEL}</time>.</p>
 
-                    <BlogHeader id="faqs">Questions about taking your website with you</BlogHeader>
-                    {postFAQs.length > 0 && <FAQAccordion faqs={postFAQs} showHeading={false} />}
+                    {postFAQs.length > 0 && <BlogFaq faqs={postFAQs} heading="Questions about taking your website with you" id="faqs" />}
                     <TopicUpLink postId={postId} />
 
                     <RelatedPosts currentPostId={postId} />

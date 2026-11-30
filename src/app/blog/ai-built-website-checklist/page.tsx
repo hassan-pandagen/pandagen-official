@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogHeader, BlogText, BlogList, BlogAuthor } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
 
@@ -305,7 +305,7 @@ export default function AiBuiltWebsiteChecklistPage() {
                     <BlogText>For a quicker start, try the <Link href="/" className={linkClass}>owner&apos;s checklist on our homepage</Link>, or ask us for a <Link href="/contact" className={linkClass}>free written check</Link> of your site.</BlogText>
 
                     <span id="faq" />
-                    <FAQAccordion faqs={postFAQs} />
+                    <BlogFaq faqs={postFAQs} />
                     <section id="summary" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-6">
                         <h2 className="text-2xl text-charcoal font-bold mb-3">Not sure whether your site passes?</h2>
                         <p className="text-stone-700 leading-relaxed mb-5">Send the URL, what the site should do and the check you could not complete. A founder will reply and explain the next step. Any paid work is scoped and quoted before it starts. You do not need to decide on a rebuild before getting in touch.</p>

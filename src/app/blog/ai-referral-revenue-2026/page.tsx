@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { asOf } from "@/data/spec-facts";
 import {
@@ -481,8 +481,7 @@ export default function AiReferralRevenuePage() {
                         </CalModalButton>
                     </section>
 
-                    <BlogHeader>Frequently asked questions</BlogHeader>
-                    <FAQAccordion faqs={postFAQs} showHeading={false} />
+                    <BlogFaq faqs={postFAQs} heading="Frequently asked questions" />
 
                     <BlogHeader>Method</BlogHeader>
                     <BlogText>

@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import ArticleContents from "@/components/blog/ArticleContents";
 import MoveOffer from "@/components/blog/MoveOffer";
@@ -573,12 +573,21 @@ export default function DiviThemeSlowPage() {
                         </CalModalButton>
                     </section>
 
-                    {postFAQs.length > 0 && <FAQAccordion faqs={postFAQs} />}
+                </article>
+
+                <BlogFaq
+                    faqs={postFAQs}
+                    heading="Divi questions, answered"
+                    guideLink={{ href: "#how-to-measure-the-problem", label: "See how to test a slow page" }}
+                    standalone
+                />
+
+                <div className="mx-auto max-w-3xl px-8 md:px-14">
                     <MoveOffer platform="WordPress and Divi" />
                     <TopicUpLink postId={postId} />
 
                     <RelatedPosts currentPostId={postId} />
-                </article>
+                </div>
             </main>
         </>
     );

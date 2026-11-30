@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogHeader, BlogText, BlogList, BlogHighlight, BlogQuote, BlogAuthor, StatCard, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
 
@@ -518,8 +518,7 @@ export default function WillMigratingHurtSeoPage() {
                         </div>
                     </div>
 
-                    <BlogHeader id="faq">Frequently Asked Questions</BlogHeader>
-                    <FAQAccordion faqs={seoMigrationFAQs} showHeading={false} />
+                    <BlogFaq faqs={seoMigrationFAQs} heading="Frequently Asked Questions" id="faq" />
 
                 </article>
             </section>

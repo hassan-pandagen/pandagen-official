@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { periods, platforms, source, latest, peak, first, fallFromPeak, groupShare, flatFor, year } from "@/data/market-share";
 
@@ -416,8 +416,7 @@ export default function CmsMarketShare2026Page() {
                         </CalModalButton>
                     </section>
 
-                    <BlogHeader>Frequently asked questions</BlogHeader>
-                    <FAQAccordion faqs={postFAQs} showHeading={false} />
+                    <BlogFaq faqs={postFAQs} heading="Frequently asked questions" />
 
                     <TopicUpLink postId={postId} />
 

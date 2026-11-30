@@ -9,15 +9,27 @@ export type FaqRow = { question: string; answer: string };
  * No shared `name`: it made opening one answer close an answer in another list on the
  * same page (code review, 10 Oct 2026). Rows open independently.
  */
-export default function FaqRows({ faqs, className = "" }: { faqs: FaqRow[]; className?: string }) {
+export default function FaqRows({
+  faqs,
+  className = "",
+  showNumbers = true,
+  openFirst = false,
+}: {
+  faqs: FaqRow[];
+  className?: string;
+  showNumbers?: boolean;
+  openFirst?: boolean;
+}) {
   return (
     <div className={`${styles.list} ${className}`} data-faq-list>
       {faqs.map((faq, index) => (
-        <details key={faq.question} className={styles.row}>
+        <details key={faq.question} className={styles.row} open={openFirst && index === 0}>
           <summary className={styles.question}>
-            <span className={styles.number} aria-hidden="true">
-              {String(index + 1).padStart(2, "0")}
-            </span>
+            {showNumbers && (
+              <span className={styles.number} aria-hidden="true">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+            )}
             <span className={styles.questionText}>
               {faq.question}
             </span>

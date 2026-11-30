@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogHeader, BlogText, BlogList, BlogHighlight, BlogAuthor, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
 
@@ -318,8 +318,7 @@ export default function WhatIsLlmsTxtPage() {
                         </Link>
                     </div>
 
-                    <BlogHeader id="faq">Frequently asked questions</BlogHeader>
-                    <FAQAccordion faqs={postFAQs} showHeading={false} />
+                    <BlogFaq faqs={postFAQs} heading="Frequently asked questions" id="faq" />
 
                     <div className="mt-12 pt-8 border-t border-stone-200">
                         <TopicUpLink postId="what-is-llms-txt" />

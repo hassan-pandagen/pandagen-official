@@ -11,7 +11,7 @@ import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
 import { datedFact, spec } from "@/data/spec-facts";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
@@ -683,7 +683,7 @@ export default function AiSearchVisibilityTracking() {
                         </div>
                     </div>
 
-                    <FAQAccordion faqs={postFAQs} />
+                    <BlogFaq faqs={postFAQs} />
 
                     <RelatedPosts currentPostId={postId} />
 

@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
 export const dynamic = "force-static";
@@ -471,8 +471,7 @@ export default function CheapWebDeveloperPage() {
             <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline">website migration cost breakdown</Link>.
           </BlogText>
 
-          <BlogHeader>Frequently Asked Questions</BlogHeader>
-          <FAQAccordion faqs={cheapDevFAQs} showHeading={false} />
+          <BlogFaq faqs={cheapDevFAQs} />
           <TopicUpLink postId="cheap-web-developer" />
 
           <RelatedPosts currentPostId="cheap-web-developer" />

@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { GOOGLE_UPDATES, UPDATE_STATS, REGISTER_START, REGISTER_UPDATED, inProgressUpdate, longDate } from "@/data/google-updates";
 import type { Metadata } from "next";
@@ -522,7 +522,7 @@ export default function GoogleAlgorithmUpdatesPage() {
                         </ol>
                     </section>
 
-                    {updateFAQs.length > 0 && <FAQAccordion faqs={updateFAQs} />}
+                    {updateFAQs.length > 0 && <BlogFaq faqs={updateFAQs} />}
 
                     <TopicUpLink postId="google-algorithm-updates" />
 

@@ -9,7 +9,7 @@ import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import ArticleContents from "@/components/blog/ArticleContents";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { finding } from "@/data/research-facts";
 
@@ -486,8 +486,7 @@ export default function IsWixBadForSEOPage() {
                         </CalModalButton>
                     </section>
 
-                    <BlogHeader id="faq">Frequently asked questions</BlogHeader>
-                    <FAQAccordion faqs={postFAQs} showHeading={false} />
+                    <BlogFaq faqs={postFAQs} heading="Frequently asked questions" id="faq" />
                     <TopicUpLink postId={postId} />
 
                     <RelatedPosts currentPostId={postId} />

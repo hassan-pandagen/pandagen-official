@@ -10,7 +10,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import PostDateline from "@/components/blog/PostDateline";
-import FaqRows from "@/components/ui/FaqRows";
+import BlogFaq from "@/components/blog/BlogFaq";
 import RelatedPosts from "@/components/ui/RelatedPosts";
 import s from "./StackGuide.module.css";
 
@@ -60,7 +60,7 @@ export default function StackGuide({ id, children }: { id: string; children: Rea
     <Breadcrumb items={postCrumbs(id, post.title)} />
     <header className={s.header}><p className={s.eyebrow}>{post.eyebrow}</p><h1><HeadingEmphasis text={post.title} phrase={titleFocus[id]} /></h1><p className={s.summary}>{post.excerpt}</p><p>By <Link href={(AUTHORS[post.author] ?? AUTHORS.Hassan).href}>{(AUTHORS[post.author] ?? AUTHORS.Hassan).name}</Link>, {(AUTHORS[post.author] ?? AUTHORS.Hassan).title}{post.reviewer && <><br />Reviewed by <Link href={AUTHORS[post.reviewer].href}>{AUTHORS[post.reviewer].name}</Link>, {AUTHORS[post.reviewer].title}</>}</p><PostDateline postId={id} published={post.published} /></header>
     <div className={s.body}>{content}</div>
-    <section className={s.faq}><h2>Common questions</h2><FaqRows faqs={post.faqs ?? []} /></section>
+    <BlogFaq faqs={post.faqs ?? []} />
     <TopicUpLink postId={id} />
     <RelatedPosts currentPostId={id} />
     <p className={s.disclosure}>PandaCodeGen offers website and application development. Recommendations here reflect our delivery approach; the proposal for your project defines its scope. <Link href="/editorial-policy">How we use evidence</Link>.</p>

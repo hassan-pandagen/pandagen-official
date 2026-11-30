@@ -15,7 +15,7 @@ import {
     BlogText,
     InsightBox,
 } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { spec } from "@/data/spec-facts";
 import type { Metadata } from "next";
@@ -644,7 +644,7 @@ export default function CloudflareEmDashPage() {
                         </CalModalButton>
                     </div>
 
-                    {emdashFAQs.length > 0 && <FAQAccordion faqs={emdashFAQs} />}
+                    {emdashFAQs.length > 0 && <BlogFaq faqs={emdashFAQs} />}
                     <TopicUpLink postId="cloudflare-emdash-wordpress-replacement" />
 
                     <RelatedPosts currentPostId="cloudflare-emdash-wordpress-replacement" />

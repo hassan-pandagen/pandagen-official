@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogHeader, BlogText, BlogList, BlogHighlight, BlogQuote, BlogAuthor } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
 import ArticleContents from "@/components/blog/ArticleContents";
@@ -726,8 +726,7 @@ export default function AEOPlaybookPage() {
                         defines the metrics and acronyms used throughout this playbook in plain language.
                     </BlogText>
 
-                    <BlogHeader id="faqs">Frequently Asked Questions About AEO</BlogHeader>
-                    <FAQAccordion faqs={aeoPlaybookFAQs} showHeading={false} />
+                    <BlogFaq faqs={aeoPlaybookFAQs} heading="Frequently Asked Questions About AEO" id="faqs" />
 
                 </div>
             </section>

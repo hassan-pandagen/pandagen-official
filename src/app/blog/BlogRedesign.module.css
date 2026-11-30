@@ -269,7 +269,7 @@
 
 /* ── Reading column ─────────────────────────────────────────────────────── */
 .surface :global(main .blog-section-heading),
-.surface :global(main article h2[id]) {
+.surface :global(main article h2[id]:not([data-blog-faq] h2)) {
   font-family: var(--display), Impact, sans-serif !important;
   font-weight: 400 !important;
   font-size: clamp(2rem, 3vw, 2.9rem) !important;
@@ -284,7 +284,7 @@
   scroll-margin-top: 110px;
 }
 .surface :global(main .blog-section-heading)::before,
-.surface :global(main article h2[id])::before {
+.surface :global(main article h2[id]:not([data-blog-faq] h2))::before {
   content: "/";
   display: block;
   margin-bottom: 16px;
@@ -373,7 +373,7 @@
     font-size: clamp(2.1rem, 9vw, 3.2rem) !important;
   }
   .surface :global(main .blog-section-heading),
-  .surface :global(main article h2[id]) {
+  .surface :global(main article h2[id]:not([data-blog-faq] h2)) {
     font-size: clamp(1.8rem, 8vw, 2.4rem) !important;
     margin-top: 56px !important;
   }
@@ -450,7 +450,7 @@
 }
 
 /* A framed block already ends in a rule; the following heading needs no second one. */
-.surface :global(main :is([class~="border"], [data-topic-uplink], figure, ul:has(> li[class~="border"]), div:has(> [class~="border"]:last-child), ul.space-y-3) + :is(.blog-section-heading, article h2[id])) {
+.surface :global(main :is([class~="border"], [data-topic-uplink], figure, ul:has(> li[class~="border"]), div:has(> [class~="border"]:last-child), ul.space-y-3) + :is(.blog-section-heading, article h2[id]:not([data-blog-faq] h2))) {
   border-top: 0;
   padding-top: 0;
   margin-top: 32px !important;

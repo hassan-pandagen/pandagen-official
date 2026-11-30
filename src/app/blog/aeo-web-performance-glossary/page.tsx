@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogHighlight, BlogAuthor, InsightBox, StatCard, ComparisonGrid } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
 
@@ -614,7 +614,7 @@ export default function GlossaryPage() {
             </ul>
           </section>
 
-          {postFAQs.length > 0 && <FAQAccordion faqs={postFAQs} />}
+          {postFAQs.length > 0 && <BlogFaq faqs={postFAQs} />}
 
           <TopicUpLink postId="aeo-web-performance-glossary" />
 

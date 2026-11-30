@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogHeader, BlogText, BlogList, BlogAuthor } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { COMMERCIAL } from "@/data/company-facts";
 import type { Metadata } from "next";
@@ -243,7 +243,7 @@ export default function IsItCheaperPage() {
                     </div>
 
                     <span id="faq" />
-                    <FAQAccordion faqs={postFAQs} />
+                    <BlogFaq faqs={postFAQs} />
                     <section id="summary" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-6">
                         <h2 className="text-2xl text-charcoal font-bold mb-3">Deciding whether to DIY or get help?</h2>
                         <p className="text-stone-700 leading-relaxed mb-5">Tell us what the site needs to do, your budget and what you want to handle yourself. Share an existing URL if you have one. A founder will reply; any paid work is scoped and quoted before it starts.</p>

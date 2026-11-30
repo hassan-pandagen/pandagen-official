@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogText, BlogList, BlogHighlight, BlogQuote, BlogAuthor } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
 import { FOUNDING_DATE, ORGANIZATION_DESCRIPTION, ORGANIZATION_PROFILES } from "@/data/company-facts";
@@ -570,7 +570,7 @@ export default function MigrateWordPressToNextJSPage() {
                     </section>
 
                     {/* FAQ */}
-                    <FAQAccordion faqs={migrateFAQs} />
+                    <BlogFaq faqs={migrateFAQs} />
 
                     <TopicUpLink postId="how-to-migrate-wordpress-to-nextjs" />
 

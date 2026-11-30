@@ -9,7 +9,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText, StatCard } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
@@ -465,7 +465,7 @@ export default function CustomWebsite5000Page() {
                         </CalModalButton>
                     </section>
 
-                    {postFAQs.length > 0 && <FAQAccordion faqs={postFAQs} />}
+                    {postFAQs.length > 0 && <BlogFaq faqs={postFAQs} />}
                     <TopicUpLink postId={postId} />
 
                     <RelatedPosts currentPostId={postId} />
