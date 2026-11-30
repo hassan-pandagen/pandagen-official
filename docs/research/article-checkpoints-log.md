@@ -24,3 +24,16 @@ position.
   later for a second update).
 - Commit: see git log. Owner to request indexing after deploy.
 - Check back: 14 Dec 2026 and 28 Dec 2026.
+
+## divi-theme-slow (30 Nov 2026), the ranking-page experiment
+
+- Baseline (90 days to 27 Nov 2026): 2,366 impressions, 23 clicks, 0.97% CTR, average
+  position 8.6. Indexed.
+- Change: title "Why Is Divi Slow? What to Check in Divi 4 and 5" (was "Divi Theme Slow? A
+  2026 Diagnostic and Fix Guide"), new description and answer-first opening, H1 without
+  the year, SnippetBrain pass on 5 H2 openers and 5 FAQs, one new FAQ (migration time),
+  review line made consistent. Body, tables and URL unchanged.
+- Commits: cdd8a62f, bac6491f, d8694560.
+- Watch: the title Google actually shows (day 14), CTR against 0.97%, position over 60-90
+  days. If it drops and stays down, revert those three commits.
+- Check back: 14 Dec 2026 and 28 Dec 2026.
