@@ -23,6 +23,6 @@ export default function Page() {
     <h2>How do you plan for an AI app that grows?</h2>
     <p>Build three examples: the pilot, a typical month and a busy month. Suppose 200 users each submit three documents. That gives you 600 submissions to estimate. If people can ask follow-up questions or listen again, count those separately. For summaries, the length of what goes in and comes out can affect the bill. Decide how long files are kept and whether temporary copies are needed.</p>
     <p>Agree who gets the usage alert, when you review the estimate and who can approve an increase. Test the busy-month assumptions against a small pilot once you can see how people actually use the product. It gives you a better estimate to budget against and helps you decide which features to launch first.</p>
-    <p>If you run a training business, start by listing one class, its registration steps and what staff do after payment. Those are the details we need to price a useful first build. <Link href="/services/training-business-websites">See website and booking options for training businesses</Link>.</p>
+    <p>If you run a training business, start by listing one class, its registration steps and what staff do after payment. Those are the details we need to price a useful first build, and <Link href="/blog/how-to-document-business-workflows">how to document a business workflow</Link> shows how to write them down. <Link href="/services/training-business-websites">See website and booking options for training businesses</Link>.</p>
   </StackGuide>;
 }
