@@ -291,7 +291,7 @@ Total: ____ / 20`}</pre>
             <li>Whose name will the domain, hosting and code be in at the end?</li>
             <li>What exactly does each payment pay for, and what will I be able to check before I pay it?</li>
             <li>Can you show me three live sites you built, and tell me which part you did on each?</li>
-            <li>Can you show me a site you built over a year ago that&apos;s still fast, and test it in PageSpeed Insights with me?</li>
+            <li>Can you show me a site you built over a year ago that&apos;s still fast, and test it in PageSpeed Insights with me? Look at the{" "}<Link href="/blog/agentic-browsing-pagespeed-score" className="text-cognac hover:underline">Agentic Browsing</Link>{" "}result too.</li>
             <li>Which pages and features are included, and what is excluded?</li>
             <li>How many rounds of changes are included, and how do I sign off?</li>
             <li>Will I be able to edit text, images and prices myself? Will you show me how?</li>

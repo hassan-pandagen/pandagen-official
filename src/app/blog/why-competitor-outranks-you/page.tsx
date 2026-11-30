@@ -285,7 +285,9 @@ export default function WhyCompetitorOutranksYouPage() {
                     <BlogText>
                         Go through the page on a phone the way a customer would. Can they read it and tap things
                         without pinching? Does a popup get in the way? Is it served over HTTPS? Can someone using a
-                        screen reader get around it? Does the layout jump while it loads? Then look at your real-user{" "}
+                        screen reader get around it? Does the layout jump while it loads? The same two questions are what Lighthouse&apos;s{" "}
+                        <Link href="/blog/agentic-browsing-pagespeed-score" className="text-cognac hover:underline">Agentic Browsing checks</Link>{" "}
+                        test for software agents. Then look at your real-user{" "}
                         <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">
                             Core Web Vitals
                         </Link>{" "}
