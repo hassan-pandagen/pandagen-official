@@ -467,7 +467,8 @@ export default function MetaAdTrackingGuide() {
                             describing it as needing no technical expertise, no cost and no ongoing maintenance.
                             Eligibility and event coverage still need checking. Look at the resulting events,
                             parameters and deduplication in Events Manager, because the announcement doesn&apos;t prove
-                            every event is covered.
+                            every event is covered. If you already use a partner integration or a custom Conversions API setup,
+                            Meta says nothing changes.
                         </BlogText>
                     </div>
                     <BlogText>
