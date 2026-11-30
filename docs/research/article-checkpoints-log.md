@@ -57,4 +57,7 @@ position.
   No links from any article; only listed in data files.
 - Change: one contextual link from how-to-budget-for-custom-software (indexed sibling).
   No content change yet. Manual actions checked by the owner: none.
-- Check back: 14 Dec 2026. If still not crawled, run the full checkpoint process.
+- Same day, after a tothbot review: content improved too (SOP wording, a four-step summary,
+  the test steps as a checklist, a link to custom engineering and contact, a third FAQ). So
+  this is no longer a links-only test; indexing matters more than a clean read.
+- Check back: 14 Dec 2026.
