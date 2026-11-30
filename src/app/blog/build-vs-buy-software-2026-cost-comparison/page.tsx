@@ -157,7 +157,7 @@ export default function BuildVsBuySoftware2026Page() {
                         <p className="font-bold text-charcoal mb-3 text-sm uppercase tracking-wide">The Short Answer</p>
                         <ul className="space-y-2 text-sm text-stone-700">
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Buy when something on the market already fits how you work, connects to your other tools, and lets you leave with your data, for less than a build would cost.</li>
-                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" /> Build only when the way you work is genuinely different from what you can buy, and you are willing to own and run the thing for years afterward.</li>
+                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" /> Build only when the way you work is different from what you can buy, and you are willing to own and run the thing for years afterward.</li>
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Only count the software costs a build would actually replace. Then add the ones people forget: moving the data, hosting it, supporting it, keeping it patched, wiring it to your other tools, and training the team.</li>
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Ignore the usual &ldquo;it pays for itself in six to eighteen months&rdquo; rule. Work out your own break-even from real quotes, then check whether it still holds in a bad year.</li>
                         </ul>
@@ -184,7 +184,7 @@ export default function BuildVsBuySoftware2026Page() {
                         job with what replacing it would take.
                     </BlogText>
                     <BlogText>
-                        Doing it this way usually shrinks the question rather than growing it. If one workflow carries a large share of cost or frustration, start there. Check shared
+                        Done this way, the question usually gets smaller. If one workflow carries a large share of cost or frustration, start there. Check shared
                         licenses and dependencies before treating its cost as avoidable: replacing one workflow may
                         leave the subscription needed for another.
                     </BlogText>
@@ -231,7 +231,7 @@ export default function BuildVsBuySoftware2026Page() {
                         </BlogText>
                     </div>
                     <BlogText>
-                        Test seat growth alongside workload. More users can increase a SaaS license bill, while a custom system may add provider, support or usage costs. Use an expected headcount and a higher-growth scenario, then calculate both rather than assuming either stays flat.
+                        Test seat growth alongside workload. More users can increase a SaaS license bill, while a custom system may add provider, support or usage costs. Use an expected headcount and a higher-growth scenario, then calculate both; neither stays flat.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
@@ -293,7 +293,7 @@ export default function BuildVsBuySoftware2026Page() {
                         AI tools save time on some engineering work, but on their own they don&apos;t make building cheaper than buying, and they don&apos;t give you a delivery date. Estimate the real requirements, review time, tests, migration, security and adoption work, because those costs stay whether a person or a model writes the code.
                     </BlogText>
                     <BlogText>
-                        Code an AI wrote carries every obligation code a person wrote carries. Someone still has to think about how it could be attacked, review it, test it, make it accessible, watch it in production, protect the data, keep the dependencies patched, be able to roll it back, and own it next year. Every one of those is still your responsibility. Judge the system you were handed and the process behind it, rather than treating either &ldquo;AI-built&rdquo; or &ldquo;human-built&rdquo; as a quality verdict.
+                        Code an AI wrote carries every obligation code a person wrote carries. Someone still has to think about how it could be attacked, review it, test it, make it accessible, watch it in production, protect the data, keep the dependencies patched, be able to roll it back, and own it next year. Every one of those is still your responsibility. Judge the system you were handed and the process behind it. &ldquo;AI-built&rdquo; and &ldquo;human-built&rdquo; aren&apos;t quality verdicts.
                     </BlogText>
 
                     <BlogText>
