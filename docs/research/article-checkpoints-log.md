@@ -22,7 +22,7 @@ Next phase (from 2 Dec): indexed posts with impressions but almost no clicks and
 (indexed yet? which title does Google show? impressions?) and 28 Dec 2026 (clicks, CTR,
 position). After pushing, request indexing for every URL below.
 
-## Done (30 Nov 2026)
+## Done (30 Nov 2026): all 13 not-indexed posts plus the Divi experiment
 
 **divi-theme-slow** (experiment, ranking page)
 - Before: indexed. 2,366 impressions, 23 clicks, 0.97% CTR, position 8.6.
@@ -58,21 +58,50 @@ position). After pushing, request indexing for every URL below.
   test checklist, CTA, 4 FAQs.
 - Watch: crawled and indexed by 14 Dec.
 
-## In progress (30 Nov 2026), baseline recorded
+**custom-website-5000-whats-included**
+- Before: crawled 5 Jul, not indexed. 13 impressions, position 5.5.
+- Changed: title "What a $5,000 Custom Website Includes, and What Costs More"; Scale scope in published
+  wording, hosting and care plan, refund per /terms, duplicate paragraph cut, 9 FAQs.
 
-| Post | Before |
-|---|---|
-| custom-website-5000-whats-included | Crawled 5 Jul, not indexed. 13 impressions, position 5.5 |
-| wix-vs-custom-website | Crawled 19 Sep, not indexed. 48 impressions, position 10.1 |
-| webflow-vs-custom-website | Crawled 29 Aug, not indexed. 172 impressions, 1 click, position 13.0 |
-| gohighlevel-keep-crm-replace-website | Crawled 10 Sep, not indexed. 164 impressions, position 6.9 |
-| why-competitor-outranks-you | Crawled 19 Sep, not indexed. 122 impressions, position 27.0 |
-| fix-meta-ad-tracking-2026 | Crawled 7 Aug, not indexed. 122 impressions, position 5.7 |
-| build-vs-buy-software-2026-cost-comparison | Crawled 8 Jun, not indexed. 4 impressions, position 21.5 |
-| agentic-browsing-pagespeed-score | Crawled 29 Aug, not indexed. 1,322 impressions, 3 clicks, position 7.1 |
-| wordpress-april-2026-evidence | Crawled 1 Aug, not indexed. 7 impressions, position 14.3 |
+**wix-vs-custom-website**
+- Before: crawled 19 Sep, not indexed. 48 impressions, position 10.1.
+- Changed: now only the stay-or-leave decision ("When to Stay on Wix and When to Leave");
+  export and exit detail linked to wix-migration-cost instead of repeated; 8 FAQs.
 
-Each gets its own 3-4 line entry above when its changes are committed.
+**webflow-vs-custom-website**
+- Before: crawled 29 Aug, not indexed. 172 impressions, 1 click, position 13.0.
+- Changed: "Which Fits Your Team and Budget": who edits, the plan jump (prices dated Aug/Sep
+  2026, not rechecked: webflow.com blocked our fetch), 8 FAQs.
+
+**gohighlevel-keep-crm-replace-website**
+- Before: crawled 10 Sep, not indexed. 164 impressions, position 6.9.
+- Changed: hybrid answer first ("hybrid builds start at $1,500"), UTM lead-source step, two
+  duplicated paragraphs cut, 13 FAQs.
+
+**why-competitor-outranks-you**
+- Before: crawled 19 Sep, not indexed. 122 impressions, position 27.0.
+- Changed: new map-results section sourced to Google's local ranking help, ASAM figures now
+  carry the ad-spend note, off-topic FAQ dropped, 9 FAQs.
+
+**fix-meta-ad-tracking-2026**
+- Before: crawled 7 Aug, not indexed. 122 impressions, position 5.7.
+- Changed: "How do I check my Meta Pixel?" answered, long openers split, typed arrows removed,
+  12 FAQs.
+
+**build-vs-buy-software-2026-cost-comparison**
+- Before: crawled 8 Jun, not indexed. 4 impressions, position 21.5.
+- Changed: title "Build vs Buy Software: A Full-Cost Test Before You Decide", "custom software vs
+  off-the-shelf" heading, ownership FAQ, ASAM ad note, 7 FAQs.
+
+**agentic-browsing-pagespeed-score**
+- Before: crawled 29 Aug, not indexed. 1,322 impressions, 3 clicks, position 7.1.
+- Changed: body and FAQs only (search title left alone: it's Test 1 in TITLE_PILOT.md); 30 Nov
+  recheck added; raw PSI output saved in docs/research/datasets/. 9 FAQs.
+
+**wordpress-april-2026-evidence**
+- Before: crawled 1 Aug, not indexed. 7 impressions, position 14.3.
+- Changed: title leads with the incidents ("Smart Slider 3 Pro and EssentialPlugin Attacks"),
+  WordPress 7.1.4 angle, 7 FAQs.
 
 ## Planned
 
