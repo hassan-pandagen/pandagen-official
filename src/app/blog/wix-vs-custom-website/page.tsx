@@ -58,6 +58,7 @@ const sources = [
     { name: "Wix Velo APIs", url: "https://dev.wix.com/docs/velo/apis" },
     { name: "Wix product export", url: "https://support.wix.com/en/article/wix-stores-exporting-your-product-list" },
     { name: "Wix site transfer", url: "https://support.wix.com/en/article/transferring-a-premium-site-to-another-wix-account" },
+    { name: "Wix Harmony launch (Wix, January 2026)", url: "https://www.wix.com/press-room/home/post/wix-launches-wix-harmony-the-ai-website-builder-that-merges-human-and-artificial-intelligence-rein" },
 ];
 
 const articleSchema = {
@@ -230,6 +231,19 @@ export default function WixVsCustomWebsitePage() {
                         rollback and training using realistic editorial tasks.
                     </BlogText>
 
+                    <BlogHeader id="harmony">Does Wix Harmony change the decision?</BlogHeader>
+                    <BlogText>
+                        Wix Harmony changes how you build on Wix, not where your site lives. Wix launched it in January
+                        2026 as its new AI editor: you describe a change in plain language to an AI agent called Aria,
+                        then fine-tune it by hand. The site still runs on Wix&apos;s platform, so editing gets easier
+                        while the ownership and export questions below stay the same.
+                    </BlogText>
+                    <BlogText>
+                        If editing was your main reason to leave Wix, try Harmony first. If the reason is a feature
+                        Wix can&apos;t run, a booking or data flow you need to own, or getting the site off the
+                        platform, Harmony doesn&apos;t change that.
+                    </BlogText>
+
                     <BlogHeader id="features">Business capabilities and Velo</BlogHeader>
                     <BlogText>
                         Wix offers managed capabilities and a documented Velo API surface. Confirm the live plan and
@@ -237,9 +251,9 @@ export default function WixVsCustomWebsitePage() {
                         integrations. A custom site can do things Wix will not, and every system you add is another thing to build, secure, test and maintain.
                     </BlogText>
                     <BlogText>
-                        How a capability arrives matters as much as whether it exists. A native Wix feature is part of
+                        How a feature arrives counts as much as whether it exists. A native Wix feature is part of
                         the page; a third-party app from the App Market generally arrives as an embedded component with
-                        its own bundle and its own vendor. Wix&apos;s own documentation is where to confirm whether a native feature already covers the need. So the practical test for each requirement is: native feature, supported app,
+                        its own bundle and its own vendor. Wix&apos;s own documentation is where to confirm whether a native feature already covers the need. So the test for each requirement is: native feature, supported app,
                         Velo code, or not available on this plan. Answer that per requirement and the platform question
                         mostly answers itself.
                     </BlogText>
@@ -267,7 +281,7 @@ export default function WixVsCustomWebsitePage() {
                         <Link href="/blog/core-web-vitals-explained" className={inlineLinkClass}>Core Web Vitals explained</Link>{" "}
                         covers what to record on each run, and{" "}
                         <Link href="/blog/wix-too-slow" className={inlineLinkClass}>our diagnostic sequence for a slow Wix site</Link>{" "}
-                        shows how to find the constraint before treating it as a platform limit.
+                        shows how to find the constraint before calling it a platform limit.
                     </BlogText>
 
                     <BlogHeader id="seo">SEO</BlogHeader>
@@ -349,7 +363,7 @@ export default function WixVsCustomWebsitePage() {
                         live the same afternoon.</strong> You pick a template, replace the content, connect a
                         domain, and the hosting, certificates and updates are somebody else&apos;s problem from
                         then on. Nothing in a <Link href="/services/custom-engineering" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">custom build</Link> competes with that, and if speed to launch is the
-                        binding constraint, the honest recommendation is the builder.
+                        binding constraint, we&apos;d recommend the builder.
                     </BlogText>
                     <BlogText>
                         A custom build is measured in weeks, because Wix exports your content but not your design. Our{" "}
@@ -371,7 +385,7 @@ export default function WixVsCustomWebsitePage() {
                     <BlogText>
                         Wix and custom both handle growth, but test the limits you'll actually hit: scale is not just traffic. It includes content volume, markets, editor concurrency, catalog,
                         orders, integrations, reliability, release frequency, governance and support. Test the required
-                        limits against current Wix documentation and the proposed custom providers. Do not assume
+                        limits against current Wix documentation and the proposed custom providers. Don&apos;t assume
                         custom automatically supports any workload at one price.
                     </BlogText>
 
