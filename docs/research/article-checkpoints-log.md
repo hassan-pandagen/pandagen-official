@@ -109,3 +109,34 @@ position). After pushing, request indexing for every URL below.
   Webflow: honest about Webflow, from the team people come to when they leave it.
 - Open: owner to say the care plan's minimum term and how to cancel; lead-magnet checklist
   and decision-tree graphic for the rebuild post (needs design and an email flow).
+
+## Verification record
+
+**fix-meta-ad-tracking-2026, checked 30 Nov 2026**
+- https://www.facebook.com/business/news/pixel-conversionsapi-updates (Meta, dated April 15,
+  2026; text supplied by the owner): "advertisers with a Conversions API setup for web events saw
+  an average 17.8% lower cost per result compared to those without Conversions API"; one-click
+  option "requires no technical expertise, no costs, no ongoing maintenance"; "If you're already
+  using a partner integration or have a custom Conversions API setup, nothing changes."
+- https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation/order-status: script
+  tags on Thank you and Order status pages sunset August 28, 2025 (Plus) and August 26, 2026
+  (non-Plus). Confirmed through search of the page text.
+- https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/: full third-party
+  cookie blocking (Safari 13.1) and the 7-day cap on script-writable storage, same post.
+- https://developers.facebook.com/docs/marketing-api/reference/custom-conversion/: custom
+  conversions suggesting a health condition or financial status flagged from September 2, 2025.
+- Cut after checking: "Google began merging settings in April 2026". Google's help page
+  (support.google.com/google-ads/answer/16884284) describes the change for June 2026, in the
+  future tense.
+
+**why-competitor-outranks-you, checked 30 Nov 2026**
+- https://developers.google.com/search/docs/appearance/ai-features (fetched, HTTP 200): "There are
+  no additional requirements to appear in AI Overviews or AI Mode, nor other special
+  optimizations necessary." No "last updated" date shown in the page text.
+- https://developers.google.com/search/docs/fundamentals/ai-optimization-guide: published May
+  2026 (Search Central blog). Paraphrased, not quoted.
+- https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview:
+  month confirmed from the URL; page text not fetched, so the post says "February 2026".
+
+**webflow-vs-custom-website**: Starter free, Basic $15, Premium $25, Team $2,500 a month (yearly
+billing, Team annual contract), from the owner's screenshot of webflow.com/pricing, 30 Nov 2026.
