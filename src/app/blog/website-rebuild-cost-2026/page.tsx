@@ -202,9 +202,9 @@ export default function WebsiteRebuildCostPage() {
                         Every tier is on the <Link href="/pricing" className={linkClass}>pricing page</Link>.
                     </BlogText>
 
-                    <BlogHeader id="why-rebuild-2026">When the rebuild question becomes urgent</BlogHeader>
+                    <BlogHeader id="why-rebuild-2026">Signs your website needs a rebuild</BlogHeader>
                     <BlogText>
-                        A rebuild becomes urgent when there&apos;s evidence the current site is failing the business:
+                        Your website needs a rebuild when there&apos;s evidence it&apos;s failing the business:
                         security exposure, unsupported software, editing nobody can manage, repeated breakages, a
                         platform being retired, or work your team now does by hand because the site can&apos;t. A news
                         story or a platform critique on its own doesn&apos;t make your rebuild urgent.
@@ -281,7 +281,7 @@ export default function WebsiteRebuildCostPage() {
                         items={[
                             "Research, positioning, information architecture and measurement. This is the line a rebuild has and a migration does not: deciding which pages should exist, how they connect and what the site should say now. If a quote jumps from discovery straight to development, your old structure is being reused by default.",
                             "Brand application, UX, responsive UI and design-system depth. Reusing an approved design is the cheapest path. A light refresh sits above it. A full design system with type scale, tokens and component states is a separate body of work that happens before development starts.",
-                            "Copywriting, content migration, media and data cleanup. Migrating existing copy and writing new copy are different jobs, and deciding which pages get merged, split or cut is a third. Missing photography, source files and messy exports all land here.",
+                            "Copywriting, content migration, media and data cleanup. Migrating existing copy and writing new copy are different jobs, and deciding which pages get merged, split or cut, a content audit, is a third. Missing photography, source files and messy exports all land here.",
                             "Frontend, backend, CMS, search, forms and integrations. A hard-coded static build is the smallest scope. A structured CMS adds a content model and editor training. Each CRM, email, analytics, chat or payment integration adds its own build, test and failure-handling work.",
                             "Commerce, membership, applications and complex business workflows. Anything with accounts, permissions, transactions or state costs more than a page that only renders content, and it carries more acceptance testing.",
                             "Accessibility, security, privacy, SEO, analytics and performance acceptance. Building to a performance and accessibility target from day one is a design constraint on every decision. Retrofitting it after launch is a second project.",
@@ -291,10 +291,12 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="who-to-hire">Freelancer vs boutique studio vs agency vs enterprise firm</BlogHeader>
                     <BlogText>
-                        Hire by the team and the scope, not the label: provider labels don&apos;t decide quality or price. A freelancer can fit a focused scope when
-                        the buyer owns direction and QA. A boutique can coordinate a small senior team. A larger agency
-                        can provide more disciplines and governance. An enterprise firm may fit regulated or
-                        multi-stakeholder programs. Compare the assigned team, scope and evidence. The trade-offs hidden
+                        Choose a rebuild provider by the team and the written scope, not the label. A freelancer fits a
+                        focused scope when you can direct the work and check it yourself. A small studio brings a few
+                        senior people. A larger agency adds more disciplines and project management.
+                    </BlogText>
+                    <BlogText>
+                        Compare the people actually assigned, the scope and their past work. The trade-offs hidden
                         behind an unusually low quote are covered in{" "}
                         <Link href="/blog/cheap-web-developer" className={linkClass}>what a cheap web developer actually involves</Link>,
                         and the questions to put to a shortlist are in our{" "}
@@ -348,10 +350,10 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="platform-cost">What it costs to leave WordPress, Webflow, Squarespace, Wix or Shopify</BlogHeader>
                     <BlogText>
-                        The platform changes extraction and replacement work. WordPress may require theme and plugin
-                        mapping; Webflow has documented export exclusions; Squarespace&apos;s export is partial; Wix
-                        features require inventory and feature-specific extraction; Shopify adds commerce continuity.
-                        Use the platform-specific inventory, not a generic multiplier.
+                        Leaving a platform adds extraction work, and how much depends on the platform. WordPress themes
+                        and plugins need mapping. Webflow and Squarespace export only part of a site. Wix exports data
+                        but not design. Shopify adds keeping a store selling through the move. Price it from that
+                        platform&apos;s own inventory, not a general multiplier.
                     </BlogText>
                     <BlogText>
                         We keep a separate breakdown for each starting point:{" "}
@@ -404,9 +406,12 @@ export default function WebsiteRebuildCostPage() {
                         A rebuild can cost you rankings if page addresses change without a plan, because the
                         templates, URLs and copy often change at once. Keep valuable URLs where you can, and give every
                         old address a planned destination: its new page, or the closest relevant one, never a blanket
-                        redirect to the homepage. Google&apos;s site-move guide also covers internal links, canonicals,
-                        sitemaps and monitoring. Search engines still control crawling, indexing, rankings and timing,
-                        so no agency can guarantee retention. Our detailed answer on{" "}
+                        redirect to the homepage.
+                    </BlogText>
+                    <BlogText>
+                        Check the redirects on a staging site before launch. Google&apos;s site-move guide also covers
+                        internal links, canonicals, sitemaps and monitoring. Search engines still control rankings and
+                        timing, so no agency can guarantee them. Our detailed answer on{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className={linkClass}>search visibility during a migration</Link>{" "}
                         sets out the controls worth insisting on in the scope.
                     </BlogText>
@@ -422,8 +427,10 @@ export default function WebsiteRebuildCostPage() {
                     <BlogText>
                         A rebuild&apos;s length is set by how many distinct page types it has and how ready the content
                         is, more than by its page count. Plan it in phases, each with something you can check before the
-                        next starts. Record client
-                        dependencies and change impacts in the schedule. The delays that hurt most are on
+                        next starts.
+                    </BlogText>
+                    <BlogText>
+                        Record what you need to supply, and when, in the schedule. The delays that hurt most are on
                         the buyer&apos;s side: late content, late feedback, late sign-offs. Name one decision-maker,
                         agree a turnaround commitment for feedback in writing, and gather the content you already know
                         is missing before kickoff. We walk through how those phases stack up in{" "}
@@ -457,7 +464,9 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="when-not-to-rebuild">When a rebuild does not make sense</BlogHeader>
                     <BlogText>
-                        The most common wrong reason to rebuild is that the platform is the only real problem while the structure still describes the business accurately. That is a migration, and it is cheaper. Seven other conditions argue against buying a rebuild, and two of them are about you rather than the site: unresolved content or positioning will stall any build, and nobody having capacity for feedback and approvals will stall it twice.
+                        A rebuild doesn&apos;t make sense when the platform is the only problem and the structure still
+                        fits the business. That&apos;s a migration, and it costs less. It also doesn&apos;t make sense
+                        when your own content, positioning or approvals aren&apos;t ready, because those stall any build.
                     </BlogText>
                     <BlogList
                         items={[
