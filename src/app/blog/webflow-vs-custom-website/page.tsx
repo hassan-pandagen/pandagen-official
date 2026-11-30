@@ -237,8 +237,21 @@ export default function WebflowVsCustomWebsitePage() {
                         Webflow has native features,
                         apps, custom code and React code components, but support and plan requirements differ. Custom code can implement more
                         specific behavior, while transferring testing, security and maintenance responsibility. Where a
-                        requirement turns into application work rather than a page, it belongs under{" "}
+                        requirement turns into application work instead of a page, it belongs under{" "}
                         <Link href="/services/custom-engineering" className="text-cognac hover:underline">custom engineering</Link>.
+                    </BlogText>
+
+                    <BlogHeader>What Webflow&apos;s AI and app hosting change</BlogHeader>
+                    <BlogText>
+                        Webflow&apos;s plans now cover more than pages. As of 30 November 2026, its pricing page lists
+                        Webflow AI, an MCP server and Webflow Cloud app hosting on every site plan from the free
+                        Starter up, and AEO agents on the $2,500 Team plan. That narrows the gap with a custom build for
+                        small app features and AI-assisted editing.
+                    </BlogText>
+                    <BlogText>
+                        It doesn&apos;t change who runs the platform. An app hosted on Webflow Cloud runs on
+                        Webflow&apos;s infrastructure, so ask what you could take with you if you left, the same way
+                        you&apos;d check the code export below.
                     </BlogText>
 
                     <BlogHeader>Do you own your Webflow site, and can you export it?</BlogHeader>
@@ -313,7 +326,7 @@ export default function WebflowVsCustomWebsitePage() {
                         Two things to take from that table rather than from the headline number. The jump that decides
                         most comparisons is <strong>$25 to $2,500</strong>: there is no tier between Premium and Team, so
                         the moment you need governance, publishing workflows or localization at scale, the platform line
-                        stops being a rounding error in the comparison. And the add-ons are priced on usage (page views
+                        is no longer a rounding error in the comparison. And the add-ons are priced on usage (page views
                         for Optimize, sessions for Analyze, locale count for Localize), so a growing site&apos;s Webflow
                         bill grows with it, which is the opposite of how the fixed custom-build cost behaves after
                         launch. Prices are per site and exclude tax. <strong>Re-check them before quoting: this table is
@@ -333,10 +346,10 @@ export default function WebflowVsCustomWebsitePage() {
                         That cuts both ways, which is the part most comparisons skip. Engineering work has to be
                         bought, from staff or an agency, and if nobody owns the site after launch a custom build decays
                         in ways a managed platform does not: dependencies age, security patches stop, and the cost
-                        arrives later as a rebuild rather than monthly as a subscription. <strong>The honest framing is
-                        not cheaper versus more expensive. It is a predictable subscription with a ceiling on what you
+                        arrives later as a rebuild, not monthly as a subscription. <strong>So the comparison isn&apos;t
+                        cheaper versus more expensive. It is a predictable subscription with a ceiling on what you
                         can change, against a variable engineering cost with no ceiling on what you can change.</strong>{" "}
-                        Which is better depends entirely on whether you have someone to do the changing.
+                        Which is better depends on whether you have someone to do the changing.
                     </BlogText>
                     <BlogText>
                         The custom side starts at a build price rather than a subscription, and the question people
@@ -348,13 +361,13 @@ export default function WebflowVsCustomWebsitePage() {
                         Check two ongoing costs before choosing. First, editor seats: count the people who
                         need to log in and check how each option bills them, because a platform that charges per seat
                         and an editor your developer hosts and maintains that does not will diverge as the team grows. Second, plan ceilings:
-                        managed plans commonly cap CMS items, form submissions and bandwidth, and a custom build does
-                        not remove those limits so much as move them to the hosting and service contracts you choose.
+                        managed plans commonly cap CMS items, form submissions and bandwidth, and a custom build moves
+                        those limits to the hosting and service contracts you choose.
                         Neither option is unlimited. Know which ceiling you are buying and what happens when you reach
                         it.
                     </BlogText>
                     <BlogText>
-                        Budget shape matters as much as budget size. A managed platform trades a low entry cost for a
+                        Budget shape counts as much as budget size. A managed platform trades a low entry cost for a
                         bill that never stops; a custom build trades a larger one-off cost for a smaller recurring one.
                         If cash flow is tight this quarter, preferring the smaller monthly commitment is a legitimate
                         business decision rather than a failure of nerve, and it is worth saying out loud in the
@@ -419,7 +432,7 @@ export default function WebflowVsCustomWebsitePage() {
                     </div>
                     <BlogList
                         items={[
-                            "Webflow: visual marketing production is central and supported platform features cover the requirements.",
+                            "Webflow: visual marketing production is the main job and supported platform features cover the requirements.",
                             "Webflow optimization: the platform fits, while the current implementation has measured problems.",
                             "Hybrid: Webflow remains the marketing surface and custom systems handle bounded application workflows.",
                             "Migrate to custom when what you need on portability, data, experience, integrations or release process has outgrown what the platform allows.",
@@ -471,9 +484,9 @@ export default function WebflowVsCustomWebsitePage() {
                         <li>Cut over with monitoring, rollback triggers, handoff and contract-defined support.</li>
                     </ol>
                     <BlogText>
-                        That sequence is what our{" "}
+                        Our{" "}
                         <Link href="/services/webflow" className="text-cognac hover:underline">Webflow migration service</Link>{" "}
-                        is built around, and the practical detail of the exit itself is covered in{" "}
+                        is built around that sequence, and the steps of the exit itself are covered in{" "}
                         <Link href="/blog/leaving-webflow-2026" className="text-cognac hover:underline">what leaving Webflow involves</Link>.
                     </BlogText>
 
@@ -494,7 +507,7 @@ export default function WebflowVsCustomWebsitePage() {
                         <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline">what drives migration cost</Link>.
                     </BlogText>
 
-                    <BlogHeader>Webflow or custom: the decision that actually matters</BlogHeader>
+                    <BlogHeader>Webflow or custom: the deciding question</BlogHeader>
                     <BlogText>
                         Keep Webflow if your staff like the editor and it handles the work. Choose a custom build when you need features or connections that are difficult to deliver there, and the benefits justify the build and support costs. Agree those features and costs before starting.
                     </BlogText>
@@ -534,7 +547,7 @@ export default function WebflowVsCustomWebsitePage() {
                     3 of 3, was webflow.com.
                 </p>
                 <p className="mb-6 text-lg leading-relaxed text-stone-700">
-                    That is one page rather than a survey, and a marketing site rather than a customer&apos;s build.
+                    That is one page, not a survey, and a marketing site, not a customer&apos;s build.
                     But it is a fair indication that Webflow&apos;s output is semantically respectable, and that
                     machine readability is not the reason to leave it. The reasons to consider leaving are the ones
                     covered above: cost at scale, what you own, and what happens when a feature you depend on is
