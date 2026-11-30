@@ -1,77 +1,82 @@
-# Article checkpoints log
+# Blog baseline, starting 30 Nov 2026
 
-One entry per post put through the checkpoint process (tothbot checkpoints plus our
-evidence and writing rules). Test pages come from Search Console's not-indexed list, so no
-ranking page is at risk. Divi (divi-theme-slow) is the single deliberate experiment on a
-ranking page. Check each entry at +14 and +28 days: coverage state, impressions, clicks,
-position.
+## Why we're doing this
 
-## cheap-web-developer (30 Nov 2026)
+13 of our 96 blog posts were not in Google's index (Search Console URL inspection, 30 Nov
+2026), and the ones that were indexed got impressions but very few clicks. No manual actions,
+no technical blocks (indexing allowed, canonicals correct, all in the sitemap). Google either
+read these pages and chose not to index them, or never crawled them.
 
-- Baseline: "Discovered - currently not indexed", never crawled (live since 8 Sep 2026).
-  0 impressions, 0 clicks in the 90 days to 27 Nov 2026.
-- Likely cause: the page repeated five other posts (price buckets, our tiers, ownership,
-  agency list, migration rules) at 4,086 words.
-- Change: full rewrite to one job, vetting and comparing a cheap developer. About 2,400
-  words. New: low-cost quote checklist, quote scorecard (10 rows), 11 questions, what to
-  secure first (with the Ladies 4 Jesus no-baseline lesson), domain-refusal steps (ICANN
-  Transfer Policy), scope changes, handover checks. 10 new FAQs, one per buyer objection.
-  Title drops "(2026)"; URL unchanged.
-- Sources checked 30 Nov 2026: Google site-move guide (redirects "generally at least 1
-  year"), ICANN Transfer Policy (2024 version). First-party facts from /pricing, /terms,
-  home-content.ts, /work.
-- Not done: gig dataset (Fiverr and Upwork block automated reading; owner can paste listings
-  later for a second update).
-- Commit: see git log. Owner to request indexing after deploy.
-- Check back: 14 Dec 2026 and 28 Dec 2026.
+So we rewrite the not-indexed posts first, because they have nothing to lose. Each one goes
+through the same process: Steve Toth's tothbot checkpoints (Next Question, Dealbreaker
+Detector, Entity Enhancer, Fresh Angle Finder, SnippetBrain on every answer paragraph,
+Consensus fact check) plus our own rules (sourced facts only, published prices, the /terms
+refund line, no ranking promises). Steve's advice (30 Nov): use SnippetBrain to win AI
+Overviews, and test new ideas on a small scale first.
 
-## divi-theme-slow (30 Nov 2026), the ranking-page experiment
+Pages that rank are not touched, with one deliberate exception: divi-theme-slow, our single
+experiment on a ranking page. If it improves, the same process moves to other ranking pages.
+Next phase (from 2 Dec): indexed posts with impressions but almost no clicks and low positions.
 
-- Baseline (90 days to 27 Nov 2026): 2,366 impressions, 23 clicks, 0.97% CTR, average
-  position 8.6. Indexed.
-- Change: title "Why Is Divi Slow? What to Check in Divi 4 and 5" (was "Divi Theme Slow? A
-  2026 Diagnostic and Fix Guide"), new description and answer-first opening, H1 without
-  the year, SnippetBrain pass on 5 H2 openers and 5 FAQs, one new FAQ (migration time),
-  review line made consistent. Body, tables and URL unchanged.
-- Commits: cdd8a62f, bac6491f, d8694560.
-- Watch: the title Google actually shows (day 14), CTR against 0.97%, position over 60-90
-  days. If it drops and stays down, revert those three commits.
-- Check back: 14 Dec 2026 and 28 Dec 2026.
+**Baseline numbers:** Search Console, 90 days to 27 Nov 2026. **Check dates:** 14 Dec 2026
+(indexed yet? which title does Google show? impressions?) and 28 Dec 2026 (clicks, CTR,
+position). After pushing, request indexing for every URL below.
 
-## wix-migration-cost (30 Nov 2026)
+## Done (30 Nov 2026)
 
-- Baseline: "Crawled - currently not indexed", last crawl 15 Sep 2026; had 171 impressions
-  in the 90 days to 27 Nov before dropping out. Referred from /blog and wix-vs-custom-website.
-- Likely cause: the same tier, ownership and Lighthouse boilerplate as many other posts, and
-  a 2-6 week timing that contradicted our published 1-2 / 2-4 weeks.
-- Change: rewrite (about 1,900 words, was 2,776). Kept what only this page has: Wix export
-  table, the layout-count lesson from a Wix magazine rebuild, Wix URL patterns and the "Wix redirects stop when the
-  domain moves" point, and the domain-and-email exit order (spec-facts asOf). Timing now
-  matches the published figures. 10 FAQs from buyer objections, the domain/email one kept.
-- 30 Nov 2026: the magazine client is not named anywhere (owner's decision); the lesson stays, unnamed.
-- Check back: 14 Dec 2026 and 28 Dec 2026.
+**divi-theme-slow** (experiment, ranking page)
+- Before: indexed. 2,366 impressions, 23 clicks, 0.97% CTR, position 8.6.
+- Changed: title "Why Is Divi Slow? What to Check in Divi 4 and 5", answer-first opening,
+  SnippetBrain on 10 answer paragraphs, 1 new FAQ. Body, tables and URL unchanged.
+- Watch: CTR above 0.97%, the title Google shows. If it drops and stays down, revert
+  commits cdd8a62f, bac6491f, d8694560.
 
-## how-to-document-business-workflows (30 Nov 2026), links only
+**cheap-web-developer**
+- Before: discovered, never crawled. 0 impressions.
+- Changed: full rewrite (4,086 to about 2,400 words), one job: vetting a cheap developer.
+  Title "Cheap Web Developer? 11 Questions to Ask Before You Pay", 16 FAQs, moved to the
+  Cost hub.
+- Watch: crawled and indexed by 14 Dec.
 
-- Baseline: "Discovered - currently not indexed", never crawled (published 18 Nov 2026).
-  No links from any article; only listed in data files.
-- Change: one contextual link from how-to-budget-for-custom-software (indexed sibling).
-  No content change yet. Manual actions checked by the owner: none.
-- Same day, after a tothbot review: content improved too (SOP wording, a four-step summary,
-  the test steps as a checklist, a link to custom engineering and contact, a third FAQ). So
-  this is no longer a links-only test; indexing matters more than a clean read.
-- Check back: 14 Dec 2026.
+**wix-migration-cost**
+- Before: crawled 15 Sep, not indexed. 171 impressions, 0 clicks, position 5.2.
+- Changed: rewrite around what only this page has (Wix export table, layout-count lesson,
+  URL Redirect Manager, domain and email exit steps). Timing matches published figures.
+  14 FAQs.
+- Watch: indexed, impressions back.
 
-## website-rebuild-cost-2026 (30 Nov 2026)
+**website-rebuild-cost-2026**
+- Before: crawled 19 Sep, not indexed. 90 impressions, 0 clicks, position 8.5.
+- Changed: edited in place. Title without the year, repetition cut, A Step Above Medical
+  results moved up with their conditions, all answer paragraphs 36-74 words, 12 FAQs,
+  second-opinion CTA.
+- Watch: indexed, impressions back.
 
-- Baseline: "Crawled - currently not indexed", last crawl 19 Sep 2026; 90 impressions at
-  position 8.5 in the 90 days to 27 Nov before dropping out.
-- Change: edited in place (structure kept). Title without the year (URL keeps it);
-  answer-first opening and H2 openers; two repeated paragraphs and a duplicate list item cut;
-  A Step Above Medical results moved up as a stat block with dates, website-only scope and
-  the ad-spend note; redirect wording per the agreed rule; terms section with the refund
-  line; second-opinion CTA before the FAQs; 10 FAQs (2 new: old site during the build,
-  ownership). Layout kept (BlogFaq).
-- Not done: lead-magnet checklist PDF and decision-tree graphic (need a design and an email
-  flow; owner to decide).
-- Check back: 14 Dec 2026 and 28 Dec 2026.
+**how-to-document-business-workflows**
+- Before: discovered, never crawled (published 18 Nov). 0 impressions. No article linked to it.
+- Changed: link from how-to-budget-for-custom-software; SOP wording, four-step summary,
+  test checklist, CTA, 4 FAQs.
+- Watch: crawled and indexed by 14 Dec.
+
+## In progress (30 Nov 2026), baseline recorded
+
+| Post | Before |
+|---|---|
+| custom-website-5000-whats-included | Crawled 5 Jul, not indexed. 13 impressions, position 5.5 |
+| wix-vs-custom-website | Crawled 19 Sep, not indexed. 48 impressions, position 10.1 |
+| webflow-vs-custom-website | Crawled 29 Aug, not indexed. 172 impressions, 1 click, position 13.0 |
+| gohighlevel-keep-crm-replace-website | Crawled 10 Sep, not indexed. 164 impressions, position 6.9 |
+| why-competitor-outranks-you | Crawled 19 Sep, not indexed. 122 impressions, position 27.0 |
+| fix-meta-ad-tracking-2026 | Crawled 7 Aug, not indexed. 122 impressions, position 5.7 |
+| build-vs-buy-software-2026-cost-comparison | Crawled 8 Jun, not indexed. 4 impressions, position 21.5 |
+| agentic-browsing-pagespeed-score | Crawled 29 Aug, not indexed. 1,322 impressions, 3 clicks, position 7.1 |
+| wordpress-april-2026-evidence | Crawled 1 Aug, not indexed. 7 impressions, position 14.3 |
+
+Each gets its own 3-4 line entry above when its changes are committed.
+
+## Planned
+
+- Three "from X to Y" migration pages (Steve Toth's suggestion), starting with WordPress to
+  Webflow: honest about Webflow, from the team people come to when they leave it.
+- Open: owner to say the care plan's minimum term and how to cancel; lead-magnet checklist
+  and decision-tree graphic for the rebuild post (needs design and an email flow).
