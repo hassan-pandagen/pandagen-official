@@ -3,112 +3,158 @@
 ## Why we're doing this
 
 13 of our 96 blog posts were not in Google's index (Search Console URL inspection, 30 Nov
-2026), and the ones that were indexed got impressions but very few clicks. No manual actions,
-no technical blocks (indexing allowed, canonicals correct, all in the sitemap). Google either
-read these pages and chose not to index them, or never crawled them.
+2026), and the indexed ones got impressions but very few clicks. No manual actions and no
+technical blocks (indexing allowed, canonicals correct, all in the sitemap). Google either read
+these pages and chose not to index them, or never crawled them.
 
-So we rewrite the not-indexed posts first, because they have nothing to lose. Each one goes
-through the same process: Steve Toth's tothbot checkpoints (Next Question, Dealbreaker
-Detector, Entity Enhancer, Fresh Angle Finder, SnippetBrain on every answer paragraph,
-Consensus fact check) plus our own rules (sourced facts only, published prices, the /terms
-refund line, no ranking promises). Steve's advice (30 Nov): use SnippetBrain to win AI
-Overviews, and test new ideas on a small scale first.
+So the not-indexed posts are rewritten first, because they have nothing to lose. Every post
+goes through every step, with no skipping (owner's rule): Steve Toth's tothbot checkpoints
+(Next Question, Dealbreaker Detector, Entity Enhancer, Fresh Angle Finder, SnippetBrain on
+every answer paragraph, Consensus fact check), a similarity check against sibling posts, our
+own data where possible, a plain-writing (deslop) scan, and our rules: sourced and dated facts
+only, published prices, the /terms refund line, the agreed redirect wording, no ranking or
+citation promises. Then a tothbot review of the finished page, and fixes after we verify its
+claims. Steve's advice (30 Nov): use SnippetBrain to win AI Overviews; test on a small scale.
 
-Pages that rank are not touched, with one deliberate exception: divi-theme-slow, our single
-experiment on a ranking page. If it improves, the same process moves to other ranking pages.
-Next phase (from 2 Dec): indexed posts with impressions but almost no clicks and low positions.
+Pages that rank aren't touched, except divi-theme-slow, the one deliberate experiment. If it
+improves, the process moves to ranking pages. Next phase: indexed posts with impressions but
+almost no clicks and low positions.
 
 **Baseline numbers:** Search Console, 90 days to 27 Nov 2026. **Check dates:** 14 Dec 2026
-(indexed yet? which title does Google show? impressions?) and 28 Dec 2026 (clicks, CTR,
-position). After pushing, request indexing for every URL below.
+(indexed? which title does Google show? impressions?) and 28 Dec 2026 (clicks, CTR, position).
+**Status:** all committed, not pushed. The owner pushes. Suggested: first up to f4320b01 (the
+shared FAQ card layout; that commit builds on its own, checked 30 Nov), check the live site,
+then the rest. Request indexing for every URL below once the deploy is live.
 
-## Done (30 Nov 2026): all 13 not-indexed posts plus the Divi experiment
+## The posts
 
-**divi-theme-slow** (experiment, ranking page)
+**1. divi-theme-slow** (the experiment, a ranking page)
 - Before: indexed. 2,366 impressions, 23 clicks, 0.97% CTR, position 8.6.
-- Changed: title "Why Is Divi Slow? What to Check in Divi 4 and 5", answer-first opening,
-  SnippetBrain on 10 answer paragraphs, 1 new FAQ. Body, tables and URL unchanged.
-- Watch: CTR above 0.97%, the title Google shows. If it drops and stays down, revert
-  commits cdd8a62f, bac6491f, d8694560.
+- Changed: title "Why Is Divi Slow? What to Check in Divi 4 and 5", answer-first opening, H1
+  without the year, SnippetBrain on 10 answer paragraphs, FAQ fixes from review, new FAQ "How
+  long does a Divi migration take?" (published 1-2 weeks for up to 7 pages). Body, tables, URL
+  unchanged. Light touch on purpose: no Next Question, Dealbreaker or Entity pass.
+- Watch: CTR above 0.97% and the title Google shows. If it drops and stays down, revert
+  cdd8a62f, bac6491f, d8694560.
 
-**cheap-web-developer**
-- Before: discovered, never crawled. 0 impressions.
-- Changed: full rewrite (4,086 to about 2,400 words), one job: vetting a cheap developer.
-  Title "Cheap Web Developer? 11 Questions to Ask Before You Pay", 16 FAQs, moved to the
-  Cost hub.
-- Watch: crawled and indexed by 14 Dec.
+**2. cheap-web-developer**
+- Before: discovered, never crawled (live since 8 Sep). 0 impressions.
+- Changed: full rewrite, 4,086 to about 2,400 words, one job: vetting a cheap developer. Title
+  "Cheap Web Developer? 11 Questions to Ask Before You Pay". Low-cost quote checklist,
+  10-row quote scorecard, 11 questions, what to secure first (Ladies 4 Jesus baseline lesson),
+  domain-refusal steps, scope changes, handover checks. 16 FAQs. Moved to the Cost hub. Three
+  tothbot review rounds applied.
+- Fresh Angle: none qualified (Upwork's client fee change couldn't be verified).
+- Sources: Google site-move guide and ICANN Transfer Policy (2024), checked 30 Nov.
+- Watch: crawled and indexed by 14 Dec. Owner can paste Fiverr/Upwork listings later for a
+  "what $300-$1,500 buys" dataset (both sites block automated reading).
 
-**wix-migration-cost**
-- Before: crawled 15 Sep, not indexed. 171 impressions, 0 clicks, position 5.2.
-- Changed: rewrite around what only this page has (Wix export table, layout-count lesson,
-  URL Redirect Manager, domain and email exit steps). Timing matches published figures.
-  14 FAQs.
+**3. wix-migration-cost**
+- Before: crawled 15 Sep, not indexed. 171 impressions, position 5.2.
+- Changed: rewrite around what only this page has: Wix export table, layout-count lesson (a Wix
+  magazine rebuild, client not named), Wix URL patterns, URL Redirect Manager stops when the
+  domain moves, six-step domain and email exit. Timing now matches published figures (was
+  "2-6 weeks"). 14 FAQs. Export animation uses icons, not typed arrows.
+- Fresh Angle: Wix-managed headless option (Wix help center, updated 20 Oct 2026).
 - Watch: indexed, impressions back.
 
-**website-rebuild-cost-2026**
-- Before: crawled 19 Sep, not indexed. 90 impressions, 0 clicks, position 8.5.
-- Changed: edited in place. Title without the year, repetition cut, A Step Above Medical
-  results moved up with their conditions, all answer paragraphs 36-74 words, 12 FAQs,
-  second-opinion CTA.
+**4. website-rebuild-cost-2026**
+- Before: crawled 19 Sep, not indexed. 90 impressions, position 8.5.
+- Changed: edited in place. Title without the year (URL keeps it), heading "Signs your website
+  needs a rebuild", repetition cut, A Step Above Medical results moved up as a stat block with
+  dates, website-only scope and the ad-spend note, all answer paragraphs 36-74 words,
+  second-opinion CTA, 12 FAQs (incl. over budget, rebuild yourself, old site during the build,
+  ownership).
+- Fresh Angle: Lighthouse Agentic Browsing checks for a rebuild (Chrome docs).
 - Watch: indexed, impressions back.
 
-**how-to-document-business-workflows**
+**5. how-to-document-business-workflows**
 - Before: discovered, never crawled (published 18 Nov). 0 impressions. No article linked to it.
-- Changed: link from how-to-budget-for-custom-software; SOP wording, four-step summary,
-  test checklist, CTA, 4 FAQs.
+- Changed: link from how-to-budget-for-custom-software; SOP wording, four-step summary, test
+  checklist, links to custom engineering and contact, 5 FAQs incl. "workflow vs SOP".
+- Fresh Angle: none qualified (12 days old).
 - Watch: crawled and indexed by 14 Dec.
 
-**custom-website-5000-whats-included**
+**6. custom-website-5000-whats-included**
 - Before: crawled 5 Jul, not indexed. 13 impressions, position 5.5.
-- Changed: title "What a $5,000 Custom Website Includes, and What Costs More"; Scale scope in published
-  wording, hosting and care plan, refund per /terms, duplicate paragraph cut, 9 FAQs.
+- Changed: title "What a $5,000 Custom Website Includes, and What Costs More"; Scale scope in
+  published wording, hosting and care plan, refund per /terms (old text was stale), duplicate
+  paragraph and an unsourced page-count claim cut. 9 FAQs.
+- Fresh Angle: agent-readiness checks, from our own 29 Aug test and 30 Nov recheck.
+- Watch: indexed.
 
-**wix-vs-custom-website**
+**7. wix-vs-custom-website**
 - Before: crawled 19 Sep, not indexed. 48 impressions, position 10.1.
 - Changed: now only the stay-or-leave decision ("When to Stay on Wix and When to Leave");
-  export and exit detail linked to wix-migration-cost instead of repeated; 8 FAQs.
+  export and exit detail linked to wix-migration-cost, not repeated. 8 FAQs.
+- Fresh Angle: Wix Harmony AI editor (Wix press release, January 2026).
+- Watch: indexed.
 
-**webflow-vs-custom-website**
+**8. webflow-vs-custom-website**
 - Before: crawled 29 Aug, not indexed. 172 impressions, 1 click, position 13.0.
-- Changed: "Which Fits Your Team and Budget": who edits, the plan jump (prices dated Aug/Sep
-  2026, not rechecked: webflow.com blocked our fetch), 8 FAQs.
+- Changed: "Which Fits Your Team and Budget": who edits, the Premium-to-Team plan jump. 8 FAQs.
+- Fresh Angle: Webflow AI, MCP server and Cloud app hosting on all plans, AEO agents on Team.
+- Sources: Starter free, Basic $15, Premium $25, Team $2,500 a month (yearly; Team annual
+  contract), owner's screenshot of webflow.com/pricing, 30 Nov 2026; spec-facts updated.
+  Add-on prices still dated 5 Aug 2026.
+- Watch: indexed.
 
-**gohighlevel-keep-crm-replace-website**
+**9. gohighlevel-keep-crm-replace-website**
 - Before: crawled 10 Sep, not indexed. 164 impressions, position 6.9.
-- Changed: hybrid answer first ("hybrid builds start at $1,500"), UTM lead-source step, two
-  duplicated paragraphs cut, 13 FAQs.
+- Changed: title "Keep GoHighLevel as Your CRM and Replace Only the Website", hybrid answer
+  first ("hybrid builds start at $1,500"), UTM lead-source step, two duplicated paragraphs cut.
+  13 FAQs.
+- Fresh Angle: HighLevel MCP server (HighLevel docs, checked 30 Nov 2026).
+- Watch: indexed.
 
-**why-competitor-outranks-you**
+**10. why-competitor-outranks-you**
 - Before: crawled 19 Sep, not indexed. 122 impressions, position 27.0.
-- Changed: new map-results section sourced to Google's local ranking help, ASAM figures now
-  carry the ad-spend note, off-topic FAQ dropped, 9 FAQs.
+- Changed: opener "usually"; map results section (Google local ranking help); one summary
+  table (gap, sign, fix); "How to check what AI tools say about your competitors" (a sample,
+  not a measurement); ASAM figures with the ad-spend note; closing CTA. 13 FAQs, markup and
+  visible text identical. Three tothbot review rounds applied.
+- Fresh Angle: AI Overviews and AI Mode guidance (Google), Bing AI Performance.
+- Sources: see the verification record below.
+- Watch: indexed.
 
-**fix-meta-ad-tracking-2026**
+**11. fix-meta-ad-tracking-2026**
 - Before: crawled 7 Aug, not indexed. 122 impressions, position 5.7.
-- Changed: "How do I check my Meta Pixel?" answered, long openers split, typed arrows removed,
-  12 FAQs.
+- Changed: tothbot's rewrite after verification: every external claim linked inline, consent
+  point stated once, undatable Event Match Quality screenshot removed, Google "April 2026
+  merging" claim cut (Google's page says June, future tense), 3,776 to 2,781 body words,
+  CTA "Book a measurement plan call". 12 FAQs. Three tothbot review rounds applied.
+- Fresh Angle: Meta flags custom conversions suggesting a health condition (from 2 Sep 2025).
+- Sources: see the verification record below.
+- Watch: indexed.
 
-**build-vs-buy-software-2026-cost-comparison**
+**12. build-vs-buy-software-2026-cost-comparison**
 - Before: crawled 8 Jun, not indexed. 4 impressions, position 21.5.
-- Changed: title "Build vs Buy Software: A Full-Cost Test Before You Decide", "custom software vs
-  off-the-shelf" heading, ownership FAQ, ASAM ad note, 7 FAQs.
+- Changed: title "Build vs Buy Software: A Full-Cost Test Before You Decide", "custom software
+  vs off-the-shelf" heading, ownership FAQ, ASAM ad-spend note added, money figures labelled
+  as examples. 7 FAQs.
+- Fresh Angle: done in the first pass.
+- Watch: indexed. Tothbot second review pending; expect extra fact-checking (oldest crawl).
 
-**agentic-browsing-pagespeed-score**
+**13. agentic-browsing-pagespeed-score**
 - Before: crawled 29 Aug, not indexed. 1,322 impressions, 3 clicks, position 7.1.
-- Changed: body and FAQs only (search title left alone: it's Test 1 in TITLE_PILOT.md); 30 Nov
-  recheck added; raw PSI output saved in docs/research/datasets/. 9 FAQs.
+- Changed: body and FAQs; 30 Nov recheck (Lighthouse 13.6.0, our site 3/3, raw output in
+  docs/research/datasets/); the 4 Oct title pilot closed, its title kept and now used for the
+  headline and card too; the table caption says the 29 Aug raw output wasn't kept. 9 FAQs.
+- Watch: indexed. Tothbot second review pending.
 
-**wordpress-april-2026-evidence**
+**14. wordpress-april-2026-evidence**
 - Before: crawled 1 Aug, not indexed. 7 impressions, position 14.3.
-- Changed: title leads with the incidents ("Smart Slider 3 Pro and EssentialPlugin Attacks"),
-  WordPress 7.1.4 angle, 7 FAQs.
+- Changed: title "Smart Slider 3 Pro and EssentialPlugin Attacks: What to Check", WordPress
+  7.1.4 angle, the $1,500 offer moved from the opening to the closing box. 7 FAQs.
+- Watch: indexed. Patchstack/Nextend source dates still 8 Oct. Tothbot second review pending.
 
-## Planned
+## Site-wide changes in the same batch
 
-- Three "from X to Y" migration pages (Steve Toth's suggestion), starting with WordPress to
-  Webflow: honest about Webflow, from the team people come to when they leave it.
-- Open: owner to say the care plan's minimum term and how to cancel; lead-magnet checklist
-  and decision-tree graphic for the rebuild post (needs design and an email flow).
+- Refund wording matches /terms everywhere (pricing FAQ, claims register, company facts).
+- Move-offer box no longer says "without losing pages or links".
+- Shared FAQ card layout (BlogFaq) on 85 posts; every FAQ answer is in the initial HTML.
+- /services/ai-seo: "What we build for AI search", incl. how each page is checked (tothbot
+  named for research) and what clients get from it.
 
 ## Verification record
 
@@ -140,3 +186,11 @@ position). After pushing, request indexing for every URL below.
 
 **webflow-vs-custom-website**: Starter free, Basic $15, Premium $25, Team $2,500 a month (yearly
 billing, Team annual contract), from the owner's screenshot of webflow.com/pricing, 30 Nov 2026.
+
+## Planned
+
+- Three "from X to Y" migration pages (Steve Toth's suggestion), starting with WordPress to
+  Webflow: honest about Webflow, from the team people come to when they leave it.
+- Open with the owner: the care plan's minimum term and how to cancel; delete the 37
+  unreferenced old audit files in docs/research; lead-magnet checklist and decision-tree
+  graphic for the rebuild post.
