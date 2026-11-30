@@ -572,8 +572,8 @@ export const blogPosts: BlogPost[] = [
     id: "build-vs-buy-software-2026-cost-comparison",
     cardStat: "3 scenarios",
     cardStatLabel: "Optimistic, base, and adverse cost cases",
-    title: "Should You Build or Buy Software in 2026? A Cost Framework",
-    excerpt: "Compare SaaS with custom software using current quotes, migration, maintenance, security, adoption, operating risk, and scenario-based break-even.",
+    title: "Build vs Buy Software: A Full-Cost Test Before You Decide",
+    excerpt: "Compare custom software with off-the-shelf one workflow at a time: total cost of ownership, three scenarios and your own break-even.",
     category: "Pricing",
     readTime: "10 min",
     date: "May 31",
@@ -581,14 +581,15 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "code",
-    lastModified: "2026-11-20",
+    lastModified: "2026-11-30",
     faqs: [
-      { question: "Should I build or buy software in 2026?", answer: "Buy when an existing product handles your work well and gets your team started quickly. Consider building when important business rules or connections need repeated workarounds, or when the existing costs justify a closer comparison. Price both against the same tasks, including moving data, training, hosting and ongoing support." },
-      { question: "Is it cheaper to build a custom CRM than pay for HubSpot or Salesforce?", answer: "That depends on the workflow, and the comparison is usually set up wrong before the numbers are even gathered. You are weighing a licence fee against a build cost, when the real comparison is against building plus running it forever: the support, the integrations, the person who fixes it when it breaks at month thirty. There is no common outcome to quote you; run the comparison per workflow rather than against the whole bill." },
-      { question: "What percentage of companies are replacing SaaS with custom software?", answer: "Do not use one vendor survey as a universal market rate or as proof that your workflow should be rebuilt. Check the sample, respondent type, question wording, geography, publication date, and sponsor. The build-or-buy decision still depends on your current system, accepted requirements, quotes, risks, and operating capability." },
-      { question: "What is the real 3-year cost of SaaS versus custom software?", answer: "Model the same workflow and demand across both paths. SaaS includes subscriptions, seats, contacts, usage, implementation, integrations, support, renewal terms, and exit work. Custom includes discovery, build, data migration, hosting, services, monitoring, security, maintenance, support, change requests, internal ownership, and exit documentation. Run optimistic, base, and adverse scenarios; there is no universal crossover month." },
-      { question: "When does SaaS still make more sense than building custom?", answer: "SaaS often makes more sense when the workflow is standard, the product already satisfies security and integration requirements, deployment speed matters, switching costs are acceptable, and the buyer does not want to operate the capability. Validate the current plan, limits, data terms, export path, support, renewal exposure, and exit cost before deciding." },
-      { question: "Does AI make building custom software cheaper in 2026?", answer: "AI tools may reduce time on some research, coding, testing, and documentation tasks, but they do not remove requirements, architecture, review, security, accessibility, data, integration, QA, deployment, maintenance, or accountability. Measure the actual delivery and defect data for the team and scope; do not apply a universal discount or timeline reduction." }
+      { question: "Should I build or buy software?", answer: "Buy software when an existing product fits how you work, connects to your other tools and gets your team started quickly. Consider building when important business rules need constant workarounds or the existing costs justify a closer look. Compare both on the same tasks, including moving data, training, hosting and ongoing support." },
+      { question: "Is it cheaper to build a custom CRM than pay for HubSpot or Salesforce?", answer: "It depends on the workflow. The real comparison isn't a licence fee against a build fee; it's the licence against building plus running the system for years: support, integrations and someone to fix it when it breaks. Get current quotes for both and compare one workflow at a time, not your whole software bill." },
+      { question: "What percentage of companies are replacing SaaS with custom software?", answer: "No single figure answers this reliably. Vendor surveys differ in who they asked, how they asked and who paid for them, so check the sample, date and sponsor before quoting one. Your own decision should rest on your current system, your requirements and real quotes, not on what other companies are doing." },
+      { question: "What is the real 3-year cost of SaaS versus custom software?", answer: "The real 3-year cost is the total cost of ownership for the same workflow on both paths. SaaS adds subscriptions, seats, usage, setup, integrations, support, renewals and leaving costs. Custom adds the build, data migration, hosting, security, maintenance, support and changes. Run optimistic, base and adverse cases; there's no universal crossover month." },
+      { question: "When does SaaS still make more sense than building custom?", answer: "SaaS makes more sense when the workflow is standard, the product already meets your security and integration needs, speed matters, and you don't want to run the software yourself. Before you renew, check the plan's limits, the data terms, how you'd export your data, the renewal price and the cost of leaving." },
+      { question: "Does AI make building custom software cheaper?", answer: "AI can cut time on some research, coding, testing and documentation, but it doesn't remove the requirements, design, review, security, testing, deployment, maintenance or accountability. Judge a quote by the scope and the team's track record, not by an assumed AI discount on time or price." },
+      { question: "Who owns custom software after it's built?", answer: "You should, and the contract should say so. With us, the code, documentation and production accounts are yours at handover. Third-party services and licences stay under their own terms, so list whose name each one is in. Check ownership before you sign, because it decides whether another developer can take the system over." },
     ]
   },
     {
