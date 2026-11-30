@@ -648,8 +648,8 @@ export const blogPosts: BlogPost[] = [
     id: "wordpress-april-2026-evidence",
     cardStat: "3 records",
     cardStatLabel: "Dated incidents and a public feedback thread",
-    title: "WordPress in April 2026: Three Security and Product Records",
-    excerpt: "A source-led review of the Smart Slider 3 Pro and EssentialPlugin supply-chain incidents plus a WooCommerce core team lead's public feedback thread and their limits.",
+    title: "Smart Slider 3 Pro and EssentialPlugin Attacks: What to Check",
+    excerpt: "Two WordPress plugin supply-chain attacks in April 2026 came through normal updates. What happened, why updating isn't enough, and how to check your site.",
     category: "WordPress",
     readTime: "13 min",
     date: "Apr 23",
@@ -657,14 +657,15 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "security",
-    lastModified: "2026-10-08",
+    lastModified: "2026-11-30",
     faqs: [
-      { question: "What happened to Smart Slider 3 Pro in April 2026?", answer: "Patchstack reported that compromised update infrastructure distributed Smart Slider 3 Pro version 3.5.1.35 on April 7 for approximately six hours. It said the Pro release contained a remote-access toolkit, the free WordPress.org edition was not affected, and 3.5.1.36 was the clean release. Sites that installed the affected build should follow the current vendor incident guidance." },
-      { question: "What happened to EssentialPlugin in April 2026?", answer: "Patchstack reported that the vendor changed hands in 2025 and that the new owner introduced backdoor code across more than 20 plugins. It said the code was activated on April 5 and that the WordPress Plugin Review team closed affected listings and pushed a forced security update on April 7. Applicability and compromise still require site-specific evidence." },
-      { question: "What did the WooCommerce core team lead post?", answer: "On April 20, a Reddit poster identifying themselves as a WooCommerce core team lead asked for actionable public feedback and said they were not writing in an official capacity. The post summarized themes the author had observed, including plugin fatigue, update fear and performance complaints. It was a feedback request, not an official admission or representative study." },
-      { question: "Do these April records prove every WordPress site is unsafe?", answer: "No. They document specific supply-chain incidents and public product feedback. They do not establish a platform-wide compromise rate, a universal plugin count, custom-software safety or a requirement to migrate. Check product, version, configuration, update history and site evidence." },
-      { question: "Is the April 2026 article still current after WordPress 7.0?", answer: "It is a dated evidence review. WordPress 7.0 shipped on May 20, 2026, so current platform decisions should also use the live release record, current advisories and the actual site inventory rather than treating the April snapshot as the current release state." },
-      { question: "Should I migrate because of these incidents?", answer: "First check whether your site is affected and what updating or repairing it would involve. Consider moving when a replacement solves ongoing problems that repairs cannot reasonably fix. Compare the features, data protection, maintenance and total cost before deciding." }
+      { question: "What happened to Smart Slider 3 Pro in April 2026?", answer: "Patchstack reported that attackers got into Nextend's update system and shipped Smart Slider 3 Pro version 3.5.1.35 on April 7, 2026, with a remote-access toolkit inside, for about six hours. The free WordPress.org edition wasn't affected, and 3.5.1.36 is the clean release. Follow Nextend's own advisory if you installed 3.5.1.35." },
+      { question: "What happened to EssentialPlugin in April 2026?", answer: "Patchstack reported that the EssentialPlugin vendor changed hands in 2025 and the new owner added backdoor code to more than 20 plugins, switched on April 5, 2026. On April 7, WordPress's Plugin Review team closed the affected listings and pushed a forced security update. Check your own site to know whether it was affected." },
+      { question: "Is updating the plugin enough after a supply-chain attack?", answer: "No. The update replaces the bad code but doesn't undo what it did while it ran. An added administrator, a dropped file or a scheduled task survives the update. Check whether the bad version ever ran on your site, and if you find signs of compromise, restore a clean backup or bring in incident response." },
+      { question: "What did the WooCommerce core team lead post?", answer: "On April 20, 2026, a Reddit poster identifying as a WooCommerce core team lead asked for specific public feedback, writing in a personal capacity. They summarized themes they'd seen: plugin fatigue, fear that updates break stores, and performance complaints. It was a request for detail, not an official admission or a study." },
+      { question: "Do these April records prove every WordPress site is unsafe?", answer: "No. They document two specific supply-chain incidents and one public feedback request. They don't establish a platform-wide compromise rate or that custom software is automatically safer. Check your own plugins, versions, configuration and update history to know your actual risk." },
+      { question: "Is this April 2026 review still current?", answer: "It's a dated review of April's incidents. WordPress 7.0 shipped on May 20, 2026, and WordPress 7.1.4, a security release, followed on 28 October 2026. For current decisions, use the live release record, current plugin advisories and your own site inventory alongside this review." },
+      { question: "Should I migrate off WordPress because of these incidents?", answer: "Not because of them alone. First check whether your site was affected and what repairing it involves. Consider moving when a replacement fixes ongoing problems that repairs can't, then compare features, data protection, maintenance and total cost. Many sites are better served by hardening the existing install." },
     ]
   },
   {

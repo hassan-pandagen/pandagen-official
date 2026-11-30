@@ -17,9 +17,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "wordpress-april-2026-evidence";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "WordPress in April 2026: Three Security and Product Records";
+const title = "Smart Slider 3 Pro and EssentialPlugin Attacks: What to Check";
 const description =
-    "A source-led review of the April 2026 Smart Slider Pro and EssentialPlugin supply-chain incidents plus a WooCommerce core team lead's public feedback thread.";
+    "Two WordPress plugin supply-chain attacks in April 2026 arrived through normal updates. What happened, why updating isn't enough, and how to check your site.";
 
 export const dynamic = "force-static";
 
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-23",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-11-30",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wordpress-april-2026-evidence")],
@@ -89,7 +89,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/wordpress-april-2026-evidence"),
             description,
             datePublished: "2026-04-23",
-            dateModified: "2026-10-08",
+            dateModified: "2026-11-30",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -123,7 +123,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-04-23",
-            dateModified: "2026-10-08",
+            dateModified: "2026-11-30",
             inLanguage: "en-US",
         },
         {
@@ -153,11 +153,13 @@ export default function WordPressAprilEvidencePage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Dated evidence review</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            WordPress in April 2026: <span className="italic text-cognac">Three Records, Carefully Read</span>
+                            WordPress Plugin Attacks in April 2026: <span className="italic text-cognac">What Owners Should Check</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Two supply-chain incidents and one WooCommerce feedback thread are useful operating evidence.
-                            They do not prove that every WordPress site is compromised or should migrate. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
+                            In April 2026, two WordPress plugin supply-chain attacks reached sites through normal updates:
+                            a compromised Smart Slider 3 Pro release (3.5.1.35) and backdoored EssentialPlugin plugins. If
+                            your site ran either, updating isn&apos;t enough; check whether the bad version ever ran. Neither
+                            incident means every WordPress site is compromised or should migrate.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Patchstack&apos;s two analyses, Nextend&apos;s advisory and the WordPress release record
@@ -184,8 +186,9 @@ export default function WordPressAprilEvidencePage() {
                     </section>
 
                     <InsightBox variant="info" label="Every claim here opens its own record">
-                        This page reports on named companies, so each statement about one links to the specific record
-                        it comes from, at the point it is made. Nothing here is our finding. Where we say Patchstack
+                        The record shows two supply-chain attacks delivered through trusted update channels and one
+                        public request for feedback. Each statement about a named company links to its record at the
+                        point it is made. Nothing here is our finding. Where we say Patchstack
                         reported something, the link goes to that analysis; where a vendor has published its own
                         advisory, the vendor&apos;s wording governs. If a link and this page ever disagree, the source is
                         right and we want to know about it.
@@ -314,10 +317,10 @@ export default function WordPressAprilEvidencePage() {
                     <BlogHeader id="already-updated">&ldquo;I already updated the plugin&rdquo; is not the same as &ldquo;I am clean&rdquo;</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            This is the part that gets missed, and it follows directly from the shape above. When a
-                            malicious release is discovered, the fix that arrives is a corrected version of the
-                            plugin. <strong>That repairs the code. It does not undo what the code did while it was
-                            running.</strong> If a site received a compromised release and it executed, anything it
+                            Updating a plugin after an attack fixes the code, not what the code already did. When a
+                            malicious release is discovered, the fix is a corrected version of the plugin.
+                            <strong>It doesn&apos;t undo anything the bad version did while it was running.</strong>
+                            If a site received a compromised release and it executed, anything it
                             established (an added administrator, a file dropped outside the plugin directory, a
                             scheduled task, a modified core file) survives the update, because none of it lives in
                             the plugin that just got replaced.
@@ -391,9 +394,10 @@ export default function WordPressAprilEvidencePage() {
                     <BlogHeader id="release-context">Post-April release context</BlogHeader>
                     <BlogText>
                         WordPress 7.0 shipped on <a href="https://wordpress.org/news/2026/05/armstrong/" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">May 20, 2026</a>. That matters because an article about April product
-                        concerns should not imply that the platform stopped shipping. Current platform decisions should
-                        use the live WordPress release record, current plugin advisories and the actual site inventory,
-                        not a frozen crisis narrative.
+                        concerns should not imply that the platform stopped shipping. Since then,{" "}
+                        <a href="https://wordpress.org/news/2026/10/wordpress-7-1-4/" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">WordPress 7.1.4, a security release, shipped on 28 October 2026</a>.
+                        Current platform decisions should use the live release record, current plugin advisories and
+                        your actual site inventory, not a frozen crisis narrative.
                     </BlogText>
 
                     <BlogHeader id="decision">How to use this evidence in a platform decision</BlogHeader>
