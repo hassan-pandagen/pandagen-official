@@ -271,8 +271,7 @@ export default function MetaAdTrackingGuide() {
                     />
                     <BlogText>
                         The pixel is a guest in someone else&apos;s browser. A server event is a message you send from
-                        your own house. That is the whole reason the second one is more reliable, and also the reason
-                        it is not a way around the first item on that list.
+                        your own house. That&apos;s why the second one is more reliable, and also why it isn&apos;t a way around the first item on that list.
                     </BlogText>
 
                     <InsightBox variant="warning" label="This sunset happened on 26 August 2026">
@@ -326,14 +325,14 @@ export default function MetaAdTrackingGuide() {
                     <BlogText>
                         A storefront normally counts completed orders. A CRM may count qualified leads. Ads Manager
                         applies its own attribution rules to events it can associate with ads. Those are different
-                        questions. A mismatch alone does not prove that the Pixel is broken or that one platform has
+                        questions. A mismatch on its own doesn&apos;t prove the Pixel is broken or that one platform has
                         hidden a fixed percentage of sales.
                     </BlogText>
                     <BlogList
                         items={[
                             "Write the business event: for example, a paid order after test and canceled orders are excluded.",
                             "Write down which system you are treating as the truth, the currency, the time zone, the order state, the dates, and when you compared them.",
-                            "Export event identifiers where permitted so individual records can be matched, not merely totals.",
+                            "Export event identifiers where permitted so individual records can be matched, not just totals.",
                             "Separate delivery from attribution: an event can arrive at Meta without being attributed to an ad.",
                         ]}
                     />
@@ -406,7 +405,7 @@ export default function MetaAdTrackingGuide() {
                                 <tr>
                                     <td className="border border-stone-300 px-4 py-3 font-medium text-charcoal">Risk of counting one sale twice</td>
                                     <td data-label="Pixel only" className="border border-stone-300 px-4 py-3 text-stone-700">Low, there is only one path</td>
-                                    <td data-label="Pixel plus server" className="border border-stone-300 px-4 py-3 text-stone-700">Real, and the reason deduplication below is not optional</td>
+                                    <td data-label="Pixel plus server" className="border border-stone-300 px-4 py-3 text-stone-700">Real, and the reason you need deduplication below</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -479,14 +478,28 @@ export default function MetaAdTrackingGuide() {
                             "Align tag and server behavior with the site's actual consent choices and regional configuration.",
                             "Avoid sending prohibited or unnecessary data in URLs, custom parameters, logs, or event names.",
                             "Keep vendor terms, privacy notices, data-processing terms, and deletion procedures current.",
-                            "Get qualified legal advice for the jurisdictions and data involved instead of treating this guide as legal advice.",
+                            "Get qualified legal advice for the jurisdictions and data involved; this guide isn&apos;t legal advice.",
                         ]}
                     />
 
+                    <BlogHeader>Custom conversions that suggest a health condition get blocked</BlogHeader>
+                    <BlogText>
+                        If you advertise a clinic, a health service or a financial product, check your custom conversion
+                        names. Since September 2, 2025, Meta flags custom conversions that suggest a specific health
+                        condition or financial status, such as &ldquo;diabetes&rdquo; or &ldquo;credit score&rdquo;, and you
+                        can&apos;t use flagged ones in new campaigns. For active campaigns, Meta advises a new or duplicated
+                        campaign that uses a conversion that isn&apos;t flagged.
+                    </BlogText>
+                    <BlogText>
+                        Name conversions after the action, such as &ldquo;Booking completed&rdquo;, not after a condition
+                        or a customer&apos;s finances. Source:{" "}
+                        <a href="https://developers.facebook.com/docs/marketing-api/reference/custom-conversion/" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Meta for Developers, custom conversions reference</a>,
+                        read November 30, 2026.
+                    </BlogText>
+
                     <BlogHeader>Shopify and other managed integrations</BlogHeader>
                     <BlogText>
-                        Shopify&apos;s Meta sales channel handles much of the browser and server tracking for you, but
-                        test it rather than assume it works. Check its data-sharing setting, then confirm event names,
+                        Shopify&apos;s Meta sales channel handles much of the browser and server tracking for you, but test it before you rely on it. Check its data-sharing setting, then confirm event names,
                         IDs, values and deduplication in Events Manager. Its labels and supported events change, so use
                         the current Shopify and Meta screens, not an old tutorial.
                     </BlogText>
@@ -505,8 +518,7 @@ export default function MetaAdTrackingGuide() {
                             <strong> Meta-enabled Conversions API on April 15, 2026</strong>, a one-click option it
                             describes as needing no technical expertise, no costs and no ongoing maintenance, but
                             eligibility and actual event coverage still need validation. Check the resulting events,
-                            parameters and deduplication in Events Manager; the announcement does not prove that
-                            every event or integration requirement is covered. The four
+                            parameters and deduplication in Events Manager; the announcement doesn&apos;t prove that every event or integration requirement is covered. The four
                             routes and what each one actually costs are set out in{" "}
                             <Link href="/blog/meta-conversions-api-setup-cost" className="text-cognac hover:underline font-medium">what a Conversions API setup costs, cheapest route first</Link>.
                         </BlogText>
@@ -527,7 +539,7 @@ export default function MetaAdTrackingGuide() {
                         contract yourself: which server action counts as a conversion, which identifiers you are permitted
                         to send, how the event ID is generated so browser and server copies deduplicate, and where that
                         code runs. Shopify&apos;s integration makes those decisions for you for its own standard events.
-                        That is genuinely less work, and it is also less control. You inherit whichever events, parameters
+                        That&apos;s less work, and it&apos;s also less control. You inherit whichever events, parameters
                         and consent behavior the integration currently supports, and those change without your involvement.
                     </BlogText>
 
