@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { ArrowRight } from "lucide-react";
 
 // Visual-semantics: a topic-matched hero for the Wix migration cost post.
 // Acts out the post's core fact: Wix has no full export. Data (CSV/XML)
@@ -57,8 +58,8 @@ export default function ExportLockAnimation() {
             <div className="text-sm md:text-base font-bold text-charcoal mb-1">Your Wix Site</div>
             <div className="text-[11px] md:text-xs text-stone-600">pages · design · products · SEO settings</div>
           </div>
-          <div className="px-4 py-2 bg-charcoal text-white rounded-full text-xs md:text-sm font-bold">
-            Export everything →
+          <div className="inline-flex items-center gap-1.5 px-4 py-2 bg-charcoal text-white rounded-full text-xs md:text-sm font-bold">
+            Export everything <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
           </div>
           <div className="text-[11px] md:text-xs font-bold text-cognac">Searching for the export button…</div>
         </div>
@@ -98,7 +99,7 @@ export default function ExportLockAnimation() {
             </div>
           </div>
           <div className="flex flex-col items-center gap-0.5 shrink-0">
-            <span className="text-lg md:text-xl text-cognac font-bold">→</span>
+            <ArrowRight className="h-5 w-5 md:h-6 md:w-6 text-cognac" aria-hidden="true" />
             <span className="text-[11px] font-bold text-stone-600">301 map</span>
           </div>
           <div className="flex-1 flex flex-col items-center gap-1.5">
