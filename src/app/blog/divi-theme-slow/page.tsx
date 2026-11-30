@@ -362,6 +362,34 @@ export default function DiviThemeSlowPage() {
                         <Link href="/blog/core-web-vitals-explained" className={sourceLinkClass}>Core Web Vitals explainer</Link>.
                     </BlogText>
 
+                    {/* 1 Dec 2026: added section (Divi experiment, additions only). Facts from this page's Divi 4/5 settings paths and measurement section. */}
+                    <BlogHeader id="read-your-pagespeed-report">Read your PageSpeed report in this order</BlogHeader>
+                    <BlogText>
+                        Read the PageSpeed report from the server outward: server response first, then the largest
+                        image, then scripts, then layout shift. Each one needs a different fix, and on a Divi site
+                        most of them map to a specific setting or step. Fix the row that fails, retest, then move to the
+                        next one.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[700px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th className="p-4">What the report shows</th>
+                                    <th className="p-4">Where to look</th>
+                                    <th className="p-4">Divi setting or step</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Slow server response</td><td className="p-4">Server and cache</td><td className="p-4">Measure server response, cache hit behavior and database queries on a logged-out page before changing anything in the theme.</td></tr>
+                                <tr><td className="p-4 font-bold">LCP element is an image</td><td className="p-4">Media</td><td className="p-4">Resize and encode the image for the size it shows at, give it dimensions, and don&apos;t let it load late.</td></tr>
+                                <tr><td className="p-4 font-bold">High Total Blocking Time, or slow INP in field data</td><td className="p-4">Scripts</td><td className="p-4">Check the script settings: in Divi 5, deferring scripts at Divi &gt; Theme Options &gt; General &gt; Performance; in Divi 4, Dynamic JavaScript Libraries under Theme Options &gt; Performance. Then delay or remove expensive third-party tags.</td></tr>
+                                <tr><td className="p-4 font-bold">Render-blocking or unused CSS</td><td className="p-4">Divi styling</td><td className="p-4">Turn on dynamic CSS and critical CSS in the same Performance settings, then retest the page.</td></tr>
+                                <tr><td className="p-4 font-bold">CLS above 0.1</td><td className="p-4">Dimensions</td><td className="p-4">Give images and embeds dimensions, reserve space for banners, and check fonts that arrive late. The report lists which elements shifted.</td></tr>
+                                <tr><td className="p-4 font-bold">Slow pages after a Divi 5 upgrade</td><td className="p-4">Compatibility mode</td><td className="p-4">List the pages still in backward compatibility mode and the legacy or unsupported modules on them. Elegant Themes says those pages don&apos;t get all Divi 5 improvements.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
                     <BlogHeader id="a-divi-optimization-order-that">A Divi optimization order that produces evidence</BlogHeader>
                     <BlogText>
                         Change one group of related things at a time and re-test. If ten plugins and a CDN are added at
