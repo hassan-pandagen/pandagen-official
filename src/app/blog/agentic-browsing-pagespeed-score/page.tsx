@@ -377,7 +377,9 @@ export default function AgenticBrowsingPage() {
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">
                                 Agentic Browsing results across nine live sites, PageSpeed Insights API, 29 August
-                                2026. Third-party sites are described by platform rather than named.
+                                2026. Third-party sites are described by platform rather than named. We didn&apos;t keep
+                                the raw API output for this run; our own site&apos;s 30 November 2026 recheck is kept with
+                                its raw output.
                             </caption>
                             <thead>
                                 <tr className="border-b border-stone-300">
