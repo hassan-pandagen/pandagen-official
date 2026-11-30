@@ -199,9 +199,7 @@ export default function WhyCompetitorOutranksYouPage() {
                         ]}
                     />
                     <InsightBox variant="info" label="Why we do not quote a competitor traffic multiple">
-                        Nobody outside a competitor&apos;s own analytics can see their actual traffic. Third-party tools typically model it from sampled clickstream and estimated click-through rates, so treat any multiple you read as
-                        an estimate rather than a measurement. It also cannot tell you why they are ahead: a tool showing
-                        a gap does not establish which factor caused it. Work from your own Search Console data for
+                        Nobody outside a competitor&apos;s own analytics can see their actual traffic. Third-party tools typically model it from sampled clickstream and estimated click-through rates, so treat any multiple you read as an estimate, not a measurement. It also can&apos;t tell you why they&apos;re ahead: a gap in a tool doesn&apos;t show which factor caused it. Work from your own Search Console data for
                         queries and positions you can verify, and use competitor estimates only to decide where to look
                         next.
                     </InsightBox>
@@ -246,8 +244,7 @@ export default function WhyCompetitorOutranksYouPage() {
 
                     <h3 id="architecture" className="mb-4 mt-8 text-2xl font-bold text-charcoal">4. Information architecture and internal links</h3>
                     <BlogText>
-                        A strong page can remain hard to discover when it is orphaned or buried in a confusing
-                        structure. Map topic relationships, navigation, breadcrumbs and contextual internal links.
+                        A strong page stays hard to find when nothing links to it or it&apos;s buried in a confusing structure. Map topic relationships, navigation, breadcrumbs and contextual internal links.
                         Use descriptive anchor text where it helps people understand the destination. Consolidate true
                         duplication instead of publishing many thin pages for close variants.
                     </BlogText>
@@ -317,7 +314,7 @@ export default function WhyCompetitorOutranksYouPage() {
 
                     <BlogHeader id="gap-fixes">Each gap, and what fixes it</BlogHeader>
                     <BlogText>
-                        Once you know which gap it is, the fix is usually narrower than a rebuild:
+                        Once you know which gap it is, you can usually fix it without a rebuild:
                     </BlogText>
                     <BlogList
                         items={[
@@ -334,7 +331,7 @@ export default function WhyCompetitorOutranksYouPage() {
                     <div data-speakable="true">
                         <BlogText>
                             Compare links page by page, not by a vendor score. If your content and technical health
-                            match the competitor&apos;s, look at the links pointing at the exact page that outranks you.
+                            match the competitor&apos;s, look at the links pointing at the specific page that outranks you.
                             That still doesn&apos;t prove links are the cause, because Google doesn&apos;t publish a
                             weight for them.
                         </BlogText>
@@ -348,7 +345,7 @@ export default function WhyCompetitorOutranksYouPage() {
                     </div>
                     {/* 8 Oct 2026: the old text said Google ranks pages "rather than assigning a site-wide authority score". Google's ranking systems guide (developers.google.com/search/docs/appearance/ranking-systems-guide) says ranking works at page level but "Site-wide signals and classifiers are also used". */}
                     <BlogText>
-                        That distinction changes what you should actually go and look at. Comparing DA 43 against DA 51
+                        So check the page as well as the site. Comparing DA 43 against DA 51
                         tells you how two vendors guess Google works. Comparing link profiles page by page tells you
                         something you can act on:
                     </BlogText>
@@ -358,14 +355,14 @@ export default function WhyCompetitorOutranksYouPage() {
                             "Count distinct referring domains rather than total links. Fifty links from one directory are one relationship; five links from five industry publications are five.",
                             "Read what the linking pages are about. A link from a page on the same topic carries context a footer link on an unrelated site does not.",
                             "Check whether the links were earned by something specific (original data, a tool, a case study with numbers), because that tells you what you would have to build rather than who you would have to email.",
-                            "Note the ones you cannot replicate. A competitor with a decade of press coverage or a parent company's link equity is not a gap you close this quarter, and recognising that is more useful than a plan that assumes you can.",
+                            "Note the ones you cannot replicate. A competitor with a decade of press coverage or a parent company's link equity is not a gap you close this quarter, and knowing that early saves you from a plan that assumes you can.",
                         ]}
                     />
                     <BlogText>
                         Two honest cautions. <strong>Buying links is a link-spam policy violation</strong>, and the
                         pitch usually arrives quoting exactly the third-party score described above, which is a
                         reliable signal about the seller. And a link gap is the slowest of the seven groups to close,
-                        which is precisely why it is worth diagnosing early rather than discovering after six months
+                        so diagnose it early, not after six months
                         of rewriting content that was never the problem.
                     </BlogText>
 
@@ -420,6 +417,22 @@ export default function WhyCompetitorOutranksYouPage() {
                         Clear entities, primary evidence and machine-readable facts can improve understanding, but no
                         schema, file, framework or copy pattern guarantees an AI citation or recommendation.
                     </InsightBox>
+
+                    <BlogHeader id="ai-overviews-gap">If a competitor shows up in AI Overviews and you don&apos;t</BlogHeader>
+                    <BlogText>
+                        Treat a competitor in Google&apos;s AI Overviews or AI Mode as the same gap as ordinary search.{" "}
+                        <a href="https://developers.google.com/search/docs/appearance/ai-features" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Google says</a>{" "}
+                        there are no additional requirements and no special optimization for these features: a page must
+                        be indexed and eligible to show with a snippet. Its May 2026{" "}
+                        <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AI optimization guide</a>{" "}
+                        adds that you can skip &ldquo;chunking&rdquo; content and AI text files such as llms.txt for Google Search.
+                    </BlogText>
+                    <BlogText>
+                        To see where you stand, open the Generative AI performance report in Search Console. AI Mode traffic
+                        is also counted in the Performance report under the &ldquo;Web&rdquo; search type. Then work through
+                        the same gaps above: intent, content, crawling and indexing, internal links, reputation and page experience. Both pages read November
+                        30, 2026.
+                    </BlogText>
 
                     <BlogHeader id="audit-workflow">A practical competitor-gap workflow</BlogHeader>
                     <BlogText>
