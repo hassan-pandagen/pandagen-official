@@ -237,12 +237,12 @@ export default function WordPressAprilEvidencePage() {
                     <BlogHeader id="smart-slider-response">What a Smart Slider owner should verify</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Check whether 3.5.1.35 was ever installed, and check that first. The reported six-hour availability window does not establish how many sites installed it. Check update history, logs and indicators of compromise rather than assuming your site was unaffected. Five checks follow, and Nextend&apos;s own advisory is the authority on what cleanup its release requires.
+                            Check whether 3.5.1.35 was ever installed, and check that first. The reported six-hour window doesn&apos;t tell you how many sites installed it. Check update history, logs and indicators of compromise; don&apos;t assume your site was unaffected. Five checks follow, and Nextend&apos;s own advisory is the authority on what cleanup its release requires.
                         </BlogText>
                     </div>
                     <BlogList
                         items={[
-                            "Whether version 3.5.1.35 was ever installed, not merely which version is active today",
+                            "Whether version 3.5.1.35 was ever installed, not just which version is active today",
                             "The vendor's latest cleanup and indicators-of-compromise guidance",
                             "Administrator users, files, scheduled tasks, database changes and outbound activity",
                             "Backup provenance and whether restoration would reintroduce the affected build",
@@ -280,7 +280,7 @@ export default function WordPressAprilEvidencePage() {
                     <BlogList
                         items={[
                             "A trusted software update can be an initial-access path.",
-                            "Current version alone may not show whether a malicious release was installed earlier.",
+                            "Your current version may not show whether a malicious release was installed earlier.",
                             "A web application firewall is defense in depth, not proof that installed malware is absent.",
                             "Dependency inventory, update records, protected backups and response ownership are operational requirements.",
                             "Risk must be evaluated by affected product, version, distribution path and site evidence.",
@@ -292,8 +292,7 @@ export default function WordPressAprilEvidencePage() {
                         also depend on packages, build systems, hosting and service providers.
                     </InsightBox>
                     <BlogText>
-                        It is worth being precise about what does differ, because &ldquo;custom is more secure&rdquo; is
-                        the wrong summary and the real distinction is more useful. Both incidents above share a shape: a
+                        It is worth being precise about what does differ, because &ldquo;custom is more secure&rdquo; is the wrong summary. Both incidents above share a shape: a
                         third party controlled an update channel that could place code on a live site without anyone at
                         that business choosing to accept it. On a stack where dependencies are pinned in a lockfile, new
                         code arrives only when someone runs a deploy, which means there is a moment where a human could
@@ -340,8 +339,7 @@ export default function WordPressAprilEvidencePage() {
                             ]}
                         />
                         <InsightBox variant="warning">
-                            If any of those turn up something, the honest advice is that <strong>this stops being a
-                            plugin problem and becomes an incident.</strong> Confirmed persistence is not reliably
+                            If any of those turn up something, <strong>treat it as a security incident, not a plugin problem.</strong> Confirmed persistence is not reliably
                             fixed by deleting what you found, because you are working from the indicators you happened
                             to notice. Restoring from a backup taken before the affected window, or bringing in someone
                             who does remediation for a living, is the appropriate response. We do not offer incident
@@ -403,7 +401,7 @@ export default function WordPressAprilEvidencePage() {
                     <BlogHeader id="decision">How to use this evidence in a platform decision</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Three records do not decide a platform. What they can do is tell you which questions to price, and the table below pairs each with the decision it should actually inform. Read the right-hand column first: it is where a record stops being news and becomes a budget line.
+                            Three records do not decide a platform. What they can do is tell you which questions to price, and the table below pairs each with the decision it should actually inform. Read the right-hand column first: it shows where a record turns into a budget line.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -429,7 +427,7 @@ export default function WordPressAprilEvidencePage() {
                         capability inventory rather than using an invented universal rebuild range.
                     </BlogText>
                     <BlogText>
-                        The question is not whether WordPress has problems. It is when the risk of staying exceeds the
+                        The real question is when the risk of staying exceeds the
                         cost and disruption of moving, for one specific site. Three situations regularly answer that
                         question in favor of staying.
                     </BlogText>
@@ -476,7 +474,7 @@ export default function WordPressAprilEvidencePage() {
                     <BlogHeader id="review">A quarterly evidence review</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Security evidence goes stale in a way cost evidence does not, so this belongs on a calendar rather than in a memory. Re-run these checks each quarter and record the date you ran them, because the value of the record is the date attached to it.
+                            Security evidence goes stale in a way cost evidence does not, so put this on a calendar. Re-run these checks each quarter and record the date you ran them, because the value of the record is the date attached to it.
                         </BlogText>
                     </div>
                     <BlogList
