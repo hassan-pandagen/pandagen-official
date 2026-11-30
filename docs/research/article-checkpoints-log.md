@@ -61,3 +61,17 @@ position.
   the test steps as a checklist, a link to custom engineering and contact, a third FAQ). So
   this is no longer a links-only test; indexing matters more than a clean read.
 - Check back: 14 Dec 2026.
+
+## website-rebuild-cost-2026 (30 Nov 2026)
+
+- Baseline: "Crawled - currently not indexed", last crawl 19 Sep 2026; 90 impressions at
+  position 8.5 in the 90 days to 27 Nov before dropping out.
+- Change: edited in place (structure kept). Title without the year (URL keeps it);
+  answer-first opening and H2 openers; two repeated paragraphs and a duplicate list item cut;
+  A Step Above Medical results moved up as a stat block with dates, website-only scope and
+  the ad-spend note; redirect wording per the agreed rule; terms section with the refund
+  line; second-opinion CTA before the FAQs; 10 FAQs (2 new: old site during the build,
+  ownership). Layout kept (BlogFaq).
+- Not done: lead-magnet checklist PDF and decision-tree graphic (need a design and an email
+  flow; owner to decide).
+- Check back: 14 Dec 2026 and 28 Dec 2026.

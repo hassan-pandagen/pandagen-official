@@ -18,9 +18,12 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "website-rebuild-cost-2026";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Website Rebuild Cost in 2026: Scope, Tiers and Decision Guide";
+// 30 Nov 2026: checkpoint pass. Google crawled this on 19 Sep and chose not to index it.
+// Repeated paragraphs cut, answer-first openers, the A Step Above Medical results moved up
+// (quoted with their dates, scope and the ad-spend note), two FAQs added. URL keeps "2026".
+const title = "Website Rebuild Cost: What It Costs and When It's Worth It";
 const description =
-    "Price a website rebuild from strategy, structure, design, content, platform, migration, integrations and testing, and tell it apart from a redesign.";
+    "A website rebuild starts at $1,500 for up to 7 pages. What drives the price, how a rebuild differs from a redesign or migration, and when it isn't worth it.";
 
 export const dynamic = "force-static";
 
@@ -41,7 +44,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-19",
-        modifiedTime: "2026-11-20",
+        modifiedTime: "2026-11-30",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/website-rebuild-cost-2026")],
@@ -52,6 +55,7 @@ export const metadata: Metadata = {
 const sources = [
     { name: "WCAG 2.2", url: "https://www.w3.org/TR/WCAG22/" },
     { name: "OWASP ASVS", url: "https://owasp.org/www-project-application-security-verification-standard" },
+    { name: "Google: site moves with URL changes", url: "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" },
 ];
 
 const articleSchema = {
@@ -64,7 +68,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/website-rebuild-cost-2026"),
             description,
             datePublished: "2026-04-19",
-            dateModified: "2026-11-20",
+            dateModified: "2026-11-30",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -126,21 +130,22 @@ export default function WebsiteRebuildCostPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Website pricing</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Website Rebuild Cost: <span className="italic text-cognac">Scope, Tiers and Decisions</span>
+                            Website Rebuild Cost: <span className="italic text-cognac">What It Costs and When It&apos;s Worth It</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A rebuild is worth paying for when the current site costs you enquiries, bookings or staff time. A rebuild changes the platform and materially reworks the site&apos;s structure, experience
-                            or content system. Price it as a coordinated strategy, design, engineering and migration
-                            project, not as a universal market band.
+                            A website rebuild costs from $1,500 with us for up to 7 pages, $3,500 for 8 to 20 pages,
+                            and from $5,000 for larger systems. It&apos;s worth paying for when the current site costs you
+                            enquiries, bookings or staff time and both the platform and the structure need to change. If
+                            only one of them does, a migration or a redesign costs less.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Reviewed October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Reviewed November 30, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="website-rebuild-cost-2026" />
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="website-rebuild-cost-2026" published="2026-04-19" readTime="13 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="website-rebuild-cost-2026" published="2026-04-19" readTime="11 min read" />
 
                     
                     {/* 8 Oct 2026: removed quotation whose full source could not be independently rechecked. */}
@@ -149,9 +154,9 @@ export default function WebsiteRebuildCostPage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "PandaCodeGen planning tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale.",
+                                "Our rebuilds start at $1,500 (Starter, up to 7 pages), $3,500 (Growth, 8 to 20 pages) and $5,000 (Scale).",
                                 "A rebuild goes past those tiers when the strategy work grows, or the content, or the applications, or the data, or what compliance and governance demand.",
-                                "Do not compare a rebuild quote with a visual redesign or like-for-like migration.",
+                                "Don't compare a rebuild quote with a redesign or a like-for-like migration: they price different work.",
                                 "Final price, schedule and remedies belong to a signed scope with acceptance evidence.",
                             ]}
                         />
@@ -174,7 +179,10 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="cost-by-tier">How much does a website rebuild cost in 2026?</BlogHeader>
                     <BlogText>
-                        The table below describes PandaCodeGen's own planning tiers and nothing else. We do not publish a market-wide rebuild range, because any single band has to average brochure sites, commerce platforms, regulated journeys and multi-market systems together. Price your own rebuild by writing the scope first, then asking two or three providers to quote that same scope.
+                        A website rebuild costs from $1,500 with us for up to 7 pages, $3,500 for 8 to 20 pages and
+                        from $5,000 for larger systems. These are our own prices, not a market average. We don&apos;t
+                        publish a market-wide range, because one band would average brochure sites, stores and
+                        regulated systems together. Write the scope first, then ask two or three providers to quote it.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[860px] border-collapse text-left text-sm">
@@ -182,29 +190,24 @@ export default function WebsiteRebuildCostPage() {
                                 <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Planning range</th><th className="p-4">Potential fit</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Small, bounded site with limited structure and integration change</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">More pages, structured content, redesign and migration work</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Up to 7 pages, limited structure and integration change</td></tr>
+                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">8 to 20 pages, a CMS, blog migration and a redirect map</td></tr>
                                 <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Broader systems, integrations, content and launch risk</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Applications, commerce, compliance, multiple markets or program governance</td></tr>
                             </tbody>
                         </table>
                     </div>
-                    <InsightBox variant="info" label="Why there is no market-wide price range here">
-                        The table above describes PandaCodeGen&apos;s own planning tiers and nothing else. We do not
-                        publish a market-wide rebuild range, because any single band has to average brochure sites,
-                        commerce platforms, regulated journeys and multi-market systems together, and the result tells
-                        you nothing about your project. Price your own rebuild by writing the scope first, then asking
-                        two or three providers to quote that same scope so the numbers describe the same work. Our own
-                        tiers and what sits inside each one are set out on the{" "}
-                        <Link href="/pricing" className={linkClass}>pricing page</Link>.
-                    </InsightBox>
+
+                    <BlogText>
+                        Every tier is on the <Link href="/pricing" className={linkClass}>pricing page</Link>.
+                    </BlogText>
 
                     <BlogHeader id="why-rebuild-2026">When the rebuild question becomes urgent</BlogHeader>
                     <BlogText>
-                        Urgency should follow evidence: security exposure, unsupported dependencies, inaccessible
-                        journeys, broken editing, recurring incidents, platform sunsets, failed integrations, content
-                        constraints or a business change the current system cannot support. A news event or platform
-                        critique does not make every site an urgent rebuild.
+                        A rebuild becomes urgent when there&apos;s evidence the current site is failing the business:
+                        security exposure, unsupported software, editing nobody can manage, repeated breakages, a
+                        platform being retired, or work your team now does by hand because the site can&apos;t. A news
+                        story or a platform critique on its own doesn&apos;t make your rebuild urgent.
                     </BlogText>
                     <BlogText>
                         For Panda Patches, the practical signal was that quotes, order updates and customer messages
@@ -212,6 +215,33 @@ export default function WebsiteRebuildCostPage() {
                         decision in his{" "}
                         <a href="https://ciogrid.com/qa/how-it-leaders-decide-when-to-modernize-aging-systems/" className={linkClass}>CIO Grid contribution on modernizing aging systems</a>.
                         {" "}Panda Patches is owned by co-founder Imran Raza Ladhani.
+                    </BlogText>
+
+                    <BlogHeader id="what-the-money-buys">What a rebuild can change for a business</BlogHeader>
+                    <BlogText>
+                        Price a rebuild against what the current site costs you: enquiries lost on slow pages, staff
+                        hours spent on work the site should do, and tools you pay for separately. One training school,{" "}
+                        <Link href="/work/a-step-above-medical" className={linkClass}>A Step Above Medical</Link>, had its
+                        WordPress site rebuilt with online booking, payments, student emails and a staff portal. The
+                        first 30 days on the new system, against the 30 days before launch:
+                    </BlogText>
+                    <div className="my-6 grid gap-4 sm:grid-cols-4">
+                        {[
+                            ["7", "bookings through the old site, 20 Sep to 19 Oct"],
+                            ["37", "online bookings, 20 Oct to 18 Nov"],
+                            ["170", "automated student emails sent by the portal"],
+                            ["9", "certificates issued after an administrator approved each one"],
+                        ].map(([figure, label]) => (
+                            <div key={label} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
+                                <p className="font-serif text-3xl text-charcoal">{figure}</p>
+                                <p className="mt-1 text-sm leading-relaxed text-stone-600">{label}</p>
+                            </div>
+                        ))}
+                    </div>
+                    <BlogText>
+                        Both booking counts are website bookings only, not phone or staff-added bookings.{" "}
+                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote} So the website isn&apos;t the only
+                        cause. The case study has the method and the full detail.
                     </BlogText>
 
                     <BlogQuote>
@@ -235,16 +265,7 @@ export default function WebsiteRebuildCostPage() {
                         </table>
                     </div>
                     <BlogText>
-                        The fastest way to tell which one you need is to ask two separate questions. First: is the
-                        platform itself the problem, through speed, security, lock-in or an editing model nobody can
-                        use? Second: has the business outgrown what the site says and how it is organized? If only the
-                        first is true, that is a migration: move it and keep it recognizable. If both are true, that is
-                        a rebuild: new foundation, new structure, new design on top of it. If neither is true and only
-                        the look has gone stale, that is a redesign.
-                    </BlogText>
-                    <BlogText>
-                        Each of those three projects carries its own cost model, so read the one that matches the work
-                        you actually need before you compare quotes. We break down the visual-only path in the{" "}
+                        Each of these projects carries its own cost model. We break down the visual-only path in the{" "}
                         <Link href="/blog/website-redesign-cost" className={linkClass}>website redesign cost guide</Link>{" "}
                         and the platform-move path in the{" "}
                         <Link href="/blog/website-migration-cost-2026" className={linkClass}>website migration cost guide</Link>.
@@ -270,7 +291,7 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="who-to-hire">Freelancer vs boutique studio vs agency vs enterprise firm</BlogHeader>
                     <BlogText>
-                        Provider labels do not determine quality or price. A freelancer can fit a focused scope when
+                        Hire by the team and the scope, not the label: provider labels don&apos;t decide quality or price. A freelancer can fit a focused scope when
                         the buyer owns direction and QA. A boutique can coordinate a small senior team. A larger agency
                         can provide more disciplines and governance. An enterprise firm may fit regulated or
                         multi-stakeholder programs. Compare the assigned team, scope and evidence. The trade-offs hidden
@@ -308,7 +329,7 @@ export default function WebsiteRebuildCostPage() {
                         </BlogText>
 
                         <BlogText>
-                            A broader proposal may bundle work that is genuinely expensive and genuinely optional:
+                            A broader proposal may bundle work that is expensive and often optional:
                             original photography and video,
                             UX research with recruited participants, brand and identity development, copywriting for
                             pages that do not exist yet, and the account-management layer that coordinates all of it.
@@ -361,10 +382,6 @@ export default function WebsiteRebuildCostPage() {
                         ]}
                     />
                     <BlogText>
-                        A high quote may include more work or risk. Call it non-comparable until the statements of work
-                        cover the same work; a higher price may include services the other quote leaves out.
-                    </BlogText>
-                    <BlogText>
                         Because a rebuild bundles strategy and design work on top of the technical work, the gaps show
                         up in different places than they do on a straight platform move. Four to check line by line:
                     </BlogText>
@@ -379,14 +396,16 @@ export default function WebsiteRebuildCostPage() {
                     <BlogText>
                         Deposits are a fair question to ask about too. Tie payments to deliverables you can inspect,
                         and be clear on what you have received at the point each one falls due. Our own terms are
-                        30 percent at onboarding and 70 percent on delivery, set out below.
+                        30 percent when we start and 70 percent on delivery, set out below.
                     </BlogText>
 
                     <BlogHeader id="seo-preservation">Will I lose SEO when I rebuild?</BlogHeader>
                     <BlogText>
-                        A rebuild can create migration risk. Google recommends careful site-move planning, relevant
-                        redirects, updated internal links and canonicals, sitemaps and monitoring. Keep valuable URLs
-                        stable where practical. Search engines still control crawling, indexing, rankings and timing,
+                        A rebuild can cost you rankings if page addresses change without a plan, because the
+                        templates, URLs and copy often change at once. Keep valuable URLs where you can, and give every
+                        old address a planned destination: its new page, or the closest relevant one, never a blanket
+                        redirect to the homepage. Google&apos;s site-move guide also covers internal links, canonicals,
+                        sitemaps and monitoring. Search engines still control crawling, indexing, rankings and timing,
                         so no agency can guarantee retention. Our detailed answer on{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className={linkClass}>search visibility during a migration</Link>{" "}
                         sets out the controls worth insisting on in the scope.
@@ -401,9 +420,10 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="timeline">How long does a website rebuild take?</BlogHeader>
                     <BlogText>
-                        Duration depends on requirements, pages, design, content, data, integrations, review, compliance
-                        and acceptance. Plan phases with exit evidence rather than a universal week range. Record client
-                        dependencies and change impacts in the schedule. In practice the delays that hurt most are on
+                        A rebuild&apos;s length is set by how many distinct page types it has and how ready the content
+                        is, more than by its page count. Plan it in phases, each with something you can check before the
+                        next starts. Record client
+                        dependencies and change impacts in the schedule. The delays that hurt most are on
                         the buyer&apos;s side: late content, late feedback, late sign-offs. Name one decision-maker,
                         agree a turnaround commitment for feedback in writing, and gather the content you already know
                         is missing before kickoff. We walk through how those phases stack up in{" "}
@@ -447,26 +467,17 @@ export default function WebsiteRebuildCostPage() {
                             "Expected value does not justify cost and migration risk.",
                             "A redesign or isolated integration change meets the requirement.",
                             "You are heading into your busiest trading period. Launch risk is concentrated in the first days after a cutover, and that is the worst week to spend on it.",
-                            "Nobody internally has the capacity to supply content, feedback and approvals on the project timeline. Rebuilds need more of this than migrations, because structure and design are genuinely being decided rather than carried across.",
-                            "The platform is the only real problem and the structure still describes the business accurately. That is a migration, and it gets you the same speed and security outcome without paying for design and IA work you do not need.",
+                            "Nobody internally has the capacity to supply content, feedback and approvals on the project timeline. Rebuilds need more of this than migrations, because structure and design are being decided, not carried across.",
                         ]}
                     />
 
-                    <BlogHeader>What the money buys</BlogHeader>
+                    <BlogHeader id="pandacodegen-pricing">How we price a rebuild</BlogHeader>
                     <BlogText>
-                        Price the rebuild against what the current site costs you: enquiries lost on slow pages, staff hours spent on work the site should do, and tools you pay for separately.
-                    </BlogText>
-                    <BlogText>
-                        For one training school, the rebuild included online booking, payments, student emails and a staff portal. {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} The <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">A Step Above Medical case study</Link> has the details.
-                    </BlogText>
-                    <BlogHeader id="pandacodegen-pricing">PandaCodeGen terms</BlogHeader>
-                    <BlogText>
-                        A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. Refund is tied to
-                        failure to deliver the signed scope, not a change of preference after starting. Starter includes
-                        15 calendar days of launch defect support and Growth and Scale carry 30, where the accepted terms include it. Ownership, licenses,
-                        accounts, acceptance and remedies follow the signed project terms. Work that falls outside the
-                        standard tiers is scoped through our{" "}
-                        <Link href="/services/custom-engineering" className={linkClass}>custom engineering service</Link>.
+                        Our price is fixed in writing before we start, paid 30 percent when we start and 70 percent on
+                        delivery. If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
+                        it. The code, domain and hosting are yours at handover. Starter includes 15 days of free support
+                        after launch, and Growth and Scale include 30. Work beyond the standard tiers is scoped through
+                        our <Link href="/services/custom-engineering" className={linkClass}>custom engineering service</Link>.
                     </BlogText>
                     <InsightBox variant="info" label="What to ask for before you trust an outcome claim">
                         Any result a provider shows you should carry four things: the date it was measured, the site it
@@ -476,6 +487,18 @@ export default function WebsiteRebuildCostPage() {
                         rather than to a headline. Our <Link href="/work" className={linkClass}>published project work</Link>{" "}
                         is where we apply that same standard to ourselves.
                     </InsightBox>
+
+                    <section className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
+                        <h2 className="mb-3 text-2xl font-bold text-charcoal">Want a second opinion on your rebuild scope?</h2>
+                        <p className="mb-5 leading-relaxed text-stone-700">
+                            Send us your current site and what you&apos;re trying to fix. We&apos;ll tell you whether it
+                            needs a rebuild, a migration or a redesign, and what scope to ask for, whether or not you
+                            hire us.
+                        </p>
+                        <QuoteModalButton cta="website_rebuild_cost_plan" className="inline-flex items-center gap-2 rounded-full bg-charcoal px-6 py-3 font-bold text-white hover:bg-stone-800">
+                            Get a second opinion <ArrowRight className="h-4 w-4" />
+                        </QuoteModalButton>
+                    </section>
 
                     {postFAQs.length > 0 && (
                         <>
