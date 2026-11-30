@@ -175,7 +175,7 @@ export default function CheapWebDeveloperPage() {
       </section>
 
       <section className="px-6 pb-20">
-        <article className="max-w-3xl mx-auto bg-white rounded-2xl border border-stone-200 shadow-xs px-8 py-10 md:px-14">
+        <article className="max-w-3xl mx-auto bg-white rounded-2xl border border-stone-200 shadow-xs px-5 py-10 sm:px-8 md:px-14">
           <div className="mb-10 p-6 bg-stone-50 border border-stone-200 rounded-2xl" data-speakable="true">
             <p className="font-bold text-charcoal mb-3 text-sm uppercase tracking-wide">The short answer</p>
             <BlogList
