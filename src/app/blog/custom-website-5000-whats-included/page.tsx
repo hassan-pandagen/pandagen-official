@@ -18,9 +18,12 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "custom-website-5000-whats-included";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = "https://www.pandacodegen.com/blog/custom-website-5000-whats-included";
-const pageTitle = "Custom Website Starting at $5,000: Scope Guide (2026)";
+// 30 Nov 2026: checkpoint pass (crawled, not indexed since 5 Jul). Answer-first opening, the
+// unsourced "published answers say ten to fifteen pages" claim removed, refund wording matched
+// to /terms (100%, started within 4-5 business days), duplicate comparison paragraph cut.
+const pageTitle = "What a $5,000 Custom Website Includes, and What Costs More";
 const pageDescription =
-    "See how PandaCodeGen scopes its $5,000 Scale tier, including migration, performance, support, payment, ownership, and change-control terms.";
+    "A $5,000 custom website buys our Scale tier: more than 20 pages, a large catalogue, subscriptions or more than one language. What is included, what is not, and how to compare quotes.";
 
 export const dynamic = "force-static";
 
@@ -46,7 +49,7 @@ export const metadata: Metadata = {
         description: pageDescription,
         type: "article",
         publishedTime: "2026-06-14",
-        modifiedTime: "2026-11-20",
+        modifiedTime: "2026-11-30",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/custom-website-5000-whats-included")],
@@ -68,7 +71,7 @@ const articleSchema = {
             description: pageDescription,
             image: ogImageUrlForPath("/blog/custom-website-5000-whats-included"),
             datePublished: "2026-06-14",
-            dateModified: "2026-11-20",
+            dateModified: "2026-11-30",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -101,7 +104,7 @@ const articleSchema = {
             description: pageDescription,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-06-14",
-            dateModified: "2026-11-20",
+            dateModified: "2026-11-30",
             inLanguage: "en-US",
         },
         {
@@ -144,16 +147,14 @@ export default function CustomWebsite5000Page() {
                             What a Custom Website <span className="italic text-cognac">Starting at $5,000</span> Includes
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            What a custom website should buy is a site that does a job for the business, not a number of pages. An agency that bills by the hour can only sell you the hours a budget buys. PandaCodeGen
-                            quotes the site: a custom Next.js site of up to 7 pages for a small business starts at $1,500, an 8 to
-                            20 page site with a CMS and every old link forwarded starts at $3,500, and the Scale tier this guide
-                            covers starts at $5,000, for more than 20 pages, a large catalogue, subscriptions or custom commerce logic, or more than one language. Every tier is
-                            fixed for the written scope and you own the code at handover. Your signed statement of
-                            work decides the pages, features, migration controls, tests, support, exclusions, and
-                            remedy. There is no minimum project size, and the code, design files and accounts are yours at the end.
+                            A $5,000 custom website from us is our Scale tier: for more than 20 pages, a large
+                            catalogue, subscriptions or custom commerce logic, or more than one language. It includes a
+                            custom Next.js site, a content editor your team uses, a planned redirect for every old page,
+                            a staged launch, and the code and accounts handed to you. The price is fixed in writing
+                            before we start. Smaller sites start at $1,500 (up to 7 pages) or $3,500 (8 to 20 pages).
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Offer terms reviewed October 8, 2026. A signed proposal or SOW controls if it differs from this guide.
+                            Offer terms reviewed November 30, 2026. A signed proposal or SOW controls if it differs from this guide.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -174,11 +175,11 @@ export default function CustomWebsite5000Page() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "Starter begins at $1,500, Growth at $3,500, and Scale at $5,000.",
-                                "The tier is a planning anchor. Discovery and the written scope decide the actual price and deliverables.",
-                                "A common payment structure is 30% at onboarding and 70% at the delivery milestone defined in the accepted terms.",
+                                "Scale starts at $5,000 for more than 20 pages, a large catalogue, subscriptions or more than one language. Starter starts at $1,500 and Growth at $3,500.",
+                                "The written scope, agreed before work starts, fixes the price and lists what is and isn't included.",
+                                "You pay 30% when we start and 70% on delivery.",
                                 "Speed, support, ownership, refunds and anything out of scope are all written into the agreement.",
-                                "The recommended first step is a migration plan, not selecting a package from page count alone.",
+                                "A small store isn't automatically Scale: a simple catalogue of a few products starts at Starter.",
                             ]}
                         />
                     </section>
@@ -186,8 +187,8 @@ export default function CustomWebsite5000Page() {
                     {/* 8 Oct 2026: this heading said "a range entry", and the paragraph below said "the Scale range". Both were left over from the old Scale price band retired on 9 Sep 2026. Scale starts at $5,000 with no published ceiling. */}
                     <BlogHeader>Why $5,000 is a starting price, not a promise</BlogHeader>
                     <BlogText>
-                        Two websites with thirty URLs can be completely different projects. One may contain static
-                        marketing pages and a simple form. The other may include products, customer accounts, checkout,
+                        $5,000 is where Scale starts, not a fixed package, because two sites with the same page count
+                        can be very different jobs. One may contain static marketing pages and a simple form. The other may include products, customer accounts, checkout,
                         a CRM, consented analytics, localization, search, and years of redirect history. Page count is
                         useful, but templates, integrations, data, risk, and acceptance work usually matter more.
                     </BlogText>
@@ -211,10 +212,8 @@ export default function CustomWebsite5000Page() {
                     <BlogHeader id="how-many-pages">How many pages does $5,000 get you?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Wrong unit, and the answer changes by a factor of ten depending on which unit you use.
-                            Published answers to this question say ten to fifteen pages, which is only meaningful if
-                            every page is different. <strong>What costs money is the number of distinct templates, not
-                            the number of URLs.</strong> A hundred-page site running on six templates is a smaller build
+                            $5,000 doesn&apos;t buy a set number of pages; it buys a set of templates. <strong>What costs
+                            money is the number of distinct templates, not the number of URLs.</strong> A hundred-page site running on six templates is a smaller build
                             than a twelve-page site where every page is bespoke, and the second one is the project that
                             blows a $5,000 budget while the first fits comfortably.
                         </BlogText>
@@ -234,14 +233,19 @@ export default function CustomWebsite5000Page() {
 
                     <BlogHeader>What a Scale build normally contains</BlogHeader>
                     <BlogText>
-                        Taking the question at face value first, because it is a fair one to ask before reading a
-                        contract. A Scale project normally means a custom Next.js front end, a content system your team
+                        A Scale build normally includes a custom Next.js front end, a content system your team
                         can actually edit without a developer, a full URL inventory with page-by-page redirect
                         decisions so existing search traffic survives the move, a staged launch rather than a flip of
-                        the switch, and the repository handed over to you at the end. Where paid advertising is in
-                        scope, it also means server-side conversion tracking rather than a browser tag alone. Hosting
+                        the switch, and the repository handed over to you at the end.
+                    </BlogText>
+                    <BlogText>
+                        Where paid advertising is in scope, it also means server-side conversion tracking rather than a browser tag alone. Hosting
                         for this kind of site typically sits on usage-based infrastructure rather than a fixed monthly
                         platform fee, so what you pay tracks what you use.
+                    </BlogText>
+                    <BlogText>
+                        With our maintenance or SEO plan, hosting is included. Without one, the site runs on hosting in
+                        your own name, paid to the provider directly.
                     </BlogText>
                     <BlogText>
                         The reason the rest of this article is careful rather than a package list is that two projects
@@ -286,9 +290,11 @@ export default function CustomWebsite5000Page() {
 
                     <BlogHeader>The part that is easy to miss when comparing quotes</BlogHeader>
                     <BlogText>
-                        Most of what is above, another competent team can also deliver. The difference worth asking any
-                        provider about is what happens after the tracking is switched on. Plenty of setups hand you a
-                        dashboard and end the engagement there, and a dashboard nobody can interpret is just another
+                        Ask every provider who reads the numbers with you after the tracking is switched on. Most of the
+                        build, another competent team can also deliver; this is where quotes differ.
+                    </BlogText>
+                    <BlogText>
+                        Plenty of setups hand you a dashboard and end the engagement there, and a dashboard nobody can interpret is just another
                         bill. Because we build the conversion tracking rather than reselling a tool, we can sit with
                         the data afterwards and say which campaigns are worth more budget, which are quietly spending
                         it, and where the measurement itself is unreliable enough that you should not act on it yet.
@@ -303,9 +309,9 @@ export default function CustomWebsite5000Page() {
 
                     <BlogHeader>What the price does not automatically include</BlogHeader>
                     <BlogText>
-                        At $5,000 the exclusions matter as much as the inclusions, and a clear quote lists both.
-                        Without them, two people can sign the same price while
-                        imagining different projects. Typical items that need an explicit decision include original
+                        A $5,000 quote doesn&apos;t include everything, so a clear one lists its exclusions as well as
+                        its inclusions. Without them, two people can sign the same price while imagining different
+                        projects. Typical items that need an explicit decision include original
                         copywriting, brand identity, product photography, large data cleanup, paid third-party tools,
                         multilingual content, legal review, complex customer accounts, custom ERP work, ongoing SEO,
                         campaign management, and content entry beyond the agreed inventory.
@@ -323,7 +329,8 @@ export default function CustomWebsite5000Page() {
 
                     <BlogHeader>How the 90+ performance target works</BlogHeader>
                     <BlogText>
-                        PandaCodeGen can include a 90 or higher <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> performance acceptance target for the
+                        A 90+ performance target means the agreed pages must score 90 or higher in Lighthouse before
+                        handover. We can include a 90 or higher <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> performance acceptance target for the
                         representative pages and environments named in the accepted terms. The test should specify
                         mobile and desktop profiles, tool and browser version, consent state, authentication state,
                         geography or runner, and any third-party conditions.
@@ -347,24 +354,19 @@ export default function CustomWebsite5000Page() {
 
                     <BlogHeader>Payment, refund, and change control</BlogHeader>
                     <BlogText>
-                        A common PandaCodeGen payment option is 30% at onboarding and 70% at the delivery milestone
-                        defined in the accepted terms. A project can use another written schedule when both parties
-                        agree. Currency, taxes, invoice dates, approvals, pause rights, cancellation, and delivery
+                        You pay 30% when we start and 70% on delivery, unless we agree another schedule in writing. Currency, taxes, invoice dates, approvals, pause rights, cancellation, and delivery
                         conditions should be stated before work begins.
                     </BlogText>
                     <BlogText>
-                        Where the accepted terms include scope protection, a client can be refunded the fees paid under
-                        that scope when PandaCodeGen fails to deliver what was signed, following the agreement&apos;s
-                        acceptance and remedy process. Because payment is normally 30% at onboarding and 70% at the
-                        delivery milestone, the practical effect is that your exposure is capped at the deposit and you
-                        do not pay the balance for work you have not accepted. It is not an unconditional
-                        change-of-mind promise. Cancellation after substantial or near-complete work, exceptional
+                        If we fail to deliver the signed scope, we refund 100 percent of the fees paid under it. The
+                        signed terms say how delivery is checked and any steps to put a problem right first. It is not
+                        a change-of-mind refund. Cancellation after substantial or near-complete work, exceptional
                         personal circumstances, and any partial refund are handled under the signed contract and the
                         parties&apos; written decision.
                     </BlogText>
                     <BlogText>
-                        An approved refund is normally sent by PandaCodeGen within two or three business days, while the
-                        public policy allows up to 10 to 12 business days for processing and banking delays. The signed
+                        We aim to start an approved refund within 4 to 5 business days; the receiving bank or payment
+                        provider controls settlement, which can take up to 10 to 12 business days. The signed
                         terms must say which clock controls, what happens to work in progress, and which amounts are
                         refundable.
                     </BlogText>
@@ -382,9 +384,9 @@ export default function CustomWebsite5000Page() {
 
                     <BlogHeader>Who owns the finished work</BlogHeader>
                     <BlogText>
-                        The client keeps its content, data, brand assets, and client-controlled business accounts.
-                        Rights in custom deliverables transfer according to the accepted terms, normally after full
-                        payment. PandaCodeGen retains its reusable internal tools, templates, methods, and pre-existing
+                        You own the finished site: the code, design files, domain and hosting are yours at handover,
+                        along with your content, data and brand assets. Rights in custom work transfer under the signed
+                        terms, normally after full payment. PandaCodeGen retains its reusable internal tools, templates, methods, and pre-existing
                         code. Third-party components keep their original licenses. Our article on{" "}
                         <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline font-medium">what website ownership actually covers</Link>{" "}
                         sets out the questions to ask any provider about this.
@@ -399,7 +401,7 @@ export default function CustomWebsite5000Page() {
 
                     <BlogHeader>How to compare this quote with another provider</BlogHeader>
                     <BlogText>
-                        These details make two offers comparable. Provider size, location, or a generic market average does not prove whether a quote is fair for your scope. Seven written details do the work: the exact inventory, the named deliverables and exclusions, the acceptance tests, the revision and change-order terms, the payment and ownership terms, the support definition, and the third-party costs sitting outside the fee.
+                        Compare a $5,000 quote with another provider&apos;s on seven written details, not on provider size or location: the exact inventory, the named deliverables and exclusions, the acceptance tests, the revision and change-order terms, the payment and ownership terms, the support definition, and the third-party costs sitting outside the fee.
                     </BlogText>
                     <div className="my-8 rounded-xl border border-stone-200 bg-stone-50 p-6">
                         <h3 className="mb-4 flex items-center gap-2 text-xl font-bold text-charcoal">
@@ -418,8 +420,7 @@ export default function CustomWebsite5000Page() {
                         />
                     </div>
                     <BlogText>
-                        These details make two offers comparable. Provider size, location, or a generic market average
-                        does not prove whether a quote is fair for your scope. Our notes on{" "}
+                        Our notes on{" "}
                         <Link href="/blog/cheap-web-developer" className="text-cognac hover:underline font-medium">what a low quoted rate leaves out</Link>{" "}
                         and{" "}
                         <Link href="/blog/website-developer-agency" className="text-cognac hover:underline font-medium">how to assess a development agency</Link>{" "}
@@ -437,7 +438,7 @@ export default function CustomWebsite5000Page() {
                     </BlogText>
                     <BlogHeader>Which tier should you start with?</BlogHeader>
                     <BlogText>
-                        Start with the smallest tier that can honestly contain the required outcome and risk controls.
+                        Start with the smallest tier that honestly fits the job, and move up only when the scope needs it.
                         A focused brochure migration may fit Starter. A content-led business with a CMS and more
                         templates may fit Growth. Scale is the better planning anchor when commerce, a larger inventory,
                         custom workflows, or deeper integrations are central.
