@@ -69,6 +69,7 @@ const sources = [
     { name: "Wix site transfer", url: "https://support.wix.com/en/article/transferring-a-premium-site-to-another-wix-account" },
     { name: "Wix: transferring your domain away from Wix", url: "https://support.wix.com/en/article/transferring-your-wix-domain-away-from-wix-2477749" },
     { name: "Wix: Google Workspace FAQs", url: "https://support.wix.com/en/article/google-workspace-faqs" },
+    { name: "Wix: migrating an existing site to a Wix-managed headless project", url: "https://support.wix.com/en/article/developer-request-migrating-an-existing-wix-site-to-a-wix-managed-headless-project" },
     { name: "Google: site moves with URL changes", url: "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" },
 ];
 
@@ -168,7 +169,7 @@ export default function WixMigrationCostPage() {
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Moving off Wix starts at $1,500 with us for a site of up to 7 pages, and costs more as the
-                            layouts, data and features grow. The reason is simple: a Wix migration is a rebuild, not a
+                            layouts, data and features grow, because a Wix migration is a rebuild, not a
                             transfer. Wix lets you export your data, but not your design, layouts or page settings, so
                             those are recreated by hand. Price the distinct layouts and features, not the page count.
                         </p>
@@ -272,7 +273,7 @@ export default function WixMigrationCostPage() {
                         seemed templated turned out to be one of a kind.
                     </BlogText>
                     <BlogText>
-                        So an honest estimate counts the genuinely different layouts, then decides which of them
+                        So an honest estimate counts the layouts that really differ, then decides which of them
                         become one clean template on the new site. Ask anyone who quotes you whether they opened your
                         pages or just counted your sitemap.
                     </BlogText>
@@ -312,6 +313,21 @@ export default function WixMigrationCostPage() {
                         posts. If you&apos;re weighing a freelancer, our guide to{" "}
                         <Link href="/blog/cheap-web-developer" className={inlineLinkClass}>hiring a cheap web developer</Link>{" "}
                         covers what to check in the quote.
+                    </BlogText>
+
+                    <BlogHeader id="wix-headless">Can you keep Wix behind a custom front end?</BlogHeader>
+                    <BlogText>
+                        Yes. Wix now lets you move an existing Wix site and its data into a Wix-managed headless
+                        project, according to its{" "}
+                        <a href="https://support.wix.com/en/article/developer-request-migrating-an-existing-wix-site-to-a-wix-managed-headless-project" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>help center</a>{" "}
+                        (marked launched, updated 20 October 2026). Wix keeps your data, and a custom-built front end
+                        replaces the Wix pages. It&apos;s worth comparing when Wix&apos;s back office still suits you
+                        but the site itself doesn&apos;t.
+                    </BlogText>
+                    <BlogText>
+                        Wix&apos;s article doesn&apos;t list which data, apps or plans the move covers, so confirm that
+                        with Wix before you plan around it. The front end is still a rebuild, with the same layout and
+                        redirect work as any route above.
                     </BlogText>
 
                     <BlogHeader id="seo">How to keep your Google rankings when you leave Wix</BlogHeader>
