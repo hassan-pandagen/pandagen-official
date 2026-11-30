@@ -208,7 +208,7 @@ export default function AgenticBrowsingPage() {
                         The accessibility tree is one machine-readable view of interactive content. OpenAI also says its Atlas agent uses ARIA labels and roles to interpret structure and controls. Correct semantic HTML and accessible names therefore help people and supported agents, but do not guarantee that every agent uses the same model or that search systems quote the page.
                     </BlogText>
                     <BlogText>
-                        There is a point buried in that worth saying plainly. An agent reads your page through much the same structure a screen reader uses for a blind visitor: the headings, the roles, the accessible names on your controls, the labels on your form fields. Semantic markup used to be filed under accessibility, and treated by plenty of teams as a compliance chore. It is now also the interface a machine reads your page through. That is the honest reason these checks exist, and it is why the work overlaps so heavily with things you should have been doing anyway.
+                        There is a point buried in that worth saying plainly. An agent reads your page through much the same structure a screen reader uses for a blind visitor: the headings, the roles, the accessible names on your controls, the labels on your form fields. Semantic markup used to be filed under accessibility, and treated by plenty of teams as a compliance chore. It is now also the interface a machine reads your page through. That&apos;s why these checks exist, and why the work overlaps so heavily with things you should have been doing anyway.
                     </BlogText>
                     <BlogText>
                         It also helps to keep two different questions apart. The first is whether an agent can <BlogHighlight>read and navigate</BlogHighlight> your page. That is what the accessibility, layout-stability and discoverability audits look at, and those run today. The second is whether an agent can <BlogHighlight>reliably act</BlogHighlight> on it, submit the form, complete the purchase, change the booking. That is what WebMCP is for, and it is the part that is not settled. Almost all the confusion about this category comes from treating those two as one question.
@@ -323,10 +323,10 @@ export default function AgenticBrowsingPage() {
                         Before you ship this, say which browser or agent you support, which journey it covers, what the origin trial requires, what data is exposed, who reviewed the security, what happens when it fails, who maintains it, and what acceptance test it has to pass.
                     </BlogText>
                     <BlogText>
-                        For most sites, though, the practical answer is to wait, and the requirement itself is the reason. Those audits only run on Chrome 150 or later and only for origins registered in the WebMCP origin trial. A capability gated behind an origin trial is a capability that is still being changed, and building production integration against it means committing engineering time to a moving specification that almost nothing consumes yet. That is a real cost with a speculative return. Prototype it if you have a specific journey and a specific agent in mind. Otherwise the browsability layer is where the same effort pays off today, for people as well as for software.
+                        For most sites, though, the answer is to wait, and the requirement itself is the reason. Those audits only run on Chrome 150 or later and only for origins registered in the WebMCP origin trial. A capability gated behind an origin trial is a capability that is still being changed, and building production integration against it means committing engineering time to a moving specification that almost nothing consumes yet. That is a real cost with a speculative return. Prototype it if you have a specific journey and a specific agent in mind. Otherwise the browsability layer is where the same effort pays off today, for people as well as for software.
                     </BlogText>
 
-                    <BlogHeader id="llms-txt-truth">The Honest Truth About llms.txt</BlogHeader>
+                    <BlogHeader id="llms-txt-truth">What llms.txt Does and Doesn&apos;t Do</BlogHeader>
 
                     <div className="my-4 p-4 bg-stone-50 border-l-4 border-cognac rounded-r-xl">
                         <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-1">Quick Answer</p>
@@ -351,8 +351,7 @@ export default function AgenticBrowsingPage() {
                     </BlogText>
                     <BlogText>
                         Then run the same test on a competitor. This is the part most people skip and it is the only
-                        part that gives the number meaning. A 1 of 3 in a field where everyone scores 1 of 3 is a
-                        different situation from a 1 of 3 where two rivals score 3 of 3. You are looking for a gap,
+                        part that gives the number meaning. A 1 of 3 in a field where everyone scores 1 of 3 isn&apos;t the same as a 1 of 3 where two rivals score 3 of 3. You are looking for a gap,
                         not a grade.
                     </BlogText>
                     <BlogText>
@@ -404,18 +403,14 @@ export default function AgenticBrowsingPage() {
 
                     <BlogText>
                         Eight of the nine failed the accessibility-tree check, including Squarespace&apos;s own
-                        marketing site. That is the finding worth carrying away: the common failure is not a missing
-                        AI file, it is that the page&apos;s structure is not legible to something that is not a
-                        browser. It is also the check nobody can pass by adding a file, which is why it is the one
-                        that separates sites.
+                        marketing site. That is the finding worth carrying away: the common failure isn&apos;t a missing AI file. It&apos;s a page structure that software other than a browser can&apos;t read, and no file fixes that, so this is the check that separates sites.
                     </BlogText>
 
                     <BlogHighlight>
                         What a 0 of 3 does not mean. It does not mean assistants cannot see your site, that you are
                         absent from AI answers, or that you are losing customers. None of those are measured here.
                         It means three specific checks failed on one URL. Anyone telling you a low score makes your
-                        business invisible is selling from a number that does not say that, and the honest version
-                        is strong enough without it: your competitor passes checks you fail, on a report you can both
+                        business invisible is selling from a number that does not say that, and the accurate version is strong enough without it: your competitor passes checks you fail, on a report you can both
                         run in a minute.
                     </BlogHighlight>
 
@@ -605,7 +600,7 @@ export default function AgenticBrowsingPage() {
                     </div>
 
                     <BlogText>
-                        Diagnose before choosing a fix. A missing accessible name may be a component defect; layout movement may come from dimensions, fonts, ads, consent tools, or injected content; a tool-registration failure may be configuration or timing. Some sites need targeted repairs. A migration is appropriate when the current platform or architecture blocks the agreed controls, not merely because one experimental audit failed.
+                        Diagnose before choosing a fix. A missing accessible name may be a component defect; layout movement may come from dimensions, fonts, ads, consent tools, or injected content; a tool-registration failure may be configuration or timing. Some sites need targeted repairs. A migration is appropriate when the current platform or architecture blocks the agreed controls, not just because one experimental audit failed.
                     </BlogText>
 
                     <div className="my-8 p-6 bg-stone-50 border border-stone-200 rounded-2xl text-center">
@@ -617,7 +612,7 @@ export default function AgenticBrowsingPage() {
 
                     <BlogHeader id="what-to-do-now">What to Do Now</BlogHeader>
                     <BlogText>
-                        The trap with anything labeled &ldquo;the future of the web&rdquo; is overbuilding for a standard that has not landed. So here is the honest sequence, in order.
+                        The trap with anything labeled &ldquo;the future of the web&rdquo; is overbuilding for a standard that has not landed. So here is the sequence, in order.
                     </BlogText>
                     <BlogList items={[
                         <>{"Record the current Chrome and "}<Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link>{" versions, URL, page state, consent state, viewport, and individual audit output."}</>,
@@ -633,7 +628,7 @@ export default function AgenticBrowsingPage() {
                     </BlogText>
                     <BlogHeader id="bottom-line">The Bottom Line</BlogHeader>
                     <BlogText>
-                        Lighthouse&apos;s experimental category is useful when treated as a versioned diagnostic. It highlights selected accessibility, stability, discoverability, and tool-registration conditions. It does not rank your site, certify every agent, or forecast business results.
+                        Treat Lighthouse&apos;s experimental category as a versioned diagnostic. It highlights selected accessibility, stability, discoverability, and tool-registration conditions. It does not rank your site, certify every agent, or forecast business results.
                     </BlogText>
                     <BlogText>
                         If these checks are relevant to a migration, we can put the supported pages, environment, audit version, pass criteria, and exclusions into the accepted scope. The primary deliverable is a tested migration plan, not an open-ended promise that every future audit or agent will pass.
