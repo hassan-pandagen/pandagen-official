@@ -30,6 +30,22 @@ export default function Page() {
       ["Evidence it worked", "Staff can tell which file was approved and see the current status."],
     ]} />
     <p>Keep the first note short enough for someone to correct on a call. Give it an owner who can update it when the real process changes. Mark which facts came from the order and which were guessed. Where two teams describe the same step differently, show them the same case and agree what should happen.</p>
+    <h2>Is there a template I can fill in?</h2>
+    <p>Yes. Copy the five rows below into a shared document or spreadsheet, one note per step, and fill in the last column with the team that does the work. Keep the example column as a prompt, then delete it once your own answers are in. One step per note keeps each one short enough to test.</p>
+    <GuideTable caption="Workflow note template: one step per note" headers={["Record", "What to write", "Your answer"]} rows={[
+      ["Starting event", "What happens that starts this step?", ""],
+      ["Information needed", "What must the person have before they can begin?", ""],
+      ["Owner and next step", "Who does this, and who gets it next?", ""],
+      ["Exception", "What goes wrong here, and who decides what happens then?", ""],
+      ["Evidence it worked", "How can anyone see the step was done correctly?", ""],
+    ]} />
+    <h2>How do you record exceptions?</h2>
+    <p>Record each exception as a row in an exception log: what went wrong, what was decided and who owns it. The log below uses the three artwork exceptions named on this page. The decisions shown are illustrations of the format, not Panda Patches&apos; actual rules, so write down what your own team agrees.</p>
+    <GuideTable caption="Exception log, illustrative example" headers={["Exception", "Decision to record", "Owner to name"]} rows={[
+      ["The approved file is missing", "Send the job back for review before production starts", "The person who confirms artwork"],
+      ["The file arrives late", "Record whether the job waits or moves down the queue", "The production lead"],
+      ["The customer changes a confirmed order", "Send the job back for review and confirm the change in writing", "The sales agent on the order"],
+    ]} />
     <h2>How do you check the workflow before making it live?</h2>
     <p>Run three cases through the workflow before it goes live:</p>
     <ul>
@@ -38,6 +54,15 @@ export default function Page() {
       <li>Check who can update a status.</li>
       <li>Check that each message reaches the person it&apos;s meant for.</li>
       <li>Check how someone fixes a mistake.</li>
+    </ul>
+    <h2>Is the workflow ready to automate?</h2>
+    <p>A workflow is ready to automate when staff can answer yes to all five questions below, for both a normal case and a failure case. One no means the note needs more work first. Automating a step nobody can explain copies its gaps into the new system, and they are harder to fix there.</p>
+    <ul>
+      <li>Can staff name what starts the step?</li>
+      <li>Can they name the information it needs?</li>
+      <li>Can they name who owns it?</li>
+      <li>Can they name what happens next?</li>
+      <li>Can they explain what happens when it goes wrong?</li>
     </ul>
     <p>Use sample records for the walkthrough if the real ones contain private information. If the workflow is too tangled to test this way, it may need a <Link href="/services/custom-engineering">custom portal or system</Link> instead of more spreadsheets.</p>
     <p>At handover, ask somebody who missed the meeting to do one task using the guide. If they have to call the developer, record where they got stuck and update the guide or the screen. A short, tested handoff gives new staff a place to start.</p>

@@ -74,10 +74,11 @@ export const stackGuidePosts: StackGuidePost[] = [
     category: "Architecture",
     illustrationType: "code",
     faqs: [
-      { question: "Who should help document a workflow?", answer: "Invite everyone who performs or receives a handoff, including the people who handle exceptions. Have them walk through a real job using information they are allowed to share." },
+      { question: "Who should help document a workflow?", answer: "Invite everyone who performs or receives a handoff, including the people who handle exceptions. Have them walk through a real job using information they are allowed to share. Include whoever gets the call when something goes wrong, because they know the exceptions nobody else writes down." },
       { question: "How do you tell if a workflow is ready to automate?", answer: "Test whether staff can name the trigger, required information, owner, next action and exception path. Use a normal case and a failure case to check that the rules make sense. If they can't explain the failure case, it isn't ready yet." },
       { question: "What is the difference between a workflow and an SOP?", answer: "A workflow is the sequence of steps and handoffs that gets a job done. An SOP, a standard operating procedure, is the written instructions for doing those steps the same way every time. A good workflow note does both: it shows who hands what to whom, and how each step is done." },
-      { question: "Do we need special software to document a workflow?", answer: "No. Start with a shared document or spreadsheet your team can open. The goal is to get the steps out of people's heads and written down so you can test them. Choose software later, once the process is clear." },
+      { question: "Do we need special software to document a workflow?", answer: "No. Start with a shared document or spreadsheet your team can open. The goal is to get the steps out of people's heads and written down so you can test them. Choose software later, once the process is clear. A spreadsheet is enough to start." },
+      { question: "Is there a template for documenting a workflow?", answer: "Yes. Use the five-row template on this page: what starts the step, the information needed, the owner and next step, the exception, and the evidence it worked. Fill in one note per step in a shared document or spreadsheet, with the people who do the work, then test it with a normal case and a failure case." },
     ],
     date: "Nov 18",
     published: "2026-11-18",
