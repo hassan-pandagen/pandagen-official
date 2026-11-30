@@ -248,7 +248,7 @@ export default function CustomWebsite5000Page() {
                         your own name, paid to the provider directly.
                     </BlogText>
                     <BlogText>
-                        The reason the rest of this article is careful rather than a package list is that two projects
+                        The rest of this article reads as a scope, not a package list, because two projects
                         with the same headline scope routinely need different work, and a buyer who signs a list
                         instead of a scope finds that out late. So the detail below is what belongs in the written
                         scope, and none of it should be assumed until it is in there:
@@ -300,14 +300,14 @@ export default function CustomWebsite5000Page() {
                         it, and where the measurement itself is unreliable enough that you should not act on it yet.
                     </BlogText>
                     <BlogText>
-                        That is a service description rather than a promised outcome. Nobody can tell you in advance
+                        That describes the service. It doesn&apos;t promise an outcome. Nobody can tell you in advance
                         what your ads will do. But when you compare two quotes, it is worth asking each provider who
                         reads the numbers with you once the build is finished, and what happens when the numbers
-                        disagree with each other. The mechanics of that work are in our guide to{" "}
+                        disagree with each other. How that work is done is in our guide to{" "}
                         <Link href="/blog/fix-meta-ad-tracking-2026" className="text-cognac hover:underline font-medium">diagnosing a broken ad-tracking path</Link>.
                     </BlogText>
 
-                    <BlogHeader>What the price does not automatically include</BlogHeader>
+                    <BlogHeader>What the price doesn&apos;t include by default</BlogHeader>
                     <BlogText>
                         A $5,000 quote doesn&apos;t include everything, so a clear one lists its exclusions as well as
                         its inclusions. Without them, two people can sign the same price while imagining different
@@ -320,11 +320,25 @@ export default function CustomWebsite5000Page() {
                         Extra pages and small feature changes are not a problem when discussed. Minor agreed tweaks may
                         fit inside the project or included support. Material additions receive a written estimate and
                         require approval. The parties can agree fixed-price, hourly, weekly, or another structure for
-                        that added work. If the brief is a rebuild of an existing site rather than a new one, our{" "}
+                        that added work. If the brief is to rebuild an existing site, not build a new one, our{" "}
                         <Link href="/blog/website-rebuild-cost-2026" className="text-cognac hover:underline font-medium">rebuild cost assessment</Link>{" "}
                         and{" "}
                         <Link href="/blog/website-redesign-cost" className="text-cognac hover:underline font-medium">redesign cost breakdown</Link>{" "}
                         list the items that most often turn up as exclusions.
+                    </BlogText>
+
+                    <BlogHeader id="agent-checks">Will the site pass Google&apos;s agent-readiness checks?</BlogHeader>
+                    <BlogText>
+                        Ask before you sign, because Google&apos;s Lighthouse now has an Agentic Browsing category that
+                        checks for a well-formed accessibility tree, a stable layout and an llms.txt file. In our
+                        nine-site test on 29 August 2026, seven of the nine sites failed the accessibility-tree check. A
+                        $5,000 build should be tested against these checks before handover, on the agreed pages.
+                    </BlogText>
+                    <BlogText>
+                        Our own site scored 3 of 3 on 30 November 2026 with Lighthouse 13.6.0. A Lighthouse result is
+                        a build-quality test, not a Google ranking. Our guide to the 
+                        <Link href="/blog/agentic-browsing-pagespeed-score" className="text-cognac hover:underline font-medium">Agentic Browsing score</Link> explains
+                        each check and how to fix it.
                     </BlogText>
 
                     <BlogHeader>How the 90+ performance target works</BlogHeader>
@@ -439,9 +453,9 @@ export default function CustomWebsite5000Page() {
                     <BlogHeader>Which tier should you start with?</BlogHeader>
                     <BlogText>
                         Start with the smallest tier that honestly fits the job, and move up only when the scope needs it.
-                        A focused brochure migration may fit Starter. A content-led business with a CMS and more
+                        A small brochure migration may fit Starter. A content-led business with a CMS and more
                         templates may fit Growth. Scale is the better planning anchor when commerce, a larger inventory,
-                        custom workflows, or deeper integrations are central.
+                        custom workflows, or deeper integrations matter most.
                     </BlogText>
                     <BlogText>
                         If one or two pages or features sit outside the initial package, we can add and discuss them in
