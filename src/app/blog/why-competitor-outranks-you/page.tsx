@@ -204,6 +204,21 @@ export default function WhyCompetitorOutranksYouPage() {
                         next.
                     </InsightBox>
 
+                    <BlogHeader id="first-hour">What to check in Search Console in your first hour</BlogHeader>
+                    <BlogText>
+                        Spend your first hour in Search Console, in this order, before you change a page. These five
+                        checks tell you whether the problem is a blocked page, a manual or security issue, or a real
+                        ranking gap, and each needs a different fix. Anything keeping the page out of the index
+                        comes first.
+                    </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Open Manual actions and Security issues. Anything listed there comes before every other fix.</li>
+                        <li>Open Pages under Indexing and check that the losing page is indexed. If it isn&apos;t, note the reason Google gives.</li>
+                        <li>Run URL Inspection on the losing page and check the canonical Google chose and the last crawl date.</li>
+                        <li>In the Performance report, filter to that page and compare the last 28 days with the 28 days before. Note which searches lost clicks or position.</li>
+                        <li>For those searches, compare impressions with clicks. If impressions held and clicks fell, look at your title and snippet before the page itself.</li>
+                    </ol>
+
                     <BlogHeader id="seven-gaps">Seven evidence groups to compare</BlogHeader>
 
                     <h3 id="intent" className="mb-4 mt-8 text-2xl font-bold text-charcoal">1. Query intent and result format</h3>
@@ -465,6 +480,17 @@ export default function WhyCompetitorOutranksYouPage() {
                         account history and wording. Search Console&apos;s Generative AI report covers Google&apos;s AI
                         features and Bing&apos;s report covers Microsoft&apos;s, but neither covers ChatGPT or Perplexity.
                     </BlogText>
+                    <BlogText>Keep the log as a simple sheet with one row per question, per tool, per day:</BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-3">Date</th><th className="p-3">Tool</th><th className="p-3">Question</th><th className="p-3">Brands named</th><th className="p-3">Sources cited</th><th className="p-3">You mentioned?</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-3">The day of the run</td><td className="p-3">The tool and whether you were logged out</td><td className="p-3">The exact wording, unchanged between runs</td><td className="p-3">Every brand in the answer, in order</td><td className="p-3">Every page the answer links or names</td><td className="p-3">Yes or no</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
 
                     <BlogHeader id="audit-workflow">A practical competitor-gap workflow</BlogHeader>
                     <BlogText>
@@ -484,12 +510,38 @@ export default function WhyCompetitorOutranksYouPage() {
                         ]}
                     />
 
+                    <BlogHeader id="worked-example">A worked example: high impressions, low clicks</BlogHeader>
+                    <BlogText>
+                        Our own Divi guide is a high-impressions, low-clicks case. In the 90 days to 27 November 2026,
+                        Search Console showed 2,366 impressions, 23 clicks, a 0.97% click-through rate and an average
+                        position of 8.6. The page was indexed and ranking, so we treated it as a problem with the search
+                        result, not with indexing or links.
+                    </BlogText>
+                    <BlogText>
+                        So we changed what the result and the first screen say, and left the ranking signals alone: a new
+                        title, an answer-first opening and shorter answer paragraphs on{" "}
+                        <Link href="/blog/divi-theme-slow" className="text-cognac hover:underline">
+                            why a Divi site is slow
+                        </Link>
+                        , with the body, tables and address unchanged. We&apos;ll compare clicks and click-through rate
+                        against that baseline after 14 and 28 days. The results aren&apos;t in yet, so this shows the
+                        method, not a result.
+                    </BlogText>
+
                     <BlogHeader id="prioritize">How to prioritize the work</BlogHeader>
                     <BlogText>
                         For each thing on your list, ask five questions. What is it worth to the business? How good is
                         the evidence? How much work is it? Can you undo it if it goes wrong? What could it break? Fix
                         anything keeping pages out of the index first, then the serious technical faults. After that,
                         work on whether the page really answers the search, and on the content itself.
+                    </BlogText>
+                    <BlogText>
+                        If the losing page is a paid landing page and the ad numbers look wrong too, rule out broken
+                        tracking before you rewrite anything. Our guide to{" "}
+                        <Link href="/blog/fix-meta-ad-tracking-2026" className="text-cognac hover:underline">
+                            Meta ad tracking that isn&apos;t working
+                        </Link>{" "}
+                        covers how to check it.
                     </BlogText>
                     <BlogText>
                         Treat migrations as higher-risk interventions that require URL inventories, redirects,
