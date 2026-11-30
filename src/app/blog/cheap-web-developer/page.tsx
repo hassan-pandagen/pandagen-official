@@ -327,7 +327,7 @@ export default function CheapWebDeveloperPage() {
           <BlogText>
             Agree how changes are handled before they happen. Anything outside the signed scope should be
             quoted in writing and approved by you before work on it starts. That&apos;s how we handle new
-            pages, features and integrations, and it stops a fixed price quietly growing.
+            pages, features and integrations, and it stops a fixed price growing without your say.
           </BlogText>
 
           <BlogHeader id="red-flags">Red flags when hiring a cheap web developer</BlogHeader>
