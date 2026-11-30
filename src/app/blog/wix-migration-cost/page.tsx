@@ -1,6 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Database, FileOutput, Route, Scale } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -10,17 +10,26 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import { FAQAccordion } from "@/components/ui/FAQAccordion";
 import { blogPosts } from "@/data/blog";
+import { asOf } from "@/data/spec-facts";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
 const ExportLockAnimation = dynamicImport(() => import("@/components/blog/ExportLockAnimation"));
 
+// 30 Nov 2026: rewrite. Google crawled this page on 15 Sep and chose not to index it. The old
+// version carried the same tier, ownership and Lighthouse boilerplate as many other posts.
+// This version keeps what only this page has: Wix's export limits, the layout-count lesson from
+// our Obare rebuild, Wix URL patterns, and the domain-and-email exit order. Prices, page counts
+// and timings are the published ones (pricing-faqs.ts, preview-faqs.ts). Wix domain and
+// Workspace facts come from spec-facts.json via asOf().
+
 const postId = "wix-migration-cost";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Wix Migration Cost 2026: What Leaving Wix Costs";
+const title = "Wix Migration Cost: What It Really Costs to Move Off Wix";
 const description =
-    "What it costs to move off Wix: price it from pages, templates, CMS, products, orders, contacts, media, apps and SEO, using Wix's current export docs.";
+    "Moving off Wix starts at $1,500 for up to 7 pages. Why it's a rebuild, what Wix lets you export, how long it takes, and how to leave with your domain and email.";
+const modified = "2026-11-30";
 
 export const dynamic = "force-static";
 
@@ -30,14 +39,13 @@ export const metadata: Metadata = {
     alternates: { canonical: `/blog/${postId}` },
     keywords: [
         "Wix migration cost",
+        "cost to move off Wix",
         "migrate Wix website",
-        "move Wix to custom website",
+        "can you export a Wix website",
         "Wix export limitations",
-        "Wix to Next.js migration",
-        "how much does it cost to migrate off Wix",
-        "can you export your Wix website",
+        "leave Wix keep domain and email",
         "migrate off Wix without losing SEO",
-        "cost to leave Wix",
+        "how long does a Wix migration take",
     ],
     robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     openGraph: {
@@ -45,7 +53,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-07-03",
-        modifiedTime: "2026-11-20",
+        modifiedTime: modified,
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wix-migration-cost")],
@@ -59,7 +67,7 @@ const sources = [
     { name: "Wix order export", url: "https://support.wix.com/en/article/exporting-orders-3126323" },
     { name: "Wix contacts export", url: "https://support.wix.com/en/article/wix-contacts-exporting-your-contacts" },
     { name: "Wix site transfer", url: "https://support.wix.com/en/article/transferring-a-premium-site-to-another-wix-account" },
-    { name: "Wix Core Web Vitals", url: "https://support.wix.com/en/article/site-performance-about-core-web-vitals" },
+    { name: "Google: site moves with URL changes", url: "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" },
 ];
 
 const articleSchema = {
@@ -72,7 +80,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/wix-migration-cost"),
             datePublished: "2026-07-03",
-            dateModified: "2026-11-20",
+            dateModified: modified,
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -87,12 +95,11 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Wix migration",
             inLanguage: "en-US",
-            wordCount: 2776,
-            timeRequired: "PT14M",
+            wordCount: 1900,
+            timeRequired: "PT9M",
             about: [
                 { "@type": "Thing", "name": "Wix", "sameAs": ["https://www.wix.com/", "https://en.wikipedia.org/wiki/Wix.com"] },
                 { "@type": "Thing", name: "Website Migration" },
-                { "@type": "Thing", "name": "Next.js", "sameAs": ["https://nextjs.org/", "https://en.wikipedia.org/wiki/Next.js"] },
             ],
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
@@ -105,7 +112,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-07-03",
-            dateModified: "2026-11-20",
+            dateModified: modified,
             inLanguage: "en-US",
         },
         {
@@ -123,6 +130,23 @@ const articleSchema = {
 const inlineLinkClass =
     "font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac";
 
+const exportRows: [string, string, string][] = [
+    ["CMS collections (blog-style and listing content)", "Yes, as files", "Check images, rich text and references after import"],
+    ["Products", "Yes, as a product list", "Variants, options and media need checking"],
+    ["Orders", "Yes, as an order list", "Usually kept as a record, not re-imported as live orders"],
+    ["Contacts", "Yes, as a contact list", "Consent and labels need mapping to the new system"],
+    ["Design, layouts and page structure", "No", "Rebuilt by hand on the new site"],
+    ["Per-page SEO settings", "No", "Titles and descriptions re-entered on the new site"],
+    ["Apps and their settings", "No single export", "Listed one by one and replaced or rebuilt"],
+];
+
+const routeRows: [string, string, string][] = [
+    ["Do it yourself", "Your time and a new platform's plan", "The design, the redirects and the testing are all yours"],
+    ["A content-transfer tool", "Moves posts and listings in bulk", "Design, forms, apps and redirects stay undone"],
+    ["A freelancer", "Rebuild work at a lower price", "Check the quote names redirects, ownership and support"],
+    ["An agency or studio", "Rebuild, redirects, testing and handover", "Costs more; check what's fixed in writing"],
+];
+
 export default function WixMigrationCostPage() {
     return (
         <>
@@ -138,24 +162,22 @@ export default function WixMigrationCostPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Wix migration</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Wix Migration Cost: <span className="italic text-cognac">Scope the Real Move</span>
+                            Wix Migration Cost: <span className="italic text-cognac">What Moving Off Wix Really Costs</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Before the price, decide what the move should get the business: bookings or orders without manual work, and pages you own. A Wix migration is a rebuild rather than a transfer, and that one fact sets the price. Wix
-                            lets you export your data, but not the site itself, so the design, the page layouts and the
-                            page-level SEO settings are recreated by hand on the other side. PandaCodeGen&apos;s tiers start at
-                            $1,500, with Scale from $5,000 and larger work quoted after a scoping call. Page count on its own is a poor predictor of where you land.
-                            What actually moves the number is how many unique templates, data domains, apps and
-                            workflows have to come with you. Our own terms, so you can check them against any quote: from $1,500 at a fixed price agreed before we start, no minimum project size, and the code, design files and accounts are yours at the end.
+                            Moving off Wix starts at $1,500 with us for a site of up to 7 pages, and costs more as the
+                            layouts, data and features grow. The reason is simple: a Wix migration is a rebuild, not a
+                            transfer. Wix lets you export your data, but not your design, layouts or page settings, so
+                            those are recreated by hand. Price the distinct layouts and features, not the page count.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Reviewed against current Wix and Google documentation on October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Wix export and domain rules checked against Wix&apos;s help center; Google guidance checked November 30, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="wix-migration-cost" />
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="wix-migration-cost" published="2026-07-03" readTime="14 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="wix-migration-cost" published="2026-07-03" readTime="9 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
                     <div className="my-10">
                         <ExportLockAnimation />
@@ -165,333 +187,208 @@ export default function WixMigrationCostPage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "PandaCodeGen planning tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale.",
-                                "Those are our own anchors, not Wix migration market averages.",
-                                "Wix documents separate export paths for CMS collections, contacts, products and orders rather than one complete portable site package.",
-                                "The final price, the dates, who owns the code, launch day and what happens if it goes wrong all belong in your written quote.",
+                                "Our Wix migrations start at $1,500 for up to 7 pages and $3,500 for 8 to 20 pages.",
+                                "Wix exports your data (CMS items, products, orders, contacts) but not your design or layouts.",
+                                "Price is driven by distinct layouts, data and features like bookings or members, not page count.",
+                                "Every old Wix address needs a redirect on the new host, because Wix's redirects stop when the domain moves.",
+                                "Move the domain and email last, after the new site works.",
                             ]}
                         />
                     </section>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: Route, title: "Routes", body: "Pages, dynamic URLs, status and redirect disposition." },
-                            { icon: Database, title: "Data", body: "CMS, contacts, products, orders and app records." },
-                            { icon: FileOutput, title: "Exports", body: "Source-specific files, limits and validation." },
-                            { icon: Scale, title: "Systems", body: "Forms, commerce, booking, members and integrations." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <BlogHeader id="price">How much does a Wix migration cost?</BlogHeader>
+                    <BlogHeader id="how-much">How much does a Wix migration cost?</BlogHeader>
                     <BlogText>
-                        Our planning tiers are $1,500 Starter, $3,500 Growth and $5,000 Scale, and those are our own anchors rather than Wix migration market averages. There is no page-count formula behind them. Five pages with booking, payments, automations and member data can require more migration work than many static pages, so price unique templates, states, data and workflows alongside page count.
+                        A Wix migration costs from $1,500 for a site of up to 7 pages, and from $3,500 for 8 to 20
+                        pages with a full migration and redirect map. Larger sites, online stores, bookings and member
+                        areas start at $5,000 and are quoted after we&apos;ve seen the site. These are our own fixed
+                        prices, agreed in writing before we start, not a market average.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[860px] border-collapse text-left text-sm">
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Starting point</th><th className="p-4">Potential fit</th></tr>
+                                <tr>
+                                    <th className="p-3 border border-stone-200">Tier</th>
+                                    <th className="p-3 border border-stone-200">Starts at</th>
+                                    <th className="p-3 border border-stone-200">Fits</th>
+                                    <th className="p-3 border border-stone-200">Usual time</th>
+                                </tr>
                             </thead>
-                            <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Small, bounded marketing site with limited data and integrations</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">More templates, structured content, forms and search safeguards</td></tr>
-                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Larger content, commerce, apps, integrations or governance</td></tr>
-                                <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Complex commerce, membership, booking, regulated data or applications</td></tr>
+                            <tbody className="text-stone-700">
+                                <tr><td className="p-3 border border-stone-200 font-semibold">Starter</td><td className="p-3 border border-stone-200">$1,500</td><td className="p-3 border border-stone-200">Up to 7 pages</td><td className="p-3 border border-stone-200">About 1 to 2 weeks</td></tr>
+                                <tr className="bg-stone-50"><td className="p-3 border border-stone-200 font-semibold">Growth</td><td className="p-3 border border-stone-200">$3,500</td><td className="p-3 border border-stone-200">8 to 20 pages, full migration and redirect map</td><td className="p-3 border border-stone-200">About 2 to 4 weeks</td></tr>
+                                <tr><td className="p-3 border border-stone-200 font-semibold">Scale</td><td className="p-3 border border-stone-200">$5,000</td><td className="p-3 border border-stone-200">Larger sites, stores, bookings, member areas</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
                             </tbody>
                         </table>
                     </div>
-                    <InsightBox variant="warning" label="No page-count formula">
-                        Five pages with booking, payments, automations and member data can require more migration work
-                        than many static pages. Price unique templates, states, data and workflows alongside page count.
-                    </InsightBox>
                     <BlogText>
-                        The tiers above and what sits inside each of them are listed on our{" "}
-                        <Link href="/pricing" className={inlineLinkClass}>pricing page</Link>, and{" "}
-                        <Link href="/blog/how-much-does-a-website-cost" className={inlineLinkClass}>what a website costs to build</Link>{" "}
-                        works through the same scope questions outside a migration context.
+                        Every tier is on the <Link href="/pricing" className={inlineLinkClass}>pricing page</Link>. For
+                        what moves a website price in general, see{" "}
+                        <Link href="/blog/how-much-does-a-website-cost" className={inlineLinkClass}>how much a website costs</Link>.
                     </BlogText>
 
-                    <BlogHeader id="methods">The four ways people actually do this, cheapest first</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Compare DIY work, a data-transfer tool, a freelancer and an agency against the same
-                            deliverables. A transfer utility does not necessarily rebuild the design or integrations.
-                            DIY still has software costs and your own time. Obtain current quotes for the actual data,
-                            templates and workflows instead of treating an unsourced market range as a budget.
-                        </BlogText>
+                    <BlogHeader id="what-you-can-export">What can you export from Wix?</BlogHeader>
+                    <BlogText>
+                        You can export your Wix data, but not your Wix site. Wix&apos;s help center documents separate
+                        exports for CMS collections, products, orders and contacts. There is no export for the design,
+                        the page layouts or the settings you entered page by page. Those stay inside Wix, in a format
+                        only Wix reads, and somebody rebuilds them on the new site.
+                    </BlogText>
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[620px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th className="p-3 border border-stone-200">What</th>
+                                    <th className="p-3 border border-stone-200">Can you export it?</th>
+                                    <th className="p-3 border border-stone-200">What it means for the move</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-700">
+                                {exportRows.map(([what, can, means], i) => (
+                                    <tr key={what} className={i % 2 ? "bg-stone-50" : undefined}>
+                                        <td className="p-3 border border-stone-200 font-semibold">{what}</td>
+                                        <td className="p-3 border border-stone-200">{can}</td>
+                                        <td className="p-3 border border-stone-200">{means}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
                     </div>
                     <BlogText>
-                        One thing is true of all four and it is the reason none of them is a copy-paste. Wix does not
-                        let you export its design or its underlying code, so the visual side is rebuilt on every route
-                        no matter which option you choose. An automated tool that moves a thousand blog posts flawlessly
-                        still leaves you with a thousand unstyled blog posts. That is the honest boundary between the
-                        cheap tiers and the expensive ones, and it is a boundary about design and templates rather than
-                        about content volume.
+                        That&apos;s why a Wix quote doesn&apos;t look like a WordPress one. Moving WordPress, an
+                        importer does a real share of the work. Moving Wix, the quote is mostly for the rebuild.
+                    </BlogText>
+
+                    <BlogHeader id="page-count">Why page count is the wrong way to price a Wix site</BlogHeader>
+                    <BlogText>
+                        Price a Wix site by its distinct layouts, not its page count. We learned this rebuilding Obare,
+                        a magazine published on Wix with eight content categories, on Next.js with Sanity as the
+                        editor. The page count was never the problem. Wix lets you place elements anywhere on a canvas,
+                        which is why it&apos;s pleasant to write in, and it means two pages that look alike often share
+                        nothing underneath. Page after page that seemed templated turned out to be one of a kind.
+                    </BlogText>
+                    <BlogText>
+                        So an honest estimate counts the genuinely different layouts, then decides which of them
+                        become one clean template on the new site. Ask anyone who quotes you whether they opened your
+                        pages or just counted your sitemap.
+                    </BlogText>
+                    <InsightBox variant="info" label="A free saving">
+                        The layouts have to be rebuilt anyway, so you don&apos;t have to rebuild all of them. Most Wix
+                        sites carry pages nobody visits. A migration is the one moment when dropping them costs
+                        nothing, so decide what&apos;s worth moving before anyone prices moving it.
+                    </InsightBox>
+
+                    <BlogHeader id="four-routes">The four ways to move off Wix</BlogHeader>
+                    <BlogText>
+                        There are four ways to move off Wix, and the design gets rebuilt on every one of them. What
+                        changes is who does the rebuild, the redirects and the testing.
+                    </BlogText>
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[620px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th className="p-3 border border-stone-200">Route</th>
+                                    <th className="p-3 border border-stone-200">What you get</th>
+                                    <th className="p-3 border border-stone-200">What&apos;s left to you</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-700">
+                                {routeRows.map(([route, gets, left], i) => (
+                                    <tr key={route} className={i % 2 ? "bg-stone-50" : undefined}>
+                                        <td className="p-3 border border-stone-200 font-semibold">{route}</td>
+                                        <td className="p-3 border border-stone-200">{gets}</td>
+                                        <td className="p-3 border border-stone-200">{left}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        A tool that moves a thousand blog posts perfectly still leaves you with a thousand unstyled
+                        posts. If you&apos;re weighing a freelancer, our guide to{" "}
+                        <Link href="/blog/cheap-web-developer" className={inlineLinkClass}>hiring a cheap web developer</Link>{" "}
+                        covers what to check in the quote.
+                    </BlogText>
+
+                    <BlogHeader id="seo">How to keep your Google rankings when you leave Wix</BlogHeader>
+                    <BlogText>
+                        Keep your rankings by redirecting every old Wix address to its new page. Wix uses address
+                        patterns like /post/ and /blog-1/ that rarely survive into a new site, so almost every address
+                        changes and almost every one needs a mapped redirect. List them from a crawl and Search
+                        Console before the new structure is designed, not after.
+                    </BlogText>
+                    <BlogText>
+                        One Wix detail catches people out: redirects you set up inside Wix only work while Wix answers
+                        for your domain. Once the domain points at the new host, every redirect has to exist there
+                        instead. Google&apos;s site-move guide says to use permanent redirects and keep them &ldquo;for
+                        as long as possible, generally at least 1 year.&rdquo; No one can guarantee rankings after a
+                        move, because Google controls them. For the full checklist, see{" "}
+                        <Link href="/blog/will-migrating-hurt-my-seo" className={inlineLinkClass}>will migrating hurt my SEO</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="domain-email">How to leave Wix and keep your domain and email</BlogHeader>
+                    <BlogText>
+                        Leave Wix in this order, so your site and email never go dark. Wix&apos;s rules below are as of{" "}
+                        {asOf("wix-domain-transfer-rules")}.
+                    </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 text-stone-700 leading-relaxed">
+                        <li>Finish and test the new site first. The Wix site disconnects as soon as the domain moves.</li>
+                        <li>If you bought Google Workspace through Wix, ask Wix Customer Care to transfer it to Google. As of {asOf("wix-workspace-transfer")}, Wix says this is irreversible.</li>
+                        <li>Unlock the domain in Wix and use the authorization code Wix emails to the registrant contact. (.uk domains use an IPS tag instead.)</li>
+                        <li>Note Wix&apos;s lock: a domain can&apos;t be transferred within 60 days of purchase, a registrant change or a previous transfer.</li>
+                        <li>Add your email (MX) records at the new DNS provider and test sending and receiving.</li>
+                        <li>Cancel the Wix plan only after the new site and the email both work.</li>
+                    </ol>
+
+                    <BlogHeader id="how-long">How long does a Wix migration take?</BlogHeader>
+                    <BlogText>
+                        A Wix migration takes about 1 to 2 weeks for a site of up to 7 pages, and about 2 to 4 weeks
+                        for 8 to 20 pages with a full redirect map. Bigger sites with stores or bookings get a dated
+                        schedule after scoping. The biggest variables are how many distinct layouts hide behind the
+                        pages and how quickly you can review. Your Wix site stays live the whole time; only the switch
+                        at the end is visible to customers.
+                    </BlogText>
+
+                    <BlogHeader id="compare-quotes">How to compare Wix migration quotes</BlogHeader>
+                    <BlogText>
+                        Compare Wix quotes on what they include, not the total. The cheap end of the market often moves
+                        your text into a ready-made template and leaves out the redirect map. That gap doesn&apos;t show
+                        on the invoice. It shows in Search Console weeks later. Before comparing prices, check each
+                        quote for these:
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "A list of distinct layouts, not just a page count.",
+                            "A redirect for every old Wix address, set up on the new host.",
+                            "Which exports they'll use, and who checks the imported data.",
+                            "Who replaces each Wix app, form and booking tool.",
+                            "The domain, hosting and code in your name at the end.",
+                            "Support after launch, with a start date.",
+                        ]}
+                    />
+
+                    <BlogHeader id="missed">What Wix migration quotes often leave out</BlogHeader>
+                    <BlogList
+                        items={[
+                            "Rebuilding layouts by hand, the biggest job, because the export carries data and not design.",
+                            "App data that no export covers, such as bookings, reviews or member records.",
+                            "Contact consent and labels in the new email or CRM tool.",
+                            "New monthly costs: hosting, forms, email and any apps you replace.",
+                            "Your own review and training time.",
+                        ]}
+                    />
+
+                    <BlogHeader id="our-terms">How we price a Wix move</BlogHeader>
+                    <BlogText>
+                        Our price is fixed in writing before we start, paid 30 percent at the start and 70 percent on
+                        delivery. If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
+                        it. The domain, hosting and code are yours at the end. Starter includes 15 days of free support
+                        after launch, and larger projects include 30. What the move covers end to end is on our{" "}
+                        <Link href="/services/wix" className={inlineLinkClass}>Wix migration page</Link>.
                     </BlogText>
 
                     <BlogQuote>
-                        Wix lets you export your data, but not the site itself. That one fact sets the price of leaving.
+                        Wix lets you export your data, but not your site. That one fact sets the price of leaving.
                     </BlogQuote>
-
-                    <BlogHeader id="export">What can you export from Wix?</BlogHeader>
-                    <BlogText>
-                        Wix documents several separate export paths rather than one complete site package. Checked
-                        against Wix&apos;s current support documentation on October 8, 2026:
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Wix CMS collections can be exported as CSV files; verify field types, references, slugs and media values.",
-                            "Wix Contacts can be exported as CSV, with current field and format behavior documented by Wix.",
-                            "Wix Stores can export physical products to CSV; Wix currently says digital-product export is unsupported and limits each product CSV to 5,000 rows.",
-                            "Wix provides order CSV export for supported business products, with selectable columns and row formats.",
-                            "Wix can transfer a premium site, eligible plan, domain, business email and premium apps to another Wix account under its current rules.",
-                        ]}
-                    />
-                    <BlogText>
-                        These exports are useful, but they are not proof that the complete design, page behavior, app
-                        configuration, member access, automation, analytics or integration logic can be imported into
-                        any target unchanged. Build a source-to-target mapping and validate record counts and samples.
-                    </BlogText>
-                    <BlogText>
-                        This is the part worth sitting with, because it is the answer to what you are actually paying
-                        for. Your products, contacts, orders and CMS entries come out as files. Your site does not. The
-                        layouts, the design, the way pages behave and the SEO settings you configured page by page stay
-                        where they are, in a format only Wix reads. Nobody imports those anywhere. Somebody rebuilds
-                        them. A quote for a Wix migration is a quote for that rebuild, which is why it does not look
-                        like the price of moving a WordPress site, where an importer does a meaningful share of the job.
-                    </BlogText>
-                    <InsightBox variant="tip" label="What actually eats the hours">
-                        We are finishing one of these now. Obare, a magazine that was published on Wix, is being
-                        rebuilt on Next.js with Sanity as the editor, and it runs eight content categories across
-                        culture, travel, beauty, mental health, music, movement, editorial and self improvement. It is
-                        in its final stages rather than launched, so treat this as a work note rather than a case
-                        study. The useful part is what the work turned out to be. The number of pages was never the
-                        problem. Wix lets you place elements freely on a canvas, which is exactly why it is pleasant to
-                        write in, and it means two pages that look like they share a layout frequently share nothing
-                        underneath. You keep opening pages that appear templated and finding each one is bespoke. So an
-                        estimate that starts as a page count becomes a count of genuinely distinct layouts, plus the
-                        work of deciding which of them should survive into a real template system. That is the honest
-                        way to price a Wix rebuild, and it is worth asking whoever quotes you whether they opened your
-                        pages or counted your sitemap.
-                    </InsightBox>
-
-                    <InsightBox variant="info" label="The upside of having to rebuild">
-                        Since the layouts have to be recreated anyway, you are not obliged to recreate them faithfully.
-                        Most Wix sites carry pages nobody visits and sections that made sense three years ago. A
-                        migration is the one moment when deleting them costs nothing extra, so decide what is worth
-                        moving before anyone prices moving it.
-                    </InsightBox>
-                    <BlogText>
-                        The mapping method itself is platform-neutral. Our{" "}
-                        <Link href="/blog/website-migration-cost-2026" className={inlineLinkClass}>website migration cost guide</Link>{" "}
-                        sets out the same exercise across other builders and content systems.
-                    </BlogText>
-
-                    <BlogHeader id="scope">The migration scope checklist</BlogHeader>
-                    <BlogText>
-                        Eight domains have to be inventoried before anyone can price this, because a Wix export gives you your data rather than your site. Public routes and their metadata, templates and states, CMS structure, contacts and consent, commerce records, bookings and memberships, apps and Velo code, and the domain and legal records. Anything not on the list when the quote is written becomes a change order later.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Your public URLs and dynamic routes, with their titles, descriptions, canonicals and structured data.",
-                            "Unique page templates, responsive behavior, components, forms and error states.",
-                            "CMS fields and how they relate, the media, drafts, who can edit what, and how publishing works.",
-                            "Contacts, consent state, submissions, email and CRM automation.",
-                            "Products and variants, stock, orders, customers, discounts, tax, shipping and payments.",
-                            "Bookings, events, memberships, gated content and account journeys.",
-                            "Apps, Velo code, webhooks, APIs, analytics, pixels and third-party services.",
-                            "Domain, DNS, email, legal records, retention, archive and cancellation.",
-                        ]}
-                    />
-                    <BlogText>
-                        If the decision to move is not settled yet, work through{" "}
-                        <Link href="/blog/wix-vs-custom-website" className={inlineLinkClass}>Wix compared with a custom website</Link>{" "}
-                        first. That comparison covers the requirements that decide whether an inventory is worth pricing at all.
-                    </BlogText>
-
-                    <BlogHeader id="drivers">What actually moves the number</BlogHeader>
-                    <BlogText>
-                        Roughly in order of how much they matter:
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Unique templates, not page count. Forty blog posts sharing one layout is one template. Six pages that each look different is six. The second costs more than the first.",
-                            "Content that has to be recreated by hand. Anything the exports do not carry is somebody reading the old page and rebuilding it, and that scales with how much of it there is.",
-                            "Commerce. Products and variants, stock, tax, shipping, payments and the order history you need to keep. This is usually what moves a project from one tier to the next.",
-                            "Integrations. Each CRM, booking tool, email platform or custom form is a separate connection to rebuild and test. A couple are minor. A deeply wired stack is not.",
-                        ]}
-                    />
-                    <BlogText>
-                        Things that rarely move it much: a handful of contact forms, ordinary on-page SEO, which is
-                        standard work rather than an extra, and the domain, which is cheap and separate. If a quote
-                        prices those as headline items, ask what is actually in them.
-                    </BlogText>
-
-                    <BlogHeader id="quotes-vary">Why quotes vary by more than ten times</BlogHeader>
-                    <BlogText>
-                        You will see the same job offered for tens of dollars and for five figures. Usually they are not
-                        the same job. At the cheap end the work is moving your text and images into a ready-made
-                        template, which is a real service and a different one, and it frequently leaves out the URL
-                        mapping that protects the search traffic you already have. That omission does not show up on
-                        the invoice. It shows up six weeks later in Search Console. When you compare two quotes, compare
-                        what each one says about redirects before you compare the totals.
-                    </BlogText>
-
-                    <BlogHeader id="seo">How do you reduce Wix migration SEO risk?</BlogHeader>
-                    <BlogText>
-                        Keep useful URLs stable where practical. Give every old URL a documented disposition and use a
-                        permanent redirect only to a relevant successor. Preserve approved rendered content, titles,
-                        canonicals, status codes, internal links and structured data. Validate sitemaps, analytics and
-                        search controls before cutover, then monitor Search Console. Google and other search systems
-                        control crawling, indexing, rankings and timing, so continuity is not guaranteed.
-                    </BlogText>
-                    <BlogText>
-                        We have written separately on{" "}
-                        <Link href="/blog/will-migrating-hurt-my-seo" className={inlineLinkClass}>what a migration does to search visibility</Link>{" "}
-                        and on{" "}
-                        <Link href="/blog/do-you-own-your-website" className={inlineLinkClass}>who controls the site you publish on</Link>,
-                        both of which shape how much redirect and access work a scope needs.
-                    </BlogText>
-
-                    <BlogHeader id="performance">Does moving from Wix guarantee a faster site?</BlogHeader>
-                    <BlogText>
-                        No. Wix documents its Site Speed dashboard, real-visitor Core Web Vitals and optimization steps
-                        for fonts, media, layout, apps and third-party code. A custom site can also be slow. Compare the
-                        same representative routes using field data where available and repeated lab tests under
-                        recorded device, network, consent and page-state conditions.
-                    </BlogText>
-                    <BlogText>
-                        For the measurement itself, start with{" "}
-                        <Link href="/blog/core-web-vitals-explained" className={inlineLinkClass}>Core Web Vitals explained</Link>,
-                        then use{" "}
-                        <Link href="/blog/wix-too-slow" className={inlineLinkClass}>our diagnostic sequence for a slow Wix site</Link>{" "}
-                        and the general{" "}
-                        <Link href="/blog/how-to-speed-up-your-website" className={inlineLinkClass}>method for speeding up a website</Link>{" "}
-                        before treating speed as a reason to move.
-                    </BlogText>
-
-                    <BlogHeader id="ownership">What ownership changes?</BlogHeader>
-                    <BlogText>
-                        Wix supports transferring a site within Wix under its current conditions. A migration to
-                        another stack needs separate written terms for the new repository, design files, data, domain,
-                        provider accounts, custom code, reusable tools and third-party licenses. At PandaCodeGen, client
-                        content remains client property; custom deliverables transfer after full payment under the
-                        signed agreement; and reusable internal tools and pre-existing code remain ours.
-                    </BlogText>
-
-                    <BlogHeader id="domain">What happens to the domain, email and DNS?</BlogHeader>
-                    <BlogText>
-                        The domain and the mailboxes come with the business, but they are separate work from the
-                        rebuild and they run on someone else&apos;s clock. If the domain is registered through Wix, moving
-                        it to another registrar means unlocking it, retrieving the authorization code and completing the
-                        transfer under current registrar and registry rules, including any lock period that applies
-                        after a recent registration or transfer. Start that early rather than on launch day.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Find out who actually controls your domain account, your DNS and your email before anyone agrees a launch date.",
-                            "Record every existing DNS record, including MX, SPF, DKIM, DMARC and verification TXT records, and recreate them on the new provider before the switch.",
-                            "Do not touch email settings unless email is moving too. Launching a website should never stop your email working.",
-                            "Decide whether the domain stays where it is with DNS repointed, which is often the lower-risk route, or is transferred outright.",
-                            "Plan certificate issuance on the new host so HTTPS is valid the moment traffic moves.",
-                        ]}
-                    />
-                    <InsightBox variant="warning" label="Redirects follow the DNS">
-                        Redirects configured inside Wix only run while Wix is answering for the domain. Once DNS points
-                        at the new host, every redirect has to exist there instead, which makes the redirect map a
-                        launch dependency rather than a post-launch task.
-                    </InsightBox>
-
-                    <BlogHeader id="timeline">How long does a Wix migration take?</BlogHeader>
-                    <BlogText>
-                        Most Wix migrations we scope land somewhere between two and six weeks, and where a given project
-                        sits inside that is set by the same things that set the price:
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "A small marketing site with few templates and little data: usually the short end.",
-                            "A content-heavy or blog-heavy site: longer, because recreation is the long pole.",
-                            "Commerce, memberships or bookings: usually the long end, and sometimes past it.",
-                        ]}
-                    />
-                    <BlogText>
-                        Treat that as a planning range rather than a commitment. What a schedule should actually be
-                        built on is phase exit evidence, plus the client dependencies, the launch window, the rollback
-                        triggers and how much interruption is acceptable, all written into the plan. The phases
-                        themselves are described in{" "}
-                        <Link href="/blog/how-long-does-a-custom-website-take" className={inlineLinkClass}>how long a custom website takes to build</Link>.
-                        Your existing site keeps running throughout, because the rebuild happens somewhere else and only
-                        the cutover is visible to customers.
-                    </BlogText>
-
-                    <BlogHeader id="quote">How to compare Wix migration quotes</BlogHeader>
-                    <BlogText>
-                        The higher quote is not automatically the padded one. Normalize the inventory first, then six checks make two quotes genuinely comparable: which exports and manual steps each provider assumes, what evidence they will produce, which vendor costs sit outside the fee, and who owns accounts, rollback and support afterwards.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Normalize the route, template, content, data and feature inventory.",
-                            "Identify which Wix exports, APIs or manual steps each provider assumes.",
-                            "Compare accessibility, privacy, security, analytics, SEO and performance evidence.",
-                            "Expose provider plans, licenses, transaction fees and internal work.",
-                            "Check acceptance, change control, ownership, accounts, launch, rollback and support.",
-                            "Do not call a higher quote padded until the statements of work are comparable.",
-                        ]}
-                    />
-                    <BlogText>
-                        It also helps to look at what a finished scope produces. Our{" "}
-                        <Link href="/work" className={inlineLinkClass}>project work</Link>{" "}
-                        shows the kinds of builds behind these tiers, and the{" "}
-                        <Link href="/work/mycustompatches" className={inlineLinkClass}>MyCustomPatches case study</Link>{" "}
-                        sets out what was included in one accepted scope.
-                    </BlogText>
-
-                    <BlogHeader id="hidden-costs">Commonly missed line items</BlogHeader>
-                    <BlogText>
-                        These are the lines that arrive after signing rather than in the quote. Content cleanup and manual page recreation is the biggest, because a Wix export carries data and not layout. The rest are app data no CSV covers, customer identity and consent, recurring provider costs, internal review and training time, and the archive and cancellation work at the far end.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Content cleanup, missing assets and manual page recreation.",
-                            "App-specific data that is not covered by a core CSV export.",
-                            "Customer identity, password reset, consent and communication.",
-                            "Recurring provider, email, database, search and monitoring costs.",
-                            "Internal review, legal, training and operational handoff.",
-                            "Archive, retention, cancellation and post-launch maintenance.",
-                        ]}
-                    />
-
-                    <BlogHeader>What the move should get the business</BlogHeader>
-                    <BlogText>
-                        Write down what the business should get from leaving Wix: online booking or payment instead of an enquiry form, fewer separate tools to pay for, pages your team can still edit, and no lost search traffic. If the answer is only a new look, a redesign inside Wix may be cheaper.
-                    </BlogText>
-                    <BlogText>
-                        If the answer is booking, payments and records in one place, see <Link href="/services/training-business-websites" className="text-cognac hover:underline font-medium">websites and booking systems for training providers</Link> and the <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">A Step Above Medical case study</Link>.
-                    </BlogText>
-                    <BlogHeader id="terms">PandaCodeGen terms</BlogHeader>
-                    <BlogText>
-                        A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. Refund is tied to
-                        failure to deliver the signed scope, not a change of preference after starting. Starter includes
-                        15 calendar days of launch defect support and Growth and Scale carry 30, where the accepted terms include it. Any 90-plus <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link>
-                        target applies only to named representative pages, mobile and desktop profiles, the recorded
-                        environment, three passing runs per page and profile, exclusions and remedy.
-                    </BlogText>
-                    <InsightBox variant="info" label="Why no example project is costed here">
-                        We publish a project&apos;s price, delivery time, traffic or performance figures only when we can
-                        show the dated record behind them and have the owner&apos;s permission to do so. Anything short of
-                        that is an anecdote wearing a number. Ask any vendor quoting you a comparable project for the same
-                        thing: what was the scope, when was it measured, and may we speak to that client.
-                    </InsightBox>
-                    <BlogText>
-                        What the move covers end to end, from rebuild and redirect map through to the domain change, is
-                        described on our{" "}
-                        <Link href="/services/wix" className={inlineLinkClass}>Wix migration service page</Link>.
-                    </BlogText>
 
                     {postFAQs.length > 0 && (
                         <>
@@ -512,9 +409,10 @@ export default function WixMigrationCostPage() {
                     </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <h2 className="mb-3 font-serif text-3xl">Get a Wix migration inventory and plan</h2>
+                        <h2 className="mb-3 font-serif text-3xl">Get a Wix migration plan</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            We will map the pages, data, apps and workflows before recommending a target or price.
+                            Send us your Wix site. We&apos;ll count the distinct layouts, list the data and apps, and give
+                            you a fixed price in writing.
                         </p>
                         <QuoteModalButton cta="wix_migration_cost_plan" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us about your site <ArrowRight className="h-4 w-4" />
