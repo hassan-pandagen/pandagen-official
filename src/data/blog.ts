@@ -1307,7 +1307,7 @@ export const blogPosts: BlogPost[] = [
     id: "divi-theme-slow",
     cardStat: "4 paths",
     cardStatLabel: "Optimize, upgrade, rebuild, or migrate",
-    title: "Divi Theme Slow? A 2026 Diagnostic and Fix Guide",
+    title: "Why Is Divi Slow? The Setting Most Guides Get Wrong",
     excerpt: "Diagnose a slow Divi site, test Divi 5 and in-place fixes, and decide whether to optimize, rebuild in WordPress, or migrate.",
     category: "WordPress",
     readTime: "14 min",
@@ -1316,7 +1316,7 @@ export const blogPosts: BlogPost[] = [
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'speed',
-    lastModified: "2026-10-01",
+    lastModified: "2026-11-30",
     faqs: [
       { question: "Why is my Divi website slow?", answer: "The cause can be server response, cache behavior, Divi or compatibility-mode assets, plugins, child-theme code, database work, media, fonts, tags, embeds, or application logic. Measure representative routes with field data where available and repeat controlled lab tests before assigning the cause." },
       { question: "What PageSpeed score does a Divi site typically get?", answer: "There's no defensible universal score. Divi version, modules, templates, media, plugins, hosting, cache, third parties, consent state, device, network, and test version all affect the result. Record the conditions and inspect individual metrics and diagnostics instead of using a platform-wide range." },

@@ -20,9 +20,11 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "divi-theme-slow";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = "https://www.pandacodegen.com/blog/divi-theme-slow";
-const title = "Divi Theme Slow? A 2026 Diagnostic and Fix Guide";
+// 30 Nov 2026: title and opening refreshed for click-through (position ~8.6, under 1% CTR).
+// "Divi" and "slow" stay at the front and "Divi theme" stays in the H1 and opening; the URL stays.
+const title = "Why Is Divi Slow? The Setting Most Guides Get Wrong";
 const description =
-    "Find what's slowing your Divi site, test Divi 5 and in-place fixes, then decide whether to optimize, rebuild in WordPress or migrate.";
+    "Find why your Divi site is slow. Many guides send Divi 5 users to a Divi 4 setting. Here's what to check first, and how to measure before you spend money.";
 
 export const dynamic = "force-static";
 
@@ -45,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-08",
-        modifiedTime: "2026-10-01T00:00:00-05:00",
+        modifiedTime: "2026-11-30T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/divi-theme-slow")],
@@ -67,7 +69,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/divi-theme-slow"),
             datePublished: "2026-04-08",
-            dateModified: "2026-10-01T00:00:00-05:00",
+            dateModified: "2026-11-30T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -129,7 +131,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath("/blog/divi-theme-slow") },
             datePublished: "2026-04-08",
-            dateModified: "2026-10-01T00:00:00-05:00",
+            dateModified: "2026-11-30T00:00:00-05:00",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -170,19 +172,18 @@ export default function DiviThemeSlowPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">WordPress performance</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Divi Theme Slow? A <span className="italic text-cognac">2026 Diagnostic and Fix Guide</span>
+                            Divi Theme Slow? <span className="italic text-cognac">What to Check First</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A Divi page is usually slow for a reason you can name and locate: Divi generates styling for
-                            the modules and features a site uses and, if its Performance options have been switched
-                            off, sends more of that to every page than the page needs; the server still assembles
-                            uncached pages per request; and media, fonts, plugins and third-party tags add to whichever
-                            of those is already hurting. Elegant Themes ships a Performance tab specifically to control
-                            the first of those. Find which layer is responsible on your site before buying another
-                            plugin or committing to a rebuild. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
-                        </p>
+                            A Divi page Your Divi theme is usually slow for one of three reasons you can find. Divi may be sending more
+                            styling and scripts than a page needs, often because its Performance options were switched off.
+                            The server may be building every uncached page from scratch. Or media, fonts, plugins and
+                            third-party tags are adding weight the page doesn&apos;t need. Elegant Themes ships a Performance tab
+                            for the first one. Check which of the three is hurting your site before you buy another plugin or
+                            pay for a rebuild. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with
+                            no minimum project size, and you own the code at the end.             </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed August 2, 2026 against current Elegant Themes and Google primary documentation.
+                            First reviewed August 2, 2026 against Elegant Themes and Google primary documentation. Divi 5 release details rechecked October 8, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>

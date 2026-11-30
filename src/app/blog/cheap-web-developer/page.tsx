@@ -377,7 +377,7 @@ export default function CheapWebDeveloperPage() {
             <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline">do you own your website</Link>.
           </BlogText>
           <BlogText>
-            PandaCodeGen&apos;s public refund position is tied to the signed contract: if the contracted scope is not delivered, the applicable remedy can include a 100 percent refund as defined in those accepted terms. It is not a preference or change-of-mind guarantee. Client content remains the client&apos;s; undelivered code and PandaCodeGen&apos;s reusable intellectual property do not automatically transfer after a refund.
+            PandaCodeGen refunds 100 percent of the fees paid under the signed scope if it fails to deliver that scope. The signed terms say how delivery is checked. It is not a preference or change-of-mind guarantee. Client content remains the client&apos;s; undelivered code and PandaCodeGen&apos;s reusable intellectual property do not automatically transfer after a refund.
           </BlogText>
           <BlogText>
             Starter builds include 15 calendar days of free post-launch support, and Growth, Scale and other upgraded projects include 30 calendar days. Support starts on the day the site goes live. During it, we fix issues in the work we delivered and help you use it. Any bug or glitch in the work we delivered, or anything missing from the agreed scope, is fixed at no charge even after that period. New pages, features, integrations and larger changes are scoped and priced before work starts.

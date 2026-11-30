@@ -63,7 +63,7 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "When does the 100% refund apply?",
-    a: "Where your quote includes it, you get your money back if we fail to deliver what the quote promised. Your quote says exactly what triggers it and how it is checked. It does not apply because you changed your mind, want a new direction, or want work that was never in the quote.",
+    a: "If we fail to deliver what your signed scope promised, you get back 100% of the fees paid under it. Your signed terms say how delivery is checked. It does not apply because you changed your mind, want a new direction, or want work that was never in the quote.",
   },
   {
     q: "Can't we just make our current WordPress site faster instead?",
