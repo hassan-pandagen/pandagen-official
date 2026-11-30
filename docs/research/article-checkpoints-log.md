@@ -130,10 +130,13 @@ then the rest. Request indexing for every URL below once the deploy is live.
 **12. build-vs-buy-software-2026-cost-comparison**
 - Before: crawled 8 Jun, not indexed. 4 impressions, position 21.5.
 - Changed: title "Build vs Buy Software: A Full-Cost Test Before You Decide", "custom software
-  vs off-the-shelf" heading, ownership FAQ, ASAM ad-spend note added, money figures labelled
-  as examples. 7 FAQs.
-- Fresh Angle: done in the first pass.
-- Watch: indexed. Tothbot second review pending; expect extra fact-checking (oldest crawl).
+  vs off-the-shelf" heading; after tothbot's review: stray speed panel replaced with a build-or-
+  buy panel, unsourced payback rule cut, "What to collect first", middle path "keep the tool
+  and build around it", worked example labelled cost only with the overrun line, one CTA, ASAM
+  build reason from the case study, moved to the Cost hub. 12 FAQs.
+- Fresh Angle: done in the first pass. Vendor pricing links (HubSpot, Salesforce, HighLevel)
+  checked 30 Nov 2026; the post quotes no prices.
+- Watch: indexed.
 
 **13. agentic-browsing-pagespeed-score**
 - Before: crawled 29 Aug, not indexed. 1,322 impressions, 3 clicks, position 7.1.
