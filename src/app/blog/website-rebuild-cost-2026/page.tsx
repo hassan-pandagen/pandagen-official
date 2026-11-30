@@ -56,6 +56,7 @@ const sources = [
     { name: "WCAG 2.2", url: "https://www.w3.org/TR/WCAG22/" },
     { name: "OWASP ASVS", url: "https://owasp.org/www-project-application-security-verification-standard" },
     { name: "Google: site moves with URL changes", url: "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" },
+    { name: "Chrome: Lighthouse Agentic Browsing scoring", url: "https://developer.chrome.com/docs/lighthouse/agentic-browsing/scoring" },
 ];
 
 const articleSchema = {
@@ -210,7 +211,7 @@ export default function WebsiteRebuildCostPage() {
                         story or a platform critique on its own doesn&apos;t make your rebuild urgent.
                     </BlogText>
                     <BlogText>
-                        For Panda Patches, the practical signal was that quotes, order updates and customer messages
+                        For Panda Patches, the signal was that quotes, order updates and customer messages
                         were being handled in email and spreadsheets outside the website. Hassan discussed that
                         decision in his{" "}
                         <a href="https://ciogrid.com/qa/how-it-leaders-decide-when-to-modernize-aging-systems/" className={linkClass}>CIO Grid contribution on modernizing aging systems</a>.
@@ -340,7 +341,7 @@ export default function WebsiteRebuildCostPage() {
                         </BlogText>
 
                         <InsightBox variant="info">
-                            The honest comparison is never price against price. It is <strong>scope against scope at
+                            Never compare price against price. Compare <strong>scope against scope at
                             the same page count, with the exclusions written down on both sides.</strong> Ask any
                             provider quoting you what happens to the number if you supply the copy and the photography,
                             and what it does if you do not. If the answer does not change the price in either direction,
@@ -423,6 +424,22 @@ export default function WebsiteRebuildCostPage() {
                         shows one way to lay the ongoing side of that calculation out.
                     </BlogText>
 
+                    <BlogHeader id="agentic-browsing">Should a rebuild pass Lighthouse&apos;s Agentic Browsing checks?</BlogHeader>
+                    <BlogText>
+                        Yes, build for them, because they cost little on a new site and are hard to add later.
+                        Lighthouse&apos;s Agentic Browsing category, which{" "}
+                        <a href="https://developer.chrome.com/docs/lighthouse/agentic-browsing/scoring" target="_blank" rel="noopener noreferrer" className={linkClass}>Chrome documents</a>{" "}
+                        as experimental, checks whether AI agents can read and use a page. It reports pass or fail,
+                        not a 0 to 100 score.
+                    </BlogText>
+                    <BlogText>
+                        Without WebMCP, the checks that apply are a well-formed accessibility tree (real buttons,
+                        labelled controls, headings in order), a layout that doesn&apos;t shift, and an llms.txt file.
+                        Builder-heavy sites often fail the first two. Our guide to the{" "}
+                        <Link href="/blog/agentic-browsing-pagespeed-score" className={linkClass}>Agentic Browsing score</Link>{" "}
+                        explains each check and our dated test results.
+                    </BlogText>
+
                     <BlogHeader id="timeline">How long does a website rebuild take?</BlogHeader>
                     <BlogText>
                         A rebuild&apos;s length is set by how many distinct page types it has and how ready the content
@@ -440,8 +457,8 @@ export default function WebsiteRebuildCostPage() {
                     <BlogHeader id="hidden-costs">Hidden costs to make explicit</BlogHeader>
                     <BlogText>
                         Because a rebuild reimagines the site instead of porting it, most of the surprises cluster
-                        around design and content decisions rather than technical plumbing. Ask about each of these
-                        explicitly, and get the answer written into the scope rather than agreed on a call.
+                        around design and content decisions, not technical plumbing. Ask about each of these
+                        explicitly, and get the answer written into the scope, not agreed on a call.
                     </BlogText>
                     <BlogList
                         items={[
@@ -492,8 +509,8 @@ export default function WebsiteRebuildCostPage() {
                         Any result a provider shows you should carry four things: the date it was measured, the site it
                         came from, the method used to measure it, and the client&apos;s permission to publish it. Ask for
                         all four, from us and from anyone else you are comparing. Where we cannot show all four, we
-                        describe the work and the checks before you approve it instead, and you hold us to the signed scope
-                        rather than to a headline. Our <Link href="/work" className={linkClass}>published project work</Link>{" "}
+                        describe the work and the checks before you approve it instead, and you hold us to the signed scope,
+                        not to a headline. Our <Link href="/work" className={linkClass}>published project work</Link>{" "}
                         is where we apply that same standard to ourselves.
                     </InsightBox>
 
