@@ -59,7 +59,7 @@ const sources = [
     { name: "Google: Search Console performance report", url: "https://support.google.com/webmasters/answer/7576553" },
     { name: "Google: spam policies for web search", url: "https://developers.google.com/search/docs/essentials/spam-policies" },
     { name: "Google: AI features and your website", url: "https://developers.google.com/search/docs/appearance/ai-features" },
-    // 8 Oct 2026: the "July 2026 guidance" in the AI section is this guide (last updated 2026-07-10). The ai-features page above was last updated 2025-12-10.
+    // 30 Nov 2026: the AI optimization guide was published 15 May 2026 (Search Central blog); the page body cites it as May 2026.
     { name: "Google: optimizing for generative AI features", url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" },
     { name: "Bing AI Performance", url: "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" },
     { name: "Google Business Profile: how Google determines local ranking", url: "https://support.google.com/business/answer/7091" },
@@ -410,7 +410,7 @@ export default function WhyCompetitorOutranksYouPage() {
                     <BlogText>
                         Bing added an{" "}
                         <a href="https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AI Performance report</a>{" "}
-                        to Webmaster Tools as a public preview on 10 February 2026. It counts how often your pages are cited
+                        to Webmaster Tools as a public preview in February 2026. It counts how often your pages are cited
                         in Copilot and Bing&apos;s AI answers, from a sample of activity. Its citation counts don&apos;t tell you where you appeared, how much
                         authority you have, or how important the page is. Use that
                         product for supported Microsoft surfaces and keep ordinary search, AI citation and business
