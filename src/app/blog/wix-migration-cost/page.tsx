@@ -441,7 +441,8 @@ export default function WixMigrationCostPage() {
 
                     <BlogHeader id="domain-email">How to leave Wix and keep your domain and email</BlogHeader>
                     <BlogText>
-                        Leave Wix in this order, so your site and email never go dark. Wix&apos;s rules below are as of{" "}
+                        Leave Wix in this order: build and test the new site before you switch DNS, check the website and
+                        email straight after the switch, and cancel Wix only then. Wix&apos;s rules below are as of{" "}
                         {asOf("wix-domain-transfer-rules")}.
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 text-stone-700 leading-relaxed">
@@ -461,8 +462,8 @@ export default function WixMigrationCostPage() {
                     </BlogText>
                     <BlogText>
                         The biggest variables are how many distinct layouts hide behind the
-                        pages and how quickly you can review. Your Wix site stays live the whole time; only the switch
-                        at the end is visible to customers.
+                        pages and how quickly you can review. Your Wix site stays live while the new one is built. The
+                        switch at the end is the step to plan, and the website and email are checked straight after it.
                     </BlogText>
 
                     <BlogHeader id="compare-quotes">How to compare Wix migration quotes</BlogHeader>
