@@ -8,9 +8,9 @@ import { AStepAboveMedicalStatusPreview as RedesignAStepAboveMedical, aStepAbove
 // Search observations are separately attributed to owner-supplied screenshots.
 const canonicalUrl = "https://www.pandacodegen.com/work/a-step-above-medical";
 const details = MIGRATION_PROJECT_DETAILS.aStepAboveMedical;
-const title = "A Step Above Medical: Website & Training System";
+const title = "A Step Above Medical: Training Booking System Case Study";
 const description =
-  "Medical website design and a custom training management system for courses, classes, students, payments and certificates. Live client project.";
+  "A Step Above Medical's WordPress site rebuilt with Next.js and a Supabase booking portal. Website bookings went from 7 to 37 in the first 30 days.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | PandaCodeGen` },

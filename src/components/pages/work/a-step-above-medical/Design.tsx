@@ -99,7 +99,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
         <WorkCaseTitle>A Step Above Medical</WorkCaseTitle>
         <p className="mt-3 text-sm" style={{ color: T.body }}>Case study updated <time dateTime={details.contentUpdatedOn}>December 1, 2026</time></p>
         <p className="mt-3 max-w-[42rem]" style={{ fontFamily: BODY, fontWeight: 700, color: T.ink, fontSize: "1.4rem", lineHeight: 1.3 }}>
-          A complete medical training management system.
+          A complete training management system for a phlebotomy and IV therapy school.
         </p>
         {/* 18 Nov 2026, Lance: Meta ad traffic lands here, so the opening states the result for a
             business owner. The technology line moved to the bottom of the page. */}
@@ -124,6 +124,10 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
             <figcaption className="mt-3">
               <blockquote className="m-0 text-[17px] leading-[1.5]" style={{ color: T.ink }}>&ldquo;{VIDEO_REVIEW.quote}&rdquo;</blockquote>
               <p className="mt-2 text-[14px]" style={{ color: T.body }}>{VIDEO_REVIEW.attribution}, video review, <time dateTime={VIDEO_REVIEW.recordedOn}>December 1, 2026</time></p>
+              <details className="mt-3 text-[14px]" style={{ color: T.body }}>
+                <summary className="cursor-pointer font-semibold" style={{ color: T.accentText }}>Read the video transcript</summary>
+                <p className="mt-2 leading-[1.6]">{VIDEO_REVIEW.transcript}</p>
+              </details>
             </figcaption>
           </figure>
           <div>
@@ -181,6 +185,26 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           <p className="mt-5 text-[15px]" style={{ color: T.body }}>Weighing software against a custom build? <Link href="/blog/class-registration-software-vs-custom-booking-system" className="font-semibold underline underline-offset-4" style={{ color: T.accentText }}>Class registration software or a custom booking system</Link></p>
         </div>
       </section>
+      {/* 1 Dec 2026, tothbot review: a plain definition and a buyer checklist. Every item is something
+          this system does (PortalWorkflow, ADS_FIX, the CSV FAQ), written as general advice. */}
+      <section aria-labelledby="asam-what-is" className="px-6 pb-10 md:px-10 md:pb-16">
+        <div className="mx-auto max-w-[1100px]">
+          <h2 id="asam-what-is" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>What is a medical training management system?</h2>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A medical training management system is booking and administration software for a school that teaches clinical skills classes, such as phlebotomy or IV therapy. It handles class registration, card payment, student emails, attendance and certificates in one place, so staff stop sending payment links and making certificates by hand.</p>
+          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>What to look for in one</h3>
+          <ul className="mt-4 max-w-[44rem] list-disc space-y-2 pl-5 text-[16px] leading-[1.6]" style={{ color: T.body }}>
+            <li>Online booking with card payment, where an unpaid checkout only holds a seat for a short time.</li>
+            <li>Confirmation, reminder and class-detail emails that send without staff.</li>
+            <li>Group bookings that still keep a record and signed terms for each attendee.</li>
+            <li>Attendance linked to certificates, with a staff check before a certificate is issued.</li>
+            <li>Payments matched to students and synced to your accounting software, with refunds and transfers kept in the records.</li>
+            <li>Paid bookings reported to your ad platforms from the server, so ads are judged on bookings, not page views.</li>
+            <li>Course, location and class pages your staff can edit without a developer.</li>
+            <li>Spreadsheet exports of students, payments, attendance and certificates.</li>
+          </ul>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>The A Step Above Medical system does each of these. The workflow below shows how.</p>
+        </div>
+      </section>
       {/* Keep the workflow and detailed proof together before the mid-page booking CTA. */}
       <PortalWorkflow project="medical" />
       <AStepAboveMedicalWalkthrough />
@@ -199,6 +223,16 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           <p className="mt-6 max-w-3xl text-base leading-relaxed" style={{ color: T.body }}>{ASAM_SEARCH_EVIDENCE.webSummary}</p>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed" style={{ color: T.quiet }}>{ASAM_SEARCH_EVIDENCE.pageNote}</p>
           <Link href="/blog/ai-search-visibility-tracking#measure-ai-search-visibility" className="mt-5 inline-block font-semibold underline underline-offset-4" style={{ color: T.accentText }}>How to measure visibility, visits and enquiries separately</Link>
+        </div>
+      </section>
+      {/* 1 Dec 2026, tothbot review: an honest "not for" section before the call to action. */}
+      <section aria-labelledby="asam-not-for" className="px-6 py-10 md:px-10 md:py-16">
+        <div className="mx-auto max-w-[1100px]">
+          <h2 id="asam-not-for" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>When a custom system isn&apos;t the right fit</h2>
+          <ul className="mt-4 max-w-[44rem] list-disc space-y-2 pl-5 text-[16px] leading-[1.6]" style={{ color: T.body }}>
+            <li>You run a few classes a month and a ready-made booking tool already takes payment and sends reminders. Keep the ready-made tool.</li>
+            <li>You need patient records or clinical workflows. This project is a training school, not a clinic, and patient records need a separate privacy and compliance assessment before we agree a build.</li>
+          </ul>
         </div>
       </section>
       {/* Invite the visitor to plan a project after the workflow, screens and search evidence. */}

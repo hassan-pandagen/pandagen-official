@@ -274,3 +274,9 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
   lead-magnet checklist and decision-tree graphic for the rebuild post.
 - Done 1 Dec 2026: Upwork listings (12 builds) added to cheap-web-developer; 37 old audits archived (docs/research/AUDITS_ARCHIVED.md); outreach prospect
   script removed from the public repo (kept privately).
+
+## 2026-12-01: /work/a-step-above-medical (tothbot case-study review)
+
+- Applied: title "A Step Above Medical: Training Booking System Case Study" (client name kept; GSC query check failed, connection aborted), meta description with the 7 to 37 first-30-days result, subtitle names the school type (phlebotomy and IV therapy, from adsFix), visible video transcript, new "What is a medical training management system?" definition plus 8-item buyer checklist (each item already true on the page: PortalWorkflow, ADS_FIX, CSV FAQ), new "When a custom system isn't the right fit" section.
+- Not applied: cutting to one soft CTA (Lance placed the booking buttons for Meta ad traffic, 18 Nov; owner's call), retitling without the client name, the listicle word-count and competitor rules (this is a case study, not a listicle).
+- Check back: 15 Dec and 29 Dec.
