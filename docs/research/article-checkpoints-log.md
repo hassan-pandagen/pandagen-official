@@ -232,6 +232,34 @@ Each addition is a table, worksheet, test or dataset the sibling posts don't hav
 **webflow-vs-custom-website**: Starter free, Basic $15, Premium $25, Team $2,500 a month (yearly
 billing, Team annual contract), from the owner's screenshot of webflow.com/pricing, 30 Nov 2026.
 
+**wordpress-april-2026-evidence** incident table, all read 1 Dec 2026:
+- Nextend advisory (smartslider.helpscoutdocs.com/article/2144-...): "The compromised update was released
+  by the attacker on April 7, 2026." Patchstack Smart Slider analysis: "A clean version 3.5.1.36 has since
+  been released."
+- Patchstack EssentialPlugin: "it was never used until April 5, 2026". WordPress.org closure page
+  (countdown-timer-ultimate): "closed as of April 7, 2026", "Reason: Security Issue."
+- Wordfence ShapedPlugin post + Wordfence vulnerability record CVE-2026-10735 (owner's paste): Product
+  Slider Pro < 3.5.4 patched 3.5.4; Smart Post Show Pro < 4.0.2 patched 4.0.2; Real Testimonials Pro
+  <= 3.2.5 "No known patch available" (record last updated June 16); first infections 2026-05-18.
+- Patchstack OptinMonster/TrustPulse/PushEngage: "No update was pushed to the plugins themselves."
+- Wordfence ARVE (owner's paste): introduced July 28 08:42 EST, found 10:33; 10.8.7-10.8.8, patched
+  10.9.0, CVE-2026-18072; "the release had not yet been distributed".
+- Wordfence BdThemes (owner's paste): "No plugin update is required to become a victim." "No file is
+  modified on disk." Plugins closed 2026-08-07; CVE-2026-92991 "Patched"; C2 tied to the ARVE and
+  OptinMonster attackers ("related to the same threat actors").
+- Rank Math kb/pro-3-0-123-security-incident (research agent, verbatim): "between October 15, 2026, at
+  20:02 UTC and October 16, 2026, at 07:12 UTC"; "The malware can recreate its hidden backdoor whenever
+  someone visits the website." Patchstack record: 3.0.123 vulnerable, 3.0.124 patched,
+  CVE-2026-111862, published 17 Oct 2026 (re-read by me).
+- TeamUpdraft statement: "The UpdraftPlus plugin itself and its downloads were not affected." Patchstack:
+  "The fix is to delete your UpdraftCentral keys."
+- Wordfence WP connect (Wordfence RSS feed): "A compromised developer account was used to push a
+  remote-control backdoor into six WP connect plugins"; "never released to sites"; "closed ... the same
+  evening".
+- WordPress 7.1.5 release record: November 18, 2026 (re-read).
+- Wordfence pages block automated reading; Wordfence facts came from the owner's browser copies or
+  Wordfence's own feed, not a proxy.
+
 ## Planned
 
 - Three "from X to Y" migration pages (Steve Toth's suggestion), starting with WordPress to

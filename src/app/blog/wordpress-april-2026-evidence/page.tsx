@@ -189,12 +189,11 @@ export default function WordPressAprilEvidencePage() {
                     </section>
 
                     <InsightBox variant="info" label="Every claim here opens its own record">
-                        The record shows two supply-chain attacks delivered through trusted update channels and one
-                        public request for feedback. Each statement about a named company links to its record at the
-                        point it is made. Nothing here is our finding. Where we say Patchstack
-                        reported something, the link goes to that analysis; where a vendor has published its own
-                        advisory, the vendor&apos;s wording governs. If a link and this page ever disagree, the source is
-                        right and we want to know about it.
+                        This page records nine plugin supply-chain incidents from 2026 and one public request for
+                        feedback. Each statement about a named company links to its record where it is made. Where we
+                        say Patchstack or Wordfence reported something, the link goes to that analysis; where a vendor
+                        published its own advisory, its wording governs. If a link and this page disagree, the source
+                        is right and we want to know.
                     </InsightBox>
 
                     <InsightBox variant="info" label="How to weigh these three sources">
@@ -432,17 +431,19 @@ export default function WordPressAprilEvidencePage() {
                     <BlogHeader id="after-april">After April: what else has happened</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Supply-chain attacks on WordPress plugins didn&apos;t stop in April. We found nine between
-                            April and November 2026 that a primary source documents: the vendor&apos;s own advisory,
-                            Patchstack, Wordfence or WordPress.org. They came through vendor update channels, a sale to a
-                            new owner, a tampered CDN, a poisoned data feed and stolen vendor access. Each row links to its source.
+                            Supply-chain attacks on WordPress plugins didn&apos;t stop in April. We found nine documented
+                            incidents between April and November 2026, each recorded by a primary source: the
+                            vendor&apos;s own advisory, Patchstack, Wordfence or WordPress.org. Six of the nine didn&apos;t
+                            come through a WordPress.org plugin update. They came through vendor update channels, a sale
+                            to a new owner, a tampered CDN, a poisoned data feed and stolen vendor access.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[960px] border-collapse text-left text-sm">
                             <caption className="p-4 text-left text-sm text-stone-500">
-                                Checked December 1, 2026. Newer incidents may exist; check Patchstack and the
-                                vendor&apos;s advisory before acting.
+                                Nine documented incidents, checked December 1, 2026. One more plugin closure, whose
+                                cause no source explains, is noted below the table. Newer incidents may exist; check
+                                Patchstack and the vendor&apos;s advisory before acting.
                             </caption>
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Date</th><th className="p-4">Plugin or vendor</th><th className="p-4">What happened</th><th className="p-4">Affected versions</th><th className="p-4">Source</th></tr>
@@ -454,7 +455,7 @@ export default function WordPressAprilEvidencePage() {
                                 <tr><td className="p-4 font-bold whitespace-nowrap">June 12 to 14, 2026</td><td className="p-4 font-bold">OptinMonster, TrustPulse and PushEngage</td><td className="p-4">Scripts on the vendor&apos;s CDN were tampered with. When an administrator loaded one, it created hidden administrator accounts and uploaded a backdoor plugin.</td><td className="p-4">None. Patchstack: &ldquo;No update was pushed to the plugins themselves.&rdquo;</td><td className="p-4"><a href="https://patchstack.com/articles/supply-chain-attack-on-optinmonster-trustpulse-and-pushengage-tampered-cdn-scripts-auto-creating-rogue-admins/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack</a></td></tr>
                                 <tr><td className="p-4 font-bold whitespace-nowrap">July 28, 2026</td><td className="p-4 font-bold">Advanced Responsive Video Embedder (ARVE)</td><td className="p-4">A backdoor was added to the plugin, which Wordfence says was likely done through the developer&apos;s account, and Wordfence caught it within two hours. A hardcoded token let anyone log in as an administrator, and the site address and admin name were sent to an outside server. WordPress.org closed the plugin and confirmed the release hadn&apos;t yet been distributed.</td><td className="p-4">10.8.7 and 10.8.8. Patched version listed: 10.9.0.</td><td className="p-4"><a href="https://www.wordfence.com/blog/2026/07/wordfence-prism-detected-backdoored-wordpress-plugin-within-two-hours-of-it-being-introduced/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wordfence</a></td></tr>
                                 <tr><td className="p-4 font-bold whitespace-nowrap">August 6 to 8, 2026</td><td className="p-4 font-bold">BdThemes plugins, including Element Pack and Prime Slider</td><td className="p-4">Attackers got write access to the vendor&apos;s storage and replaced the feed that fills the plugins&apos; admin banners. A display bug let the feed run a script in an administrator&apos;s browser, which created administrator accounts, uploaded a webshell plugin and added hidden backdoors. No plugin file changed. WordPress.org closed the plugins on August 7.</td><td className="p-4">Seven plugins, various versions; no update was needed to be hit. The display bug (CVE-2026-92991) is listed as patched.</td><td className="p-4"><a href="https://www.wordfence.com/blog/2026/08/psa-supply-chain-compromise-in-bdthemes-ecosystem-via-poisoned-api-response/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wordfence</a></td></tr>
-                                <tr><td className="p-4 font-bold whitespace-nowrap">October 15 to 16, 2026</td><td className="p-4 font-bold">Rank Math SEO PRO</td><td className="p-4">Malicious files were served from Rank Math&apos;s own download channel between 20:02 UTC on October 15 and 07:12 UTC on October 16. Rank Math says the malware can recreate its hidden backdoor whenever someone visits the site.</td><td className="p-4">3.0.123. Clean: 3.0.124. The free WordPress.org plugin wasn&apos;t affected.</td><td className="p-4"><a href="https://www.rankmath.com/kb/pro-3-0-123-security-incident/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Rank Math</a>, <a href="https://patchstack.com/database/wordpress/plugin/seo-by-rank-math-pro/vulnerability/wordpress-rank-math-seo-pro-plugin-3-0-123-unauthenticated-embedded-malicious-code-vulnerability" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack</a></td></tr>
+                                <tr><td className="p-4 font-bold whitespace-nowrap">October 15 to 16, 2026</td><td className="p-4 font-bold">Rank Math SEO PRO</td><td className="p-4">Malicious files were served from Rank Math&apos;s own download channel between 20:02 UTC on October 15 and 07:12 UTC on October 16. Rank Math: &ldquo;The malware can recreate its hidden backdoor whenever someone visits the website.&rdquo;</td><td className="p-4">3.0.123. Clean: 3.0.124. The free WordPress.org plugin wasn&apos;t affected.</td><td className="p-4"><a href="https://www.rankmath.com/kb/pro-3-0-123-security-incident/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Rank Math</a>, <a href="https://patchstack.com/database/wordpress/plugin/seo-by-rank-math-pro/vulnerability/wordpress-rank-math-seo-pro-plugin-3-0-123-unauthenticated-embedded-malicious-code-vulnerability" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack</a></td></tr>
                                 <tr><td className="p-4 font-bold whitespace-nowrap">October 16 to 19, 2026</td><td className="p-4 font-bold">UpdraftCentral (TeamUpdraft)</td><td className="p-4">An attacker took over an administrator account on teamupdraft.com and copied the customer database. Patchstack then saw stolen UpdraftCentral keys used to install backdoor plugins on connected sites.</td><td className="p-4">No plugin flaw. TeamUpdraft: &ldquo;The UpdraftPlus plugin itself and its downloads were not affected.&rdquo; The fix is to delete or revoke your UpdraftCentral keys.</td><td className="p-4"><a href="https://teamupdraft.com/blog/security-incident-october-2026/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">TeamUpdraft</a>, <a href="https://patchstack.com/articles/updraftcentral-key-compromise-wordpress-backdoors/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack</a></td></tr>
                                 <tr><td className="p-4 font-bold whitespace-nowrap">November 22, 2026</td><td className="p-4 font-bold">Six WP connect plugins, including Air WP Sync</td><td className="p-4">A compromised developer account was used to push a remote-control backdoor. WordPress.org&apos;s release hold stopped it, and all six plugins were closed that evening.</td><td className="p-4">The backdoored versions were never released to sites.</td><td className="p-4"><a href="https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wordfence</a></td></tr>
                             </tbody>
@@ -465,9 +466,9 @@ export default function WordPressAprilEvidencePage() {
                         vendor&apos;s own update server or download site, its CDN, or a data feed its plugins read. One came through a sale to a new
                         owner. Three came from stolen access: a vendor&apos;s customer keys, a developer&apos;s
                         account, and, Wordfence believes, the ARVE developer&apos;s account. Wordfence also links the
-                        server used in the BdThemes attack to the group behind the ARVE and OptinMonster attacks. WordPress.org added 
+                        server used in the BdThemes attack to the group behind the ARVE and OptinMonster attacks. WordPress.org added{" "}
                         <a href="https://wordpress.org/news/2026/06/pts/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">a release hold of up to 24 hours</a> on June 5
-                        and an <a href="https://developer.wordpress.org/plugins/wordpress-org/automated-security-review/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">automated security review</a> 
+                        and an <a href="https://developer.wordpress.org/plugins/wordpress-org/automated-security-review/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">automated security review</a>{" "}
                         on September 9. Those checks kept the ARVE and WP connect releases from going out to sites, but
                         they only cover releases sent through WordPress.org, not a vendor&apos;s own server or CDN.
                     </BlogText>
@@ -575,7 +576,7 @@ export default function WordPressAprilEvidencePage() {
                     <BlogHeader id="decision">How to use this evidence in a platform decision</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Three records do not decide a platform. What they can do is tell you which questions to price, and the table below pairs each with the decision it should actually inform. Read the right-hand column first: it shows where a record turns into a budget line.
+                            These records don&apos;t decide a platform. What they can do is tell you which questions to price, and the table below pairs each with the decision it should actually inform. Read the right-hand column first: it shows where a record turns into a budget line.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -617,8 +618,8 @@ export default function WordPressAprilEvidencePage() {
                         rebuild it: subscribe to vulnerability monitoring covering the extensions actually installed,
                         run an actively maintained firewall, stage and test updates on a fixed schedule instead of
                         applying them blind, restrict who can install a new extension and require a review before they
-                        do, and confirm that backups restore cleanly. Those controls address the two April incidents
-                        directly. Anyone giving honest advice should be willing to say when hardening is the right
+                        do, and confirm that backups restore cleanly. Those controls address the incidents in the table
+                        above directly. Anyone giving honest advice should be willing to say when hardening is the right
                         answer and migration is not.
                     </BlogText>
                     <BlogText>
@@ -696,7 +697,7 @@ export default function WordPressAprilEvidencePage() {
                         <h2 className="mb-3 font-serif text-3xl">Turn the incident headlines into a site-specific plan</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             We can list your plugins and requirements, then compare fixing the site with moving it, without
-                            treating three April records as a verdict on every WordPress site. If the evidence does point
+                            treating these incidents as a verdict on every WordPress site. If the evidence does point
                             to a rebuild, ours is a fixed price from $1,500, and the code is yours at the end.
                         </p>
                         <QuoteModalButton cta="wordpress_april_evidence_plan" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
