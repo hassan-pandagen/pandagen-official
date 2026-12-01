@@ -97,6 +97,8 @@ remotion/assets/*.mov
 *.csv
 # Public blank worksheet, with no analytics or customer records.
 !public/resources/webflow-cost-worksheet.csv
+# Anonymised first-party datasets cited on blog posts (no URLs, names or analytics).
+!docs/research/datasets/**/*.csv
 GSC/
 airops/
 exports/
