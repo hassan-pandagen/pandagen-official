@@ -101,6 +101,26 @@ export const CLIENT_REVIEWS: readonly ClientReview[] = [
         outcomes: 'In his October 25, 2026 Clutch review, Dillon Lynch reported a launch on October 20, live card payments tested end to end, payment and refund sync to QuickBooks Online, five automated student emails, certificates for two courses, and more than 100 scheduled classes managed in one system.',
     },
     {
+        // 2 Dec 2026: Trustpilot review from both owners, text supplied by the owner from the
+        // Trustpilot business dashboard. Trustpilot lists it as "Source: Automatic Invitation",
+        // so it is an INVITED review: never set `unprompted` here. Signed "Jaime and Dillon",
+        // which settles the spelling. The review mentions a second business; don't name it
+        // until the owners agree. The public page (checked 2 Dec) prints Trustpilot's own
+        // "Verified" label on it, so `verified` is set: the label its platform publishes.
+        // Its "October 26, 2026" is the date of experience, not the posting date.
+        id: 'a-step-above-medical-trustpilot',
+        verified: true,
+        caseStudy: '/work/a-step-above-medical',
+        websiteName: 'A Step Above Medical',
+        websiteUrl: 'https://astepabovemed.com/',
+        quote: "Our experience has been so positive that we're now working with Panda Code Gen on our second business. Their professionalism, insight, and fair pricing made choosing them again an easy decision.",
+        snippet: "Our experience has been so positive that we're now working with Panda Code Gen on our second business.",
+        name: 'Jaime and Dillon Lynch, owners of A Step Above Medical',
+        platform: 'Trustpilot',
+        date: 'December 2026',
+        href: 'https://www.trustpilot.com/review/pandacodegen.com',
+    },
+    {
         id: 'ladies-4-jesus',
         unprompted: true,
         caseStudy: '/work/ladies-4-jesus',

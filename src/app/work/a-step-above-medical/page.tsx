@@ -50,7 +50,7 @@ const schema = {
       "@id": `${canonicalUrl}#project`,
       name: "A Step Above Medical website and medical training management system",
       creativeWorkStatus: details.status,
-      citation: reviewCitation("a-step-above-medical"),
+      citation: [reviewCitation("a-step-above-medical"), reviewCitation("a-step-above-medical-trustpilot")],
       url: details.websiteUrl,
       description: details.summary,
       dateModified: details.confirmedOn,

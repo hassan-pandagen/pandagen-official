@@ -15,6 +15,7 @@ import WorkCaseLabel from "@/components/redesign/case-study/WorkCaseLabel";
 import AStepAboveMedicalWalkthrough from "@/components/redesign/case-study/AStepAboveMedicalWalkthrough";
 import CaseStudyFaqs, { type CaseStudyFaq } from "@/components/redesign/case-study/CaseStudyFaqs";
 import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
+import { CLIENT_REVIEWS } from "@/data/reviews";
 import { ASAM_SEARCH_EVIDENCE } from "@/data/asam-search-evidence";
 import { BODY, DISPLAY, MONO, T } from "@/components/redesign/tokens";
 
@@ -44,7 +45,7 @@ const ADS_FIX = MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adsFix;
 // word for word from the recording (transcribed locally, names corrected). "Six-fold" stays in their
 // words only and always sits beside the measured counts; never restate it as our claim.
 // Titles: "owners" (owner, 1 Dec 2026); Dillon is "Founder" on Clutch, Jaime "Owner" in our references.
-// Spelling: the WhatsApp contact shows "Jamie"; our records say "Jaime". Confirm with them.
+// Spelling: "Jaime", confirmed by their own signature on the 2 Dec 2026 Trustpilot review.
 export const VIDEO_REVIEW = {
   src: "/work/a-step-above-medical-video-review.mp4",
   poster: "/work/a-step-above-medical-video-poster.jpg",
@@ -60,6 +61,7 @@ const TECH_LINE = "The website was rebuilt from WordPress with Next.js and a San
 // figure for a website + operations system ("no starting figure until Imran sets one", 14 Nov), so
 // this stays empty, and hidden, until the owners set one.
 const PRICE_SIGNAL: string = "";
+const TRUSTPILOT_REVIEW = CLIENT_REVIEWS.find(r => r.id === "a-step-above-medical-trustpilot")!;
 
 // Shared with the page's FAQ schema. Every answer is in the initial HTML.
 export const aStepAboveMedicalFaqs: CaseStudyFaq[] = [
@@ -144,6 +146,14 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
         <div className="mt-8 [&>section]:mt-0 [&>section]:p-6">
           <ProjectReview project="a-step-above-medical" inset />
         </div>
+        {/* 2 Dec 2026: the owners' Trustpilot review, under the Clutch one. */}
+        <figure className="mt-6 border-l-4 pl-5 md:pl-8" style={{ borderColor: T.accentText }}>
+          <blockquote className="m-0 max-w-[44rem] text-[19px] leading-relaxed" style={{ fontFamily: BODY, color: T.ink }}>&ldquo;{TRUSTPILOT_REVIEW.quote}&rdquo;</blockquote>
+          <figcaption className="mt-3 text-[15px]" style={{ color: T.body }}>
+            <span className="font-semibold">{TRUSTPILOT_REVIEW.name}</span>,{" "}
+            <a href={TRUSTPILOT_REVIEW.href} className="underline underline-offset-4" style={{ color: T.accentText }}>{TRUSTPILOT_REVIEW.platform}, {TRUSTPILOT_REVIEW.date}</a>
+          </figcaption>
+        </figure>
         <WorkCaseFacts items={[
           { label: "Status", value: details.status },
           { label: "Owner confirmation", value: <>{details.progress}, as of <time dateTime={details.confirmedOn}>October 20, 2026</time>.</> },
