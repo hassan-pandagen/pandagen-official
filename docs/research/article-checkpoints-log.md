@@ -153,6 +153,30 @@ then the rest. Request indexing for every URL below once the deploy is live.
   7.1.4 angle, the $1,500 offer moved from the opening to the closing box. 7 FAQs.
 - Watch: indexed. Patchstack/Nextend source dates still 8 Oct. Tothbot second review pending.
 
+## Additions round (1 Dec 2026), after tothbot's "Steve-style" suggestions
+
+Each addition is a table, worksheet, test or dataset the sibling posts don't have.
+- cheap-web-developer: copyable quote scorecard (0/1/2, stop on any 0 for ownership or payments),
+  "if it has already gone wrong" recovery steps, and "12 Fiverr listings we read" (hand-read 1 Dec
+  2026, 7 regular + 5 Pro; 0 include hosting, 0 list redirects, 1 states code ownership). Dataset:
+  docs/research/datasets/fiverr-gigs-2026-12-01/ (anonymised). Upwork listings pending.
+- wix-migration-cost: Wix feature-to-replacement table (help-center source per row, 1 Dec 2026;
+  members and blog posts can't be exported), redirect worksheet, pre-migration checklist.
+- website-rebuild-cost-2026: 2x2 decision table, "what you bring", phased plan with exit evidence.
+- how-to-document-business-workflows: fill-in template, exception log (illustrative until Panda
+  Patches' real rules are supplied), ready-to-automate scorecard.
+- build-vs-buy: blank worksheet with break-even formula, SaaS exit test, decision table by situation.
+- why-competitor-outranks-you: first-hour Search Console checks, AI prompt-log sheet, Divi numbers
+  as a worked example.
+- fix-meta-ad-tracking-2026: 30-minute purchase test, reconciliation sheet, developer brief.
+- agentic-browsing-pagespeed-score: 30-site dataset (30 Nov 2026, Lighthouse 13.6.0; 17 of 30
+  failed the accessibility tree), triage table, real-agent test, developer brief. Dataset:
+  docs/research/datasets/agentic-30-sites/ (anonymised; URL list kept privately). Cited in Divi,
+  Wix and the competitor post.
+- divi-theme-slow (additions only): PageSpeed triage table, two FAQs, one dataset paragraph.
+- Internal links: cheap-web to rebuild, Wix and agentic; Wix to rebuild; rebuild and build-vs-buy
+  to workflows; competitor to Meta, Divi and agentic.
+
 ## Site-wide changes in the same batch
 
 - Refund wording matches /terms everywhere (pricing FAQ, claims register, company facts).
@@ -196,6 +220,8 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 
 - Three "from X to Y" migration pages (Steve Toth's suggestion), starting with WordPress to
   Webflow: honest about Webflow, from the team people come to when they leave it.
-- Open with the owner: the care plan's minimum term and how to cancel; delete the 37
-  unreferenced old audit files in docs/research; lead-magnet checklist and decision-tree
-  graphic for the rebuild post.
+- Open with the owner: the care plan's minimum term and how to cancel; Panda Patches' real
+  artwork rules for the workflow exception log; Upwork listings for the gig dataset;
+  lead-magnet checklist and decision-tree graphic for the rebuild post.
+- Done 1 Dec 2026: 37 old audits archived (docs/research/AUDITS_ARCHIVED.md); outreach prospect
+  script removed from the public repo (kept privately).
