@@ -4,7 +4,7 @@ import FaqRows from "@/components/ui/FaqRows";
 // Case-study FAQs share their source with FAQ structured data.
 // Native accordion answers remain in the initial HTML.
 
-export type CaseStudyFaq = { question: string; answer: string };
+export type CaseStudyFaq = { question: string; answer: string; link?: { href: string; text: string } };
 
 export default function CaseStudyFaqs({ faqs }: { faqs: CaseStudyFaq[] }) {
   if (!faqs.length) return null;

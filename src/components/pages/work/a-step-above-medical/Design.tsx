@@ -55,6 +55,13 @@ export const VIDEO_REVIEW = {
   recordedOn: "2026-12-01",
   attribution: "Jaime and Dillon Lynch, owners of A Step Above Medical",
   quote: "We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating.",
+  // Timestamps from public/work/a-step-above-medical-video-review.vtt.
+  transcriptLines: [
+    ["0:00", "Hi, we're Dillon and Jaime Lynch with A Step Above Medical, here at our resort in the Bahamas."],
+    ["0:06", "We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new."],
+    ["0:15", "Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating."],
+    ["0:20", "Thank you, PandaCodeGen. Thank you guys. Appreciate you."],
+  ] as [string, string][],
   transcript: "Hi, we're Dillon and Jaime Lynch with A Step Above Medical, here at our resort in the Bahamas. We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating. Thank you, PandaCodeGen. Thank you guys. Appreciate you.",
 };
 const FIRST_MONTH_RESULT = `${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} ${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote}`;
@@ -73,15 +80,15 @@ export const aStepAboveMedicalFaqs: CaseStudyFaq[] = [
   { question: "Should a training school use booking software or a custom system?", answer: "A training school should use ready-made booking software if it runs a few classes a month and the tool already takes payment and sends reminders. A training school should choose a custom system when it needs bookings, group registrations, attendance, certificates, accounting sync and ad tracking in one workflow. A Step Above Medical moved from an enquiry form and hand-sent Stripe payment links to a custom system, and Dillon Lynch's Clutch review reports more than 100 scheduled classes managed in it." },
   { question: "How do you track Google Ads on bookings instead of page views?", answer: "You track Google Ads on bookings by sending each paid registration to Google Ads from the server. A Step Above Medical's old campaigns counted only homepage views as conversions: 559 in the month before launch, none of them bookings. The Supabase backend that runs the bookings now reports each paid registration, so tracking doesn't depend on the visitor's browser, and refunds adjust the conversions automatically." },
   { question: "Can a booking system issue certificates automatically?", answer: "A booking system can issue certificates automatically once staff record attendance and an administrator approves the student's completion. A Step Above Medical's portal then emails each certificate from a PDF template. In the first 30 days on the new system, 9 certificates went out this way." },
-  { question: "What did you build for A Step Above Medical?", answer: "We built A Step Above Medical a Next.js course website with a Sanity content editor, replacing its WordPress site, and a separate Supabase operations portal. The website shows courses, locations and upcoming classes. The portal holds class schedules, student records, payments and certificates for the team." },
+  // 2 Dec 2026, tothbot: "What can the team manage?" merged into this answer (they overlapped).
+  { question: "What did you build for A Step Above Medical?", answer: "We built A Step Above Medical a Next.js course website with a Sanity content editor, replacing its WordPress site, and a separate Supabase operations portal. The website shows courses, locations and upcoming classes. In the portal, the team manages class schedules, student records, instructor assignments, attendance, payments and certificates, with email, account-management and activity-log sections." },
   { question: "Can the team update courses and locations themselves?", answer: "Yes. The team updates courses and locations in the Sanity editor, which has separate entries for each with descriptions, durations, photographs and location availability. New features or changes to how the website works are scoped separately." },
   { question: "Can staff export the portal's records?", answer: "Yes. Staff export the portal's records as CSV files for students, classes, registrations, attendance, payments, certificates and accepted terms, and the files open in spreadsheet tools. Each download is recorded in the activity log. Uploaded documents are stored separately." },
   // 21 Oct 2026: from the owner's answers, relayed by Hassan. She approved naming the business
   // and the phone-number detail.
   { question: "What did the new system replace?", answer: "The new system replaced a manual booking process on the old WordPress site: an enquiry form, a Stripe payment link emailed by hand, and certificates made by hand. Students now book and pay by Stripe directly, get automatic emails with fees, dates and venue, and give a phone number when they register. It also replaced The Events Calendar and its Pro add-on, Event Tickets, Ninja Forms, WP Mail Logging, Divi and Code Snippets." },
   // 5 Nov 2026: TechBullion article (company-facts GOVERNANCE "Press"). 2 Dec: reworded as a buyer question.
-  { question: "How do you keep the budget focused on a custom website and portal?", answer: "A custom build keeps its budget focused by running supporting services on free plans where possible. Before building the A Step Above Medical system, we checked which services the project already had or could run on free plans, such as Supabase storage, the Sanity editor and Resend for emails, so the budget went into the custom website and portal. Hassan Jamal used this project as his example in the TechBullion article \"16 Keys to Successful Resource Allocation in Software Projects\", published on 5 November 2026: https://techbullion.com/16-keys-to-successful-resource-allocation-in-software-projects/." },
-  { question: "What can the team manage in the medical training system?", answer: "The team manages course and location content, class schedules, student records, instructor assignments, attendance, payments and certificates in the medical training system. The operations portal also has email, account-management and activity-log sections." },
+  { question: "How do you keep the budget focused on a custom website and portal?", answer: "A custom build keeps its budget focused by running supporting services on free plans where possible. Before building the A Step Above Medical system, we checked which services the project already had or could run on free plans, such as Supabase storage, the Sanity editor and Resend for emails, so the budget went into the custom website and portal. Hassan Jamal used this project as his example in a TechBullion article published on 5 November 2026.", link: { href: "https://techbullion.com/16-keys-to-successful-resource-allocation-in-software-projects/", text: "Read \"16 Keys to Successful Resource Allocation in Software Projects\" on TechBullion" } },
 ];
 
 // 21 Oct 2026: what the old WordPress site did and what the new system does, from the owner's
@@ -134,7 +141,9 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
               <p className="mt-2 text-[14px]" style={{ color: T.body }}>{VIDEO_REVIEW.attribution}, video review, <time dateTime={VIDEO_REVIEW.recordedOn}>December 1, 2026</time></p>
               <details className="mt-3 text-[14px]" style={{ color: T.body }}>
                 <summary className="cursor-pointer font-semibold" style={{ color: T.accentText }}>Read the video transcript</summary>
-                <p className="mt-2 leading-[1.6]">{VIDEO_REVIEW.transcript}</p>
+                <ol className="mt-2 list-none space-y-1 p-0 leading-[1.6]">
+                  {VIDEO_REVIEW.transcriptLines.map(([at, line]) => <li key={at}><span className="mr-2" style={{ fontFamily: MONO, color: T.quiet }}>{at}</span>{line}</li>)}
+                </ol>
               </details>
             </figcaption>
           </figure>
@@ -165,7 +174,33 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           { label: "Owner confirmation", value: <>{details.progress}, as of <time dateTime={details.confirmedOn}>October 20, 2026</time>.</> },
         ]} />
       </WorkCaseOpening>
-      {/* 18 Nov 2026, Lance: the before-and-after table sits directly under the client quote. */}
+      {/* 1 Dec 2026, tothbot review: a plain definition and a buyer checklist. Every item is something
+          this system does (PortalWorkflow, ADS_FIX, the CSV FAQ), written as general advice. */}
+      <section aria-labelledby="asam-what-is" className="px-6 py-10 md:px-10 md:py-16">
+        <div className="mx-auto max-w-[1100px]">
+          <h2 id="asam-what-is" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>What is a medical training management system?</h2>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A medical training management system is booking and administration software for a school that teaches clinical skills classes, such as phlebotomy or IV therapy. It handles class registration, card payment, student emails, attendance and certificates in one place, so staff stop sending payment links and making certificates by hand.</p>
+          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>What to look for in one</h3>
+          <ul className="mt-4 max-w-[44rem] list-disc space-y-2 pl-5 text-[16px] leading-[1.6]" style={{ color: T.body }}>
+            <li>Online booking with card payment, where an unpaid checkout only holds a seat for a short time.</li>
+            <li>Confirmation, reminder and class-detail emails that send without staff.</li>
+            <li>Group bookings that still keep a record and signed terms for each attendee.</li>
+            <li>Attendance linked to certificates, with a staff check before a certificate is issued.</li>
+            <li>Payments matched to students and synced to your accounting software, with refunds and transfers kept in the records.</li>
+            <li>Paid bookings reported to your ad platforms from the server, so ads are judged on bookings, not page views.</li>
+            <li>Course, location and class pages your staff can edit without a developer.</li>
+            <li>Spreadsheet exports of students, payments, attendance and certificates.</li>
+          </ul>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>The A Step Above Medical system does each of these, and each one appears in the table, workflow and screens below.</p>
+          {/* 2 Dec 2026, tothbot: "best for" and "not ideal for", together under the checklist. */}
+          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>Who a custom training management system is for</h3>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom training management system suits a school that runs many scheduled classes across several locations and still handles bookings, payments, reminders or certificates by hand. It suits teams that want one portal for schedules, attendance, payments and certificates, and a website they can edit without a developer.</p>
+          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>Who it isn&apos;t for</h3>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom system isn&apos;t the right fit for a school that runs a few classes a month and already has a ready-made tool taking payment and sending reminders. It also isn&apos;t the template for a clinic that needs patient records or clinical workflows: those need a separate privacy and compliance assessment before we agree a build.</p>
+        </div>
+      </section>
+      {/* 18 Nov 2026, Lance: the before-and-after table sat directly under the client quote. 2 Dec 2026, owner
+          (tothbot): the definition and checklist now come first, then this table. */}
       <section aria-labelledby="asam-before-after" className="px-6 py-10 md:px-10 md:py-16">
         <div className="mx-auto max-w-[1100px]">
           <WorkCaseLabel className="mb-3">Before and after</WorkCaseLabel>
@@ -196,34 +231,10 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           {/* 19 Nov 2026: from Imran's audit of their Google Ads account. Only confirmed points; the ad
               amounts aren't published, and Google's old conversion counts are never used. */}
           <h3 className="mt-10 text-[20px] font-semibold" style={{ color: T.ink }}>Fixing the ads</h3>
-          <p className="mt-3 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>{ADS_FIX}</p>
+          {/* 2 Dec 2026, tothbot: one idea per paragraph (old conversion, old targeting, new campaigns, server tracking). */}
+          {ADS_FIX.split(/ (?=Their Performance Max|We replaced them|Each paid registration)/).map(part => <p key={part.slice(0, 24)} className="mt-3 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>{part}</p>)}
           {/* 18 Nov 2026, dev handoff Part B: link into the class registration guide. */}
           <p className="mt-5 text-[15px]" style={{ color: T.body }}>Weighing software against a custom build? <Link href="/blog/class-registration-software-vs-custom-booking-system" className="font-semibold underline underline-offset-4" style={{ color: T.accentText }}>Class registration software or a custom booking system</Link></p>
-        </div>
-      </section>
-      {/* 1 Dec 2026, tothbot review: a plain definition and a buyer checklist. Every item is something
-          this system does (PortalWorkflow, ADS_FIX, the CSV FAQ), written as general advice. */}
-      <section aria-labelledby="asam-what-is" className="px-6 pb-10 md:px-10 md:pb-16">
-        <div className="mx-auto max-w-[1100px]">
-          <h2 id="asam-what-is" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>What is a medical training management system?</h2>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A medical training management system is booking and administration software for a school that teaches clinical skills classes, such as phlebotomy or IV therapy. It handles class registration, card payment, student emails, attendance and certificates in one place, so staff stop sending payment links and making certificates by hand.</p>
-          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>What to look for in one</h3>
-          <ul className="mt-4 max-w-[44rem] list-disc space-y-2 pl-5 text-[16px] leading-[1.6]" style={{ color: T.body }}>
-            <li>Online booking with card payment, where an unpaid checkout only holds a seat for a short time.</li>
-            <li>Confirmation, reminder and class-detail emails that send without staff.</li>
-            <li>Group bookings that still keep a record and signed terms for each attendee.</li>
-            <li>Attendance linked to certificates, with a staff check before a certificate is issued.</li>
-            <li>Payments matched to students and synced to your accounting software, with refunds and transfers kept in the records.</li>
-            <li>Paid bookings reported to your ad platforms from the server, so ads are judged on bookings, not page views.</li>
-            <li>Course, location and class pages your staff can edit without a developer.</li>
-            <li>Spreadsheet exports of students, payments, attendance and certificates.</li>
-          </ul>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>The A Step Above Medical system does each of these, and each one appears in the workflow and screens below.</p>
-          {/* 2 Dec 2026, tothbot: "best for" and "not ideal for", together under the checklist. */}
-          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>Who a custom training management system is for</h3>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom training management system suits a school that runs many scheduled classes across several locations and still handles bookings, payments, reminders or certificates by hand. It suits teams that want one portal for schedules, attendance, payments and certificates, and a website they can edit without a developer.</p>
-          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>Who it isn&apos;t for</h3>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom system isn&apos;t the right fit for a school that runs a few classes a month and already has a ready-made tool taking payment and sending reminders. It also isn&apos;t the template for a clinic that needs patient records or clinical workflows: those need a separate privacy and compliance assessment before we agree a build.</p>
         </div>
       </section>
       {/* Keep the workflow and detailed proof together before the mid-page booking CTA. */}

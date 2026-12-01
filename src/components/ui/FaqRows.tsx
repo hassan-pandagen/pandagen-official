@@ -1,6 +1,7 @@
 import styles from "./FaqRows.module.css";
 
-export type FaqRow = { question: string; answer: string };
+// link: optional source link shown after the answer (2 Dec 2026); not part of FAQPage text.
+export type FaqRow = { question: string; answer: string; link?: { href: string; text: string } };
 
 /**
  * Native accordion; every answer is rendered in the initial HTML, so crawlers that read
@@ -37,6 +38,7 @@ export default function FaqRows({
           </summary>
           <div className={styles.answer}>
             {faq.answer}
+            {faq.link && <>{" "}<a href={faq.link.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{faq.link.text}</a></>}
           </div>
         </details>
       ))}
