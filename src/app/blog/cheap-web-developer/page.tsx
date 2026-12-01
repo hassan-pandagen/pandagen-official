@@ -235,6 +235,54 @@ export default function CheapWebDeveloperPage() {
             cheap quote with no exclusions at all usually means nobody has.
           </BlogText>
 
+          <BlogHeader id="what-gigs-promise">What cheap website gigs actually promise: 12 Fiverr listings we read</BlogHeader>
+          <BlogText>
+            Most cheap website gigs leave the important questions unanswered. We read 12 Fiverr website
+            listings by hand on 1 December 2026: none included hosting in the price, none listed redirects
+            for an existing site, and only one said who owns the code at the end. A support period that
+            applied to every package appeared in 4 of the 12.
+          </BlogText>
+          <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+            <table className="w-full min-w-[560px] border-collapse text-sm">
+              <caption className="mb-3 text-left text-sm text-stone-500">
+                What 12 Fiverr website listings stated, read by hand on 1 December 2026. 7 regular listings,
+                taken in order from a search with paid ads skipped, and 5 Fiverr Pro listings. Counts show what
+                each listing states, not what a seller might agree to if asked.
+              </caption>
+              <thead>
+                <tr className="bg-stone-100">
+                  <th className="p-3 text-left border border-stone-300">The listing</th>
+                  <th className="p-3 text-left border border-stone-300">Regular (7)</th>
+                  <th className="p-3 text-left border border-stone-300">Fiverr Pro (5)</th>
+                  <th className="p-3 text-left border border-stone-300">All (12)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td className="p-3 border border-stone-300">States who owns the code at the end</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300 font-semibold">1</td></tr>
+                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Lists redirects for an existing site as a step</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr><td className="p-3 border border-stone-300">Includes hosting in the price</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Gives a support period in days for every package</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300 font-semibold">4</td></tr>
+                <tr><td className="p-3 border border-stone-300">Sets a revision limit</td><td className="p-3 border border-stone-300">3</td><td className="p-3 border border-stone-300">3</td><td className="p-3 border border-stone-300 font-semibold">6</td></tr>
+                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Offers milestone payments</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300 font-semibold">2</td></tr>
+                <tr><td className="p-3 border border-stone-300">Explains who pays for licences</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300 font-semibold">2</td></tr>
+                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Contradicts itself or contains an error</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300 font-semibold">3</td></tr>
+                <tr><td className="p-3 border border-stone-300">Cheapest package is a single page</td><td className="p-3 border border-stone-300">7</td><td className="p-3 border border-stone-300">4</td><td className="p-3 border border-stone-300 font-semibold">11</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <BlogList
+            items={[
+              "\"From $70\" means one page. The cheapest regular package started at $70 to $80, and 11 of the 12 cheapest packages covered a single page.",
+              "A higher price didn't buy a clearer quote. The Pro listings started at $100 to $850, and only one of the five said who owns the code.",
+              "The details you need are usually missing, not refused. Ask for ownership, redirects, support days and running costs in the order itself, because the listing rarely states them.",
+            ]}
+          />
+          <BlogText>
+            This is a small sample, read by hand, and it describes these 12 listings, not every seller on
+            Fiverr. Both Fiverr and Upwork block automated reading, so nothing was scraped. We name no seller;
+            the raw data is kept with the method so the counts can be checked.
+          </BlogText>
+
           <BlogHeader id="compare-quotes">How to compare two quotes side by side</BlogHeader>
           <BlogText>
             Compare quotes line by line, not by the total. Put them next to this table. A cheap quote that
