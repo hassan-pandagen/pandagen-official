@@ -433,6 +433,13 @@ export default function DiviThemeSlowPage() {
                         Browsing figure next to Performance; if the tree check fails, the fix is semantic markup, not
                         another caching plugin.
                     </BlogText>
+                    <BlogText>
+                        A wider check on 30 November 2026 points the same way. In a small sample of 30 live sites tested
+                        through PageSpeed Insights on mobile (Lighthouse 13.6.0), 9 of the 10 WordPress sites failed the
+                        accessibility-tree check, against 4 of 10 builder sites and 4 of 10 framework sites. Ten sites per
+                        group is too few to generalise; the full table is in our{" "}
+                        <Link href="/blog/agentic-browsing-pagespeed-score" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Agentic Browsing guide</Link>.
+                    </BlogText>
 
                     <BlogHeader id="what-each-fix-addresses">What each common fix addresses</BlogHeader>
                     <BlogText>
