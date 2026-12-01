@@ -1,0 +1,8 @@
+# Old audits, archived 1 Dec 2026
+
+37 one-time audits and research notes from Aug to Nov 2026 were removed from this folder.
+Their findings were already applied to the site, and nothing in the code referred to them.
+To read one, check out commit e599f807 (the last commit that has them) or search git history by name.
+Kept here: evidence/, datasets/, the blog baseline log, and the four audits code still cites.
+
+Removed: AUDITS_2026-09-19.md, ai-builder-article-review-2026-09-17, ai-seo-page-for-review-2026-09-14.md, ai-seo-revision-3-audit-2026-09-15, ai-visibility-concentration-2026-08-19.md, airops-setup-audit-2026-10-22.md, backlink-outreach-2026-09-16, blog-fact-check-2026-10-08, blog-image-direction-2026-09-28.md, blog-language-review-2026-09-25.md, brand-service-positioning-2026-10-02, business-feature-demand-2026-09-25.md, chatgpt-url-shortcut-test-2026-10-23.md, content-refresh-audit-2026-10-20.md, content-refresh-log-2026-10.md, crawled-pages-claims-review-2026-10-29.json, final-launch-audit-2026-10-08, geo-audit-2026-10-22.json, geo-audit-2026-10-22.txt, geo-natural-queries-2026-10-22.json, geo-natural-queries-2026-10-22.txt, graphite-ai-tells-recheck-2026-09-30.md, graphite-ai-tells-scan-2026-10-01.md, gsc-mcp-connection-handoff-2026-09-20.md, gsc-read-access-research-2026-09-20.md, homepage-audit-2026-09-15, indexing-audit-2026-09-19, keyword-gap-2026-08-18.md, plain-english-ownership-2026-10-09, profile-copy-2026-09-16.md, seo-aeo-prelaunch-audit-2026-10-07, sitewide-cannibalization-audit-2026-09-19, ten-page-intent-quality-audit-2026-09-19, webflow-indexing-2026-09-18, webflow-refresh-2026-09-25, wordpress-core-security-update-2026-10-29.json, wordpress-migration-audit-2026-09-18.
