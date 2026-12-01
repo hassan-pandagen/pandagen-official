@@ -152,6 +152,11 @@ then the rest. Request indexing for every URL below once the deploy is live.
 - Changed: title "Smart Slider 3 Pro and EssentialPlugin Attacks: What to Check", WordPress
   7.1.4 angle, the $1,500 offer moved from the opening to the closing box. 7 FAQs.
 - Watch: indexed. Patchstack/Nextend source dates still 8 Oct. Tothbot second review pending.
+- 1 Dec, tothbot pass (a18e679e): title "WordPress Plugin Supply-Chain Attacks: How to Check Your
+  Site", 15-minute check (our estimate, not timed), triage table, Jun-Nov "After April" timeline from
+  primary records, risk checklist, auto-updates table, host/firewall coverage, "we don't do cleanup".
+  13 FAQs. Consensus 28/30 (BdThemes and "hacked site loses rankings" cut). Links in from
+  cheap-web-developer and why-competitor-outranks-you. No dataset (we have no plugin-audit data).
 
 ## Additions round (1 Dec 2026), after tothbot's "Steve-style" suggestions
 
@@ -159,7 +164,11 @@ Each addition is a table, worksheet, test or dataset the sibling posts don't hav
 - cheap-web-developer: copyable quote scorecard (0/1/2, stop on any 0 for ownership or payments),
   "if it has already gone wrong" recovery steps, and "12 Fiverr listings we read" (hand-read 1 Dec
   2026, 7 regular + 5 Pro; 0 include hosting, 0 list redirects, 1 states code ownership). Dataset:
-  docs/research/datasets/fiverr-gigs-2026-12-01/ (anonymised). Upwork listings pending.
+  docs/research/datasets/fiverr-gigs-2026-12-01/ (anonymised). Upwork added 1 Dec (302640c3): 9
+  Project Catalog packages (first 7 results for "wordpress website" + 2 related), 0 state ownership,
+  redirects or hosting, every cheapest package 1-2 pages, 2 have no project reviews under a seller
+  rating. Dataset: datasets/upwork-projects-2026-12-01/ (13 listings, 4 context-only). The dataset
+  CSVs were gitignored by the *.csv export rule until 543d2e69.
 - wix-migration-cost: Wix feature-to-replacement table (help-center source per row, 1 Dec 2026;
   members and blog posts can't be exported), redirect worksheet, pre-migration checklist.
 - website-rebuild-cost-2026: 2x2 decision table, "what you bring", phased plan with exit evidence.
