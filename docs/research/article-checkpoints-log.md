@@ -157,6 +157,11 @@ then the rest. Request indexing for every URL below once the deploy is live.
   primary records, risk checklist, auto-updates table, host/firewall coverage, "we don't do cleanup".
   13 FAQs. Consensus 28/30 (BdThemes and "hacked site loses rankings" cut). Links in from
   cheap-web-developer and why-competitor-outranks-you. No dataset (we have no plugin-audit data).
+- 1 Dec, incident table: timeline became a sourced table of 7 incidents (Smart Slider, EssentialPlugin,
+  OptinMonster/TrustPulse/PushEngage CDN, ShapedPlugin, Rank Math PRO 3.0.123, UpdraftCentral keys, WP
+  connect). ARVE (Jul) and BdThemes (Aug) wait for the owner to paste the Wordfence posts (Wordfence
+  blocks automated reading). Quick Page/Post Redirect noted, not counted. Rank Math free-plugin CVEs
+  are vulnerabilities, not supply chain.
 
 ## Additions round (1 Dec 2026), after tothbot's "Steve-style" suggestions
 

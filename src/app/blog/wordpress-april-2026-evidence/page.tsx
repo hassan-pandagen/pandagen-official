@@ -64,6 +64,12 @@ const sources = [
     { name: "TeamUpdraft security incident statement", url: "https://teamupdraft.com/blog/security-incident-october-2026/", checked: "December 1, 2026" },
     { name: "Patchstack UpdraftCentral key compromise", url: "https://patchstack.com/articles/updraftcentral-key-compromise-wordpress-backdoors/", checked: "December 1, 2026" },
     { name: "Wordfence WP connect advisory", url: "https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold/", checked: "December 1, 2026" },
+    { name: "Patchstack OptinMonster, TrustPulse and PushEngage CDN analysis", url: "https://patchstack.com/articles/supply-chain-attack-on-optinmonster-trustpulse-and-pushengage-tampered-cdn-scripts-auto-creating-rogue-admins/", checked: "December 1, 2026" },
+    { name: "Rank Math PRO 3.0.123 security incident", url: "https://www.rankmath.com/kb/pro-3-0-123-security-incident/", checked: "December 1, 2026" },
+    { name: "Patchstack Rank Math SEO PRO 3.0.123 entry", url: "https://patchstack.com/database/wordpress/plugin/seo-by-rank-math-pro/vulnerability/wordpress-rank-math-seo-pro-plugin-3-0-123-unauthenticated-embedded-malicious-code-vulnerability", checked: "December 1, 2026" },
+    { name: "WordPress.org closure of Countdown Timer Ultimate (EssentialPlugin)", url: "https://wordpress.org/plugins/countdown-timer-ultimate/", checked: "December 1, 2026" },
+    { name: "WordPress.org closure of Quick Page/Post Redirect", url: "https://wordpress.org/plugins/quick-pagepost-redirect-plugin/", checked: "December 1, 2026" },
+    { name: "Patchstack Quick Page/Post Redirect entry", url: "https://patchstack.com/database/wordpress/plugin/quick-pagepost-redirect-plugin/vulnerability/wordpress-quick-page-post-redirect-plugin-plugin-5-2-1-5-2-3-backdoor-vulnerability", checked: "December 1, 2026" },
     { name: "WP-CLI: wp core verify-checksums", url: "https://developer.wordpress.org/cli/commands/core/verify-checksums/", checked: "December 1, 2026" },
     { name: "WP-CLI: wp plugin verify-checksums", url: "https://developer.wordpress.org/cli/commands/plugin/verify-checksums/", checked: "December 1, 2026" },
     { name: "WordPress.org plugin and theme auto-updates", url: "https://wordpress.org/documentation/article/plugins-themes-auto-updates/", checked: "December 1, 2026" },
@@ -226,7 +232,7 @@ export default function WordPressAprilEvidencePage() {
                             <strong>List your plugins.</strong> Open Plugins and note each one, and whether it came from
                             WordPress.org or was bought from a vendor&apos;s own site. Compare the names and versions with
                             the advisories on this page: Smart Slider 3 Pro 3.5.1.35, the EssentialPlugin plugins and
-                            the incidents in the timeline below.
+                            the incidents in the table below.
                         </li>
                         <li>
                             <strong>Check your administrators.</strong> Open Users and filter by Administrator. An admin
@@ -421,57 +427,53 @@ export default function WordPressAprilEvidencePage() {
                         </InsightBox>
                     </div>
 
-                    <BlogHeader id="after-april">After April: what happened next</BlogHeader>
+                    <BlogHeader id="after-april">After April: what else has happened</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Supply-chain attacks on WordPress plugins didn&apos;t stop in April. Since then, attackers
-                            have backdoored commercial plugins through a vendor&apos;s own update channel, and
-                            WordPress.org has added a release hold and an automated security review. Every entry below
-                            links to the advisory or announcement itself. We left out anything we couldn&apos;t open and
-                            check.
+                            Supply-chain attacks on WordPress plugins didn&apos;t stop in April. We found seven between
+                            April and November 2026 that a primary source documents: the vendor&apos;s own advisory,
+                            Patchstack, Wordfence or WordPress.org. They came through vendor update channels, a sale to a
+                            new owner, a tampered CDN and stolen vendor access. Each row links to its source.
                         </BlogText>
                     </div>
-                    <ul className="my-6 space-y-4 border-l-2 border-cognac/30 pl-6 text-lg leading-relaxed text-stone-700">
-                        <li>
-                            <strong>June 5, 2026.</strong> WordPress.org announced{" "}
-                            <a href="https://wordpress.org/news/2026/06/pts/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Protect The Shire</a>, including a
-                            cooldown of up to 24 hours before new plugin and theme releases go out through
-                            auto-updates.
-                        </li>
-                        <li>
-                            <strong>June 16, 2026.</strong>{" "}
-                            <a href="https://www.wordfence.com/blog/2026/06/psa-supply-chain-compromise-targets-shapedplugin-backdoored-pro-plugins-distributed-via-official-channels/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wordfence reported</a>{" "}
-                            that attackers compromised ShapedPlugin&apos;s build and distribution pipeline and put a
-                            backdoor into Pro plugin releases sent through its licensed update channel
-                            (CVE-2026-10735). The free plugins on WordPress.org weren&apos;t affected.
-                        </li>
-                        <li>
-                            <strong>September 9, 2026.</strong> WordPress.org published its{" "}
-                            <a href="https://developer.wordpress.org/plugins/wordpress-org/automated-security-review/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">automated security review</a>:
-                            each release is scanned during the cooldown, and releases above a risk threshold are
-                            blocked from the update API.
-                        </li>
-                        <li>
-                            <strong>October 19, 2026.</strong>{" "}
-                            <a href="https://teamupdraft.com/blog/security-incident-october-2026/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">TeamUpdraft disclosed</a>{" "}
-                            that an attacker took over an administrator account on teamupdraft.com and downloaded a
-                            copy of its customer database. The same day,{" "}
-                            <a href="https://patchstack.com/articles/updraftcentral-key-compromise-wordpress-backdoors/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack reported</a>{" "}
-                            that stolen UpdraftCentral keys were being used to install backdoor plugins on connected
-                            sites.
-                        </li>
-                        <li>
-                            <strong>November 22, 2026.</strong>{" "}
-                            <a href="https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wordfence reported</a>{" "}
-                            that an attacker pushed backdoored releases of six WP connect plugins. WordPress.org&apos;s
-                            new safeguards stopped them: the backdoored versions were never released to sites, and all
-                            six plugins were closed that evening.
-                        </li>
-                    </ul>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[960px] border-collapse text-left text-sm">
+                            <caption className="p-4 text-left text-sm text-stone-500">
+                                Checked December 1, 2026. Newer incidents may exist; check Patchstack and the
+                                vendor&apos;s advisory before acting.
+                            </caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Date</th><th className="p-4">Plugin or vendor</th><th className="p-4">What happened</th><th className="p-4">Affected versions</th><th className="p-4">Source</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold whitespace-nowrap">April 7, 2026</td><td className="p-4 font-bold">Smart Slider 3 Pro (Nextend)</td><td className="p-4">Attackers released a malicious Pro update. Patchstack found hidden administrator accounts, backdoor files and remote command execution.</td><td className="p-4">3.5.1.35. Clean: 3.5.1.36. The free edition wasn&apos;t affected.</td><td className="p-4"><a href="https://smartslider.helpscoutdocs.com/article/2144-wordpress-security-advisory-smart-slider-3-pro-3-5-1-35-compromise" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Nextend</a>, <a href="https://patchstack.com/articles/critical-supply-chain-compromise-in-smart-slider-3-pro-full-malware-analysis/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack</a></td></tr>
+                                <tr><td className="p-4 font-bold whitespace-nowrap">April 5 to 7, 2026</td><td className="p-4 font-bold">EssentialPlugin (20+ plugins)</td><td className="p-4">The plugins were sold to a new owner in 2025. A backdoor planted months earlier was switched on April 5 and could fetch and run code from a remote server. WordPress.org closed the plugins on April 7.</td><td className="p-4">No version numbers published. Removed by a forced update.</td><td className="p-4"><a href="https://patchstack.com/articles/critical-supply-chain-compromise-on-20-plugins-by-essentialplugin/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack</a>, <a href="https://wordpress.org/plugins/countdown-timer-ultimate/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress.org</a></td></tr>
+                                <tr><td className="p-4 font-bold whitespace-nowrap">June 12 to 14, 2026</td><td className="p-4 font-bold">OptinMonster, TrustPulse and PushEngage</td><td className="p-4">Scripts on the vendor&apos;s CDN were tampered with. When an administrator loaded one, it created hidden administrator accounts and uploaded a backdoor plugin.</td><td className="p-4">None. Patchstack: &ldquo;No update was pushed to the plugins themselves.&rdquo;</td><td className="p-4"><a href="https://patchstack.com/articles/supply-chain-attack-on-optinmonster-trustpulse-and-pushengage-tampered-cdn-scripts-auto-creating-rogue-admins/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack</a></td></tr>
+                                <tr><td className="p-4 font-bold whitespace-nowrap">June 16, 2026 (reported)</td><td className="p-4 font-bold">ShapedPlugin Pro plugins</td><td className="p-4">A backdoor was put into commercially licensed releases sent through the vendor&apos;s own update channel (CVE-2026-10735 and others). The free WordPress.org plugins weren&apos;t affected.</td><td className="p-4">Several Pro plugins. Check the advisory for affected and clean versions.</td><td className="p-4"><a href="https://www.wordfence.com/blog/2026/06/psa-supply-chain-compromise-targets-shapedplugin-backdoored-pro-plugins-distributed-via-official-channels/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wordfence</a></td></tr>
+                                <tr><td className="p-4 font-bold whitespace-nowrap">October 15 to 16, 2026</td><td className="p-4 font-bold">Rank Math SEO PRO</td><td className="p-4">Malicious files were served from Rank Math&apos;s own download channel between 20:02 UTC on October 15 and 07:12 UTC on October 16. Rank Math says the malware can recreate its hidden backdoor whenever someone visits the site.</td><td className="p-4">3.0.123. Clean: 3.0.124. The free WordPress.org plugin wasn&apos;t affected.</td><td className="p-4"><a href="https://www.rankmath.com/kb/pro-3-0-123-security-incident/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Rank Math</a>, <a href="https://patchstack.com/database/wordpress/plugin/seo-by-rank-math-pro/vulnerability/wordpress-rank-math-seo-pro-plugin-3-0-123-unauthenticated-embedded-malicious-code-vulnerability" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack</a></td></tr>
+                                <tr><td className="p-4 font-bold whitespace-nowrap">October 16 to 19, 2026</td><td className="p-4 font-bold">UpdraftCentral (TeamUpdraft)</td><td className="p-4">An attacker took over an administrator account on teamupdraft.com and copied the customer database. Patchstack then saw stolen UpdraftCentral keys used to install backdoor plugins on connected sites.</td><td className="p-4">No plugin flaw. TeamUpdraft: &ldquo;The UpdraftPlus plugin itself and its downloads were not affected.&rdquo; The fix is to delete or revoke your UpdraftCentral keys.</td><td className="p-4"><a href="https://teamupdraft.com/blog/security-incident-october-2026/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">TeamUpdraft</a>, <a href="https://patchstack.com/articles/updraftcentral-key-compromise-wordpress-backdoors/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack</a></td></tr>
+                                <tr><td className="p-4 font-bold whitespace-nowrap">November 22, 2026</td><td className="p-4 font-bold">Six WP connect plugins, including Air WP Sync</td><td className="p-4">A compromised developer account was used to push a remote-control backdoor. WordPress.org&apos;s release hold stopped it, and all six plugins were closed that evening.</td><td className="p-4">The backdoored versions were never released to sites.</td><td className="p-4"><a href="https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wordfence</a></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
                     <BlogText>
-                        This affects your update policy. WordPress.org&apos;s hold and review cover releases
-                        sent through its own update system. The Smart Slider 3 Pro and ShapedPlugin releases came
-                        through the vendors&apos; own update channels, which those checks don&apos;t cover.
+                        The incidents share three routes in. Four came through a channel outside WordPress.org: a
+                        vendor&apos;s own update server or download site, or its CDN. One came through a sale to a new
+                        owner. Two came from stolen access to the vendor itself, its customer keys or a developer
+                        account. WordPress.org added 
+                        <a href="https://wordpress.org/news/2026/06/pts/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">a release hold of up to 24 hours</a> on June 5
+                        and an <a href="https://developer.wordpress.org/plugins/wordpress-org/automated-security-review/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">automated security review</a> 
+                        on September 9. Those checks stopped the WP connect releases, but they only cover releases
+                        sent through WordPress.org, not a vendor&apos;s own server or CDN.
+                    </BlogText>
+                    <BlogText>
+                        For the 15-minute check, the plugin list and version comparison catch the Smart Slider,
+                        EssentialPlugin and Rank Math PRO cases. In the CDN and stolen-key cases the plugin itself was
+                        clean, so versions show nothing; an administrator nobody can name, or a plugin you didn&apos;t
+                        install, is what shows it. WordPress.org also closed Quick Page/Post Redirect on April 14, 2026
+                        for a security issue, and Patchstack lists versions 5.2.1 to 5.2.3 as containing a backdoor,
+                        fixed in 5.2.4. Neither source says when or how the backdoor got in, so it isn&apos;t in the
+                        table.
                     </BlogText>
 
                     <BlogHeader id="plugin-checklist">A plugin risk checklist</BlogHeader>
