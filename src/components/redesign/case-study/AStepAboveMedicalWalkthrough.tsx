@@ -65,9 +65,9 @@ export default function AStepAboveMedicalWalkthrough() {
     projectName="A Step Above Medical"
     eyebrow="Inside the medical training management system"
     heading={<>A website for students.<br />A workspace for the team.</>}
-    lead="A Step Above Medical runs on one system: the public course website, editable course and location content, and the team's class operations portal. The project is now live. Explore the screens below."
+    lead="A Step Above Medical runs on one system: the public course website, editable course and location content, and the team's class operations portal. Explore the screens below."
     navAriaLabel="Explore the medical training website and portal"
     chapters={chapters}
-    handoff="The owner confirmed the project is live on 20 October 2026."
+    handoff="A class booked, attended and certified, from the student's first click to the emailed certificate, in one system."
   />;
 }

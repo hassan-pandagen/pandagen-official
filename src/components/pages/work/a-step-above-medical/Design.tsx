@@ -68,15 +68,19 @@ const TRUSTPILOT_REVIEW = CLIENT_REVIEWS.find(r => r.id === "a-step-above-medica
 // Shared with the page's FAQ schema. Every answer is in the initial HTML.
 export const aStepAboveMedicalFaqs: CaseStudyFaq[] = [
   { question: "Did search visibility increase after the relaunch?", answer: ASAM_SEARCH_EVIDENCE.summary },
-  { question: "Is A Step Above Medical live?", answer: "Yes. A Step Above Medical's website and training system went live on 20 October 2026, as confirmed by the owner." },
+  // 2 Dec 2026, tothbot: "Is it live?" removed (the status box says so). Three buyer questions in its
+  // place; every fact is on this page (ADS_FIX, PortalWorkflow, first-month counts, Clutch review).
+  { question: "Should a training school use booking software or a custom system?", answer: "A training school should use ready-made booking software if it runs a few classes a month and the tool already takes payment and sends reminders. A training school should choose a custom system when it needs bookings, group registrations, attendance, certificates, accounting sync and ad tracking in one workflow. A Step Above Medical moved from an enquiry form and hand-sent Stripe payment links to a custom system, and Dillon Lynch's Clutch review reports more than 100 scheduled classes managed in it." },
+  { question: "How do you track Google Ads on bookings instead of page views?", answer: "You track Google Ads on bookings by sending each paid registration to Google Ads from the server. A Step Above Medical's old campaigns counted only homepage views as conversions: 559 in the month before launch, none of them bookings. The Supabase backend that runs the bookings now reports each paid registration, so tracking doesn't depend on the visitor's browser, and refunds adjust the conversions automatically." },
+  { question: "Can a booking system issue certificates automatically?", answer: "A booking system can issue certificates automatically once staff record attendance and an administrator approves the student's completion. A Step Above Medical's portal then emails each certificate from a PDF template. In the first 30 days on the new system, 9 certificates went out this way." },
   { question: "What did you build for A Step Above Medical?", answer: "We built A Step Above Medical a Next.js course website with a Sanity content editor, replacing its WordPress site, and a separate Supabase operations portal. The website shows courses, locations and upcoming classes. The portal holds class schedules, student records, payments and certificates for the team." },
   { question: "Can the team update courses and locations themselves?", answer: "Yes. The team updates courses and locations in the Sanity editor, which has separate entries for each with descriptions, durations, photographs and location availability. New features or changes to how the website works are scoped separately." },
   { question: "Can staff export the portal's records?", answer: "Yes. Staff export the portal's records as CSV files for students, classes, registrations, attendance, payments, certificates and accepted terms, and the files open in spreadsheet tools. Each download is recorded in the activity log. Uploaded documents are stored separately." },
   // 21 Oct 2026: from the owner's answers, relayed by Hassan. She approved naming the business
   // and the phone-number detail.
   { question: "What did the new system replace?", answer: "The new system replaced a manual booking process on the old WordPress site: an enquiry form, a Stripe payment link emailed by hand, and certificates made by hand. Students now book and pay by Stripe directly, get automatic emails with fees, dates and venue, and give a phone number when they register. It also replaced The Events Calendar and its Pro add-on, Event Tickets, Ninja Forms, WP Mail Logging, Divi and Code Snippets." },
-  // 5 Nov 2026: TechBullion article, published that day (company-facts GOVERNANCE "Press").
-  { question: "Has Hassan discussed this project in the press?", answer: "Yes. Hassan Jamal used it as his example in a TechBullion article, \"16 Keys to Successful Resource Allocation in Software Projects\", published on 5 November 2026. His point: before the build, we checked which services the project already had or could run on free plans, such as Supabase storage, the Sanity editor and Resend for emails, so the budget went into the custom website and portal instead. The article is at https://techbullion.com/16-keys-to-successful-resource-allocation-in-software-projects/." },
+  // 5 Nov 2026: TechBullion article (company-facts GOVERNANCE "Press"). 2 Dec: reworded as a buyer question.
+  { question: "How do you keep the budget focused on a custom website and portal?", answer: "A custom build keeps its budget focused by running supporting services on free plans where possible. Before building the A Step Above Medical system, we checked which services the project already had or could run on free plans, such as Supabase storage, the Sanity editor and Resend for emails, so the budget went into the custom website and portal. Hassan Jamal used this project as his example in the TechBullion article \"16 Keys to Successful Resource Allocation in Software Projects\", published on 5 November 2026: https://techbullion.com/16-keys-to-successful-resource-allocation-in-software-projects/." },
   { question: "What can the team manage in the medical training system?", answer: "The team manages course and location content, class schedules, student records, instructor assignments, attendance, payments and certificates in the medical training system. The operations portal also has email, account-management and activity-log sections." },
 ];
 
@@ -215,6 +219,11 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
             <li>Spreadsheet exports of students, payments, attendance and certificates.</li>
           </ul>
           <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>The A Step Above Medical system does each of these, and each one appears in the workflow and screens below.</p>
+          {/* 2 Dec 2026, tothbot: "best for" and "not ideal for", together under the checklist. */}
+          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>Who a custom training management system is for</h3>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom training management system suits a school that runs many scheduled classes across several locations and still handles bookings, payments, reminders or certificates by hand. It suits teams that want one portal for schedules, attendance, payments and certificates, and a website they can edit without a developer.</p>
+          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>Who it isn&apos;t for</h3>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom system isn&apos;t the right fit for a school that runs a few classes a month and already has a ready-made tool taking payment and sending reminders. It also isn&apos;t the template for a clinic that needs patient records or clinical workflows: those need a separate privacy and compliance assessment before we agree a build.</p>
         </div>
       </section>
       {/* Keep the workflow and detailed proof together before the mid-page booking CTA. */}
@@ -235,17 +244,6 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           <p className="mt-6 max-w-3xl text-base leading-relaxed" style={{ color: T.body }}>{ASAM_SEARCH_EVIDENCE.webSummary}</p>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed" style={{ color: T.quiet }}>{ASAM_SEARCH_EVIDENCE.pageNote}</p>
           <Link href="/blog/ai-search-visibility-tracking#measure-ai-search-visibility" className="mt-5 inline-block font-semibold underline underline-offset-4" style={{ color: T.accentText }}>How to measure visibility, visits and enquiries separately</Link>
-        </div>
-      </section>
-      {/* 1 Dec 2026, tothbot review: an honest "not for" section before the call to action. */}
-      <section aria-labelledby="asam-not-for" className="px-6 py-10 md:px-10 md:py-16">
-        <div className="mx-auto max-w-[1100px]">
-          <h2 id="asam-not-for" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>When a custom system isn&apos;t the right fit</h2>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom training management system isn&apos;t the right fit in two cases:</p>
-          <ul className="mt-4 max-w-[44rem] list-disc space-y-2 pl-5 text-[16px] leading-[1.6]" style={{ color: T.body }}>
-            <li>You run a few classes a month and a ready-made booking tool already takes payment and sends reminders. Keep the ready-made tool.</li>
-            <li>You need patient records or clinical workflows. This project is a training school, not a clinic, and patient records need a separate privacy and compliance assessment before we agree a build.</li>
-          </ul>
         </div>
       </section>
       {/* Invite the visitor to plan a project after the workflow, screens and search evidence. */}
