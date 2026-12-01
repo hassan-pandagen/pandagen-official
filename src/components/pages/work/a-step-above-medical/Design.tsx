@@ -43,13 +43,14 @@ const ADS_FIX = MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adsFix;
 // 1 Dec 2026: the owners' 25-second video review (WhatsApp, recorded in the Bahamas). The quote is
 // word for word from the recording (transcribed locally, names corrected). "Six-fold" stays in their
 // words only and always sits beside the measured counts; never restate it as our claim.
-// Imran: confirm Jaime's surname and both roles before this goes live.
+// Titles: "owners" (owner, 1 Dec 2026); Dillon is "Founder" on Clutch, Jaime "Owner" in our references.
+// Spelling: the WhatsApp contact shows "Jamie"; our records say "Jaime". Confirm with them.
 export const VIDEO_REVIEW = {
   src: "/work/a-step-above-medical-video-review.mp4",
   poster: "/work/a-step-above-medical-video-poster.jpg",
   captions: "/work/a-step-above-medical-video-review.vtt",
   recordedOn: "2026-12-01",
-  attribution: "Jaime and Dillon Lynch, A Step Above Medical",
+  attribution: "Jaime and Dillon Lynch, owners of A Step Above Medical",
   quote: "We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating.",
   transcript: "Hi, we're Dillon and Jaime Lynch with A Step Above Medical, here at our resort in the Bahamas. We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating. Thank you, PandaCodeGen. Thank you guys. Appreciate you.",
 };
@@ -128,11 +129,11 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           <div>
             <p className="text-[12px] uppercase tracking-[0.12em]" style={{ fontFamily: MONO, color: T.quiet }}>What we measured</p>
             <p className="mt-3 border-l-2 pl-4 text-[16px] leading-[1.6]" style={{ color: T.ink, borderColor: T.accentText }}>{FIRST_MONTH_RESULT}</p>
+            <div className="mt-6 flex flex-col items-start gap-3">
+              <CalModalButton fallbackHref={CAL_BOOKING_URL} className="cta-solid inline-flex items-center justify-center bg-[#1C1917] px-6 py-3.5 text-[15px] font-medium text-white">Book a 15-minute workflow call</CalModalButton>
+              <a href="#a-step-above-medical-walkthrough" className="text-[14px] font-semibold underline underline-offset-4" style={{ color: T.accentText }}>See how it works ↓</a>
+            </div>
           </div>
-        </div>
-        <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
-          <CalModalButton fallbackHref={CAL_BOOKING_URL} className="cta-solid inline-flex items-center justify-center bg-[#1C1917] px-6 py-3.5 text-[15px] font-medium text-white">Book a 15-minute workflow call</CalModalButton>
-          <a href="#a-step-above-medical-walkthrough" className="text-[14px] font-semibold underline underline-offset-4" style={{ color: T.accentText }}>See how it works ↓</a>
         </div>
         {PRICE_SIGNAL && <p className="mt-3 text-[14px]" style={{ color: T.body }}><Link href="/pricing" className="underline underline-offset-4">{PRICE_SIGNAL}</Link></p>}
         <WorkCasePreview src="/work/a-step-above-medical-preview-homepage.png" alt="New A Step Above Medical course website with location navigation and an upcoming IV therapy class" width={1912} height={914} caption="Live client project" />
