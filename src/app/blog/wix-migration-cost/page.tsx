@@ -361,6 +361,13 @@ export default function WixMigrationCostPage() {
                         covers what to check in the quote. If you also want to rethink the structure, not only move it, see{" "}
                         <Link href="/blog/website-rebuild-cost-2026" className={inlineLinkClass}>what a website rebuild costs</Link>.
                     </BlogText>
+                    <BlogText>
+                        A rebuild is also the moment to fix how software agents read the page. In our small test of 30
+                        live sites on 30 November 2026 (PageSpeed Insights, mobile, Lighthouse 13.6.0), 2 of the 4 Wix
+                        sites passed the accessibility-tree check in Lighthouse&apos;s Agentic Browsing category. Four
+                        sites is far too few to say anything about Wix in general; the full results are in our{" "}
+                        <Link href="/blog/agentic-browsing-pagespeed-score" className={inlineLinkClass}>Agentic Browsing guide</Link>.
+                    </BlogText>
 
                     <BlogHeader id="wix-headless">Can you keep Wix behind a custom front end?</BlogHeader>
                     <BlogText>

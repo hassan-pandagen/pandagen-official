@@ -305,6 +305,13 @@ export default function WhyCompetitorOutranksYouPage() {
                         .
                     </BlogText>
                     <BlogText>
+                        In our small test of 30 live sites on 30 November 2026 (PageSpeed Insights, mobile, Lighthouse
+                        13.6.0), 17 failed the accessibility-tree check. If your competitor&apos;s page passes and yours
+                        fails, that is one concrete difference you can fix. Thirty sites is a small sample, not a picture
+                        of the web; the full table is in our{" "}
+                        <Link href="/blog/agentic-browsing-pagespeed-score" className="text-cognac hover:underline">Agentic Browsing guide</Link>.
+                    </BlogText>
+                    <BlogText>
                         Test the competing page the same way you test your own. Run both URLs through the same tool, on
                         the same device profile and network conditions, on the same day, and read the field section
                         separately from the lab section on each. A comparison assembled from your throttled mobile run
