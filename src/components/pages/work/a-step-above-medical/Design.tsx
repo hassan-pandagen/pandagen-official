@@ -27,7 +27,9 @@ const details = MIGRATION_PROJECT_DETAILS.aStepAboveMedical;
 // 19 Nov 2026: wording now says an administrator approves (portal check: all 13 certificates since launch were admin-approved).
 // 18 Nov 2026: certificates are approved by an admin first, then generated and emailed by the
 // portal (portal database check), so the line no longer says they "send themselves".
-const RESULT_LINE = "A Step Above Medical's training management system lets students book and pay for classes online. It sends reminders and class details automatically, emails each certificate once an administrator approves the student's completion, and gives the team one screen for every class.";
+// 2 Dec 2026, tothbot: declarative "X is a ... built for ..." opening with the first-30-day counts.
+// Stack names stay out of the opening (Lance, 18 Nov); the method caveats sit in "What we measured".
+const RESULT_LINE = "A Step Above Medical's new system is a custom booking website and staff portal built for a phlebotomy and IV therapy training school. In the first 30 days after launch (20 October to 18 November 2026), website bookings rose from 7 to 37, the portal sent 170 automated student emails, and 9 certificates were issued after administrator approval.";
 // 19 Nov 2026: portal database, by booking date (Pacific), equal 30-day windows. Before, 20 Sep to
 // 19 Oct: 7 paid bookings (7 seats) imported from the old site. After, 20 Oct to 18 Nov: 37 paid
 // online bookings (41 seats; 8 were $150 deposits), excluding 5 staff-added bookings, 6 abandoned
