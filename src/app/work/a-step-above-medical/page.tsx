@@ -61,8 +61,8 @@ const schema = {
     {
       "@type": "VideoObject",
       "@id": `${canonicalUrl}#video-review`,
-      name: "A Step Above Medical: video review from the owners",
-      description: `${VIDEO_REVIEW.attribution} talk about their new website in a 25-second video review.`,
+      name: "A Step Above Medical owners thank PandaCodeGen for their new website",
+      description: "Dillon and Jaime Lynch, owners of A Step Above Medical, review the website PandaCodeGen rebuilt for their phlebotomy and IV therapy school. Recorded December 1, 2026. The case study has the measured results: 7 website bookings in the 30 days before launch and 37 in the first 30 days after.",
       thumbnailUrl: [`https://www.pandacodegen.com${VIDEO_REVIEW.poster}`],
       contentUrl: `https://www.pandacodegen.com${VIDEO_REVIEW.src}`,
       uploadDate: VIDEO_REVIEW.recordedOn,

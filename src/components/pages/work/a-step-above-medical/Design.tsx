@@ -54,15 +54,15 @@ export const VIDEO_REVIEW = {
   captions: "/work/a-step-above-medical-video-review.vtt",
   recordedOn: "2026-12-01",
   attribution: "Jaime and Dillon Lynch, owners of A Step Above Medical",
-  quote: "We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating.",
+  quote: "We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating.",
   // Timestamps from public/work/a-step-above-medical-video-review.vtt.
   transcriptLines: [
     ["0:00", "Hi, we're Dillon and Jaime Lynch with A Step Above Medical, here at our resort in the Bahamas."],
-    ["0:06", "We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new."],
+    ["0:06", "We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website and making it all brand new."],
     ["0:15", "Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating."],
-    ["0:20", "Thank you, PandaCodeGen. Thank you guys. Appreciate you."],
+    ["0:20", "Thank you, PandaCodeGen. Thank you, guys. Appreciate you!"],
   ] as [string, string][],
-  transcript: "Hi, we're Dillon and Jaime Lynch with A Step Above Medical, here at our resort in the Bahamas. We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating. Thank you, PandaCodeGen. Thank you guys. Appreciate you.",
+  transcript: "Hi, we're Dillon and Jaime Lynch with A Step Above Medical, here at our resort in the Bahamas. We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating. Thank you, PandaCodeGen. Thank you, guys. Appreciate you!",
 };
 const FIRST_MONTH_RESULT = `${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} ${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote}`;
 const TECH_LINE = "The website was rebuilt from WordPress with Next.js and a Sanity content editor. The team portal runs on Supabase, on the client's own account.";
@@ -140,7 +140,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
               <blockquote className="m-0 text-[17px] leading-[1.5]" style={{ color: T.ink }}>&ldquo;{VIDEO_REVIEW.quote}&rdquo;</blockquote>
               <p className="mt-2 text-[14px]" style={{ color: T.body }}>{VIDEO_REVIEW.attribution}, video review, <time dateTime={VIDEO_REVIEW.recordedOn}>December 1, 2026</time></p>
               <details className="mt-3 text-[14px]" style={{ color: T.body }}>
-                <summary className="cursor-pointer font-semibold" style={{ color: T.accentText }}>Read the video transcript</summary>
+                <summary className="cursor-pointer font-semibold" style={{ color: T.accentText }}>Read the video transcript (0:25)</summary>
                 <ol className="mt-2 list-none space-y-1 p-0 leading-[1.6]">
                   {VIDEO_REVIEW.transcriptLines.map(([at, line]) => <li key={at}><span className="mr-2" style={{ fontFamily: MONO, color: T.quiet }}>{at}</span>{line}</li>)}
                 </ol>
