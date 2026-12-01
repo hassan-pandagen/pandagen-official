@@ -1,11 +1,11 @@
-# What cheap WordPress packages promise on Upwork: 13 Project Catalog listings (1 Dec 2026)
+# What cheap website packages promise on Upwork: 16 Project Catalog listings (1 Dec 2026)
 
 - Method: the owner read public Upwork Project Catalog pages by hand, logged out, in a normal
   browser, on 1 Dec 2026. Listings 01-07 are the first seven results of the catalog search
-  "wordpress website". Listings 08-13 were opened from related links the same day. Upwork
+  "wordpress website". Listings 08-16 were opened from related links the same day. Upwork
   blocks automated reading, so nothing here was scraped.
-- Sample: 13 listings. 01-09 are website builds with page counts (9 listings, 8 sellers:
-  04 and 09 are the same seller). 10-13 are context only: a malware cleanup, a monthly
+- Sample: 16 listings. 01-09 and 14-16 are website builds (12 listings, 11 sellers: 04 and
+  09 are the same seller; 14 gives no page counts). 10-13 are context only: a malware cleanup, a monthly
   maintenance plan, a bug-fix package and an AI-built-site conversion.
 - Fields record only what each listing states. "no" means the listing doesn't state it, not
   that the seller wouldn't do it if asked. "FAQ question only" means the FAQ lists the

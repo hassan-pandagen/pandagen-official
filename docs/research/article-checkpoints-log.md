@@ -164,10 +164,10 @@ Each addition is a table, worksheet, test or dataset the sibling posts don't hav
 - cheap-web-developer: copyable quote scorecard (0/1/2, stop on any 0 for ownership or payments),
   "if it has already gone wrong" recovery steps, and "12 Fiverr listings we read" (hand-read 1 Dec
   2026, 7 regular + 5 Pro; 0 include hosting, 0 list redirects, 1 states code ownership). Dataset:
-  docs/research/datasets/fiverr-gigs-2026-12-01/ (anonymised). Upwork added 1 Dec (302640c3): 9
-  Project Catalog packages (first 7 results for "wordpress website" + 2 related), 0 state ownership,
-  redirects or hosting, every cheapest package 1-2 pages, 2 have no project reviews under a seller
-  rating. Dataset: datasets/upwork-projects-2026-12-01/ (13 listings, 4 context-only). The dataset
+  docs/research/datasets/fiverr-gigs-2026-12-01/ (anonymised). Upwork added 1 Dec (302640c3, then 12 builds): 12
+  Project Catalog packages (first 7 results for "wordpress website" + 5 related), 0 state ownership,
+  redirects or hosting, every cheapest package with a page count 1-2 pages, 4 have no project reviews under a seller
+  rating. Dataset: datasets/upwork-projects-2026-12-01/ (16 listings, 4 context-only). The dataset
   CSVs were gitignored by the *.csv export rule until 543d2e69.
 - wix-migration-cost: Wix feature-to-replacement table (help-center source per row, 1 Dec 2026;
   members and blog posts can't be exported), redirect worksheet, pre-migration checklist.
