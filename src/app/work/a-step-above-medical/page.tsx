@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { reviewCitation } from "@/data/review-evidence";
 import { ogImageForPath } from "@/lib/seo/og";
 import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
-import { AStepAboveMedicalStatusPreview as RedesignAStepAboveMedical, aStepAboveMedicalFaqs } from "@/components/pages/work/a-step-above-medical/Design";
+import { AStepAboveMedicalStatusPreview as RedesignAStepAboveMedical, aStepAboveMedicalFaqs, VIDEO_REVIEW } from "@/components/pages/work/a-step-above-medical/Design";
 
 // Owner-confirmed live on 20 Oct 2026.
 // Search observations are separately attributed to owner-supplied screenshots.
@@ -55,6 +55,20 @@ const schema = {
       dateModified: details.confirmedOn,
       image: ["preview-homepage", "editor-locations", "editor-courses", "portal-classes", "portal-exports"].map(name => `https://www.pandacodegen.com/work/a-step-above-medical-${name}.png`),
       creator: { "@id": "https://www.pandacodegen.com/#organization" },
+      video: { "@id": `${canonicalUrl}#video-review` },
+    },
+    {
+      "@type": "VideoObject",
+      "@id": `${canonicalUrl}#video-review`,
+      name: "A Step Above Medical: video review from the owners",
+      description: `${VIDEO_REVIEW.attribution} talk about their new website in a 25-second video review.`,
+      thumbnailUrl: [`https://www.pandacodegen.com${VIDEO_REVIEW.poster}`],
+      contentUrl: `https://www.pandacodegen.com${VIDEO_REVIEW.src}`,
+      uploadDate: VIDEO_REVIEW.recordedOn,
+      duration: "PT25S",
+      inLanguage: "en-US",
+      transcript: VIDEO_REVIEW.transcript,
+      publisher: { "@id": "https://www.pandacodegen.com/#organization" },
     },
     {
       "@type": "FAQPage",

@@ -40,6 +40,19 @@ const RESULT_LINE = "Students book and pay online. Reminders and class details s
 // video impressions at a 1.5% click rate. Owner, 19 Nov: don't state the 4 bookings Google credits to
 // ads; describe the server-side conversion from the Supabase backend instead. Don't tie the ads to the 37.
 const ADS_FIX = MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adsFix;
+// 1 Dec 2026: the owners' 25-second video review (WhatsApp, recorded in the Bahamas). The quote is
+// word for word from the recording (transcribed locally, names corrected). "Six-fold" stays in their
+// words only and always sits beside the measured counts; never restate it as our claim.
+// Imran: confirm Jaime's surname and both roles before this goes live.
+export const VIDEO_REVIEW = {
+  src: "/work/a-step-above-medical-video-review.mp4",
+  poster: "/work/a-step-above-medical-video-poster.jpg",
+  captions: "/work/a-step-above-medical-video-review.vtt",
+  recordedOn: "2026-12-01",
+  attribution: "Jaime and Dillon Lynch, A Step Above Medical",
+  quote: "We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating.",
+  transcript: "Hi, we're Dillon and Jaime Lynch with A Step Above Medical, here at our resort in the Bahamas. We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website, and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating. Thank you, PandaCodeGen. Thank you guys. Appreciate you.",
+};
 const FIRST_MONTH_RESULT = `${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} ${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote}`;
 const TECH_LINE = "The website was rebuilt from WordPress with Next.js and a Sanity content editor. The team portal runs on Supabase, on the client's own account.";
 // 18 Nov 2026: Lance asked for "Projects like this start from $X". The pricing page has no starting
@@ -83,14 +96,40 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           <Link href="/work" style={{ color: T.quiet }}>Work</Link> / A Step Above Medical / {details.status}
         </p>
         <WorkCaseTitle>A Step Above Medical</WorkCaseTitle>
-        <p className="mt-3 text-sm" style={{ color: T.body }}>Case study updated <time dateTime={details.contentUpdatedOn}>November 14, 2026</time></p>
+        <p className="mt-3 text-sm" style={{ color: T.body }}>Case study updated <time dateTime={details.contentUpdatedOn}>December 1, 2026</time></p>
         <p className="mt-3 max-w-[42rem]" style={{ fontFamily: BODY, fontWeight: 700, color: T.ink, fontSize: "1.4rem", lineHeight: 1.3 }}>
           A complete medical training management system.
         </p>
         {/* 18 Nov 2026, Lance: Meta ad traffic lands here, so the opening states the result for a
             business owner. The technology line moved to the bottom of the page. */}
         <p className="mt-6 max-w-[44rem] text-[17px] leading-[1.65]" style={{ color: T.body }}>{RESULT_LINE}</p>
-        <p className="mt-4 max-w-[44rem] border-l-2 pl-4 text-[16px] leading-[1.6]" style={{ color: T.ink, borderColor: T.accentText }}>{FIRST_MONTH_RESULT}</p>
+        {/* 1 Dec 2026, Imran: owners' video review near the top, quote under it, measured result beside it. */}
+        <div className="mt-6 grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] md:items-start">
+          <figure className="m-0">
+            <video
+              controls
+              playsInline
+              preload="none"
+              poster={VIDEO_REVIEW.poster}
+              width={1024}
+              height={576}
+              className="h-auto w-full border"
+              style={{ borderColor: T.rule }}
+              aria-label={`Video review from ${VIDEO_REVIEW.attribution}`}
+            >
+              <source src={VIDEO_REVIEW.src} type="video/mp4" />
+              <track kind="captions" src={VIDEO_REVIEW.captions} srcLang="en" label="English" default />
+            </video>
+            <figcaption className="mt-3">
+              <blockquote className="m-0 text-[17px] leading-[1.5]" style={{ color: T.ink }}>&ldquo;{VIDEO_REVIEW.quote}&rdquo;</blockquote>
+              <p className="mt-2 text-[14px]" style={{ color: T.body }}>{VIDEO_REVIEW.attribution}, video review, <time dateTime={VIDEO_REVIEW.recordedOn}>December 1, 2026</time></p>
+            </figcaption>
+          </figure>
+          <div>
+            <p className="text-[12px] uppercase tracking-[0.12em]" style={{ fontFamily: MONO, color: T.quiet }}>What we measured</p>
+            <p className="mt-3 border-l-2 pl-4 text-[16px] leading-[1.6]" style={{ color: T.ink, borderColor: T.accentText }}>{FIRST_MONTH_RESULT}</p>
+          </div>
+        </div>
         <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
           <CalModalButton fallbackHref={CAL_BOOKING_URL} className="cta-solid inline-flex items-center justify-center bg-[#1C1917] px-6 py-3.5 text-[15px] font-medium text-white">Book a 15-minute workflow call</CalModalButton>
           <a href="#a-step-above-medical-walkthrough" className="text-[14px] font-semibold underline underline-offset-4" style={{ color: T.accentText }}>See how it works ↓</a>
