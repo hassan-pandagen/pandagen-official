@@ -396,6 +396,10 @@ Total: ____ / 20`}</pre>
               "Ask a new developer to audit what's installed, who has access, which licences are in whose name, whether backups run, and whether old page addresses still redirect.",
             ]}
           />
+          <BlogText>
+            If the site runs WordPress, that audit should include the plugins:{" "}
+            <Link href="/blog/wordpress-april-2026-evidence" className="text-cognac hover:underline">how to check a WordPress site after a plugin supply-chain attack</Link>.
+          </BlogText>
 
           <BlogHeader id="payments">Payments that protect you</BlogHeader>
           <BlogText>

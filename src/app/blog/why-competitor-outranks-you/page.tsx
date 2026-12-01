@@ -417,6 +417,13 @@ export default function WhyCompetitorOutranksYouPage() {
                         </Link>
                         .
                     </BlogText>
+                    <BlogText>
+                        On WordPress, keep plugin security in the same check:{" "}
+                        <Link href="/blog/wordpress-april-2026-evidence" className="text-cognac hover:underline">
+                            how to check your site for a plugin supply-chain attack
+                        </Link>
+                        .
+                    </BlogText>
 
                     <BlogHeader id="ai-discovery">What changes for AEO, GEO and AI search?</BlogHeader>
                     <BlogText>

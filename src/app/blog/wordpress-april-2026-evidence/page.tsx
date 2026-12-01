@@ -17,9 +17,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "wordpress-april-2026-evidence";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Smart Slider 3 Pro and EssentialPlugin Attacks: What to Check";
+const title = "WordPress Plugin Supply-Chain Attacks: How to Check Your Site";
 const description =
-    "Two WordPress plugin supply-chain attacks in April 2026 arrived through normal updates. What happened, why updating isn't enough, and how to check your site.";
+    "Plugin supply-chain attacks reached WordPress sites through normal updates in 2026. A 15-minute check, what to do with what you find, and an update policy.";
 
 export const dynamic = "force-static";
 
@@ -28,6 +28,8 @@ export const metadata: Metadata = {
     description,
     alternates: { canonical: `/blog/${postId}` },
     keywords: [
+        "WordPress plugin supply chain attack",
+        "how to check WordPress site for compromise",
         "WordPress April 2026",
         "Smart Slider 3 Pro compromise",
         "EssentialPlugin compromise",
@@ -44,7 +46,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-23",
-        modifiedTime: "2026-11-30",
+        modifiedTime: "2026-12-01",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wordpress-april-2026-evidence")],
@@ -53,30 +55,22 @@ export const metadata: Metadata = {
 };
 
 const sources = [
-    {
-        name: "Patchstack Smart Slider 3 Pro analysis",
-        url: "https://patchstack.com/articles/critical-supply-chain-compromise-in-smart-slider-3-pro-full-malware-analysis/",
-    },
-    {
-        name: "Nextend Smart Slider 3 Pro advisory",
-        url: "https://smartslider.helpscoutdocs.com/article/2144-wordpress-security-advisory-smart-slider-3-pro-3-5-1-35-compromise",
-    },
-    {
-        name: "Patchstack EssentialPlugin analysis",
-        url: "https://patchstack.com/articles/critical-supply-chain-compromise-on-20-plugins-by-essentialplugin/",
-    },
-    {
-        name: "WooCommerce core team lead feedback thread",
-        url: "https://www.reddit.com/r/woocommerce/comments/1sqom3t/i_am_a_woocommerce_core_team_lead_advocating_for/",
-    },
-    {
-        name: "WordPress 7.0 release record",
-        url: "https://wordpress.org/news/2026/05/armstrong/",
-    },
-    {
-        name: "WordPress hardening guide",
-        url: "https://developer.wordpress.org/advanced-administration/security/hardening/",
-    },
+    { name: "Patchstack Smart Slider 3 Pro analysis", url: "https://patchstack.com/articles/critical-supply-chain-compromise-in-smart-slider-3-pro-full-malware-analysis/", checked: "December 1, 2026" },
+    { name: "Nextend Smart Slider 3 Pro advisory", url: "https://smartslider.helpscoutdocs.com/article/2144-wordpress-security-advisory-smart-slider-3-pro-3-5-1-35-compromise", checked: "December 1, 2026" },
+    { name: "Patchstack EssentialPlugin analysis", url: "https://patchstack.com/articles/critical-supply-chain-compromise-on-20-plugins-by-essentialplugin/", checked: "December 1, 2026" },
+    { name: "WordPress.org: Protect The Shire", url: "https://wordpress.org/news/2026/06/pts/", checked: "December 1, 2026" },
+    { name: "Wordfence ShapedPlugin advisory", url: "https://www.wordfence.com/blog/2026/06/psa-supply-chain-compromise-targets-shapedplugin-backdoored-pro-plugins-distributed-via-official-channels/", checked: "December 1, 2026" },
+    { name: "WordPress.org automated security review", url: "https://developer.wordpress.org/plugins/wordpress-org/automated-security-review/", checked: "December 1, 2026" },
+    { name: "TeamUpdraft security incident statement", url: "https://teamupdraft.com/blog/security-incident-october-2026/", checked: "December 1, 2026" },
+    { name: "Patchstack UpdraftCentral key compromise", url: "https://patchstack.com/articles/updraftcentral-key-compromise-wordpress-backdoors/", checked: "December 1, 2026" },
+    { name: "Wordfence WP connect advisory", url: "https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold/", checked: "December 1, 2026" },
+    { name: "WP-CLI: wp core verify-checksums", url: "https://developer.wordpress.org/cli/commands/core/verify-checksums/", checked: "December 1, 2026" },
+    { name: "WP-CLI: wp plugin verify-checksums", url: "https://developer.wordpress.org/cli/commands/plugin/verify-checksums/", checked: "December 1, 2026" },
+    { name: "WordPress.org plugin and theme auto-updates", url: "https://wordpress.org/documentation/article/plugins-themes-auto-updates/", checked: "December 1, 2026" },
+    { name: "WordPress hardening guide", url: "https://developer.wordpress.org/advanced-administration/security/hardening/", checked: "December 1, 2026" },
+    { name: "WordPress 7.0 release record", url: "https://wordpress.org/news/2026/05/armstrong/", checked: "December 1, 2026" },
+    { name: "WordPress 7.1.5 security release", url: "https://wordpress.org/news/2026/11/wordpress-7-1-5-release/", checked: "December 1, 2026" },
+    { name: "WooCommerce core team lead feedback thread", url: "https://www.reddit.com/r/woocommerce/comments/1sqom3t/i_am_a_woocommerce_core_team_lead_advocating_for/", checked: "July 24, 2026" },
 ];
 
 const articleSchema = {
@@ -89,7 +83,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/wordpress-april-2026-evidence"),
             description,
             datePublished: "2026-04-23",
-            dateModified: "2026-11-30",
+            dateModified: "2026-12-01",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -104,7 +98,7 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "WordPress evidence",
             inLanguage: "en-US",
-            wordCount: 2590,
+            wordCount: 4880,
             timeRequired: "PT13M",
             about: [
                 { "@type": "Thing", name: "WordPress", sameAs: ["https://wordpress.org/", "https://en.wikipedia.org/wiki/WordPress"] },
@@ -113,7 +107,7 @@ const articleSchema = {
                 { "@type": "Thing", name: "Computer security", sameAs: ["https://en.wikipedia.org/wiki/Computer_security"] },
             ],
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
-            citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
+            citation: sources.map((source) => ({ "@type": "CreativeWork", name: source.name, url: source.url })),
         },
         {
             "@type": "WebPage",
@@ -123,7 +117,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-04-23",
-            dateModified: "2026-11-30",
+            dateModified: "2026-12-01",
             inLanguage: "en-US",
         },
         {
@@ -153,17 +147,18 @@ export default function WordPressAprilEvidencePage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Dated evidence review</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            WordPress Plugin Attacks in April 2026: <span className="italic text-cognac">What Owners Should Check</span>
+                            WordPress Plugin Supply-Chain Attacks: <span className="italic text-cognac">How to Check Your Site</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            In April 2026, two WordPress plugin supply-chain attacks reached sites through normal updates:
-                            a compromised Smart Slider 3 Pro release (3.5.1.35) and backdoored EssentialPlugin plugins. If
-                            your site ran either, updating isn&apos;t enough; check whether the bad version ever ran. Neither
-                            incident means every WordPress site is compromised or should migrate.
+                            To check a WordPress site for a plugin supply-chain attack, compare your plugins and update
+                            history with the published advisories, look for administrators nobody can name, and run a
+                            file integrity check. In April 2026, compromised Smart Slider 3 Pro and EssentialPlugin
+                            releases reached sites through normal updates, so updating alone doesn&apos;t prove a site is
+                            clean.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Patchstack&apos;s two analyses, Nextend&apos;s advisory and the WordPress release record
-                            rechecked October 8, 2026. The Reddit thread was last checked July 24, 2026.
+                            Every source checked December 1, 2026, except the Reddit thread (July 24, 2026). Each
+                            source and its check date is listed under Primary sources.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -216,6 +211,83 @@ export default function WordPressAprilEvidencePage() {
                         ))}
                     </div>
 
+                    <BlogHeader id="fifteen-minute-check">The 15-minute check</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            You can run a first pass from the WordPress dashboard and your host&apos;s control panel
+                            without touching code. It looks for the common signs of a compromise, which security teams
+                            call indicators of compromise. It finds common signs, not every compromise: a careful
+                            attacker hides from simple checks, so a clean result means nothing obvious turned up, not
+                            that the site is safe.
+                        </BlogText>
+                    </div>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 text-lg leading-relaxed text-stone-700">
+                        <li>
+                            <strong>List your plugins.</strong> Open Plugins and note each one, and whether it came from
+                            WordPress.org or was bought from a vendor&apos;s own site. Compare the names and versions with
+                            the advisories on this page: Smart Slider 3 Pro 3.5.1.35, the EssentialPlugin plugins and
+                            the incidents in the timeline below.
+                        </li>
+                        <li>
+                            <strong>Check your administrators.</strong> Open Users and filter by Administrator. An admin
+                            account you can&apos;t put a name to is the clearest warning sign there is.
+                        </li>
+                        <li>
+                            <strong>Check when plugins updated.</strong> WordPress emails the site owner after automatic
+                            updates, and many hosts keep an activity log. Compare those dates with the dates in each
+                            advisory.
+                        </li>
+                        <li>
+                            <strong>Look at recent files.</strong> In your host&apos;s file manager, sort{" "}
+                            <code>wp-content/uploads</code> by date modified. Uploads should hold images and documents,
+                            so a recent <code>.php</code> file there needs an explanation.
+                        </li>
+                        <li>
+                            <strong>Ask for a file integrity check.</strong> Your host or developer can run two WP-CLI
+                            commands:{" "}
+                            <a href="https://developer.wordpress.org/cli/commands/core/verify-checksums/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">wp core verify-checksums</a>{" "}
+                            compares your WordPress core files with WordPress.org&apos;s checksums, and{" "}
+                            <a href="https://developer.wordpress.org/cli/commands/plugin/verify-checksums/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">wp plugin verify-checksums --all</a>{" "}
+                            does the same for plugins. Both compare against WordPress.org&apos;s copies, so a plugin
+                            bought from a vendor&apos;s own site has nothing to be checked against there.
+                        </li>
+                        <li>
+                            <strong>Stop if anything turns up.</strong> Don&apos;t start deleting. Use the table below to
+                            decide the next step.
+                        </li>
+                    </ol>
+
+                    <BlogHeader id="triage">What to do with what you find</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Match what you found to a row below. A bad version in your update history means the site was
+                            exposed, not that it was compromised. An unknown administrator, changed core files or
+                            unexplained code in uploads mean you should treat it as a security incident. Finding nothing
+                            is good news, but it isn&apos;t proof.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">What you found</th><th className="p-4">What it may mean</th><th className="p-4">Next step</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">An affected version in your update history, nothing else</td><td className="p-4">The site was exposed; it may or may not have been compromised</td><td className="p-4">Follow the vendor&apos;s advisory, run every check above and keep your logs</td></tr>
+                                <tr><td className="p-4 font-bold">An administrator nobody can name</td><td className="p-4">Likely compromise</td><td className="p-4">Treat it as an incident. Don&apos;t just delete the account; get help (see below)</td></tr>
+                                <tr><td className="p-4 font-bold">Core files that fail the checksum check</td><td className="p-4">Files changed since WordPress.org released them</td><td className="p-4">Keep a copy for evidence, then get help before reinstalling</td></tr>
+                                <tr><td className="p-4 font-bold">Recent PHP files in uploads, or files you can&apos;t explain</td><td className="p-4">Possible dropped code, such as a webshell</td><td className="p-4">Treat it as an incident and get help</td></tr>
+                                <tr><td className="p-4 font-bold">Nothing found</td><td className="p-4">No common signs</td><td className="p-4">Update, keep backups, and repeat the check each quarter</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        We don&apos;t offer incident response or malware cleanup. If you find signs of a compromise, go to a
+                        specialist security firm or your host&apos;s security team. Some security vendors sell cleanup
+                        themselves: Wordfence, for example, says{" "}
+                        <a href="https://www.wordfence.com/blog/2026/06/psa-supply-chain-compromise-targets-shapedplugin-backdoored-pro-plugins-distributed-via-official-channels/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">it offers malware removal to its Care and Response customers</a>.
+                        We don&apos;t endorse any provider.
+                    </BlogText>
+
                     <BlogHeader id="event-one">Record one: Smart Slider 3 Pro</BlogHeader>
                     <BlogText>
                         <a href="https://patchstack.com/articles/critical-supply-chain-compromise-in-smart-slider-3-pro-full-malware-analysis/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack&apos;s published analysis</a> reports that an unauthorized party
@@ -229,8 +301,7 @@ export default function WordPressAprilEvidencePage() {
                         WordPress.org edition was not. It also says installing the malicious build, even briefly,
                         requires compromise response rather than treating an ordinary update as sufficient cleanup.
                         Site owners should follow{" "}
-                        <a href="https://smartslider.helpscoutdocs.com/article/2144-wordpress-security-advisory-smart-slider-3-pro-3-5-1-35-compromise" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Nextend&apos;s own security advisory</a>{" "}
-                        , because the vendor is the authority on what it shipped and what cleanup it requires, and
+                        <a href="https://smartslider.helpscoutdocs.com/article/2144-wordpress-security-advisory-smart-slider-3-pro-3-5-1-35-compromise" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Nextend&apos;s own security advisory</a>, because the vendor is the authority on what it shipped and what cleanup it requires, and
                         use qualified incident response for material systems.
                     </BlogText>
 
@@ -259,7 +330,7 @@ export default function WordPressAprilEvidencePage() {
                         <a href="https://patchstack.com/articles/critical-supply-chain-compromise-on-20-plugins-by-essentialplugin/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack&apos;s analysis of the EssentialPlugin portfolio</a> reports that the
                         vendor changed hands in 2025 and that the new owner introduced
                         malicious code across more than 20 plugins. That analysis says the backdoor was activated on
-                        April 5, 2026. On April 7, the <Link href="/blog/wordpress-plugin-security-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress Plugin</Link> Review team confirmed the attack, closed the
+                        April 5, 2026. On April 7, the WordPress Plugin Review team confirmed the attack, closed the
                         affected directory listings and pushed a forced security update intended to remove the backdoor
                         and warn administrators.
                     </BlogText>
@@ -317,12 +388,14 @@ export default function WordPressAprilEvidencePage() {
                     <div data-speakable="true">
                         <BlogText>
                             Updating a plugin after an attack fixes the code, not what the code already did. When a
-                            malicious release is discovered, the fix is a corrected version of the plugin.
-                            <strong>It doesn&apos;t undo anything the bad version did while it was running.</strong>
-                            If a site received a compromised release and it executed, anything it
-                            established (an added administrator, a file dropped outside the plugin directory, a
-                            scheduled task, a modified core file) survives the update, because none of it lives in
-                            the plugin that just got replaced.
+                            malicious release is discovered, the fix is a corrected version of the plugin.{" "}
+                            <strong>It doesn&apos;t undo anything the bad version did while it was running.</strong>{" "}
+                            If a compromised release ran on your site, whatever it set up survives the update.
+                        </BlogText>
+                        <BlogText>
+                            That could be an added administrator, a file dropped outside the plugin directory, a
+                            scheduled task or a modified core file. None of it lives in the plugin that just got
+                            replaced.
                         </BlogText>
                         <BlogText>
                             So the update is necessary and it is not evidence. The question a site owner actually
@@ -341,59 +414,153 @@ export default function WordPressAprilEvidencePage() {
                         <InsightBox variant="warning">
                             If any of those turn up something, <strong>treat it as a security incident, not a plugin problem.</strong> Confirmed persistence is not reliably
                             fixed by deleting what you found, because you are working from the indicators you happened
-                            to notice. Restoring from a backup taken before the affected window, or bringing in someone
-                            who does remediation for a living, is the appropriate response. We do not offer incident
-                            response, and a rebuild is not a substitute for it: <strong>migrating a compromised site
+                            to notice. Restoring from a backup taken before the affected window, or going to a specialist
+                            security firm or your host&apos;s security team, is the appropriate response. We don&apos;t offer
+                            incident response, and a rebuild is not a substitute for it: <strong>migrating a compromised site
                             can carry the compromise across.</strong>
                         </InsightBox>
                     </div>
 
-                    <BlogHeader id="event-three">Record three: WooCommerce public feedback</BlogHeader>
-                    <BlogText>
-                        On April 20, {" "}
-                        <a href="https://www.reddit.com/r/woocommerce/comments/1sqom3t/i_am_a_woocommerce_core_team_lead_advocating_for/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">a Reddit poster identifying themselves as a WooCommerce core team lead</a>{" "}
-                        said they were seeking clearer public feedback and were not writing in an official capacity. The post
-                        summarized themes the author had observed: plugin fatigue, fear that updates may break a store
-                        and performance complaints. It then asked users to turn those broad themes into specific,
-                        actionable examples.
-                    </BlogText>
-                    <BlogText>
-                        Read that as a request for detail, not as an admission. The author
-                        did not state that all stores use a certain number of plugins, that WooCommerce cannot perform
-                        or that migration is the official recommendation. The discussion contains individual opinions
-                        and experiences. Those comments can generate questions, but they are not a representative
-                        performance or conversion study.
-                    </BlogText>
-
-                    <BlogHeader id="questions">Questions the WooCommerce thread suggests</BlogHeader>
+                    <BlogHeader id="after-april">After April: what happened next</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            A single public post is a prompt for questions, not evidence about your store. These are the questions worth putting to your own installation before treating one person&apos;s account of a platform as a finding about it.
+                            Supply-chain attacks on WordPress plugins didn&apos;t stop in April. Since then, attackers
+                            have backdoored commercial plugins through a vendor&apos;s own update channel, and
+                            WordPress.org has added a release hold and an automated security review. Every entry below
+                            links to the advisory or announcement itself. We left out anything we couldn&apos;t open and
+                            check.
+                        </BlogText>
+                    </div>
+                    <ul className="my-6 space-y-4 border-l-2 border-cognac/30 pl-6 text-lg leading-relaxed text-stone-700">
+                        <li>
+                            <strong>June 5, 2026.</strong> WordPress.org announced{" "}
+                            <a href="https://wordpress.org/news/2026/06/pts/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Protect The Shire</a>, including a
+                            cooldown of up to 24 hours before new plugin and theme releases go out through
+                            auto-updates.
+                        </li>
+                        <li>
+                            <strong>June 16, 2026.</strong>{" "}
+                            <a href="https://www.wordfence.com/blog/2026/06/psa-supply-chain-compromise-targets-shapedplugin-backdoored-pro-plugins-distributed-via-official-channels/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wordfence reported</a>{" "}
+                            that attackers compromised ShapedPlugin&apos;s build and distribution pipeline and put a
+                            backdoor into Pro plugin releases sent through its licensed update channel
+                            (CVE-2026-10735). The free plugins on WordPress.org weren&apos;t affected.
+                        </li>
+                        <li>
+                            <strong>September 9, 2026.</strong> WordPress.org published its{" "}
+                            <a href="https://developer.wordpress.org/plugins/wordpress-org/automated-security-review/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">automated security review</a>:
+                            each release is scanned during the cooldown, and releases above a risk threshold are
+                            blocked from the update API.
+                        </li>
+                        <li>
+                            <strong>October 19, 2026.</strong>{" "}
+                            <a href="https://teamupdraft.com/blog/security-incident-october-2026/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">TeamUpdraft disclosed</a>{" "}
+                            that an attacker took over an administrator account on teamupdraft.com and downloaded a
+                            copy of its customer database. The same day,{" "}
+                            <a href="https://patchstack.com/articles/updraftcentral-key-compromise-wordpress-backdoors/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Patchstack reported</a>{" "}
+                            that stolen UpdraftCentral keys were being used to install backdoor plugins on connected
+                            sites.
+                        </li>
+                        <li>
+                            <strong>November 22, 2026.</strong>{" "}
+                            <a href="https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wordfence reported</a>{" "}
+                            that an attacker pushed backdoored releases of six WP connect plugins. WordPress.org&apos;s
+                            new safeguards stopped them: the backdoored versions were never released to sites, and all
+                            six plugins were closed that evening.
+                        </li>
+                    </ul>
+                    <BlogText>
+                        This affects your update policy. WordPress.org&apos;s hold and review cover releases
+                        sent through its own update system. The Smart Slider 3 Pro and ShapedPlugin releases came
+                        through the vendors&apos; own update channels, which those checks don&apos;t cover.
+                    </BlogText>
+
+                    <BlogHeader id="plugin-checklist">A plugin risk checklist</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Each plugin is code someone else can change on your site, so review them the way you&apos;d
+                            review any supplier. Six questions cover most of the risk: who maintains it, whether it has
+                            changed hands, where you got it, whether you still use it, who can install plugins, and
+                            whether it has open vulnerabilities.
                         </BlogText>
                     </div>
                     <BlogList
                         items={[
-                            "Which required capabilities are absent from core and which extensions provide them?",
-                            "Which update caused a regression, under which configuration, and how was it reproduced?",
-                            "Is the slow journey storefront, cart, checkout, account, admin or scheduled processing?",
-                            "Which extension, query, remote request or resource limit contributes measured time?",
-                            "Would a supported configuration, better extension or in-platform repair solve the issue?",
-                            "What additional operating cost and system boundaries would headless or migration add?",
+                            "Is it still maintained? Check the last update date on its WordPress.org page or the vendor's changelog. An abandoned plugin gets no security fixes.",
+                            "Has it changed hands? EssentialPlugin was sold in 2025 and the backdoor was switched on in April 2026, months later. A new author name, a rebrand or a sudden change in the changelog is worth a look.",
+                            "Where did it come from? Use WordPress.org or the vendor's own site. Never install nulled plugins, the pirated copies of paid plugins passed around for free.",
+                            "Do you still use it? Delete plugins you don't use. A deactivated plugin's files still sit on your server.",
+                            "Who can install plugins? Apply least privilege: keep administrator accounts to the people who need them, and turn on two-factor authentication for each one.",
+                            "Does it have an open CVE? Check the plugin against a public vulnerability database before you install it and at each quarterly review.",
                         ]}
                     />
                     <BlogText>
-                        Each of those questions has a longer answer elsewhere on this site:{" "}
-                        <Link href="/blog/woocommerce-too-slow" className="text-cognac hover:underline">how to diagnose a slow WooCommerce store</Link>,{" "}
-                        <Link href="/blog/what-is-headless-commerce" className="text-cognac hover:underline">what headless commerce actually involves</Link>, and our{" "}
+                        WordPress&apos;s own{" "}
+                        <a href="https://developer.wordpress.org/advanced-administration/security/hardening/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">hardening guide</a>{" "}
+                        says to keep plugins updated, avoid untrusted sources and use two-step authentication. For
+                        the longer version, read our{" "}
+                        <Link href="/blog/wordpress-plugin-security-2026" className="text-cognac hover:underline">WordPress plugin security guide</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="update-policy">Should plugin auto-updates be on?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            For most small sites, yes, with backups you can restore.{" "}
+                            <a href="https://wordpress.org/documentation/article/plugins-themes-auto-updates/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress.org's own guide</a>{" "}
+                            says to always update plugins to stay secure, and to make sure you can roll back before
+                            turning auto-updates on. The catch is that a compromised release arrives as fast as a
+                            fix does, which is what happened in April.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Your site</th><th className="p-4">Our recommended approach</th><th className="p-4">Why</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">A small brochure site with few plugins</td><td className="p-4">Auto-updates on for WordPress.org plugins, daily backups, and read the update emails</td><td className="p-4">Quick fixes are worth more than the small chance of a bad release, and WordPress.org now holds and reviews each release first</td></tr>
+                                <tr><td className="p-4 font-bold">A business-critical site: a store, bookings or members</td><td className="p-4">Staged updates on a delay: test on a staging site, then apply. Security releases go first</td><td className="p-4">A short wait gives advisories time to appear, and staging catches updates that break checkout</td></tr>
+                                <tr><td className="p-4 font-bold">Any site with paid plugins updated from the vendor</td><td className="p-4">The same staged approach, plus the vendor&apos;s security notices</td><td className="p-4">WordPress.org&apos;s hold and review don&apos;t cover vendor update channels</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        This table is our recommendation, not a WordPress.org rule, and we haven&apos;t set day counts on
+                        purpose: the right delay depends on how much a broken update or a bad release would cost you.
+                    </BlogText>
+
+                    <BlogHeader id="host-waf">What a host or firewall covers</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            A host&apos;s security tools and a web application firewall (WAF) mainly filter attacks
+                            coming into the site. A malicious update is different: your site fetches it itself, from a
+                            source it trusts. So ask your host what it scans for, whether it would spot new code inside
+                            a plugin, and whether you can restore a backup from before a given date.
+                        </BlogText>
+                    </div>
+
+                    <BlogHeader id="event-three">The WooCommerce feedback thread</BlogHeader>
+                    <BlogText>
+                        On April 20, 2026,{" "}
+                        <a href="https://www.reddit.com/r/woocommerce/comments/1sqom3t/i_am_a_woocommerce_core_team_lead_advocating_for/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">a Reddit poster identifying as a WooCommerce core team lead</a>{" "}
+                        asked for specific public feedback, writing in a personal capacity. They listed themes
+                        they&apos;d seen: plugin fatigue, fear that updates break stores, and performance complaints.
+                        It was a request for detail, not an official admission or a study.
+                    </BlogText>
+                    <BlogText>
+                        If your store is slow, start with{" "}
+                        <Link href="/blog/woocommerce-too-slow" className="text-cognac hover:underline">how to diagnose a slow WooCommerce store</Link>,
+                        read{" "}
+                        <Link href="/blog/what-is-headless-commerce" className="text-cognac hover:underline">what headless commerce actually involves</Link>, or see how our{" "}
                         <Link href="/services/woocommerce" className="text-cognac hover:underline">WooCommerce storefront service</Link>{" "}
-                        page for how repair and replatforming are scoped side by side.
+                        scopes repair and replatforming side by side.
                     </BlogText>
 
                     <BlogHeader id="release-context">Post-April release context</BlogHeader>
                     <BlogText>
                         WordPress 7.0 shipped on <a href="https://wordpress.org/news/2026/05/armstrong/" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">May 20, 2026</a>. That matters because an article about April product
-                        concerns should not imply that the platform stopped shipping. Since then,{" "}
-                        <a href="https://wordpress.org/news/2026/10/wordpress-7-1-4/" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">WordPress 7.1.4, a security release, shipped on 28 October 2026</a>.
+                        concerns should not imply that the platform stopped shipping. At our December 1 check, the
+                        latest security release was{" "}
+                        <a href="https://wordpress.org/news/2026/11/wordpress-7-1-5-release/" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">WordPress 7.1.5, released on November 18, 2026</a>.
                         Current platform decisions should use the live release record, current plugin advisories and
                         your actual site inventory, not a frozen crisis narrative.
                     </BlogText>
@@ -511,7 +678,8 @@ export default function WordPressAprilEvidencePage() {
                             <li key={source.url}>
                                 <a href={source.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">
                                     {source.name}
-                                </a>
+                                </a>{" "}
+                                <span className="text-stone-500">(checked {source.checked})</span>
                             </li>
                         ))}
                     </ul>
