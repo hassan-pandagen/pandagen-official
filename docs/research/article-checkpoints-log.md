@@ -160,8 +160,9 @@ then the rest. Request indexing for every URL below once the deploy is live.
 - 1 Dec, incident table: timeline became a sourced table of 7 incidents (Smart Slider, EssentialPlugin,
   OptinMonster/TrustPulse/PushEngage CDN, ShapedPlugin, Rank Math PRO 3.0.123, UpdraftCentral keys, WP
   connect). ARVE (Jul) and BdThemes (Aug) added from the owner's browser copies of the Wordfence
-  posts (Wordfence blocks automated reading): 9 incidents. ShapedPlugin clean versions still say
-  "check the advisory". Quick Page/Post Redirect noted, not counted. Rank Math free-plugin CVEs
+  posts (Wordfence blocks automated reading): 9 incidents. ShapedPlugin versions from Wordfence's
+  vulnerability record (owner's paste): Product Slider Pro <3.5.4, Smart Post Show Pro <4.0.2, Real
+  Testimonials Pro <=3.2.5 unpatched in the record. Quick Page/Post Redirect noted, not counted. Rank Math free-plugin CVEs
   are vulnerabilities, not supply chain.
 
 ## Additions round (1 Dec 2026), after tothbot's "Steve-style" suggestions
