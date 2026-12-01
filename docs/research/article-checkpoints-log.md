@@ -262,10 +262,15 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 
 ## Planned
 
+- Push (owner, 1 Dec 2026): all commits in one push. After the deploy: check a few FAQ pages at
+  360px (no overflow, answers in the page source). Request indexing for wordpress-april-2026-evidence
+  and cheap-web-developer first, then the other 12 in small batches to see which Google picks up
+  first. Check back 14 Dec and 28 Dec against the baselines above: impressions and index status,
+  not only position. Divi is judged only on its own numbers (rule in its entry).
 - Three "from X to Y" migration pages (Steve Toth's suggestion), starting with WordPress to
   Webflow: honest about Webflow, from the team people come to when they leave it.
 - Open with the owner: the care plan's minimum term and how to cancel; Panda Patches' real
-  artwork rules for the workflow exception log; Upwork listings for the gig dataset;
+  artwork rules for the workflow exception log;
   lead-magnet checklist and decision-tree graphic for the rebuild post.
-- Done 1 Dec 2026: 37 old audits archived (docs/research/AUDITS_ARCHIVED.md); outreach prospect
+- Done 1 Dec 2026: Upwork listings (12 builds) added to cheap-web-developer; 37 old audits archived (docs/research/AUDITS_ARCHIVED.md); outreach prospect
   script removed from the public repo (kept privately).
