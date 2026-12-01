@@ -15,11 +15,12 @@ const description =
 export const metadata: Metadata = {
   title: { absolute: `${title} | PandaCodeGen` },
   description,
-  robots: { index: true, follow: true },
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   openGraph: {
     title,
     description,
     type: "article",
+    modifiedTime: details.contentUpdatedOn,
     url: canonicalUrl,
     images: [ogImageForPath("/work/a-step-above-medical")],
   },

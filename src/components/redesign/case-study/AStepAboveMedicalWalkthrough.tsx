@@ -6,7 +6,7 @@ const chapters: WalkthroughChapter[] = [
   {
     id: "website", label: "Course website", title: "Help students find their next class.",
     description: "The website brings courses, locations and upcoming classes together. A student can browse the training available and follow a clear route to reserving a seat.",
-    detail: "The homepage introduces phlebotomy and IV therapy training, with an upcoming-class card showing the course, city, date and tuition. These are course bookings, rather than patient appointments.",
+    detail: "The homepage introduces phlebotomy and IV therapy training, with an upcoming-class card showing the course, city, date and tuition. These are course bookings, not patient appointments.",
     note: "This capture shows an earlier course date. It illustrates the website design, not the current class schedule.",
     shots: [{
       key: "homepage", src: "/work/a-step-above-medical-preview-homepage.png", width: 1912, height: 914,
@@ -65,7 +65,7 @@ export default function AStepAboveMedicalWalkthrough() {
     projectName="A Step Above Medical"
     eyebrow="Inside the medical training management system"
     heading={<>A website for students.<br />A workspace for the team.</>}
-    lead="One system connects the public course website, editable course and location content, and the team's class operations portal. The project is now live. Explore the screens below."
+    lead="A Step Above Medical runs on one system: the public course website, editable course and location content, and the team's class operations portal. The project is now live. Explore the screens below."
     navAriaLabel="Explore the medical training website and portal"
     chapters={chapters}
     handoff="The owner confirmed the project is live on 20 October 2026."

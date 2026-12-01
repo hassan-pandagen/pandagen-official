@@ -26,7 +26,7 @@ const details = MIGRATION_PROJECT_DETAILS.aStepAboveMedical;
 // 19 Nov 2026: wording now says an administrator approves (portal check: all 13 certificates since launch were admin-approved).
 // 18 Nov 2026: certificates are approved by an admin first, then generated and emailed by the
 // portal (portal database check), so the line no longer says they "send themselves".
-const RESULT_LINE = "Students book and pay online. Reminders and class details send themselves, and certificates go out automatically once an ASAM administrator approves the student's completion. The team runs every class from one screen.";
+const RESULT_LINE = "A Step Above Medical's training management system lets students book and pay for classes online. It sends reminders and class details automatically, emails each certificate once an administrator approves the student's completion, and gives the team one screen for every class.";
 // 19 Nov 2026: portal database, by booking date (Pacific), equal 30-day windows. Before, 20 Sep to
 // 19 Oct: 7 paid bookings (7 seats) imported from the old site. After, 20 Oct to 18 Nov: 37 paid
 // online bookings (41 seats; 8 were $150 deposits), excluding 5 staff-added bookings, 6 abandoned
@@ -64,16 +64,16 @@ const PRICE_SIGNAL: string = "";
 // Shared with the page's FAQ schema. Every answer is in the initial HTML.
 export const aStepAboveMedicalFaqs: CaseStudyFaq[] = [
   { question: "Did search visibility increase after the relaunch?", answer: ASAM_SEARCH_EVIDENCE.summary },
-  { question: "Is A Step Above Medical live?", answer: "Yes. The project is live, as confirmed by the owner on 20 October 2026." },
-  { question: "What did you build for A Step Above Medical?", answer: "We rebuilt its medical training website from WordPress with Next.js and a Sanity content editor, and built a separate operations portal using Supabase. The website presents courses, locations and upcoming classes; the portal brings class schedules, student records, payments and certificates into the team's workspace." },
-  { question: "Can the team update courses and locations themselves?", answer: "Yes. The Sanity editor has separate course and location entries with descriptions, durations, photographs and location availability controls. The team can change the content within those fields. New features or changes to how the website works are scoped separately." },
-  { question: "Can staff export the portal's records?", answer: "The portal includes CSV downloads for students, classes, registrations, attendance, payments, certificates and accepted terms. These files open in spreadsheet tools. Uploaded documents are stored separately, and the export screen says each download is recorded in the activity log." },
+  { question: "Is A Step Above Medical live?", answer: "Yes. A Step Above Medical's website and training system went live on 20 October 2026, as confirmed by the owner." },
+  { question: "What did you build for A Step Above Medical?", answer: "We built A Step Above Medical a Next.js course website with a Sanity content editor, replacing its WordPress site, and a separate Supabase operations portal. The website shows courses, locations and upcoming classes. The portal holds class schedules, student records, payments and certificates for the team." },
+  { question: "Can the team update courses and locations themselves?", answer: "Yes. The team updates courses and locations in the Sanity editor, which has separate entries for each with descriptions, durations, photographs and location availability. New features or changes to how the website works are scoped separately." },
+  { question: "Can staff export the portal's records?", answer: "Yes. Staff export the portal's records as CSV files for students, classes, registrations, attendance, payments, certificates and accepted terms, and the files open in spreadsheet tools. Each download is recorded in the activity log. Uploaded documents are stored separately." },
   // 21 Oct 2026: from the owner's answers, relayed by Hassan. She approved naming the business
   // and the phone-number detail.
-  { question: "What did the new system replace?", answer: "On the old WordPress site, a class enquiry came in through a form and the team emailed a Stripe payment link by hand. Certificates were made by hand, and the site recorded students' email addresses but never their phone numbers. Now students book and pay by Stripe directly, receive automatic emails with fees, dates and venue, and give a phone number when they register. Certificates are issued from the portal using a PDF template we designed. The new system also replaced plugins including The Events Calendar and its Pro add-on, Event Tickets, Ninja Forms, WP Mail Logging, Divi and Code Snippets." },
+  { question: "What did the new system replace?", answer: "The new system replaced a manual booking process on the old WordPress site: an enquiry form, a Stripe payment link emailed by hand, and certificates made by hand. Students now book and pay by Stripe directly, get automatic emails with fees, dates and venue, and give a phone number when they register. It also replaced The Events Calendar and its Pro add-on, Event Tickets, Ninja Forms, WP Mail Logging, Divi and Code Snippets." },
   // 5 Nov 2026: TechBullion article, published that day (company-facts GOVERNANCE "Press").
   { question: "Has Hassan discussed this project in the press?", answer: "Yes. Hassan Jamal used it as his example in a TechBullion article, \"16 Keys to Successful Resource Allocation in Software Projects\", published on 5 November 2026. His point: before the build, we checked which services the project already had or could run on free plans, such as Supabase storage, the Sanity editor and Resend for emails, so the budget went into the custom website and portal instead. The article is at https://techbullion.com/16-keys-to-successful-resource-allocation-in-software-projects/." },
-  { question: "What can the team manage in the medical training system?", answer: "The system brings course and location content together with class schedules, student records, instructor assignments, attendance, payments and certificates. The operations portal also has email, account-management and activity-log sections. The public website and the staff workspace support different parts of the same training business." },
+  { question: "What can the team manage in the medical training system?", answer: "The team manages course and location content, class schedules, student records, instructor assignments, attendance, payments and certificates in the medical training system. The operations portal also has email, account-management and activity-log sections." },
 ];
 
 // 21 Oct 2026: what the old WordPress site did and what the new system does, from the owner's
@@ -155,7 +155,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           <WorkCaseLabel className="mb-3">Before and after</WorkCaseLabel>
           <h2 id="asam-before-after" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>What the new system replaced</h2>
           <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>
-            The old WordPress site needed manual work around every booking. The owner confirmed each row below on 21 October 2026.
+            The new system replaced an enquiry form, hand-sent Stripe payment links and hand-made certificates on A Step Above Medical's old WordPress site. The owner confirmed each row below on 21 October 2026.
           </p>
           <div className="mt-6 overflow-x-auto border" style={{ borderColor: T.rule }} tabIndex={0} role="region" aria-label="Before and after table">
             <table className="w-full min-w-[640px] border-collapse text-left text-[15px]">
@@ -202,7 +202,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
             <li>Course, location and class pages your staff can edit without a developer.</li>
             <li>Spreadsheet exports of students, payments, attendance and certificates.</li>
           </ul>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>The A Step Above Medical system does each of these. The workflow below shows how.</p>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>The A Step Above Medical system does each of these, and each one appears in the workflow and screens below.</p>
         </div>
       </section>
       {/* Keep the workflow and detailed proof together before the mid-page booking CTA. */}
@@ -229,6 +229,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
       <section aria-labelledby="asam-not-for" className="px-6 py-10 md:px-10 md:py-16">
         <div className="mx-auto max-w-[1100px]">
           <h2 id="asam-not-for" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>When a custom system isn&apos;t the right fit</h2>
+          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom training management system isn&apos;t the right fit in two cases:</p>
           <ul className="mt-4 max-w-[44rem] list-disc space-y-2 pl-5 text-[16px] leading-[1.6]" style={{ color: T.body }}>
             <li>You run a few classes a month and a ready-made booking tool already takes payment and sends reminders. Keep the ready-made tool.</li>
             <li>You need patient records or clinical workflows. This project is a training school, not a clinic, and patient records need a separate privacy and compliance assessment before we agree a build.</li>

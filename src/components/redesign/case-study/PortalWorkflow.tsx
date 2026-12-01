@@ -15,7 +15,7 @@ const workflows = {
     ],
   },
   medical: {
-    intro: "Routine booking and class administration runs automatically, with items needing a human brought into one Needs attention list.",
+    intro: "The portal runs routine booking and class administration automatically and puts anything that needs a person in one Needs attention list.",
     steps: ["Booking", "Registration", "Class preparation", "Attendance", "Certificate"],
     items: [
       // 19 Nov 2026: confirmed from the live portal (seats_taken, prevent_overbooking,
