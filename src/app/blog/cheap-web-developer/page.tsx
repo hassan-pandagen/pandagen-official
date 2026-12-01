@@ -245,9 +245,10 @@ export default function CheapWebDeveloperPage() {
           <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
             <table className="w-full min-w-[560px] border-collapse text-sm">
               <caption className="mb-3 text-left text-sm text-stone-500">
-                What 12 Fiverr website listings stated, read by hand on 1 December 2026. 7 regular listings,
-                taken in order from a search with paid ads skipped, and 5 Fiverr Pro listings. Counts show what
-                each listing states, not what a seller might agree to if asked.
+                What 12 Fiverr website listings stated, read by hand on 1 December 2026. Eight were taken in
+                order from a search with paid ads skipped (one of them carried the Pro badge), and we picked 4
+                more Fiverr Pro listings for a higher-price comparison. Counts show what each listing states,
+                not what a seller might agree to if asked.
               </caption>
               <thead>
                 <tr className="bg-stone-100">
@@ -275,6 +276,7 @@ export default function CheapWebDeveloperPage() {
               "\"From $70\" means one page. The cheapest regular package started at $70 to $80, and 11 of the 12 cheapest packages covered a single page.",
               "A higher price didn't buy a clearer quote. The Pro listings started at $100 to $850, and only one of the five said who owns the code.",
               "The details you need are usually missing, not refused. Ask for ownership, redirects, support days and running costs in the order itself, because the listing rarely states them.",
+              "Three listings contradicted themselves: one gave different revision counts in its FAQ and its package table, one described fewer pages than its own table listed, and one Webflow listing cited a WordPress plugin.",
             ]}
           />
           <BlogText>
@@ -297,7 +299,7 @@ export default function CheapWebDeveloperPage() {
                 </tr>
               </thead>
               <tbody>
-                <tr><td className="p-3 border border-stone-300">States who owns the site at the end</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr><td className="p-3 border border-stone-300">States who owns the code at the end</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
                 <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Lists redirects for an existing site</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
                 <tr><td className="p-3 border border-stone-300">Includes hosting in the price</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
                 <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Gives a support period in days for every package</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
@@ -317,9 +319,15 @@ export default function CheapWebDeveloperPage() {
             ]}
           />
           <BlogText>
+            For a buyer, the instruction is simple. No listing in either sample stated hosting, redirects and
+            code ownership together, so put those three lines in your order message before you pay, and treat a
+            seller who won&apos;t confirm them in writing as a no.
+          </BlogText>
+          <BlogText>
             These are small samples, read by hand, and they describe these 24 listings, not every seller on
-            Fiverr or Upwork. Both sites block automated reading, so nothing was scraped. We name no seller;
-            the raw data is kept with the method so the counts can be checked.
+            Fiverr or Upwork. Both sites block automated reading, so nothing was scraped. We name no seller.
+            The anonymised tables, the date and the exact searches are saved in our research records so the
+            counts can be rechecked.
           </BlogText>
 
           <BlogHeader id="compare-quotes">How to compare two quotes side by side</BlogHeader>
