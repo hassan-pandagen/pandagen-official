@@ -235,12 +235,12 @@ export default function CheapWebDeveloperPage() {
             cheap quote with no exclusions at all usually means nobody has.
           </BlogText>
 
-          <BlogHeader id="what-gigs-promise">What cheap website gigs actually promise: 12 Fiverr listings we read</BlogHeader>
+          <BlogHeader id="what-gigs-promise">What cheap website gigs actually promise: 21 Fiverr and Upwork listings we read</BlogHeader>
           <BlogText>
-            Most cheap website gigs leave the important questions unanswered. We read 12 Fiverr website
-            listings by hand on 1 December 2026: none included hosting in the price, none listed redirects
-            for an existing site, and only one said who owns the code at the end. A support period that
-            applied to every package appeared in 4 of the 12.
+            Most cheap website gigs leave the important questions unanswered. We read 21 website listings by
+            hand on 1 December 2026, 12 on Fiverr and 9 on Upwork: none included hosting in the price, none
+            listed redirects for an existing site, and only one said who owns the code at the end. A support
+            period that applied to every package appeared in 4 of the 21.
           </BlogText>
           <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
             <table className="w-full min-w-[560px] border-collapse text-sm">
@@ -278,8 +278,46 @@ export default function CheapWebDeveloperPage() {
             ]}
           />
           <BlogText>
-            This is a small sample, read by hand, and it describes these 12 listings, not every seller on
-            Fiverr. Both Fiverr and Upwork block automated reading, so nothing was scraped. We name no seller;
+            Upwork&apos;s Project Catalog looked much the same. We read 9 fixed-price WordPress website
+            packages there on the same day, logged out: the first seven results for &quot;wordpress
+            website&quot; and two more opened from related links. None stated who owns the site, none listed
+            redirects, and none included hosting. Every cheapest package covered one or two pages.
+          </BlogText>
+          <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+            <table className="w-full min-w-[420px] border-collapse text-sm">
+              <caption className="mb-3 text-left text-sm text-stone-500">
+                What 9 Upwork Project Catalog website packages stated, read by hand on 1 December 2026. Counts
+                show what each listing states, not what a seller might agree to if asked.
+              </caption>
+              <thead>
+                <tr className="bg-stone-100">
+                  <th className="p-3 text-left border border-stone-300">The listing</th>
+                  <th className="p-3 text-left border border-stone-300">Upwork (9)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td className="p-3 border border-stone-300">States who owns the site at the end</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Lists redirects for an existing site</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr><td className="p-3 border border-stone-300">Includes hosting in the price</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Gives a support period in days for every package</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr><td className="p-3 border border-stone-300">States refund terms beyond Upwork&apos;s own payment protection</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Explains who pays for licences</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr><td className="p-3 border border-stone-300">Cheapest package is one or two pages</td><td className="p-3 border border-stone-300 font-semibold">9</td></tr>
+                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Card shows a star rating, but this project has no reviews</td><td className="p-3 border border-stone-300 font-semibold">2</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <BlogList
+            items={[
+              "\"From $90\" means one or two pages. All 9 started at $90 to $100, and in five of the first seven results an 8-page site cost $500 to $600.",
+              "The star rating on an Upwork card belongs to the seller, not the project. Two of the 9 packages had no reviews of their own, and one seller's profile, recent reviews and portfolio were all social media and video work.",
+              "Price followed the listing, not the work. One seller offered 10 pages for $200 in one listing and 8 pages for $500 in another.",
+              "Every package is paid through Upwork Payment Protection: you fund the project upfront and the seller is paid when you approve the work. None stated refund terms of its own.",
+            ]}
+          />
+          <BlogText>
+            These are small samples, read by hand, and they describe these 21 listings, not every seller on
+            Fiverr or Upwork. Both sites block automated reading, so nothing was scraped. We name no seller;
             the raw data is kept with the method so the counts can be checked.
           </BlogText>
 
