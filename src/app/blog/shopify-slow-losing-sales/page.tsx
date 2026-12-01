@@ -1,6 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Calculator, ChartNoAxesCombined, Gauge, Scale } from "lucide-react";
+import { ArrowLeft, ArrowRight, Calculator, ChartNoAxesCombined, Download, Gauge, Scale } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -8,7 +8,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
@@ -17,7 +17,9 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const SalesImpactAnimation = dynamicImport(() => import("@/components/blog/SalesImpactAnimation"));
 
 const postId = "shopify-slow-losing-sales";
-const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
+const post = blogPosts.find((post) => post.id === postId);
+const postFAQs = post?.faqs ?? [];
+const modifiedDate = post?.lastModified;
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "Slow Shopify Store Losing Sales? Find Where Orders Drop Off";
 const description =
@@ -44,7 +46,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-02-10",
-        modifiedTime: "2026-11-20",
+        modifiedTime: modifiedDate,
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/shopify-slow-losing-sales")],
@@ -81,7 +83,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/shopify-slow-losing-sales"),
             description,
             datePublished: "2026-02-10",
-            dateModified: "2026-11-20",
+            dateModified: modifiedDate,
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -154,7 +156,7 @@ export default function ShopifySlowLosingSalesPage() {
                             change and separate observed results from planning scenarios.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Updated November 20, 2026. Shopify and Google documentation reviewed October 8, 2026.
+                            Shopify and Google documentation reviewed October 8, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -266,8 +268,10 @@ export default function ShopifySlowLosingSalesPage() {
                     <BlogHeader>2. Locate the affected funnel stage</BlogHeader>
                     <BlogText>
                         Shopify&apos;s conversion breakdown distinguishes all sessions, cart additions, reached checkout
-                        and completed checkout. Compare the step that changed across the same route, device, market,
-                        traffic source, product and period as the performance issue.
+                        and completed checkout. Compare the speed and conversion reports over the same dates and use
+                        matching segments, such as device type, where both reports offer the same filter. Treat the
+                        comparison as a clue about where to investigate. Measuring conversion by speed band requires
+                        matching speed and checkout data for individual visits.
                     </BlogText>
                     <BlogList
                         items={[
@@ -328,11 +332,14 @@ export default function ShopifySlowLosingSalesPage() {
                             "Consent or analytics changes that alter what is measured.",
                         ]}
                     />
-
-                    <BlogHeader>4. Build a transparent scenario</BlogHeader>
                     <BlogText>
-                        A planning model can help size a decision before an experiment. Keep every input editable and
-                        state that the result is not realized loss.
+                        Use the <Link href="/blog/shopify-store-speed-optimization#before-you-blame-speed" className="text-cognac hover:underline">Shopify conversion drop checklist</Link> to check what changed before you price a speed fix.
+                    </BlogText>
+
+                    <BlogHeader id="shopify-speed-payback">4. Build a transparent scenario</BlogHeader>
+                    <BlogText>
+                        Estimate how much extra profit a speed fix would need to earn back its cost. Use only the
+                        visits to the pages you plan to improve, then compare a few plausible changes in order rate.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[760px] border-collapse text-left text-sm">
@@ -349,9 +356,34 @@ export default function ShopifySlowLosingSalesPage() {
                         </table>
                     </div>
 
+                    <h3 className="mb-4 mt-10 font-sans text-xl font-bold text-charcoal md:text-2xl">
+                        What would a £2,400 speed fix need to pay for itself?
+                    </h3>
+                    <BlogText>
+                        Suppose your store gets 18,400 visits a month from mobile shoppers who land on product
+                        pages through paid social. Say 1.42% of those visits lead to an order, the average order is £38
+                        and 41% of each sale remains after variable costs. The fix costs £2,400 upfront and £180 a month to run. If
+                        the order rate rises by 0.15 percentage points to 1.57%, the store gets about 28 extra orders
+                        and clears about £250 a month after running costs. That puts estimated payback at 9.6 months.
+                        If the lift is only 0.08 percentage points, the upfront cost runs 40% over budget and running
+                        costs reach £360 a month, the store loses about £131 a month and never recovers the upfront
+                        spend at that rate. A fix that delivers no lift costs £4,560 in year one. Test how much lift
+                        you can realistically expect before committing to the spend.
+                    </BlogText>
+                    <p className="mb-8">
+                        <a
+                            href="/resources/shopify-speed-payback.xlsx"
+                            download
+                            className="inline-flex min-h-11 items-center gap-2 font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cognac"
+                        >
+                            <Download size={18} aria-hidden="true" />
+                            Download the editable Shopify speed payback worksheet (.xlsx)
+                        </a>
+                    </p>
+
                     <BlogHeader>5. Use ranges and sensitivity</BlogHeader>
                     <BlogText>
-                        Calculate conservative, base and adverse cases. Show how the answer changes when eligible
+                        Compare a base case with a zero-lift case and a downside case. Show how the answer changes when eligible
                         traffic, effect size, margin, implementation cost or maintenance changes. The model is useful
                         when it reveals which assumption controls the decision, even if no case produces a dramatic
                         payback.
@@ -577,7 +609,7 @@ export default function ShopifySlowLosingSalesPage() {
                         ))}
                     </ul>
 
-                    {postFAQs.length > 0 && <FAQAccordion faqs={postFAQs} />}
+                    {postFAQs.length > 0 && <BlogFaq faqs={postFAQs} />}
                     <TopicUpLink postId={postId} />
 
                     <RelatedPosts currentPostId={postId} />

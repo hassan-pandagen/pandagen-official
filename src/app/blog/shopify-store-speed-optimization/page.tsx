@@ -7,7 +7,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
-import { FAQAccordion } from "@/components/ui/FAQAccordion";
+import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { spec, asOf } from "@/data/spec-facts";
 import type { Metadata } from "next";
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         description: "Measure real Shopify performance by template, diagnose themes, apps, images, scripts, and fonts, then choose a controlled optimization or headless plan.",
         type: "article",
         publishedTime: "2026-05-12T00:00:00-05:00",
-        modifiedTime: "2026-11-20T00:00:00-05:00",
+        modifiedTime: "2026-11-29T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/shopify-store-speed-optimization",
         images: [ogImageForPath("/blog/shopify-store-speed-optimization")],
@@ -67,7 +67,7 @@ const articleSchema = {
             "description": "A practical Shopify speed optimization guide covering field and lab data, Core Web Vitals, themes, apps, images, scripts, and headless decisions.",
             "image": ogImageUrlForPath("/blog/shopify-store-speed-optimization"),
             "datePublished": "2026-05-12T00:00:00-05:00",
-            "dateModified": "2026-11-20T00:00:00-05:00",
+            "dateModified": "2026-11-29T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -114,7 +114,7 @@ const articleSchema = {
             "name": "Shopify Store Speed Optimization: What Actually Works (2026)",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-05-12T00:00:00-05:00",
-            "dateModified": "2026-11-20T00:00:00-05:00",
+            "dateModified": "2026-11-29T00:00:00-05:00",
             "inLanguage": "en-US",
         },
         {
@@ -466,6 +466,27 @@ export default function ShopifySpeedOptimizationPage() {
                                 A higher plan tier buys you more staff accounts, lower card rates and, on Plus, full checkout customization. It doesn&apos;t buy your theme a faster rendering model.
                             </BlogQuote>
 
+                            <BlogHeader id="before-you-blame-speed">Before you blame speed for a drop in sales</BlogHeader>
+                            <BlogText>
+                                Find where shoppers started dropping out. Did fewer people add something to their cart,
+                                reach checkout, or finish paying? Use the same date ranges and match segments such as
+                                device or traffic source wherever both reports offer the same filter. Then check what
+                                else changed around the time the drop started.
+                            </BlogText>
+                            <BlogList items={[
+                                "Price, promotions and shipping. Check whether a discount ended, prices rose, or the free-shipping threshold moved.",
+                                "Stock and products. Check whether a best-seller went out of stock or the products you promoted changed.",
+                                "Traffic mix. Compare where visitors came from before and after the drop. Check whether a campaign ended or brought in a different audience.",
+                                "Seasonality. Look for a comparable week or selling period, accounting for holidays and promotions.",
+                                "Cart and checkout. On a phone, try adding a product, applying a discount and getting a shipping quote. Record exactly where anything stalls or fails.",
+                                "Tracking. Check whether an analytics tag or consent setting changed. Compare trends across reports using the same dates and check how each report counts visits.",
+                            ]} />
+                            <BlogText>
+                                If something changed at the same time, account for it before estimating what speed work
+                                could recover. If you can reproduce a slow step, test one fix on that step and track
+                                whether more shoppers get through it.
+                            </BlogText>
+
                             <BlogHeader>A Controlled Shopify Optimization and Migration Plan</BlogHeader>
 
                             <div className="space-y-4 my-6">
@@ -490,7 +511,7 @@ export default function ShopifySpeedOptimizationPage() {
                             <BlogHeader>Does Shopify speed work pay for itself?</BlogHeader>
 
                             <BlogText>
-                                Sometimes, and only your own numbers can tell you. Don&apos;t apply a universal conversion percentage to store revenue and call the result proven ROI. Define the intervention, date, affected templates, traffic mix, conversion event, attribution window, and confounders. Compare performance distributions and business metrics before and after the release, or run a controlled experiment when traffic and tooling permit. Our notes on <Link href="/blog/shopify-slow-losing-sales" className={sourceLink}>how a speed change relates to conversion rate</Link> and on <Link href="/blog/shopify-slow-losing-sales" className={sourceLink}>reading a slow store against its sales data</Link> set out the confounders to control for.
+                                Sometimes, and only your own numbers can tell you. Don&apos;t apply a universal conversion percentage to store revenue and call the result proven ROI. Define the intervention, date, affected templates, traffic mix, conversion event, attribution window, and confounders. Compare performance distributions and business metrics before and after the release, or run a controlled experiment when traffic and tooling permit. Use the <Link href="/blog/shopify-slow-losing-sales#shopify-speed-payback" className={sourceLink}>Shopify speed payback example and worksheet</Link> to estimate how many extra orders would cover the cost of a fix.
                             </BlogText>
 
                             <BlogText>
@@ -538,7 +559,7 @@ export default function ShopifySpeedOptimizationPage() {
 
                         </div>
 
-                        <FAQAccordion faqs={postFAQs} />
+                        <BlogFaq faqs={postFAQs} />
 
                         <div className="mt-8 mb-4">
                             <h2 className="text-xl font-bold text-charcoal mb-4">Related Articles</h2>
