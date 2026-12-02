@@ -96,14 +96,18 @@ export function PricingPreview() {
       <div className={s.sectionHead}><div><p className={s.eyebrow}>02 / The agreement</p><h2 className={s.heading}>The useful detail{" "}<br /><span className={v.sectionAccent}>is in writing.</span></h2></div><p>The starting price starts a conversation. The approved proposal is where the deliverables, exclusions, payment dates, third-party fees and acceptance checks become specific.</p></div>
       <div className={s.numberGrid}>
         <div className={s.numberItem}><span className={s.eyebrow}>Before work</span><strong>Scope.</strong><p>We list pages, content, integrations, responsibilities and what is outside the build.</p></div>
-        <div className={s.numberItem}><span className={s.eyebrow}>Before handover</span><strong>Checks.</strong><p>{fact("Performance acceptance")}</p></div>
+        <div className={s.numberItem}><span className={s.eyebrow}>Before handover</span><strong>Checks.</strong><p>We test the agreed pages, forms and connections, and record the speed checks before handover.</p><details className={v.measurement}><summary>How we measure performance</summary><p>{fact("Performance acceptance")}</p></details></div>
         <div className={s.numberItem}><span className={s.eyebrow}>After launch</span><strong>Control.</strong><p>{fact("Ownership on handover")} Support and hosting are agreed separately.</p></div>
       </div>
-      <div className={s.proof} style={{ marginTop: 54 }}><strong>Ongoing costs{" "}<br />and ownership.</strong><p>{fact("Ongoing services")} {fact("Hosting")}</p></div>
+      <div className={v.costComparison} aria-label="Build costs, monthly plans and provider bills">
+        <div className={v.costRow}><div><span className={s.eyebrow}>One-time</span><h3>Your build</h3></div><p>Custom websites from <PriceAmount value="$1,500" />. Website and operations systems from <PriceAmount value="$10,000" />. Your written proposal sets the fixed price, inclusions and payment stages.</p></div>
+        <div className={v.costRow}><div><span className={s.eyebrow}>Optional monthly plan</span><h3>Care and growth</h3></div><div><p>Website Care &amp; SEO from <PriceAmount value="$500" /> a month. SEO + Google Ads from <PriceAmount value="$1,300" /> a month.</p><details className={v.measurement}><summary>What the plans include</summary><p>{fact("Ongoing services")}</p></details></div></div>
+        <div className={v.costRow}><div><span className={s.eyebrow}>Provider bills</span><h3>Hosting and other services</h3></div><div><p>{fact("Hosting")}</p><p>Any database, email, paid software or other provider charges are itemised in your proposal. Google Ads spend is paid directly to Google, separately from our plan fee.</p></div></div>
+      </div>
     </div></section>
 
     <section id="questions" className={s.section} style={{ scrollMarginTop: 110 }}><div className={s.wrap}>
-      <div className={s.sectionHead}><div><p className={s.eyebrow}>03 / Questions</p><h2 className={s.heading}>Before you{" "}<br />commit.</h2></div><p>Answers are kept visible so you can read the conditions as well as the headline.</p></div>
+      <div className={s.sectionHead}><div><p className={s.eyebrow}>03 / Questions</p><h2 className={s.heading}>Before you{" "}<br />commit.</h2></div><p>Open a question to read the details behind the starting prices.</p></div>
       <FaqRows faqs={pricingPageFaqs().map(({ q, a }) => ({ question: q, answer: a }))} />
       <div className={s.heroActions} style={{ marginTop: 30 }}><QuoteModalButton cta="pricing_preview_close" location="pricing" className={s.button}>Talk to the founders ↗</QuoteModalButton><a className={s.textLink} href="#questions">Read all pricing questions ↓</a></div>
     </div></section>
