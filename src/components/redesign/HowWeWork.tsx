@@ -59,19 +59,20 @@ export default function HowWeWork() {
         <h2 id="how-title" className="mt-5 max-w-[18ch]" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(2rem, 3.6vw, 3.6rem)", lineHeight: 1, letterSpacing: "-0.02em" }}>
           The terms, <HeadingEmphasis text="before we build." onDark />
         </h2>
-        {/* 22 Nov 2026, journey review: two columns and smaller type took this from about
-            2.4 screens to about one; the terms themselves are unchanged. */}
-        <ul className="how-list mt-8 grid border-t md:mt-10 md:grid-cols-2 md:gap-x-12" style={{ borderColor: T.onDarkRule }}>
-          {rows.map(({ label, Icon, text }) => (
-            <li key={label} className="how-row flex items-start gap-4 border-b py-4 md:py-5" style={{ borderColor: T.onDarkRule }}>
-              <Icon className="mt-1 h-5 w-5 shrink-0" aria-hidden="true" strokeWidth={1.5} />
-              <span>
-                <span className="block text-[19px] font-semibold md:text-[21px]">{label}</span>
-                <span className="mt-1 block max-w-[38rem] text-[16px] leading-[1.55] md:text-[17px]">{text}</span>
-              </span>
+        <ul className="mt-7 grid gap-6 md:grid-cols-3">
+          {[rows[2], rows[3], rows[5]].map(({ label, Icon, text }) => (
+            <li key={label} className="border-t pt-4" style={{ borderColor: T.onDarkRule }}>
+              <Icon size={22} aria-hidden="true" /><h3 className="mt-3 text-lg font-semibold">{label}</h3>
+              <p className="mt-2 text-base leading-relaxed" style={{ color: T.onDarkQuiet }}>{text}</p>
             </li>
           ))}
         </ul>
+        <details className="mt-7 border-t pt-4" style={{ borderColor: T.onDarkRule }}>
+          <summary className="w-fit cursor-pointer py-2 font-semibold underline underline-offset-4">Read the full project commitments</summary>
+          <ul className="mt-4 grid gap-5 md:grid-cols-2">
+            {rows.filter((_, i) => ![2, 3, 5].includes(i)).map(({ label, text }) => <li key={label}><h3 className="font-semibold">{label}</h3><p className="mt-1 text-base leading-relaxed" style={{ color: T.onDarkQuiet }}>{text}</p></li>)}
+          </ul>
+        </details>
       </div>
       <style>{`
         @media (hover: hover) {
