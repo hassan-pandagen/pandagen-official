@@ -3,6 +3,7 @@ import Link from "next/link";
 import PreviewShell from "@/components/redesign/PreviewShell";
 import QuoteModalButton from "@/components/ui/QuoteModalButton";
 import styles from "./AboutPreview.module.css";
+import { PROJECT_PRACTICES } from "@/data/company-facts";
 
 
 const founders = [
@@ -43,7 +44,7 @@ export default function AboutPreview() {
     </div></section>
 
     <section id="how-we-work" className={styles.processSection} aria-labelledby="process-title"><div className={`${styles.wrap} ${styles.processGrid}`}>
-      <div className={styles.processIntro}><p className={styles.kicker}>03 / How we work</p><h2 id="process-title">No mystery between the first call and handover.</h2><p>Open each step to see what is decided and checked along the way.</p><Link href="/manifesto" className={styles.inlineLink}>Read our scope, acceptance and handover principles</Link></div>
+      <div className={styles.processIntro}><p className={styles.kicker}>03 / How we work</p><h2 id="process-title">No mystery between the first call and handover.</h2><p>Open each step to see what is decided and checked along the way.</p><Link href="/manifesto" className={styles.inlineLink}>Read our scope, acceptance and handover principles</Link><p>{PROJECT_PRACTICES.find((practice) => practice.label === "AI-assisted development")!.value}</p><Link href="/ai-info/team-and-company#working-with-us" className={styles.inlineLink}>Questions about our team, AI tools, security and handover</Link></div>
       <div className={styles.accordion}>{steps.map((step, index) => <details key={step.title} className={styles.step} open={index === 0}><summary><span className={styles.stepNumber}>0{index + 1}</span><span>{step.title}</span><span className={styles.plus} aria-hidden="true">+</span></summary><p>{step.body}</p></details>)}</div>
     </div></section>
 

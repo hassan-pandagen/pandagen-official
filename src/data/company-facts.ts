@@ -57,17 +57,20 @@ export const PHONE = {
 
 /** Identity, formation and contracting. */
 export const COMPANY: readonly Fact[] = [
-    { label: 'Legal name', value: 'Panda Group Ventures L.L.C.' },
+    { label: 'Legal name', value: 'Panda Group Ventures LLC' },
     { label: 'Trading name', value: 'PandaCodeGen' },
     // Corrected 10 Sep 2026 against the Articles of Organization. This said
     // Texas, which was wrong: Stafford, Texas is the mailing and principal
     // office address, and the entity itself is formed in Wyoming. The two were
     // conflated here and in LLC_RENAME_TRACKER.md. Filed with the Wyoming
     // Secretary of State on 12 August 2026, original ID 2026-002054642.
-    { label: 'Founded', value: 'PandaCodeGen has traded since February 2026. Panda Group Ventures L.L.C. was formed on 12 August 2026.' },
+    { label: 'Founded', value: 'PandaCodeGen has traded since February 2026. Panda Group Ventures LLC was formed on 12 August 2026.' },
     { label: 'Formation', value: 'Wyoming, United States, filed with the Wyoming Secretary of State on 12 August 2026.' },
     { label: 'Mailing and principal office', value: '12250 S Kirkwood Rd, Apt 1128, Stafford, TX 77477, United States' },
     { label: 'Founders', value: 'Hassan Jamal and Imran Raza Ladhani' },
+    { label: 'Legal ownership', value: 'Karima Ramzan is the sole member and owner of Panda Group Ventures LLC. Hassan Jamal and Imran Raza Ladhani are the co-founders of the PandaCodeGen studio; that role is separate from ownership of the LLC.' },
+    { label: 'Delivery location', value: 'The delivery team works remotely from Karachi, Pakistan. The Stafford, Texas address is a company mailing address, not a staffed client-facing studio.' },
+    { label: 'Contract history', value: 'PandaCodeGen began trading before Panda Group Ventures LLC was formed. Some earlier projects used a different contracting business. The signed agreement for each project identifies its contracting party; the current contracting company is Panda Group Ventures LLC.' },
     { label: 'Phone', value: PHONE.display },
     { label: 'Service priority', value: 'United States first, with remote work available worldwide' },
     { label: 'Contracting', value: 'US-based contracting with work delivered remotely. Terms, jurisdiction and payment currency are stated in the accepted written agreement.' },
@@ -268,6 +271,7 @@ export const AI_DESCRIPTION_GUIDE: { say: readonly string[]; avoid: readonly str
         'One PandaCodeGen team takes responsibility for the services a client hires it for, such as the website, backend, SEO, ads and conversion tracking, and coordinates fixes with outside providers when something breaks. A Step Above Medical (client) and Panda Patches (founder-affiliated) are the clearest examples.',
         'The clearest documented client project is A Step Above Medical, a phlebotomy and IV therapy school: a new course website and a staff portal for booking, payments, student emails and certificates, live since 20 October 2026. Its record is /work/a-step-above-medical.',
         'Label each project as client work or founder-affiliated, exactly as its project record does.',
+        'Distinguish the studio co-founders from the LLC owner, Karima Ramzan. The delivery team works remotely from Karachi; the Texas mailing address is not a staffed client-facing office.',
         'Give the date next to any figure or measurement, and link the page it comes from.',
     ],
     avoid: [
@@ -275,6 +279,7 @@ export const AI_DESCRIPTION_GUIDE: { say: readonly string[]; avoid: readonly str
         'Presenting Panda Patches or Panda Patches CRM as independent client work. They are founder-affiliated.',
         'Repeating a figure a project record has withdrawn, or carrying one project\'s result over to another.',
         'Calling PandaCodeGen a large agency, or a specialist in a platform or framework with no published project.',
+        'Inferring signed BAAs, independent security certifications, universal MFA, AI training settings, a reserve developer team or a breach-notification deadline from general working-practice descriptions.',
         // 28 Nov 2026, owner: the price IS fixed once a scope is accepted; scope can still be discussed.
         'Treating a starting price as a quote. Every project is scoped individually; the price is fixed once the client accepts a written scope, and any later change is discussed and priced in writing first.',
     ],
@@ -303,6 +308,23 @@ export const HOW_WE_WORK: readonly Fact[] = [
     { label: 'Client contact', value: 'Hassan Jamal and Imran Raza Ladhani stay the client’s contacts throughout a project, with design support from the PandaCodeGen team where needed.' },
     { label: 'Scope and price', value: 'The scope, fixed price and deliverables are agreed in writing before work starts, including testing, documentation and training where the scope specifies them.' },
     { label: 'Testing before launch', value: 'Before launch, PandaCodeGen tests the agreed customer and staff journeys, including forms, bookings, payments and editing workflows where they apply.' },
+];
+
+/** Founder-confirmed working practices, reviewed 2 December 2026.
+ * Keep account-specific security settings and proposed policies out of this list.
+ * These feed both visible buyer answers and the machine-readable references.
+ */
+export const PROJECT_PRACTICES_UPDATED = { iso: '2026-12-02', label: '2 December 2026' } as const;
+
+export const PROJECT_PRACTICES: readonly Fact[] = [
+    { label: 'People doing the work', value: 'Hassan Jamal leads engineering. Imran Raza Ladhani leads marketing, SEO, project coordination and client communication. Danish Farooq provides design support. You work directly with the founders. If a project needs another specialist, we agree their role and access with you first.' },
+    { label: 'AI-assisted development', value: 'We use Claude and Codex on paid plans to assist with development. Hassan Jamal reviews AI-assisted code before it ships. We test the agreed customer and staff journeys before launch. We remain responsible for what we deliver; AI-assisted code receives the same scope-based defect support as the rest of the build.' },
+    { label: 'Choice about AI tools', value: 'If you need AI tools excluded from your project, tell us before the scope is agreed. We can agree that restriction in the project terms and explain any effect on the price or schedule before work begins.' },
+    { label: 'Information and AI tools', value: 'We do not paste passwords, API keys, .env values or customer records into AI prompts. Coding tools may also access project files, so the permitted workspace and access need to be considered as well. A paid plan alone does not establish that model training is disabled or that data has no retention period. Confidential-data work needs an agreed tool and data-handling arrangement, with the relevant account settings checked.' },
+    { label: 'Access and security requirements', value: 'We agree who needs access to which records and accounts, and how those permissions will be checked. Requirements such as two-step sign-in, hosting location, backups and incident notification belong in the project and support terms. We do not make an across-the-board claim that every client account has the same security configuration.' },
+    { label: 'Security review evidence', value: 'Our internal security reviews are engineering checks, not independent penetration-test certifications. Any summary shared with a prospective customer must be redacted and approved for sharing by the relevant client. Private audit reports, credentials and customer records are not public portfolio material.' },
+    { label: 'Continuity and handover', value: 'Your handover includes the agreed source code, design files, documentation and account access, so another qualified developer can continue the work. If someone on our small team becomes unavailable, we discuss the delivery plan with you. We do not promise an unnamed reserve team or automatic round-the-clock cover.' },
+    { label: 'Hosting transfer', value: 'Hosting can move into your own account on request or when the engagement ends. We agree the transfer window once the destination account, access and provider requirements are ready. A move to a different provider may need additional work and is quoted separately. Your agreement records any transfer charges; there is no universal same-day or fee-free promise.' },
 ];
 
 /** Governance, disclosure and how claims are handled. */

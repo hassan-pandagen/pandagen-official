@@ -10,6 +10,7 @@
  * objections on the page rather than only on a call.
  */
 import { POST_LAUNCH_SUPPORT } from "./company-facts";
+import { buyerQuestion } from "./buyer-questions";
 
 export interface PricingFaq {
   q: string;
@@ -17,6 +18,9 @@ export interface PricingFaq {
 }
 
 export const pricingFaqs: PricingFaq[] = [
+  buyerQuestion('project-team'),
+  buyerQuestion('ai-choice'),
+  buyerQuestion('hosting-transfer'),
   {
     // Added 10 Sep 2026, after Starter gained the content editor. The homepage
     // answers "do I need a developer every time". This answers the question that

@@ -11,7 +11,7 @@
 // lives here. A new fact belongs in company-facts.ts, not here.
 // ─────────────────────────────────────────────────────────────────────────────
 
-import { BEST_FIT, COMMERCIAL, COMPANY, GOVERNANCE, HOW_WE_WORK, MIGRATION_CONTROLS, NOT_A_FIT, ORGANIZATION_DESCRIPTION, PHONE, PROJECTS, SERVICES, AI_DESCRIPTION_GUIDE, startingPrice, SUPPORT_CALENDAR_DAYS, type Fact } from './company-facts';
+import { BEST_FIT, COMMERCIAL, COMPANY, GOVERNANCE, HOW_WE_WORK, MIGRATION_CONTROLS, NOT_A_FIT, ORGANIZATION_DESCRIPTION, PHONE, PROJECTS, SERVICES, AI_DESCRIPTION_GUIDE, PROJECT_PRACTICES, startingPrice, SUPPORT_CALENDAR_DAYS, type Fact } from './company-facts';
 import { CLIENT_REVIEWS, reviewQuote } from './reviews';
 import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
 
@@ -23,7 +23,7 @@ const reviewer = (id: string): string => {
     return review.name;
 };
 
-export const AI_REFERENCE_UPDATED = { iso: '2026-11-28', label: '28 November 2026' } as const;
+export const AI_REFERENCE_UPDATED = { iso: '2026-12-02', label: '2 December 2026' } as const;
 
 export interface ReferenceItem {
     label?: string;
@@ -61,6 +61,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
             { label: 'Phone', text: PHONE.display },
             { label: 'Email', text: 'info@pandacodegen.com' },
             { label: 'Key people', text: `Hassan Jamal, co-founder, leads engineering. Imran Raza Ladhani, co-founder, leads marketing. ${value(HOW_WE_WORK, 'Client contact')}` },
+            ...facts(COMPANY, ['Legal ownership', 'Delivery location', 'Contract history']),
             { label: 'Knowledge platforms', text: `The company reference at ${BASE}/ai-info and its sub-pages, the published project records, the blog and the editorial policy. PandaCodeGen publishes its own llms.txt at ${BASE}/llms.txt and this reference as plain text at ${BASE}/llms-full.txt, and builds AI-info pages and llms.txt files for clients where they fit the agreed scope, as it did for A Step Above Medical. ${value(GOVERNANCE, 'Crawl policy')}` },
         ],
     },
@@ -121,6 +122,14 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
         id: 'ownership',
         heading: 'Ownership and handover',
         items: facts(COMMERCIAL, ['Ownership on handover', 'Hosting']),
+    },
+    {
+        id: 'working-with-us',
+        heading: 'Working with PandaCodeGen: people, AI tools and handover',
+        items: [
+            ...PROJECT_PRACTICES.map((practice) => ({ label: practice.label, text: practice.value })),
+            { label: 'Buyer questions', text: 'Plain-language answers about the team, AI-assisted development, security requirements, support and changing developers.', href: '/ai-info/team-and-company#working-with-us' },
+        ],
     },
     {
         id: 'technology',

@@ -34,6 +34,9 @@ const questions = [
   "What support is included?",
   "How is the 90+ performance target checked?",
   "What if the honest answer is that we should not migrate?",
+  "Who will actually build my project?",
+  "Can I ask you not to use AI tools on my project?",
+  "Can the hosting move into my own account?",
 ];
 
 /**

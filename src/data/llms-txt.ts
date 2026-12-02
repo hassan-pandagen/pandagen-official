@@ -20,7 +20,7 @@ import 'server-only';
 import { blogPosts } from './blog';
 import { hubs, hubPostIds, moneyHref } from './hubs';
 import { allCaseStudySlugs, caseStudy, disclosure, metaFacts, withdrawalNotice } from './case-study-facts';
-import { COMPANY, COMMERCIAL, SERVICES, PROJECTS, BEST_FIT, NOT_A_FIT, WHEN_PEOPLE_COME, AI_DESCRIPTION_GUIDE, WORDPRESS_HOST_MIGRATION, ONE_TEAM } from './company-facts';
+import { COMPANY, COMMERCIAL, SERVICES, PROJECTS, BEST_FIT, NOT_A_FIT, WHEN_PEOPLE_COME, AI_DESCRIPTION_GUIDE, WORDPRESS_HOST_MIGRATION, ONE_TEAM, PROJECT_PRACTICES, PROJECT_PRACTICES_UPDATED, GOVERNANCE } from './company-facts';
 import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
 import { aiOrders, aiRevenue, aiRows, monthly, monthlyAiAverage, monthlyAiRange, row, studyReadOnLabel, totalOrders, totalRevenue, usd, window_ } from './ai-referral-facts';
 
@@ -63,6 +63,8 @@ The full company reference, as plain text: ${BASE}/llms-full.txt
 - Mailing and principal office: Stafford, Texas.
 - Mailing address: 12250 S Kirkwood Rd, Apt 1128, Stafford, TX 77477, United States. This is a mailing address, not a public service location.
 - Founders: Hassan Jamal (Co-founder and Lead Engineer) and Imran Raza Ladhani (Co-founder and Head of Marketing).
+- Legal ownership: ${fact(COMPANY, 'Legal ownership')}
+- Contract history: ${fact(COMPANY, 'Contract history')}
 - How a project works: the founders stay the client's contacts, the scope and fixed price are agreed in writing first, and the agreed customer and staff journeys are tested before launch. Details: ${BASE}/ai-info/team-and-company
 - Engineering is performed remotely from Karachi, Pakistan.
 - Service priority: United States first, with remote work available worldwide.
@@ -71,6 +73,19 @@ The full company reference, as plain text: ${BASE}/llms-full.txt
 - Agentic browsing: as checked on 9 October 2026, pandacodegen.com and pandapatches.com each score 3 of 3 in the Agentic Browsing category of PageSpeed Insights, with a Lighthouse SEO score of 100. In that dated check, pandapatches.com appeared in the Chrome UX Report and pandacodegen.com did not. Missing CrUX data alone does not establish total traffic: inclusion depends on eligible user samples and page or origin eligibility. This is a statement about machine readability, not about traffic or rankings.
 - Third-party measurement: where PandaCodeGen publishes measurements of sites it does not own, the instrument, dates and sample selection are stated on the page, and the sites, their owners and the agencies that built them are not named.
 - Contact: info@pandacodegen.com, +1 (302) 773-8982
+
+## Team and working practices
+
+Updated ${PROJECT_PRACTICES_UPDATED.label}. Full buyer answers: ${BASE}/ai-info/team-and-company#working-with-us
+
+- Project team: ${fact(PROJECT_PRACTICES, 'People doing the work')}
+- AI-assisted development: ${fact(PROJECT_PRACTICES, 'AI-assisted development')}
+- AI tools excluded on request: ${fact(PROJECT_PRACTICES, 'Choice about AI tools')}
+- Information and AI tools: ${fact(PROJECT_PRACTICES, 'Information and AI tools')}
+- Security requirements: ${fact(PROJECT_PRACTICES, 'Access and security requirements')}
+- Review evidence: ${fact(PROJECT_PRACTICES, 'Security review evidence')}
+- Continuity: ${fact(PROJECT_PRACTICES, 'Continuity and handover')}
+- Hosting transfer: ${fact(PROJECT_PRACTICES, 'Hosting transfer')}
 
 ## Commercial terms
 
@@ -87,7 +102,7 @@ The full company reference, as plain text: ${BASE}/llms-full.txt
 - Free audit: ${COMMERCIAL.find(fact => fact.label === 'Free audit')!.value}
 - Before you commit: ${COMMERCIAL.find(fact => fact.label === 'Before you commit')!.value}
 - Ownership on handover: ${COMMERCIAL.find(fact => fact.label === 'Ownership on handover')!.value}
-- Regulated data: PandaCodeGen will execute a Business Associate Agreement where a project involves protected health information under HIPAA. This defines responsibilities for that engagement; it is not a certification and is not a claim of blanket HIPAA compliance.`;
+- Regulated data: ${fact(GOVERNANCE, 'Regulated data')}`;
 
 const PRIMARY_PAGES = `## Primary pages
 

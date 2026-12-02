@@ -1,23 +1,23 @@
-import AsamFirstMonthFigures from "@/components/redesign/case-study/AsamFirstMonthFigures";
 import PortalWorkflow from "@/components/redesign/case-study/PortalWorkflow";
+import AsamFirstMonthFigures from "@/components/redesign/case-study/AsamFirstMonthFigures";
 import AsamSearchEvidenceFigure from "@/components/redesign/case-study/AsamSearchEvidenceFigure";
 import Link from "next/link";
-import CalModalButton from "@/components/ui/CalModalButton";
+import Image from "next/image";
+import ServicePreviewEnlarge from "@/components/pages/services/ServicePreviewEnlarge";
 import QuoteModalButton from "@/components/ui/QuoteModalButton";
-import { CAL_BOOKING_URL } from "@/lib/booking";
-import ProjectReview from "@/components/redesign/case-study/ProjectReview";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowDown, Check } from "lucide-react";
+import type { CSSProperties, ReactNode } from "react";
+import styles from "./Design.module.css";
 import PreviewShell from "@/components/redesign/PreviewShell";
 import WorkCaseTitle from "@/components/redesign/case-study/WorkCaseTitle";
 import WorkCaseOpening from "@/components/redesign/case-study/WorkCaseOpening";
 import WorkCasePreview from "@/components/redesign/case-study/WorkCasePreview";
-import WorkCaseFacts from "@/components/redesign/case-study/WorkCaseFacts";
 import WorkCaseLabel from "@/components/redesign/case-study/WorkCaseLabel";
 import AStepAboveMedicalWalkthrough from "@/components/redesign/case-study/AStepAboveMedicalWalkthrough";
 import CaseStudyFaqs, { type CaseStudyFaq } from "@/components/redesign/case-study/CaseStudyFaqs";
 import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 import { CLIENT_REVIEWS } from "@/data/reviews";
-import { ASAM_SEARCH_EVIDENCE } from "@/data/asam-search-evidence";
+import { ASAM_SEARCH_EVIDENCE, ASAM_WEB_SEARCH_COMPARISON } from "@/data/asam-search-evidence";
 import { BODY, DISPLAY, MONO, T } from "@/components/redesign/tokens";
 
 const details = MIGRATION_PROJECT_DETAILS.aStepAboveMedical;
@@ -70,6 +70,7 @@ const TECH_LINE = "The website was rebuilt from WordPress with Next.js and a San
 // figure for a website + operations system ("no starting figure until Imran sets one", 14 Nov), so
 // this stays empty, and hidden, until the owners set one.
 const PRICE_SIGNAL: string = "";
+const CLUTCH_REVIEW = CLIENT_REVIEWS.find(r => r.id === "a-step-above-medical")!;
 const TRUSTPILOT_REVIEW = CLIENT_REVIEWS.find(r => r.id === "a-step-above-medical-trustpilot")!;
 
 // Shared with the page's FAQ schema. Every answer is in the initial HTML.
@@ -104,9 +105,17 @@ const BEFORE_AFTER: [string, string, string][] = [
   ["Page design and custom code", "Divi page builder and the Code Snippets plugin.", "A custom Next.js website, with every code change recorded in GitHub."],
 ];
 
+function SectionHeading({ number, label, id, children }: { number: string; label: string; id: string; children: ReactNode }) {
+  return <header className={styles.sectionHeading}>
+    <p className={styles.eyebrow}><span>{number}</span> {label}</p>
+    <h2 id={id}>{children}</h2>
+  </header>;
+}
+
 export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }: { faqs?: CaseStudyFaq[] }) {
   return (
     <PreviewShell condensed footerLinksOnly>
+      <div className={styles.page} style={{ "--case-paper": T.paper, "--case-surface": T.paperHi, "--case-ink": T.ink, "--case-body": T.body, "--case-quiet": T.quiet, "--case-rule": T.rule, "--case-accent": T.accentText, "--case-dark": T.dark, "--case-on-dark": T.onDark, "--case-muted-dark": T.onDarkQuiet, "--case-dark-accent": T.onDarkAccent } as CSSProperties}>
       <WorkCaseOpening>
         <p className="mb-6 text-[12px] uppercase tracking-[0.12em]" style={{ fontFamily: MONO, color: T.quiet }}>
           <Link href="/work" style={{ color: T.quiet }}>Work</Link> / A Step Above Medical / {details.status}
@@ -116,12 +125,16 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
         <p className="mt-3 max-w-[42rem]" style={{ fontFamily: BODY, fontWeight: 700, color: T.ink, fontSize: "1.4rem", lineHeight: 1.3 }}>
           A complete training management system for a phlebotomy and IV therapy school.
         </p>
-        {/* 18 Nov 2026, Lance: Meta ad traffic lands here, so the opening states the result for a
-            business owner. The technology line moved to the bottom of the page. */}
-        <p className="mt-6 max-w-[44rem] text-[17px] leading-[1.65]" style={{ color: T.body }}>{RESULT_LINE}</p>
-        {/* 1 Dec 2026, Imran: owners' video review near the top, quote under it, measured result beside it. */}
-        <div className="mt-6 grid gap-6 md:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] md:items-start">
-          <figure className="m-0">
+        <p className="mt-6 max-w-[50rem] text-[17px] leading-[1.65]" style={{ color: T.body }}>{RESULT_LINE}</p>
+        <nav className={styles.contents} aria-label="In this case study">
+          <span>Explore the project</span>
+          <a href="#asam-results">Results <ArrowDown size={14} aria-hidden="true" /></a>
+          <a href="#asam-before-after">Before and after <ArrowDown size={14} aria-hidden="true" /></a>
+          <a href="#a-step-above-medical-walkthrough">Inside the system <ArrowDown size={14} aria-hidden="true" /></a>
+          <a href="#case-study-faq-title">Questions <ArrowDown size={14} aria-hidden="true" /></a>
+        </nav>
+        <div id="asam-results" className={styles.results}>
+          <figure className={styles.video}>
             <video
               controls
               playsInline
@@ -147,68 +160,64 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
               </details>
             </figcaption>
           </figure>
-          <div>
-            <p className="text-[12px] uppercase tracking-[0.12em]" style={{ fontFamily: MONO, color: T.quiet }}>What we measured</p>
+          <aside className={styles.measured} aria-labelledby="asam-measured-title">
+            <p className={styles.eyebrow}>The first month</p>
+            <h2 id="asam-measured-title">What we measured</h2>
             <AsamFirstMonthFigures />
-            <div className="mt-6 flex flex-col items-start gap-3">
-              <CalModalButton fallbackHref={CAL_BOOKING_URL} className="cta-solid inline-flex items-center justify-center bg-[#1C1917] px-6 py-3.5 text-[15px] font-medium text-white">Book a 15-minute workflow call</CalModalButton>
-              <a href="#a-step-above-medical-walkthrough" className="text-[14px] font-semibold underline underline-offset-4" style={{ color: T.accentText }}>See how it works ↓</a>
-            </div>
-          </div>
+            <a href="#a-step-above-medical-walkthrough" className={styles.textLink}>See how it works <ArrowDown size={16} aria-hidden="true" /></a>
+          </aside>
         </div>
         {PRICE_SIGNAL && <p className="mt-3 text-[14px]" style={{ color: T.body }}><Link href="/pricing" className="underline underline-offset-4">{PRICE_SIGNAL}</Link></p>}
         <WorkCasePreview src="/work/a-step-above-medical-preview-homepage.png" alt="New A Step Above Medical course website with location navigation and an upcoming IV therapy class" width={1912} height={914} caption="Live client project" />
-        <div className="mt-8 [&>section]:mt-0 [&>section]:p-6">
-          <ProjectReview project="a-step-above-medical" inset />
-        </div>
-        {/* 2 Dec 2026: the owners' Trustpilot review, under the Clutch one. */}
-        <figure className="mt-6 border-l-4 pl-5 md:pl-8" style={{ borderColor: T.accentText }}>
-          <blockquote className="m-0 max-w-[44rem] text-[19px] leading-relaxed" style={{ fontFamily: BODY, color: T.ink }}>&ldquo;{TRUSTPILOT_REVIEW.quote}&rdquo;</blockquote>
-          <figcaption className="mt-3 text-[15px]" style={{ color: T.body }}>
-            <span className="font-semibold">{TRUSTPILOT_REVIEW.name}</span>,{" "}
-            <a href={TRUSTPILOT_REVIEW.href} className="underline underline-offset-4" style={{ color: T.accentText }}>{TRUSTPILOT_REVIEW.platform}, {TRUSTPILOT_REVIEW.date}</a>
-          </figcaption>
-        </figure>
-        <WorkCaseFacts items={[
-          { label: "Status", value: details.status },
-          { label: "Owner confirmation", value: <>{details.progress}, as of <time dateTime={details.confirmedOn}>October 20, 2026</time>.</> },
-        ]} />
+        <section id="client-review" aria-labelledby="client-review-heading" className={styles.reviews}>
+          <header className={styles.reviewHeading}>
+            <div><p className={styles.eyebrow}>Client feedback</p><h2 id="client-review-heading">In the client&apos;s words</h2></div>
+            <p className={styles.liveStatus}><span aria-hidden="true" />{details.status} since <time dateTime={details.confirmedOn}>20 October 2026</time></p>
+          </header>
+          <div className={styles.reviewGrid}>
+            {[CLUTCH_REVIEW, TRUSTPILOT_REVIEW].map(review => <figure key={review.id} className={styles.reviewCard}>
+              <p className={styles.reviewSource}>{review.platform} / {review.date}</p>
+              <blockquote>&ldquo;{review.quote}&rdquo;</blockquote>
+              <figcaption><span>{review.name}</span><a href={review.href}>Read the review on {review.platform} <ArrowRight size={15} aria-hidden="true" /></a></figcaption>
+            </figure>)}
+          </div>
+          <p className={styles.reviewContext}>{CLUTCH_REVIEW.outcomes}</p>
+          <p className={styles.confirmation}>{details.progress}, as of <time dateTime={details.confirmedOn}>October 20, 2026</time>.</p>
+        </section>
       </WorkCaseOpening>
-      {/* 1 Dec 2026, tothbot review: a plain definition and a buyer checklist. Every item is something
-          this system does (PortalWorkflow, ADS_FIX, the CSV FAQ), written as general advice. */}
-      <section aria-labelledby="asam-what-is" className="px-6 py-10 md:px-10 md:py-16">
-        <div className="mx-auto max-w-[1100px]">
-          <h2 id="asam-what-is" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>What is a medical training management system?</h2>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A medical training management system is booking and administration software for a school that teaches clinical skills classes, such as phlebotomy or IV therapy. It handles class registration, card payment, student emails, attendance and certificates in one place, so staff stop sending payment links and making certificates by hand.</p>
-          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>What to look for in one</h3>
-          <ul className="mt-4 max-w-[44rem] list-disc space-y-2 pl-5 text-[16px] leading-[1.6]" style={{ color: T.body }}>
-            <li>Online booking with card payment, where an unpaid checkout only holds a seat for a short time.</li>
-            <li>Confirmation, reminder and class-detail emails that send without staff.</li>
-            <li>Group bookings that still keep a record and signed terms for each attendee.</li>
-            <li>Attendance linked to certificates, with a staff check before a certificate is issued.</li>
-            <li>Payments matched to students and synced to your accounting software, with refunds and transfers kept in the records.</li>
-            <li>Paid bookings reported to your ad platforms from the server, so ads are judged on bookings, not page views.</li>
-            <li>Course, location and class pages your staff can edit without a developer.</li>
-            <li>Spreadsheet exports of students, payments, attendance and certificates.</li>
+      <section aria-labelledby="asam-what-is" className={`${styles.section} ${styles.overview}`}>
+        <div className={styles.container}>
+          <div className={styles.overviewGrid}>
+            <div>
+              <SectionHeading number="01" label="The job to solve" id="asam-what-is">What is a medical training management system?</SectionHeading>
+              <p className={styles.lead}>A medical training management system is booking and administration software for a school that teaches clinical skills classes, such as phlebotomy or IV therapy. It handles class registration, card payment, student emails, attendance and certificates in one place, so staff stop sending payment links and making certificates by hand.</p>
+            </div>
+            <div className={styles.checklistPanel}>
+              <h3>What to look for in one</h3>
+          <ul className={styles.checklist}>
+            <li><Check size={18} strokeWidth={1.8} aria-hidden="true" /><span>Online booking with card payment, where an unpaid checkout only holds a seat for a short time.</span></li>
+            <li><Check size={18} strokeWidth={1.8} aria-hidden="true" /><span>Confirmation, reminder and class-detail emails that send without staff.</span></li>
+            <li><Check size={18} strokeWidth={1.8} aria-hidden="true" /><span>Group bookings that still keep a record and signed terms for each attendee.</span></li>
+            <li><Check size={18} strokeWidth={1.8} aria-hidden="true" /><span>Attendance linked to certificates, with a staff check before a certificate is issued.</span></li>
+            <li><Check size={18} strokeWidth={1.8} aria-hidden="true" /><span>Payments matched to students and synced to your accounting software, with refunds and transfers kept in the records.</span></li>
+            <li><Check size={18} strokeWidth={1.8} aria-hidden="true" /><span>Paid bookings reported to your ad platforms from the server, so ads are judged on bookings, not page views.</span></li>
+            <li><Check size={18} strokeWidth={1.8} aria-hidden="true" /><span>Course, location and class pages your staff can edit without a developer.</span></li>
+            <li><Check size={18} strokeWidth={1.8} aria-hidden="true" /><span>Spreadsheet exports of students, payments, attendance and certificates.</span></li>
           </ul>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>The A Step Above Medical system does each of these, and each one appears in the table, workflow and screens below.</p>
-          {/* 2 Dec 2026, tothbot: "best for" and "not ideal for", together under the checklist. */}
-          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>Who a custom training management system is for</h3>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom training management system suits a school that runs many scheduled classes across several locations and still handles bookings, payments, reminders or certificates by hand. It suits teams that want one portal for schedules, attendance, payments and certificates, and a website they can edit without a developer.</p>
-          <h3 className="mt-8 text-[20px] font-semibold" style={{ color: T.ink }}>Who it isn&apos;t for</h3>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>A custom system isn&apos;t the right fit for a school that runs a few classes a month and already has a ready-made tool taking payment and sending reminders. It also isn&apos;t the template for a clinic that needs patient records or clinical workflows: those need a separate privacy and compliance assessment before we agree a build.</p>
+              <p className={styles.checklistNote}>The A Step Above Medical system does each of these, and each one appears in the table, workflow and screens below.</p>
+            </div>
+          </div>
+          <div className={styles.fitGrid}>
+            <div><p className={styles.eyebrow}>A good fit</p><h3>Who a custom training management system is for</h3><p>A custom training management system suits a school that runs many scheduled classes across several locations and still handles bookings, payments, reminders or certificates by hand. It suits teams that want one portal for schedules, attendance, payments and certificates, and a website they can edit without a developer.</p></div>
+            <div><p className={styles.eyebrow}>When a simpler tool fits</p><h3>Who it isn&apos;t for</h3><p>A custom system isn&apos;t the right fit for a school that runs a few classes a month and already has a ready-made tool taking payment and sending reminders. It also isn&apos;t the template for a clinic that needs patient records or clinical workflows: those need a separate privacy and compliance assessment before we agree a build.</p></div>
+          </div>
         </div>
       </section>
-      {/* 18 Nov 2026, Lance: the before-and-after table sat directly under the client quote. 2 Dec 2026, owner
-          (tothbot): the definition and checklist now come first, then this table. */}
-      <section aria-labelledby="asam-before-after" className="px-6 py-10 md:px-10 md:py-16">
-        <div className="mx-auto max-w-[1100px]">
-          <WorkCaseLabel className="mb-3">Before and after</WorkCaseLabel>
-          <h2 id="asam-before-after" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>What the new system replaced</h2>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>
-            The new system replaced an enquiry form, hand-sent Stripe payment links and hand-made certificates on A Step Above Medical's old WordPress site. The owner confirmed each row below on 21 October 2026.
-          </p>
-          <div className="mt-6 overflow-x-auto border" style={{ borderColor: T.rule }} tabIndex={0} role="region" aria-label="Before and after table">
+      <section aria-labelledby="asam-before-after" className={styles.section}>
+        <div className={styles.container}>
+          <SectionHeading number="02" label="Before and after" id="asam-before-after">What the new system replaced</SectionHeading>
+          <p className={styles.sectionIntro}>The new system replaced an enquiry form, hand-sent Stripe payment links and hand-made certificates on A Step Above Medical&apos;s old WordPress site. The owner confirmed each row below on 21 October 2026.</p>
+          <div className={styles.comparison} tabIndex={0} role="region" aria-label="Before and after table">
             <table className="w-full min-w-[640px] border-collapse text-left text-[15px]">
               <thead style={{ backgroundColor: T.paperHi }}>
                 <tr style={{ color: T.ink }}>
@@ -228,79 +237,105 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
               </tbody>
             </table>
           </div>
-          {/* 19 Nov 2026: from Imran's audit of their Google Ads account. Only confirmed points; the ad
-              amounts aren't published, and Google's old conversion counts are never used. */}
-          <h3 className="mt-10 text-[20px] font-semibold" style={{ color: T.ink }}>Fixing the ads</h3>
-          {/* 2 Dec 2026, tothbot: one idea per paragraph (old conversion, old targeting, new campaigns, server tracking). */}
-          {ADS_FIX.split(/ (?=Their Performance Max|We replaced them|Each paid registration)/).map(part => <p key={part.slice(0, 24)} className="mt-3 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>{part}</p>)}
-          {/* 18 Nov 2026, dev handoff Part B: link into the class registration guide. */}
-          <p className="mt-5 text-[15px]" style={{ color: T.body }}>Weighing software against a custom build? <Link href="/blog/class-registration-software-vs-custom-booking-system" className="font-semibold underline underline-offset-4" style={{ color: T.accentText }}>Class registration software or a custom booking system</Link></p>
         </div>
       </section>
-      {/* Keep the workflow and detailed proof together before the mid-page booking CTA. */}
-      <PortalWorkflow project="medical" />
-      <AStepAboveMedicalWalkthrough />
-      <section id="search-visibility" aria-labelledby="asam-search-title" className="px-6 py-10 md:px-10 md:py-16" style={{ backgroundColor: T.paperHi }}>
-        <div className="mx-auto max-w-[1100px]">
-          <WorkCaseLabel className="mb-3">After launch / Search visibility</WorkCaseLabel>
-          <h2 id="asam-search-title" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.1, color: T.ink }}>More visibility in generative AI search after relaunch.</h2>
-          <p className="mt-4 max-w-3xl text-base leading-relaxed" style={{ color: T.body }}>{ASAM_SEARCH_EVIDENCE.pageSummary}</p>
-          <dl className="mt-6 grid gap-6 sm:grid-cols-2">
-            {ASAM_SEARCH_EVIDENCE.aiSamples.map(sample => <div key={sample.date} className="border-t pt-4" style={{ borderColor: T.rule }}>
-              <dt className="text-sm" style={{ color: T.body }}>Generative AI impressions / <time dateTime={sample.date}>{sample.label}</time></dt>
-              <dd className="mt-2 text-4xl font-semibold" style={{ color: T.accentText }}>{sample.impressions}</dd>
-            </div>)}
-          </dl>
-          <AsamSearchEvidenceFigure />
-          <p className="mt-6 max-w-3xl text-base leading-relaxed" style={{ color: T.body }}>{ASAM_SEARCH_EVIDENCE.webSummary}</p>
-          <p className="mt-4 max-w-3xl text-sm leading-relaxed" style={{ color: T.quiet }}>{ASAM_SEARCH_EVIDENCE.pageNote}</p>
+      <section aria-labelledby="asam-ads-title" className={`${styles.section} ${styles.ads}`}>
+        <div className={`${styles.container} ${styles.adsGrid}`}>
+          <div>
+            <SectionHeading number="03" label="Measuring paid bookings" id="asam-ads-title">How we fixed the Google Ads tracking</SectionHeading>
+            <div className={styles.trackingChange} aria-label="The change in conversion tracking">
+              <p><span>Before</span>Homepage views</p>
+              <ArrowDown size={22} strokeWidth={1.5} aria-hidden="true" />
+              <p><span>Now</span>Paid registrations</p>
+            </div>
+          </div>
+          <div className={styles.adsCopy}>
+            {ADS_FIX.split(/ (?=Their Performance Max|We replaced them|Each paid registration)/).map(part => <p key={part.slice(0, 24)}>{part}</p>)}
+            <p className={styles.relatedGuide}>Weighing software against a custom build? <Link href="/blog/class-registration-software-vs-custom-booking-system">Class registration software or a custom booking system <ArrowRight size={16} aria-hidden="true" /></Link></p>
+          </div>
+        </div>
+      </section>
+      <div className={styles.workflow}><PortalWorkflow project="medical" /></div>
+      <section id="search-visibility" aria-labelledby="asam-search-title" className={`${styles.section} ${styles.search}`}>
+        <div className={styles.container}>
+          <SectionHeading number="04" label="After launch" id="asam-search-title">Search visibility after relaunch.</SectionHeading>
+          <p className={styles.sectionIntro}>The owner&apos;s Search Console reports show more Web search clicks after the 20 October relaunch, alongside higher daily impressions in the Generative AI report. These are different measures, shown separately below.</p>
+          <div className={styles.searchGrid}>
+            <article className={styles.searchPanel} aria-labelledby="asam-web-search-title">
+              <p className={styles.eyebrow}>Web search / matching 30-day periods</p>
+              <h3 id="asam-web-search-title">Clicks from Google Search</h3>
+              <dl className={styles.searchSamples}>
+                {[ASAM_WEB_SEARCH_COMPARISON.before, ASAM_WEB_SEARCH_COMPARISON.after].map((period, index) => <div key={period.start}>
+                  <dt><span>{index === 0 ? "Before relaunch" : "After relaunch"}</span><span>{period.label}</span></dt>
+                  <dd>{period.clicks} <span>clicks</span></dd>
+                </div>)}
+              </dl>
+              <figure className={styles.webFigure}>
+                <Image src={ASAM_WEB_SEARCH_COMPARISON.after.src} alt={ASAM_WEB_SEARCH_COMPARISON.after.alt} width={1502} height={352} sizes="(min-width: 1024px) 520px, (min-width: 768px) calc(100vw - 80px), calc(100vw - 48px)" />
+                <figcaption>
+                  <p>After-launch report: {ASAM_WEB_SEARCH_COMPARISON.after.label}. Blue shows clicks; purple shows impressions on a separate scale.</p>
+                  <div className={styles.evidenceActions}>
+                    <ServicePreviewEnlarge src={ASAM_WEB_SEARCH_COMPARISON.after.src} alt={ASAM_WEB_SEARCH_COMPARISON.after.alt} />
+                    <a href={ASAM_WEB_SEARCH_COMPARISON.before.src} target="_blank" rel="noopener noreferrer">View the before-launch chart<span className="sr-only"> (opens in a new tab)</span></a>
+                  </div>
+                </figcaption>
+              </figure>
+              <p className={styles.evidenceNote}>{ASAM_WEB_SEARCH_COMPARISON.captureNote} The two screenshots use different vertical scales; compare the click totals above.</p>
+            </article>
+            <article className={styles.searchPanel} aria-labelledby="asam-ai-search-title">
+              <p className={styles.eyebrow}>Generative AI / two daily observations</p>
+              <h3 id="asam-ai-search-title">Appearances in AI search features</h3>
+              <dl className={styles.searchSamples}>
+                {ASAM_SEARCH_EVIDENCE.aiSamples.map(sample => <div key={sample.date}>
+                  <dt><span>Generative AI impressions</span><time dateTime={sample.date}>{sample.label}</time></dt>
+                  <dd>{sample.impressions} <span>impressions</span></dd>
+                </div>)}
+              </dl>
+              <AsamSearchEvidenceFigure />
+              <p className={styles.evidenceNote}>These are individual days, not matching period totals. Impressions measure visibility, not visits or bookings.</p>
+            </article>
+          </div>
+          <p className={styles.searchCaveat}>What this tells us: clicks and visibility rose after launch. It does not show that the rebuild alone caused the increase. The site&apos;s content and ad campaigns also changed, and Google Ads spend rose about 27% in the booking comparison period. Paid ad clicks are not included in these Web search totals.</p>
           <Link href="/blog/ai-search-visibility-tracking#measure-ai-search-visibility" className="mt-5 inline-block font-semibold underline underline-offset-4" style={{ color: T.accentText }}>How to measure visibility, visits and enquiries separately</Link>
         </div>
       </section>
-      {/* Invite the visitor to plan a project after the workflow, screens and search evidence. */}
-      <section aria-labelledby="asam-workflow-call" className="px-6 py-10 md:px-10 md:py-14" style={{ backgroundColor: T.dark, color: T.onDark }}>
-        <div className="mx-auto max-w-[1100px]">
-          <h2 id="asam-workflow-call" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.6rem, 2.8vw, 2.2rem)", lineHeight: 1.1 }}>Still managing registrations, reminders and certificates by hand?</h2>
-          <p className="mt-4 max-w-[40rem] text-[16px] leading-[1.6]" style={{ color: T.onDarkQuiet }}>Show us how your training business works today. In a 15-minute call, we&apos;ll identify the steps worth connecting and whether a custom build makes sense.</p>
-          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <CalModalButton fallbackHref={CAL_BOOKING_URL} className="cta-solid inline-flex items-center justify-center bg-[#EBE9E4] px-6 py-3.5 text-[15px] font-medium text-[#1C1917]">Plan a similar system for your business</CalModalButton>
-            <QuoteModalButton cta="asam_workflow_process" location="a-step-above-medical" className="inline-flex items-center justify-center border border-[#EBE9E4] px-6 py-3.5 text-[15px] font-medium text-[#EBE9E4]">Send us your current process</QuoteModalButton>
-          </div>
-        </div>
-      </section>
-      <CaseStudyFaqs faqs={faqs} />
-      <section className="px-6 py-10 md:px-10 md:py-20" style={{ backgroundColor: T.dark, color: T.onDark }}>
-        <div className="mx-auto max-w-[1100px]">
-          <h2 style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(2rem, 3.6vw, 2.8rem)", lineHeight: 1.05 }}>More classes. Less admin for your team.</h2>
-          <p className="mt-4 max-w-[38rem] text-[16px] leading-[1.6]" style={{ color: T.onDarkQuiet }}>Tell us how your students book and pay, and which reminders, certificates or class records your team still handles by hand. We will help you work out the next step for your training business.</p>
-          <div className="mt-8 flex flex-wrap items-center gap-4">
-            <CalModalButton fallbackHref={CAL_BOOKING_URL} className="cta-solid inline-flex items-center justify-center bg-[#EBE9E4] px-6 py-3.5 text-[15px] font-medium text-[#1C1917]">Book a 15-minute workflow call</CalModalButton>
-            <QuoteModalButton cta="asam_closing_requirements" location="a-step-above-medical" className="inline-flex items-center px-2 py-3.5 text-[15px] underline underline-offset-4">Tell us about your training business</QuoteModalButton>
-            <Link href="/services/training-business-websites" className="inline-flex items-center gap-2 text-[15px] underline underline-offset-4">Websites for training businesses <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
-          </div>
-        </div>
-      </section>
-      <section aria-labelledby="asam-built-with" className="px-6 pt-10 md:px-10 md:pt-14">
-        <div className="mx-auto max-w-[1100px] border-t pt-6" style={{ borderColor: T.rule }}>
+      <div className={styles.walkthrough}>
+        <div className={`${styles.container} ${styles.walkthroughLabel}`}><p className={styles.eyebrow}>05 / Inside the build</p></div>
+        <AStepAboveMedicalWalkthrough />
+      </div>
+      <section aria-labelledby="asam-built-with" className={`${styles.section} ${styles.technical}`}>
+        <div className={styles.container}>
           <WorkCaseLabel className="mb-3">How it&apos;s built</WorkCaseLabel>
           <h2 id="asam-built-with" className="sr-only">How the system is built</h2>
           <p className="max-w-[44rem] text-[15px] leading-[1.65]" style={{ color: T.body }}>{TECH_LINE} <a href={details.websiteUrl} target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-4" style={{ color: T.accentText }}>Visit the live website ↗</a></p>
         </div>
       </section>
       {/* 18 Nov 2026, Lance: ad visitors are training businesses, so the practices section is last. */}
-      <section aria-labelledby="asam-similar-systems" className="px-6 py-10 md:px-10 md:py-16">
-        <div className="mx-auto max-w-[1100px]">
+      <section aria-labelledby="asam-similar-systems" className={`${styles.section} ${styles.related}`}>
+        <div className={styles.container}>
           <WorkCaseLabel className="mb-3">For your business</WorkCaseLabel>
           <h2 id="asam-similar-systems" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(1.8rem, 3.2vw, 2.5rem)", lineHeight: 1.05, color: T.ink }}>Could a similar system work for your practice?</h2>
-          <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>
+          <div className={styles.relatedColumns}><p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>
             We can build websites and booking and administration systems for med spas, aesthetic and skin clinics, independent medical centres, dental practices, physiotherapy clinics and optometry practices. Depending on your workflow, the scope can include service pages your team can edit, appointment requests or bookings, payments, reminders and a staff portal, with connections to the tools you already use.
           </p>
           <p className="mt-4 max-w-[44rem] text-[16px] leading-[1.65]" style={{ color: T.body }}>
             A Step Above Medical demonstrates our work for a training provider. For a practice, we scope the records, staff permissions, integrations and privacy requirements around its own services and country. Patient records and clinical workflows require a separate assessment before we agree the build.
           </p>
+          </div>
           <Link href="/services/medical-website-design" className="mt-5 inline-flex items-center gap-2 text-[15px] font-semibold underline underline-offset-4" style={{ color: T.accentText }}>Explore websites and systems for your practice <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
         </div>
       </section>
+      <div className={styles.faqs}><CaseStudyFaqs faqs={faqs} /></div>
+      <section id="asam-workflow-call" aria-labelledby="asam-closing-title" className={`${styles.section} ${styles.closing}`}>
+        <div className={`${styles.container} ${styles.closingGrid}`}>
+          <div><p className={styles.eyebrow}>For training businesses</p><h2 id="asam-closing-title">More classes. Less admin for your team.</h2></div>
+          <div><p>Tell us how your students book and pay, and which reminders, certificates or class records your team still handles by hand. We will help you work out the next step for your training business.</p>
+            <QuoteModalButton cta="asam_closing_requirements" location="a-step-above-medical" className={styles.primaryAction}>Tell us about your training business <ArrowRight size={18} strokeWidth={1.8} aria-hidden="true" /></QuoteModalButton>
+            <Link href="/services/training-business-websites" className={styles.closingLink}>Explore websites for training businesses <ArrowRight size={16} aria-hidden="true" /></Link>
+          </div>
+        </div>
+      </section>
+      </div>
     </PreviewShell>
   );
 }
