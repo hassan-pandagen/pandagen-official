@@ -58,6 +58,9 @@ export default function ServicesGroups() {
         <h2 id="services-groups-title" className="mt-4 max-w-[24ch]" style={{ fontFamily: DISPLAY, fontWeight: 700, color: T.ink, fontSize: "clamp(2rem, 3.6vw, 3.6rem)", lineHeight: 1.05, letterSpacing: "-0.02em" }}>
           Find your kind of project.
         </h2>
+        <p data-home-summary className="mt-5 max-w-[56rem] text-[18px] leading-relaxed" style={{ color: T.body }}>
+          PandaCodeGen builds websites, online stores and business systems that connect your customers to the people and processes behind your business. Start with what you want to improve.
+        </p>
         <div className="mt-8 grid gap-4 lg:grid-cols-3">
           {GROUPS.map(({ title, icon: Icon, featured, body, links, more }) => (
             <article

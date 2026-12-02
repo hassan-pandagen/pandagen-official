@@ -6,7 +6,6 @@ import PreviewShell from "@/components/redesign/PreviewShell";
 import { CAL_BOOKING_URL } from "@/lib/booking";
 import actions from "@/components/redesign/SalesActions.module.css";
 import SystemProof from "@/components/redesign/SystemProof";
-import BusinessSummary from "@/components/redesign/BusinessSummary";
 import { monthly, monthlyAiAverage } from "@/data/ai-referral-facts";
 import { HOME_HEADLINE, HOME_INTRO } from "@/data/home-content";
 import PaperShader from "@/components/visual/PaperShader";
@@ -172,18 +171,14 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
       {/* 22 Nov 2026, journey review: services moved from screen 14 to third, as one compact
           block; reviews moved up to follow the checklist. */}
       <ServicesGroups />
-      {/* Answer-first summary; it must stay in the first 30% of the page for
-          extraction, so it sits straight after the A Step Above proof. Wording updated
-          14 Nov 2026 to match the new lead. */}
-      <BusinessSummary />
       {/* 26 Oct 2026, owner-approved wording. "Services you hire us to deliver" keeps the
           promise to the scope bought: it doesn't say every plan covers every service. */}
       <FeaturesTrio />
       <ProofSection />
       <PricingFinder />
-      <HowWeWork />
       <WorkIndex />
       <FoundersDark />
+      <HowWeWork />
       <FaqOpen />
     </PreviewShell>
   );
