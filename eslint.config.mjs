@@ -8,6 +8,7 @@ const config = [
       ".tmp/**",
       "tmp/**",
       "out/**",
+      "output/**",
       "next-env.d.ts",
     ],
   },
