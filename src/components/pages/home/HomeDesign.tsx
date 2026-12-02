@@ -9,7 +9,7 @@ import SystemProof from "@/components/redesign/SystemProof";
 import { monthly, monthlyAiAverage } from "@/data/ai-referral-facts";
 import { HOME_HEADLINE, HOME_INTRO } from "@/data/home-content";
 import PaperShader from "@/components/visual/PaperShader";
-import WorkIndex from "@/components/redesign/WorkIndex";
+import SelectedWork from "@/components/redesign/SelectedWork";
 import WorkCard from "@/components/redesign/WorkCard";
 import HowWeWork from "@/components/redesign/HowWeWork";
 import ServicesGroups from "@/components/redesign/ServicesGroups";
@@ -171,12 +171,12 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
       {/* 22 Nov 2026, journey review: services moved from screen 14 to third, as one compact
           block; reviews moved up to follow the checklist. */}
       <ServicesGroups />
+      <SelectedWork />
       {/* 26 Oct 2026, owner-approved wording. "Services you hire us to deliver" keeps the
           promise to the scope bought: it doesn't say every plan covers every service. */}
       <FeaturesTrio />
       <ProofSection />
       <PricingFinder />
-      <WorkIndex />
       <FoundersDark />
       <HowWeWork />
       <FaqOpen />
