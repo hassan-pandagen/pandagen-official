@@ -24,7 +24,7 @@ function getPost(id: string) {
   const post = blogPosts.find(item => item.id === id);
   const guide = stackGuidePosts.find(item => item.id === id);
   if (!post || !guide) throw new Error(`Missing guide: ${id}`);
-  return { ...post, published: guide.published, eyebrow: guide.eyebrow, metaTitle: guide.metaTitle, reviewer: guide.reviewer };
+  return { ...post, published: guide.published, eyebrow: guide.eyebrow, metaTitle: guide.metaTitle, socialTitle: guide.socialTitle, reviewer: guide.reviewer };
 }
 
 const titleFocus: Record<string, string> = {
@@ -41,8 +41,8 @@ export function stackGuideMetadata(id: string): Metadata {
   const path = `/blog/${id}`;
   return {
     title: post.metaTitle ?? post.title, description: post.excerpt, alternates: { canonical: path },
-    openGraph: { title: post.title, description: post.excerpt, url: `https://www.pandacodegen.com${path}`, type: "article", publishedTime: post.published, modifiedTime: post.lastModified, authors: [AUTHORS[post.author]?.name ?? "Hassan Jamal"], images: [ogImageForPath(path)] },
-    twitter: { card: "summary_large_image", title: post.title, description: post.excerpt },
+    openGraph: { title: post.socialTitle ?? post.title, description: post.excerpt, url: `https://www.pandacodegen.com${path}`, type: "article", publishedTime: post.published, modifiedTime: post.lastModified, authors: [AUTHORS[post.author]?.name ?? "Hassan Jamal"], images: [ogImageForPath(path)] },
+    twitter: { card: "summary_large_image", title: post.socialTitle ?? post.title, description: post.excerpt },
   };
 }
 

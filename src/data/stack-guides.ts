@@ -14,6 +14,8 @@ export type StackGuidePost = BlogPost & {
   eyebrow: string;
   /** A shorter title tag, when the on-page heading is long. */
   metaTitle?: string;
+  /** The Open Graph and X title for link previews, when it should differ from the heading. */
+  socialTitle?: string;
   /** A technical reviewer named under the byline, when the author is someone else. */
   reviewer?: "Hassan" | "Imran";
 };
@@ -193,6 +195,8 @@ export const stackGuidePosts: StackGuidePost[] = [
     // offer; vendor facts are the ones checked on 2 Dec 2026 in spec-facts.json.
     ...byline, id: "class-registration-software-vs-custom-booking-system", title: "Class Registration Software for Training Schools: A Buyer's Guide",
     metaTitle: "Class Registration Software for Training Schools: 8 Tools Compared",
+    // 3 Dec 2026, owner: Discover-graded title used for link previews only; H1 and title tag unchanged.
+    socialTitle: "Which Class Registration Software Issues CPR Cards? 8 Tools Checked",
     date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-02", eyebrow: "Booking / Training schools",
     excerpt: "What class registration software does, the features a training school should check and how vendors charge, then eight tools and a custom build reviewed, with prices checked on each vendor's own site.",
     category: "Guide", readTime: "19 min", illustrationType: "cost", cardStat: "9 options", cardStatLabel: "Eight tools and a custom build, prices checked on each vendor's site",
