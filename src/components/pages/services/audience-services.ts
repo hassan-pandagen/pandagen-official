@@ -132,22 +132,19 @@ export const audienceServices: ServicePreview[] = [
   // here is described as scope we can agree, not as something ASAM has.
   {
     slug: "training-business-websites", bookCall: true, name: "Training business websites", category: "Training business websites & booking systems",
-    title: "Let students book and pay online.", accent: "Reminders and certificates send themselves.",
-    lead: "A website and training management system for schools that run classes: students pick a date, book and pay on your website, day or night. Reminders, receipts and certificates go out on their own, payments sync to QuickBooks, and your staff run rosters and attendance from one portal. A Step Above Medical, a medical training school, went from 7 website bookings in the 30 days before launch to 37 in the first 30 days after. Every build also includes the AI-search setup: answer-first pages, structured data and an llms.txt file for AI tools.",
+    title: "Students book online.", accent: "Your team does less admin.",
+    lead: "Connect bookings and payments with automatic reminders and certificates. Students choose a class and pay online; your team manages schedules, attendance and certificate approvals in one place.",
     image: "/work/a-step-above-medical-portal-classes.png", imageAlt: "A Step Above Medical staff portal showing the class schedule", imageCaption: "Client build / A Step Above Medical / Pre-launch capture",
     problemTitle: "Is your website costing you students?", problemIntro: "Count how many of these happen at your school. Two or more is time and students your website could be saving you. Our free written check goes through each one for your school and what it would cost to fix.",
     checks: [
-      ["Students call to ask if Tuesday's class has seats.", "They see live dates and open seats, then book and pay on your site. Full classes close on their own."],
-      ["You chase deposits and payments.", "Stripe takes the full fee or a deposit at booking, and the receipt goes out on its own."],
-      ["Students forget, don't show up, or ask what to bring.", "Confirmations and reminders send themselves, with the date, the address and what to bring."],
-      ["You make certificates by hand after every class.", "Staff mark attendance in the portal, approve each student and the certificate is emailed from your template."],
-      ["You copy payments into your books.", "Payments and refunds sync to QuickBooks Online. At A Step Above Medical they sync every 30 minutes."],
-      ["Ask ChatGPT for a class like yours in your city. Did it name you?", "Course pages answer the questions students ask, with your dates and prices, plus structured data and an llms.txt file for AI tools. Nobody can promise a mention."],
+      ["Are bookings scattered across calls, emails and spreadsheets?", "Show us how a student signs up today and where the handoffs slow your team down."],
+      ["Does the same admin come back after every class?", "We review reminders, attendance, certificates and payment records together."],
+      ["Which part would you change first?", "Start with the work that matters most. The written proposal sets the features and cost before we build."],
     ],
     detailsTitle: "What a training management system includes.", detailsIntro: "Each project starts with the parts your business uses. The proposal names every feature, account and running cost.",
     details: [
       ["Course and location pages", "Course pages, locations and upcoming classes your team edits in Sanity, built to be found in search."],
-      ["Booking and payments", "Students choose a class, register and pay by Stripe, in full or with a deposit, and get automatic confirmation emails."],
+      ["Booking and payments", "Students choose a class, register and pay by Stripe, in full or with a deposit. Confirmation and reminder emails include the date, location and what to bring."],
       ["Staff portal", "Class schedules, enrolment, rosters, attendance, instructor assignments and student records in one workspace, built on Supabase in an account in your name."],
       ["Certificates and accounting", "Certificates issued from the portal using your template, and payments sent to your accounting software, such as QuickBooks Online."],
       ["Moving off your old site and booking tool", "We list every page and course URL on your current site and redirect each old address to its new page, so search listings and links keep working. Upcoming classes and student records come across from your current booking tool, and both run side by side until a live booking test passes."],
