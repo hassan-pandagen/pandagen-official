@@ -2027,6 +2027,31 @@
       "reviewDays": 30,
       "source": "https://www.capterra.com/p/191978/Acuity-Scheduling/"
     },
+    "cprenroll-pricing": {
+      "vendor": "CPR Enroll",
+      "label": "Pricing",
+      "value": "$30 a month (Standard) plus $2 per student-paid online enrollment, or $302 a month (Unlimited+) with no per-enrollment fee",
+      "qualifier": "no fee on corporate or invoiced enrollments; the school can pass the $2 to students as a labeled fee; 14-day free trial, card required",
+      "verifiedAt": "2026-12-03",
+      "reviewDays": 90,
+      "source": "https://cprenroll.com/pricing/"
+    },
+    "cprenroll-cards": {
+      "vendor": "CPR Enroll",
+      "label": "Certification cards",
+      "value": "keeps each student's certification record (card numbers, eCard codes, issue and expiry dates), adds a pass to Apple Wallet or Google Wallet and reminds students before their card expires; official cards still come from the certifying body",
+      "verifiedAt": "2026-12-03",
+      "reviewDays": 90,
+      "source": "https://cprenroll.com/"
+    },
+    "cprenroll-features": {
+      "vendor": "CPR Enroll",
+      "label": "Included on every plan",
+      "value": "unlimited instructors and students, waitlists, deposits, digital paperwork, check-in, wallet passes, renewal reminders and reporting",
+      "verifiedAt": "2026-12-03",
+      "reviewDays": 90,
+      "source": "https://cprenroll.com/pricing/"
+    },
     "orbit-media-ai-lead-rate": {
       "vendor": "Orbit Media",
       "label": "AI search visitors' lead conversion against other organic traffic",
