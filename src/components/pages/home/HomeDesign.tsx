@@ -6,6 +6,7 @@ import PreviewShell from "@/components/redesign/PreviewShell";
 import { CAL_BOOKING_URL } from "@/lib/booking";
 import actions from "@/components/redesign/SalesActions.module.css";
 import SystemProof from "@/components/redesign/SystemProof";
+import AsamCompactProof from "@/components/redesign/AsamCompactProof";
 import { monthly, monthlyAiAverage } from "@/data/ai-referral-facts";
 import { HOME_HEADLINE, HOME_INTRO } from "@/data/home-content";
 import PaperShader from "@/components/visual/PaperShader";
@@ -105,7 +106,7 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
               <p className="max-w-[34rem] text-[18px] leading-[1.55] md:text-[20px]" style={{ color: BODY }}>
                 {HOME_INTRO}
               </p>
-              <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap md:mt-9">
                 {/* 22 Nov 2026, journey review: the free written check is the main step for every
                     kind of buyer; the training system stays one click away as a text link below. */}
                 <WrittenCheckButton
@@ -125,7 +126,8 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
                   Book a 15-minute call
                 </a>
               </div>
-              <p className="mt-4 text-[15px]">
+              <AsamCompactProof />
+              <p className="mt-4 hidden text-[15px] lg:block">
                 <Link href="/work/a-step-above-medical" className="font-medium underline underline-offset-4" style={{ color: INK }}>
                   See the training system we built
                 </Link>

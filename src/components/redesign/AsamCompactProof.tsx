@@ -1,0 +1,12 @@
+import Link from "next/link";
+import { T, UI } from "./tokens";
+
+export default function AsamCompactProof() {
+  return <aside aria-label="A Step Above Medical results" className="mt-6 border-l-[3px] py-1 pl-4 lg:hidden" style={{ borderColor: T.accent, fontFamily: UI }}>
+    <p className="text-base font-semibold leading-snug">“We did 6x technically since the business launched the new website.”</p>
+    <p className="mt-1 text-xs">Dillon Lynch, A Step Above Medical</p>
+    <p className="mt-3 text-2xl font-semibold">7 → 37 online bookings</p>
+    <p className="mt-1 text-xs leading-relaxed">20 Sep–19 Oct → 20 Oct–18 Nov 2026. Two 30-day periods; Google Ads spend rose about 27%.</p>
+    <Link href="/work/a-step-above-medical" className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold underline underline-offset-4">See the results and how we measured them</Link>
+  </aside>;
+}
