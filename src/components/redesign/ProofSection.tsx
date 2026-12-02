@@ -16,12 +16,12 @@ import { BODY, DISPLAY, MONO, T, UI } from "@/components/redesign/tokens";
 // Badges follow reviews.ts: "Unprompted" is Trustpilot's own label and is shown
 // as Trustpilot's; "Verified" is Clutch's. No aggregate rating anywhere.
 //
-// Lead with Etoy's account of deciding to trust the team, then show Waqas's
-// Emblematic Studio review beside the linked project in the review grid.
+// Lead with ASAM's repeat-client Trustpilot review and link its Clutch review.
+// The compact grid shows three other clients without repeating the lead project.
 // ─────────────────────────────────────────────────────────────────────────────
 
-const FEATURED = "ladies-4-jesus";
-const GRID_ORDER = ["emblematic-studio", "mycustompatches", "a-step-above-medical"] as const;
+const FEATURED = "a-step-above-medical-trustpilot";
+const GRID_ORDER = ["ladies-4-jesus", "emblematic-studio", "mycustompatches"] as const;
 
 // Website named beside a review, ONLY where reviews.ts sets `caseStudy`, i.e.
 // where the site already publishes that client relationship. Marshall James has
@@ -73,6 +73,7 @@ function ProjectPreview({ href, className = "" }: { href: string; className?: st
 
 export default function ProofSection() {
   const featured = CLIENT_REVIEWS.find((r) => r.id === FEATURED)!;
+  const asamClutch = CLIENT_REVIEWS.find((r) => r.id === "a-step-above-medical")!;
   const featuredProject = featured.caseStudy;
   const featuredImage = featuredProject && SITE_IMAGE_BY_CASE[featuredProject];
   const featuredSite = featuredProject && SITE_BY_CASE[featuredProject];
@@ -91,8 +92,7 @@ export default function ProofSection() {
           </h2>
           <div className="lg:col-span-5 lg:col-start-8">
             <p className="text-[17px] leading-[1.6]" style={{ color: T.body }}>
-              Short excerpts from our public review pages, linked so you can read each one in full. The
-              Trustpilot reviews carry that platform&rsquo;s &ldquo;unprompted&rdquo; label.
+              Short excerpts from our public review pages, linked so you can read each one in full.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               {[
@@ -131,6 +131,11 @@ export default function ProofSection() {
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
               <p className="mt-2 text-[12px] font-semibold leading-relaxed" style={{ color: T.body }}>{badge(featured)}</p>
+              <a className="proof-text-link mt-3 inline-flex min-h-11 items-center gap-2 text-[15px]" href={asamClutch.href} target="_blank" rel="noopener noreferrer" style={{ color: T.accentText }}>
+                Read Dillon&rsquo;s Clutch review
+                <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
             </figcaption>
           </figure>
 
@@ -159,8 +164,7 @@ export default function ProofSection() {
           )}
         </div>
 
-        {/* Four compact reviews in the requested order. Etoy also appears above
-            as the featured quote, and her card links to the project image. */}
+        {/* Other clients, with source links and project previews. */}
         <ul className="mt-8 grid border-t md:mt-12 md:grid-cols-2 xl:grid-cols-3" style={{ borderColor: T.rule }}>
           {rest.map((r, i) => {
             const siteImage = r.caseStudy ? SITE_IMAGE_BY_CASE[r.caseStudy] : undefined;
