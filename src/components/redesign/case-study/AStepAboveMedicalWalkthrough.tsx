@@ -4,18 +4,6 @@ import CaseStudyWalkthrough, { type WalkthroughChapter } from "./CaseStudyWalkth
 // before launch. The older sample-data portal dashboard is not used here.
 const chapters: WalkthroughChapter[] = [
   {
-    id: "website", label: "Course website", title: "Help students find their next class.",
-    description: "The website brings courses, locations and upcoming classes together. A student can browse the training available and follow a clear route to reserving a seat.",
-    detail: "The homepage introduces phlebotomy and IV therapy training, with an upcoming-class card showing the course, city, date and tuition. These are course bookings, not patient appointments.",
-    note: "This capture shows an earlier course date. It illustrates the website design, not the current class schedule.",
-    shots: [{
-      key: "homepage", src: "/work/a-step-above-medical-preview-homepage.png", width: 1912, height: 914,
-      alt: "A Step Above Medical replacement homepage with course and location navigation, an upcoming IV therapy class and reserve-a-seat actions",
-      label: "From finding a course to reserving a seat",
-      body: "The new homepage gives students a way to explore courses and find classes by location. The website is now live.",
-    }],
-  },
-  {
     id: "editor", label: "Content editor", title: "An editor built for courses and locations.",
     description: "The content editor separates courses from locations. Staff can change descriptions, durations and photographs without asking a developer to rewrite a page.",
     detail: "Each location has its own web address and an active toggle. The editor explains how to remove a city from the location list without deleting its page, and warns against changing an existing address unnecessarily.",

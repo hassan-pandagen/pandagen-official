@@ -271,12 +271,12 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
       <CaseStudyFaqs faqs={faqs} />
       <section className="px-6 py-10 md:px-10 md:py-20" style={{ backgroundColor: T.dark, color: T.onDark }}>
         <div className="mx-auto max-w-[1100px]">
-          <h2 style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(2rem, 3.6vw, 2.8rem)", lineHeight: 1.05 }}>A better website. Less work behind it.</h2>
-          <p className="mt-4 max-w-[38rem] text-[16px] leading-[1.6]" style={{ color: T.onDarkQuiet }}>Tell us what visitors need to find and what your team currently manages by hand. We can scope the website, a custom portal, or an improvement to your existing system.</p>
+          <h2 style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(2rem, 3.6vw, 2.8rem)", lineHeight: 1.05 }}>More classes. Less admin for your team.</h2>
+          <p className="mt-4 max-w-[38rem] text-[16px] leading-[1.6]" style={{ color: T.onDarkQuiet }}>Tell us how your students book and pay, and which reminders, certificates or class records your team still handles by hand. We will help you work out the next step for your training business.</p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <CalModalButton fallbackHref={CAL_BOOKING_URL} className="cta-solid inline-flex items-center justify-center bg-[#EBE9E4] px-6 py-3.5 text-[15px] font-medium text-[#1C1917]">Book a 15-minute workflow call</CalModalButton>
-            <QuoteModalButton cta="asam_closing_requirements" location="a-step-above-medical" className="inline-flex items-center px-2 py-3.5 text-[15px] underline underline-offset-4">Send us your requirements</QuoteModalButton>
-            <Link href="/services/wordpress-migration" className="inline-flex items-center gap-2 text-[15px] underline underline-offset-4">WordPress website migration <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+            <QuoteModalButton cta="asam_closing_requirements" location="a-step-above-medical" className="inline-flex items-center px-2 py-3.5 text-[15px] underline underline-offset-4">Tell us about your training business</QuoteModalButton>
+            <Link href="/services/training-business-websites" className="inline-flex items-center gap-2 text-[15px] underline underline-offset-4">Websites for training businesses <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
           </div>
         </div>
       </section>
