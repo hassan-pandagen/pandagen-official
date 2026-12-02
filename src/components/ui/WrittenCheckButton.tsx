@@ -2,6 +2,7 @@
 
 import type { ReactNode } from "react";
 import { setQuotePrefill } from "@/lib/quotePrefill";
+import { trackGAEvent } from "@/components/GoogleAnalytics";
 
 // The homepage checklist shares its choices with the written-check buttons on that page.
 let checklistTopics: string[] = [];
@@ -13,7 +14,9 @@ export default function WrittenCheckButton({ className, children, location }: { 
       type="button"
       className={className}
       onClick={() => {
-        (window as { gtag?: (...args: unknown[]) => void }).gtag?.("event", "cta_click", { cta: "written_check", location, ticked: checklistTopics.length });
+        const params = { cta: "written_check", location, ticked: checklistTopics.length };
+        trackGAEvent("cta_click", params);
+        trackGAEvent("written_check_click", params);
         setQuotePrefill({ checklistTopics });
         window.dispatchEvent(new Event("open-quote-modal"));
       }}

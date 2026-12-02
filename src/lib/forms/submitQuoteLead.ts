@@ -78,4 +78,5 @@ export async function submitQuoteLead(formData: FormData, options: QuoteLeadOpti
 
   trackFBEvent("Lead", { ...options.pixel, value: 0, currency: "USD" }, eventId);
   trackGAEvent("quote_submit", options.ga);
+  trackGAEvent("enquiry_form_submit", { form_id: options.source, location: pathname });
 }
