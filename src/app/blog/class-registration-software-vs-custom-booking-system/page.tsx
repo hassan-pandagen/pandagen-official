@@ -41,7 +41,6 @@ export default function Page() {
   const buildWeeks = COMMERCIAL.find(f => f.label === "Delivery, Scale")!.value.split(".")[0];
   const carePlan = COMMERCIAL.find(f => f.label === "Ongoing services")!.value.match(/Website Care & SEO Plan, from (\$[\d,]+ a month)/)![1];
   const cprenroll100 = (usd("cprenroll-pricing") + 100 * usd("cprenroll-pricing", 1)) * 36;
-  const certs = asam.firstMonthResult.match(/(\d+) certificates/)![1];
   const src = (href: string, label: string) => <a href={href} target="_blank" rel="noopener noreferrer">{label}</a>;
   const fact = (factId: string, label: string) => src(spec(factId).source, label);
   const checked = asOf("joincpr-price");
@@ -94,8 +93,7 @@ export default function Page() {
       <><strong>Accounting sync.</strong> Payments and refunds reach QuickBooks or Xero without anyone retyping them. <Link href="/work/a-step-above-medical">One phlebotomy school&apos;s system</Link> syncs every 30 minutes.</>,
       <><strong>Exporting your data.</strong> Students, classes, payments, attendance and certificates, as spreadsheets, so you can leave.</>,
     ]} />
-    <p>Certificates are where many schools outgrow their tool. A Step Above Medical, a phlebotomy and IV therapy school, made every certificate by hand before October 2026, because its courses aren&apos;t AHA or Red Cross courses and no card integration applied. Its new portal fills a PDF certificate template and emails it once an administrator approves the student&apos;s completion. In the first 30 days, {certs} certificates went out this way. If your certificates aren&apos;t AHA, Red Cross or HSI cards, ask each vendor to show you its template feature with one of your own course names.</p>
-    <p>Booking on your own site also decides what your ads can measure. For A Step Above Medical, every paid booking is reported to Google Ads from the server, and the count is adjusted when a refund goes through. Before you sign with any vendor, ask how a paid registration reaches your ads account.</p>
+    <p>Certificates are where many schools outgrow their tool. If your certificates aren&apos;t AHA, Red Cross or HSI cards, ask each vendor to show you its template feature with one of your own course names. Booking on your own site also decides what your ads can measure, so ask how a paid registration reaches your ads account before you sign.</p>
 
     <h2 id="pricing-models">How class registration software is priced</h2>
     <p>Vendors charge in six main ways, and the same school can pay very different amounts depending on how many students it registers. Stripe, Square or PayPal charge card processing on top in every model we checked.</p>
@@ -129,7 +127,6 @@ export default function Page() {
       <><strong>An employer books six staff at once.</strong> Each person needs their own record and their own signed terms, and the software treats it as one sale.</>,
       <><strong>You teach in several cities</strong> and want a page for each that you can switch on and off.</>,
     ]} />
-    <p>Payment links were the first item on that list for A Step Above Medical. Students filled in a WordPress enquiry form, the team replied with a Stripe payment link, and the seat wasn&apos;t held until the student paid. Since launch on 20 October 2026, students book and pay on the website in one step. The bookings before and after are in the custom booking system review below.</p>
     <p>If three or four of these apply, count the hours your staff spend on them each week. The three-year section shows how to price that time.</p>
 
     <h2 id="workflow">From booking to renewal: the workflow</h2>
@@ -180,7 +177,7 @@ export default function Page() {
     <p><strong>Pricing:</strong> {spec("joincpr-price").value}; {spec("joincpr-price").qualifier} ({fact("joincpr-price", "JoinCPR pricing")}, checked {asOf("joincpr-price")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-joincpr").value} ({fact("g2-joincpr", "G2")}); Capterra, {spec("capterra-joincpr").value} ({fact("capterra-joincpr", "Capterra")}). Checked {asOf("g2-joincpr")}.</p>
     <p><strong>Best for:</strong> independent CPR instructors and small training sites that want one fixed monthly bill.</p>
-    <p><strong>How it compares:</strong> it has the lowest flat price of the CPR tools here, with no per-enrollment fee. Schools that need cards issued from the system, or payments sent to QuickBooks, will need a second step outside it.</p>
+    <p><strong>How it compares:</strong> JoinCPR&apos;s pricing page lists the lowest flat price of the CPR tools we checked, with no per-enrollment fee. By its own certification and integrations pages, cards come from the certifying body and there&apos;s no accounting connection, so those steps happen outside it.</p>
 
     <h3 id="enrollware">Enrollware</h3>
     <p>Enrollware is an established, CPR-focused class management system built for training centers and independent CPR and first aid instructors. {fact("enrollware-home", "Its home page")} describes it as {home.value}, and {src(healthcare.source, "its healthcare page")} says it is tailored for American Heart Association and American Red Cross training centers.</p>
@@ -217,7 +214,7 @@ export default function Page() {
     <p><strong>Pricing:</strong> {spec("regpack-pricing").value} ({fact("regpack-pricing", "Regpack pricing")}, checked {asOf("regpack-pricing")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-regpack").value} ({fact("g2-regpack", "G2")}); Capterra, {spec("capterra-regpack").value} ({fact("capterra-regpack", "Capterra")}). Checked {asOf("g2-regpack")}.</p>
     <p><strong>Best for:</strong> larger programs that take payment plans and want accounting sync from day one.</p>
-    <p><strong>How it compares:</strong> it has the highest starting monthly price of the tools here and bills a year at a time. Certification cards aren&apos;t mentioned on the pages we read.</p>
+    <p><strong>How it compares:</strong> Regpack&apos;s pricing page lists the highest starting price of the tools we checked, billed a year at a time. Its pages we read don&apos;t mention certification cards.</p>
 
     <h3 id="bookwhen">Bookwhen</h3>
     <p>Bookwhen is a flexible, low-cost online booking system built for businesses, individuals and non-profits running classes, courses and events. It handles single, group, course and family tickets.</p>
@@ -226,7 +223,7 @@ export default function Page() {
     <p><strong>Pricing:</strong> {spec("bookwhen-pricing").value}; {spec("bookwhen-pricing").qualifier} ({fact("bookwhen-pricing", "Bookwhen pricing")}, checked {asOf("bookwhen-pricing")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-bookwhen").value} ({fact("g2-bookwhen", "G2")}); Capterra, {spec("capterra-bookwhen").value} ({fact("capterra-bookwhen", "Capterra")}). Checked {asOf("g2-bookwhen")}.</p>
     <p><strong>Best for:</strong> schools that want low-cost bookings and payments on their own website.</p>
-    <p><strong>How it compares:</strong> certificates and accounting sync aren&apos;t listed, so a school issuing cards would run them in another system.</p>
+    <p><strong>How it compares:</strong> Bookwhen&apos;s pricing page doesn&apos;t list certificates or accounting sync, so ask the vendor before relying on either.</p>
 
     <h3 id="acuity">Acuity Scheduling</h3>
     <p>Acuity Scheduling is a widely used scheduling tool built for businesses that run appointments and group classes. {fact("acuity-classes", "Its class page")} covers {spec("acuity-classes").value}.</p>
@@ -235,7 +232,7 @@ export default function Page() {
     <p><strong>Pricing:</strong> {spec("acuity-pricing").value}; {spec("acuity-pricing").qualifier} ({fact("acuity-pricing", "Acuity pricing")}, checked {asOf("acuity-pricing")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-acuity").value} ({fact("g2-acuity", "G2")}); Capterra, {spec("capterra-acuity").value} ({fact("capterra-acuity", "Capterra")}). Checked {asOf("g2-acuity")}.</p>
     <p><strong>Best for:</strong> schools that mix one-to-one appointments with recurring group classes.</p>
-    <p><strong>How it compares:</strong> its examples are fitness studios, coaches and educators. Training schools and certification cards aren&apos;t named on the pages we read.</p>
+    <p><strong>How it compares:</strong> Acuity&apos;s class page uses fitness studios, coaches and educators as its examples. Training schools and certification cards aren&apos;t named on the pages we read.</p>
 
     <h3 id="custom">A custom booking system (PandaCodeGen)</h3>
     <p>A custom booking system is a website and staff portal made for one school&apos;s own courses, certificates and accounts. PandaCodeGen builds them, and this section describes the one we built for A Step Above Medical, a phlebotomy and IV therapy school.</p>
