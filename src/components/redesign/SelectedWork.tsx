@@ -9,7 +9,7 @@ export default function SelectedWork() {
   return <section aria-labelledby="selected-work-title" className="px-6 pb-12 pt-3 md:px-10 md:pb-16" style={{ background: T.paper }}>
     <div className="mx-auto max-w-[1440px]">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
-        <h2 id="selected-work-title" className="text-3xl md:text-4xl" style={{ fontFamily: DISPLAY, color: T.ink }}>Three projects to explore.</h2>
+        <h2 id="selected-work-title" className="text-3xl md:text-4xl" style={{ fontFamily: DISPLAY, color: T.ink }}>Projects to explore.</h2>
         <Link href="/work" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" style={{ color: T.accentText }}>View the full portfolio ↗</Link>
       </div>
       <ul className="grid gap-5 md:grid-cols-3">
