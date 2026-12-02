@@ -21,7 +21,7 @@ import { BODY, DISPLAY, MONO, T, UI } from "@/components/redesign/tokens";
 // ─────────────────────────────────────────────────────────────────────────────
 
 const FEATURED = "ladies-4-jesus";
-const GRID_ORDER = ["emblematic-studio", "mycustompatches", "ladies-4-jesus", "a-step-above-medical"] as const;
+const GRID_ORDER = ["emblematic-studio", "mycustompatches", "a-step-above-medical"] as const;
 
 // Website named beside a review, ONLY where reviews.ts sets `caseStudy`, i.e.
 // where the site already publishes that client relationship. Marshall James has
@@ -161,7 +161,7 @@ export default function ProofSection() {
 
         {/* Four compact reviews in the requested order. Etoy also appears above
             as the featured quote, and her card links to the project image. */}
-        <ul className="mt-8 grid border-t md:mt-12 md:grid-cols-2 xl:grid-cols-4" style={{ borderColor: T.rule }}>
+        <ul className="mt-8 grid border-t md:mt-12 md:grid-cols-2 xl:grid-cols-3" style={{ borderColor: T.rule }}>
           {rest.map((r, i) => {
             const siteImage = r.caseStudy ? SITE_IMAGE_BY_CASE[r.caseStudy] : undefined;
             return (
