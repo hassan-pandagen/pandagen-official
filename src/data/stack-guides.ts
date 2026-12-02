@@ -189,17 +189,20 @@ export const stackGuidePosts: StackGuidePost[] = [
   },
   {
     // 18 Nov 2026: dev handoff Part B. Title tag and on-page heading from the build notes.
-    ...byline, id: "class-registration-software-vs-custom-booking-system", title: "Class Registration Software or a Custom Booking System: Which Fits Your Training School?",
-    metaTitle: "Class Registration Software vs a Custom Booking System",
-    date: "Nov 18", published: "2026-11-18", lastModified: "2026-11-18", eyebrow: "Booking / Training schools",
-    excerpt: "When class registration software is enough for a training school, when a custom booking system is worth building, and what we built for a phlebotomy school.",
-    category: "Guide", readTime: "7 min", illustrationType: "cost", cardStat: "4 jobs", cardStatLabel: "Booking, emails, certificates and contact details, before and after",
+    // 2 Dec 2026: rebuilt as a buyer's guide (owner's go). Slug kept. FAQs never point to our own
+    // offer; vendor facts are the ones checked on 2 Dec 2026 in spec-facts.json.
+    ...byline, id: "class-registration-software-vs-custom-booking-system", title: "Class Registration Software for Training Schools: A Buyer's Guide",
+    metaTitle: "Class Registration Software for Training Schools: 7 Tools Compared",
+    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-02", eyebrow: "Booking / Training schools",
+    excerpt: "What class registration software does, the features a training school should check and how vendors charge, then seven tools and a custom build reviewed, with prices checked on each vendor's own site.",
+    category: "Guide", readTime: "16 min", illustrationType: "cost", cardStat: "8 options", cardStatLabel: "Seven tools and a custom build, prices checked on each vendor's site",
     faqs: [
-      { question: "Is Enrollware a good fit for a phlebotomy school?", answer: "Enrollware describes itself as class management software for CPR and first aid training. Whether it suits a phlebotomy programme depends on your certificates and how your courses are structured. Ask for a demo using one of your own courses before you commit." },
-      { question: "How long does a custom class booking system take to build?", answer: "Our larger builds take 3 to 6 weeks once the scope is agreed in writing. The accepted terms give the dates for your project." },
-      { question: "Can a custom booking system take payment when the student books?", answer: "Yes. A Step Above Medical's students pay by Stripe when they book, and the payment takes their seat in the class. An unpaid checkout's seat is released after 30 minutes." },
-      { question: "Who owns a custom booking system?", answer: "You do. For A Step Above Medical the database runs on the school's own account and the code is kept in GitHub." },
-      { question: "Do I have to replace my current website?", answer: "Not always. If your registration software works and the website is the weak point, we can rebuild the website and link it to the software you already use." },
+      { question: "Which class registration software issues AHA eCards?", answer: "Enrollware lists AHA, Red Cross and HSI eCard integration on its pricing page, and ClassByte says it issues student cards and eCards. JoinCPR says the certifying body issues its own cards, so you record card numbers yourself. Checked 2 December 2026." },
+      { question: "Do class registration tools charge per registration?", answer: "Some do. CourseStorm adds $2.49 per registration to every plan. JoinCPR and Regpack say they charge no per-registration fees. Card processing from Stripe, Square or PayPal is charged separately by every tool we checked on 2 December 2026." },
+      { question: "What is the cheapest class registration software for a CPR instructor?", answer: "Of the CPR tools we checked on 2 December 2026, JoinCPR has the lowest published price, at $59 a month on one plan. Enrollware starts at $119 a month and ClassByte is $199 a month. Bookwhen has a free plan, but only for free events." },
+      { question: "Can class registration software sync to QuickBooks?", answer: "Regpack lists native QuickBooks, Xero and Sage sync, and Acuity Scheduling keeps the QuickBooks customer list up to date and syncs payments. ClassByte lists integrations as coming soon. JoinCPR has no integrations and exports reports to CSV or PDF." },
+      { question: "Can students book on my own website?", answer: "Yes, with most tools. JoinCPR and CourseStorm offer embeddable widgets, Bookwhen offers website integration by iframe or API on every plan, Acuity can be embedded on an existing site, and ClassByte provides HTML snippets." },
+      { question: "Is Enrollware a good fit for a phlebotomy school?", answer: "Enrollware describes itself as class management software for CPR and first aid training. Whether it suits a phlebotomy program depends on your certificates and how your courses are structured. Ask for a demo using one of your own courses before you commit." },
     ],
   },
 ];

@@ -1760,6 +1760,273 @@
       "reviewDays": 90,
       "source": "https://www.enrollwaresolutions.com/"
     },
+    "joincpr-price": {
+      "vendor": "JoinCPR",
+      "label": "Pricing",
+      "value": "$59 a month on one plan, with no setup fee and no per-student or per-registration fees",
+      "qualifier": "card processing by Stripe or Square is billed separately; 15-day free trial with no credit card",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://joincpr.com/pricing"
+    },
+    "joincpr-cards": {
+      "vendor": "JoinCPR",
+      "label": "Certification cards",
+      "value": "The AHA, Red Cross or other certifying body issues its own card, and JoinCPR doesn't submit rosters to their systems",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://joincpr.com/features/certification-tracking"
+    },
+    "joincpr-integrations": {
+      "vendor": "JoinCPR",
+      "label": "Integrations",
+      "value": "No public API, Zapier integration or outbound webhooks",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://joincpr.com/integrations"
+    },
+    "joincpr-audience": {
+      "vendor": "JoinCPR",
+      "label": "Who it is for",
+      "value": "online class registration and scheduling software for CPR, first aid and BLS training businesses",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://joincpr.com/"
+    },
+    "enrollware-pricing": {
+      "vendor": "Enrollware",
+      "label": "Pricing",
+      "value": "$119 a month for up to 100 student registrations a month, $179 for 101 to 200, $299 for 201 or more, and $449 for unlimited",
+      "qualifier": "the setup fee is shown as waived",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://www.enrollwaresolutions.com/enrollware-pricing"
+    },
+    "enrollware-ecards": {
+      "vendor": "Enrollware",
+      "label": "Certification cards",
+      "value": "AHA, Red Cross, and HSI eCard/Cert Integration",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://www.enrollwaresolutions.com/enrollware-pricing"
+    },
+    "classbyte-price": {
+      "vendor": "ClassByte",
+      "label": "Pricing",
+      "value": "$199 a month, with unlimited students, instructors and classes",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://www.classbyte.com/pricing"
+    },
+    "classbyte-cards": {
+      "vendor": "ClassByte",
+      "label": "Certification cards",
+      "value": "Issue student cards in seconds without the manual process and potential errors of entering student information",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://classbyte.com/classbyte-features/"
+    },
+    "classbyte-integrations": {
+      "vendor": "ClassByte",
+      "label": "Integrations",
+      "value": "Third Party Integrations (coming soon), through a Zapier integration it says is soon to be released",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://www.classbyte.com/"
+    },
+    "coursestorm-pricing": {
+      "vendor": "CourseStorm",
+      "label": "Pricing",
+      "value": "from $99 a month paid yearly or $119 paid monthly (Starter) to $399 or $499 (All Access), plus a $2.49 fee per registration",
+      "qualifier": "standard Stripe card processing costs apply to all plans",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://www.coursestorm.com/pricing/"
+    },
+    "regpack-pricing": {
+      "vendor": "Regpack",
+      "label": "Pricing",
+      "value": "$400 a month (Growing) or $600 a month (Expanding), both billed annually, with Established custom priced and no per-registration fees",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://www.regpacks.com/pricing/"
+    },
+    "regpack-quickbooks": {
+      "vendor": "Regpack",
+      "label": "Integrations",
+      "value": "native integrations with QuickBooks and HubSpot",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://www.regpacks.com/"
+    },
+    "bookwhen-pricing": {
+      "vendor": "Bookwhen",
+      "label": "Pricing",
+      "value": "free for free events up to 50 bookings a month, then $16 (Lite), $29 (Standard) or $59 (Plus) a month",
+      "qualifier": "prices as shown to US visitors; two months free when paid yearly",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://bookwhen.com/pricing"
+    },
+    "bookwhen-features": {
+      "vendor": "Bookwhen",
+      "label": "Features",
+      "value": "Website integration (iframe or API) on every plan; reminder emails and attendance tracking from the Standard plan",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://bookwhen.com/pricing"
+    },
+    "acuity-pricing": {
+      "vendor": "Acuity Scheduling",
+      "label": "Pricing",
+      "value": "$16, $27 or $55 a month paid annually, or $20, $34 or $69 paid monthly, for 1, up to 6 or up to 36 calendars",
+      "qualifier": "7-day trial with no credit card",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://acuityscheduling.com/signup.php"
+    },
+    "acuity-classes": {
+      "vendor": "Acuity Scheduling",
+      "label": "Class scheduling",
+      "value": "one-time or recurring group classes with class limits",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://acuityscheduling.com/features/class-scheduling"
+    },
+    "acuity-quickbooks": {
+      "vendor": "Acuity Scheduling",
+      "label": "Integrations",
+      "value": "Keep your QuickBooks customer list up to date, automatically create and send invoices, and sync payments",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 90,
+      "source": "https://acuityscheduling.com/integrations"
+    },
+    "g2-joincpr": {
+      "vendor": "JoinCPR",
+      "label": "G2 rating",
+      "value": "listed with no reviews yet",
+      "qualifier": "read from the owner's browser screenshot of G2",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.g2.com/search?query=JoinCPR"
+    },
+    "g2-enrollware": {
+      "vendor": "Enrollware",
+      "label": "G2 rating",
+      "value": "3.5 out of 5 from 1 review",
+      "qualifier": "read from the owner's browser screenshot of G2",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.g2.com/products/enrollware-class-registration/reviews"
+    },
+    "g2-classbyte": {
+      "vendor": "ClassByte",
+      "label": "G2 rating",
+      "value": "listed with no reviews yet",
+      "qualifier": "read from the owner's browser screenshot of G2",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.g2.com/search?query=ClassByte"
+    },
+    "g2-coursestorm": {
+      "vendor": "CourseStorm",
+      "label": "G2 rating",
+      "value": "4.8 out of 5 from 4 reviews",
+      "qualifier": "read from the owner's browser screenshot of G2",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.g2.com/products/coursestorm/reviews"
+    },
+    "g2-regpack": {
+      "vendor": "Regpack",
+      "label": "G2 rating",
+      "value": "3.9 out of 5 from 76 reviews",
+      "qualifier": "read from the owner's browser screenshot of G2",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.g2.com/products/regpack/reviews"
+    },
+    "g2-bookwhen": {
+      "vendor": "Bookwhen",
+      "label": "G2 rating",
+      "value": "5 out of 5 from 1 review",
+      "qualifier": "read from the owner's browser screenshot of G2",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.g2.com/search?query=Bookwhen"
+    },
+    "g2-acuity": {
+      "vendor": "Acuity Scheduling",
+      "label": "G2 rating",
+      "value": "4.6 out of 5 from 403 reviews",
+      "qualifier": "read from the owner's browser screenshot of G2",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.g2.com/search?query=Acuity%20Scheduling"
+    },
+    "capterra-joincpr": {
+      "vendor": "JoinCPR",
+      "label": "Capterra rating",
+      "value": "no listing found",
+      "qualifier": "read from the owner's browser screenshot of Capterra",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.capterra.com/search/?query=JoinCPR"
+    },
+    "capterra-enrollware": {
+      "vendor": "Enrollware",
+      "label": "Capterra rating",
+      "value": "5.0 out of 5 from 21 reviews",
+      "qualifier": "read from the owner's browser screenshot of Capterra",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.capterra.com/p/109750/Enrollware-Class-Registration/"
+    },
+    "capterra-classbyte": {
+      "vendor": "ClassByte",
+      "label": "Capterra rating",
+      "value": "listed with no rating shown",
+      "qualifier": "read from the owner's browser screenshot of Capterra",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.capterra.com/p/143462/ClassByte-CPR-Course-Management/"
+    },
+    "capterra-coursestorm": {
+      "vendor": "CourseStorm",
+      "label": "Capterra rating",
+      "value": "4.5 out of 5 from 35 reviews",
+      "qualifier": "read from the owner's browser screenshot of Capterra",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.capterra.com/p/159668/CourseStorm/"
+    },
+    "capterra-regpack": {
+      "vendor": "Regpack",
+      "label": "Capterra rating",
+      "value": "4.4 out of 5 from 374 reviews",
+      "qualifier": "read from the owner's browser screenshot of Capterra",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.capterra.com/p/124427/Regpack/"
+    },
+    "capterra-bookwhen": {
+      "vendor": "Bookwhen",
+      "label": "Capterra rating",
+      "value": "4.9 out of 5 from 178 reviews",
+      "qualifier": "read from the owner's browser screenshot of Capterra",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.capterra.com/p/157881/Bookwhen/"
+    },
+    "capterra-acuity": {
+      "vendor": "Acuity Scheduling",
+      "label": "Capterra rating",
+      "value": "4.8 out of 5 from 5,771 reviews",
+      "qualifier": "read from the owner's browser screenshot of Capterra",
+      "verifiedAt": "2026-12-02",
+      "reviewDays": 30,
+      "source": "https://www.capterra.com/p/191978/Acuity-Scheduling/"
+    },
     "orbit-media-ai-lead-rate": {
       "vendor": "Orbit Media",
       "label": "AI search visitors' lead conversion against other organic traffic",
