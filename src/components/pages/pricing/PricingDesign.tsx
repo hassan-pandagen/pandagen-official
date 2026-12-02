@@ -102,10 +102,10 @@ export function PricingPreview() {
       <div className={s.proof} style={{ marginTop: 54 }}><strong>Ongoing costs{" "}<br />and ownership.</strong><p>{fact("Ongoing services")} {fact("Hosting")}</p></div>
     </div></section>
 
-    <section id="questions" className={s.section}><div className={s.wrap}>
+    <section id="questions" className={s.section} style={{ scrollMarginTop: 110 }}><div className={s.wrap}>
       <div className={s.sectionHead}><div><p className={s.eyebrow}>03 / Questions</p><h2 className={s.heading}>Before you{" "}<br />commit.</h2></div><p>Answers are kept visible so you can read the conditions as well as the headline.</p></div>
       <FaqRows faqs={pricingPageFaqs().map(({ q, a }) => ({ question: q, answer: a }))} />
-      <div className={s.heroActions} style={{ marginTop: 30 }}><QuoteModalButton cta="pricing_preview_close" location="pricing" className={s.button}>Talk to the founders ↗</QuoteModalButton><Link className={s.textLink} href="/pricing">Read all pricing questions ↗</Link></div>
+      <div className={s.heroActions} style={{ marginTop: 30 }}><QuoteModalButton cta="pricing_preview_close" location="pricing" className={s.button}>Talk to the founders ↗</QuoteModalButton><a className={s.textLink} href="#questions">Read all pricing questions ↓</a></div>
     </div></section>
   </div></PreviewShell>;
 }
