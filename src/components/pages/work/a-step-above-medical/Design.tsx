@@ -1,3 +1,4 @@
+import AsamFirstMonthFigures from "@/components/redesign/case-study/AsamFirstMonthFigures";
 import PortalWorkflow from "@/components/redesign/case-study/PortalWorkflow";
 import AsamSearchEvidenceFigure from "@/components/redesign/case-study/AsamSearchEvidenceFigure";
 import Link from "next/link";
@@ -64,7 +65,6 @@ export const VIDEO_REVIEW = {
   ] as [string, string][],
   transcript: "Hi, we're Dillon and Jaime Lynch with A Step Above Medical, here at our resort in the Bahamas. We just wanted to do a shout-out to PandaCodeGen for updating our website, fixing our website and making it all brand new. Because of them, our business has increased by six-fold, and now we're here in the Bahamas celebrating. Thank you, PandaCodeGen. Thank you, guys. Appreciate you!",
 };
-const FIRST_MONTH_RESULT = `${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} ${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote}`;
 const TECH_LINE = "The website was rebuilt from WordPress with Next.js and a Sanity content editor. The team portal runs on Supabase, on the client's own account.";
 // 18 Nov 2026: Lance asked for "Projects like this start from $X". The pricing page has no starting
 // figure for a website + operations system ("no starting figure until Imran sets one", 14 Nov), so
@@ -149,7 +149,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           </figure>
           <div>
             <p className="text-[12px] uppercase tracking-[0.12em]" style={{ fontFamily: MONO, color: T.quiet }}>What we measured</p>
-            <p className="mt-3 border-l-2 pl-4 text-[16px] leading-[1.6]" style={{ color: T.ink, borderColor: T.accentText }}>{FIRST_MONTH_RESULT}</p>
+            <AsamFirstMonthFigures />
             <div className="mt-6 flex flex-col items-start gap-3">
               <CalModalButton fallbackHref={CAL_BOOKING_URL} className="cta-solid inline-flex items-center justify-center bg-[#1C1917] px-6 py-3.5 text-[15px] font-medium text-white">Book a 15-minute workflow call</CalModalButton>
               <a href="#a-step-above-medical-walkthrough" className="text-[14px] font-semibold underline underline-offset-4" style={{ color: T.accentText }}>See how it works ↓</a>
