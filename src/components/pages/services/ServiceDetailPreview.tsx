@@ -35,7 +35,7 @@ const heroFocus: Record<string, string> = {
   woocommerce: "Keep", wix: "Redesign", squarespace: "redesigns", webflow: "migration",
   gohighlevel: "CRM", "ai-seo": "GEO", "cms-development": "business",
   "backend-development": "workflows", "small-business-website-design": "founders",
-  "medical-website-design": "training",
+  "medical-website-design": "training", "training-business-websites": "less admin",
 };
 
 export default function ServiceDetailPreview({ service }: { service: ServicePreview }) {

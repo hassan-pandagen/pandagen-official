@@ -194,7 +194,7 @@ export const stackGuidePosts: StackGuidePost[] = [
     // 2 Dec 2026: rebuilt as a buyer's guide (owner's go). Slug kept. FAQs never point to our own
     // offer; vendor facts are the ones checked on 2 Dec 2026 in spec-facts.json.
     ...byline, id: "class-registration-software-vs-custom-booking-system", title: "Class Registration Software for Training Schools: A Buyer's Guide",
-    metaTitle: "Class Registration Software for Training Schools: 8 Tools Compared",
+    metaTitle: "Class Registration Software: 8 Tools Compared",
     // 3 Dec 2026, owner: Discover-graded title used for link previews only; H1 and title tag unchanged.
     socialTitle: "Which Class Registration Software Issues CPR Cards? 8 Tools Checked",
     date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-02", eyebrow: "Booking / Training schools",

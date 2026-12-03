@@ -11,11 +11,15 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 // targets practices and clinics.
 
 const path = "/services/training-business-websites";
-const name = "Training Business Websites & Booking Systems";
-const description = "Websites and booking systems for training providers: class registration, deposits and payments, rosters, attendance and certificates. See A Step Above Medical.";
+// 3 Dec 2026, seodata (US/month): "class registration software" 390, "class booking software" 110,
+// "class booking system" 90; "training business website" and "training school booking system" 0.
+// The guide targets "class registration software", so this page takes "class booking system".
+const name = "Class Booking System for Training Schools";
+const title = `${name} | From $10,000`;
+const description = "Class booking systems and websites for training schools: online registration, Stripe payments, rosters, attendance and certificates. From $10,000, fixed in writing. See A Step Above Medical.";
 
 export const metadata: Metadata = {
-  title: name,
+  title,
   description,
   alternates: { canonical: path },
   openGraph: { title: `${name} | PandaCodeGen`, description, url: `https://www.pandacodegen.com${path}`, siteName: "PandaCodeGen", type: "website", images: [ogImageForPath(path)] },
