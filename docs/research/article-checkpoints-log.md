@@ -302,3 +302,11 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Changed: title tag "Class Booking System for Training Schools | From $10,000" (seodata: "class booking system" 90, "class booking software" 110; "training business website" 0); H1 leads with the keyword; case-study H2 and price H2 made descriptive; case-study paragraph split into one fact per sentence; FAQ 03 no longer repeats the counts (they stay whole in the case-study paragraph with the ads caveat).
 - Left for the 4 Dec template audit: the shared "Build, test and hand over." H2, proof beyond one case study and one review.
 - Check back: 17 Dec and 31 Dec.
+
+## 3 Dec 2026: /services/medical-website-design (full tothbot pass on the other session's rebuild)
+
+- Baseline (GSC, 3 Sep to 2 Dec): 2 impressions, position 84.5. Helpful-content grade before: 68.6, D (mode B).
+- Changed: title "Medical Website Design for Clinics | From $1,500"; entities added where true (WCAG 2.2 AA, Google Business Profile, MedicalClinic schema, patient intake form, EHR/EMR, practice management system, telehealth, accepted insurance, provider bios, Core Web Vitals); A Step Above Medical repetition cut (booking counts moved off this page, kept on the training page); 3 vague headings rewritten; FAQs rewritten to answer first, HIPAA split from BAA providers; new FAQs: timeline, accessibility, Google Business Profile, who writes treatment pages. Passive voice 11% to 6%.
+- Owner facts, 3 Dec: every build targets WCAG 2.2 AA (automated plus keyboard and screen-reader checks); treatment pages drafted by us, left unpublished in Sanity, corrected and approved by the client's clinician.
+- Open: tool prices "as of October 2026" need a recheck; shared "Questions people ask." heading goes to the template pass.
+- Check back: 17 Dec and 31 Dec.
