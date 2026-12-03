@@ -393,7 +393,7 @@
       "label": "Basic plan price",
       "value": "$39/mo",
       "qualifier": "$29/mo billed yearly. US pricing as shown to a US visitor; Shopify sets plan prices by country",
-      "verifiedAt": "2026-10-03",
+      "verifiedAt": "2026-12-04",
       "reviewDays": 60,
       "source": "https://www.shopify.com/pricing"
     },
@@ -402,8 +402,8 @@
       "plan": "Grow",
       "label": "Grow plan price",
       "value": "$105/mo",
-      "qualifier": "$79/mo billed yearly. US pricing as shown to a US visitor; Shopify sets plan prices by country",
-      "verifiedAt": "2026-10-03",
+      "qualifier": "$89/mo billed yearly. US pricing as shown to a US visitor; Shopify sets plan prices by country",
+      "verifiedAt": "2026-12-04",
       "reviewDays": 60,
       "source": "https://www.shopify.com/pricing"
     },
@@ -412,8 +412,8 @@
       "plan": "Advanced",
       "label": "Advanced plan price",
       "value": "$399/mo",
-      "qualifier": "$299/mo billed yearly. US pricing as shown to a US visitor; Shopify sets plan prices by country",
-      "verifiedAt": "2026-10-03",
+      "qualifier": "$359/mo billed yearly. US pricing as shown to a US visitor; Shopify sets plan prices by country",
+      "verifiedAt": "2026-12-04",
       "reviewDays": 60,
       "source": "https://www.shopify.com/pricing"
     },
@@ -423,7 +423,7 @@
       "label": "Plus plan starting price",
       "value": "$2,300/mo",
       "qualifier": "Starting price on a 3-year term; $2,500/mo on a 1-year term. More complex, higher-volume businesses pay a variable platform fee instead",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-04",
       "reviewDays": 60,
       "source": "https://www.shopify.com/pricing"
     },

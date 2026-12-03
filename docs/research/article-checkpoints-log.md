@@ -321,3 +321,4 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Open: Shopify Basic and Grow US prices (shopify.com shows local prices from Pakistan; owner to screenshot on a US VPN); title test after the query check.
 - Check back: 17 Dec and 31 Dec.
 - 3 Dec 2026, ecommerce title: GSC queries pulled (89 of 101 query impressions branded "pandacodegen.com"; no service query yet). Title now "Ecommerce Website Development: Shopify & WooCommerce" to match the H1 and the 1,900/month US term; description names payments, tracking and migration.
+- 4 Dec 2026, Shopify US prices rechecked from the owner's screenshots (US VPN, both billing toggles): monthly unchanged ($39, $105, $399, Plus from $2,300); yearly Grow $79 to $89 and Advanced $299 to $359. Feeds the ecommerce page, /blog/shopify-headless, the speed-optimization post and the headless FAQ.
