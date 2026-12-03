@@ -14,14 +14,21 @@ const PARTS: readonly [string, string][] = [
   ["Care & SEO, if you want it", "Hosting, fixes, support, 4 blog posts a month and on-page SEO, from $500 a month. Optional; the site keeps working without it."],
 ];
 
-export default function ServicePackage() {
+// 4 Dec 2026 (tothbot review): store pages swap the booking-system cards for store ones.
+const STORE_PARTS: Readonly<Record<string, [string, string]>> = {
+  "Backend and client portal": ["Customer accounts and order records", "Customer logins, order history and staff roles, in the store system or database your proposal names."],
+  "Bookings and payments": ["Checkout and order emails", "Online payment, order confirmations and shipping emails, set up and tested before launch."],
+};
+
+export default function ServicePackage({ store = false }: { store?: boolean }) {
+  const parts = store ? PARTS.map(([title, body]) => STORE_PARTS[title] ?? [title, body]) : PARTS;
   return (
     <section aria-labelledby="package-title" className={`${s.section} ${s.sectionAlt}`}>
       <div className={s.wrap}>
         <p className={s.eyebrow}>Included with your new website</p>
         <h2 id="package-title" className={s.heading}>One package, not a pile of add-ons.</h2>
         <ul style={{ display: "grid", gap: 24, gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", marginTop: 32, padding: 0, listStyle: "none" }}>
-          {PARTS.map(([title, body]) => (
+          {parts.map(([title, body]) => (
             <li key={title} style={{ borderTop: "1px solid rgba(28,25,23,.16)", paddingTop: 16 }}>
               <h3 style={{ fontSize: 19, fontWeight: 650, margin: 0 }}>{title}</h3>
               <p style={{ marginTop: 8, fontSize: 16, lineHeight: 1.6, color: "#44403c" }}>{body}</p>
