@@ -144,7 +144,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     {keeps && <OwnershipCompare platforms={keeps} serviceSlug={service.slug} number="06" />}
 
     <section id="questions" className={s.section}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{keeps ? "07" : "06"} / Before you decide</p><h2 className={v.storyTitle}>Questions people ask.</h2></div><p>These are starting answers. Project-specific details belong in the written proposal.</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{keeps ? "07" : "06"} / Before you decide</p><h2 className={v.storyTitle}>{service.faqTitle ?? "Questions people ask."}</h2></div><p>These are starting answers. Project-specific details belong in the written proposal.</p></FadeIn>
       <FaqRows faqs={questions.map(([question, answer]) => ({ question, answer }))} />
       {serviceGuides[service.slug]?.length > 0 && <nav className={v.guides} aria-label="Related service guides">{serviceGuides[service.slug].map(guide => <Link key={guide.href} href={guide.href} className={s.textLink}>{guide.title} ↗</Link>)}</nav>}
       <div className={v.next}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Keep exploring</p><Link href="/services" className={s.textLink}>All services ↗</Link></div><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Related service</p><Link href={related.href} className={s.textLink}>{related.name} ↗</Link></div></div>

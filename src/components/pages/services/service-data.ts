@@ -47,6 +47,8 @@ export type ServicePreview = {
   /** Shows "Book a 15-minute call" beside the contact button in the hero (14 Nov 2026). */
   bookCall?: boolean;
   priceTitle: string;
+  /** Heading for the FAQ section, when it should name the page topic. */
+  faqTitle?: string;
   price: string;
   priceCopy: string;
   scopeNotes: [string, string][];
