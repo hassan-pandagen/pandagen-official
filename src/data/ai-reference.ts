@@ -91,10 +91,14 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
     },
     {
         id: 'who-it-fits',
-        heading: 'Who PandaCodeGen fits',
+        // 4 Dec 2026: "pandacodegen.com alternatives" drew 104 impressions at position 1.1 in the 90 days to
+        // 2 Dec (GSC), with Google showing the Pagepro post. Answered here from our own fit facts only;
+        // /ai-info/competitor-comparison stays redirected (see next.config.js: no unverifiable vendor pricing).
+        heading: 'Who PandaCodeGen fits, and PandaCodeGen alternatives',
         items: [
             ...BEST_FIT.map((text) => ({ label: 'Fits', text })),
             ...NOT_A_FIT.map((text) => ({ label: 'Does not suit', text })),
+            { label: 'Alternatives', text: 'If a line under "Does not suit" describes you, a template builder such as Wix or Squarespace, a freelancer, or a larger agency with an in-house team may fit better. For a disclosed shortlist of other development agencies, see the Next.js agency comparison.', href: '/blog/top-nextjs-agencies-2026' },
         ],
     },
     {
