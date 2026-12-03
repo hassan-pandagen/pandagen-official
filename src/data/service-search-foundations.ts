@@ -26,7 +26,7 @@ export const serviceSearchFoundations: Record<string, ServiceSearchFoundation> =
     heading: "Ecommerce SEO and AI-readable product pages.",
     summary: "Product and category pages need useful information outside a checkout or customer login. We structure the agreed storefront around what buyers need to compare and choose.",
     checks: [["Explain the product", "Make descriptions, options and buying questions readable on the product page. Use clear category links and accurate product information supplied by your team."], ["Check the storefront", "Review page titles, canonical URLs, sitemap/indexing settings and relevant product structured data. Check the public product page as well as the cart and checkout."]],
-    faq: { q: "Can Google and AI search read my product pages?", a: "Public product and category pages get the agreed descriptions, search settings and relevant product markup. Checkout, accounts and order records stay separate from that public content. Product writing and ongoing search campaigns beyond the storefront scope are quoted separately." },
+    faq: { q: "Can Google and AI search read my product pages?", a: "Yes, the public ones. Product and category pages get the agreed descriptions, search settings and product structured data, and the price in that data must match the price on the page. Checkout, accounts and order records stay out of public view. Product writing and ongoing search campaigns beyond the storefront scope are quoted separately." },
   },
   woocommerce: {
     heading: "WooCommerce SEO and AI search checks.",

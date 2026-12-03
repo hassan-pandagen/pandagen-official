@@ -100,6 +100,12 @@ export interface CaseStudy {
      * legal entity. If it is the same company, MyCustomPatches is
      * founder-affiliated, and its relationship, disclosure and the Clutch review
      * wording must all change. Do not restore the name until that is settled.
+     *
+     * 3 Dec 2026, settled by the owner (Hassan): MyCustomPatches is an independent
+     * client; the similar LLC names are a coincidence. Its site is a migrated
+     * quote-request website with no checkout and no database; Panda Patches' store
+     * and CRM are separate. The relationship stays independent-client. The legal
+     * entity name stays off pages unless the owners ask to add it.
      */
     legalEntity?: string;
     relationship: string;
