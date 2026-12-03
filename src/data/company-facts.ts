@@ -472,6 +472,8 @@ export const REFERENCE_LINKS: readonly { href: string; title: string; body: stri
  * against the current $55K+/mo. Do not add it until it's claimed and fixed.
  */
 export const ORGANIZATION_PROFILES: readonly string[] = [
+    // 4 Dec 2026: Wikidata item created by Hassan (COI declared on his user page).
+    'https://www.wikidata.org/wiki/Q142374131',
     'https://www.linkedin.com/company/pandacodegen',
     'https://x.com/PandaCodeGen',
     'https://www.instagram.com/pandacodegen_/',
