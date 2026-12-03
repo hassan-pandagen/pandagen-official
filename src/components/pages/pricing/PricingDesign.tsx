@@ -96,7 +96,7 @@ export function PricingPreview() {
     </div></section>
 
     <section id="quote" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
-      <div className={s.sectionHead}><div><p className={s.eyebrow}>02 / The agreement</p><h2 className={s.heading}>The useful detail{" "}<br /><span className={v.sectionAccent}>is in writing.</span></h2></div><p>The starting price starts a conversation. The approved proposal is where the deliverables, exclusions, payment dates, third-party fees and acceptance checks become specific.</p></div>
+      <div className={s.sectionHead}><div><p className={s.eyebrow}>02 / The agreement</p><h2 className={s.heading}>The useful detail{" "}<br /><span className={v.sectionAccent}>is in writing.</span></h2></div><p>The starting price starts a conversation. The approved proposal is where the deliverables, exclusions, payment dates, third-party fees and acceptance checks become specific. Comparing a cheaper quote? <Link href="/blog/cheap-web-developer" className="underline">Ask these 11 questions before you pay a deposit</Link>.</p></div>
       <div className={s.numberGrid}>
         <div className={s.numberItem}><span className={s.eyebrow}>Before work</span><strong>Scope.</strong><p>We list pages, content, integrations, responsibilities and what is outside the build.</p></div>
         <div className={s.numberItem}><span className={s.eyebrow}>Before handover</span><strong>Checks.</strong><p>We test the agreed pages, forms and connections, and record the speed checks before handover.</p><details className={v.measurement}><summary>How we measure performance</summary><p>{fact("Performance acceptance")}</p></details></div>
