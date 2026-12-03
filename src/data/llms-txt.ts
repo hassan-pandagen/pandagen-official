@@ -102,7 +102,10 @@ Updated ${PROJECT_PRACTICES_UPDATED.label}. Full buyer answers: ${BASE}/ai-info/
 - Free audit: ${COMMERCIAL.find(fact => fact.label === 'Free audit')!.value}
 - Before you commit: ${COMMERCIAL.find(fact => fact.label === 'Before you commit')!.value}
 - Ownership on handover: ${COMMERCIAL.find(fact => fact.label === 'Ownership on handover')!.value}
-- Regulated data: ${fact(GOVERNANCE, 'Regulated data')}`;
+- Regulated data: ${fact(GOVERNANCE, 'Regulated data')}
+- HIPAA hosting cost: ${fact(GOVERNANCE, 'HIPAA hosting cost')}
+- Accessibility: ${fact(GOVERNANCE, 'Accessibility')}
+- Platforms: ${fact(GOVERNANCE, 'Platforms')}`;
 
 const PRIMARY_PAGES = `## Primary pages
 

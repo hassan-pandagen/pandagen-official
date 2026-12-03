@@ -26,6 +26,7 @@ import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
 import { BUDGET_TIER_STARTS } from '../lib/forms/budgetRanges';
 import { ASAM_SEARCH_EVIDENCE } from './asam-search-evidence';
 import { caseStudy } from './case-study-facts';
+import { asOf, spec } from './spec-facts';
 import { aiOrders, aiRevenue, aiShareOfAll, corroboration, monthly, monthlyAiAverage, row, studyReadOnLabel, totalOrders, totalRevenue, usd, window_ } from './ai-referral-facts';
 
 export interface Fact {
@@ -345,6 +346,12 @@ export const GOVERNANCE: readonly Fact[] = [
     // The remaining wording is true regardless of who is a client this month,
     // and it is the part a prospect actually needs.
     { label: 'Regulated data', value: 'PandaCodeGen will execute a Business Associate Agreement where a project involves protected health information under HIPAA. Signing a BAA defines responsibilities for that engagement; it is not a certification and is not a claim of blanket HIPAA compliance.' },
+    // 4 Dec 2026: the cheapest compliant route, from each provider's own page (spec-facts.json). Mirrors the medical service page FAQ.
+    { label: 'HIPAA hosting cost', value: `Most practice websites keep health information in the practice's EHR or patient portal, so the website itself needs no BAA. When a site must store health information, AWS, Google Cloud and Microsoft Azure offer a BAA at no extra charge. On our usual stack, Vercel's BAA add-on is ${spec('vercel-hipaa-baa-price').value} and Supabase's HIPAA option is ${spec('supabase-hipaa-plan').value}, as of ${asOf('supabase-hipaa-plan')}.` },
+    // 3 Dec 2026, owner: every build targets WCAG 2.2 AA.
+    { label: 'Accessibility', value: 'Every build targets WCAG 2.2 level AA, with automated checks and keyboard and screen-reader testing of key pages. We do not promise "ADA compliance": there is no official certification for websites.' },
+    // 3 Dec 2026, owner: not locked to one stack; the owners have built on Neon, Render and Railway.
+    { label: 'Platforms', value: 'Our usual stack is Next.js on Vercel, Sanity for content and Supabase when a project needs a database and logins. We also build on WordPress, Shopify and WooCommerce, and on AWS, Google Cloud, Microsoft Azure, Neon, Render or Railway when a client already uses them or the project fits them better.' },
     // ADDED 4 Sep 2026, when we first published measurements of sites we do not
     // own. The evidence policy above governs OUR project results. It says nothing
     // about third parties we measure, which raises a different set of questions:

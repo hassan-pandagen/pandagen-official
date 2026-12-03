@@ -157,7 +157,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
     {
         id: 'governance',
         heading: 'Governance, data and disclosure',
-        items: facts(GOVERNANCE, ['Regulated data', 'Evidence policy', 'Paid placement', 'Third-party measurement', 'Agentic browsing', 'Corrections', 'Press']),
+        items: facts(GOVERNANCE, ['Regulated data', 'HIPAA hosting cost', 'Accessibility', 'Platforms', 'Evidence policy', 'Paid placement', 'Third-party measurement', 'Agentic browsing', 'Corrections', 'Press']),
     },
     {
         id: 'advantages',
