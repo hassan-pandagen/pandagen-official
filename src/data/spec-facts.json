@@ -2098,6 +2098,43 @@
       "verifiedAt": "2026-11-21",
       "reviewDays": 180,
       "source": "https://www.bwl.uni-hamburg.de/en/ueber-die-fakultaet/aktuelles/2025/1106-chatgpt-und-e-commerce.html"
+    },
+    "aws-hipaa-baa": {
+      "vendor": "AWS",
+      "label": "HIPAA Business Associate Addendum",
+      "value": "accepted in AWS Artifact",
+      "qualifier": "no extra charge; covers HIPAA-eligible services only, such as AWS Amplify Console, Lambda, RDS and S3; you pay only for usage",
+      "verifiedAt": "2026-12-03",
+      "reviewDays": 90,
+      "source": "https://aws.amazon.com/compliance/hipaa-compliance/"
+    },
+    "gcp-hipaa-baa": {
+      "vendor": "Google Cloud",
+      "label": "HIPAA Business Associate Agreement",
+      "value": "covers Google Cloud's entire infrastructure",
+      "qualifier": "no separate plan needed; you pay only for usage",
+      "verifiedAt": "2026-12-03",
+      "reviewDays": 90,
+      "source": "https://cloud.google.com/security/compliance/hipaa"
+    },
+    "azure-hipaa-baa": {
+      "vendor": "Microsoft Azure",
+      "label": "HIPAA Business Associate Agreement",
+      "value": "included by default in the Microsoft Product Terms",
+      "qualifier": "for in-scope Azure services; no separate contract to sign",
+      "verifiedAt": "2026-12-03",
+      "reviewDays": 90,
+      "source": "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-hipaa-us"
+    },
+    "neon-hipaa-baa": {
+      "vendor": "Neon",
+      "plan": "Scale",
+      "label": "HIPAA Business Associate Agreement",
+      "value": "self-serve on the usage-based Scale plan",
+      "qualifier": "no extra charge for now; Neon says a 15% surcharge will apply once it starts charging",
+      "verifiedAt": "2026-12-03",
+      "reviewDays": 60,
+      "source": "https://neon.com/docs/security/hipaa"
     }
   }
 }
