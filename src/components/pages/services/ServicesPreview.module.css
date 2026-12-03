@@ -174,9 +174,13 @@
 @media(max-width:1050px){.workPair{grid-template-columns:1fr}}
 @media(max-width:520px){.hubTitle [data-heading-emphasis]{font-size:clamp(2.9rem,12.5vw,3.2rem)}}
 
-/* Medical page: five readable review cards, without changing other services. */
-.medicalChecks { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; border: 0; }
-.medicalChecks .check { min-height: 0; padding: 1.5rem; border: 1px solid rgb(0 0 0 / .16); background: oklch(97% .008 85); }
+/* Medical review: three primary cards, then four compact supporting cards. */
+.medicalChecks { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1rem; border: 0; }
+.medicalChecks .check { grid-column: span 3; min-height: 0; padding: 1.25rem; border: 1px solid rgb(0 0 0 / .16); background: oklch(97% .008 85); transition: transform 180ms ease-out, background-color 180ms ease-out, border-color 180ms ease-out, box-shadow 180ms ease-out; }
+.medicalChecks .check:nth-child(-n+3) { grid-column: span 4; padding: 1.75rem; }
+.medicalChecks .check:nth-child(n+4) h3 { font-size: 1.25rem; margin-top: 1.25rem; }
+@media (hover: hover) and (pointer: fine) { .medicalChecks .check:hover { background: oklch(100% 0 0); border-color: rgb(173 61 11 / .8); transform: translateY(-5px); box-shadow: 0 16px 28px rgb(28 25 23 / .12); } }
+@media (prefers-reduced-motion: reduce) { .medicalChecks .check { transition: none; } .medicalChecks .check:hover { transform: none; } }
 .medicalChecks .check h3 { font-family: var(--font-geist-sans), sans-serif; font-size: clamp(1.3rem, 1.8vw, 1.65rem); line-height: 1.25; text-transform: none; }
 .medicalProof { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 1.5rem; }
 .medicalProof p { margin-top: 1rem; line-height: 1.65; }
@@ -186,5 +190,5 @@
 .medicalMethod { margin: 1.25rem 0; padding: 1rem 0; border-block: 1px solid rgb(0 0 0 / .16); }
 .medicalMethod summary { cursor: pointer; font-weight: 600; padding-block: .4rem; }
 .medicalMethod summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-@media (max-width: 1050px) { .medicalChecks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1050px) { .medicalChecks { grid-template-columns: repeat(2, minmax(0, 1fr)); } .medicalChecks .check, .medicalChecks .check:nth-child(-n+3) { grid-column: auto; padding: 1.5rem; } }
 @media (max-width: 760px) { .medicalChecks, .medicalProof { grid-template-columns: 1fr; } .medicalProof { gap: 1.5rem; } }
