@@ -10,8 +10,8 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 // Medical is a live medical training project; no HIPAA claim is made.
 
 const path = "/services/medical-website-design";
-const name = "Medical Website Design & Development";
-const description = "Medical website design for practices and training providers: Next.js with a Sanity editor, plus Supabase for logins and records. See A Step Above Medical.";
+const name = "Medical Website Design for Clinics";
+const description = "Medical websites for practices and clinics, with clear service pages, booking connections and an editor your staff can use. Start with a free written check.";
 
 export const metadata: Metadata = {
   title: name,

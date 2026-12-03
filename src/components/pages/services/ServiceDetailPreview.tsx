@@ -2,6 +2,7 @@ import { QuotedIn } from "@/components/redesign/QuotedIn";
 import Image from "next/image";
 import SearchConsoleChartPreview from "./SearchConsoleChartPreview";
 import GoogleAiVisibilityProof from "./GoogleAiVisibilityProof";
+import MedicalServiceProof from "./MedicalServiceProof";
 import AsamServiceEvidence from "./AsamServiceEvidence";
 import ServicePackage from "./ServicePackage";
 import ServiceSearchFoundations from "./ServiceSearchFoundations";
@@ -35,10 +36,11 @@ const heroFocus: Record<string, string> = {
   woocommerce: "Keep", wix: "Redesign", squarespace: "redesigns", webflow: "migration",
   gohighlevel: "CRM", "ai-seo": "GEO", "cms-development": "business",
   "backend-development": "workflows", "small-business-website-design": "founders",
-  "medical-website-design": "training", "training-business-websites": "less admin",
+  "medical-website-design": "clinics", "training-business-websites": "less admin",
 };
 
 export default function ServiceDetailPreview({ service }: { service: ServicePreview }) {
+  const isMedical = service.slug === "medical-website-design";
   const review = CLIENT_REVIEWS.find(item => item.id === (service.reviewId ?? "marshall-james"));
   if (!review) throw new Error(`Missing review for ${service.slug}`);
   const reviewMatchesProject = Boolean(service.reviewId);
@@ -47,6 +49,13 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
   // 4 Oct 2026: which platforms the "what you keep" comparison covers on this page.
   const keeps = SERVICE_PORTABILITY[service.slug];
   const imageAnnotation = editorPreviewFor(service.image);
+
+  const details = (<>
+      <div className={v.detail}>
+        <FadeIn className={v.detailHead}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>What the proposal resolves</p><h3>{service.detailsTitle}</h3></div><p>{service.detailsIntro}</p></FadeIn>
+        <div className={v.detailRows}>{service.details.map(([title, body], index) => <FadeIn className={v.detailRow} key={title} delay={((index % 3) + 1) as 1 | 2 | 3}><span className={`${s.eyebrow} ${v.eyebrow}`}>{String(index + 1).padStart(2, "0")}</span><h4>{title}</h4><p>{body}</p></FadeIn>)}</div>
+      </div>
+  </>);
 
   return <PreviewShell condensed><div className={`${s.page} ${v.servicePage}`}>
     <header className={v.hero}><div className={s.wrap}>
@@ -63,6 +72,8 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
         <figure className={v.heroVisual}><div className={v.imageBar}><span className={v.dots} aria-hidden="true"><i/><i/><i/></span><span>{service.slug === "ai-seo" ? "Panda Patches / Search Console" : "From the work archive"}</span></div><div className={annotations.imageFrame}>{service.slug === "ai-seo" ? <SearchConsoleChartPreview priority summary /> : <Image src={service.image} alt={service.imageAlt} width={1912} height={914} sizes="(min-width: 1051px) 50vw, 100vw" priority />}{imageAnnotation && <CmsPreviewMarkers src={service.image} annotation={imageAnnotation} />}</div><figcaption>{service.imageCaption}{imageAnnotation && <CmsPreviewLegend src={service.image} annotation={imageAnnotation} />}</figcaption><ServicePreviewEnlarge src={service.image} alt={service.imageAlt} /></figure>
       </div>
     </div></header>
+
+    {isMedical && <MedicalServiceProof />}
 
     <QuotedIn />
 
@@ -103,15 +114,12 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
 
     <section id="review" className={`${s.section} ${v.reviewSection}`}><div className={s.wrap}>
       <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>02 / Review your site</p><h2 className={v.storyTitle}><HeadingEmphasis text={service.problemTitle} /></h2></div><p>{service.problemIntro}</p></FadeIn>
-      <div className={v.checkGrid}>{service.checks.map(([title, body], index) => <FadeIn className={v.check} delay={((index % 3) + 1) as 1 | 2 | 3} key={title}><span className={`${s.eyebrow} ${v.eyebrow}`}>0{index + 1} / Review</span><h3>{title}</h3><p>{body}</p></FadeIn>)}</div>
-      <div className={v.detail}>
-        <FadeIn className={v.detailHead}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>What the proposal resolves</p><h3>{service.detailsTitle}</h3></div><p>{service.detailsIntro}</p></FadeIn>
-        <div className={v.detailRows}>{service.details.map(([title, body], index) => <FadeIn className={v.detailRow} key={title} delay={((index % 3) + 1) as 1 | 2 | 3}><span className={`${s.eyebrow} ${v.eyebrow}`}>{String(index + 1).padStart(2, "0")}</span><h4>{title}</h4><p>{body}</p></FadeIn>)}</div>
-      </div>
+      <div className={`${v.checkGrid} ${isMedical ? v.medicalChecks : ""}`}>{service.checks.map(([title, body], index) => <FadeIn className={v.check} delay={((index % 3) + 1) as 1 | 2 | 3} key={title}><span className={`${s.eyebrow} ${v.eyebrow}`}>0{index + 1} / Review</span><h3>{title}</h3><p>{body}</p></FadeIn>)}</div>
+      {!isMedical && details}
     </div></section>
 
-    <ServiceSearchFoundations slug={service.slug} />
-    {service.slug === "medical-website-design" && <AsamServiceEvidence />}
+    {!isMedical && <ServiceSearchFoundations slug={service.slug} />}
+
 
     <section id="approach" className={s.section}><div className={s.wrap}>
       <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.slug === "ai-seo" ? "03 / AI search services" : "03 / Make the right call"}</p><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.slug === "ai-seo" ? "AEO and GEO are overlapping parts of one monthly service. The agreed buyer questions, pages and search surfaces decide the work." : "We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing."}</p></FadeIn>
@@ -128,7 +136,10 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
       {service.costs && <div className={v.runCosts}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>After launch</p><h3 className={v.runTitle}><HeadingEmphasis text={service.costs.title} onDark /></h3><p className={v.runIntro}>The build is a one-off. These are the bills that continue, so add them up before you compare quotes.</p></div><div><div className={v.runList}>{service.costs.lines.map(([label, detail]) => <div key={label}><p>{label}</p><span>{detail}</span></div>)}</div>{service.costs.note && <p className={v.runNote}>{service.costs.note}</p>}{service.costs.links && <div className={v.runLinks}>{service.costs.links.map((link) => <Link key={link.href} href={link.href} className={v.darkLink}>{link.label} ↗</Link>)}</div>}</div></div>}
     </div></section>
 
-    {service.slug !== "training-business-websites" && <ServicePackage />}
+    {isMedical && <section aria-label="Website editing and technical setup" className={s.section}><div className={s.wrap}>{details}</div></section>}
+    {isMedical && <ServiceSearchFoundations slug={service.slug} />}
+
+    {service.slug !== "training-business-websites" && !isMedical && <ServicePackage />}
 
     {keeps && <OwnershipCompare platforms={keeps} serviceSlug={service.slug} number="06" />}
 
@@ -138,5 +149,6 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
       {serviceGuides[service.slug]?.length > 0 && <nav className={v.guides} aria-label="Related service guides">{serviceGuides[service.slug].map(guide => <Link key={guide.href} href={guide.href} className={s.textLink}>{guide.title} ↗</Link>)}</nav>}
       <div className={v.next}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Keep exploring</p><Link href="/services" className={s.textLink}>All services ↗</Link></div><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Related service</p><Link href={related.href} className={s.textLink}>{related.name} ↗</Link></div></div>
     </div></section>
+    {isMedical && <section className={`${s.section} ${s.sectionDark}`} aria-labelledby="medical-next-step"><div className={s.wrap}><p className={s.eyebrow}>Your next step</p><h2 id="medical-next-step" className={s.heading}>Tell us what your practice needs.</h2><p className={v.scopeCopy}>Send your website and the one thing you most want to improve. Hassan or Imran will explain the options in a free written check.</p><div className={s.heroActions}><QuoteModalButton cta="medical_closing" location={service.slug} className={s.buttonLight}>Get your free written check</QuoteModalButton><Link href="/contact" className={v.darkLink}>Contact the founders</Link></div></div></section>}
   </div></PreviewShell>;
 }
