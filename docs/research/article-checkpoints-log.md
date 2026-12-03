@@ -310,3 +310,4 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Owner facts, 3 Dec: every build targets WCAG 2.2 AA (automated plus keyboard and screen-reader checks); treatment pages drafted by us, left unpublished in Sanity, corrected and approved by the client's clinician.
 - Open: tool prices "as of October 2026" need a recheck; shared "Questions people ask." heading goes to the template pass.
 - Check back: 17 Dec and 31 Dec.
+- 3 Dec 2026, vendor recheck (raw HTML from each vendor's page): Vercel Pro $20, Supabase Pro from $25, Sanity Free $0 unchanged; new facts: Vercel HIPAA BAA add-on $350 a month on Pro, Supabase HIPAA only as a paid add-on on Team (from $599 a month). BAA FAQ now states both. Owner, 3 Dec: not locked to one stack, so the page offers Azure, AWS or Google Cloud when a practice already uses them.

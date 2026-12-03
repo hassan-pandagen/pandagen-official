@@ -65,7 +65,7 @@
       "label": "Pro plan price",
       "value": "{monthly:$} a month",
       "qualifier": "platform fee including one deploying seat and $20 a month of usage credit; added seats and usage beyond the credit are extra",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-03",
       "reviewDays": 30,
       "source": "https://vercel.com/docs/plans/pro-plan",
       "amounts": {
@@ -809,8 +809,8 @@
       "plan": "Pro",
       "label": "Pro plan price",
       "value": "from $25 a month",
-      "qualifier": "with $10 a month of compute credits, 8 GB disk per project, 100 GB file storage, 100,000 monthly active users and daily backups kept 7 days; paid projects are not paused for inactivity",
-      "verifiedAt": "2026-10-20",
+      "qualifier": "with $10 a month of compute credits, 8 GB disk per project, 250 GB bandwidth, 100 GB file storage, 100,000 monthly active users and daily backups kept 7 days; paid projects are not paused for inactivity",
+      "verifiedAt": "2026-12-03",
       "reviewDays": 60,
       "source": "https://supabase.com/pricing"
     },
@@ -829,7 +829,7 @@
       "label": "Free plan",
       "value": "$0 a month",
       "qualifier": "up to 20 user seats, 2 public datasets, 10,000 documents, 1 million API CDN requests and 100 GB bandwidth a month; 3 days of draft change history and 2 permission roles",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-03",
       "reviewDays": 60,
       "source": "https://www.sanity.io/pricing"
     },
@@ -950,18 +950,38 @@
       "label": "HIPAA Business Associate Agreement",
       "value": "signed with eligible Pro and Enterprise customers",
       "qualifier": "Pro teams buy the HIPAA BAA add-on in Billing settings; Enterprise teams request it from sales",
-      "verifiedAt": "2026-10-12",
+      "verifiedAt": "2026-12-03",
       "reviewDays": 90,
       "source": "https://vercel.com/docs/security/compliance#hipaa"
+    },
+    "vercel-hipaa-baa-price": {
+      "vendor": "Vercel",
+      "plan": "Pro",
+      "label": "HIPAA BAA add-on price",
+      "value": "$350 a month",
+      "qualifier": "add-on for Pro teams, bought in Billing settings; Enterprise teams request a BAA from sales",
+      "verifiedAt": "2026-12-03",
+      "reviewDays": 60,
+      "source": "https://vercel.com/docs/plans/pro-plan"
     },
     "supabase-hipaa-baa": {
       "vendor": "Supabase",
       "label": "HIPAA Business Associate Agreement",
       "value": "customers sign a BAA with Supabase for HIPAA projects",
       "qualifier": "eligible plans and setup are in Supabase's HIPAA project guide",
-      "verifiedAt": "2026-10-12",
+      "verifiedAt": "2026-12-03",
       "reviewDays": 90,
       "source": "https://supabase.com/docs/guides/security/hipaa-compliance"
+    },
+    "supabase-hipaa-plan": {
+      "vendor": "Supabase",
+      "plan": "Team",
+      "label": "Plan needed for HIPAA",
+      "value": "a paid add-on on the Team plan, from $599 a month",
+      "qualifier": "the Free and Pro plans don't include HIPAA",
+      "verifiedAt": "2026-12-03",
+      "reviewDays": 60,
+      "source": "https://supabase.com/pricing"
     },
     "shopify-app-price-klaviyo": {
       "vendor": "Klaviyo",

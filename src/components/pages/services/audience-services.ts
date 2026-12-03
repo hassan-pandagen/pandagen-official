@@ -25,6 +25,8 @@ const sanityFree = spec("sanity-free-plan");
 const supabasePro = spec("supabase-pro-price");
 const vercelBaa = spec("vercel-hipaa-baa");
 const supabaseBaa = spec("supabase-hipaa-baa");
+const vercelBaaPrice = spec("vercel-hipaa-baa-price");
+const supabaseHipaaPlan = spec("supabase-hipaa-plan");
 
 const stackCosts: ServicePreview["costs"] = {
   title: "What the stack costs to run.",
@@ -98,7 +100,7 @@ export const audienceServices: ServicePreview[] = [
       ["Accessibility", "Every build targets WCAG 2.2 level AA. We run automated checks, then test the key pages, such as booking and contact, with a keyboard and a screen reader."],
       ["Local search", "Each location gets its own page with MedicalClinic structured data (schema.org markup that tells search engines your address, hours and phone), matching the Google Business Profile for that location."],
     ],
-    detailsTitle: "Your editor, accounts and existing pages.", detailsIntro: "Our usual stack is Next.js on Vercel, Sanity for content, and Supabase when the site needs a database and logins. The proposal names each account and what it costs to run.",
+    detailsTitle: "Your editor, accounts and existing pages.", detailsIntro: "Our usual stack is Next.js on Vercel, Sanity for content, and Supabase when the site needs a database and logins. If your practice already uses Microsoft Azure, AWS or Google Cloud, or prefers another editor, we build on that instead. The proposal names each account and what it costs to run.",
     details: [
       ["Website on Next.js and Vercel", "Pages for treatments, locations and provider bios, hosted on Vercel Pro. We test mobile speed against Google's Core Web Vitals before launch."],
       ["Editor on Sanity", "Your team updates services, staff, locations, opening hours and announcements in Sanity Studio."],
@@ -201,7 +203,7 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     // 3 Dec 2026, owner: this is how treatment pages are written now (A Step Above Medical works the same way).
     ["Who writes the treatment pages, and does a clinician review them?", "We draft each page from your notes and leave it unpublished in Sanity. Your clinician reads and corrects it, and we flag the passages that need their expert judgement. Nothing goes live until they approve it: they can publish it themselves, or send corrections by email, WhatsApp, Slack or whatever channel suits them, and we publish."],
     ["Can you build a HIPAA-compliant website?", `Yes, when your project needs it. Most practice websites don't collect health information, so HIPAA doesn't apply to the pages themselves. If yours must collect or store protected health information, such as patient intake forms or records, we scope it as a HIPAA project and sign a Business Associate Agreement (BAA) with you. A Step Above Medical's website doesn't handle patient health information, so it wasn't built as a HIPAA project.`],
-    ["Which providers sign a Business Associate Agreement?", `Vercel's BAA is ${vercelBaa.value}. For Supabase, ${supabaseBaa.value}. Health information stays out of the content editor, and your proposal lists the extra provider costs. HIPAA compliance is shared between you, us and those providers.`],
+    ["Which providers sign a Business Associate Agreement?", `Vercel's BAA is ${vercelBaa.value}; on Pro it's an add-on at ${vercelBaaPrice.value}. For Supabase, ${supabaseBaa.value}, and HIPAA is ${supabaseHipaaPlan.value}, as of ${asOf("supabase-hipaa-plan")}. If your practice already uses another cloud, such as Microsoft Azure, we check its BAA terms instead. Health information stays out of the content editor, and your proposal lists the extra provider costs. HIPAA compliance is shared between you, us and those providers.`],
     ["What does a medical website cost to run each month?", `On our usual stack, Vercel Pro hosting is ${vercelPro.value} and Sanity's Free plan is ${sanityFree.value} for most small teams. We add Supabase Pro, ${supabasePro.value}, only when you need logins or records. Prices as of ${asOf("vercel-pro-price")}. On our maintenance or SEO package, hosting is included if you want it.`],
     ["How long does a medical website take?", `Starter builds take ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. Your accepted written terms give the dates for your project.`],
     // 3 Dec 2026, owner: every build targets WCAG 2.2 AA (automated plus keyboard and screen-reader checks).
