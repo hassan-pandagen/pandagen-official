@@ -10,8 +10,10 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 
 const canonical = "https://www.pandacodegen.com/services/ecommerce";
-const name = "Shopify & WooCommerce Ecommerce Development";
-const description = "Build or improve a Shopify or WooCommerce store. Plan products, checkout and orders together, with a custom storefront where the requirements justify it.";
+// 3 Dec 2026: GSC showed 89 of 101 query impressions were "pandacodegen.com" (branded). seodata (US/month):
+// "ecommerce website development" 1,900, "shopify website development" 1,000, "shopify development services" 720.
+const name = "Ecommerce Website Development: Shopify & WooCommerce";
+const description = "Ecommerce website development on Shopify, WooCommerce or a custom storefront: product pages, Square, Stripe or PayPal checkout, order tracking and safe store migration. From $1,500.";
 
 export const metadata: Metadata = {
   title: name,
