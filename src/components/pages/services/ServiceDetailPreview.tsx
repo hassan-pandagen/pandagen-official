@@ -31,6 +31,16 @@ import { previewFaqs } from "./preview-faqs";
 import s from "@/components/redesign/CommercialPreview.module.css";
 import v from "./ServicesPreview.module.css";
 
+// 4 Dec 2026 template pass (tothbot): section headings name the page topic, not "Questions people ask."
+const TOPIC: Record<string, string> = {
+  wordpress: "WordPress website", "custom-engineering": "Custom software", ecommerce: "Online store", woocommerce: "WooCommerce store",
+  wix: "Wix website", squarespace: "Squarespace website", webflow: "Webflow website", gohighlevel: "GoHighLevel website",
+  "ai-seo": "AI SEO", "cms-development": "CMS", "backend-development": "Backend", "small-business-website-design": "Small business website",
+  "medical-website-design": "Medical website", "training-business-websites": "Class booking system",
+};
+// Owner, 3 Dec 2026: not locked to one stack.
+const STACK_LINE = "Our usual stack is Next.js, Sanity and Supabase, and we also build on the platform or cloud you already use when it fits better.";
+
 const heroFocus: Record<string, string> = {
   wordpress: "Redesign", "custom-engineering": "team tools", ecommerce: "custom",
   woocommerce: "Keep", wix: "Redesign", squarespace: "redesigns", webflow: "migration",
@@ -122,12 +132,12 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
 
 
     <section id="approach" className={s.section}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.slug === "ai-seo" ? "03 / AI search services" : "03 / Make the right call"}</p><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.slug === "ai-seo" ? "AEO and GEO are overlapping parts of one monthly service. The agreed buyer questions, pages and search surfaces decide the work." : "We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing."}</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.slug === "ai-seo" ? "03 / AI search services" : "03 / Make the right call"}</p><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.slug === "ai-seo" ? "AEO and GEO are overlapping parts of one monthly service. The agreed buyer questions, pages and search surfaces decide the work." : `We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing.${service.slug === "medical-website-design" ? "" : ` ${STACK_LINE}`}`}</p></FadeIn>
       <div className={v.pathGrid}>{service.paths.map(([label, title, body], index) => <FadeIn className={v.path} delay={(index + 1) as 1 | 2} key={title}><span className={`${s.eyebrow} ${v.eyebrow}`}>{service.slug === "ai-seo" ? "Service area" : `Path ${index + 1}`} / {label}</span><h3>{title}</h3><p>{body}</p><span className={v.pathRule} aria-hidden="true" /></FadeIn>)}</div>
     </div></section>
 
     <section className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
-      <div className={v.processGrid}><div className={v.processIntro}><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.process?.label ?? "04 / From call to handover"}</p><h2 className={s.heading}>{service.process?.title ?? <>Build, test{" "}<br /><HeadingEmphasis text="and hand over." /></>}</h2><p>{service.process?.intro ?? "Each stage creates something you can review. Your proposal names the deliverables and the point where you accept them."}</p>{MIGRATION_SERVICES.has(service.slug) ? <p>Before launch, we check that Google can access the intended public pages, existing links still work, and important images and downloads remain available. <Link href="/blog/will-migrating-hurt-my-seo#migration-seo-checklist" className="underline">See the full migration checklist</Link>.</p> : null}</div><div className={v.processList}>{service.steps.map(([title, body], index) => <FadeIn className={v.processStep} delay={((index % 3) + 1) as 1 | 2 | 3} key={title}><b>0{index + 1}</b><div><h3>{title}</h3><p>{body}</p></div></FadeIn>)}</div></div>
+      <div className={v.processGrid}><div className={v.processIntro}><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.process?.label ?? "04 / From call to handover"}</p><h2 className={s.heading}>{service.process?.title ?? <>{TOPIC[service.slug] ?? "Project"} steps,{" "}<br /><HeadingEmphasis text="from first call to handover." /></>}</h2><p>{service.process?.intro ?? "Each stage creates something you can review. Your proposal names the deliverables and the point where you accept them."}</p>{MIGRATION_SERVICES.has(service.slug) ? <p>Before launch, we check that Google can access the intended public pages, existing links still work, and important images and downloads remain available. <Link href="/blog/will-migrating-hurt-my-seo#migration-seo-checklist" className="underline">See the full migration checklist</Link>.</p> : null}</div><div className={v.processList}>{service.steps.map(([title, body], index) => <FadeIn className={v.processStep} delay={((index % 3) + 1) as 1 | 2 | 3} key={title}><b>0{index + 1}</b><div><h3>{title}</h3><p>{body}</p></div></FadeIn>)}</div></div>
     </div></section>
 
     <section id="scope" className={`${s.section} ${s.sectionDark}`}><div className={s.wrap}>
@@ -144,7 +154,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     {keeps && <OwnershipCompare platforms={keeps} serviceSlug={service.slug} number="06" />}
 
     <section id="questions" className={s.section}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{keeps ? "07" : "06"} / Before you decide</p><h2 className={v.storyTitle}>{service.faqTitle ?? "Questions people ask."}</h2></div><p>These are starting answers. Project-specific details belong in the written proposal.</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{keeps ? "07" : "06"} / Before you decide</p><h2 className={v.storyTitle}>{service.faqTitle ?? `${TOPIC[service.slug] ?? "Project"} questions people ask before hiring us.`}</h2></div><p>These are starting answers. Project-specific details belong in the written proposal.</p></FadeIn>
       <FaqRows faqs={questions.map(([question, answer]) => ({ question, answer }))} />
       {serviceGuides[service.slug]?.length > 0 && <nav className={v.guides} aria-label="Related service guides">{serviceGuides[service.slug].map(guide => <Link key={guide.href} href={guide.href} className={s.textLink}>{guide.title} ↗</Link>)}</nav>}
       <div className={v.next}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Keep exploring</p><Link href="/services" className={s.textLink}>All services ↗</Link></div><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Related service</p><Link href={related.href} className={s.textLink}>{related.name} ↗</Link></div></div>
