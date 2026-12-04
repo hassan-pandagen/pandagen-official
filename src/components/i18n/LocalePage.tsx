@@ -135,17 +135,26 @@ export default function LocalePage({
             <p className="mt-5 max-w-3xl text-lg leading-8 text-stone-700 sm:mt-8">{content.hero.lead}</p>
             <div className="mt-7 flex flex-col gap-3 sm:mt-10 sm:flex-row">
               <Link
-                href={routes.contact[locale]}
+                href={contact ? "#contact-quote-form" : routes.contact[locale]}
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-charcoal px-6 font-bold text-white transition-colors hover:bg-cognac"
               >
-                {dict.common.ctaPrimary} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                {contact ? (locale === "fr" ? "\u00c9crire un message" : "Nachricht schreiben") : dict.common.ctaPrimary} <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
-              <Link
-                href={routes.pricing[locale]}
-                className="inline-flex min-h-12 items-center justify-center rounded-full border border-stone-400 bg-white px-6 font-bold text-charcoal transition-colors hover:border-charcoal"
-              >
-                {dict.common.ctaSecondary}
-              </Link>
+              {contact ? (
+                <a
+                  href={`mailto:${CONTACT_EMAIL}`}
+                  className="inline-flex min-h-12 items-center px-1 text-sm font-semibold text-cognac underline underline-offset-4 hover:text-charcoal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cognac"
+                >
+                  {CONTACT_EMAIL}
+                </a>
+              ) : (
+                <Link
+                  href={routes.pricing[locale]}
+                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-stone-400 bg-white px-6 font-bold text-charcoal transition-colors hover:border-charcoal"
+                >
+                  {dict.common.ctaSecondary}
+                </Link>
+              )}
             </div>
           </div>
         </section>
@@ -332,7 +341,7 @@ export default function LocalePage({
           {/* The enquiry itself is completed in the visitor's own language. Sending a
               French or German reader to the English form at the moment they decide to
               get in touch is the one handoff worth avoiding. */}
-          <div className="mx-auto mt-6 max-w-5xl">
+          <div id="contact-quote-form" tabIndex={-1} className="mx-auto mt-6 max-w-5xl">
             <HeroLeadForm copy={dict.leadForm} locale={locale} />
           </div>
         </section>

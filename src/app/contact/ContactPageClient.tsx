@@ -155,6 +155,23 @@ export default function ContactPageClient() {
               Write us a message <ArrowDown className="h-4 w-4" aria-hidden="true" />
             </a>
 
+            <div className="mt-6 grid gap-4 text-[13px] sm:grid-cols-2">
+              <div className="flex items-start gap-2.5">
+                <Mail className="mt-0.5 h-4 w-4 shrink-0" style={{ color: T.onDarkAccent }} aria-hidden="true" />
+                <div>
+                  <p style={{ color: T.onDarkQuiet }}>Prefer email?</p>
+                  <a href="mailto:info@pandacodegen.com" className="mt-0.5 inline-block break-all font-semibold underline underline-offset-4 transition-colors hover:text-[#E8763A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cognac-light">info@pandacodegen.com</a>
+                </div>
+              </div>
+              <div className="flex items-start gap-2.5">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0" style={{ color: T.onDarkAccent }} aria-hidden="true" />
+                <div>
+                  <p style={{ color: T.onDarkQuiet }}>Prefer to call?</p>
+                  <a href={`tel:${PHONE.e164}`} className="mt-0.5 inline-block font-semibold underline-offset-4 transition-colors hover:text-[#E8763A]">{PHONE.display}</a>
+                </div>
+              </div>
+            </div>
+
             <div className="mt-8 grid grid-cols-2 gap-3 border-y border-white/20 py-6 sm:gap-5 lg:mt-10">
               {[
                 { name: "Hassan Jamal", photo: "/team/hassan.png", href: "/about/hassan" },
@@ -169,23 +186,6 @@ export default function ContactPageClient() {
                   </span>
                 </Link>
               ))}
-            </div>
-            {/* 20 Oct 2026, owner: email and phone side by side, one size smaller. */}
-            <div className="mt-6 grid gap-4 text-[13px] sm:grid-cols-2">
-              <div className="flex items-start gap-2.5">
-                <Mail className="mt-0.5 h-4 w-4 shrink-0" style={{ color: T.onDarkAccent }} aria-hidden="true" />
-                <div>
-                  <p style={{ color: T.onDarkQuiet }}>Prefer email?</p>
-                  <a href="mailto:info@pandacodegen.com" className="mt-0.5 inline-block break-all font-semibold underline-offset-4 transition-colors hover:text-[#E8763A]">info@pandacodegen.com</a>
-                </div>
-              </div>
-              <div className="flex items-start gap-2.5">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0" style={{ color: T.onDarkAccent }} aria-hidden="true" />
-                <div>
-                  <p style={{ color: T.onDarkQuiet }}>Prefer to call?</p>
-                  <a href={`tel:${PHONE.e164}`} className="mt-0.5 inline-block font-semibold underline-offset-4 transition-colors hover:text-[#E8763A]">{PHONE.display}</a>
-                </div>
-              </div>
             </div>
             <SocialLinks tone="dark" className="mt-5" />
           </div>
@@ -207,7 +207,7 @@ export default function ContactPageClient() {
               </div>
             ) : (
               <>
-                <h2 id="contact-quote-form" tabIndex={-1} className="scroll-mt-28 text-2xl font-bold leading-tight tracking-tight outline-none sm:text-3xl">What would you like help with?</h2>
+                <h2 id="contact-quote-form" tabIndex={-1} className="text-2xl font-bold leading-tight tracking-tight outline-none sm:text-3xl">What would you like help with?</h2>
                 <p className="mt-3 text-sm leading-6 text-stone-500">A question is enough to start. Only your name and email are required.</p>
                 <form name="contact_quote" aria-labelledby="contact-quote-form" aria-busy={isSubmitting} onSubmit={handleSubmit}
                   onFocusCapture={(event) => { stampFormLoad(); formFunnel.onFocusCapture(event); }}
