@@ -20,9 +20,9 @@ const MigrationVisual = dynamicImport(() => import("@/components/blog/MigrationC
 const postId = "website-migration-cost-2026";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Website Migration Cost in 2026: Prices, Scope and Timeline";
+const title = "Website Migration Cost in 2026: From $1,500 by Site Size";
 const description =
-    "What it costs to move off WordPress, WooCommerce, Webflow, Wix, Squarespace, Shopify or GoHighLevel, priced from inventory, export limits, integrations and SEO.";
+    "Moving hosts is often free; moving platforms is a rebuild. Migration prices by site size from $1,500, and what drives cost on WordPress, Wix, Webflow and Shopify.";
 
 export const dynamic = "force-static";
 
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-06",
-        modifiedTime: "2026-10-20",
+        modifiedTime: "2026-12-05",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/website-migration-cost-2026")],
@@ -73,7 +73,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-05-06",
-            dateModified: "2026-10-20",
+            dateModified: "2026-12-05",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -109,7 +109,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-05-06",
-            dateModified: "2026-10-20",
+            dateModified: "2026-12-05",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -143,12 +143,11 @@ export default function WebsiteMigrationCostPage() {
                             Website Migration Cost: <span className="italic text-cognac">Prices, Scope and Timeline</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A website migration with us starts at $1,500, at a fixed price agreed before we start. The
-                            final cost comes down to what you already have and what it has to do once it lands. The
-                            platform you are leaving changes how hard the export is, but the price is set by how many
-                            pages and templates there are, what data has to move, what it has to connect to, and how much
-                            testing the launch needs. There is no minimum project size, and the code, design files and
-                            accounts are yours at the end. Use those terms to check any quote you receive.
+                            Moving the same site to a new host is often free or a small fee from the new host. Moving to
+                            a new platform is a rebuild: with us it costs from $1,500 for up to 7 pages, $3,500 for 8 to
+                            20 pages and $5,000 for larger sites, fixed in writing before work starts. Page count, what the
+                            old platform lets you export, what the site connects to and how much SEO testing the launch
+                            needs set the final number. The code, design files and accounts are yours at the end.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Starting tiers are our published terms. Outside facts below link their source and show the month they were last read.
@@ -161,23 +160,6 @@ export default function WebsiteMigrationCostPage() {
 
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="website-migration-cost-2026" published="2026-05-06" readTime="13 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
-                    <BlogText>
-                        Owners and developers on the platforms this page covers, quoted in their own words, with a link to each original post so you can check the context yourself.
-                    </BlogText>
-                    {/* 8 Oct 2026: removed quotation whose full source could not be independently rechecked. */}
-                    <BlogQuote>
-                        Every time you load a page or post, WP wants to retrieve info from the database. While that may have made sense in the beginning, we are long since past the point where the content on pages (and posts for that matter) don&apos;t change enough to matter. WP architecture should really have switched over to treating the site cache as the primary site, with the database being treated as the backup.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/user_number_666</strong> · r/Wordpress · Apr 14, 2026 · 103 upvotes on 160-upvote thread · <a href="https://www.reddit.com/r/Wordpress/comments/1slbbht/wordpress_is_a_lie/og5b5kc/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-                    <BlogQuote>
-                        Honestly pretty basic stuff. Having multiple sized fonts and varied text formatting in one text box, changing line height on one section of one page rather than across the entire website, making sure photos stay in place and the correct size rather than getting all wonky when you change the screen size. I could go on.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/WholeHuckleberry7081</strong> · r/squarespace · Apr 7, 2026 · replying in their own thread about what they wanted to change · <a href="https://www.reddit.com/r/squarespace/comments/1sec045/hate_ss_but_unsure_what_platform_to_move_to/oepxfgt/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <div className="my-10">
-                        <MigrationVisual />
-                    </div>
-
                     <section id="short-answer" data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal"><HeadingEmphasis text="The short answer: what a website migration costs" /></h2>
                         <p className="mb-4 leading-relaxed text-stone-700">
@@ -185,14 +167,14 @@ export default function WebsiteMigrationCostPage() {
                             job that many hosting companies do when you buy a plan, often free or for a small fixed fee.
                             Moving to a different platform is a rebuild. Its price is set by how many pages, templates
                             and records have to move, how much the old platform lets you export, what the site connects
-                            to, and whether your current URLs and rankings have to survive. Our own migrations are priced
-                            on those inputs, at a fixed price agreed before we start:
+                            to, and whether your current URLs and rankings have to survive. What decides which of our
+                            prices you land in:
                         </p>
                         <BlogList
                             items={[
-                                "Starter, from $1,500: up to 7 pages, for a small, well-defined migration.",
-                                "Growth, from $3,500: 8 to 20 pages, a content model built around your own collections, and a full migration with a redirect map.",
-                                "Scale, from $5,000: more than 20 pages, a large catalogue, subscriptions or custom commerce logic, or more than one language.",
+                                "Page count: up to 7 pages, 8 to 20, or more than 20.",
+                                "A store with a large catalogue, subscriptions or custom commerce logic, or a site in more than one language, starts at the top price whatever the page count.",
+                                "What the old platform exports: anything it leaves out, such as layouts, forms or store pages, is rebuilt by hand.",
                                 "Anything larger or unusual is quoted after a scoping call, and the written proposal sets the price before work starts.",
                             ]}
                         />
@@ -321,6 +303,23 @@ export default function WebsiteMigrationCostPage() {
                         The platform you are leaving changes how hard the export is. It does not set the price.
                     </BlogQuote>
 
+                    <BlogText>
+                        Owners and developers on the platforms this page covers, quoted in their own words, with a link to each original post so you can check the context yourself.
+                    </BlogText>
+                    {/* 8 Oct 2026: removed quotation whose full source could not be independently rechecked. */}
+                    <BlogQuote>
+                        Every time you load a page or post, WP wants to retrieve info from the database. While that may have made sense in the beginning, we are long since past the point where the content on pages (and posts for that matter) don&apos;t change enough to matter. WP architecture should really have switched over to treating the site cache as the primary site, with the database being treated as the backup.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/user_number_666</strong> · r/Wordpress · Apr 14, 2026 · 103 upvotes on 160-upvote thread · <a href="https://www.reddit.com/r/Wordpress/comments/1slbbht/wordpress_is_a_lie/og5b5kc/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <BlogQuote>
+                        Honestly pretty basic stuff. Having multiple sized fonts and varied text formatting in one text box, changing line height on one section of one page rather than across the entire website, making sure photos stay in place and the correct size rather than getting all wonky when you change the screen size. I could go on.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/WholeHuckleberry7081</strong> · r/squarespace · Apr 7, 2026 · replying in their own thread about what they wanted to change · <a href="https://www.reddit.com/r/squarespace/comments/1sec045/hate_ss_but_unsure_what_platform_to_move_to/oepxfgt/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+
+                    <div className="my-10">
+                        <MigrationVisual />
+                    </div>
+
                     <BlogHeader id="what-changes-the-number">What drives website migration cost on every platform</BlogHeader>
 
                     <div data-speakable="true">
@@ -377,7 +376,9 @@ export default function WebsiteMigrationCostPage() {
 
                     <div data-speakable="true">
                         <BlogText>
-                            Long enough that the schedule is set by approvals and content, not by build time. The
+                            A host-to-host move is often done the same day. A platform migration with us takes 1 to 2
+                            weeks for up to 7 pages, 2 to 4 weeks for 8 to 20 pages and 3 to 6 weeks for larger sites.
+                            Approvals and content, not build time, decide where in that range you land. The
                             technical work on a bounded brochure migration is the smaller half of the calendar; the
                             larger half is inventorying what exists, deciding what does not come across, getting content
                             reviewed and signed off, and testing every journey before the switch. A store adds
@@ -393,6 +394,17 @@ export default function WebsiteMigrationCostPage() {
                         because a site with forty pages often has six real layouts. Ask any provider for the schedule
                         broken into listing what you have, building, moving content, testing and launching, with what each stage waits on, rather
                         than a single duration. A quote that gives one number for the whole thing has not been planned.
+                    </BlogText>
+
+                    {/* 5 Dec 2026: Google People Also Ask for "website migration cost". */}
+                    <BlogText>
+                        To migrate without losing SEO, keep the URLs that work, redirect every changed one to its
+                        closest match, carry over titles and metadata, and crawl the staged site before the domain
+                        moves. Our{" "}
+                        <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">8-step migration SEO plan</Link>{" "}
+                        covers each step. If you&apos;re updating an existing site rather than moving it, that&apos;s a
+                        redesign, priced differently: see our{" "}
+                        <Link href="/blog/website-redesign-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">website redesign cost guide</Link>.
                     </BlogText>
 
                     <BlogHeader id="whats-inside-price">What is inside a migration price?</BlogHeader>
