@@ -366,8 +366,8 @@ export default function SiteNav() {
             </button>
           </nav>
 
-          {/* Everything else, grouped the way a buyer thinks about it. */}
-          <div className="grid gap-x-10 gap-y-12 text-[17px] sm:grid-cols-2 lg:col-span-5 lg:content-start lg:pt-4">
+          {/* Everything else, grouped the way a buyer thinks about it. A <nav> so tools that strip menus drop it (4 Dec 2026 chunk test). */}
+          <nav aria-label="More pages" className="grid gap-x-10 gap-y-12 text-[17px] sm:grid-cols-2 lg:col-span-5 lg:content-start lg:pt-4">
             <MenuGroup active={open} title="Selected work" links={dropdowns.Work} onPick={() => close(false)} />
             <MenuGroup active={open} title="What you are buying" links={buying} onPick={() => close(false)} />
             <MenuGroup active={open} title="Platform options" links={platformOptions} onPick={() => close(false)} />
@@ -392,7 +392,7 @@ export default function SiteNav() {
                 <LocaleSwitcher label="Language" className="text-sm" />
               </div>
             </div>
-          </div>
+          </nav>
 
           {/* Real finished work, fanned. */}
           {menuMounted && <div className="relative hidden lg:col-span-3 lg:block">
