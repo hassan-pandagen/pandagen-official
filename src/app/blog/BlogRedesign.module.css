@@ -233,8 +233,12 @@
   height: 100%;
   object-fit: cover;
 }
-.surface :global(main:has(article > header[data-article-hero="split"])) {
-  padding-top: 96px !important;
+/* Give the article opening one top inset, including pages with nested covers. */
+.surface :global(main:has([data-article-hero], article > header h1)) {
+  padding-top: 24px !important;
+}
+.surface :global(main :is(article, section):has([data-article-hero], > header h1)) {
+  padding-top: 0 !important;
 }
 .surface :global(main article > a[href="/blog"]:has(+ header[data-article-hero="split"])) {
   display: none !important;
@@ -243,11 +247,7 @@
   display: none !important;
 }
 .surface :global(main section:has([data-article-hero-variant="nested"])) {
-  padding-top: 84px !important;
   padding-bottom: 0 !important;
-}
-.surface :global(main article:has(> [data-article-hero-variant="nested"])) {
-  padding-top: 84px !important;
 }
 
 /* ── Titles elsewhere (older articles, topic pages): serif on paper ─────── */
@@ -281,7 +281,6 @@
   border-top: 1px solid rgba(28, 25, 23, 0.22);
   padding-top: 34px;
   margin-top: 72px !important;
-  scroll-margin-top: 110px;
 }
 .surface :global(main .blog-section-heading)::before,
 .surface :global(main article h2[id]:not([data-blog-faq] h2))::before {
@@ -438,10 +437,9 @@
 
 /* Mobile navigation occupies its own space in the document flow. */
 @media(max-width:760px){
-.surface :global(main:has(article > header[data-article-hero="split"])){padding-top:32px!important}
-.surface :global(main article:has(> [data-article-hero-variant="nested"])){padding-top:0!important}
 .surface :global(main){padding-top:32px!important}
 .surface :global(main:has(> header)){padding-top:0!important}
+.surface :global(main:has([data-article-hero], article > header h1)){padding-top:16px!important}
 .surface :global(main article){padding-top:0!important}
 .surface :global(main section:has(article)),
 .surface :global(main section:has([data-article-hero-variant="nested"])){padding-top:0!important}

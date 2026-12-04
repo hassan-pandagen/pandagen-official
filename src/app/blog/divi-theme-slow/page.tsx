@@ -10,7 +10,7 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
-import ArticleContents from "@/components/blog/ArticleContents";
+import ArticleJumpLinks from "@/components/blog/ArticleJumpLinks";
 import MoveOffer from "@/components/blog/MoveOffer";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
@@ -217,7 +217,15 @@ export default function DiviThemeSlowPage() {
                         />
                     </section>
 
-                    <ArticleContents />
+                    <ArticleJumpLinks
+                        label="Start with the speed checks"
+                        links={[
+                            { id: "how-to-measure-the-problem", text: "Measure a slow page" },
+                            { id: "read-your-pagespeed-report", text: "Read your PageSpeed report" },
+                            { id: "a-divi-optimization-order-that", text: "Choose what to fix first" },
+                            { id: "should-you-keep-divi-rebuild", text: "Decide whether to keep Divi" },
+                        ]}
+                    />
                     <BlogHeader id="why-a-divi-site-can">Why a Divi site can be slow</BlogHeader>
                     <BlogText>
                         A Divi site is slow because of the whole WordPress system behind it, not the theme alone. PHP and

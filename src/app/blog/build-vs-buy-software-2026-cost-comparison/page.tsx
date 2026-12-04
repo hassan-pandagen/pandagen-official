@@ -1,3 +1,4 @@
+import ArticleJumpLinks from "@/components/blog/ArticleJumpLinks";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowRight, Scale, AlertTriangle, CheckCircle2, TrendingDown } from "lucide-react";
@@ -178,6 +179,14 @@ export default function BuildVsBuySoftware2026Page() {
                         </ul>
                     </div>
 
+                    <ArticleJumpLinks
+                        label="Compare the options"
+                        links={[
+                            { id: "scenarios", text: "Compare the three costs" },
+                            { id: "school-booking-example", text: "See a school booking example" },
+                        ]}
+                    />
+
                     <BlogHeader id="collect-first">What to collect first</BlogHeader>
                     <BlogText>
                         Start with your invoice, not the price on the vendor&apos;s website. Write down what you pay for seats, contacts and usage, plus onboarding, integrations, support, any discount you are currently on, and when the contract renews. Then list only the jobs a custom system would have to take over, and the data it would have to bring with it. Start with a workflow map for each job;{" "}
@@ -334,7 +343,7 @@ export default function BuildVsBuySoftware2026Page() {
                         breaks.
                     </BlogText>
 
-                    <BlogHeader>A worked example: one school&apos;s booking system</BlogHeader>
+                    <BlogHeader id="school-booking-example">A worked example: one school&apos;s booking system</BlogHeader>
                     <BlogText>
                         A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. The system we built puts course pages, booking, deposits, student emails, certificates and the QuickBooks sync in one place its staff manage.
                     </BlogText>

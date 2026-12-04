@@ -6,6 +6,7 @@ import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
+import ArticleJumpLinks from "@/components/blog/ArticleJumpLinks";
 import { BlogHeader, BlogText, BlogList, BlogHighlight, BlogQuote, BlogAuthor, StatCard, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
@@ -130,7 +131,7 @@ export default function WillMigratingHurtSeoPage() {
             />
             <div className="fixed inset-0 bg-noise pointer-events-none z-50 opacity-[0.03]"></div>
 
-            <section className="relative pt-24 md:pt-40 pb-10 px-6">
+            <section className="relative pt-4 md:pt-6 pb-10 px-6">
                 <div className="max-w-3xl mx-auto">
                     <Breadcrumb schemaId={"https://www.pandacodegen.com/blog/will-migrating-hurt-my-seo#breadcrumb"} items={postCrumbs("will-migrating-hurt-my-seo", "Will Migrating Hurt My SEO?")} />
                     <div className="mb-10">
@@ -186,6 +187,16 @@ export default function WillMigratingHurtSeoPage() {
                             These controls reduce preventable implementation errors. They do not make ranking or traffic outcomes certain.
                         </p>
                     </div>
+
+                    <ArticleJumpLinks
+                        label="Find what you need"
+                        links={[
+                            { id: "migration-seo-checklist", text: "Migration checklist" },
+                            { id: "url-disposition", text: "What to do with old URLs" },
+                            { id: "recovery-timeline", text: "Recovery timeline" },
+                            { id: "choose-migration-partner", text: "Choosing a migration partner" },
+                        ]}
+                    />
 
                     <BlogText>
                         This question matters because the site you have works. It might be slow, dated or expensive to run, but it brings in leads. The terror of a migration is not the rebuild, it is the thought that you could move it and watch your Google traffic, the thing that actually feeds your business, fall off a cliff. That fear is legitimate, and anyone who waves it away is not being straight with you.

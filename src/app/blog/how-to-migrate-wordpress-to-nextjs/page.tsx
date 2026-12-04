@@ -1,3 +1,4 @@
+import ArticleJumpLinks from "@/components/blog/ArticleJumpLinks";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowRight, RefreshCw } from "lucide-react";
@@ -37,7 +38,7 @@ export const metadata: Metadata = {
         description: "Move WordPress to Next.js and protect search traffic: list every URL, redirect changed pages, carry over metadata, crawl staging, then monitor Search Console.",
         type: "article",
         publishedTime: "2026-03-11",
-        modifiedTime: "2026-11-01T00:00:00-05:00",
+        modifiedTime: "2026-12-04T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/how-to-migrate-wordpress-to-nextjs",
         images: [ogImageForPath("/blog/how-to-migrate-wordpress-to-nextjs")],
@@ -183,6 +184,15 @@ export default function MigrateWordPressToNextJSPage() {
                         </p>
                     </div>
 
+                    <ArticleJumpLinks
+                        label="Jump to the migration checks"
+                        links={[
+                            { id: "migration-steps", text: "All eight steps" },
+                            { id: "redirect-map", text: "Map your redirects" },
+                            { id: "test-on-staging", text: "Test before launch" },
+                        ]}
+                    />
+
                     {/* Animation */}
                     <div className="mb-10">
                         <FeatureVisual />
@@ -283,7 +293,7 @@ export default function MigrateWordPressToNextJSPage() {
 
                     {/* Step by step */}
                     <section className="mb-10">
-                        <h2 className="text-3xl font-bold mb-4">The 8 Steps We Run Every Time</h2>
+                        <h2 id="migration-steps" className="text-3xl font-bold mb-4">The 8 Steps We Run Every Time</h2>
 
                         <div className="space-y-6 mt-6">
                             <div className="border border-stone-200 rounded-xl p-6">
@@ -339,7 +349,7 @@ export default function MigrateWordPressToNextJSPage() {
 
                             <div className="border border-stone-200 rounded-xl p-6">
                                 <p className="text-xs font-semibold uppercase tracking-widest text-stone-600 mb-1">Step 5. Critical</p>
-                                <h3 className="text-lg font-bold mb-3">Set Up Permanent Redirects (301 or 308)</h3>
+                                <h3 id="redirect-map" className="text-lg font-bold mb-3">Set Up Permanent Redirects (301 or 308)</h3>
                                 <BlogText>
                                     Redirect decisions are a critical part of SEO preservation. Each changed URL with a relevant successor should normally receive a server-side permanent redirect. An intentionally removed URL with no useful replacement can return 404 or 410 instead of sending users to an unrelated page. Record that decision for every URL in the inventory. In <code className="bg-stone-100 px-1 py-0.5 rounded-sm text-sm">next.config.js</code>, add a redirects array:
                                 </BlogText>
@@ -386,7 +396,7 @@ export default function MigrateWordPressToNextJSPage() {
 
                             <div className="border border-stone-200 rounded-xl p-6">
                                 <p className="text-xs font-semibold uppercase tracking-widest text-stone-600 mb-1">Step 7</p>
-                                <h3 className="text-lg font-bold mb-3">QA and Pre-Launch Testing</h3>
+                                <h3 id="test-on-staging" className="text-lg font-bold mb-3">QA and Pre-Launch Testing</h3>
                                 <BlogText>
                                     Do not go live until all of these pass:
                                 </BlogText>
