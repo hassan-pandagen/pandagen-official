@@ -25,7 +25,18 @@ export default function AboutPreview() {
       <div className={styles.heroGrid}>
         <div><p className={styles.kicker}>The people behind the work</p><h1>Know who{" "}<br />you&apos;re <em>building</em>{" "}<br />with.</h1>
           <p className={styles.heroLead}>You speak with the founders who scope the project and stay involved as it is built. Your business problem stays connected to the people making the decisions.</p>
-          <div className={styles.heroActions}><a className={styles.primaryLink} href="#founders">Meet the founders <span aria-hidden="true">↘</span></a><a className={styles.textLink} href="#how-we-work">See how we work <span aria-hidden="true">↓</span></a></div>
+          <ul className="mt-6 grid gap-3 text-sm sm:grid-cols-2">
+            {founders.map(({ href, name, role }) => (
+              <li key={href}>
+                <Link href={href} className={styles.inlineLink}>{name}</Link>
+                <span className="mt-1 block">{role}</span>
+              </li>
+            ))}
+          </ul>
+          <div className={styles.heroActions}>
+            <Link className={styles.primaryLink} href="/contact#contact-quote-form">Contact the founders</Link>
+            <a className={styles.textLink} href="#how-we-work">See how we work</a>
+          </div>
         </div>
         <div className={styles.heroVisual}><div className={styles.heroImage}><Image src="/team/imran-editorial.png" alt="Imran Raza Ladhani, PandaCodeGen co-founder" fill priority sizes="(max-width: 900px) 100vw, 48vw" className={styles.image} /></div><div className={styles.imageCaption}><span>01 / Imran Raza Ladhani</span><span>Head of Marketing</span></div></div>
       </div>

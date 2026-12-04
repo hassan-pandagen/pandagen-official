@@ -94,17 +94,7 @@ export default function ImranProfilePage() {
             <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Back to PandaCodeGen
           </Link>
           <div className="mt-8 grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:items-start">
-            <div className="relative aspect-square w-full max-w-sm overflow-hidden border border-stone-300 bg-charcoal">
-              <Image
-                src="/team/imran-editorial.png"
-                alt="Imran Raza Ladhani, co-founder of PandaCodeGen"
-                fill
-                sizes="(max-width: 431px) calc(100vw - 48px), 384px"
-                loading="eager"
-                className="object-cover object-[50%_25%]"
-              />
-            </div>
-            <div className="border-l-2 border-cognac pl-5 md:pl-8">
+            <div className="border-l-2 border-cognac pl-5 md:pl-8 lg:col-start-2 lg:row-start-1">
               <p className="text-sm font-bold uppercase tracking-[0.2em] text-cognac">Co-founder and Head of Marketing</p>
               <h1 className="mt-4 text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">Imran Raza Ladhani</h1>
               <p className="mt-7 max-w-3xl text-lg leading-8 text-stone-700 md:text-xl">
@@ -118,6 +108,16 @@ export default function ImranProfilePage() {
                   View LinkedIn profile
                 </a>
               </div>
+            </div>
+            <div className="relative aspect-square lg:col-start-1 lg:row-start-1 w-full max-w-sm overflow-hidden border border-stone-300 bg-charcoal">
+              <Image
+                src="/team/imran-editorial.png"
+                alt="Imran Raza Ladhani, co-founder of PandaCodeGen"
+                fill
+                sizes="(max-width: 431px) calc(100vw - 48px), 384px"
+                loading="eager"
+                className="object-cover object-[50%_25%]"
+              />
             </div>
           </div>
         </div>

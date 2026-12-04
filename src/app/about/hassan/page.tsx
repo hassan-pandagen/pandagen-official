@@ -107,17 +107,7 @@ export default function HassanProfilePage() {
             </a>
           </div>
           <div className="mt-6 grid gap-7 sm:mt-8 sm:gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:items-start">
-            <div className="relative aspect-square w-full max-w-xs overflow-hidden border border-stone-300 bg-stone-200 sm:max-w-sm">
-              <Image
-                src="/team/hassan.png"
-                alt="Hassan Jamal, co-founder of PandaCodeGen"
-                fill
-                sizes="(max-width: 431px) calc(100vw - 48px), 384px"
-                loading="eager"
-                className="object-contain"
-              />
-            </div>
-            <div className="border-l-2 border-cognac pl-5 md:pl-8">
+            <div className="border-l-2 border-cognac pl-5 md:pl-8 lg:col-start-2 lg:row-start-1">
               <p className="text-sm font-bold uppercase tracking-[0.2em] text-cognac">Co-founder and Lead Engineer</p>
               <h1 className="mt-4 text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">Hassan Jamal</h1>
               <p className="mt-7 max-w-3xl text-lg leading-8 text-stone-700 md:text-xl">
@@ -131,6 +121,16 @@ export default function HassanProfilePage() {
                   Review public GitHub activity
                 </a>
               </div>
+            </div>
+            <div className="relative aspect-square lg:col-start-1 lg:row-start-1 w-full max-w-xs overflow-hidden border border-stone-300 bg-stone-200 sm:max-w-sm">
+              <Image
+                src="/team/hassan.png"
+                alt="Hassan Jamal, co-founder of PandaCodeGen"
+                fill
+                sizes="(max-width: 431px) calc(100vw - 48px), 384px"
+                loading="eager"
+                className="object-contain"
+              />
             </div>
           </div>
         </div>
