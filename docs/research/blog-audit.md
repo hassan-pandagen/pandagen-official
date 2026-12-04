@@ -1,0 +1,164 @@
+# Blog audit (one file for the whole blog)
+
+Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's customer test) and freshness, using real Search Console searches. Posts change one at a time, after the tothbot review and owner approval; nothing is deleted from ranking pages.
+
+## Part 1: the 15 posts reworked 30 Nov to 3 Dec
+
+Checked 4 Dec 2026 against Steve Toth's test ("Stop publishing content your customer would never search for"):
+**would the person searching this realistically become our customer?** Our customer is a business owner or
+team hiring someone to build, move, fix or run a website, store or business system.
+
+Data: Google Search Console, page + query, 3 Sep to 2 Dec 2026 (90 days). Six posts show no query rows:
+they were not indexed for most of the window, so they are judged on topic and title until data arrives.
+
+## Summary
+
+| Verdict | Count | Posts |
+|---|---|---|
+| Pass: buyer intent | 12 | divi-theme-slow, cheap-web-developer, wix-migration-cost, website-rebuild-cost-2026, custom-website-5000-whats-included, wix-vs-custom-website, webflow-vs-custom-website, gohighlevel-keep-crm-replace-website, fix-meta-ad-tracking-2026, build-vs-buy-software-2026-cost-comparison, wordpress-april-2026-evidence, class-registration-software-vs-custom-booking-system |
+| Mixed: needs a buyer angle | 2 | why-competitor-outranks-you, how-to-document-business-workflows |
+| Fails: readers are not buyers | 1 | agentic-browsing-pagespeed-score |
+
+## Post by post
+
+| # | Post | Real searches (impressions) | Who is searching | Verdict | Next step |
+|---|---|---|---|---|---|
+| 1 | divi-theme-slow | "divi speed optimization" (62), "divi performance" (22), "divi site rebuild" (14), "switch from divi" (7), "divi to custom theme migration" (6) | Owners of slow Divi sites; some fix it themselves, some want a rebuild or migration | Pass | Keep. Rebuild and migration searches are the buyers; make sure the post links to the WordPress service. Ranking page: light touch only |
+| 2 | cheap-web-developer | no data yet (never crawled) | Someone about to hire a developer | Pass | Keep. Wait for the first crawl |
+| 3 | wix-migration-cost | "cost to migrate a 50-page Wix site" (40), "move dozens of client sites off Wix" (15), "costs and vendor steps moving from Wix" (12) | Owners and agencies pricing a Wix move | Pass (strong) | Keep. Long questions like these are what the December 2026 core update targets |
+| 4 | website-rebuild-cost-2026 | "website rebuild timeline" (5), "cost of rebuilding website" (3), "cost to redesign a B2B SaaS site" (1) | Businesses budgeting a rebuild | Pass | Keep |
+| 5 | custom-website-5000-whats-included | no data yet | Buyers comparing a $5,000 quote | Pass | Keep |
+| 6 | wix-vs-custom-website | "custom website vs wix" (3), "builders with the best export options" (1) | Wix owners deciding whether to leave | Pass | Keep |
+| 7 | webflow-vs-custom-website | "webflow vs custom website" (12), "webflow vs custom code" (7), "webflow vs custom CMS cost and speed" (4), "for enterprise websites" (1) | Teams choosing a platform | Pass (strong) | Keep |
+| 8 | gohighlevel-keep-crm-replace-website | no data yet | GoHighLevel users unhappy with its site builder | Pass | Keep |
+| 9 | fix-meta-ad-tracking-2026 | no data yet | Store owners whose Meta ads under-report sales | Pass | Keep. Links to the tracking work we sell |
+| 10 | build-vs-buy-software-2026-cost-comparison | no data yet (not recrawled since 8 Jun) | Owners deciding on custom software | Pass | Keep. Wait for the recrawl |
+| 11 | wordpress-april-2026-evidence | no data yet | WordPress owners checking for the plugin attacks | Pass | Keep. Hacked or worried owners hire care plans and migrations |
+| 12 | class-registration-software-vs-custom-booking-system | "class registration software reviews" (1), "class registration software" (1) | Training schools choosing booking software | Pass | Keep |
+| 13 | why-competitor-outranks-you | "outrank your competitors easily" (18), "comparison content and AEO rankings" (12), "why is my competitor outranking me" (5). About 20 junk rows ("clearing ...;general;rank for 1+ competitors") from an automated rank tracker, not people | Mostly do-it-yourself SEO readers; a few business owners worried about rankings | Mixed | Refocus the opening on business owners and link the AI SEO service. Ignore the junk rows |
+| 14 | how-to-document-business-workflows | "approval workflows in PandaDoc" (1) | Operations staff writing process docs; only some are planning custom software | Mixed | Refocus as "document your workflow before you hire custom software", linking custom software and build-vs-buy |
+| 15 | agentic-browsing-pagespeed-score | "lighthouse agentic browsing" (50), "agentic browsing lighthouse" (15), "lighthouse agentic browsing scoring" (12), "agentic browsing score" (10) | Developers and SEO people curious about a new Lighthouse feature | Fails | Owner decision (it ranks around position 7 with 1,094 impressions): keep as a developer reference, refocus on "what this score means for your business website", or noindex |
+
+## What this means
+
+- 12 of 15 pass. The 30 Nov to 1 Dec rework mostly chose buyer topics, and those are the posts that got indexed.
+- The weakest post is agentic-browsing-pagespeed-score, and it is also one of the higher-impression ones.
+  Under Steve's test, impressions from non-buyers don't help and may teach Google that visitors leave
+  after one page. It is a ranking page, so changes wait for the owners.
+- Several posts have no query data yet. Re-run this check at the 17 Dec and 31 Dec check-backs, when the
+  newly indexed posts have a few weeks of searches.
+- The other 81 posts get the same test in one report after the service pages are finished.
+
+## Part 2: batch 1, the 15 highest-impression posts not yet reworked
+
+Checked 4 Dec 2026. Two tests from Steve Toth's notes, run together:
+1. **Buyer intent** ("Stop publishing content your customer would never search for"): would the person searching realistically become our customer?
+2. **Freshness** (Content Freshness Audit SOP): days since the last real update, outdated years, prices, deadlines that have passed.
+
+Data: Google Search Console, page and query, 3 Sep to 2 Dec 2026 (90 days); live pages for dates (JSON-LD `dateModified`) and text.
+Our rule stays: the update date changes only when the content changes.
+
+## Summary
+
+| Verdict | Count | Posts |
+|---|---|---|
+| Buyers searching, page answers them | 8 | top-nextjs-agencies-2026, website-migration-cost-2026, webflow-true-cost, shopify-store-speed-optimization, gohighlevel-website-speed, woocommerce-too-slow, squarespace-too-slow, wix-too-slow |
+| **Buyers searching, page answers something else** | 2 | how-to-migrate-wordpress-to-nextjs, shopify-app-costs-real-monthly-bill |
+| Stale topic | 1 | shopify-stocky-sunset-date-2026 (deadline 31 Aug 2026 has passed) |
+| Mixed: mostly curious readers | 3 | what-is-headless-commerce, cloudflare-emdash-wordpress-replacement, wordpress-plugin-security-2026 |
+| Low: developers and automated queries | 1 | nextjs-hosting-zero-cost |
+| Noindex or merge | 0 | |
+
+All 15 were updated in the last 90 days. The freshness risks are elsewhere: 37 vendor facts in `spec-facts.json` are past their review date (17 Vercel, 4 GoHighLevel, 4 Webflow, 4 Shopify, 2 EmDash, 6 hosting providers), and the Stocky post describes a deadline that has passed.
+
+## Post by post (top queries, 90 days)
+
+| # | Post | Impr. / clicks / pos. | Top searches (impressions, position) | Verdict | Action |
+|---|---|---|---|---|---|
+| 1 | top-nextjs-agencies-2026 | 2,257 / 0 / 9.2 | "top next js development agency" (116, 6.5); "best next.js development agency" (72, 7.9); "pandacodegen.com alternatives" (78, 2.2) | Buyers | **Priority.** Buyers see it on page 1 and don't click: rewrite title and description |
+| 2 | website-migration-cost-2026 | 2,121 / 1 / 9.7 | "website migration cost" (419, 10.0) | Buyers | **Priority.** One clear buyer term at position 10: title, description and answer-first opening |
+| 3 | how-to-migrate-wordpress-to-nextjs | 898 / 1 / 24.8 | "wordpress to next.js migration services" (179, 43); "wordpress to next.js migration agency" (63, 39); "best vercel partner for migrating a wordpress site to next.js" (19, 9.2) | **Buyers, wrong page** | **Priority.** People are looking to hire, and the post teaches them to do it themselves. Add a "hiring someone to do it" section with costs and our service, and strengthen /services/wordpress-migration for "wordpress to next.js migration services" |
+| 4 | shopify-app-costs-real-monthly-bill | 2,686 / 3 / 17.0 | "shopify mobile app pricing" (264, 33.5); "shopify app cost estimate" (70); "shopify app development pricing" (66); "shopify app development cost" (48) | **Buyers, wrong page** | Searchers want the cost of **building** a Shopify app or mobile app; the post covers app subscription bills. Add a sourced section on what a custom app costs (we build React Native apps), or a new post |
+| 5 | shopify-stocky-sunset-date-2026 | 979 / 1 / 7.1 | "shopify+sunset" (41, 3.1); "stocky shopify app sunsetting" (32); "what should I do before Stocky shuts down on August 31, 2026?" (6) | Buyers, **stale** | The shutdown date has passed. Rewrite around "Stocky is gone: what to use now", after confirming the shutdown on Shopify's own pages |
+| 6 | webflow-true-cost | 3,160 / 1 / 32.4 | "how much does a webflow website cost" (173, 30.4); "webflow cost" (133); "webflow monthly subscription" (112); "webflow migration cost" (67, 20.1) | Buyers | Buyers, but position 30+: recheck the 4 overdue Webflow facts, then a content pass |
+| 7 | shopify-store-speed-optimization | 2,799 / 2 / 31.6 | "shopify speed optimization" (324, 31.6); "shopify store speed optimization" (147); "shopify speed score" (143) | Buyers | Updated 29 Nov; position 31+ needs stronger proof and links, not a new title |
+| 8 | gohighlevel-website-speed | 1,906 / 14 / 8.3 | (not pulled; best click rate in the batch) | Buyers | Keep; recheck 4 overdue GoHighLevel facts |
+| 9 | woocommerce-too-slow | 1,553 / 3 / 30.2 | (not pulled) | Buyers | Check the two "2023" references |
+| 10 | squarespace-too-slow | 1,392 / 9 / 10.5 | (not pulled) | Buyers | Near page 1: title test |
+| 11 | wix-too-slow | 896 / 1 / 10.9 | (not pulled) | Buyers | Near page 1: title test |
+| 12 | what-is-headless-commerce | 2,975 / 0 / 25.5 | "define headless commerce" (8, 31); "headless commerce" (4); long tail of definitions | Mixed | Definition seekers. Add "should your store go headless?" and link /services/ecommerce; low priority |
+| 13 | cloudflare-emdash-wordpress-replacement | 744 / 1 / 16.1 | "emdash cloudflare" (46, 31.7); "emdash vs wordpress" (24, 18.5); "cloudflare emdash wordpress comparison" (19) | Mixed | WordPress owners comparing; recheck 2 overdue EmDash facts; add "should a business switch?" |
+| 14 | wordpress-plugin-security-2026 | 1,257 / 2 / 8.5 | Google shows almost no query rows (private or very long-tail searches) | Mixed | Lead with the owner's checklist and link the care plan |
+| 15 | nextjs-hosting-zero-cost | 19,049 / 11 / 9.1 | "is vercel free" (231, 10.7); most other rows are automated searches like "+site.vercel.com docs hobby plan non-commercial personal use" | Low | Readers are developers and AI tools checking Vercel's plan. Its impressions are mostly machines, so it neither helps nor hurts much. Keep; recheck the 17 overdue Vercel facts; low priority |
+
+## Priority order for changes
+
+1. **Recheck the 37 overdue vendor facts** from each vendor's own page. Every post that quotes them updates at once.
+2. **how-to-migrate-wordpress-to-nextjs + /services/wordpress-migration:** buyers searching "migration services/agency" are landing on a DIY guide.
+3. **top-nextjs-agencies-2026 and website-migration-cost-2026:** buyer searches on page 1 with almost no clicks; title, description and opening.
+4. **shopify-stocky-sunset-date-2026:** the deadline has passed.
+5. **shopify-app-costs-real-monthly-bill:** answer the "cost to build a Shopify app" searches.
+
+These are ranking pages: the owners approve each change, changes are batched, and each is logged so it can be reverted.
+
+## Part 3: batch 1 measured checks and proposed changes
+
+Entity Enhancer exports (Excel and CSV) for the 4 priority topics are kept outside the repo, in the owner's Documents/tothbot-outputs/blog-audit-batch1 folder.
+
+Rules for every change: add, don't delete; facts only from dated sources or `spec-facts.json`; the update date changes only with real content changes; no years in new titles; titles change only where buyers already see the page on page 1 and don't click; owner approves; each change logged.
+
+## Measured problems (from the CSV)
+
+| Post | Hedge sentences | Passive % | Contractions /1k | AI tells /1k (Claude / GPT) | Note |
+|---|---|---|---|---|---|
+| how-to-migrate-wordpress-to-nextjs | **11** | 9 | 0.5 | 4.1 / 3.1 | Stiff, warning-heavy |
+| top-nextjs-agencies-2026 | 4 | 9 | **0.0** | **6.2 / 5.2** | Opening is disclaimers |
+| website-migration-cost-2026 | 1 | **13** | 2.6 | **5.9 / 5.9** | Opening answers first (good) |
+| shopify-stocky-sunset-date-2026 | 0 | **12** | 2.0 | **8.1 / 7.1** | Read-only window ended ~29 Nov |
+| shopify-app-costs-real-monthly-bill | 2 | 11 | 9.7 | 1.8 / 1.0 | Wrong question for its searches |
+| webflow-true-cost | 0 | 4 | **0.0** | 1.1 / **8.0** | Short (1,919 words) for a cost query |
+| shopify-store-speed-optimization | 3 | 6 | 9.2 | 2.1 / 3.6 | Healthy |
+| gohighlevel-website-speed | 4 | 6 | 15.5 | 1.5 / 1.3 | Healthiest; best clicks |
+| woocommerce-too-slow | 2 | 9 | 9.3 | 2.1 / 2.7 | "2023" references to check |
+| squarespace-too-slow | 2 | 6 | 1.1 | **5.3** / 4.2 | |
+| wix-too-slow | 1 | 8 | **0.0** | 3.9 / **6.6** | |
+| what-is-headless-commerce | 3 | 9 | 1.4 | **5.4 / 5.4** | |
+| cloudflare-emdash-wordpress-replacement | 3 | 8 | 3.6 | 4.5 / 4.3 | "2024" references to check |
+| wordpress-plugin-security-2026 | 1 | 10 | 3.5 | **6.3** / 3.9 | |
+| nextjs-hosting-zero-cost | 5 | 10 | 7.3 | 0.6 / 2.7 | 16 FAQs |
+
+Targets: hedges stated once; passive under 5%; contractions present (human writing uses them); AI tells under ~2 per 1,000 words.
+
+## Priority pages: proposed additions
+
+### 1. how-to-migrate-wordpress-to-nextjs (898 impr, pos 24.8; grade 74, C)
+- Searches: "wordpress to next.js migration services" (179, pos 43), "...agency" (63, 39), "best vercel partner for migrating a wordpress site to next.js" (19, pos 9.2).
+- Proof block near the top (promise, proof, support): MyCustomPatches, every page, product and blog post moved to Next.js in about 22 days, with Search Console crawl checks before DNS cutover (company-facts).
+- New section "Hiring it out: cost, timeline, choosing an agency": /pricing figures ($1,500 up to 7 pages; $3,500 for 8 to 20 pages with the full move and redirect map; $5,000+), delivery 1–2 / 2–4 / 3–6 weeks, a checklist, link "WordPress to Next.js migration services".
+- "Do I need a Vercel partner?": reuse the checked answer from blog.ts (No; directory of 114 partners checked 2 Aug 2026; PandaCodeGen isn't listed).
+- Collapse 11 hedges into one limits statement; add contractions; cut the flagged phrases.
+- Service page: title "WordPress to Next.js Migration Services".
+
+### 2. top-nextjs-agencies-2026 (2,257 impr, pos 9.2, 0 clicks)
+- Searches: "top next js development agency" (116, pos 6.5), "best next.js development agency" (72, 7.9), "best next.js agency in the southeast us" (52, 8.2), "pandacodegen.com alternatives" (78, 2.2).
+- The opening spends its first sentences on disclaimers. Put the answer first: the 8 agencies and what each fits, then the one disclosure sentence (we compiled it; we're on it).
+- Title test (no year in the new title), and a description that names who each agency fits.
+- Recheck each agency's facts against its own site before any edit (vendor facts age fast).
+
+### 3. website-migration-cost-2026 (2,121 impr, pos 9.7, 1 click)
+- Search: "website migration cost" (419, pos 10).
+- The opening already answers first with a price. Add a price-by-size table at the top (page count × platform), and cut passive voice (13%) and the AI tells (5.9/1k).
+- Title and description test, no year in the new title.
+
+### 4. shopify-stocky-sunset-date-2026 (979 impr, pos 7.1)
+- Searches: "shopify+sunset" (41, pos 3.1), "stocky shopify app sunsetting", "what should I do before Stocky shuts down".
+- The post says read-only export access lasts at least 90 days after 31 Aug 2026; that window ended around 29 Nov. Recheck Shopify's transition page, then rewrite the opening as "Stocky is gone: what to use now" and add whether exports are still possible.
+- Sources to verify (forums and vendors, not facts until checked): Shopify Community threads; MRPeasy, Starshipit and Deposco alternatives posts.
+
+## The other 11 (lighter touch)
+- shopify-app-costs-real-monthly-bill: searches want the cost of building a Shopify or mobile app; add a sourced section (we build React Native apps; quote price only from /pricing).
+- webflow-true-cost, shopify-store-speed-optimization, woocommerce-too-slow: buyer searches at position 30+; content and links, not titles. Recheck overdue Webflow facts.
+- squarespace-too-slow, wix-too-slow: near page 1; title tests; contractions and AI-tell clean-up.
+- gohighlevel-website-speed: keep; recheck the 4 overdue GoHighLevel facts.
+- what-is-headless-commerce, cloudflare-emdash-wordpress-replacement, wordpress-plugin-security-2026: add the business-owner decision section; recheck EmDash facts and old-year references.
+- nextjs-hosting-zero-cost: low priority; recheck the 17 overdue Vercel facts.
