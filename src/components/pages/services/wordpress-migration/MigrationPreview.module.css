@@ -196,3 +196,6 @@
 @media(hover:none),(pointer:coarse){
   .processStep:hover{transform:none;background:transparent;outline:none;box-shadow:none}
 }
+/* 4 Dec 2026: full-width headline, about 3 lines on desktop. */
+.heroTitleWide{max-width:none;font-size:clamp(3.2rem,5.6vw,6.6rem);margin:18px 0 34px}
+@media(max-width:760px){.heroTitleWide{font-size:clamp(2.3rem,9.5vw,3.6rem);overflow-wrap:anywhere}}

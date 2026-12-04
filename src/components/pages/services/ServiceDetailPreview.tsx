@@ -69,10 +69,12 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
 
   return <PreviewShell condensed><div className={`${s.page} ${v.servicePage}`}>
     <header className={v.hero}><div className={s.wrap}>
-      {/* 8 Oct 2026, owner: the heading sits in the left column so the work screenshot
-          is beside it from the top, not pushed below a full-width headline. */}
+      {/* 4 Dec 2026, owner: the headline runs full width (about 3 lines); the intro and the
+          work screenshot sit side by side below it. Replaces the 8 Oct left-column layout,
+          which wrapped long headlines to 6 lines. */}
+      <p className={`${s.eyebrow} ${v.eyebrow}`}>PandaCodeGen / {service.category}</p><h1 className={`${v.heroTitle} ${v.heroTitleWide}`}><span className={v.heroTitleFirst}>{service.title}</span>{" "}<span style={{ color: "#1c1917" }}><HeadingEmphasis text={service.accent} phrase={heroFocus[service.slug]} /></span></h1>
       <div className={v.heroGrid}>
-        <div className={v.heroCopy}><p className={`${s.eyebrow} ${v.eyebrow}`}>PandaCodeGen / {service.category}</p><h1 className={v.heroTitle}><span className={v.heroTitleFirst}>{service.title}</span>{" "}<span style={{ color: "#1c1917" }}><HeadingEmphasis text={service.accent} phrase={heroFocus[service.slug]} /></span></h1><p className={v.lead}>{service.lead}</p><ServiceHeroActions
+        <div className={v.heroCopy}><p className={v.lead}>{service.lead}</p><ServiceHeroActions
           cta={`preview_${service.slug}_hero`}
           location={service.slug}
           workHref={service.slug === "ai-seo" ? "#visibility" : "#work"}

@@ -94,9 +94,11 @@ export function WordPressMigrationPreview() {
       {/* 4 Oct 2026: this page owns "WordPress to Next.js migration" (indexed, and every
           WordPress post links up to it). Building or fixing a WordPress site belongs to
           /services/wordpress, which the "Start" path below links to.
-          8 Oct 2026, owner: heading in the left column, screenshot beside it from the top. */}
+          4 Dec 2026, owner: the headline runs full width (about 3 lines) with the intro and the
+          screenshot side by side below it; replaces the 8 Oct left-column heading. */}
+      <p className={`${s.eyebrow} ${v.eyebrow}`}>WordPress to Next.js migration services</p><h1 className={`${v.heroTitle} ${v.heroTitleWide}`}><span className={v.heroTitleFirst}>Move from WordPress to Next.js.</span>{" "}<span style={{ color: "#1c1917" }}><HeadingEmphasis text="Keep your links, posts and leads." phrase="Keep" /></span></h1>
       <div className={v.heroGrid}>
-        <div><p className={`${s.eyebrow} ${v.eyebrow}`}>WordPress to Next.js migration services</p><h1 className={v.heroTitle}><span className={v.heroTitleFirst}>Move from WordPress to Next.js.</span>{" "}<span style={{ color: "#1c1917" }}><HeadingEmphasis text="Keep your links, posts and leads." phrase="Keep" /></span></h1><p className={v.heroLead}>Your website&apos;s job is to bring in enquiries and sales. If yours mostly brings in plugin updates, we move it to Next.js without throwing away what Google already knows: every old URL listed, a redirect for each one that changes, and the same titles, posts and internal links. Forms and bookings are rebuilt and tested before launch, and the new site gets the AI-search setup: answer-first pages, structured data and an llms.txt file for AI tools. Only need a WordPress site built or fixed? <Link href="/services/wordpress">See WordPress websites</Link>.</p><ServiceHeroActions
+        <div><p className={v.heroLead}>Your website&apos;s job is to bring in enquiries and sales. If yours mostly brings in plugin updates, we move it to Next.js without throwing away what Google already knows: every old URL listed, a redirect for each one that changes, and the same titles, posts and internal links. Forms and bookings are rebuilt and tested before launch, and the new site gets the AI-search setup: answer-first pages, structured data and an llms.txt file for AI tools. Only need a WordPress site built or fixed? <Link href="/services/wordpress">See WordPress websites</Link>.</p><ServiceHeroActions
           cta="wp_preview_hero"
           location="wordpress_migration"
           enquiryLabel="Talk to the founders"
