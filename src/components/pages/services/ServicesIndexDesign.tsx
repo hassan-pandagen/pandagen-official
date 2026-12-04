@@ -7,37 +7,46 @@ import QuoteModalButton from "@/components/ui/QuoteModalButton";
 import PreviewShell from "@/components/redesign/PreviewShell";
 import ServicePreviewEnlarge from "./ServicePreviewEnlarge";
 import { CLIENT_REVIEWS } from "@/data/reviews";
-import { servicePreviews } from "./service-data";
 import s from "@/components/redesign/CommercialPreview.module.css";
 import v from "./ServicesPreview.module.css";
 
 
-const wordpress = {
-  name: "WordPress to Next.js migration",
-  slug: "wordpress-migration",
-  lead: "Move from WordPress to a custom Next.js site with content, editing, URLs and integrations scoped before launch.",
-};
-
-const summaries: Record<string, string> = {
-  "cms-development": "CMS websites, WordPress improvements, Sanity editors, content migration and a practical handover.",
-  "backend-development": "Databases, sign-in and admin screens for your business, usually on Supabase, scoped with access and recovery checks.",
-  wordpress: "WordPress design, development, redesign and host-to-host moves, scoped with a written quote.",
-  "custom-engineering": "Custom CRM development, workflow automation, customer portals and staff dashboards.",
-  ecommerce: "Ecommerce website development and Shopify migration, with every old product URL redirected.",
-  woocommerce: "WooCommerce development, slow-checkout investigation and store improvements, or a scoped migration.",
-  wix: "Wix website design and redesign, mobile-layout improvements and migration when it fits.",
-  squarespace: "Squarespace website design and redesign, with content, forms and scheduling in scope.",
-  webflow: "Webflow development and redesign, CMS editing improvements, forms and platform moves.",
-  gohighlevel: "Keep GoHighLevel as your CRM and move the website to code you own, with every old URL redirected.",
-  "ai-seo": "AI-search setup in every build, kept current on the Care & SEO Plan. GEO and AEO for other sites from $500/month.",
-};
+const serviceGroups = [
+  {
+    title: "Build a website or store",
+    services: [
+      ["small-business-website-design", "Small business websites", "An editable site for your services, content and enquiries."],
+      ["wordpress", "WordPress websites", "Design, build or redesign a site your staff can update."],
+      ["ecommerce", "Ecommerce websites", "Build or move an online store, including Shopify projects."],
+      ["training-business-websites", "Training business websites", "Connect class bookings, payments, reminders and certificates."],
+      ["medical-website-design", "Medical websites", "Help patients find services, locations and the right way to book."],
+    ],
+  },
+  {
+    title: "Improve or move your site",
+    services: [
+      ["wordpress-migration", "WordPress to Next.js migration", "Plan how your content, links and integrations carry across."],
+      ["wix", "Wix websites", "Fix layout issues, redesign the site or plan a migration."],
+      ["squarespace", "Squarespace websites", "Improve the site and its forms, scheduling or content."],
+      ["webflow", "Webflow websites", "Redesign your site, simplify editing or move platforms."],
+      ["woocommerce", "WooCommerce stores", "Investigate checkout, improve the store or plan a move."],
+      ["gohighlevel", "GoHighLevel websites", "Replace your website and keep the GoHighLevel CRM."],
+    ],
+  },
+  {
+    title: "Connect your tools and improve search",
+    services: [
+      ["custom-engineering", "Custom software and CRM", "Build portals, dashboards and automations around your team."],
+      ["backend-development", "Backend development", "Set up the database, sign-in and tools your staff use."],
+      ["cms-development", "Content management systems", "Give your staff an editor built around what they publish."],
+      ["ai-seo", "AI search visibility", "Help search engines and AI assistants find and understand your pages."],
+    ],
+  },
+];
 
 export default function ServicesPreviewIndex() {
   const review = CLIENT_REVIEWS.find(item => item.id === "emblematic-studio");
   if (!review) throw new Error("Missing Emblematic Studio review");
-  const wordpressBuild = servicePreviews.find(item => item.slug === "wordpress");
-  if (!wordpressBuild) throw new Error("Missing WordPress website service");
-  const all = [wordpressBuild, wordpress, ...servicePreviews.filter(item => item.slug !== "wordpress")];
   return <PreviewShell condensed><div className={`${s.page} ${v.servicePage}`}>
     {/* 8 Oct 2026, owner: the headline on two lines like /pricing, copy on the left and
         real client work on the right, instead of a four-line headline and no image. */}
@@ -45,9 +54,23 @@ export default function ServicesPreviewIndex() {
 
     <QuotedIn />
 
-    <section id="choose" className={s.section}><div className={s.wrap}>
+    <section id="choose" className={`${s.section} ${v.serviceChoose}`}><div className={s.wrap}>
       <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>01 / Find your route</p><h2 className={v.storyTitle}>What do you need to build or improve?</h2></div><p>A simple WordPress site is welcome here. So is a store, a custom build or an existing site that needs attention. Talk directly with the founders, compare the options and get the scope and cost before work starts.</p></FadeIn>
-      <div className={v.hubRows}>{all.map((item, index) => <Link href={`/services/${item.slug}`} className={v.hubRow} key={item.slug}><span>{String(index + 1).padStart(2, "0")}</span><strong>{item.name}</strong><p>{item.slug === "wordpress-migration" ? wordpress.lead : summaries[item.slug]}</p><span aria-hidden="true">↗</span></Link>)}</div>
+      <div className={v.serviceGroups}>
+        {serviceGroups.map(({ title, services }) => (
+          <div className={v.serviceGroup} key={title}>
+            <h3>{title}</h3>
+            <ul>
+              {services.map(([slug, name, description]) => (
+                <li key={slug}>
+                  <Link href={`/services/${slug}`}>{name}</Link>
+                  <p>{description}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
     </div></section>
 
     <section className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>

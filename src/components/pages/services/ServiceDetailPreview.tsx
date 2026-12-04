@@ -41,6 +41,19 @@ const TOPIC: Record<string, string> = {
 // Owner, 3 Dec 2026: not locked to one stack.
 const STACK_LINE = "Our usual stack is Next.js, Sanity and Supabase, and we also build on the platform or cloud you already use when it fits better.";
 
+const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: string }>> = {
+  "training-business-websites": {
+    text: "At A Step Above Medical, students book and pay online. Reminders go out automatically, and staff approve course completion before certificates are sent.",
+    href: "/work/a-step-above-medical",
+    label: "See the class booking system",
+  },
+  "cms-development": {
+    text: "The owner of Ladies 4 Jesus publishes devotionals and reviews community submissions in Sanity without calling a developer.",
+    href: "/work/ladies-4-jesus",
+    label: "See how the Ladies 4 Jesus editor works",
+  },
+};
+
 const heroFocus: Record<string, string> = {
   wordpress: "Redesign", "custom-engineering": "team tools", ecommerce: "custom",
   woocommerce: "Keep", wix: "Redesign", squarespace: "redesigns", webflow: "migration",
@@ -50,6 +63,7 @@ const heroFocus: Record<string, string> = {
 };
 
 export default function ServiceDetailPreview({ service }: { service: ServicePreview }) {
+  const heroProof = HERO_PROOF[service.slug];
   const isMedical = service.slug === "medical-website-design";
   const review = CLIENT_REVIEWS.find(item => item.id === (service.reviewId ?? "marshall-james"));
   if (!review) throw new Error(`Missing review for ${service.slug}`);
@@ -80,7 +94,16 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
           workHref={service.slug === "ai-seo" ? "#visibility" : "#work"}
           workLabel={service.slug === "ai-seo" ? "See the visibility report" : undefined}
           bookCall={service.bookCall}
-        /></div>
+        />
+          {heroProof && (
+            <div className="mt-6 max-w-xl border-l-2 border-cognac pl-4">
+              <p className="text-sm leading-relaxed text-charcoal">{heroProof.text}</p>
+              <Link href={heroProof.href} className="mt-2 inline-block text-sm font-semibold text-cognac underline underline-offset-4 hover:text-charcoal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cognac">
+                {heroProof.label}
+              </Link>
+            </div>
+          )}
+        </div>
         <figure className={v.heroVisual}><div className={v.imageBar}><span className={v.dots} aria-hidden="true"><i/><i/><i/></span><span>{service.slug === "ai-seo" ? "Panda Patches / Search Console" : "From the work archive"}</span></div><div className={annotations.imageFrame}>{service.slug === "ai-seo" ? <SearchConsoleChartPreview priority summary /> : <Image src={service.image} alt={service.imageAlt} width={1912} height={914} sizes="(min-width: 1051px) 50vw, 100vw" priority />}{imageAnnotation && <CmsPreviewMarkers src={service.image} annotation={imageAnnotation} />}</div><figcaption>{service.imageCaption}{imageAnnotation && <CmsPreviewLegend src={service.image} annotation={imageAnnotation} />}</figcaption><ServicePreviewEnlarge src={service.image} alt={service.imageAlt} /></figure>
       </div>
     </div></header>

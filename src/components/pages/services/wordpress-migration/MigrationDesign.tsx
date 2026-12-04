@@ -103,7 +103,17 @@ export function WordPressMigrationPreview() {
           location="wordpress_migration"
           enquiryLabel="Talk to the founders"
           workHref="#client-work"
-        /></div>
+        />
+          <div className="mt-6 max-w-xl border-l-2 border-cognac pl-4">
+            <p className="text-sm font-semibold text-charcoal">Example redirect</p>
+            <p className="my-1 flex flex-wrap gap-x-2 gap-y-1 text-sm text-charcoal">
+              <code>/blog/spring-classes/</code> to <code>/courses/spring-classes</code>
+            </p>
+            <Link href="/blog/how-to-migrate-wordpress-to-nextjs#redirect-map" className="mt-1 inline-block text-sm font-semibold text-cognac underline underline-offset-4 hover:text-charcoal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cognac">
+              See how we map redirects
+            </Link>
+          </div>
+        </div>
         <div className={v.browser}><div className={v.browserBar}><span className={v.dots} aria-hidden="true"><i/><i/><i/></span><span>Completed client work / Ladies 4 Jesus</span></div><EditorScreenshot notes={false} src="/work/ladies-4-jesus.png" alt="Ladies 4 Jesus community homepage after its WordPress rebuild" width={1912} height={914} sizes="(min-width: 901px) 50vw, 100vw" priority /><p className={v.browserCaption}>A WordPress community site rebuilt for owner-managed publishing and moderated submissions. <Link href="/work/ladies-4-jesus">See the case study ↗</Link></p><ServicePreviewEnlarge src="/work/ladies-4-jesus.png" alt="Ladies 4 Jesus community homepage after its WordPress rebuild" /></div>
       </div>
     </div></header>

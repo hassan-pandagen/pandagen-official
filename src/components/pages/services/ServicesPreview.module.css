@@ -195,3 +195,70 @@
 /* 4 Dec 2026: full-width service headline, about 3 lines on desktop. */
 .heroTitleWide{max-width:none;font-size:clamp(3.2rem,5.6vw,6.6rem);margin:18px 0 34px}
 @media(max-width:760px){.heroTitleWide{font-size:clamp(2.3rem,9.5vw,3.6rem);overflow-wrap:anywhere}}
+
+.serviceChoose {
+  scroll-margin-top: 5rem;
+}
+
+.serviceGroups {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.serviceGroup {
+  padding: clamp(1.25rem, 2.5vw, 2rem);
+  border: 1px solid rgb(28 25 23 / 0.14);
+  background: var(--rd-bg-alt, oklch(97% 0.008 85));
+}
+
+.serviceGroup h3 {
+  padding-bottom: 1rem;
+  font-family: var(--font-geist-sans), sans-serif;
+  font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.serviceGroup ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.serviceGroup li {
+  padding-block: 0.85rem;
+  border-top: 1px solid rgb(28 25 23 / 0.14);
+}
+
+.serviceGroup li:last-child {
+  padding-bottom: 0;
+}
+
+.serviceGroup a {
+  color: inherit;
+  font-family: var(--font-geist-sans), sans-serif;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.serviceGroup a:hover {
+  color: var(--rd-accent, oklch(42% 0.13 38));
+}
+
+.serviceGroup a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.serviceGroup li p {
+  margin-top: 0.3rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 960px) {
+  .serviceGroups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
