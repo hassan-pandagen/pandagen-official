@@ -1,0 +1,468 @@
+{
+ "Bejamas": {
+  "price": [
+   {
+    "url": "https://bejamas.com/insights/migration/what-makes-a-great-website-migration-agency",
+    "match": " start small and earn the big commitment In practice. The first engagement is a fixed-price audit or discovery of two to six weeks. You receive a full inventory of your es"
+   }
+  ],
+  "cms": [
+   {
+    "url": "https://bejamas.com/stack/cms/best-cms-for-next-js",
+    "cms": [
+     "Contentful",
+     "DatoCMS",
+     "Payload",
+     "Sanity",
+     "Storyblok",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://bejamas.com/stack/cms/contentful-vs-storyblok",
+    "cms": [
+     "Contentful",
+     "Sanity",
+     "Storyblok",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://bejamas.com/stack/cms",
+    "cms": [
+     "Contentful",
+     "DatoCMS",
+     "Hygraph",
+     "Payload",
+     "Prismic",
+     "Sanity",
+     "Storyblok",
+     "Strapi",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://bejamas.com/work/bennetts",
+    "cms": [
+     "Contentful",
+     "DatoCMS",
+     "Sanity",
+     "Storyblok"
+    ]
+   }
+  ],
+  "redirects": []
+ },
+ "Blazity": {
+  "price": [
+   {
+    "url": "https://www.blazity.com/case-study/unreal-estate",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://www.blazity.com/blog/ai-inference-costs",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://www.blazity.com/resources",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://www.blazity.com/blog/best-geo-ai-visibility-tools-2026",
+    "blocked_or_empty": true
+   }
+  ],
+  "cms": [
+   {
+    "url": "https://www.blazity.com/resources",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://www.blazity.com/blog/wordpress-to-nextjs-migration-seo",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://www.blazity.com/case-studies",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://www.blazity.com/services/legacy-to-next-js-migration",
+    "blocked_or_empty": true
+   }
+  ],
+  "redirects": [
+   {
+    "url": "https://www.blazity.com/blog/wordpress-to-nextjs-migration-seo",
+    "match": "ld move in sections, and the first section becomes the template for the rest. A redirect map with thousands of entries belongs in a lookup, not in a config file. Search Con"
+   },
+   {
+    "url": "https://www.blazity.com/case-study/iberion",
+    "match": "staining performance at scale. - SEO Preservation : Full URL structure mapping, 301 redirect chains, canonical URL handling, and structured data migration to protect existi"
+   }
+  ]
+ },
+ "Brainhub": {
+  "price": [
+   {
+    "url": "https://brainhub.eu/library/time-and-materials-vs-fixed-price",
+    "match": "Example H6 Introduction Let&#x27;s state two facts: Both time and materials and fixed price contracts may end up with budget overruns, so let&#x27;s stop focusing on myths"
+   },
+   {
+    "url": "https://brainhub.eu/library/red-flags-when-choosing-a-software-development-partner",
+    "match": "ers one or two invoices ahead, or around 20-30% of the total project value in a fixed-price setup. I’ve seen clients actually prefer this approach. It creates structure an"
+   },
+   {
+    "url": "https://brainhub.eu/library/risk-management-in-software-development-projects",
+    "match": "s so important to pick the right pricing model, adequate to the brand’s needs . Fixed price will be better for smaller projects and those with a clearly specified scope. T"
+   },
+   {
+    "url": "https://brainhub.eu/library/nearshore-software-development-in-poland-for-german-companies",
+    "match": "ciently a well-governed team can deliver working software. STX Next also offers fixed-price delivery for scoped AI-native projects, giving buyers an alternative to traditi"
+   }
+  ],
+  "cms": [
+   {
+    "url": "https://brainhub.eu/services/web-development",
+    "cms": [
+     "Contentful"
+    ]
+   },
+   {
+    "url": "https://brainhub.eu/library/top-react-development-companies",
+    "cms": [
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://brainhub.eu/library/top-digital-transformation-companies",
+    "cms": [
+     "WordPress"
+    ]
+   }
+  ],
+  "redirects": []
+ },
+ "FocusReactive": {
+  "price": [
+   {
+    "url": "https://focusreactive.com/blog/contentful-pricing/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://focusreactive.com/migrate-from-webflow-to-storyblok/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://focusreactive.com/prismic-cms-overview/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://focusreactive.com/migrate-from-drupal-to-storyblok/",
+    "blocked_or_empty": true
+   }
+  ],
+  "cms": [
+   {
+    "url": "https://focusreactive.com/storyblok-nextjs-app-router-guide/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://focusreactive.com/nextjs-cms/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://focusreactive.com/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://focusreactive.com/nextjs-and-storyblok-image-optimization-part1/",
+    "blocked_or_empty": true
+   }
+  ],
+  "redirects": [
+   {
+    "url": "https://focusreactive.com/blog/seo-migration-checklist/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://focusreactive.com/solutions/seo-migration-services/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://focusreactive.com/blog/cms-migration/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://focusreactive.com/blog/enterprise-website-migration/",
+    "match": " Enterprise website WordPress migration Find the integrations nobody documented Redirect mapping at enterprise scale Tier the inventory before mapping it What to Do When Yo"
+   }
+  ]
+ },
+ "Naturaily": {
+  "price": [
+   {
+    "url": "https://naturaily.com/blog/b2b-ecommerce-website-development-services",
+    "match": "ooks. What does a real quote-to-order flow look like? Not every B2B sale fits a fixed price. Custom quantities, custom specs, volume deals, and negotiated terms often need"
+   },
+   {
+    "url": "https://naturaily.com/blog/shopify-plus-vs-shopify-advanced",
+    "match": " Feature Shopify Advanced Shopify Plus Monthly price $399 ($299 annual billing) From $2,300 (3-year term) / $2,500 (1-year term) Staff accounts Up to 15 accounts Unlimited"
+   },
+   {
+    "url": "https://naturaily.com/blog/headless-website-development",
+    "match": "rojected to experience substantial growth , with its valuation expected to rise from $328.5 million in 2019 to approximately $1.63 billion by 2027, reflecting a compound a"
+   }
+  ],
+  "cms": [
+   {
+    "url": "https://naturaily.com/blog/next-js-cms",
+    "cms": [
+     "Contentful",
+     "DatoCMS",
+     "Directus",
+     "Hygraph",
+     "Payload",
+     "Prismic",
+     "Sanity",
+     "Storyblok",
+     "Strapi",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://naturaily.com/portfolio/fgs-global",
+    "cms": [
+     "Contentful",
+     "Payload",
+     "Sanity",
+     "Storyblok",
+     "Strapi",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://naturaily.com/technologies/next-js-development-services",
+    "cms": [
+     "Contentful",
+     "Payload",
+     "Sanity",
+     "Storyblok",
+     "Strapi",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://naturaily.com/services/web-development-company",
+    "cms": [
+     "Contentful",
+     "Payload",
+     "Sanity",
+     "Storyblok",
+     "Strapi",
+     "WordPress"
+    ]
+   }
+  ],
+  "redirects": [
+   {
+    "url": "https://naturaily.com/blog/shopify-data-migration",
+    "match": "tructures change from your current platform to Shopify&#x27;s format, requiring redirect planning to preserve SEO rankings . Custom integrations need reconfiguration as thir"
+   },
+   {
+    "url": "https://naturaily.com/blog/the-ultimate-shopify-migration-guide",
+    "match": "Payment and shipping configurations Testing your migration SEO preservation and redirect mapping strategies Why Businesses Are Migrating to Shopify One of Shopify&#x27;s bi"
+   },
+   {
+    "url": "https://naturaily.com/services/shopify-development-company",
+    "match": "e cover: Migration discovery and planning A full audit of your data and content URL mapping and a redirect plan that holds your rankings SEO preservation so you keep the t"
+   },
+   {
+    "url": "https://naturaily.com/blog/how-to-migrate-from-magento-to-shopify",
+    "match": "all URLs from your Magento store lead to a page on your Shopify version, adding 301 redirects to any that don’t). 9. Et Voila! While there’s certainly a lot to migrate, you"
+   }
+  ]
+ },
+ "Netguru": {
+  "price": [
+   {
+    "url": "https://www.netguru.com/blog/dynamic-pricing-definition-and-exmaple",
+    "match": "trigger moves the price, which guardrails protect margin and trust, and where a fixed price works better. What is dynamic pricing? A plain definition Dynamic pricing is th"
+   }
+  ],
+  "cms": [
+   {
+    "url": "https://www.netguru.com/services/headless-commerce-development/contentful",
+    "cms": [
+     "Contentful",
+     "Storyblok",
+     "Strapi",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://www.netguru.com/services/headless-commerce-development/storyblok",
+    "cms": [
+     "Contentful",
+     "Storyblok",
+     "Strapi",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://www.netguru.com/services/headless-commerce-development/strapi",
+    "cms": [
+     "Contentful",
+     "Storyblok",
+     "Strapi",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://www.netguru.com/services/headless-commerce-development",
+    "cms": [
+     "Contentful",
+     "Storyblok",
+     "Strapi"
+    ]
+   }
+  ],
+  "redirects": [
+   {
+    "url": "https://www.netguru.com/blog/ecommerce-migration",
+    "match": " mapping and a test migration prove the data before launch, every old URL has a 301 redirect, and checkout, payments and integrations pass end-to-end testing before cutover"
+   },
+   {
+    "url": "https://www.netguru.com/blog/headless-cms-migration-guide",
+    "match": "rated during migration, a find-and-replace pass, not a manual edit. Second, put 301 redirects in place from every old asset and page path to its new equivalent. A 301 redir"
+   },
+   {
+    "url": "https://www.netguru.com/blog/website-migration",
+    "match": "EO equity gets treated as an afterthought during cutover. A CTO who understands 301 redirects and canonical tags still loses traffic when URL mapping is incomplete or crawl"
+   },
+   {
+    "url": "https://www.netguru.com/blog/magento-marketplace-migration",
+    "match": "ibility and revenue. Your SEO protection plan should include: Creating detailed URL mapping for proper 301 redirects . Keeping meta titles, descriptions, and structured da"
+   }
+  ]
+ },
+ "Pagepro": {
+  "price": [
+   {
+    "url": "https://pagepro.co/blog/sanity-cms-pricing/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://pagepro.co/services/contentful-migration-services",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://pagepro.co/blog/sanity-vs-buttercms/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://pagepro.co/blog/migration-from-webflow-to-sanity-cms/",
+    "blocked_or_empty": true
+   }
+  ],
+  "cms": [
+   {
+    "url": "https://pagepro.co/blog/how-to-use-the-sanity-live-content-api-with-next-js/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://pagepro.co/services/nexity",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://pagepro.co/blog/whats-inside-nexity/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://pagepro.co/blog/sanity-vs-storyblok/",
+    "blocked_or_empty": true
+   }
+  ],
+  "redirects": [
+   {
+    "url": "https://pagepro.co/blog/domain-migration-without-losing-seo/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://pagepro.co/blog/what-is-website-migration/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://pagepro.co/blog/how-long-does-it-take-to-do-a-website-migration/",
+    "blocked_or_empty": true
+   },
+   {
+    "url": "https://pagepro.co/blog/seo-migration-from-drupal/",
+    "blocked_or_empty": true
+   }
+  ]
+ },
+ "PandaCodeGen": {
+  "price": [
+   {
+    "url": "https://www.pandacodegen.com/ai-info/pricing-and-guarantees",
+    "match": "funds, performance acceptance and ownership. Post-launch support Starter builds from $1,500 include 15 calendar days of free post-launch support. Growth, Scale and other u"
+   },
+   {
+    "url": "https://www.pandacodegen.com/pricing",
+    "match": " up, documented, and we train you on it. Planning delivery range: 1 to 2 weeks. $1,500 Starting price Final amount in your written quote 02 / More content or a full move Growt"
+   },
+   {
+    "url": "https://www.pandacodegen.com/blog/custom-website-5000-whats-included",
+    "match": "@pandacodegen.com +1 (302) 773-8982 Home Blog Custom Development Custom Website Starting at $5,000 Back to Insights Pricing and scope What a Custom Website Starting at $5,000 Inc"
+   }
+  ],
+  "cms": [
+   {
+    "url": "https://www.pandacodegen.com/blog/wordpress-vs-nextjs",
+    "cms": [
+     "Payload",
+     "Sanity",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://www.pandacodegen.com/blog/nextjs-sanity-stack",
+    "cms": [
+     "Contentful",
+     "Payload",
+     "Sanity",
+     "Storyblok",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://www.pandacodegen.com/blog/why-we-chose-nextjs-over-wordpress-2026",
+    "cms": [
+     "Sanity",
+     "WordPress"
+    ]
+   },
+   {
+    "url": "https://www.pandacodegen.com/services/wordpress-migration",
+    "cms": [
+     "Sanity",
+     "WordPress"
+    ]
+   }
+  ],
+  "redirects": [
+   {
+    "url": "https://www.pandacodegen.com/blog/will-migrating-hurt-my-seo",
+    "match": "in read Hassan plans SEO-conscious migrations using URL inventories, page-level redirect maps, rendered-output checks, and post-launch monitoring. Search outcomes remain co"
+   },
+   {
+    "url": "https://www.pandacodegen.com/blog/wix-migration-cost",
+    "match": "e of up to 7 pages, and from $3,500 for 8 to 20 pages with a full migration and redirect map. Larger sites, online stores, bookings and member areas start at $5,000 and are"
+   },
+   {
+    "url": "https://www.pandacodegen.com/blog/how-to-migrate-wordpress-to-nextjs",
+    "match": "actly as they are, decide what happens to each of the rest, create and validate 301 redirects when a changed URL has a relevant successor, preserve metadata and canonical t"
+   }
+  ]
+ }
+}

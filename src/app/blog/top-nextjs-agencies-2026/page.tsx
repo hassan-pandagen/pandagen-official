@@ -10,6 +10,7 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
+import { NOT_A_FIT } from "@/data/company-facts";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
@@ -17,9 +18,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "top-nextjs-agencies-2026";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Top Next.js Development Agencies in 2026: 8 Compared";
+const title = "Best Next.js Development Agencies 2026: Top 8, Prices Checked";
 const description =
-    "8 Next.js development agencies compared: where each is based, which fit B2B SaaS, SEO and site migrations, and what to ask about pricing, ownership and support.";
+    "The best Next.js development agencies compared by fit: Blazity, Bejamas, FocusReactive, Naturaily, Pagepro, Netguru, Brainhub and PandaCodeGen, and who publishes a price.";
 
 export const dynamic = "force-static";
 
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-25",
-        modifiedTime: "2026-11-10",
+        modifiedTime: "2026-12-05",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/top-nextjs-agencies-2026")],
@@ -75,7 +76,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/top-nextjs-agencies-2026"),
             description,
             datePublished: "2026-05-25",
-            dateModified: "2026-11-10",
+            dateModified: "2026-12-05",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -109,7 +110,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-05-25",
-            dateModified: "2026-11-10",
+            dateModified: "2026-12-05",
             inLanguage: "en-US",
         },
         {
@@ -196,7 +197,7 @@ const agencies = [
         basedIn: "US company, principal office in Stafford, Texas; remote delivery",
         basedInSource: "",
         publicEvidence: "Websites with booking, payment and portal systems; moves off WordPress, Wix, Squarespace and Shopify",
-        likelyFit: "Websites from $1,500; website + business system from $10,000; fixed price in writing",
+        likelyFit: "Websites from $1,500; website + business system from $10,000; fixed price in writing. Not for buyers who need an on-site team or round-the-clock support",
         verify: "Signed scope, first-party references, acceptance terms and support",
         url: "https://www.pandacodegen.com/services",
     },
@@ -220,10 +221,12 @@ export default function TopNextjsAgenciesPage() {
                             Top Next.js Development Agencies in 2026: <span className="italic text-cognac">8 Compared</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Eight firms worth looking at, described from what each one currently says on its own service
-                            pages. PandaCodeGen compiled this shortlist, and it is not an independent ranking. We are not treating anyone&apos;s Clutch score,
-                            minimum project size or hourly rate as a fixed fact, and we are not claiming any of them is
-                            better than the others. Our own figures are the exception, because we can stand behind them: PandaCodeGen starts at $1,500 at a fixed price, has no minimum project size, and hands over code you own.
+                            The eight Next.js agencies here, by what each fits: Blazity for revenue-critical platforms and
+                            complex migrations, Bejamas for legacy CMS and multi-site migrations, FocusReactive for
+                            content-heavy, multi-market headless CMS sites, Naturaily for composable content or commerce,
+                            Pagepro for front-end and content-platform work, Netguru and Brainhub for larger product
+                            programmes where Next.js is one part, and PandaCodeGen for fixed-price websites from $1,500.
+                            We compiled this list and we&apos;re on it, so treat it as a shortlist, not a ranking.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Provider descriptions rechecked October 8, 2026. Confirm services, availability and commercial terms directly.
@@ -252,6 +255,81 @@ export default function TopNextjsAgenciesPage() {
                             ]}
                         />
                     </section>
+
+                    <BlogHeader>The eight providers compared</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Listed alphabetically and not ranked. Each row comes only from the firm&apos;s own site; the right-hand column is what you still have to ask. A registered office is where the company is incorporated, which is not always where its team works.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[1040px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th className="p-4">Provider</th>
+                                    <th className="p-4">Current first-party evidence</th>
+                                    <th className="p-4">Potential fit</th>
+                                    <th className="p-4">Verify before selection</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                {agencies.map((agency) => (
+                                    <tr key={agency.name}>
+                                        <td className="p-4 align-top font-bold text-charcoal">
+                                            {agency.url === "https://www.pandacodegen.com/services" ? (
+                                                <Link href="/services" className={sourceLinkClass}>{agency.name}</Link>
+                                            ) : (
+                                                <a href={agency.url} target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>
+                                                    {agency.name}
+                                                </a>
+                                            )}
+                                            <span className="mt-1 block text-xs font-normal text-stone-500">
+                                                {agency.basedIn}
+                                                {agency.basedInSource ? (
+                                                    <>
+                                                        {" "}(<a href={agency.basedInSource} target="_blank" rel="nofollow noopener noreferrer" className="underline">source</a>)
+                                                    </>
+                                                ) : null}
+                                            </span>
+                                        </td>
+                                        <td className="p-4 align-top">{agency.publicEvidence}</td>
+                                        <td className="p-4 align-top">{agency.likelyFit}</td>
+                                        <td className="p-4 align-top">{agency.verify}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+
+                    {/* 5 Dec 2026: first-party check. Raw evidence and script: docs/research/datasets/nextjs-agencies-2026-12-05/ */}
+                    <BlogHeader>What each agency publishes on its own site</BlogHeader>
+                    <BlogText>
+                        On December 5, 2026, we searched each agency&apos;s own website for three things a buyer asks
+                        about early: a project price, the content management systems it works with, and how it handles
+                        redirects when a site moves. A point counts only if the words appear on a page we loaded from that
+                        agency&apos;s site. CMS names count only from service, technology or case-study pages, not from
+                        blog roundups. Of the five sites where the price check loaded pages, only PandaCodeGen publishes a
+                        project price; the others quote per enquiry. Five of the seven sites with readable pages describe
+                        redirect or URL-mapping practice. &quot;Not found&quot; means not in the pages we checked, not that
+                        the agency doesn&apos;t do it. Some sites blocked automated checks, and we didn&apos;t work around that.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto">
+                        <table className="w-full border border-stone-200 text-sm">
+                            <thead className="bg-stone-100 text-left">
+                                <tr><th className="p-3">Agency</th><th className="p-3">Project price published</th><th className="p-3">CMS platforms named</th><th className="p-3">Redirect or URL-mapping practice</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr className="border-t border-stone-200"><td className="p-3 font-semibold">Bejamas</td><td className="p-3">No amount found; a fixed-price audit or discovery is described</td><td className="p-3">Contentful, DatoCMS, Sanity, Storyblok (case study)</td><td className="p-3">Not found</td></tr>
+                                <tr className="border-t border-stone-200"><td className="p-3 font-semibold">Blazity</td><td className="p-3">Site blocked our check</td><td className="p-3">Site blocked our check</td><td className="p-3">Yes: redirect maps and 301 redirects in its migration articles</td></tr>
+                                <tr className="border-t border-stone-200"><td className="p-3 font-semibold">Brainhub</td><td className="p-3">No amount found</td><td className="p-3">Contentful (services page)</td><td className="p-3">Not found</td></tr>
+                                <tr className="border-t border-stone-200"><td className="p-3 font-semibold">FocusReactive</td><td className="p-3">Site blocked our check</td><td className="p-3">Site blocked our check</td><td className="p-3">Yes: redirect mapping on its enterprise migration page</td></tr>
+                                <tr className="border-t border-stone-200"><td className="p-3 font-semibold">Naturaily</td><td className="p-3">No amount found</td><td className="p-3">Contentful, Payload, Sanity, Storyblok, Strapi, WordPress (services pages)</td><td className="p-3">Yes: URL mapping and a redirect plan in its migration service</td></tr>
+                                <tr className="border-t border-stone-200"><td className="p-3 font-semibold">Netguru</td><td className="p-3">No amount found</td><td className="p-3">Contentful, Storyblok, Strapi (services pages)</td><td className="p-3">Yes: a 301 redirect for every old URL</td></tr>
+                                <tr className="border-t border-stone-200"><td className="p-3 font-semibold">Pagepro</td><td className="p-3">Site blocked our check</td><td className="p-3">Site blocked our check</td><td className="p-3">Site blocked our check</td></tr>
+                                <tr className="border-t border-stone-200"><td className="p-3 font-semibold">PandaCodeGen</td><td className="p-3">From $1,500 for up to 7 pages</td><td className="p-3">Sanity, WordPress (services page)</td><td className="p-3">Yes: page-level redirect maps</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
 
                     <div className="my-8 grid gap-4 sm:grid-cols-4">
                         {[
@@ -295,51 +373,6 @@ export default function TopNextjsAgenciesPage() {
                         listed in it. It is still a dated, first-party register you can open in one click, which is more
                         than any roundup on this topic gives you.
                     </BlogText>
-
-                    <BlogHeader>The eight providers compared</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Eight providers, listed alphabetically and not ranked, each described only from what its own site publishes as of the check date below. The middle column is deliberately thin: it records what a firm demonstrates about itself, not what a directory says about it. Everything in the right-hand column is what you still have to establish by asking. Locations under each name come from the firm&apos;s own site, checked for this update. A registered office is where the company is incorporated, which is not always where its team works.
-                        </BlogText>
-                    </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[1040px] border-collapse text-left text-sm">
-                            <thead className="bg-stone-100 text-charcoal">
-                                <tr>
-                                    <th className="p-4">Provider</th>
-                                    <th className="p-4">Current first-party evidence</th>
-                                    <th className="p-4">Potential fit</th>
-                                    <th className="p-4">Verify before selection</th>
-                                </tr>
-                            </thead>
-                            <tbody className="divide-y divide-stone-200 text-stone-700">
-                                {agencies.map((agency) => (
-                                    <tr key={agency.name}>
-                                        <td className="p-4 align-top font-bold text-charcoal">
-                                            {agency.url === "https://www.pandacodegen.com/services" ? (
-                                                <Link href="/services" className={sourceLinkClass}>{agency.name}</Link>
-                                            ) : (
-                                                <a href={agency.url} target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>
-                                                    {agency.name}
-                                                </a>
-                                            )}
-                                            <span className="mt-1 block text-xs font-normal text-stone-500">
-                                                {agency.basedIn}
-                                                {agency.basedInSource ? (
-                                                    <>
-                                                        {" "}(<a href={agency.basedInSource} target="_blank" rel="nofollow noopener noreferrer" className="underline">source</a>)
-                                                    </>
-                                                ) : null}
-                                            </span>
-                                        </td>
-                                        <td className="p-4 align-top">{agency.publicEvidence}</td>
-                                        <td className="p-4 align-top">{agency.likelyFit}</td>
-                                        <td className="p-4 align-top">{agency.verify}</td>
-                                    </tr>
-                                ))}
-                            </tbody>
-                        </table>
-                    </div>
 
                     <BlogHeader>Content and CMS migration specialists</BlogHeader>
                     <BlogText>
@@ -416,8 +449,8 @@ export default function TopNextjsAgenciesPage() {
                         <Link href="/services/gohighlevel" className={sourceLinkClass}>CRM integrations</Link> and{" "}
                         <Link href="/services/custom-engineering" className={sourceLinkClass}>custom application work</Link>{" "}
                         are scoped around the business requirement.{" "}
-                        <Link href="/pricing" className={sourceLinkClass}>Public starting tiers</Link> are $1,500 Starter,
-                        $3,500 Growth and $5,000 Scale. Larger or unusually complex scope is discussed
+                        <Link href="/pricing" className={sourceLinkClass}>Public starting tiers</Link> are $1,500 for up to 7 pages,
+                        $3,500 for 8 to 20 pages and $5,000 for more than 20. Larger or unusually complex scope is discussed
                         separately. A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed under the
                         signed agreement.
                     </BlogText>
@@ -430,6 +463,11 @@ export default function TopNextjsAgenciesPage() {
                             "A 90-plus promise should name which pages, on phone and desktop, tested three times, and say what happens if it is missed.",
                         ]}
                     />
+                    {/* 4 Dec 2026 (tothbot listicle review): our own exclusions, from the owner-approved NOT_A_FIT list. No exclusions are written for other agencies. */}
+                    <BlogText>
+                        <strong>Where PandaCodeGen is not the right fit:</strong>
+                    </BlogText>
+                    <BlogList items={[...NOT_A_FIT]} />
                     <BlogText>
                         The people who would do the work are named on the{" "}
                         <Link href="/about" className={sourceLinkClass}>PandaCodeGen team page</Link>, and delivered
