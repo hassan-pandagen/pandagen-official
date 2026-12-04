@@ -32,16 +32,15 @@ export function BlogIndexDesign({ q, topicSlug }: { q: string; topicSlug?: strin
     <EditorialTheme>
       <main>
       <header className={`${styles.hero} ${visual.hero}`}><div className={styles.wrap}>
-        <p className={styles.eyebrow}>PandaCodeGen / Field notes</p>
-        <h1 className={visual.title}>Good questions.{" "}<br /><HeadingEmphasis text="Worth a read." phrase="read" /></h1>
-        <p className={visual.intro}>Welcome to our notebook. Explore guides, comparisons and lessons from building websites, online stores and the systems behind them. Pick a topic, or see what catches your eye.</p>
-        <form action="/blog#guides" method="get" className={styles.search}>
+        <h1 className={visual.title}><HeadingEmphasis text="Website and software guides." phrase="guides" /></h1>
+        <p className={visual.intro}>Compare platforms, plan a migration, or see what a website costs.</p>
+        <form action="/blog#guides" method="get" className={`${styles.search} ${visual.search}`}>
           {topic && <input type="hidden" name="topic" value={topic.slug} />}
-          <div><label htmlFor="guide-search">Search the notebook</label><input id="guide-search" name="q" type="search" defaultValue={q} placeholder="WordPress, costs, checkout..." /></div>
+          <div><label htmlFor="guide-search">Search guides</label><input id="guide-search" name="q" type="search" defaultValue={q} placeholder="WordPress, costs, checkout..." /></div>
           <button type="submit">Search guides &#8594;</button>
         </form>
         <details className={visual.browser} data-topic-browser open>
-          <summary>Browse topics {topic ? ` / ${topic.shortLabel}` : ` / ${hubs.length} to explore`}</summary>
+          <summary>Browse topics{topic ? ` / ${topic.shortLabel}` : ""}</summary>
           <nav aria-label="Browse guide topics" className={visual.topics}>
             <Link className={visual.topic} href={topicHref()} aria-current={!topic ? "page" : undefined}><strong>All guides</strong><span>{blogPosts.length} guides</span></Link>
             {hubs.map((h) => <Link className={visual.topic} key={h.slug} href={topicHref(h.slug)} aria-current={topic?.slug === h.slug ? "page" : undefined}><strong>{h.shortLabel}</strong><span>{hubPostIds(h).length} guides</span></Link>)}

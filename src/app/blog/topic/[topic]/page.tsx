@@ -89,6 +89,20 @@ function siblingHubs(current: Hub): Hub[] {
     return [...adjacent, ...rest];
 }
 
+const TOPIC_STARTERS: Record<string, readonly string[]> = {
+    wordpress: ["how-to-fix-slow-wordpress", "wordpress-migration-cost"],
+    shopify: ["shopify-store-speed-optimization", "shopify-app-costs-real-monthly-bill"],
+    webflow: ["webflow-migration-cost", "webflow-vs-custom-website"],
+    squarespace: ["squarespace-too-slow", "squarespace-migration-cost"],
+    "custom-development": ["when-to-rebuild-an-aging-system", "do-you-own-your-website"],
+    agencies: ["top-nextjs-agencies-2026", "for-agencies-offer-custom-web-development"],
+    "website-speed": ["how-to-speed-up-your-website", "core-web-vitals-explained"],
+    "website-cost": ["how-much-does-a-website-cost", "website-monthly-running-cost"],
+    "website-migration": ["will-migrating-hurt-my-seo", "website-migration-cost-2026"],
+    "seo-and-ai-search": ["ai-search-visibility-tracking", "ai-referral-revenue-2026"],
+    ecommerce: ["what-is-headless-commerce", "woocommerce-low-conversion-rate"],
+};
+
 export default async function TopicHubPage({ params }: Params) {
     const { topic } = await params;
     const hub = hubBySlug(topic);
@@ -113,6 +127,8 @@ export default async function TopicHubPage({ params }: Params) {
         .filter((p): p is NonNullable<typeof p> => !!p)
         .sort((a, b) => new Date(b.lastModified || b.date).getTime() - new Date(a.lastModified || a.date).getTime());
 
+    const starterIds = TOPIC_STARTERS[hub.slug] ?? [];
+    const starters = starterIds.flatMap((id) => posts.filter((post) => post.id === id));
     const url = `${BASE}/blog/topic/${hub.slug}`;
     const schema = {
         "@context": "https://schema.org",
@@ -153,7 +169,7 @@ export default async function TopicHubPage({ params }: Params) {
         <>
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
             <main className="min-h-screen bg-paper">
-                <div className="container mx-auto max-w-4xl px-6 pt-28 pb-16 md:pt-36">
+                <div className="container mx-auto max-w-4xl px-6 pt-4 pb-16 md:pt-6">
                     <Breadcrumb schemaId={`${url}#breadcrumb`} items={hubCrumbs(hub)} />
 
                     <p className="mb-4 text-xs font-bold uppercase tracking-widest text-cognac">
@@ -162,6 +178,24 @@ export default async function TopicHubPage({ params }: Params) {
                     <h1 className="mb-8 text-4xl font-bold leading-tight tracking-tight text-charcoal md:text-5xl">
                         {hub.h1}
                     </h1>
+
+                    {starters.length > 0 && (
+                        <nav aria-label="Start with these guides" className="mb-8 border-y border-charcoal/15 py-4">
+                            <p className="mb-2 text-sm font-semibold text-charcoal">Start with these guides</p>
+                            <ul className="grid gap-2 sm:grid-cols-2">
+                                {starters.map((post) => (
+                                    <li key={post.id}>
+                                        <Link href={`/blog/${post.id}`} className="inline-block py-1 font-semibold text-cognac underline underline-offset-4">
+                                            {post.title}
+                                        </Link>
+                                    </li>
+                                ))}
+                            </ul>
+                            <a href="#topic-guides" className="mt-2 inline-block py-1 text-sm font-semibold text-cognac underline underline-offset-4">
+                                Browse all {posts.length} guides
+                            </a>
+                        </nav>
+                    )}
 
                     <div className="mb-6 text-lg">
                         {hub.intro.map((para, i) => (
@@ -200,7 +234,7 @@ export default async function TopicHubPage({ params }: Params) {
                         .
                     </p>
 
-                    <h2 className="mb-6 text-2xl font-bold tracking-tight text-charcoal">
+                    <h2 id="topic-guides" className="mb-6 scroll-mt-28 text-2xl font-bold tracking-tight text-charcoal">
                         Every guide in this topic
                     </h2>
                     <ul className="mb-16 space-y-4">
