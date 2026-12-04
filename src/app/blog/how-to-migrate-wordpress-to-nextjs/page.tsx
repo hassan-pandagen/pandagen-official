@@ -10,7 +10,11 @@ import { BlogText, BlogList, BlogHighlight, BlogQuote, BlogAuthor } from "@/comp
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
-import { FOUNDING_DATE, ORGANIZATION_DESCRIPTION, ORGANIZATION_PROFILES } from "@/data/company-facts";
+import { COMMERCIAL, FOUNDING_DATE, ORGANIZATION_DESCRIPTION, ORGANIZATION_PROFILES, startingPrice } from "@/data/company-facts";
+
+// 4 Dec 2026, blog audit batch 1: buyers search "wordpress to next.js migration services/agency" (GSC, 90 days),
+// so the page now answers hiring questions too. Prices and delivery come from company-facts.
+const fact = (label: string) => COMMERCIAL.find((f) => f.label === label)?.value ?? "";
 
 const migrateFAQs = blogPosts.find(p => p.id === 'how-to-migrate-wordpress-to-nextjs')?.faqs ?? [];
 
@@ -21,16 +25,16 @@ const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-    title: { absolute: "WordPress to Next.js Migration: Protecting SEO (2026)" },
-    description: "Step-by-step WordPress to Next.js migration: content export, 301 redirect mapping, SEO preservation, staged QA, controlled cutover, rollback, and monitoring.",
+    title: { absolute: "WordPress to Next.js Migration: 8-Step SEO Plan" },
+    description: "Move WordPress to Next.js and protect search traffic: list every URL, redirect changed pages, carry over metadata, crawl staging, then monitor Search Console.",
     alternates: {
         canonical: '/blog/how-to-migrate-wordpress-to-nextjs',
     },
     keywords: ["how to migrate wordpress to next.js", "wordpress to nextjs migration", "migrate wordpress nextjs seo", "wordpress nextjs migration guide", "wordpress to nextjs without losing seo", "wordpress migration checklist"],
     robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     openGraph: {
-        title: "WordPress to Next.js Migration: Protecting SEO (2026)",
-        description: "Step-by-step WordPress to Next.js migration: content export, 301 redirect mapping, SEO preservation, staged QA, controlled cutover, rollback, and monitoring.",
+        title: "WordPress to Next.js Migration: 8-Step SEO Plan",
+        description: "Move WordPress to Next.js and protect search traffic: list every URL, redirect changed pages, carry over metadata, crawl staging, then monitor Search Console.",
         type: "article",
         publishedTime: "2026-03-11",
         modifiedTime: "2026-11-01T00:00:00-05:00",
@@ -40,8 +44,8 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        title: "WordPress to Next.js Migration: Protecting SEO (2026)",
-        description: "Step-by-step WordPress to Next.js migration: content export, 301 redirect mapping, SEO preservation, staged QA, controlled cutover, rollback, and monitoring.",
+        title: "WordPress to Next.js Migration: 8-Step SEO Plan",
+        description: "Move WordPress to Next.js and protect search traffic: list every URL, redirect changed pages, carry over metadata, crawl staging, then monitor Search Console.",
     },
 };
 
@@ -51,11 +55,11 @@ const articleSchema = {
         {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/how-to-migrate-wordpress-to-nextjs#article",
-            "headline": "WordPress to Next.js Migration: Protecting SEO (2026)",
-            "description": "Step-by-step WordPress to Next.js migration: content export, 301 redirect mapping, SEO preservation, staged QA, controlled cutover, rollback, and monitoring.",
+            "headline": "WordPress to Next.js Migration: 8-Step SEO Plan",
+            "description": "Move WordPress to Next.js and protect search traffic: list every URL, redirect changed pages, carry over metadata, crawl staging, then monitor Search Console.",
             "image": ogImageUrlForPath("/blog/how-to-migrate-wordpress-to-nextjs"),
             "datePublished": "2026-03-11T00:00:00-05:00",
-            "dateModified": "2026-11-01T00:00:00-05:00",
+            "dateModified": "2026-12-04T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -99,7 +103,7 @@ const articleSchema = {
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "primaryImageOfPage": { "@type": "ImageObject", "url": ogImageUrlForPath("/blog/how-to-migrate-wordpress-to-nextjs") },
             "datePublished": "2026-03-11T00:00:00-05:00",
-            "dateModified": "2026-11-01T00:00:00-05:00",
+            "dateModified": "2026-12-04T00:00:00-05:00",
             "breadcrumb": { "@id": "https://www.pandacodegen.com/blog/how-to-migrate-wordpress-to-nextjs#breadcrumb" },
             "inLanguage": "en-US"
         },
@@ -152,12 +156,11 @@ export default function MigrateWordPressToNextJSPage() {
                             How to Migrate WordPress to <span className="font-serif italic text-cognac">Next.js</span> with an SEO Plan
                         </h1>
                         <p className="text-xl text-stone-600 mb-6 leading-relaxed" data-speakable="true">
-                            To reduce avoidable SEO loss when moving WordPress to Next.js, inventory your URLs,
-                            plan the content and editing setup, map changed addresses to relevant destinations,
-                            preserve important metadata and test the staged site before switching over. Monitor
-                            crawling and traffic after launch. Rankings can fluctuate while Google reprocesses the
-                            site; these checks do not guarantee a fixed traffic loss or recovery time. This guide
-                            explains the eight steps we use to plan and test client migrations.
+                            To move WordPress to Next.js without losing search traffic, list every URL, keep the
+                            addresses that work, redirect the rest to their closest match, carry over titles and
+                            metadata, and crawl the staged site before you switch the domain. We moved MyCustomPatches
+                            this way, with crawl checks before the domain moved; its owner reports about 22 days. Rankings can move
+                            while Google reprocesses the site, so the eight steps end with monitoring.
                         </p>
                         <BlogAuthor
                             postId="how-to-migrate-wordpress-to-nextjs" published="2026-03-11"
@@ -172,24 +175,24 @@ export default function MigrateWordPressToNextJSPage() {
                         </div>
                     </div>
 
-                    {/* Animation */}
-                    <div className="mb-10">
-                        <FeatureVisual />
-                    </div>
-
                     {/* Executive Summary */}
                     <div data-speakable="true" className="bg-stone-50 border border-stone-200 rounded-xl p-6 mb-10">
                         <p className="text-xs font-semibold uppercase tracking-widest text-stone-600 mb-3">How To Migrate WordPress To Next.js In 8 Steps</p>
                         <p className="text-stone-700 leading-relaxed">
-                            A WordPress to Next.js move that keeps your search traffic starts with a list, not a promise. Write down every web address you have, keep the valuable ones exactly as they are, decide what happens to each of the rest, create and validate 301 redirects when a changed URL has a relevant successor, preserve metadata and canonical tags, submit the new sitemap, run a staged crawl, and monitor Google Search Console after launch. Some ranking volatility can occur while search engines recrawl and reprocess the site. No agency can guarantee rankings, but a documented process reduces avoidable technical risk. If you are still weighing the risk, our guide to <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline font-medium">whether migrating hurts your SEO</Link> explains what separates a controlled migration from a costly one. Where custom code is the answer, PandaCodeGen builds it from $1,500 at a fixed price, has no minimum project size, and hands you code you own.
+                            The eight steps: audit the site, export the content, set up the Next.js project, build the pages and move the content, set up permanent redirects (301 or 308), carry over the SEO metadata, test the staged site, then switch the domain and monitor Search Console. If you're still weighing the risk, our guide to <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline font-medium">whether migrating hurts your SEO</Link> covers it in detail. If you'd rather hire it out, PandaCodeGen does it from {startingPrice("Starter")} at a fixed price, with no minimum project size, and you own the code.
                         </p>
+                    </div>
+
+                    {/* Animation */}
+                    <div className="mb-10">
+                        <FeatureVisual />
                     </div>
 
                     {/* Why migrate */}
                     <section className="mb-10">
                         <h2 className="text-3xl font-bold mb-4">Three Reasons People Leave WordPress. Only One Is About Speed.</h2>
                         <BlogText>
-                            Before getting into the how, it is worth being clear on why. Businesses migrate WordPress to Next.js for one of three reasons. Understanding which one applies to you affects how you approach the migration.
+                            Businesses move off WordPress for one of three reasons, and the one that applies to you shapes the migration.
                         </BlogText>
                         <BlogList items={[
                             "Still slow after real effort: some WordPress sites stay slow no matter what you do, because the theme, the plugins, the database, the hosting or outside scripts are the limit. Measure representative pages before deciding that a rebuild is necessary.",
@@ -261,6 +264,8 @@ export default function MigrateWordPressToNextJSPage() {
                         <BlogList items={[
                             "Crawl your full site with Screaming Frog (free up to 500 URLs) and export every URL, title tag, meta description, H1, and status code",
                             "Export your Google Search Console data: top 50 pages by clicks, top 50 by impressions. These are the pages you cannot afford to break",
+                            "Open Search Console's Links report. Any page linked from 10 or more sites, or getting 100 or more clicks a month, gets its own redirect decision",
+                            "Back up the full site and database before anything changes",
                             "Screenshot your current PageSpeed score on mobile for every key page. This is your baseline to beat",
                             "Document every third-party integration: forms, chat, analytics, pixels, booking tools. Each one needs a Next.js equivalent",
                             "List every plugin and its function. Each will need a native replacement in Next.js",
@@ -334,7 +339,7 @@ export default function MigrateWordPressToNextJSPage() {
 
                             <div className="border border-stone-200 rounded-xl p-6">
                                 <p className="text-xs font-semibold uppercase tracking-widest text-stone-600 mb-1">Step 5. Critical</p>
-                                <h3 className="text-lg font-bold mb-3">Set Up 301 Redirects</h3>
+                                <h3 className="text-lg font-bold mb-3">Set Up Permanent Redirects (301 or 308)</h3>
                                 <BlogText>
                                     Redirect decisions are a critical part of SEO preservation. Each changed URL with a relevant successor should normally receive a server-side permanent redirect. An intentionally removed URL with no useful replacement can return 404 or 410 instead of sending users to an unrelated page. Record that decision for every URL in the inventory. In <code className="bg-stone-100 px-1 py-0.5 rounded-sm text-sm">next.config.js</code>, add a redirects array:
                                 </BlogText>
@@ -388,6 +393,7 @@ export default function MigrateWordPressToNextJSPage() {
                                 <BlogList items={[
                                     "If the signed scope includes a 90+ mobile PageSpeed acceptance target, run three tests on each agreed representative page and record the URL, device profile, date, and environment",
                                     "Every URL assigned a redirect tested for the expected permanent status, relevant destination, and final 200 response without a chain; every intentional retirement tested for its documented 404 or 410 response",
+                                    "Every redirect target exists, is indexed and covers the same topic as the old page. Nothing goes to the homepage by default",
                                     "All forms submitting correctly with confirmation emails firing",
                                     "All images loading with correct alt text and dimensions",
                                     "Google's Rich Results Test passing on key schema pages",
@@ -411,11 +417,14 @@ export default function MigrateWordPressToNextJSPage() {
                                     Immediately after DNS propagates and your new site is live:
                                 </BlogText>
                                 <BlogList items={[
-                                    "Submit your new sitemap.xml in Google Search Console → Sitemaps",
+                                    "Submit your new sitemap.xml in Google Search Console, under Sitemaps",
                                     "Use Google Search Console's URL Inspection tool to request indexing on your top 10 pages",
                                     "Verify your old WordPress site is fully offline or returning 301s (not serving duplicate content)",
                                     "Use Search Console's URL Inspection and Page indexing reports to check how Google sees the production URLs",
-                                    "Monitor Search Console daily for crawl errors in the first 2 weeks"
+                                    "Monitor Search Console daily for crawl errors in the first 2 weeks",
+                                    "From week 3, log indexed pages, 404s and redirect chains once a week for 4 to 6 weeks",
+                                    "Keep the redirect map as a permanent record, fix internal links that still point to old URLs, and update directory and partner listings that link to them",
+                                    "Keep the WordPress backup for 2 to 4 weeks before deleting anything for good"
                                 ]} />
                                 <BlogText>
                                     Ranking volatility can occur while Google recrawls URLs, follows redirects, and reprocesses canonical signals. There is no fixed recovery window and no agency can guarantee that rankings will rise. Compare clicks, impressions, average position, indexed URLs, crawl errors, and conversions with the pre-launch baseline. <Link href="/blog/core-web-vitals-explained" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Core Web Vitals</Link> field data can update only after enough eligible Chrome user data is collected, so use lab tests for immediate debugging and Search Console for longer-term monitoring.
@@ -427,7 +436,7 @@ export default function MigrateWordPressToNextJSPage() {
                     {/* Mid CTA */}
                     <div className="bg-stone-900 text-white rounded-2xl p-8 mb-10">
                         <p className="text-xs font-semibold uppercase tracking-widest text-stone-500 mb-2">Scope, Test, Cut Over</p>
-                        <h3 className="text-2xl font-bold mb-3">Want Us to Handle the Migration?</h3>
+                        <h3 className="text-2xl font-bold mb-3">Hire Us to Handle the Migration</h3>
                         <p className="text-stone-300 mb-6 leading-relaxed">
                             We list your existing pages, build the replacement and check it on a private preview. We redirect addresses that change, manage the launch and monitor Google Search Console afterward. Your proposal sets out launch support, the pages and conditions used for speed tests, and how we would restore the old site if needed. Speed targets are separate from search rankings.
                         </p>
@@ -435,6 +444,40 @@ export default function MigrateWordPressToNextJSPage() {
                                 Book Free Migration Assessment <ArrowRight className="w-4 h-4" />
                             </CalModalButton>
                     </div>
+
+                    {/* Hiring it out */}
+                    <section className="mb-10" id="hiring-a-migration-team">
+                        <h2 className="text-3xl font-bold mb-4">Hiring It Out: Cost, Timeline and How to Choose a Team</h2>
+                        <BlogText>
+                            A WordPress to Next.js migration from us starts at {startingPrice("Starter")}, at a fixed price agreed before work starts. The price follows page count, not the number of blog posts, because posts move in bulk.
+                        </BlogText>
+                        <div className="overflow-x-auto my-6">
+                            <table className="w-full text-sm border border-stone-200 rounded-xl overflow-hidden">
+                                <thead className="bg-stone-100 text-left"><tr><th className="p-3">Site size</th><th className="p-3">Starting price and scope</th><th className="p-3">Typical delivery</th></tr></thead>
+                                <tbody>
+                                    <tr className="border-t border-stone-200"><td className="p-3 font-semibold">Up to 7 pages</td><td className="p-3">{fact("Starter")}</td><td className="p-3">{fact("Delivery, Starter")}</td></tr>
+                                    <tr className="border-t border-stone-200"><td className="p-3 font-semibold">8 to 20 pages</td><td className="p-3">{fact("Growth")}</td><td className="p-3">{fact("Delivery, Growth")}</td></tr>
+                                    <tr className="border-t border-stone-200"><td className="p-3 font-semibold">More than 20 pages</td><td className="p-3">{fact("Scale").split(". A small store")[0]}.</td><td className="p-3">{fact("Delivery, Scale").split(".")[0]}.</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <BlogText>
+                            Whoever you hire, ask for these before you sign:
+                        </BlogText>
+                        <BlogList items={[
+                            "A list of every URL on your current site, with what happens to each one: kept, redirected or retired",
+                            "A test import of a few real pages and posts, so you can see your content in the new editor",
+                            "The redirect map, tested on a staged copy before the domain moves",
+                            "A rollback plan if launch day goes wrong, and who watches Search Console afterwards",
+                            "Accounts, code and content in your name at handover",
+                        ]} />
+                        <BlogText>
+                            <strong>Do you need a Vercel partner?</strong> No. Vercel runs a partner programme with a public Solution Partner directory, which listed 114 partners when we checked on August 2, 2026. A listing records a commercial relationship with one hosting company, not audited delivery quality, and many capable Next.js teams deploy to AWS, Cloudflare or your own infrastructure without joining. PandaCodeGen isn't listed. Judge a team on comparable work, scope, testing and ownership terms.
+                        </BlogText>
+                        <BlogText>
+                            See our <Link href="/services/wordpress-migration" className="text-cognac underline font-semibold">WordPress to Next.js migration services</Link> for what's included.
+                        </BlogText>
+                    </section>
 
                     {/* What to expect */}
                     <section className="mb-10">
@@ -464,7 +507,7 @@ export default function MigrateWordPressToNextJSPage() {
 
                     {/* DIY vs Pro */}
                     <section className="mb-10">
-                        <h2 className="text-3xl font-bold mb-4">DIY Migration vs Professional Migration: The Honest Comparison</h2>
+                        <h2 className="text-3xl font-bold mb-4">DIY Migration vs Hiring a Team</h2>
                         <BlogText>
                             When comparing migration proposals, ask for the URL inventory, a representative content
                             import, tested redirects and a named post-launch owner. For a corporate site or a large
@@ -473,7 +516,7 @@ export default function MigrateWordPressToNextJSPage() {
                             those acceptance questions, with separate checks for content libraries and recruitment sites.
                         </BlogText>
                         <BlogText>
-                            This guide gives you the full process. But it is worth being direct about what DIY migration actually involves if you are not an experienced Next.js developer.
+                            If you're not an experienced Next.js developer, here's what doing it yourself involves.
                         </BlogText>
 
                         <div className="grid md:grid-cols-2 gap-4 my-6">
@@ -531,7 +574,7 @@ export default function MigrateWordPressToNextJSPage() {
                             and what it cost us.
                         </BlogText>
 
-                        <div className="flex items-center gap-2 text-xs text-stone-500 mt-8"><RefreshCw className="w-3 h-3" />Published: Mar 11, 2026. Updated Oct 8, 2026.</div>
+                        <div className="flex items-center gap-2 text-xs text-stone-500 mt-8"><RefreshCw className="w-3 h-3" />Published: Mar 11, 2026. Updated Dec 4, 2026.</div>
                     </section>
 
                     {/* Bottom CTA */}

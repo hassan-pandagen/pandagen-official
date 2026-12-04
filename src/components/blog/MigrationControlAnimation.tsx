@@ -57,7 +57,7 @@ export default function MigrationControlAnimation() {
 
         <div className="mt-4 flex items-center justify-center gap-2 text-center">
           <span className="h-2 w-2 rounded-full bg-cognac" aria-hidden="true" />
-          <p className="text-[10px] font-bold uppercase tracking-wider text-stone-600 md:text-xs">Reduce technical risk. Do not promise rankings.</p>
+          <p className="text-[10px] font-bold uppercase tracking-wider text-stone-600 md:text-xs">Every old URL gets a decision before launch.</p>
         </div>
       </div>
     </div>

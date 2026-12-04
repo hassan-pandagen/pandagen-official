@@ -1758,7 +1758,7 @@ export const blogPosts: BlogPost[] = [
     id: "how-to-migrate-wordpress-to-nextjs",
     cardStat: "22 days",
     cardStatLabel: "Owner-confirmed MyCustomPatches delivery example",
-    title: "WordPress to Next.js Migration: Protecting SEO (2026)",
+    title: "WordPress to Next.js Migration: 8-Step SEO Plan",
     excerpt: "A WordPress to Next.js migration guide covering content export, URL inventory, 301 redirect mapping, SEO preservation, staged QA, Google Search Console monitoring, and a controlled cutover.",
     category: "WordPress",
     readTime: "17 min",
@@ -1767,13 +1767,14 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'performance',
-    lastModified: "2026-11-01",
+    lastModified: "2026-12-04",
     faqs: [
-      { question: "How long does it take to migrate WordPress to Next.js?", answer: "Weeks, and the schedule is set by how many distinct templates your theme actually renders rather than by post count. Content moves in bulk through the REST API or an export; templates are rebuilt one at a time. Plugin-provided functionality is the wildcard, because each one has to be replaced or deliberately dropped." },
-      { question: "Will I lose my Google rankings when migrating from WordPress to Next.js?", answer: "WordPress permalinks can usually be reproduced exactly in Next.js, so this migration can be near-neutral on addresses if you decide to keep them. Most losses come from the rendering change instead: check that every template ships its content in the initial HTML rather than assembling it client-side, and compare a representative page's rendered output on both sides." },
+      { question: "How long does it take to migrate WordPress to Next.js?", answer: "Most migrations take 1 to 6 weeks, depending on page count. A site of up to 7 pages takes 1 to 2 weeks, 8 to 20 pages takes 2 to 4 weeks, and larger sites take 3 to 6 weeks. MyCustomPatches' owner reports about 22 days. Blog posts move in bulk, so they add little time; plugins add the most, because each one has to be replaced or dropped." },
+      { question: "Will I lose my Google rankings when migrating from WordPress to Next.js?", answer: "Rankings can move while Google reprocesses the site, and no one can guarantee them. A tested URL map, carried-over titles and metadata, and a crawl of the staged site cut the avoidable loss. WordPress permalinks can usually be kept exactly in Next.js. Rendering is a common risk: check that every template ships its content in the initial HTML, not built in the browser." },
       { question: "Do I need to rebuild my content when migrating to Next.js?", answer: "Not necessarily. Existing WordPress content can often be exported and transformed into a headless CMS, structured data source, or static content files without rewriting the message. The work is in preserving fields, relationships, media, URLs, metadata, and editorial workflows, then validating the migrated output against the source inventory." },
       { question: "What happens to my WordPress plugins after migration?", answer: "Plugins do not move automatically to Next.js. Inventory each plugin's real business function, data, workflow, user role and integration, then replace, rebuild, retire or keep it behind a supported service. Test content, forms, search, commerce, analytics, consent and operations before cutover." },
-      { question: "How much does it cost to hire someone to migrate WordPress to Next.js?", answer: "Our tiers start at $1,500, $3,500 and $5,000, and the deciding factor is template count rather than post count. Three hundred posts sharing one template is a small job. Fifteen distinct page layouts plus WooCommerce is not. Count your theme's actual templates before asking anyone for a number, and you will get a better quote." },
+      { question: "How much does it cost to hire someone to migrate WordPress to Next.js?", answer: "Our prices start at $1,500 for up to 7 pages, $3,500 for 8 to 20 pages and $5,000 for more than 20, fixed in writing before work starts. The price follows page count, not post count: three hundred blog posts move in bulk, while fifteen different page layouts plus WooCommerce is a bigger job. Count your pages before asking anyone for a number." },
+      { question: "Do you need a Vercel partner to migrate WordPress to Next.js?", answer: "No. A Vercel Solution Partner listing records a commercial relationship with one hosting company, not audited delivery quality. Vercel's directory listed 114 partners when we checked on August 2, 2026, and many capable Next.js teams deploy to AWS, Cloudflare or their own servers without joining. Judge a team on comparable work, a tested redirect plan and who owns the code." },
     ]
   },
   {
