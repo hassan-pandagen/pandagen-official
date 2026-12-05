@@ -92,7 +92,7 @@ export default function WebflowCostCalculator() {
                 </>)}
 
                 {!bundled && group("2. Who edits it", <>
-                    {select("workspace", "Workspace plan", PRICING.workspacePlans.map((p) => [p.id, cyc(p) ? `${p.name}, ${money(cyc(p))}/mo` : `${p.name}, free`]), "Free Starter covers one owner; paid plans add staging, code export and roles.")}
+                    {select("workspace", "Workspace plan", PRICING.workspacePlans.map((p) => [p.id, cyc(p) ? `${p.name}, ${money(cyc(p))}/mo` : `${p.name}, free`]), "Free Starter covers one owner. Core and Growth are for in-house teams; Freelancer and Agency for people building client sites.")}
                     {field("fullSeats", `Extra full seats (${money(cyc(PRICING.seats.full))}/mo each)`, `${PRICING.seats.includedFull} full seat is included for the Workspace owner.`)}
                     {field("limitedSeats", `Limited seats (${money(cyc(PRICING.seats.limited))}/mo each)`, "For people who edit content or build with components.")}
                 </>)}

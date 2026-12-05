@@ -654,6 +654,16 @@
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
+    "webflow-freelancer-agency-workspace-prices": {
+      "vendor": "Webflow",
+      "plan": "Freelancer and Agency Workspaces",
+      "label": "Freelancer and Agency Workspace prices",
+      "value": "Freelancer $16 a month billed yearly ($24 monthly); Agency $35 a month billed yearly ($42 monthly)",
+      "qualifier": "USD, plus tax. Workspace plans for people building client sites; published Site plans are billed separately",
+      "verifiedAt": "2026-12-05",
+      "reviewDays": 60,
+      "source": "https://webflow.com/pricing"
+    },
     "webflow-seat-prices": {
       "vendor": "Webflow",
       "plan": "Workspace seats",

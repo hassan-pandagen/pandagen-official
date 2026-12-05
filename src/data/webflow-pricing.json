@@ -32,7 +32,9 @@
   "workspacePlans": [
     { "id": "starter", "name": "Starter Workspace", "yearly": 0, "monthly": 0 },
     { "id": "core", "name": "Core", "yearly": 19, "monthly": 28, "specId": "webflow-core-price" },
-    { "id": "growth", "name": "Growth", "yearly": 49, "monthly": 60, "specId": "webflow-growth-price" }
+    { "id": "growth", "name": "Growth", "yearly": 49, "monthly": 60, "specId": "webflow-growth-price" },
+    { "id": "freelancer", "name": "Freelancer", "yearly": 16, "monthly": 24, "specId": "webflow-freelancer-agency-workspace-prices" },
+    { "id": "agency", "name": "Agency", "yearly": 35, "monthly": 42, "specId": "webflow-freelancer-agency-workspace-prices" }
   ],
   "seats": {
     "specId": "webflow-seat-prices",

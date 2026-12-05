@@ -90,6 +90,7 @@ test('calculator prices match the dated spec facts the post shows', () => {
         for (const a of amounts) assert.ok(specs[id].value.includes('$' + a.toLocaleString('en-US')), id + ' lacks $' + a);
     };
     for (const p of pricing.ecommercePlans) has('webflow-ecommerce-plan-prices', p.yearly, p.monthly);
+    for (const id of ['freelancer', 'agency']) { const w = ws(id); has('webflow-freelancer-agency-workspace-prices', w.yearly, w.monthly); }
     has('webflow-seat-prices', pricing.seats.full.yearly, pricing.seats.full.monthly, pricing.seats.limited.yearly, pricing.seats.limited.monthly);
     for (const label of ['100 GB', '500 GB', '1 TB', '2.5 TB']) {
         const b = pricing.bandwidth.find((x) => x.label === label);

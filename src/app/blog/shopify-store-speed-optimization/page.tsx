@@ -165,7 +165,7 @@ export default function ShopifySpeedOptimizationPage() {
                     <div className="max-w-3xl mx-auto bg-white rounded-2xl shadow-sm border border-stone-200 p-6 md:p-10">
                         {/* 6 Dec 2026 (tothbot): the answer first, summarising the seven steps below in their order. */}
                         <p className="text-stone-700 leading-relaxed mb-6 text-lg font-medium" data-speakable="true">
-                            To speed up a Shopify store, measure what real shoppers experience, then work through seven fixes:
+                            To speed up your Shopify website, measure what real shoppers experience, then work through seven fixes:
                             list every app and script and remove what has no owner, fix how the main product or banner image
                             loads, lazy load what starts below the fold, cut JavaScript before rearranging it, reserve space so
                             the layout doesn&apos;t jump, serve images through Shopify&apos;s CDN at the right width, and check
@@ -280,7 +280,7 @@ export default function ShopifySpeedOptimizationPage() {
 
                             <div className="my-6 rounded-r-xl border-l-4 border-cognac bg-stone-50 p-5" data-speakable="true">
                                 <p className="text-xs font-bold uppercase tracking-widest text-cognac mb-2">If you only do one thing today</p>
-                                <p className="text-sm leading-relaxed text-stone-700">Run PageSpeed Insights on your busiest product page and find the line naming the LCP element. Most owners assume it&apos;s the hero image and go straight to compressing photos. Often it is a heading waiting on a web font, a promotional banner an app injects, or a video poster frame. Five minutes of reading that one line tells you which of the next twenty hours is worth spending, and it costs nothing.</p>
+                                <p className="text-sm leading-relaxed text-stone-700">Run PageSpeed Insights on your busiest product page and find the line naming the LCP element. Don&apos;t assume it&apos;s the hero image: it can also be a heading waiting on a web font, a promotional banner an app injects, or a video poster frame. Reading that one line tells you where the effort should go, and it costs nothing.</p>
                             </div>
 
                             <BlogQuote>
