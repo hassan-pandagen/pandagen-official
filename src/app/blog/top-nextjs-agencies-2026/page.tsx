@@ -278,7 +278,7 @@ export default function TopNextjsAgenciesPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="top-nextjs-agencies-2026" published="2026-05-25" readTime="12 min read" bio="Hassan builds the Next.js sites, stores and business systems PandaCodeGen delivers, including the A Step Above Medical website and staff portal, and wrote the checks this guide asks every agency to pass." linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="top-nextjs-agencies-2026" published="2026-05-25" readTime="12 min read" bio="Hassan Jamal is a Next.js engineer and co-founder of PandaCodeGen. He builds the websites, stores and business systems the company delivers, and wrote the checks this guide asks every agency to pass." linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
                     <InsightBox variant="warning" label="Commercial disclosure">
                         PandaCodeGen publishes this comparison, provides Next.js services, and is one of the eight
