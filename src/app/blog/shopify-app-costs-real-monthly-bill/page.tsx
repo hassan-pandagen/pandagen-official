@@ -424,8 +424,11 @@ export default function ShopifyAppCostsPage() {
                         row on October 4, 2026. Fourteen prices were unchanged. Okendo&apos;s row changed: its pricing page
                         now shows a price for each order band, where our August row said it published none. A few other
                         rows gained detail. We read the listings again on October 19, 2026 and found no price
-                        changes. Okendo&apos;s pricing page and Tidio&apos;s monthly prices load by script, so those two
-                        rows still date from October 4. Prices move, so recheck before you budget, and record what your
+                        changes. On December 5, 2026 we checked the two rows whose prices load by script, reading each
+                        page in a browser. Tidio now sells its plans by conversation quota, with a separate Lyro AI
+                        track, and Growth&apos;s lowest monthly price is $49, where on October 4 it was $59. Okendo&apos;s
+                        own pricing page now shows only custom-priced bundles, so its row comes from its App Store
+                        listing, which no longer shows the $499 plan for up to 10,000 orders. Prices move, so recheck before you budget, and record what your
                         store paid, not the list price.
                         We log vendor price movements in our{" "}
                         <Link href="/blog/saas-price-increases-2026-tracker" className={sourceLinkClass}>running log of software price changes</Link>.

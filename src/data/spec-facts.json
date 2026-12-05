@@ -1046,11 +1046,11 @@
     "shopify-app-price-okendo": {
       "vendor": "Okendo",
       "label": "Published price on Shopify",
-      "value": "Reviews, by monthly orders: free to 50 on the App Store listing; $19/mo to 200; $119/mo to 1,500; $299/mo to 3,500; $499/mo to 10,000; custom above that. Loyalty, quizzes, referrals and surveys are priced separately",
+      "value": "Reviews, by monthly orders, on the App Store listing: Free to 50; Essential $19/mo to 200 ($204/yr); Growth $119/mo to 1,500 ($1,308/yr); Power $299/mo to 3,500 ($3,288/yr). Okendo's own pricing page now shows only custom-priced bundles. Loyalty, quizzes, referrals and surveys are priced separately",
       "qualifier": "Monthly list price as published by the vendor; usage, volume and carrier charges apply where stated",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
-      "source": "https://okendo.io/pricing/"
+      "source": "https://apps.shopify.com/okendo-reviews"
     },
     "shopify-app-price-recharge": {
       "vendor": "Recharge",
@@ -1091,9 +1091,9 @@
     "shopify-app-price-tidio": {
       "vendor": "Tidio",
       "label": "Published price on Shopify",
-      "value": "Free $0; Starter $24.17/mo and Growth from $49.17/mo when billed annually ($29 and from $59 billed monthly); Plus from $300/mo plus usage",
+      "value": "Free $0; Starter $29/mo ($290/yr billed annually); Growth from $49/mo ($490/yr); with Lyro AI, Starter $39/mo ($390/yr) and Growth from $75/mo; Plus from $300/mo plus usage",
       "qualifier": "Monthly list price as published by the vendor; usage, volume and carrier charges apply where stated",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
       "source": "https://www.tidio.com/pricing/"
     },
