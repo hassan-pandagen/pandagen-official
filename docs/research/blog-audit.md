@@ -156,7 +156,7 @@ Targets: hedges stated once; passive under 5%; contractions present (human writi
 - Sources to verify (forums and vendors, not facts until checked): Shopify Community threads; MRPeasy, Starshipit and Deposco alternatives posts.
 
 ## The other 11 (lighter touch)
-- shopify-app-costs-real-monthly-bill: searches want the cost of building a Shopify or mobile app; add a sourced section (we build React Native apps; quote price only from /pricing).
+- shopify-app-costs-real-monthly-bill: searches want the cost of building a Shopify or mobile app; add a sourced section. Done 5 Dec: we build neither custom Shopify apps nor store mobile apps (owner), so no price of ours; an app bill calculator was added instead.
 - webflow-true-cost, shopify-store-speed-optimization, woocommerce-too-slow: buyer searches at position 30+; content and links, not titles. Recheck overdue Webflow facts.
 - squarespace-too-slow, wix-too-slow: near page 1; title tests; contractions and AI-tell clean-up.
 - gohighlevel-website-speed: keep; recheck the 4 overdue GoHighLevel facts.
