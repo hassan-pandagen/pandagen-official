@@ -162,7 +162,7 @@
       "label": "Basic site plan price",
       "value": "$15 a month",
       "qualifier": "USD; billed yearly, per site, plus tax; custom-domain Site plan without CMS. Monthly billing is recorded separately.",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -172,7 +172,7 @@
       "label": "Premium site plan price",
       "value": "$25 a month",
       "qualifier": "USD; base rate billed yearly, per site, plus tax; includes CMS. Usage tiers and extras can change the total.",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -182,7 +182,7 @@
       "label": "Team platform plan price",
       "value": "$2,500 a month",
       "qualifier": "USD; annual contract required. Includes a site and Workspace. Additional sites and extras must be agreed with Webflow sales; the included site does not require a separate Site plan charge",
-      "verifiedAt": "2026-11-30",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -192,7 +192,7 @@
       "label": "Optimize add-on price",
       "value": "$299 a month",
       "qualifier": "billed yearly ($379 billed monthly) for 25,000 page views, rising with page views, and charged separately from the site plan",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -202,7 +202,7 @@
       "label": "Localize Essential price",
       "value": "$9 a month",
       "qualifier": "per added locale, billed yearly ($12 billed monthly), up to 3 added locales not counting the primary one. Localize Advanced is $29 a month per locale, up to 10",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -212,7 +212,7 @@
       "label": "Analyze add-on price",
       "value": "$9 a month",
       "qualifier": "priced by sessions, and charged separately from the site plan",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -644,15 +644,45 @@
       "verifiedAt": "2026-09-17",
       "source": "https://help.webflow.com/hc/en-us/articles/51704193319955-AEO-agents-overview"
     },
+    "webflow-ecommerce-plan-prices": {
+      "vendor": "Webflow",
+      "plan": "Ecommerce",
+      "label": "Ecommerce plan prices",
+      "value": "Standard $29 a month billed yearly ($42 monthly) with a 2% transaction fee; Plus $74 ($84 monthly) and Advanced $212 ($235 monthly), both with no transaction fee",
+      "qualifier": "USD per site, plus tax. Standard 500 ecommerce items, Plus 5,000, Advanced 15,000. Payment processing is charged separately by the payment provider",
+      "verifiedAt": "2026-12-05",
+      "reviewDays": 60,
+      "source": "https://webflow.com/pricing"
+    },
+    "webflow-seat-prices": {
+      "vendor": "Webflow",
+      "plan": "Workspace seats",
+      "label": "Workspace seat prices",
+      "value": "Full seat $39 a month billed yearly ($45 monthly); Limited seat $15 ($19 monthly); Free reviewer seats $0",
+      "qualifier": "USD per seat, plus tax. One full seat is included for the Workspace owner. Team includes 5 full and 5 limited seats",
+      "verifiedAt": "2026-12-05",
+      "reviewDays": 60,
+      "source": "https://webflow.com/pricing"
+    },
+    "webflow-premium-bandwidth-tiers": {
+      "vendor": "Webflow",
+      "plan": "Premium",
+      "label": "Premium bandwidth tiers",
+      "value": "50 GB included; 100 GB adds $20 a month billed yearly ($30 monthly), 500 GB adds $174 ($260), 1 TB adds $374 ($560), up to 2.5 TB at $974 ($1,460)",
+      "qualifier": "USD per site, added to the Premium base price; twelve tiers from 50 GB to 2.5 TB",
+      "verifiedAt": "2026-12-05",
+      "reviewDays": 60,
+      "source": "https://webflow.com/pricing"
+    },
     "webflow-basic-monthly-price": {
       "vendor": "Webflow",
       "plan": "Basic",
       "label": "Basic plan price",
       "value": "$25 a month",
       "qualifier": "USD; monthly billing, per site, plus tax; existing-account renewal terms can differ.",
-      "verifiedAt": "2026-09-25",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
-      "source": "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026"
+      "source": "https://webflow.com/pricing"
     },
     "webflow-premium-monthly-price": {
       "vendor": "Webflow",
@@ -660,17 +690,17 @@
       "label": "Premium plan price",
       "value": "$39 a month",
       "qualifier": "USD; base rate on monthly billing, per site, plus tax; usage tiers and extras can change the total.",
-      "verifiedAt": "2026-09-25",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
-      "source": "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026"
+      "source": "https://webflow.com/pricing"
     },
     "webflow-core-price": {
       "vendor": "Webflow",
       "plan": "Core",
       "label": "Core plan price",
       "value": "$19 a month",
-      "qualifier": "USD; in-house Workspace plan billed yearly, plus tax. Additional paid seats and published Site plans are separate.",
-      "verifiedAt": "2026-09-25",
+      "qualifier": "USD; in-house Workspace plan billed yearly ($28 billed monthly), plus tax. Additional paid seats and published Site plans are separate.",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -679,8 +709,8 @@
       "plan": "Growth",
       "label": "Growth plan price",
       "value": "$49 a month",
-      "qualifier": "USD; in-house Workspace plan billed yearly, plus tax. Additional paid seats and published Site plans are separate.",
-      "verifiedAt": "2026-09-25",
+      "qualifier": "USD; in-house Workspace plan billed yearly ($60 billed monthly), plus tax. Additional paid seats and published Site plans are separate.",
+      "verifiedAt": "2026-12-05",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },

@@ -1,0 +1,63 @@
+{
+  "checked": "2026-12-05",
+  "source": "https://webflow.com/pricing",
+  "method": "Read from the price data on webflow.com/pricing (yearly and monthly values for every plan, seat, bandwidth tier and add-on tier) on December 5, 2026. USD per site, before tax. Yearly prices are monthly equivalents billed once a year.",
+  "sitePlans": [
+    { "id": "basic", "name": "Basic", "yearly": 15, "monthly": 25, "specId": "webflow-basic-price", "note": "Custom domain, no CMS, 10 GB bandwidth" },
+    { "id": "premium", "name": "Premium", "yearly": 25, "monthly": 39, "specId": "webflow-premium-price", "note": "CMS, 50 GB bandwidth before extra tiers", "bandwidth": true },
+    { "id": "team", "name": "Team", "yearly": 2500, "monthly": 2500, "annualContract": true, "includesWorkspace": true, "specId": "webflow-team-price", "note": "Annual contract; includes a site and Workspace with 5 full and 5 limited seats" },
+    { "id": "enterprise", "name": "Enterprise", "quote": true, "note": "Quoted by Webflow" }
+  ],
+  "bandwidthSpecId": "webflow-premium-bandwidth-tiers",
+  "bandwidth": [
+    { "label": "50 GB (included)", "yearly": 0, "monthly": 0 },
+    { "label": "100 GB", "yearly": 20, "monthly": 30 },
+    { "label": "150 GB", "yearly": 40, "monthly": 60 },
+    { "label": "200 GB", "yearly": 60, "monthly": 90 },
+    { "label": "300 GB", "yearly": 100, "monthly": 150 },
+    { "label": "400 GB", "yearly": 140, "monthly": 210 },
+    { "label": "500 GB", "yearly": 174, "monthly": 260 },
+    { "label": "750 GB", "yearly": 274, "monthly": 410 },
+    { "label": "1 TB", "yearly": 374, "monthly": 560 },
+    { "label": "1.5 TB", "yearly": 574, "monthly": 860 },
+    { "label": "2 TB", "yearly": 774, "monthly": 1160 },
+    { "label": "2.5 TB", "yearly": 974, "monthly": 1460 }
+  ],
+  "ecommerceSpecId": "webflow-ecommerce-plan-prices",
+  "ecommercePlans": [
+    { "id": "standard", "name": "Ecommerce Standard", "yearly": 29, "monthly": 42, "transactionFee": 2, "items": 500 },
+    { "id": "plus", "name": "Ecommerce Plus", "yearly": 74, "monthly": 84, "transactionFee": 0, "items": 5000 },
+    { "id": "advanced", "name": "Ecommerce Advanced", "yearly": 212, "monthly": 235, "transactionFee": 0, "items": 15000 }
+  ],
+  "workspacePlans": [
+    { "id": "starter", "name": "Starter Workspace", "yearly": 0, "monthly": 0 },
+    { "id": "core", "name": "Core", "yearly": 19, "monthly": 28, "specId": "webflow-core-price" },
+    { "id": "growth", "name": "Growth", "yearly": 49, "monthly": 60, "specId": "webflow-growth-price" }
+  ],
+  "seats": {
+    "specId": "webflow-seat-prices",
+    "includedFull": 1,
+    "full": { "yearly": 39, "monthly": 45 },
+    "limited": { "yearly": 15, "monthly": 19 }
+  },
+  "addons": {
+    "localizeEssential": { "name": "Localize Essential", "perLocale": { "yearly": 9, "monthly": 12 }, "maxLocales": 3 },
+    "localizeAdvanced": { "name": "Localize Advanced", "perLocale": { "yearly": 29, "monthly": 35 }, "maxLocales": 10 },
+    "analyze": { "name": "Analyze", "unit": "sessions a month", "tiers": [
+      { "label": "2,000", "yearly": 9, "monthly": 12 },
+      { "label": "10,000", "yearly": 29, "monthly": 39 },
+      { "label": "25,000", "yearly": 49, "monthly": 69 },
+      { "label": "50,000", "yearly": 79, "monthly": 99 },
+      { "label": "100,000", "yearly": 149, "monthly": 199 },
+      { "label": "250,000", "yearly": 199, "monthly": 269 },
+      { "label": "500,000", "yearly": 229, "monthly": 299 }
+    ] },
+    "optimize": { "name": "Optimize", "unit": "page views a month", "tiers": [
+      { "label": "25,000", "yearly": 299, "monthly": 379 },
+      { "label": "50,000", "yearly": 399, "monthly": 499 },
+      { "label": "100,000", "yearly": 549, "monthly": 699 },
+      { "label": "250,000", "yearly": 799, "monthly": 999 },
+      { "label": "500,000", "yearly": 1199, "monthly": 1499 }
+    ] }
+  }
+}

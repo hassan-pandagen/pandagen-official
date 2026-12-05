@@ -1,0 +1,49 @@
+{
+  "collected": "2026-12-05",
+  "source": "https://webflow.com/certified-partners/browse",
+  "partners": 2105,
+  "priced": 2104,
+  "summary": {
+    "all": {
+      "n": 2104,
+      "median": 5000.0,
+      "q1": 2500.0,
+      "q3": 8000.0
+    },
+    "agency": {
+      "n": 1433,
+      "median": 5000,
+      "q1": 3000.0,
+      "q3": 10000.0
+    },
+    "freelancer": {
+      "n": 671,
+      "median": 3000,
+      "q1": 2000.0,
+      "q3": 5000.0
+    },
+    "enterprise": {
+      "n": 172,
+      "median": 10000.0,
+      "q1": 8250.0,
+      "q3": 25000.0
+    },
+    "us": {
+      "n": 492,
+      "median": 6000.0,
+      "q1": 3500.0,
+      "q3": 10000.0
+    },
+    "outsideUs": {
+      "n": 1602,
+      "median": 4500.0,
+      "q1": 2500.0,
+      "q3": 6000.0
+    }
+  },
+  "percentUnder": {
+    "5000": 47,
+    "10000": 77,
+    "20000": 93
+  }
+}

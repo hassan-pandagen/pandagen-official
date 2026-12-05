@@ -12,6 +12,10 @@ import { BlogAuthor, BlogHeader, BlogList, BlogText } from "@/components/ui/Blog
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { spec } from "@/data/spec-facts";
+import WebflowCostCalculator from "@/components/blog/WebflowCostCalculator";
+import webflowPricing from "@/data/webflow-pricing.json";
+import partnerPrices from "@/data/webflow-partner-prices.json";
+import { budget, EXAMPLE, money, type Pricing } from "@/lib/webflow-cost/webflowCost";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
@@ -19,9 +23,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "webflow-true-cost";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Webflow Pricing 2026: Monthly Costs and an Annual Budget";
+const title = "Webflow Pricing 2026: Plans, Build Costs and a Calculator";
 const description =
-    "Compare Webflow monthly and yearly prices, Site and Workspace charges, renewal changes and a worked annual budget. Includes a free cost worksheet.";
+    "Webflow plan, seat and add-on prices checked December 5, 2026, what Webflow partners charge to build a site, and a calculator for your yearly cost.";
 
 export const dynamic = "force-static";
 
@@ -36,13 +40,17 @@ export const metadata: Metadata = {
         "Webflow total cost",
         "Webflow hidden costs",
         "Webflow annual budget",
+        "Webflow pricing calculator",
+        "Webflow cost calculator",
+        "How much does a Webflow website cost",
+        "Webflow agency pricing",
     ],
     openGraph: {
         title,
         description,
         type: "article",
         publishedTime: "2026-03-18",
-        modifiedTime: "2026-09-25",
+        modifiedTime: "2026-12-05",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/webflow-true-cost")],
@@ -59,7 +67,19 @@ const sources = [
     { name: "Form submission limits", url: "https://help.webflow.com/hc/en-us/articles/33961344521235-Form-submissions" },
     { name: "Code export scope", url: "https://help.webflow.com/hc/en-us/articles/33961386739347-How-do-I-export-my-Webflow-site-code" },
     { name: "Ecommerce overview", url: "https://help.webflow.com/hc/en-us/articles/33961345384339-Webflow-Ecommerce-overview" },
+    { name: "Webflow Certified Partner directory", url: "https://webflow.com/certified-partners/browse" },
 ];
+
+// 5 Dec 2026: the worked budget is priced by the calculator's engine (src/lib/webflow-cost),
+// so the table below and the calculator's opening total can't disagree.
+const PRICING = webflowPricing as unknown as Pricing;
+const EXAMPLE_BUDGET = budget(PRICING, EXAMPLE);
+const EXAMPLE_LABELS: Record<string, string> = {
+    tools: "Assumed connected tools",
+    domain: "Assumed annual domain renewal",
+    "one-time": "Assumed one-time site update",
+};
+const PARTNERS = partnerPrices;
 
 const articleSchema = {
     "@context": "https://schema.org",
@@ -70,7 +90,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-18",
-            dateModified: "2026-09-25",
+            dateModified: "2026-12-05",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -104,9 +124,27 @@ const articleSchema = {
             description,
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-03-18",
-            dateModified: "2026-09-25",
+            dateModified: "2026-12-05",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
+        },
+        {
+            // 5 Dec 2026: the calculator as a free web tool. No rating markup, because we have none.
+            "@type": "WebApplication",
+            "@id": `${canonicalUrl}#calculator`,
+            name: "Webflow cost calculator",
+            description:
+                "A free calculator that totals a Webflow site's first-year and second-year cost from Webflow's published Site, Ecommerce, Workspace, seat, bandwidth and add-on prices, plus your own tools, domain, one-time work and team time. Prices checked December 5, 2026.",
+            url: `${canonicalUrl}#calculator`,
+            applicationCategory: "BusinessApplication",
+            operatingSystem: "Web browser",
+            isAccessibleForFree: true,
+            offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+            featureList:
+                "Yearly or monthly billing, Basic, Premium, Team and Ecommerce plans, Premium bandwidth tiers, Workspace plans and seats, Localize, Analyze and Optimize add-ons, Ecommerce Standard transaction fee, cash and total ownership cost, CSV download",
+            provider: { "@id": "https://www.pandacodegen.com/#organization" },
+            isPartOf: { "@id": `${canonicalUrl}#webpage` },
+            dateModified: "2026-12-05",
         },
         {
             "@type": "FAQPage",
@@ -139,9 +177,15 @@ export default function WebflowTrueCostPage() {
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Webflow pricing and running costs</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl"><HeadingEmphasis text={"How much does Webflow cost in 2026?"} /></h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            For a custom-domain website, Basic starts at {spec("webflow-basic-price").value} billed yearly; Premium with a CMS starts at {spec("webflow-premium-price").value} billed yearly. Your full budget also depends on the people editing it, enabled extras and the work needed to keep it useful.
+                            Webflow&apos;s Basic plan costs {spec("webflow-basic-price").value} and Premium, which adds the CMS, costs{" "}
+                            {spec("webflow-premium-price").value}, both billed yearly; paying monthly, they&apos;re{" "}
+                            {spec("webflow-basic-monthly-price").value.replace(" a month", "")} and {spec("webflow-premium-monthly-price").value}. A store
+                            needs an Ecommerce plan, from $29 a month billed yearly. Having the site built usually costs more
+                            than the plan: in Webflow&apos;s own partner directory on December 5, 2026, the median listed
+                            starting price for a project was {money(PARTNERS.summary.all.median)}. The{" "}
+                            <a href="#calculator" className={sourceLinkClass}>Webflow cost calculator</a> totals your own year.
                         </p>
-                        <p className="mt-4 text-sm text-stone-600">Updated September 25, 2026. USD before tax. Annual-billing rates are monthly equivalents paid on a yearly cycle; existing accounts may have different renewal terms.</p>
+                        <p className="mt-4 text-sm text-stone-600">Updated December 5, 2026. USD before tax. Annual-billing rates are monthly equivalents paid on a yearly cycle; existing accounts may have different renewal terms.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="webflow-true-cost" />
@@ -154,7 +198,8 @@ export default function WebflowTrueCostPage() {
                         <ul className="grid gap-3 text-sm sm:grid-cols-2">
                             {[
                                 ["plans", "Monthly vs yearly prices"], ["workspace-seats", "Do you need a paid Workspace?"],
-                                ["renewal", "Why your renewal bill can change"], ["budget-example", "A worked annual budget"],
+                                ["renewal", "Why your renewal bill can change"], ["build-cost", "What a Webflow build costs"],
+                                ["budget-example", "A worked annual budget"], ["calculator", "Webflow cost calculator"],
                                 ["cost-checklist", "Costs to check on your own site"], ["worth-it", "Reduce costs or change platform?"],
                             ].map(([id, label]) => <li key={id}><a href={`#${id}`} className={sourceLinkClass}>{label}</a></li>)}
                         </ul>
@@ -166,7 +211,7 @@ export default function WebflowTrueCostPage() {
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Webflow plan prices">
                         <table className="w-full min-w-[620px] text-left text-sm">
-                            <caption className="p-4 text-left text-stone-600">Official prices checked September 25, 2026; base plans before tax and optional extras.</caption>
+                            <caption className="p-4 text-left text-stone-600">Official prices checked December 5, 2026; base plans before tax and optional extras.</caption>
                             <thead className="bg-stone-100 text-charcoal"><tr><th scope="col" className="p-4">Plan</th><th scope="col" className="p-4">With yearly billing</th><th scope="col" className="p-4">With monthly billing</th><th scope="col" className="p-4">Starting use case</th></tr></thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4">Starter</th><td className="p-4">Free</td><td className="p-4">Free</td><td className="p-4">Build and publish on a webflow.io address</td></tr>
@@ -179,22 +224,75 @@ export default function WebflowTrueCostPage() {
                     <BlogText>
                         Team is a different buying route: {spec("webflow-team-price").value} with an annual contract, bundling a site and Workspace. Do not add a second Site plan charge for the included site. Confirm additional sites, usage and extras with Webflow. Enterprise is quoted individually.
                     </BlogText>
+                    <BlogText>
+                        Premium includes 50 GB of bandwidth. More is sold in tiers added to the plan price: 100 GB adds $20 a
+                        month billed yearly ($30 monthly), 500 GB adds $174 ($260) and 1 TB adds $374 ($560). An online store
+                        uses an Ecommerce plan in place of Basic or Premium: Standard is $29 a month billed yearly ($42 monthly)
+                        and takes a 2% Webflow fee on sales, while Plus at $74 ($84) and Advanced at $212 ($235) take no
+                        Webflow fee. Card processing is charged separately by your payment provider.
+                    </BlogText>
 
                     <BlogHeader id="workspace-seats">Do you need both a Site plan and a paid Workspace?</BlogHeader>
                     <BlogText>
                         Not automatically. A Site plan covers a published website; a Workspace covers the environment in which people build and manage sites. A free Starter Workspace can be enough for a solo owner. A paid Workspace becomes relevant when you need its features, such as export or more advanced collaboration. Check the required roles and included access before buying additional seats.
                     </BlogText>
                     <BlogText>
-                        For in-house teams, Core is {spec("webflow-core-price").value} and Growth is {spec("webflow-growth-price").value}, both billed yearly. These are Workspace charges, not another price per published website. If one Workspace serves several sites, allocate its cost once across them. Review paid seats, guests and any client access separately rather than charging every person as a designer.
+                        For in-house teams, Core is {spec("webflow-core-price").value} and Growth is {spec("webflow-growth-price").value}, both billed yearly ($28 and $60 paid monthly). These are Workspace charges, not another price per published website. One full seat comes with the Workspace; each extra full seat is $39 a month billed yearly ($45 monthly), and a limited seat for content editing is $15 ($19). If one Workspace serves several sites, allocate its cost once across them. Review paid seats, guests and any client access separately rather than charging every person as a designer.
                     </BlogText>
                     <p className="mb-8 text-sm leading-relaxed text-stone-600">The <a href="https://help.webflow.com/hc/en-us/articles/33961279888019-Workspace-billing-and-invoices" className={sourceLinkClass}>Workspace billing guide</a> shows where to find plan, seat and add-on invoices, plus the next bill. You need owner or admin access to review billing. Template purchases have their own invoice location.</p>
 
                     <BlogHeader id="renewal">Why is your Webflow price increasing, or different from this table?</BlogHeader>
                     <BlogText>
-                        The 2026 plan transition depends on your account and renewal. New Site plan purchases changed from May 13. Existing sites generally transition at a renewal or billable change on or after June 29, with qualifying Freelancer, Agency and legacy accounts following from November 16. Check the notification and next-bill screen for your account before treating a published rate as your next charge.
+                        Webflow moved to its current plans in 2026. New Site plan purchases switched on May 13. Existing sites
+                        generally moved at their first renewal or billable change on or after June 29, and Webflow scheduled
+                        qualifying Freelancer, Agency and legacy accounts to follow from November 16. All three dates have passed. If your billing settings
+                        still show an older plan such as CMS or Business, the notice there gives your account&apos;s own
+                        transition date, and the next-bill screen shows what you&apos;ll actually be charged.
                     </BlogText>
                     <BlogText>
-                        CMS and Business are being replaced by Premium. A lower base plan price can still come with a different bandwidth allowance or an add-on. Webflow&apos;s <a href={planChangesUrl} className={sourceLinkClass}>official transition examples</a> include bills that fall, stay the same and rise. Compare the entire renewal, including credits and extras, with the same usage period. A mid-cycle charge is not necessarily your new steady monthly cost.
+                        CMS and Business were replaced by Premium. A lower base plan price can still come with a different bandwidth allowance or an add-on. Webflow&apos;s <a href={planChangesUrl} className={sourceLinkClass}>official transition examples</a> include bills that fall, stay the same and rise. Compare the entire renewal, including credits and extras, with the same usage period. A mid-cycle charge is not necessarily your new steady monthly cost.
+                    </BlogText>
+
+                    {/* 5 Dec 2026: first-party count of Webflow's Certified Partner directory; script and raw data in
+                        docs/research/datasets/webflow-partner-prices. Figures come from src/data/webflow-partner-prices.json. */}
+                    <BlogHeader id="build-cost">How much does it cost to have a Webflow website built?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Most Webflow partners list a starting price between {money(PARTNERS.summary.all.q1)} and{" "}
+                            {money(PARTNERS.summary.all.q3)} for a project, and the median is {money(PARTNERS.summary.all.median)}.
+                            On December 5, 2026 we read all {PARTNERS.partners.toLocaleString("en-US")} listings in
+                            Webflow&apos;s <a href="https://webflow.com/certified-partners/browse" className={sourceLinkClass}>Certified Partner directory</a>;{" "}
+                            {PARTNERS.priced.toLocaleString("en-US")} show a &quot;Starting at&quot; price. That price is each
+                            partner&apos;s minimum project, so a site with many page templates, a store or integrations will
+                            be quoted above it.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Webflow partner starting prices">
+                        <table className="w-full min-w-[560px] text-left text-sm">
+                            <caption className="p-4 text-left text-stone-600">Starting prices listed in Webflow&apos;s Certified Partner directory, read December 5, 2026. USD. The middle half is the range between the 25th and 75th percentiles.</caption>
+                            <thead className="bg-stone-100 text-charcoal"><tr><th scope="col" className="p-4">Partners</th><th scope="col" className="p-4">Listings</th><th scope="col" className="p-4">Median starting price</th><th scope="col" className="p-4">Middle half</th></tr></thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                {([
+                                    ["All partners", PARTNERS.summary.all], ["Agencies", PARTNERS.summary.agency], ["Freelancers", PARTNERS.summary.freelancer],
+                                    ["Enterprise-labelled partners", PARTNERS.summary.enterprise], ["Based in the United States", PARTNERS.summary.us], ["Based elsewhere", PARTNERS.summary.outsideUs],
+                                ] as const).map(([group, st]) => (
+                                    <tr key={group}><th scope="row" className="p-4 font-medium">{group}</th><td className="p-4">{st.n.toLocaleString("en-US")}</td><td className="p-4">{money(st.median)}</td><td className="p-4">{money(st.q1)} to {money(st.q3)}</td></tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        Webflow agency pricing starts higher than freelancer pricing: a median of {money(PARTNERS.summary.agency.median)}{" "}
+                        against {money(PARTNERS.summary.freelancer.median)}. Partners Webflow labels Enterprise start at a median of{" "}
+                        {money(PARTNERS.summary.enterprise.median)}. Across the directory, {PARTNERS.percentUnder["5000"]}% of partners
+                        list a starting price under $5,000, {PARTNERS.percentUnder["10000"]}% under $10,000 and{" "}
+                        {PARTNERS.percentUnder["20000"]}% under $20,000.
+                    </BlogText>
+                    <BlogText>
+                        These are published minimums, not invoices: the directory doesn&apos;t show what clients finally paid.
+                        Use them to sense-check a quote, then add the running cost of the Webflow plan, which the calculator
+                        below works out. We read the directory&apos;s own pages one at a time and recorded each card&apos;s
+                        business type, country, tier and starting price, not partner names, so the count can be run again.
                     </BlogText>
 
                     <BlogHeader id="budget-example">A Webflow annual budget you can reproduce</BlogHeader>
@@ -214,18 +312,35 @@ export default function WebflowTrueCostPage() {
                             <thead className="bg-stone-100 text-charcoal"><tr><th scope="col" className="p-4">Input</th><th scope="col" className="p-4">Calculation</th><th scope="col" className="p-4">First year</th></tr></thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 {[
-                                    ["Premium Site plan", "$25 × 12", "$300"], ["Starter Workspace", "$0", "$0"],
-                                    ["Assumed connected tools", "$20 × 12", "$240"], ["Assumed annual domain renewal", "$24 once per year", "$24"],
-                                    ["Assumed one-time site update", "$600", "$600"], ["Cash subtotal before tax", "$300 + $240 + $24 + $600", "$1,164"],
-                                    ["Assumed internal upkeep", "2 hours × $50 × 12", "$1,200"], ["Total including internal time", "$1,164 + $1,200", "$2,364"],
+                                    ...EXAMPLE_BUDGET.lines.filter((l) => l.kind !== "time").map((l) => [EXAMPLE_LABELS[l.id] ?? l.label, l.calc, money(l.first)]),
+                                    ["Cash subtotal before tax", EXAMPLE_BUDGET.lines.filter((l) => l.kind !== "time" && l.first > 0).map((l) => money(l.first)).join(" + "), money(EXAMPLE_BUDGET.cashFirst)],
+                                    ...EXAMPLE_BUDGET.lines.filter((l) => l.kind === "time").map((l) => ["Assumed internal upkeep", l.calc, money(l.first)]),
+                                    ["Total including internal time", `${money(EXAMPLE_BUDGET.cashFirst)} + ${money(EXAMPLE_BUDGET.timeYear)}`, money(EXAMPLE_BUDGET.totalFirst)],
                                 ].map(([item, calculation, total]) => <tr key={item}><th scope="row" className="p-4 font-medium">{item}</th><td className="p-4">{calculation}</td><td className="p-4">{total}</td></tr>)}
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        If those inputs stay unchanged and the $600 update does not repeat, year two is $564 in supplier costs and $1,764 including internal time, before tax. That difference comes from one-time work. It is not a platform saving. An annual subscription&apos;s monthly equivalent also does not mean the cash leaves your account monthly.
+                        If those inputs stay unchanged and the {money(EXAMPLE.oneTime)} update does not repeat, year two is {money(EXAMPLE_BUDGET.cashSecond)} in supplier costs and {money(EXAMPLE_BUDGET.totalSecond)} including internal time, before tax. That difference comes from one-time work. It is not a platform saving. An annual subscription&apos;s monthly equivalent also does not mean the cash leaves your account monthly.
                     </BlogText>
-                    <p className="mb-8"><a href="/resources/webflow-cost-worksheet.csv" download className={sourceLinkClass}>Download the blank Webflow cost worksheet (CSV)</a>. Fill it with your own invoices in Excel or Google Sheets. It contains input rows, not an automatic quote.</p>
+
+                    {/* 5 Dec 2026: the worksheet, live. Same engine and prices as the budget above (tothbot review). */}
+                    <BlogHeader id="calculator">Webflow cost calculator</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Answer four groups of questions and the calculator builds the budget table for your site, year one
+                            and year two. Webflow&apos;s prices for plans, bandwidth, Workspaces, seats and add-ons are filled
+                            in from its pricing page as of December 5, 2026; you type the rest from your own invoices. It
+                            opens on the example above, so it starts at {money(EXAMPLE_BUDGET.totalFirst)}.
+                        </BlogText>
+                    </div>
+                    <WebflowCostCalculator />
+                    <BlogText>
+                        Two prices stay out unless you add them. Enterprise has no published price, so it counts only once
+                        you type your quote. Team&apos;s extra seats, sites and add-ons are agreed in its contract, so put
+                        them under other tools. Download the budget as a CSV to keep it with your invoices, or change one
+                        answer at a time to see what a decision costs.
+                    </BlogText>
 
                     <BlogHeader id="cost-checklist">Which extra Webflow costs should you check?</BlogHeader>
                     <BlogList items={[
@@ -247,7 +362,7 @@ export default function WebflowTrueCostPage() {
                         For ecommerce, use the Ecommerce plan that applies to your store, then separately account for Webflow transaction charges, payment processing and store apps. Do not add a marketing Site plan to the same store simply because a comparison table lists both. Work from gross eligible sales, order count and your processor statement; refunds, currencies and your contract can change the result. Check the <a href="https://help.webflow.com/hc/en-us/articles/33961345384339-Webflow-Ecommerce-overview" className={sourceLinkClass}>Ecommerce documentation</a> and your billing terms.
                     </BlogText>
                     <BlogText>
-                        Run an expected-use and a higher-use version of the worksheet. Change one input at a time, such as an extra editor, a language or a bandwidth tier. You can then see the cost of that decision without attributing every increase to the platform. Keep the invoice month and renewal date alongside each entry so someone else can check your calculation.
+                        Run an expected-use and a higher-use version in the calculator. Change one input at a time, such as an extra editor, a language or a bandwidth tier. You can then see the cost of that decision without attributing every increase to the platform. Keep the invoice month and renewal date alongside each entry so someone else can check your calculation.
                     </BlogText>
 
                     <BlogHeader id="worth-it">Is Webflow worth it, or should you reduce the bill?</BlogHeader>
@@ -266,7 +381,7 @@ export default function WebflowTrueCostPage() {
 
                     <BlogFaq faqs={postFAQs} heading="Webflow cost questions" id="faq" />
                     <BlogHeader id="sources">Sources and method</BlogHeader>
-                    <BlogText>We checked the official pages below on September 25, 2026. The worked budget is our illustrative calculation, not a survey of customer bills. We also sell website services, so compare our proposed work and ongoing costs with keeping your existing platform.</BlogText>
+                    <BlogText>We read Webflow&apos;s pricing page on December 5, 2026, and the plan-change article on September 25, 2026. The worked budget is our illustrative calculation, not a survey of customer bills. The build prices come from our count of the Certified Partner directory, described in the build-cost section. We also sell website services, so compare our proposed work and ongoing costs with keeping your existing platform.</BlogText>
                     <ul className="mb-12 space-y-3 text-sm text-stone-600">{sources.map((source) => <li key={source.url}><a href={source.url} className={sourceLinkClass}>{source.name}</a></li>)}</ul>
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Talk through your Webflow costs with a founder</h2>
