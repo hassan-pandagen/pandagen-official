@@ -2,6 +2,34 @@
 
 Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's customer test) and freshness, using real Search Console searches. Posts change one at a time, after the tothbot review and owner approval; nothing is deleted from ranking pages.
 
+## Status: where we are (updated 6 Dec 2026)
+
+**Rule: posts marked Done are locked.** Don't rework them again until their check-back date. The only edits allowed before then are fact rechecks the spec guard flags (prices, dates) or a change the owner asks for. Details of each change are in `article-checkpoints-log.md`.
+
+**Done: Part 1 (15 posts, reworked 30 Nov to 3 Dec, live).** divi-theme-slow, cheap-web-developer, wix-migration-cost, website-rebuild-cost-2026, custom-website-5000-whats-included, wix-vs-custom-website, webflow-vs-custom-website, gohighlevel-keep-crm-replace-website, fix-meta-ad-tracking-2026, build-vs-buy-software-2026-cost-comparison, wordpress-april-2026-evidence, class-registration-software-vs-custom-booking-system, why-competitor-outranks-you, how-to-document-business-workflows, agentic-browsing-pagespeed-score.
+
+**Done: Batch 1, posts 1 to 7 (pushed 6 Dec 2026, origin/main ca652a06).** Check back 20 Dec, 3 Jan 2027 and 6 Mar 2027.
+
+| Order | Post | Status |
+|---|---|---|
+| 1 | how-to-migrate-wordpress-to-nextjs | Done, live 6 Dec |
+| 2 | top-nextjs-agencies-2026 | Done, live 6 Dec |
+| 3 | website-migration-cost-2026 | Done, live 6 Dec |
+| 4 | shopify-stocky-sunset-date-2026 | Done, live 6 Dec |
+| 5 | shopify-app-costs-real-monthly-bill | Done, live 6 Dec (app bill calculator) |
+| 6 | webflow-true-cost | Done, live 6 Dec (Webflow cost calculator, partner price count) |
+| 7 | shopify-store-speed-optimization | Done, live 6 Dec |
+| 8 | woocommerce-too-slow | **Next** |
+| 9 | squarespace-too-slow | To do |
+| 10 | wix-too-slow | To do |
+| 11 | gohighlevel-website-speed | To do |
+| 12 | what-is-headless-commerce | To do |
+| 13 | cloudflare-emdash-wordpress-replacement | To do |
+| 14 | wordpress-plugin-security-2026 | To do |
+| 15 | nextjs-hosting-zero-cost | To do |
+
+**New pages, after batch 1 (keyword volumes 6 Dec, seodata.dev, US):** Webflow vs WordPress (1,600 a month), Shopify cost per month (about 740), Webflow vs Wix (720), website maintenance cost (about 1,700; rewrite website-monthly-running-cost, and only once a maintenance price is on /pricing). Check that webflow-vs-custom-website doesn't already show for the Webflow comparisons first.
+
 ## Part 1: the 15 posts reworked 30 Nov to 3 Dec
 
 Checked 4 Dec 2026 against Steve Toth's test ("Stop publishing content your customer would never search for"):
