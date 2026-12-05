@@ -105,6 +105,7 @@ def write_site_summary() -> None:
         "partners": len(d["partners"]), "priced": len(priced),
         "summary": {k: stats([r["starting"] for r in v]) for k, v in groups.items()},
         "percentUnder": {"5000": under(5000), "10000": under(10000), "20000": under(20000)},
+        "noCountry": sum(1 for r in priced if not r["country"]),
     }
     SITE_DATA.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     print("wrote", SITE_DATA)

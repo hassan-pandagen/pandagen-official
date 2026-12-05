@@ -258,13 +258,14 @@ export default function WebflowTrueCostPage() {
                     <BlogHeader id="build-cost">How much does it cost to have a Webflow website built?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Most Webflow partners list a starting price between {money(PARTNERS.summary.all.q1)} and{" "}
+                            Half of Webflow&apos;s Certified Partners list a starting price between {money(PARTNERS.summary.all.q1)} and{" "}
                             {money(PARTNERS.summary.all.q3)} for a project, and the median is {money(PARTNERS.summary.all.median)}.
                             On December 5, 2026 we read all {PARTNERS.partners.toLocaleString("en-US")} listings in
                             Webflow&apos;s <a href="https://webflow.com/certified-partners/browse" className={sourceLinkClass}>Certified Partner directory</a>;{" "}
                             {PARTNERS.priced.toLocaleString("en-US")} show a &quot;Starting at&quot; price. That price is each
-                            partner&apos;s minimum project, so a site with many page templates, a store or integrations will
-                            be quoted above it.
+                            partner&apos;s self-reported minimum project, so a site with many page templates, a store or
+                            integrations will be quoted above it. The count covers Webflow&apos;s own directory only, not every
+                            freelancer or agency that builds on Webflow.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Webflow partner starting prices">
@@ -281,6 +282,7 @@ export default function WebflowTrueCostPage() {
                             </tbody>
                         </table>
                     </div>
+                    <p className="-mt-3 mb-6 text-sm text-stone-600">{PARTNERS.noCountry} priced listings show no country, so the two location rows add up to {(PARTNERS.summary.us.n + PARTNERS.summary.outsideUs.n).toLocaleString("en-US")}, not {PARTNERS.priced.toLocaleString("en-US")}.</p>
                     <BlogText>
                         Webflow agency pricing starts higher than freelancer pricing: a median of {money(PARTNERS.summary.agency.median)}{" "}
                         against {money(PARTNERS.summary.freelancer.median)}. Partners Webflow labels Enterprise start at a median of{" "}
