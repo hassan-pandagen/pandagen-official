@@ -412,3 +412,18 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Later, not done: post 2 "Next.js development company" phrasing; post 3 "website migration services" belongs to the services page; post 4 could name Stocky replacement apps ("shopify inventory management app").
 - Pre-push fixes (tothbot), no date bumps: post 6 Freelancer $16/$24 and Agency $35/$42 Workspace prices in the text, the calculator and a spec fact (read 5 Dec); post 7 "speed up your Shopify website" once in the opening, FAQ "Why is my Shopify store so slow?", the unsourced "days, not weeks" and "Most owners assume ... Often it is" lines reworded; post 5 FAQ "Why is Shopify charging me for apps I don't recognise?"; post 1 FAQ "Is WordPress outdated?". FAQ schema answers checked word for word against the visible text on all four pages.
 - Rechecked, already right: post 6 location note (10 listings with no country) from 692fe20f; Stocky "at least 90 days": Shopify's transitioning-from-stocky page still says "You'll have read-only access to export your data for at least 90 days after that date." (reread 6 Dec), so the Stocky and app-cost quotes stand.
+
+## 6 Dec 2026: batch 1 posts 1 to 7 pushed (origin/main ca652a06)
+
+- Owner pushed 33 commits on 6 Dec 2026. Next: "Request indexing" for each URL below (URL Inspection, then Request indexing), post 7 first (last crawled 21 Nov).
+- Check back: 20 Dec (+14 days), 3 Jan 2027 (+28 days, also the 2026 vs 2027 title check), 6 Mar 2027 (90 days). Compare against each post's baseline window above.
+
+| # | Post | Search Console inspection | Indexing requested |
+|---|---|---|---|
+| 1 | /blog/how-to-migrate-wordpress-to-nextjs | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Fhow-to-migrate-wordpress-to-nextjs) | |
+| 2 | /blog/top-nextjs-agencies-2026 | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Ftop-nextjs-agencies-2026) | |
+| 3 | /blog/website-migration-cost-2026 | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Fwebsite-migration-cost-2026) | |
+| 4 | /blog/shopify-stocky-sunset-date-2026 | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Fshopify-stocky-sunset-date-2026) | |
+| 5 | /blog/shopify-app-costs-real-monthly-bill | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Fshopify-app-costs-real-monthly-bill) | |
+| 6 | /blog/webflow-true-cost | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Fwebflow-true-cost) | |
+| 7 | /blog/shopify-store-speed-optimization | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Fshopify-store-speed-optimization) | |
