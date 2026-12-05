@@ -11,6 +11,7 @@ import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText, I
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { NOT_A_FIT } from "@/data/company-facts";
+import { requiredMetric } from "@/data/case-study-facts";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
@@ -287,13 +288,12 @@ export default function TopNextjsAgenciesPage() {
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <p className="mb-3 leading-relaxed text-stone-700">
-                            The main difference between these agencies is the size of project each is built for. On
-                            Clutch, the other seven list minimum projects of $10,000 to $50,000; PandaCodeGen publishes
-                            prices from $1,500. Where to start:
+                            The main difference between these agencies is the size of project each is built for: their
+                            Clutch-listed minimum projects range from $1,000 to $50,000. Where to start:
                         </p>
                         <BlogList
                             items={[
-                                "A business website or store on a fixed budget: an agency that publishes a price. On this list, only PandaCodeGen does.",
+                                "A business website or store on a fixed budget: an agency with a low minimum that publishes its prices.",
                                 "A content-heavy or multi-market site on a headless CMS: FocusReactive, Bejamas or Pagepro.",
                                 "A revenue-critical platform or a complex migration: Blazity.",
                                 "A SaaS product or a larger programme: Netguru, Brainhub or Blazity.",
@@ -608,6 +608,13 @@ export default function TopNextjsAgenciesPage() {
                         evidence test to every provider on this page.
                     </BlogText>
                     <BlogText>
+                        A measured example: MyCustomPatches, an independent client, moved to Next.js in{" "}
+                        {requiredMetric("mycustompatches", "delivery-days")}, with{" "}
+                        {requiredMetric("mycustompatches", "templates")} templates rebuilt,{" "}
+                        {requiredMetric("mycustompatches", "downtime")} downtime at cutover and rankings lost:{" "}
+                        {requiredMetric("mycustompatches", "rankings")}, as approved by the client&apos;s owner.
+                    </BlogText>
+                    <BlogText>
                         For a concrete example, see the{" "}
                         <Link href="/work/a-step-above-medical" className={sourceLinkClass}>A Step Above Medical website and training portal</Link>.
                         {" "}Hassan explained how we checked existing service allowances before recommending additional
@@ -717,9 +724,12 @@ export default function TopNextjsAgenciesPage() {
                     <BlogText>
                         The eight names were preserved from the original article. On July 24, 2026, we checked each
                         provider&apos;s official site for current service evidence and classified the likely buying
-                        fit. We removed the unsupported claim that these companies were the agencies most cited by AI
-                        engines. We also removed third-party review totals, fixed minimums, rate bands, company-size
-                        claims and unverified client outcomes.
+                        fit, and removed claims we couldn&apos;t source. On December 5, 2026, we added two dated checks:
+                        what each agency publishes on its own site, and its Clutch listing (minimum project size, hourly
+                        rate and the project size most of its reviews report), each linked in the table. Clutch&apos;s
+                        minimum is a bracket the agency picks: PandaCodeGen sits in the $1,000+ bracket because its
+                        published prices start at $1,500. Clutch star ratings and reviewer comments were read but not
+                        published here.
                     </BlogText>
                     <InsightBox variant="info" label="A shortlist, not a quality score">
                         An official service page can show that a provider markets a capability. It cannot establish the
