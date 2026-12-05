@@ -99,6 +99,8 @@ remotion/assets/*.mov
 *.csv
 # Public blank worksheet, with no analytics or customer records.
 !public/resources/webflow-cost-worksheet.csv
+# Totals from our count of Webflow's partner directory (no partner names), linked from /blog/webflow-true-cost.
+!public/resources/webflow-partner-starting-prices.csv
 # Anonymised first-party datasets cited on blog posts (no URLs, names or analytics).
 !docs/research/datasets/**/*.csv
 GSC/

@@ -1,0 +1,14 @@
+# Starting prices in Webflow's Certified Partner directory, read 2026-12-05. Source: https://webflow.com/certified-partners/browse
+# 2105 listings, 2104 with a starting price, 10 of those with no country. Self-reported minimum project prices in USD, not invoices. Compiled by PandaCodeGen: https://www.pandacodegen.com/blog/webflow-true-cost
+group,listings,median_usd,p25_usd,p75_usd
+All partners with a starting price,2104,5000,2500,8000
+Agencies,1433,5000,3000,10000
+Freelancers,671,3000,2000,5000
+Enterprise-labelled partners,172,10000,8250,25000
+Based in the United States,492,6000,3500,10000
+Based elsewhere,1602,4500,2500,6000
+
+share_listing_under_usd,percent
+5000,47
+10000,77
+20000,93

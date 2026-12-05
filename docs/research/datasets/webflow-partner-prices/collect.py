@@ -16,6 +16,7 @@ from pathlib import Path
 BASE = "https://webflow.com/certified-partners/browse?5b5090bd_page={}"
 HERE = Path(__file__).parent
 SITE_DATA = HERE.parents[3] / "src" / "data" / "webflow-partner-prices.json"
+CSV_OUT = HERE.parents[3] / "public" / "resources" / "webflow-partner-starting-prices.csv"
 
 
 def get(url: str) -> str:
@@ -109,6 +110,18 @@ def write_site_summary() -> None:
     }
     SITE_DATA.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     print("wrote", SITE_DATA)
+
+    # The citable download linked from the post: totals only, no partner names.
+    labels = {"all": "All partners with a starting price", "agency": "Agencies", "freelancer": "Freelancers",
+              "enterprise": "Enterprise-labelled partners", "us": "Based in the United States", "outsideUs": "Based elsewhere"}
+    lines = [f"# Starting prices in Webflow's Certified Partner directory, read {d['collected']}. Source: {out['source']}",
+             f"# {out['partners']} listings, {out['priced']} with a starting price, {out['noCountry']} of those with no country. "
+             "Self-reported minimum project prices in USD, not invoices. Compiled by PandaCodeGen: https://www.pandacodegen.com/blog/webflow-true-cost",
+             "group,listings,median_usd,p25_usd,p75_usd"]
+    lines += [f"{labels[k]},{v['n']},{v['median']:.0f},{v['q1']:.0f},{v['q3']:.0f}" for k, v in out["summary"].items()]
+    lines += ["", "share_listing_under_usd,percent"] + [f"{k},{v}" for k, v in out["percentUnder"].items()]
+    CSV_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("wrote", CSV_OUT)
 
 
 if __name__ == "__main__":
