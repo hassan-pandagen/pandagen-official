@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         description: "Measure real Shopify performance by template, diagnose themes, apps, images, scripts, and fonts, then choose a controlled optimization or headless plan.",
         type: "article",
         publishedTime: "2026-05-12T00:00:00-05:00",
-        modifiedTime: "2026-11-29T00:00:00-05:00",
+        modifiedTime: "2026-12-06T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/shopify-store-speed-optimization",
         images: [ogImageForPath("/blog/shopify-store-speed-optimization")],
@@ -67,7 +67,7 @@ const articleSchema = {
             "description": "A practical Shopify speed optimization guide covering field and lab data, Core Web Vitals, themes, apps, images, scripts, and headless decisions.",
             "image": ogImageUrlForPath("/blog/shopify-store-speed-optimization"),
             "datePublished": "2026-05-12T00:00:00-05:00",
-            "dateModified": "2026-11-29T00:00:00-05:00",
+            "dateModified": "2026-12-06T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -114,7 +114,7 @@ const articleSchema = {
             "name": "Shopify Store Speed Optimization: What Actually Works (2026)",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-05-12T00:00:00-05:00",
-            "dateModified": "2026-11-29T00:00:00-05:00",
+            "dateModified": "2026-12-06T00:00:00-05:00",
             "inLanguage": "en-US",
         },
         {
@@ -163,6 +163,15 @@ export default function ShopifySpeedOptimizationPage() {
 
                 <div className="container mx-auto px-6 mt-8 md:mt-12">
                     <div className="max-w-3xl mx-auto bg-white rounded-2xl shadow-sm border border-stone-200 p-6 md:p-10">
+                        {/* 6 Dec 2026 (tothbot): the answer first, summarising the seven steps below in their order. */}
+                        <p className="text-stone-700 leading-relaxed mb-6 text-lg font-medium" data-speakable="true">
+                            To speed up a Shopify store, measure what real shoppers experience, then work through seven fixes:
+                            list every app and script and remove what has no owner, fix how the main product or banner image
+                            loads, lazy load what starts below the fold, cut JavaScript before rearranging it, reserve space so
+                            the layout doesn&apos;t jump, serve images through Shopify&apos;s CDN at the right width, and check
+                            speed after every release. The goal is passing Core Web Vitals for real shoppers: the main content
+                            visible within 2.5 seconds, taps answered within 200 milliseconds, and layout shift of 0.1 or less.
+                        </p>
                         <p className="text-stone-700 leading-relaxed mb-6 text-lg" data-speakable="true">
                             A slow product page or cart loses orders from shoppers you already paid to bring in. Speeding up a Shopify store starts with measuring it, not with installing a booster app and not with someone promising you a perfect score. Your homepage, a collection page, a product page, the cart and a blog post will all score differently, because each one loads a different set of theme sections, images, app scripts, analytics and things customers can click. You&apos;ll find the real bottleneck, improve the current theme where that&apos;s sensible, and decide whether a theme refresh or <Link href="/services/ecommerce" className={sourceLink}>headless storefront</Link> is justified by business requirements. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
                         </p>
@@ -204,6 +213,16 @@ export default function ShopifySpeedOptimizationPage() {
                             <BlogHeader>Shopify Speed Score, Core Web Vitals, and PageSpeed Are Different</BlogHeader>
 
                             <BlogText>
+                                A good Shopify speed score is a pass on Core Web Vitals from real shoppers: Largest Contentful
+                                Paint at 2.5 seconds or less, Interaction to Next Paint at 200 milliseconds or less and Cumulative
+                                Layout Shift at 0.1 or less, measured at the 75th percentile. Shopify&apos;s admin reports those
+                                three numbers in its{" "}
+                                <a href="https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports" target="_blank" rel="noopener noreferrer" className={sourceLink}>web performance reports</a>;
+                                its old speed report page now redirects there (checked December 6, 2026). A PageSpeed Insights
+                                lab score of 90 or more is labelled good, but it&apos;s a single simulated test, not what shoppers saw.
+                            </BlogText>
+
+                            <BlogText>
                                 No one Shopify speed number explains every visitor&apos;s experience. Shopify&apos;s Web Performance reports use real-user monitoring data and show loading, interactivity, and visual stability over time. PageSpeed Insights can show Chrome User Experience Report field data for the previous 28-day period when a URL or origin has enough eligible traffic. It also runs Lighthouse in a simulated lab environment. Those views answer different questions.
                             </BlogText>
 
@@ -229,7 +248,15 @@ export default function ShopifySpeedOptimizationPage() {
                                 For field data, a page or origin passes the Core Web Vitals assessment when the 75th percentile is good for all three metrics: Largest Contentful Paint at 2.5 seconds or less, Interaction to Next Paint at 200 milliseconds or less, and Cumulative Layout Shift at 0.1 or less. Lighthouse labels a lab performance score of 90 or higher as good, but Google warns that good lab data doesn&apos;t necessarily mean real users have a good experience. Keep the two apart when someone asks what a good Shopify speed score is.
                             </BlogText>
 
-                            <BlogHeader>How to Test Shopify Store Speed Without Fooling Yourself</BlogHeader>
+                            <BlogHeader>How to Run a Shopify Speed Test Without Fooling Yourself</BlogHeader>
+
+                            <BlogText>
+                                To run a Shopify speed test, pick one URL for each template (home, a busy collection, a product,
+                                the cart and a blog post), read the real-user numbers in Shopify&apos;s web performance reports
+                                first, then run each URL through PageSpeed Insights on mobile three times and keep the middle
+                                result. Write down the date, theme version and apps installed, so the next test compares like
+                                with like.
+                            </BlogText>
 
                             <h3 className="text-xl font-bold text-charcoal mt-6 mb-3">1. Build a template-level URL set</h3>
                             <BlogText>
@@ -374,7 +401,7 @@ export default function ShopifySpeedOptimizationPage() {
                             </BlogText>
 
                             <BlogText>
-                                Field data from real stores points the same way. <a href={spec("stdetector-dawn-cwv-pass").source} target="_blank" rel="noopener noreferrer" className={sourceLink}>Shopify Theme Detector</a> matches Chrome UX Report phone data to the apps it detects on each store. As of {asOf("stdetector-dawn-cwv-pass")}, {spec("stdetector-dawn-cwv-pass").value} of 10,087 live stores on Shopify&apos;s Dawn theme passed all three Core Web Vitals on mobile. Among the 5,323 of those stores running six or fewer apps, {spec("stdetector-dawn-few-apps-cwv-pass").value} passed. Across all themes, <a href={spec("stdetector-app-count-cwv-pass").source} target="_blank" rel="noopener noreferrer" className={sourceLink}>the pass rate falls as the app count rises</a>: {spec("stdetector-app-count-cwv-pass").value}. Treat this as an association. Stores with more apps tend to be bigger and busier, the sample only includes stores with enough traffic to appear in Chrome&apos;s data, and nothing here measures a single app or a store before and after a change.
+                                Field data from real stores points the same way. <a href={spec("stdetector-dawn-cwv-pass").source} target="_blank" rel="noopener noreferrer" className={sourceLink}>Shopify Theme Detector</a> matches Chrome UX Report phone data to the apps it detects on each store. As of {asOf("stdetector-dawn-cwv-pass")}, {spec("stdetector-dawn-cwv-pass").value} of 10,834 live stores on Shopify&apos;s Dawn theme passed all three Core Web Vitals on mobile. Among the 5,734 of those stores running six or fewer apps, {spec("stdetector-dawn-few-apps-cwv-pass").value} passed. Across all themes, <a href={spec("stdetector-app-count-cwv-pass").source} target="_blank" rel="noopener noreferrer" className={sourceLink}>the pass rate falls as the app count rises</a>: {spec("stdetector-app-count-cwv-pass").value}. Treat this as an association. Stores with more apps tend to be bigger and busier, the sample only includes stores with enough traffic to appear in Chrome&apos;s data, and nothing here measures a single app or a store before and after a change.
                             </BlogText>
 
                             <BlogText>
