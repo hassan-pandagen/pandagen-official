@@ -11,6 +11,10 @@ const PRICING = data as unknown as Pricing;
 const CHECKED = new Date(`${PRICING.checked}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 const fieldClass = "mt-1 block w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-charcoal focus:border-cognac focus:outline-none focus:ring-2 focus:ring-cognac/30";
 const buttonClass = "rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm font-semibold text-charcoal transition-transform duration-150 ease-out hover:border-cognac/50 active:scale-[.97] motion-reduce:transition-none";
+// Ledger cells drawn as a sheet: grid lines between cells, figures right-aligned.
+const HEAD = "border-b border-stone-300 px-4 py-3";
+const CELL = "border-b border-r border-stone-200 px-4 py-3";
+const LAST = "border-b border-stone-200 px-4 py-3 text-right tabular-nums";
 const KIND_LABEL = { webflow: "Webflow price", assumed: "Your figure", time: "Your figure" } as const;
 
 export default function WebflowCostCalculator() {
@@ -109,19 +113,19 @@ export default function WebflowCostCalculator() {
                 </>)}
             </div>
 
-            <div className="mt-6 overflow-x-auto rounded-xl border border-cognac/30 bg-white" aria-live="polite" tabIndex={0} role="region" aria-label="Your Webflow budget">
-                <table className="w-full min-w-[560px] text-left text-sm">
-                    <caption className="p-4 text-left text-stone-600">Your budget, USD before tax. Webflow prices checked {CHECKED}.</caption>
-                    <thead className="bg-stone-100 text-charcoal"><tr><th scope="col" className="p-3">Item</th><th scope="col" className="p-3">Calculation</th><th scope="col" className="p-3 text-right">First year</th><th scope="col" className="p-3 text-right">Year two</th></tr></thead>
-                    <tbody className="divide-y divide-stone-200 text-stone-700">
+            <div className="mt-6 overflow-x-auto rounded-xl border border-stone-300 bg-white shadow-sm" aria-live="polite" tabIndex={0} role="region" aria-label="Your Webflow budget">
+                <table className="w-full min-w-[600px] border-collapse text-left font-sans text-sm">
+                    <caption className="border-b border-stone-300 p-4 text-left text-stone-600">Your budget, USD before tax. Webflow prices checked {CHECKED}.</caption>
+                    <thead className="bg-stone-100 text-charcoal"><tr><th scope="col" className={`${HEAD} border-r`}>Item</th><th scope="col" className={`${HEAD} border-r`}>Calculation</th><th scope="col" className={`${HEAD} border-r text-right`}>First year</th><th scope="col" className={`${HEAD} text-right`}>Year two</th></tr></thead>
+                    <tbody className="text-stone-700">
                         {b.lines.filter((l) => l.kind !== "time").map((l) => (
-                            <tr key={l.id}><th scope="row" className="p-3 font-medium">{l.label}</th><td className="p-3">{l.calc}</td><td className="p-3 text-right tabular-nums">{money(l.first)}</td><td className="p-3 text-right tabular-nums">{money(l.second)}</td></tr>
+                            <tr key={l.id}><th scope="row" className={`${CELL} font-medium`}>{l.label}</th><td className={CELL}>{l.calc}</td><td className={`${CELL} text-right tabular-nums`}>{money(l.first)}</td><td className={LAST}>{money(l.second)}</td></tr>
                         ))}
-                        <tr className="bg-stone-50 font-bold text-charcoal"><th scope="row" className="p-3">Cash paid out</th><td className="p-3" /><td className="p-3 text-right tabular-nums">{money(b.cashFirst)}</td><td className="p-3 text-right tabular-nums">{money(b.cashSecond)}</td></tr>
+                        <tr className="bg-stone-100 font-bold text-charcoal"><th scope="row" className={CELL}>Cash paid out</th><td className={CELL} /><td className={`${CELL} text-right tabular-nums`}>{money(b.cashFirst)}</td><td className={LAST}>{money(b.cashSecond)}</td></tr>
                         {b.lines.filter((l) => l.kind === "time").map((l) => (
-                            <tr key={l.id}><th scope="row" className="p-3 font-medium">{l.label}</th><td className="p-3">{l.calc}</td><td className="p-3 text-right tabular-nums">{money(l.first)}</td><td className="p-3 text-right tabular-nums">{money(l.second)}</td></tr>
+                            <tr key={l.id}><th scope="row" className={`${CELL} font-medium`}>{l.label}</th><td className={CELL}>{l.calc}</td><td className={`${CELL} text-right tabular-nums`}>{money(l.first)}</td><td className={LAST}>{money(l.second)}</td></tr>
                         ))}
-                        <tr className="bg-cognac/5 font-bold text-charcoal"><th scope="row" className="p-3">Total cost of ownership</th><td className="p-3" /><td className="p-3 text-right tabular-nums">{money(b.totalFirst)}</td><td className="p-3 text-right tabular-nums">{money(b.totalSecond)}</td></tr>
+                        <tr className="bg-cognac/10 font-bold text-charcoal"><th scope="row" className={CELL}>Total cost of ownership</th><td className={CELL} /><td className={`${CELL} text-right tabular-nums`}>{money(b.totalFirst)}</td><td className={LAST}>{money(b.totalSecond)}</td></tr>
                     </tbody>
                 </table>
                 {b.notes.length > 0 && (

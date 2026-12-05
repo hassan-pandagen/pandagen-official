@@ -307,16 +307,35 @@ export default function WebflowTrueCostPage() {
                     <BlogText>
                         Here is an illustrative existing marketing site with a CMS, one editor, no ecommerce and no paid Workspace. It uses the annual Premium base rate. Every other amount below is a chosen example input, not a vendor quote or a client result. There is no new website build included; the one-time work is an assumed update to an existing site. Tax is excluded so you can add your own.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Illustrative annual website budget">
-                        <table className="w-full min-w-[520px] text-left text-sm">
-                            <thead className="bg-stone-100 text-charcoal"><tr><th scope="col" className="p-4">Input</th><th scope="col" className="p-4">Calculation</th><th scope="col" className="p-4">First year</th></tr></thead>
-                            <tbody className="divide-y divide-stone-200 text-stone-700">
-                                {[
-                                    ...EXAMPLE_BUDGET.lines.filter((l) => l.kind !== "time").map((l) => [EXAMPLE_LABELS[l.id] ?? l.label, l.calc, money(l.first)]),
-                                    ["Cash subtotal before tax", EXAMPLE_BUDGET.lines.filter((l) => l.kind !== "time" && l.first > 0).map((l) => money(l.first)).join(" + "), money(EXAMPLE_BUDGET.cashFirst)],
-                                    ...EXAMPLE_BUDGET.lines.filter((l) => l.kind === "time").map((l) => ["Assumed internal upkeep", l.calc, money(l.first)]),
-                                    ["Total including internal time", `${money(EXAMPLE_BUDGET.cashFirst)} + ${money(EXAMPLE_BUDGET.timeYear)}`, money(EXAMPLE_BUDGET.totalFirst)],
-                                ].map(([item, calculation, total]) => <tr key={item}><th scope="row" className="p-4 font-medium">{item}</th><td className="p-4">{calculation}</td><td className="p-4">{total}</td></tr>)}
+                    {/* 5 Dec 2026: drawn as a sheet (grid lines, right-aligned figures, shaded totals), like the calculator's ledger. */}
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-300 bg-white shadow-sm" tabIndex={0} role="region" aria-label="Illustrative annual website budget">
+                        <table className="w-full min-w-[600px] border-collapse text-left font-sans text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th scope="col" className="border-b border-r border-stone-300 px-4 py-3">Input</th>
+                                    <th scope="col" className="border-b border-r border-stone-300 px-4 py-3">Calculation</th>
+                                    <th scope="col" className="border-b border-r border-stone-300 px-4 py-3 text-right">First year</th>
+                                    <th scope="col" className="border-b border-stone-300 px-4 py-3 text-right">Year two</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-700">
+                                {([
+                                    ...EXAMPLE_BUDGET.lines.filter((l) => l.kind !== "time").map((l) => [EXAMPLE_LABELS[l.id] ?? l.label, l.calc, l.first, l.second, "row"]),
+                                    ["Cash subtotal before tax", EXAMPLE_BUDGET.lines.filter((l) => l.kind !== "time" && l.first > 0).map((l) => money(l.first)).join(" + "), EXAMPLE_BUDGET.cashFirst, EXAMPLE_BUDGET.cashSecond, "subtotal"],
+                                    ...EXAMPLE_BUDGET.lines.filter((l) => l.kind === "time").map((l) => ["Assumed internal upkeep", l.calc, l.first, l.second, "row"]),
+                                    ["Total including internal time", `${money(EXAMPLE_BUDGET.cashFirst)} + ${money(EXAMPLE_BUDGET.timeYear)}`, EXAMPLE_BUDGET.totalFirst, EXAMPLE_BUDGET.totalSecond, "total"],
+                                ] as [string, string, number, number, "row" | "subtotal" | "total"][]).map(([item, calculation, first, second, tone]) => {
+                                    const shade = tone === "total" ? "bg-cognac/10 font-bold text-charcoal" : tone === "subtotal" ? "bg-stone-100 font-bold text-charcoal" : "";
+                                    const cell = "border-b border-r border-stone-200 px-4 py-3";
+                                    return (
+                                        <tr key={item} className={shade}>
+                                            <th scope="row" className={`${cell} ${tone === "row" ? "font-medium" : ""}`}>{item}</th>
+                                            <td className={cell}>{calculation}</td>
+                                            <td className={`${cell} text-right tabular-nums`}>{money(first)}</td>
+                                            <td className="border-b border-stone-200 px-4 py-3 text-right tabular-nums">{money(second)}</td>
+                                        </tr>
+                                    );
+                                })}
                             </tbody>
                         </table>
                     </div>
