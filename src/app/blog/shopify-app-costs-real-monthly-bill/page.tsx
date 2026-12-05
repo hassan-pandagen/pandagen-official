@@ -20,7 +20,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "Shopify App Costs 2026: Published Prices, Checked Oct 4";
 const description =
-    "Entry prices for 15 common Shopify apps, rechecked October 4, 2026, plus Shopify's four app charge types and what uninstalling does and doesn't cancel.";
+    "Prices for 15 common Shopify apps (checked Oct 4, 2026), mobile app builders and Shopify's developer fees (Dec 5), plus what uninstalling cancels.";
 
 export const dynamic = "force-static";
 
@@ -35,13 +35,15 @@ export const metadata: Metadata = {
         "Shopify app subscriptions",
         "reduce Shopify app costs",
         "Shopify app performance",
+        "Shopify mobile app pricing",
+        "Shopify app development cost",
     ],
     openGraph: {
         title,
         description,
         type: "article",
         publishedTime: "2026-03-19",
-        modifiedTime: "2026-10-20T00:00:00-05:00",
+        modifiedTime: "2026-12-05T00:00:00-06:00",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/shopify-app-costs-real-monthly-bill")],
@@ -82,6 +84,13 @@ const sources = [
         name: "Shopify: web performance reports",
         url: "https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports",
     },
+    { name: "Shopify: app distribution methods (developer docs)", url: "https://shopify.dev/docs/apps/launch/distribution" },
+    { name: "Shopify: revenue share for app developers (developer docs)", url: "https://shopify.dev/docs/apps/launch/distribution/revenue-share" },
+    { name: "Shopney pricing", url: "https://shopney.co/pricing" },
+    { name: "Tapcart pricing", url: "https://www.tapcart.com/pricing" },
+    { name: "Appmaker pricing", url: "https://appmaker.xyz/pricing" },
+    { name: "Apple Developer Program", url: "https://developer.apple.com/programs/" },
+    { name: "Google Play Console: register a developer account", url: "https://support.google.com/googleplay/android-developer/answer/6112435" },
 ];
 
 const articleSchema = {
@@ -93,7 +102,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-19",
-            dateModified: "2026-10-20T00:00:00-05:00",
+            dateModified: "2026-12-05T00:00:00-06:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -108,7 +117,7 @@ const articleSchema = {
             publisher: { "@id": "https://www.pandacodegen.com/#organization" },
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Shopify",
-            wordCount: 3941,
+            wordCount: 4264,
             timeRequired: "PT20M",
             about: [
                 { "@type": "Thing", name: "Shopify app costs" },
@@ -130,7 +139,7 @@ const articleSchema = {
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             datePublished: "2026-03-19",
-            dateModified: "2026-10-20T00:00:00-05:00",
+            dateModified: "2026-12-05T00:00:00-06:00",
             inLanguage: "en-US",
         },
         {
@@ -174,6 +183,20 @@ const APP_BILL_EXAMPLE = [
     },
 ];
 const APP_BILL_MONTHLY = APP_BILL_EXAMPLE.reduce((sum, row) => sum + row.monthly, 0);
+// 5 Dec 2026: building an app. Prices live in spec-facts.json, read from each company's page.
+const SHOPNEY_ENTRY = amount("shopify-mobile-app-price-shopney", "silver");
+const APPMAKER_ENTRY = amount("shopify-mobile-app-price-appmaker", "growth");
+const APPLE_YEAR = amount("apple-developer-program-fee", "annual");
+const GOOGLE_ONCE = amount("google-play-developer-fee", "registration");
+const APP_STORE_REGISTRATION = amount("shopify-app-store-developer-fees", "registration");
+const BUILD_ROUTES = [
+    { route: "Mobile app: Shopney", id: "shopify-mobile-app-price-shopney", link: "Shopney pricing", url: "https://shopney.co/pricing" },
+    { route: "Mobile app: Tapcart", id: "shopify-mobile-app-price-tapcart", link: "Tapcart pricing", url: "https://www.tapcart.com/pricing" },
+    { route: "Mobile app: Appmaker", id: "shopify-mobile-app-price-appmaker", link: "Appmaker pricing", url: "https://appmaker.xyz/pricing" },
+    { route: "Any iOS app", id: "apple-developer-program-fee", link: "Apple Developer Program", url: "https://developer.apple.com/programs/" },
+    { route: "Any Android app", id: "google-play-developer-fee", link: "Google Play Console help", url: "https://support.google.com/googleplay/android-developer/answer/6112435" },
+    { route: "Public app on the Shopify App Store", id: "shopify-app-store-developer-fees", link: "Shopify revenue share docs", url: "https://shopify.dev/docs/apps/launch/distribution/revenue-share" },
+];
 const usd = (n: number) => `$${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
 export default function ShopifyAppCostsPage() {
@@ -202,8 +225,13 @@ export default function ShopifyAppCostsPage() {
                             Your actual bill isn&apos;t the sum of those numbers. It&apos;s Shopify-billed subscriptions,
                             usage charges, externally billed services and the operational dependencies each app creates.
                         </p>
+                        <p className="mt-3 leading-relaxed text-stone-600">
+                            Building your own app is a different bill: Shopify mobile app builders publish{" "}
+                            {money(SHOPNEY_ENTRY)} to {money(APPMAKER_ENTRY)} a month on their entry plans. See{" "}
+                            <a href="#build-an-app" className={sourceLinkClass}>what it costs to build a Shopify app</a>.
+                        </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed August 2, 2026 against current Shopify documentation. App prices and Shopify&apos;s billing pages rechecked October 4, 2026.
+                            Reviewed August 2, 2026 against current Shopify documentation. App prices and Shopify&apos;s billing pages rechecked October 4, 2026. Mobile app builder prices and Shopify&apos;s developer fees read December 5, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -521,6 +549,55 @@ export default function ShopifyAppCostsPage() {
                         app charges you&apos;ve been reconciling. Put the payment line in the same register as the apps.
                     </BlogText>
 
+
+                    {/* 5 Dec 2026: what building an app costs. Search Console, 6 Sep to 5 Dec 2026: 523 of the
+                        page's 1,021 query impressions asked about building an app or a mobile app ("shopify
+                        mobile app pricing" alone 263), which the page didn't answer. Every price is in
+                        spec-facts.json, read from the company's own page. PandaCodeGen doesn't sell custom
+                        Shopify apps or store mobile apps, so this section quotes no price of ours. */}
+                    <BlogHeader id="build-an-app">What does it cost to build a Shopify app?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            It depends on which kind of app you mean. A mobile app for your store, made with a builder
+                            such as Shopney, Tapcart or Appmaker, costs {money(SHOPNEY_ENTRY)} to {money(APPMAKER_ENTRY)} a month on each
+                            builder&apos;s entry plan, plus {money(APPLE_YEAR)} a year to Apple and {money(GOOGLE_ONCE)} once to Google Play. A
+                            custom app for your own store doesn&apos;t need Shopify&apos;s App Store registration, so what you
+                            pay is the development. An app you sell to other stores costs {money(APP_STORE_REGISTRATION)} once to register,
+                            and you keep all of your first $1,000,000 in app revenue.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Route</th><th className="p-4">Published price or fee, and when we read it</th><th className="p-4">Source</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                {BUILD_ROUTES.map((row) => (
+                                    <tr key={row.route}><td className="p-4 font-bold">{row.route}</td><td className="p-4">{spec(row.id).value}<span className="mt-1 block text-xs text-stone-500">Checked {asOf(row.id)}</span></td><td className="p-4"><a href={row.url} target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>{row.link}</a></td></tr>
+                                ))}
+                                <tr><td className="p-4 font-bold">Custom app for one store</td><td className="p-4">No App Store registration needed. The app can&apos;t charge you through Shopify&apos;s app billing, so you pay the developer directly.<span className="mt-1 block text-xs text-stone-500">Checked {asOf("shopify-app-store-developer-fees")}</span></td><td className="p-4"><a href="https://shopify.dev/docs/apps/launch/distribution" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Shopify distribution docs</a></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        Turn the builder prices into yearly figures before you compare them with anything else.
+                        Shopney&apos;s entry plan is {money(SHOPNEY_ENTRY * 12)} a year billed monthly, and Appmaker&apos;s is{" "}
+                        {money(APPMAKER_ENTRY * 12)} a year before its {amount("shopify-mobile-app-price-appmaker", "growthPercent")}% of in-app sales. Either one sits on top of your
+                        Shopify plan and the apps in the table further up, so put it in the same register.
+                    </BlogText>
+                    <BlogText>
+                        A custom app for one store is what Shopify calls custom distribution: it installs on a single
+                        store, on several stores in the same Shopify Plus organization, or on development stores.
+                        Shopify&apos;s{" "}
+                        <a href="https://shopify.dev/docs/apps/launch/distribution/revenue-share" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>revenue share page</a>{" "}
+                        says registration isn&apos;t required for it, and{" "}
+                        <a href="https://shopify.dev/docs/apps/launch/distribution" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>the distribution page</a>{" "}
+                        says it can&apos;t charge merchants through Shopify&apos;s app billing, so the whole cost is the
+                        developer&apos;s quote and the upkeep after launch. Check the App Store first: inventory, ERP and
+                        CRM connectors are already listed there, and the Reddit reply near the top of this page puts the
+                        trade-off in numbers, a $5,000-plus quote against a $15-a-month app.
+                    </BlogText>
+
                     <BlogQuote>
                         A cheaper app may not do the same job. Compare what each one does, not what it costs.
                     </BlogQuote>
@@ -648,18 +725,19 @@ export default function ShopifyAppCostsPage() {
                         </QuoteModalButton>
                     </section>
 
-                    <InsightBox variant="warning" label="Stocky access ended on 31 August 2026">
-                        That date has passed. If your operation depended on Stocky for purchase orders, transfers or
-                        demand forecasting, it&apos;s already unavailable and its APIs stopped on the same date, so
-                        anything that called them is failing now. It was delisted from the App Store in
-                        February 2026. Shopify says you&apos;ll have read-only access to export your data for at least
-                        90 days after August 31, 2026, so exporting purchase orders, stock counts and supplier records is the
-                        one step still worth doing today. This was never a cost decision.
+                    {/* 5 Dec 2026: matches the Stocky guide; Shopify's 90-day read-only minimum passed on 29 Nov, no end date given. */}
+                    <InsightBox variant="warning" label="Stocky stopped managing inventory on August 31, 2026">
+                        Its APIs stopped the same day, so anything that called them is failing now, and Shopify delisted
+                        Stocky from the App Store in February 2026. Shopify promised read-only access to export your
+                        data for at least 90 days after August 31. That minimum passed on November 29, 2026, and Shopify
+                        hasn&apos;t given an end date. If your Stocky still opens, export purchase orders and stocktakes
+                        today; supplier details can&apos;t be exported, so recreate them by hand. This was never a cost
+                        decision.
                     </InsightBox>
                     <BlogText>
                         The{" "}
                         <Link href="/blog/shopify-stocky-sunset-date-2026" className="text-cognac hover:underline font-medium">Stocky sunset guide</Link>{" "}
-                        lists what to export while read-only access lasts.
+                        covers what you can still export and what to use instead.
                     </BlogText>
 
                     <BlogHeader>Primary sources</BlogHeader>

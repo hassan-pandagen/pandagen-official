@@ -1139,6 +1139,77 @@
         "allInOne": 29.99
       }
     },
+    "shopify-mobile-app-price-shopney": {
+      "vendor": "Shopney",
+      "label": "Published price for a Shopify mobile app builder",
+      "value": "Silver {silver:$}/mo ($119/mo billed yearly); Gold $299/mo ($239); Platinum $599/mo ($499); Enterprise from $1,299/mo ($999 billed yearly). 30-day free trial; no sales commission",
+      "qualifier": "Monthly list price as published by the vendor; Apple and Google developer account fees are extra",
+      "verifiedAt": "2026-12-05",
+      "reviewDays": 60,
+      "source": "https://shopney.co/pricing",
+      "amounts": {
+        "silver": 149
+      }
+    },
+    "shopify-mobile-app-price-tapcart": {
+      "vendor": "Tapcart",
+      "label": "Published price for a Shopify mobile app builder",
+      "value": "Growth {growth:$}/mo; Scale $1,250/mo; Enterprise+ from $2,850/mo",
+      "qualifier": "Monthly list price as published by the vendor; Apple and Google developer account fees are extra. Read from the pricing page in a browser; the page loads its prices by script",
+      "verifiedAt": "2026-12-05",
+      "reviewDays": 60,
+      "source": "https://www.tapcart.com/pricing",
+      "amounts": {
+        "growth": 500
+      }
+    },
+    "shopify-mobile-app-price-appmaker": {
+      "vendor": "Appmaker",
+      "label": "Published price for a Shopify mobile app builder",
+      "value": "Growth {growth:$}/mo plus {growthPercent:%} of in-app sales; Enterprise from $2,000/mo plus 0.3%, with solutioning and one-time development fees charged on top",
+      "qualifier": "Monthly list price as published by the vendor; Apple and Google developer account fees are extra",
+      "verifiedAt": "2026-12-05",
+      "reviewDays": 60,
+      "source": "https://appmaker.xyz/pricing",
+      "amounts": {
+        "growth": 999,
+        "growthPercent": 0.5
+      }
+    },
+    "shopify-app-store-developer-fees": {
+      "vendor": "Shopify",
+      "label": "Shopify App Store registration and revenue share",
+      "value": "{registration:$} one-time registration per Partner account, not required for custom apps built for a single merchant. Developers keep 100% of their first $1,000,000 in lifetime gross app revenue and 85% above that; all billing carries a 2.9% processing fee plus applicable sales tax",
+      "qualifier": "Shopify's developer documentation; very large developers pay 15% from the first dollar, as the page sets out",
+      "verifiedAt": "2026-12-05",
+      "reviewDays": 60,
+      "source": "https://shopify.dev/docs/apps/launch/distribution/revenue-share",
+      "amounts": {
+        "registration": 19
+      }
+    },
+    "apple-developer-program-fee": {
+      "vendor": "Apple",
+      "label": "Apple Developer Program membership",
+      "value": "{annual:$} a year",
+      "qualifier": "Needed to publish an iOS app on the App Store",
+      "verifiedAt": "2026-12-05",
+      "source": "https://developer.apple.com/programs/",
+      "amounts": {
+        "annual": 99
+      }
+    },
+    "google-play-developer-fee": {
+      "vendor": "Google",
+      "label": "Google Play developer account registration",
+      "value": "{registration:$} one-time registration fee",
+      "qualifier": "Needed to publish an Android app on Google Play",
+      "verifiedAt": "2026-12-05",
+      "source": "https://support.google.com/googleplay/android-developer/answer/6112435",
+      "amounts": {
+        "registration": 25
+      }
+    },
     "shopify-third-party-payment-fee": {
       "vendor": "Shopify",
       "label": "Third-party payment provider fee (not using Shopify Payments)",
