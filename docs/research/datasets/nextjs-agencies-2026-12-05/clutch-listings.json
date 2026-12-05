@@ -1,0 +1,112 @@
+{
+ "title": "Clutch profile snapshot for the Next.js agency comparison",
+ "retrievedOn": "2026-12-05",
+ "source": "Public Clutch profile snapshots",
+ "currency": "USD",
+ "notes": [
+  "Collected 5 Dec 2026 from public Clutch profiles in a browser (snapshot ages vary per profile). Minimum project size and hourly rate are the profile listing; most common project size is Clutch's review-based field. Ratings and reviewer comments were read but are not published on the page."
+ ],
+ "profiles": [
+  {
+   "agency": "Bejamas",
+   "profileUrl": "https://clutch.co/profile/bejamas",
+   "sourceCacheAgeAtRetrieval": "last week",
+   "minimumProjectSizeUsd": 10000,
+   "hourlyRateUsd": {
+    "low": 50,
+    "high": 99
+   },
+   "hourlyRateNote": null,
+   "mostCommonProjectSize": "$10,000–$49,999",
+   "projectSizeReviewCount": 22
+  },
+  {
+   "agency": "Blazity",
+   "profileUrl": "https://clutch.co/profile/blazity",
+   "sourceCacheAgeAtRetrieval": "4 weeks ago",
+   "minimumProjectSizeUsd": 10000,
+   "hourlyRateUsd": {
+    "low": 50,
+    "high": 99
+   },
+   "hourlyRateNote": null,
+   "mostCommonProjectSize": "$10,000–$49,999",
+   "projectSizeReviewCount": 19
+  },
+  {
+   "agency": "Brainhub",
+   "profileUrl": "https://clutch.co/profile/brainhub",
+   "sourceCacheAgeAtRetrieval": "2 days ago",
+   "minimumProjectSizeUsd": 50000,
+   "hourlyRateUsd": {
+    "low": 50,
+    "high": 99
+   },
+   "hourlyRateNote": null,
+   "mostCommonProjectSize": "$50,000–$199,999",
+   "projectSizeReviewCount": 41
+  },
+  {
+   "agency": "FocusReactive",
+   "profileUrl": "https://clutch.co/profile/focusreactive",
+   "sourceCacheAgeAtRetrieval": "2 days ago",
+   "minimumProjectSizeUsd": 10000,
+   "hourlyRateUsd": {
+    "low": 50,
+    "high": 99
+   },
+   "hourlyRateNote": null,
+   "mostCommonProjectSize": "$50,000–$199,999",
+   "projectSizeReviewCount": 20
+  },
+  {
+   "agency": "Naturaily",
+   "profileUrl": "https://clutch.co/profile/naturaily",
+   "sourceCacheAgeAtRetrieval": "3 days ago",
+   "minimumProjectSizeUsd": 25000,
+   "hourlyRateUsd": {
+    "low": 50,
+    "high": 99
+   },
+   "hourlyRateNote": null,
+   "mostCommonProjectSize": "< $49,999",
+   "projectSizeReviewCount": 27
+  },
+  {
+   "agency": "Netguru",
+   "profileUrl": "https://clutch.co/profile/netguru",
+   "sourceCacheAgeAtRetrieval": "today",
+   "minimumProjectSizeUsd": 50000,
+   "hourlyRateUsd": {
+    "low": 50,
+    "high": 99
+   },
+   "hourlyRateNote": null,
+   "mostCommonProjectSize": "$50,000–$199,999",
+   "projectSizeReviewCount": 38
+  },
+  {
+   "agency": "Pagepro",
+   "profileUrl": "https://clutch.co/profile/pagepro",
+   "sourceCacheAgeAtRetrieval": "today",
+   "minimumProjectSizeUsd": 25000,
+   "hourlyRateUsd": {
+    "low": 50,
+    "high": 99
+   },
+   "hourlyRateNote": null,
+   "mostCommonProjectSize": "$10,000–$49,999",
+   "projectSizeReviewCount": 30
+  },
+  {
+   "agency": "PandaCodeGen",
+   "profileUrl": "https://clutch.co/profile/pandacodegen",
+   "sourceCacheAgeAtRetrieval": "6 days ago",
+   "minimumProjectSizeUsd": 1000,
+   "hourlyRateUsd": null,
+   "hourlyRateNote": "Undisclosed",
+   "mostCommonProjectSize": "< $10,000",
+   "projectSizeReviewCount": 2
+  }
+ ]
+}
