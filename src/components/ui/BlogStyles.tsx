@@ -1,4 +1,5 @@
 import HeadingEmphasis from "@/components/redesign/HeadingEmphasis";
+import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import PostDateline from "@/components/blog/PostDateline";
@@ -196,14 +197,20 @@ export function BlogAuthor({
   );
 
   const authorInitial = name.trim().charAt(0).toUpperCase() || "P";
+  // 5 Dec 2026: a real photo in the byline (author signal), resized by next/image from the team portraits.
+  const authorPhoto = authorHref === "/about/imran" ? "/team/imran-editorial.png" : name.trim().toLowerCase().startsWith("hassan") ? "/team/hassan.png" : null;
   const dateline = postId && published ? <PostDateline postId={postId} published={published} /> : date;
 
   return (
     <div className="mt-4">
       <div className="flex items-center gap-2.5">
-        <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-cognac/25 bg-cognac/10 text-sm font-bold text-cognac">
-          {authorInitial}
-        </span>
+        {authorPhoto ? (
+          <Image src={authorPhoto} alt="" width={32} height={32} className="h-8 w-8 shrink-0 rounded-full border border-cognac/25 object-cover" />
+        ) : (
+          <span aria-hidden="true" className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-cognac/25 bg-cognac/10 text-sm font-bold text-cognac">
+            {authorInitial}
+          </span>
+        )}
         <p className="text-sm text-stone-600">
           {authorName}
           {dateline && <><span className="mx-1.5 text-stone-300">·</span>{dateline}</>}
