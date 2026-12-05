@@ -12,6 +12,7 @@ import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { NOT_A_FIT } from "@/data/company-facts";
 import { requiredMetric } from "@/data/case-study-facts";
+import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
@@ -614,8 +615,16 @@ export default function TopNextjsAgenciesPage() {
                         {requiredMetric("mycustompatches", "downtime")} downtime at cutover and rankings lost:{" "}
                         {requiredMetric("mycustompatches", "rankings")}, as approved by the client&apos;s owner.
                     </BlogText>
+                    {/* 5 Dec 2026: second measured case study. Counts and the ads note come from one stored source,
+                        which says the Google Ads line must sit beside the booking counts. */}
                     <BlogText>
-                        For a concrete example, see the{" "}
+                        A second measured example: A Step Above Medical, an independent phlebotomy and IV therapy
+                        school, whose WordPress site we rebuilt with Next.js and a booking portal.{" "}
+                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult}{" "}
+                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote}
+                    </BlogText>
+                    <BlogText>
+                        For the full project, see the{" "}
                         <Link href="/work/a-step-above-medical" className={sourceLinkClass}>A Step Above Medical website and training portal</Link>.
                         {" "}Hassan explained how we checked existing service allowances before recommending additional
                         subscriptions in his{" "}
