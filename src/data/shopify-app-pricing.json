@@ -1,0 +1,176 @@
+{
+  "checked": "2026-12-05",
+  "method": "Every plan read on 5 December 2026 from the app's Shopify App Store listing (apps.shopify.com) and, where the vendor publishes one, its own pricing page, in a browser where prices load by script. Monthly list prices in USD. Each app's headline prices also live in spec-facts.json; src/lib/app-bill/__tests__ fails if the two disagree.",
+  "apps": [
+    {
+      "id": "klaviyo-email", "name": "Klaviyo Email", "category": "Email and SMS", "specId": "shopify-app-price-klaviyo",
+      "source": "https://www.klaviyo.com/pricing", "listing": "https://apps.shopify.com/klaviyo-email-marketing",
+      "defaultPlan": "email",
+      "plans": [
+        { "id": "free", "name": "Free", "base": 0, "limit": { "metric": "profiles", "max": 250 }, "note": "Up to 250 active profiles and 500 emails a month." },
+        { "id": "email", "name": "Email", "base": 20, "limit": { "metric": "profiles", "max": 500 }, "note": "251 to 500 profiles." },
+        { "id": "email-larger", "name": "Email, over 500 profiles", "base": 0, "quote": true, "note": "Klaviyo prices larger lists by profile count on its pricing page. Enter the price it shows for your list." }
+      ]
+    },
+    {
+      "id": "klaviyo-sms", "name": "Klaviyo SMS", "category": "Email and SMS", "specId": "shopify-app-price-klaviyo",
+      "source": "https://www.klaviyo.com/pricing", "listing": "https://apps.shopify.com/klaviyo-email-marketing",
+      "defaultPlan": "sms",
+      "plans": [
+        { "id": "sms", "name": "SMS", "base": 15, "limit": { "metric": "sms", "max": 1250 }, "note": "1,250 SMS/MMS credits a month, carrier fees included. Larger volumes are priced on Klaviyo's page." }
+      ]
+    },
+    {
+      "id": "postscript", "name": "Postscript", "category": "Email and SMS", "specId": "shopify-app-price-postscript",
+      "source": "https://postscript.io/pricing", "listing": "https://apps.shopify.com/postscript-sms-marketing",
+      "defaultPlan": "starter",
+      "plans": [
+        { "id": "starter", "name": "Starter", "base": 0, "minimumSpend": 49, "perUnit": [{ "metric": "sms", "price": 0.009, "label": "per SMS" }], "carrier": { "metric": "sms", "price": 0.00435 }, "note": "$49 monthly minimum spend on messages." },
+        { "id": "growth", "name": "Growth", "base": 100, "perUnit": [{ "metric": "sms", "price": 0.008, "label": "per SMS" }], "carrier": { "metric": "sms", "price": 0.00435 } },
+        { "id": "professional", "name": "Professional", "base": 500, "perUnit": [{ "metric": "sms", "price": 0.007, "label": "per SMS" }], "carrier": { "metric": "sms", "price": 0.00435 } }
+      ]
+    },
+    {
+      "id": "attentive", "name": "Attentive", "category": "Email and SMS", "specId": "shopify-app-price-attentive",
+      "source": "https://apps.shopify.com/attentive", "listing": "https://apps.shopify.com/attentive",
+      "defaultPlan": "quote",
+      "plans": [
+        { "id": "quote", "name": "Quoted by Attentive", "base": 0, "quote": true, "note": "Attentive publishes no price and may bill outside your Shopify invoice. Enter what you pay." }
+      ]
+    },
+    {
+      "id": "judgeme", "name": "Judge.me", "category": "Reviews", "specId": "shopify-app-price-judgeme",
+      "source": "https://apps.shopify.com/judgeme", "listing": "https://apps.shopify.com/judgeme",
+      "defaultPlan": "awesome",
+      "plans": [
+        { "id": "free", "name": "Forever Free", "base": 0 },
+        { "id": "awesome", "name": "Awesome", "base": 15 }
+      ]
+    },
+    {
+      "id": "loox", "name": "Loox", "category": "Reviews", "specId": "shopify-app-price-loox",
+      "source": "https://apps.shopify.com/loox", "listing": "https://apps.shopify.com/loox",
+      "defaultPlan": "convert",
+      "plans": [
+        { "id": "beginner", "name": "Beginner", "base": 0, "limit": { "metric": "orders", "max": 500 } },
+        { "id": "convert", "name": "Convert", "base": 49.99, "included": { "metric": "orders", "units": 300, "step": 300, "stepPrice": 50 }, "note": "300 orders included, then $50 per additional 300." },
+        { "id": "unlimited", "name": "Unlimited", "base": 299.99 }
+      ]
+    },
+    {
+      "id": "yotpo", "name": "Yotpo Reviews", "category": "Reviews", "specId": "shopify-app-price-yotpo",
+      "source": "https://apps.shopify.com/yotpo-social-reviews", "listing": "https://apps.shopify.com/yotpo-social-reviews",
+      "defaultPlan": "starter",
+      "plans": [
+        { "id": "free", "name": "Free", "base": 0, "limit": { "metric": "orders", "max": 50 } },
+        { "id": "starter", "name": "Starter", "base": 15, "yearly": 144, "from": true, "note": "The price changes with order volume; Yotpo doesn't publish the steps." },
+        { "id": "pro", "name": "Pro", "base": 119, "yearly": 1068, "from": true, "note": "The price changes with order volume; Yotpo doesn't publish the steps." }
+      ]
+    },
+    {
+      "id": "okendo", "name": "Okendo Reviews", "category": "Reviews", "specId": "shopify-app-price-okendo",
+      "source": "https://apps.shopify.com/okendo-reviews", "listing": "https://apps.shopify.com/okendo-reviews",
+      "defaultPlan": "essential",
+      "plans": [
+        { "id": "free", "name": "Free", "base": 0, "limit": { "metric": "orders", "max": 50 } },
+        { "id": "essential", "name": "Essential", "base": 19, "yearly": 204, "limit": { "metric": "orders", "max": 200 } },
+        { "id": "growth", "name": "Growth", "base": 119, "yearly": 1308, "limit": { "metric": "orders", "max": 1500 } },
+        { "id": "power", "name": "Power", "base": 299, "yearly": 3288, "limit": { "metric": "orders", "max": 3500 } },
+        { "id": "custom", "name": "Over 3,500 orders", "base": 0, "quote": true, "note": "Custom pricing from Okendo's sales team." }
+      ]
+    },
+    {
+      "id": "recharge", "name": "Recharge", "category": "Subscriptions", "specId": "shopify-app-price-recharge",
+      "source": "https://getrecharge.com/pricing/", "listing": "https://apps.shopify.com/subscription-payments",
+      "defaultPlan": "starter",
+      "plans": [
+        { "id": "starter", "name": "Starter", "base": 149, "percent": { "metric": "renewalRevenue", "rate": 1.5 }, "perUnit": [{ "metric": "renewalOrders", "price": 0.2, "label": "per transaction" }] },
+        { "id": "scale", "name": "Scale", "base": 499, "percent": { "metric": "renewalRevenue", "rate": 1.25 }, "perUnit": [{ "metric": "renewalOrders", "price": 0.2, "label": "per transaction" }], "note": "Recharge says transaction rates scale down with volume." }
+      ]
+    },
+    {
+      "id": "bold-subscriptions", "name": "Bold Subscriptions", "category": "Subscriptions", "specId": "shopify-app-price-bold-subscriptions",
+      "source": "https://apps.shopify.com/bold-subscriptions", "listing": "https://apps.shopify.com/bold-subscriptions",
+      "defaultPlan": "launch",
+      "plans": [
+        { "id": "launch", "name": "Launch", "base": 24.99, "percent": { "metric": "renewalRevenue", "rate": 2 } },
+        { "id": "grow", "name": "Grow", "base": 49.99, "percent": { "metric": "renewalRevenue", "rate": 1 } },
+        { "id": "scale", "name": "Scale", "base": 74.99, "percent": { "metric": "renewalRevenue", "rate": 0.9 } }
+      ]
+    },
+    {
+      "id": "gorgias", "name": "Gorgias", "category": "Helpdesk and chat", "specId": "shopify-app-price-gorgias",
+      "source": "https://apps.shopify.com/helpdesk", "listing": "https://apps.shopify.com/helpdesk",
+      "defaultPlan": "starter",
+      "plans": [
+        { "id": "starter", "name": "Starter", "base": 10, "included": { "metric": "tickets", "units": 50, "step": 1, "stepPrice": 0.4 }, "note": "50 tickets included, then $0.40 a ticket." },
+        { "id": "basic", "name": "Basic", "base": 60, "yearly": 600, "included": { "metric": "tickets", "units": 300, "step": 100, "stepPrice": 40 }, "note": "300 tickets included, then $40 per 100." },
+        { "id": "pro", "name": "Pro", "base": 360, "yearly": 3600, "included": { "metric": "tickets", "units": 2000, "step": 100, "stepPrice": 36 }, "note": "2,000 tickets included, then $36 per 100." },
+        { "id": "advanced", "name": "Advanced", "base": 900, "yearly": 9000, "included": { "metric": "tickets", "units": 5000, "step": 100, "stepPrice": 36 }, "note": "5,000 tickets included, then $36 per 100." }
+      ]
+    },
+    {
+      "id": "tidio", "name": "Tidio", "category": "Helpdesk and chat", "specId": "shopify-app-price-tidio",
+      "source": "https://www.tidio.com/pricing/", "listing": "https://apps.shopify.com/tidio-chat",
+      "defaultPlan": "starter",
+      "plans": [
+        { "id": "free", "name": "Free", "base": 0, "limit": { "metric": "conversations", "max": 50 } },
+        { "id": "starter", "name": "Starter (team only)", "base": 29, "yearly": 290, "limit": { "metric": "conversations", "max": 100 } },
+        { "id": "growth", "name": "Growth (team only)", "base": 49, "yearly": 490, "from": true, "limit": { "metric": "conversations", "max": 1000 }, "note": "$49 to $199 a month for 200 to 1,000 conversations; Tidio's page sets the price by quota." },
+        { "id": "lyro-starter", "name": "Lyro AI Starter", "base": 39, "yearly": 390, "limit": { "metric": "conversations", "max": 50 } },
+        { "id": "lyro-growth", "name": "Lyro AI Growth", "base": 75, "yearly": 750, "from": true, "limit": { "metric": "conversations", "max": 1000 }, "note": "$75 to $700 a month for 100 to 1,000 conversations." },
+        { "id": "plus", "name": "Plus", "base": 300, "from": true, "note": "From $300 a month plus usage." }
+      ]
+    },
+    {
+      "id": "smile", "name": "Smile", "category": "Loyalty", "specId": "shopify-app-price-smile",
+      "source": "https://apps.shopify.com/smile-io", "listing": "https://apps.shopify.com/smile-io",
+      "defaultPlan": "essential",
+      "plans": [
+        { "id": "free", "name": "Free", "base": 0, "limit": { "metric": "orders", "max": 200 } },
+        { "id": "essential", "name": "Essential", "base": 15, "limit": { "metric": "orders", "max": 500 } },
+        { "id": "standard", "name": "Standard", "base": 79, "limit": { "metric": "orders", "max": 1000 } },
+        { "id": "growth", "name": "Growth", "base": 199, "included": { "metric": "orders", "units": 2500, "step": 100, "stepPrice": 20 }, "note": "2,500 orders included, then $20 per additional 100." }
+      ]
+    },
+    {
+      "id": "pagefly", "name": "PageFly", "category": "Page building", "specId": "shopify-app-price-pagefly",
+      "source": "https://pagefly.io/pages/pricing", "listing": "https://apps.shopify.com/pagefly",
+      "defaultPlan": "builder",
+      "plans": [
+        { "id": "free", "name": "Free", "base": 0, "note": "1 published page or section." },
+        { "id": "builder", "name": "Builder", "base": 24, "from": true, "note": "From 5 published pages or sections; $5 per 5 extra." },
+        { "id": "optimize", "name": "Optimize", "base": 39, "from": true, "note": "Rises with the slots and credits you choose." },
+        { "id": "accelerate", "name": "Accelerate", "base": 99, "yearly": 990 },
+        { "id": "power", "name": "Power", "base": 199, "yearly": 1990 }
+      ]
+    },
+    {
+      "id": "shogun", "name": "Shogun", "category": "Page building", "specId": "shopify-app-price-shogun",
+      "source": "https://apps.shopify.com/shogun", "listing": "https://apps.shopify.com/shogun",
+      "defaultPlan": "build",
+      "plans": [
+        { "id": "draft", "name": "Draft Mode", "base": 0, "note": "Draft pages only, no publishing." },
+        { "id": "build", "name": "Build", "base": 39, "yearly": 372, "note": "25 published pages." },
+        { "id": "grow", "name": "Grow", "base": 199, "yearly": 1908 },
+        { "id": "advanced", "name": "Advanced", "base": 499, "yearly": 4788 }
+      ]
+    },
+    {
+      "id": "vitals", "name": "Vitals", "category": "Theme extensions", "specId": "shopify-app-price-vitals",
+      "source": "https://vitals.app/pricing", "listing": "https://apps.shopify.com/vitals",
+      "defaultPlan": "starter", "autoPlan": "orders",
+      "plans": [
+        { "id": "starter", "name": "Starter", "base": 29.99, "limit": { "metric": "orders", "max": 200 } },
+        { "id": "growth", "name": "Growth", "base": 79, "limit": { "metric": "orders", "max": 1000 } },
+        { "id": "pro", "name": "Pro", "base": 179, "limit": { "metric": "orders", "max": 5000 } },
+        { "id": "enterprise", "name": "Enterprise", "base": 0, "quote": true, "note": "Over 5,000 orders; Vitals doesn't list the price." }
+      ]
+    }
+  ],
+  "gateway": {
+    "specId": "shopify-third-party-payment-fee",
+    "source": "https://www.shopify.com/pricing",
+    "rates": { "basic": 2, "grow": 1, "advanced": 0.6, "plus": 0.2 }
+  }
+}

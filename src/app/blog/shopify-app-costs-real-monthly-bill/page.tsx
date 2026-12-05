@@ -11,6 +11,9 @@ import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } fro
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { spec, asOf, amount } from "@/data/spec-facts";
+import AppBillCalculator from "@/components/blog/AppBillCalculator";
+import pricing from "@/data/shopify-app-pricing.json";
+import { EXAMPLE_INPUTS, EXAMPLE_SELECTION, priceApp, type App } from "@/lib/app-bill/appBill";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
@@ -18,9 +21,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "shopify-app-costs-real-monthly-bill";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Shopify App Costs 2026: Published Prices, Checked Oct 4";
+const title = "Shopify App Costs 2026: Prices and App Bill Calculator";
 const description =
-    "Prices for 15 common Shopify apps (checked Oct 4, 2026), mobile app builders and Shopify's developer fees (Dec 5), plus what uninstalling cancels.";
+    "Prices for 15 common Shopify apps, checked December 5, 2026, a calculator that totals your app bill, mobile app builder costs and what uninstalling cancels.";
 
 export const dynamic = "force-static";
 
@@ -36,6 +39,7 @@ export const metadata: Metadata = {
         "reduce Shopify app costs",
         "Shopify app performance",
         "Shopify mobile app pricing",
+        "Shopify app cost calculator",
         "Shopify app development cost",
     ],
     openGraph: {
@@ -160,27 +164,31 @@ const sourceLinkClass =
 // Worked example (illustrative store, not a customer). The store's numbers are invented and
 // live here; every price comes from the "amounts" of its spec-facts.json entry, so a price
 // change there moves the totals too.
-const STORE = { sales: 12000, renewals: 3000, renewalOrders: 90 };
+// 5 Dec 2026: the example is priced by the calculator's engine (src/lib/app-bill), so the
+// table below and the calculator's opening total can't disagree.
+const PRICING_APPS = pricing.apps as unknown as App[];
+const exampleRow = (id: string) => {
+    const app = PRICING_APPS.find((a) => a.id === id);
+    if (!app) throw new Error(`No calculator app "${id}"`);
+    const r = priceApp(app, EXAMPLE_SELECTION[id]?.plan, EXAMPLE_INPUTS);
+    if (r.monthly === null) throw new Error(`Example app "${id}" has no price`);
+    return { ...r, monthly: r.monthly };
+};
+const STORE = { sales: EXAMPLE_INPUTS.sales, renewals: EXAMPLE_INPUTS.renewalRevenue, renewalOrders: EXAMPLE_INPUTS.renewalOrders };
 const RECHARGE = "shopify-app-price-recharge";
-const RECHARGE_FIXED = amount(RECHARGE, "starter");
-const RECHARGE_PERCENT_PART = STORE.renewals * amount(RECHARGE, "starterPercent") / 100;
-const RECHARGE_PER_ORDER_PART = STORE.renewalOrders * amount(RECHARGE, "starterPerTransaction");
-const RECHARGE_VARIABLE = RECHARGE_PERCENT_PART + RECHARGE_PER_ORDER_PART;
-const RECHARGE_TOTAL = RECHARGE_FIXED + RECHARGE_VARIABLE;
+const RECHARGE_EXAMPLE = exampleRow("recharge");
+const RECHARGE_VARIABLE = RECHARGE_EXAMPLE.variable;
+const RECHARGE_TOTAL = RECHARGE_EXAMPLE.monthly;
 const GORGIAS_TICKETS = amount("shopify-app-price-gorgias", "starterTickets");
 const THIRD_PARTY_FEE_BASIC = amount("shopify-third-party-payment-fee", "basicPercent");
 const money = (n: number) => `$${n.toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })}`;
 const APP_BILL_EXAMPLE = [
-    { app: "Klaviyo Email", how: "Email plan for 251 to 500 contacts; the store has 450", monthly: amount("shopify-app-price-klaviyo", "emailFrom") },
-    { app: "Judge.me Awesome", how: "Flat monthly plan", monthly: amount("shopify-app-price-judgeme", "awesome") },
-    { app: "Smile Essential", how: "Loyalty plan for up to 500 monthly orders; the store has 300", monthly: amount("shopify-app-price-smile", "essential") },
-    { app: "Gorgias Starter", how: `Flat fee with ${GORGIAS_TICKETS} tickets a month included; assumes the store stays under that`, monthly: amount("shopify-app-price-gorgias", "starter") },
-    { app: "Vitals All-in-One", how: "Flat fee, assuming Vitals-attributed sales stay under the usage threshold", monthly: amount("shopify-app-price-vitals", "allInOne") },
-    {
-        app: "Recharge Starter",
-        how: `${money(RECHARGE_FIXED)} plus ${amount(RECHARGE, "starterPercent")}% of ${money(STORE.renewals)} in renewals (${money(RECHARGE_PERCENT_PART)}) plus ${Math.round(amount(RECHARGE, "starterPerTransaction") * 100)}¢ on ${STORE.renewalOrders} renewals (${money(RECHARGE_PER_ORDER_PART)})`,
-        monthly: RECHARGE_TOTAL,
-    },
+    { app: "Klaviyo Email", how: `Email plan for 251 to 500 profiles; the store has ${EXAMPLE_INPUTS.profiles}`, monthly: exampleRow("klaviyo-email").monthly },
+    { app: "Judge.me Awesome", how: "Flat monthly plan", monthly: exampleRow("judgeme").monthly },
+    { app: "Smile Essential", how: `Loyalty plan for up to 500 monthly orders; the store has ${EXAMPLE_INPUTS.orders}`, monthly: exampleRow("smile").monthly },
+    { app: "Gorgias Starter", how: `Flat fee with ${GORGIAS_TICKETS} tickets a month included; the store has ${EXAMPLE_INPUTS.tickets}`, monthly: exampleRow("gorgias").monthly },
+    { app: `Vitals ${exampleRow("vitals").plan.name}`, how: `Vitals sets the plan from your orders: Growth covers 201 to 1,000 a month; the store has ${EXAMPLE_INPUTS.orders}`, monthly: exampleRow("vitals").monthly },
+    { app: "Recharge Starter", how: RECHARGE_EXAMPLE.lines.join("; "), monthly: RECHARGE_TOTAL },
 ];
 const APP_BILL_MONTHLY = APP_BILL_EXAMPLE.reduce((sum, row) => sum + row.monthly, 0);
 // 5 Dec 2026: building an app. Prices live in spec-facts.json, read from each company's page.
@@ -218,10 +226,12 @@ export default function ShopifyAppCostsPage() {
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Published entry prices for the apps Shopify stores most often run go from $0 to about
-                            $100 a month each: Gorgias Starter $10, Judge.me Awesome $15, Smile Essential $15, PageFly
-                            Builder $24, Vitals All-in-One $29.99, Loox Convert $49.99, and Recharge Starter $99 plus
-                            1.49% and 19&cent; per transaction. Every figure comes from the vendor&apos;s own Shopify App
-                            Store listing or pricing page, checked August 2, 2026 and again on October 4, 2026, and each is linked in the table below.
+                            $150 a month each: Gorgias Starter $10, Judge.me Awesome $15, Smile Essential $15, PageFly
+                            Builder $24, Vitals Starter $29.99, Loox Convert $49.99, and Recharge Starter $149 plus
+                            1.5% and 20&cent; per transaction. Every figure comes from the vendor&apos;s own Shopify App
+                            Store listing or pricing page, last checked December 5, 2026, and each is linked in the table below.
+                            To total your own stack, use the{" "}
+                            <a href="#app-bill-calculator" className={sourceLinkClass}>app bill calculator</a>.
                             Your actual bill isn&apos;t the sum of those numbers. It&apos;s Shopify-billed subscriptions,
                             usage charges, externally billed services and the operational dependencies each app creates.
                         </p>
@@ -231,7 +241,7 @@ export default function ShopifyAppCostsPage() {
                             <a href="#build-an-app" className={sourceLinkClass}>what it costs to build a Shopify app</a>.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed August 2, 2026 against current Shopify documentation. App prices and Shopify&apos;s billing pages rechecked October 4, 2026. Mobile app builder prices and Shopify&apos;s developer fees read December 5, 2026.
+                            Reviewed August 2, 2026 against current Shopify documentation. App prices rechecked October 4 and December 5, 2026; Shopify&apos;s billing pages October 4, 2026. Mobile app builder prices and Shopify&apos;s developer fees read December 5, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -376,7 +386,7 @@ export default function ShopifyAppCostsPage() {
                                 <tr><td className="p-4 font-bold">Flat recurring fee</td><td className="p-4">Fixed charge every 30 days, or yearly at a discount</td><td className="p-4">Shogun Build $39/mo, or $31/mo billed yearly</td><td className="p-4">Whether you&apos;re on monthly or annual billing</td></tr>
                                 <tr><td className="p-4 font-bold">Usage-based</td><td className="p-4">Varies with use over the app&apos;s 30-day cycle</td><td className="p-4">Postscript Starter: $49/mo minimum spend, then $0.009 per SMS</td><td className="p-4">The spending limit and current usage in Settings &rarr; Apps</td></tr>
                                 <tr><td className="p-4 font-bold">Flat fee plus usage</td><td className="p-4">Both, on the same bill</td><td className="p-4">Loox Convert $49.99/mo with 300 orders, then $50 per extra 300</td><td className="p-4">How close your volume runs to the next band</td></tr>
-                                <tr><td className="p-4 font-bold">Fee plus a share of transactions</td><td className="p-4">Platform fee plus a percentage of what the app processes</td><td className="p-4">Recharge Starter $99/mo plus 1.49% and 19&cent;; Bold Launch $24.99/mo plus 2%</td><td className="p-4">The percentage against your own subscription revenue</td></tr>
+                                <tr><td className="p-4 font-bold">Fee plus a share of transactions</td><td className="p-4">Platform fee plus a percentage of what the app processes</td><td className="p-4">Recharge Starter $149/mo plus 1.5% and 20&cent;; Bold Launch $24.99/mo plus 2%</td><td className="p-4">The percentage against your own subscription revenue</td></tr>
                                 <tr><td className="p-4 font-bold">One-time purchase</td><td className="p-4">A single charge on its own invoice, not your regular bill</td><td className="p-4">A one-off service such as moving data between platforms</td><td className="p-4">The separate invoice</td></tr>
                                 <tr><td className="p-4 font-bold">Billed outside Shopify</td><td className="p-4">Charged by the vendor directly, never on the Shopify bill</td><td className="p-4">Attentive, Klaviyo, Yotpo and Recharge listings say charges may be billed separately</td><td className="p-4">Card statements and the vendor&apos;s own account</td></tr>
                             </tbody>
@@ -424,8 +434,10 @@ export default function ShopifyAppCostsPage() {
                         row on October 4, 2026. Fourteen prices were unchanged. Okendo&apos;s row changed: its pricing page
                         now shows a price for each order band, where our August row said it published none. A few other
                         rows gained detail. We read the listings again on October 19, 2026 and found no price
-                        changes. On December 5, 2026 we checked the two rows whose prices load by script, reading each
-                        page in a browser. Tidio now sells its plans by conversation quota, with a separate Lyro AI
+                        changes. On December 5, 2026 we read every row again, opening the pages that load their prices
+                        by script in a browser. Recharge Starter rose from $99 plus 1.49% and 19&cent; to $149 plus 1.5%
+                        and 20&cent; per transaction. Vitals replaced its single plan and usage fees with plans set by
+                        order count. Tidio now sells its plans by conversation quota, with a separate Lyro AI
                         track, and Growth&apos;s lowest monthly price is $49, where on October 4 it was $59. Okendo&apos;s
                         own pricing page now shows only custom-priced bundles, so its row comes from its App Store
                         listing, which no longer shows the $499 plan for up to 10,000 orders. Prices move, so recheck before you budget, and record what your
@@ -461,7 +473,7 @@ export default function ShopifyAppCostsPage() {
                         Two patterns count for more than any one figure. Volume-metered pricing means the bill moves
                         with your list size, order count or message volume instead of staying flat, so a tier that fits
                         in January can be the wrong tier by November. And a platform fee plus a percentage of subscription
-                        revenue is two charges, not one: Recharge Starter publishes $99 a month plus 1.49% and 19&cent;
+                        revenue is two charges, not one: Recharge Starter publishes $149 a month plus 1.5% and 20&cent;
                         per transaction, Bold Launch publishes $24.99 a month plus 2%. Model the percentage against your
                         own subscription revenue before comparing it with a flat monthly fee.
                     </BlogText>
@@ -474,8 +486,8 @@ export default function ShopifyAppCostsPage() {
                     <InsightBox variant="info" label="Illustrative, not a real store">
                         An invented store doing {money(STORE.sales)} a month in sales across 300 orders, with 450 email
                         subscribers and {money(STORE.renewals)} of that in subscription renewals across {STORE.renewalOrders} orders. It uses
-                        Shopify Payments, stays inside each plan&apos;s included allowance, and stays under the
-                        Vitals usage threshold. Prices are the published ones in the table above, checked{" "}
+                        Shopify Payments and stays inside each plan&apos;s included allowance. Prices are the published
+                        ones in the table above, checked{" "}
                         {asOf("shopify-app-price-recharge")}.
                     </InsightBox>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -502,6 +514,27 @@ export default function ShopifyAppCostsPage() {
                         for overlap: if a theme feature or another app already does a job one of these apps is paid
                         for, you are paying for it twice.
                     </BlogText>
+                    {/* 5 Dec 2026: the linkable asset tothbot suggested. Same engine and prices as the worked example. */}
+                    <BlogHeader id="app-bill-calculator">Shopify app bill calculator</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Pick the apps you run, enter your monthly orders, email list, support tickets, text messages and
+                            subscription revenue, and the calculator adds up each plan&apos;s published price, including the
+                            usage charges: Recharge&apos;s percentage and per-transaction fee, Gorgias&apos;s extra tickets,
+                            Smile&apos;s and Loox&apos;s order blocks, and Postscript&apos;s per-message rates. It opens on the
+                            example store above, so it starts at the same {usd(APP_BILL_MONTHLY)} a month.
+                        </BlogText>
+                    </div>
+                    <AppBillCalculator />
+                    <BlogText>
+                        It flags three things instead of guessing. A plan your volume has outgrown shows the next
+                        published plan that fits. A plan sold at a starting price, such as Yotpo&apos;s or PageFly
+                        Builder, is marked, because the vendor doesn&apos;t publish the steps. Attentive and the largest
+                        Klaviyo, Okendo and Vitals tiers have no published price, so they stay out of the total until you
+                        type in what you pay. Copy the breakdown into the invoice register from step 1 and compare it with
+                        your real Shopify bill.
+                    </BlogText>
+
                     <BlogText>
                         When you weigh replacing an app with something you own, compare like with like: the yearly
                         cost of the app against the one-time cost of building the replacement plus what it takes to
