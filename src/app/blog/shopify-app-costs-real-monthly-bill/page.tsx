@@ -147,6 +147,25 @@ const articleSchema = {
             inLanguage: "en-US",
         },
         {
+            // 5 Dec 2026 (tothbot, Steve Toth's schema SOP): the calculator as a free web tool. No rating
+            // markup: we have none, and Google's Software App rich result needs one, so expect no rich result.
+            "@type": "WebApplication",
+            "@id": `${canonicalUrl}#app-bill-calculator`,
+            name: "Shopify app bill calculator",
+            description:
+                "A free calculator that totals a Shopify store's monthly app bill from each app's published plan prices, including usage charges such as subscription transaction fees, extra support tickets, order blocks and per-message rates. Prices checked December 5, 2026.",
+            url: `${canonicalUrl}#app-bill-calculator`,
+            applicationCategory: "BusinessApplication",
+            operatingSystem: "Web browser",
+            isAccessibleForFree: true,
+            offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+            featureList:
+                "Plan prices for 15 Shopify apps, usage and overage charges, Shopify's third-party gateway fee, yearly billing where published, warnings when a plan is outgrown or a price is a starting price",
+            provider: { "@id": "https://www.pandacodegen.com/#organization" },
+            isPartOf: { "@id": `${canonicalUrl}#webpage` },
+            dateModified: "2026-12-05",
+        },
+        {
             "@type": "FAQPage",
             "@id": `${canonicalUrl}#faq`,
             mainEntity: postFAQs.map((faq) => ({
