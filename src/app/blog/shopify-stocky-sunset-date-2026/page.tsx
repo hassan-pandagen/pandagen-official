@@ -403,7 +403,7 @@ export default function ShopifyStockySunsetPage() {
                         ]}
                     />
 
-                    <BlogHeader>How to leave Stocky without losing stock data</BlogHeader>
+                    <BlogHeader>How to migrate from Stocky without losing stock data</BlogHeader>
                     <BlogText>
                         Inventory truth is the thing you are protecting, so name the system of record and the freeze window for each field before anything moves. Six steps cover it. In the fifth, &ldquo;Stocky access&rdquo; now means read-only access, which Shopify promised for at least 90 days after August 31, a minimum that passed on November 29, 2026.
                     </BlogText>
