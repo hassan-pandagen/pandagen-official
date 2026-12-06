@@ -41,7 +41,9 @@ test('country and partner type add comparisons; thin countries fall back to outs
     assert.equal(compareQuote(INDEX, 7500, { country: 'USA' }).comparisons[1].group, 'us');
     const thin = compareQuote(INDEX, 7500, { country: 'Iceland' });
     assert.equal(thin.comparisons[1].group, 'outsideUs');
-    assert.match(thin.notes[0], /Fewer than 30/);
+    assert.match(thin.notes[0], /no separate group for Iceland/);
+    for (const name of ['UK', 'England', 'Great Britain']) assert.equal(compareQuote(INDEX, 7500, { country: name }).comparisons[1].group, 'United Kingdom', name);
+    assert.equal(compareQuote(INDEX, 7500, { country: 'U.S.' }).comparisons[1].group, 'us');
     assert.match(thin.whatThisMeasures, /cannot say whether a quote is fair/);
 });
 

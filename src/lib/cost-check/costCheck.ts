@@ -60,7 +60,12 @@ function place(index: PriceIndex, group: string, amount: number): Placement {
 }
 
 const sameName = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
-const US_NAMES = ["us", "usa", "united states", "united states of america", "america"];
+// Common ways an assistant may name a country, mapped to the directory's own names.
+const ALIASES: Record<string, string> = {
+    us: "us", usa: "us", "u.s.": "us", "u.s.a.": "us", "united states": "us", "united states of america": "us", america: "us",
+    uk: "United Kingdom", "u.k.": "United Kingdom", gb: "United Kingdom", "great britain": "United Kingdom", britain: "United Kingdom", england: "United Kingdom",
+    scotland: "United Kingdom", wales: "United Kingdom", holland: "Netherlands", "the netherlands": "Netherlands", deutschland: "Germany",
+};
 
 /**
  * Where a quoted amount sits among listed Webflow partner starting prices: against all partners,
@@ -72,11 +77,12 @@ export function compareQuote(index: PriceIndex, amountUsd: number, opts: { count
     if (opts.partnerType) groups.push(opts.partnerType);
     const country = opts.country?.trim();
     if (country) {
-        const named = US_NAMES.some((n) => sameName(n, country)) ? "us" : Object.keys(index.groups).find((g) => !GROUP_LABEL[g] && sameName(g, country));
+        const wanted = ALIASES[country.toLowerCase()] ?? country;
+        const named = wanted === "us" ? "us" : Object.keys(index.groups).find((g) => !GROUP_LABEL[g] && sameName(g, wanted));
         if (named) groups.push(named);
         else {
             groups.push("outsideUs");
-            notes.push(`Fewer than ${index.minCountry} partners in ${country} list a starting price, so the comparison uses all partners based outside the United States.`);
+            notes.push(`There is no separate group for ${country}: a country gets one only when ${index.minCountry} or more of its partners list a starting price. The comparison uses all partners based outside the United States.`);
         }
     }
     return {
