@@ -393,7 +393,7 @@
       "label": "Basic plan price",
       "value": "$39/mo",
       "qualifier": "$29/mo billed yearly. US pricing as shown to a US visitor; Shopify sets plan prices by country",
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-06",
       "reviewDays": 60,
       "source": "https://www.shopify.com/pricing"
     },
@@ -403,7 +403,7 @@
       "label": "Grow plan price",
       "value": "$105/mo",
       "qualifier": "$89/mo billed yearly. US pricing as shown to a US visitor; Shopify sets plan prices by country",
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-06",
       "reviewDays": 60,
       "source": "https://www.shopify.com/pricing"
     },
@@ -413,7 +413,7 @@
       "label": "Advanced plan price",
       "value": "$399/mo",
       "qualifier": "$359/mo billed yearly. US pricing as shown to a US visitor; Shopify sets plan prices by country",
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-06",
       "reviewDays": 60,
       "source": "https://www.shopify.com/pricing"
     },
@@ -1078,7 +1078,7 @@
     "shopify-app-price-loox": {
       "vendor": "Loox",
       "label": "Published price on Shopify",
-      "value": "Beginner free; Convert $49.99/mo including 300 orders, then $50 per additional 300; Unlimited $299.99/mo",
+      "value": "Beginner free for eligible stores until 500 fulfilled orders in total on the plan; Convert $49.99/mo including 300 orders, then $50 per additional 300; Unlimited $299.99/mo",
       "qualifier": "Monthly list price as published by the vendor; usage, volume and carrier charges apply where stated",
       "verifiedAt": "2026-12-05",
       "reviewDays": 60,
