@@ -104,6 +104,9 @@ export function spec(id: string): SpecFact {
     return found;
 }
 
+/** Every fact, rendered, keyed by id (the cost-check connector lists them by vendor). */
+export const allSpecs = (): Record<string, SpecFact> => SPECS;
+
 /** A number a worked example calculates with, read from the same entry the reader sees. */
 export function amount(id: string, key: string): number {
     const n = spec(id).amounts?.[key];

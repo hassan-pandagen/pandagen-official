@@ -654,6 +654,16 @@
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
+    "webflow-partner-starting-prices": {
+      "vendor": "Webflow",
+      "plan": "Certified Partner directory",
+      "label": "Partner starting prices (quote-check data)",
+      "value": "2,104 of 2,105 listings show a starting price; median $5,000, middle half $2,500 to $8,000",
+      "qualifier": "Self-reported minimum project prices in USD, read one page at a time by docs/research/datasets/webflow-partner-prices/collect.py. Re-run it, then update this date",
+      "verifiedAt": "2026-12-05",
+      "reviewDays": 60,
+      "source": "https://webflow.com/certified-partners/browse"
+    },
     "webflow-freelancer-agency-workspace-prices": {
       "vendor": "Webflow",
       "plan": "Freelancer and Agency Workspaces",

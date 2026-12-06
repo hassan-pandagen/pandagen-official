@@ -1,0 +1,123 @@
+// Website cost check (6 Dec 2026): the pure logic behind the read-only connector at /api/mcp.
+// Data comes in as arguments (the partner price index and the dated spec facts), so the tests
+// run it with plain JSON. Tested in __tests__/costCheck.test.mjs.
+
+export type PriceIndex = {
+    collected: string;
+    source: string;
+    minCountry: number;
+    /** [starting price in USD, number of listings] pairs, sorted by price. */
+    groups: Record<string, [number, number][]>;
+};
+
+export type Placement = {
+    group: string;
+    label: string;
+    listings: number;
+    percentBelow: number;
+    percentAtOrBelow: number;
+    median: number;
+    middleHalf: [number, number];
+};
+
+const GROUP_LABEL: Record<string, string> = {
+    all: "All Webflow Certified Partners that list a starting price",
+    agency: "Partners listed as agencies",
+    freelancer: "Partners listed as freelancers",
+    enterprise: "Partners with Webflow's Enterprise label",
+    us: "Partners based in the United States",
+    outsideUs: "Partners based outside the United States",
+};
+
+const expand = (pairs: [number, number][]) => pairs.flatMap(([price, n]) => Array<number>(n).fill(price));
+
+/** Quartiles the way Python's statistics.quantiles(n=4) computes them, so they match the post's table. */
+export function quartiles(sorted: number[]): [number, number, number] {
+    const n = sorted.length;
+    if (n === 1) return [sorted[0], sorted[0], sorted[0]];
+    const m = n + 1;
+    const q = (i: number) => {
+        const j = Math.min(Math.max(Math.floor((i * m) / 4), 1), n - 1);
+        const delta = i * m - j * 4;
+        return (sorted[j - 1] * (4 - delta) + sorted[j] * delta) / 4;
+    };
+    return [q(1), q(2), q(3)];
+}
+
+function place(index: PriceIndex, group: string, amount: number): Placement {
+    const prices = expand(index.groups[group]);
+    const [q1, median, q3] = quartiles(prices);
+    const pct = (k: number) => Math.round((1000 * k) / prices.length) / 10;
+    return {
+        group,
+        label: GROUP_LABEL[group] ?? `Partners based in ${group}`,
+        listings: prices.length,
+        percentBelow: pct(prices.filter((p) => p < amount).length),
+        percentAtOrBelow: pct(prices.filter((p) => p <= amount).length),
+        median,
+        middleHalf: [q1, q3],
+    };
+}
+
+const sameName = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
+const US_NAMES = ["us", "usa", "united states", "united states of america", "america"];
+
+/**
+ * Where a quoted amount sits among listed Webflow partner starting prices: against all partners,
+ * and against the partner type and country asked about when the data covers them.
+ */
+export function compareQuote(index: PriceIndex, amountUsd: number, opts: { country?: string; partnerType?: "agency" | "freelancer" | "enterprise" } = {}) {
+    const groups = ["all"];
+    const notes: string[] = [];
+    if (opts.partnerType) groups.push(opts.partnerType);
+    const country = opts.country?.trim();
+    if (country) {
+        const named = US_NAMES.some((n) => sameName(n, country)) ? "us" : Object.keys(index.groups).find((g) => !GROUP_LABEL[g] && sameName(g, country));
+        if (named) groups.push(named);
+        else {
+            groups.push("outsideUs");
+            notes.push(`Fewer than ${index.minCountry} partners in ${country} list a starting price, so the comparison uses all partners based outside the United States.`);
+        }
+    }
+    return {
+        amountUsd,
+        comparisons: groups.map((g) => place(index, g, amountUsd)),
+        notes,
+        whatThisMeasures:
+            "Webflow Certified Partners publish a starting price (their smallest project) on Webflow's partner directory. " +
+            "This compares your amount with those listed starting prices. It is not a survey of final project costs and cannot say whether a quote is fair: scope, pages, content, integrations and migration work move the price.",
+        collected: index.collected,
+        source: index.source,
+        method: "https://www.pandacodegen.com/blog/webflow-true-cost#build-cost",
+    };
+}
+
+export type Fact = {
+    vendor: string;
+    plan?: string;
+    label: string;
+    value: string;
+    qualifier?: string;
+    verifiedAt: string;
+    reviewDays?: number;
+    source: string;
+};
+
+/** Each fact for one vendor, with how old it is and whether it is due for a recheck (the spec guard's rule: past reviewDays, default 90). */
+export function platformFacts(facts: Record<string, Fact>, vendor: string, today: Date) {
+    const day = 86_400_000;
+    return Object.values(facts)
+        .filter((f) => sameName(f.vendor, vendor))
+        .map((f) => {
+            const ageDays = Math.floor((today.getTime() - Date.parse(f.verifiedAt)) / day);
+            return {
+                plan: f.plan ?? null,
+                label: f.label,
+                value: f.value,
+                qualifier: f.qualifier ?? null,
+                checkedOn: f.verifiedAt,
+                source: f.source,
+                dueForRecheck: ageDays > (f.reviewDays ?? 90),
+            };
+        });
+}

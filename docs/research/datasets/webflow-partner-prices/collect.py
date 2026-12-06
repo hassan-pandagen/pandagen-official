@@ -10,13 +10,14 @@ Writes partners-YYYY-MM-DD.json beside this file, prints the summary, and writes
 /blog/webflow-true-cost shows to src/data/webflow-partner-prices.json.
 `--summary-only` rebuilds that file from the newest saved run. First run: 5 Dec 2026.
 """
-import datetime, html, json, re, statistics, sys, time, urllib.request
+import collections, datetime, html, json, re, statistics, sys, time, urllib.request
 from pathlib import Path
 
 BASE = "https://webflow.com/certified-partners/browse?5b5090bd_page={}"
 HERE = Path(__file__).parent
 SITE_DATA = HERE.parents[3] / "src" / "data" / "webflow-partner-prices.json"
 CSV_OUT = HERE.parents[3] / "public" / "resources" / "webflow-partner-starting-prices.csv"
+INDEX_OUT = HERE.parents[3] / "src" / "data" / "webflow-partner-price-index.json"
 
 
 def get(url: str) -> str:
@@ -110,6 +111,17 @@ def write_site_summary() -> None:
     }
     SITE_DATA.write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
     print("wrote", SITE_DATA)
+
+    # Full distributions for the quote-check connector tool: [price, listings] pairs per group,
+    # countries only where 30+ partners list a price (fewer is too thin to compare against).
+    countries = collections.Counter(r["country"] for r in priced if r["country"])
+    index_groups = dict(groups) | {c: [r for r in priced if r["country"] == c] for c, n in countries.items() if n >= 30}
+    index = {
+        "collected": d["collected"], "source": out["source"], "minCountry": 30,
+        "groups": {k: sorted(collections.Counter(r["starting"] for r in v).items()) for k, v in index_groups.items()},
+    }
+    INDEX_OUT.write_text(json.dumps(index, separators=(",", ":")) + "\n", encoding="utf-8")
+    print("wrote", INDEX_OUT)
 
     # The citable download linked from the post: totals only, no partner names.
     labels = {"all": "All partners with a starting price", "agency": "Agencies", "freelancer": "Freelancers",
