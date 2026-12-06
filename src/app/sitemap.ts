@@ -82,6 +82,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/blog', changeFrequency: 'weekly', priority: 0.8, lastModified: '2026-09-19' },
     { path: '/manifesto', changeFrequency: 'monthly', priority: 0.8 },
 
+    // Added 6 Dec 2026: the Website Cost Check connector's documentation page.
+    { path: '/tools/website-cost-check', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-06' },
+
     // 5. Legal Pages
     { path: '/privacy', changeFrequency: 'yearly', priority: 0.3 },
     { path: '/terms', changeFrequency: 'yearly', priority: 0.3 },

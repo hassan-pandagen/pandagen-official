@@ -99,6 +99,11 @@ const staticPages: Record<string, StaticOgContent> = {
     label: "Responsible Engineering",
     description: "Public security practices, reporting guidance, application boundaries, and coordinated disclosure information.",
   },
+  "/tools/website-cost-check": {
+    title: "Website Cost Check",
+    label: "Free connector for AI assistants",
+    description: "Dated website cost data for Claude and ChatGPT: Webflow quotes against partner starting prices, platform prices, Shopify app bills.",
+  },
   "/services": {
     title: "Website, Store and Software Development",
     label: "What We Build",

@@ -10,14 +10,12 @@ import appPricing from "@/data/shopify-app-pricing.json";
 import { allSpecs } from "@/data/spec-facts";
 import { budget, EXAMPLE, type Inputs as WebflowInputs, type Pricing } from "@/lib/webflow-cost/webflowCost";
 import { totalBill, type App, type Gateway, type Selection } from "@/lib/app-bill/appBill";
-import { compareQuote, platformFacts, type PriceIndex } from "./costCheck";
+import { compareQuote, platformFacts, PLATFORMS, type PriceIndex } from "./costCheck";
 
 const INDEX = partnerIndex as unknown as PriceIndex;
 const WEBFLOW = webflowPricing as unknown as Pricing;
 const APPS = appPricing.apps as unknown as App[];
 const RATES = appPricing.gateway.rates as Record<string, number>;
-
-export const PLATFORMS = ["Webflow", "Shopify", "Wix", "Squarespace", "WooCommerce", "WordPress.org", "Framer", "Vercel", "Netlify", "Hostinger", "SiteGround", "Bluehost"] as const;
 
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
 const reply = (data: unknown) => ({ content: [{ type: "text" as const, text: JSON.stringify(data, null, 1) }] });

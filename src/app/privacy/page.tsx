@@ -4,7 +4,7 @@ import FadeIn from "@/components/ui/FadeIn";
 
 export const metadata: Metadata = {
   title: { absolute: "Privacy Policy | PandaCodeGen" },
-  description: "How PandaCodeGen collects, uses, shares and protects your data from forms, chat and cookies, and your GDPR and CCPA rights. Last updated November 29, 2026.",
+  description: "How PandaCodeGen collects, uses, shares and protects your data from forms, chat and cookies, and your GDPR and CCPA rights. Last updated December 6, 2026.",
   alternates: { canonical: "/privacy" },
   openGraph: {
     title: "Privacy Policy | PandaCodeGen",
@@ -56,7 +56,7 @@ export default function PrivacyPage() {
 
           <div className="mb-16 animate-fade-in-up">
             <h1 className="text-5xl font-bold text-charcoal mb-4">Privacy Policy</h1>
-            <p className="text-stone-600">Last updated: November 29, 2026</p>
+            <p className="text-stone-600">Last updated: December 6, 2026</p>
           </div>
 
           <div className="space-y-8 text-stone-600 leading-relaxed">
@@ -119,6 +119,16 @@ export default function PrivacyPage() {
               </p>
               <p className="mt-4">
                 Please do not include passwords, payment information, or confidential project details in a chat question. For a private discussion, <a href="/contact" className="text-cognac underline underline-offset-2">contact the founders</a> directly.
+              </p>
+            </FadeIn>
+
+            <FadeIn as="section" id="website-cost-check" className="border-l-2 border-stone-300 pl-6 scroll-mt-28">
+              <h2 className="text-2xl font-bold text-charcoal mb-4">2.5 Website Cost Check Connector</h2>
+              <p>
+                <a href="/tools/website-cost-check" className="text-cognac underline underline-offset-2">Website Cost Check</a> is a free connector that AI assistants such as Claude and ChatGPT can use. When your assistant uses it, it sends our server only the values the tool needs, such as a quoted amount, a country, a platform name, or a list of Shopify apps with your order and message counts. Our server calculates the answer from data published on this website and sends it back.
+              </p>
+              <p className="mt-4">
+                We don&apos;t store those values or the answers, and we don&apos;t receive your conversation, your name or your assistant account details. The connector needs no login and sets no cookies. Our host, Vercel, keeps standard request logs (such as the time, the address requested and the response status) for a short period under its own terms; we use them only to keep the service running, not to identify anyone. Your assistant handles your conversation under its own provider&apos;s privacy policy.
               </p>
             </FadeIn>
 

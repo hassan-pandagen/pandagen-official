@@ -92,6 +92,9 @@ export function compareQuote(index: PriceIndex, amountUsd: number, opts: { count
     };
 }
 
+/** Platforms and hosts the connector answers for (vendors in spec-facts.json). */
+export const PLATFORMS = ["Webflow", "Shopify", "Wix", "Squarespace", "WooCommerce", "WordPress.org", "Framer", "Vercel", "Netlify", "Hostinger", "SiteGround", "Bluehost"] as const;
+
 export type Fact = {
     vendor: string;
     plan?: string;
