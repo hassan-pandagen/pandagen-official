@@ -3,7 +3,12 @@
   "mcpServers": {
     "website-cost-check": {
       "type": "streamable-http",
-      "url": "https://www.pandacodegen.com/api/mcp"
+      "url": "https://www.pandacodegen.com/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": { "type": "none" }
+        }
+      }
     }
   }
 }
