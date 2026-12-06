@@ -13,6 +13,7 @@ export type Plan = {
     quote?: boolean;
     minimumSpend?: number;
     limit?: { metric: Metric; max: number };
+    eligibility?: { note: string; source: string };
     included?: { metric: Metric; units: number; step: number; stepPrice: number };
     percent?: { metric: Metric; rate: number };
     perUnit?: { metric: Metric; price: number; label: string }[];
@@ -133,6 +134,7 @@ export function priceApp(app: App, chosen: string | undefined, inputs: Inputs, c
         lines.push(`US carrier fees at the published average of ${unitUsd(plan.carrier.price)} a message: ${usd(part)}`);
     }
     variable = round2(variable);
+    if (plan.eligibility) warnings.push(plan.eligibility.note);
     if (plan.limit && inputs[plan.limit.metric] > plan.limit.max) {
         const fit = nextFit(app, plan, inputs);
         const quote = app.plans.find((p) => p.quote);

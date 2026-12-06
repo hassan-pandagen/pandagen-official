@@ -73,6 +73,14 @@ test('going over a plan limit names the next plan that fits', () => {
   assert.match(k.warnings.join(' '), /over 500 profiles/);
 });
 
+test('Loox Beginner flags cumulative eligibility without treating it as a monthly limit', () => {
+  const beginner = priceApp(app('loox'), 'beginner', inputs({ orders: 700 }));
+  assert.equal(beginner.plan.limit, undefined);
+  assert.equal(beginner.monthly, 0);
+  assert.equal(beginner.warnings.length, 1);
+  assert.match(beginner.warnings[0], /500 fulfilled orders in total/);
+});
+
 test('third-party gateways add Shopify fee; yearly billing uses published yearly prices', () => {
   assert.equal(gatewayFee(inputs({ gateway: 'basic' }), data.gateway.rates).monthly, 240);
   assert.equal(gatewayFee(inputs(), data.gateway.rates).monthly, 0);

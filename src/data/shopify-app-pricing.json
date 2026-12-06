@@ -52,7 +52,13 @@
       "source": "https://apps.shopify.com/loox", "listing": "https://apps.shopify.com/loox",
       "defaultPlan": "convert",
       "plans": [
-        { "id": "beginner", "name": "Beginner", "base": 0, "limit": { "metric": "orders", "max": 500 } },
+        {
+          "id": "beginner", "name": "Beginner", "base": 0,
+          "eligibility": {
+            "note": "Free until you reach 500 fulfilled orders in total on the Beginner plan. Confirm your eligibility in Loox before relying on the free rate.",
+            "source": "https://help.loox.io/support/solutions/articles/501000162472-understanding-the-loox-monthly-quota"
+          }
+        },
         { "id": "convert", "name": "Convert", "base": 49.99, "included": { "metric": "orders", "units": 300, "step": 300, "stepPrice": 50 }, "note": "300 orders included, then $50 per additional 300." },
         { "id": "unlimited", "name": "Unlimited", "base": 299.99 }
       ]
