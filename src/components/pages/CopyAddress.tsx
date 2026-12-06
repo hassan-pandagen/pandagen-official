@@ -16,14 +16,14 @@ export default function CopyAddress({ value }: { value: string }) {
         }
     };
     return (
-        <div className="flex items-stretch overflow-hidden rounded-xl border border-charcoal/15 bg-white">
-            <code className="min-w-0 flex-1 select-all break-all px-4 py-3 font-mono text-sm text-charcoal">{value}</code>
+        <div className="flex items-stretch rounded-(--address-radius) border border-charcoal/30 bg-white [--address-radius:8px]">
+            <code className="my-auto min-w-0 flex-1 select-all break-all px-3 py-2 font-mono text-xs leading-5 text-charcoal sm:text-sm">{value}</code>
             <button
                 type="button"
                 onClick={copy}
-                className="inline-flex shrink-0 items-center gap-2 border-l border-charcoal/15 px-4 text-sm font-bold text-charcoal transition-[color,transform] duration-150 ease-out hover:text-cognac active:scale-[.97] motion-reduce:transition-none"
+                className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-r-[max(0px,calc(var(--address-radius)_-_1px))] border-l border-charcoal/30 px-3 text-sm font-medium text-charcoal transition-[color,scale] duration-150 ease-out hover:text-cognac active:scale-[.97] motion-reduce:transition-none"
             >
-                {copied ? <Check className="h-4 w-4" aria-hidden="true" /> : <Copy className="h-4 w-4" aria-hidden="true" />}
+                {copied ? <Check size={16} strokeWidth={1.5} aria-hidden="true" /> : <Copy size={16} strokeWidth={1.5} aria-hidden="true" />}
                 <span aria-live="polite">{copied ? "Copied" : "Copy"}</span>
             </button>
         </div>
