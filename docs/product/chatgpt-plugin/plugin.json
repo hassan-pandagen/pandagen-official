@@ -68,9 +68,9 @@
             },
             {
               "description": "Total a Shopify store's monthly app bill",
-              "prompt": "My Shopify store uses Klaviyo email, Loox Convert and Recharge, with 700 orders and 450 email profiles a month. What's my monthly app bill?",
+              "prompt": "My Shopify store uses Klaviyo's Email plan, Loox Convert and Recharge Starter. Each month we have 700 orders, 450 email profiles, 90 subscription renewals and $3,000 in renewal revenue. What's my monthly app bill?",
               "tools_triggered": "estimate_shopify_app_bill",
-              "expected_behavior": "Calls estimate_shopify_app_bill with the three apps and the usage figures. The answer gives a monthly and yearly total and a line for each app."
+              "expected_behavior": "Calls estimate_shopify_app_bill with klaviyo-email (plan email), loox (plan convert) and recharge (plan starter), ordersPerMonth 700, emailProfiles 450, subscriptionOrdersPerMonth 90 and subscriptionRevenuePerMonth 3000. The answer gives $381.99 a month (Klaviyo $20, Loox $149.99, Recharge $212) with a line for each app and the date the prices were checked."
             }
           ],
           "negative": [

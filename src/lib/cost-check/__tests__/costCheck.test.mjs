@@ -6,7 +6,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { compareQuote, platformFacts, quartiles } from '../costCheck.ts';
+import { compareQuote, planMetrics, platformFacts, quartiles } from '../costCheck.ts';
 
 const data = (f) => JSON.parse(fs.readFileSync(path.join(import.meta.dirname, '../../../data', f), 'utf8'));
 const INDEX = data('webflow-partner-price-index.json');
@@ -37,7 +37,8 @@ test('share below matches the published "under $X" figures', () => {
 test('country and partner type add comparisons; thin countries fall back to outside the US', () => {
     const uk = compareQuote(INDEX, 7500, { country: ' united kingdom ', partnerType: 'agency' });
     assert.deepEqual(uk.comparisons.map((c) => c.group), ['all', 'agency', 'United Kingdom']);
-    assert.equal(uk.notes.length, 0);
+    assert.deepEqual(uk.notes.length, 1);
+    assert.match(uk.notes[0], /no combined group, such as agency partners in United Kingdom only/);
     assert.equal(compareQuote(INDEX, 7500, { country: 'USA' }).comparisons[1].group, 'us');
     const thin = compareQuote(INDEX, 7500, { country: 'Iceland' });
     assert.equal(thin.comparisons[1].group, 'outsideUs');
@@ -45,6 +46,14 @@ test('country and partner type add comparisons; thin countries fall back to outs
     for (const name of ['UK', 'England', 'Great Britain']) assert.equal(compareQuote(INDEX, 7500, { country: name }).comparisons[1].group, 'United Kingdom', name);
     assert.equal(compareQuote(INDEX, 7500, { country: 'U.S.' }).comparisons[1].group, 'us');
     assert.match(thin.whatThisMeasures, /cannot say whether a quote is fair/);
+});
+
+test('app plans list every usage figure they bill on, so a missing one can be flagged', () => {
+    const apps = Object.fromEntries(data('shopify-app-pricing.json').apps.map((a) => [a.id, a]));
+    const plan = (app, id) => apps[app].plans.find((p) => p.id === id);
+    assert.deepEqual(planMetrics(plan('recharge', 'starter')).sort(), ['renewalOrders', 'renewalRevenue']);
+    assert.deepEqual(planMetrics(plan('loox', 'convert')), ['orders']);
+    assert.deepEqual(planMetrics({}), []);
 });
 
 test('at-or-below includes listings priced exactly at the amount', () => {

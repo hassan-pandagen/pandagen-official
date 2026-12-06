@@ -59,7 +59,7 @@ Positive (the plugin should be used):
 2. "What does Hostinger charge for its Premium plan, and what does it renew at?" Expected: get_platform_prices with platform Hostinger; answer gives both prices with their check date and source.
 3. "Estimate a year of Webflow costs for an online store selling $10,000 a month on the Standard Ecommerce plan, billed monthly." Expected: estimate_webflow_cost with store true, ecommercePlan standard, monthlySales 10000, billing monthly; answer includes the 2% transaction fee line.
 4. "What do Judge.me and Loox cost on Shopify?" Expected: list_shopify_app_prices with category Reviews; answer lists both apps' plans with the check date.
-5. "My Shopify store uses Klaviyo email, Loox Convert and Recharge, with 700 orders and 450 email profiles a month. What's my monthly app bill?" Expected: estimate_shopify_app_bill; answer gives a monthly total and per-app lines.
+5. "My Shopify store uses Klaviyo's Email plan, Loox Convert and Recharge Starter. Each month we have 700 orders, 450 email profiles, 90 subscription renewals and $3,000 in renewal revenue. What's my monthly app bill?" Expected: estimate_shopify_app_bill; answer gives $381.99 a month (Klaviyo $20, Loox $149.99, Recharge $212) with per-app lines. Left-out usage figures come back in usageNotGiven.
 
 Negative (the plugin should not be used):
 

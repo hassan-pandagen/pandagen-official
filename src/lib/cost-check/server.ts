@@ -9,8 +9,8 @@ import webflowPricing from "@/data/webflow-pricing.json";
 import appPricing from "@/data/shopify-app-pricing.json";
 import { allSpecs } from "@/data/spec-facts";
 import { budget, EXAMPLE, type Inputs as WebflowInputs, type Pricing } from "@/lib/webflow-cost/webflowCost";
-import { totalBill, type App, type Gateway, type Selection } from "@/lib/app-bill/appBill";
-import { compareQuote, platformFacts, PLATFORMS, type PriceIndex } from "./costCheck";
+import { totalBill, type App, type Gateway, type Metric, type Selection } from "@/lib/app-bill/appBill";
+import { compareQuote, planMetrics, platformFacts, PLATFORMS, type PriceIndex } from "./costCheck";
 
 const INDEX = partnerIndex as unknown as PriceIndex;
 const WEBFLOW = webflowPricing as unknown as Pricing;
@@ -21,6 +21,11 @@ const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: 
 const reply = (data: unknown) => ({ content: [{ type: "text" as const, text: JSON.stringify(data, null, 1) }] });
 const ids = <T extends { id: string }>(list: T[]) => list.map((x) => x.id) as [string, ...string[]];
 const usd = z.number().min(0).max(100_000_000);
+// The estimate_shopify_app_bill input that carries each usage figure.
+const USAGE_INPUT = {
+    orders: "ordersPerMonth", profiles: "emailProfiles", renewalRevenue: "subscriptionRevenuePerMonth", renewalOrders: "subscriptionOrdersPerMonth",
+    tickets: "supportTicketsPerMonth", sms: "smsPerMonth", conversations: "chatConversationsPerMonth",
+} as const satisfies Record<Metric, string>;
 
 export function createServer() {
     const server = new McpServer({ name: "pandacodegen-website-cost-check", title: "Website Cost Check", version: "1.0.0" });
@@ -72,7 +77,7 @@ export function createServer() {
                 ecommercePlan: z.enum(ids(WEBFLOW.ecommercePlans)).optional(),
                 monthlySales: usd.optional().describe("Store sales a month in USD, for the transaction fee."),
                 bandwidthTier: z.number().int().min(0).max(WEBFLOW.bandwidth.length - 1).optional().describe(`Premium bandwidth tier: ${WEBFLOW.bandwidth.map((t, i) => `${i} = ${t.label}`).join(", ")}.`),
-                enterprisePriceYearly: usd.optional().describe("An Enterprise quote, if the user has one."),
+                enterprisePriceYearly: usd.optional().describe("An Enterprise quote in USD a year, if the user has one."),
                 workspace: z.enum(ids(WEBFLOW.workspacePlans)).optional(),
                 fullSeats: z.number().int().min(0).max(500).optional(),
                 limitedSeats: z.number().int().min(0).max(500).optional(),
@@ -97,7 +102,7 @@ export function createServer() {
                 ...(a.ecommercePlan && { ecommercePlan: a.ecommercePlan }),
                 ...(a.monthlySales !== undefined && { monthlySales: a.monthlySales }),
                 ...(a.bandwidthTier !== undefined && { bandwidth: a.bandwidthTier }),
-                ...(a.enterprisePriceYearly !== undefined && { enterprisePrice: a.enterprisePriceYearly }),
+                ...(a.enterprisePriceYearly !== undefined && { enterprisePrice: a.enterprisePriceYearly / 12 }), // the calculator takes a monthly price
                 ...(a.workspace && { workspace: a.workspace }),
                 ...(a.fullSeats !== undefined && { fullSeats: a.fullSeats }),
                 ...(a.limitedSeats !== undefined && { limitedSeats: a.limitedSeats }),
@@ -147,7 +152,7 @@ export function createServer() {
             title: "Estimate a monthly Shopify app bill",
             description:
                 "Totals the monthly and yearly cost of chosen Shopify apps on their published plans, including usage charges that depend on orders, profiles, messages, tickets " +
-                "or subscription revenue, plus Shopify's fee for using a third-party payment provider. Usage figures left out count as 0.",
+                "or subscription revenue, plus Shopify's fee for using a third-party payment provider. Usage figures left out count as 0 and are listed in usageNotGiven.",
             inputSchema: {
                 apps: z.array(z.object({
                     id: z.enum(ids(APPS)),
@@ -175,8 +180,21 @@ export function createServer() {
                 renewalOrders: a.subscriptionOrdersPerMonth ?? 0, tickets: a.supportTicketsPerMonth ?? 0, sms: a.smsPerMonth ?? 0,
                 conversations: a.chatConversationsPerMonth ?? 0, sales: a.salesPerMonth ?? 0, gateway: (a.paymentProvider ?? "shopify-payments") as Gateway,
             }, RATES, a.payYearly ?? false);
+            const byId = new Map(APPS.map((x) => [x.id, x]));
+            const unknownPlans = a.apps.filter((x) => x.plan && !byId.get(x.id)!.plans.some((p) => p.id === x.plan))
+                .map((x) => `${byId.get(x.id)!.name}: no plan "${x.plan}", so its usual plan was used`);
+            const usageNotGiven = [...new Set(a.apps.flatMap((x) => {
+                const app = byId.get(x.id)!;
+                const metrics = [...planMetrics(bill.results[x.id].plan), ...(app.autoPlan ? [app.autoPlan] : [])];
+                return metrics.filter((m) => a[USAGE_INPUT[m as Metric]] === undefined).map((m) => `${app.name}: ${USAGE_INPUT[m as Metric]}`);
+            }).concat(a.paymentProvider && a.paymentProvider !== "shopify-payments" && a.salesPerMonth === undefined ? ["Third-party payment fee: salesPerMonth"] : []))];
             return reply({
-                apps: Object.fromEntries(Object.entries(bill.results).filter(([id]) => id in selection)),
+                apps: Object.fromEntries(Object.entries(bill.results).filter(([id]) => id in selection).map(([id, r]) => [id, { ...r, source: byId.get(id)!.source }])),
+                ...(usageNotGiven.length && {
+                    usageNotGiven,
+                    usageNote: "These usage figures were not given and count as 0, so the charges that depend on them are missing from the total. Ask for them to complete the bill.",
+                }),
+                ...(unknownPlans.length && { unknownPlans }),
                 paymentProviderFee: bill.gateway,
                 monthly: bill.monthly,
                 yearly: bill.yearly,

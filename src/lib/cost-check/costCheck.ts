@@ -76,15 +76,20 @@ export function compareQuote(index: PriceIndex, amountUsd: number, opts: { count
     const notes: string[] = [];
     if (opts.partnerType) groups.push(opts.partnerType);
     const country = opts.country?.trim();
+    let countryName = country;
     if (country) {
         const wanted = ALIASES[country.toLowerCase()] ?? country;
         const named = wanted === "us" ? "us" : Object.keys(index.groups).find((g) => !GROUP_LABEL[g] && sameName(g, wanted));
-        if (named) groups.push(named);
-        else {
+        if (named) {
+            groups.push(named);
+            countryName = named === "us" ? "the United States" : named;
+        } else {
             groups.push("outsideUs");
             notes.push(`There is no separate group for ${country}: a country gets one only when ${index.minCountry} or more of its partners list a starting price. The comparison uses all partners based outside the United States.`);
         }
     }
+    if (opts.partnerType && country)
+        notes.push(`Partner type and country are compared as separate groups. The data has no combined group, such as ${opts.partnerType} partners in ${countryName} only.`);
     return {
         amountUsd,
         comparisons: groups.map((g) => place(index, g, amountUsd)),
@@ -96,6 +101,12 @@ export function compareQuote(index: PriceIndex, amountUsd: number, opts: { count
         source: index.source,
         method: "https://www.pandacodegen.com/blog/webflow-true-cost#build-cost",
     };
+}
+
+type Metered = { metric: string };
+/** The usage figures an app plan bills on (its limit, included units, percentage, per-unit and carrier charges). */
+export function planMetrics(plan: { limit?: Metered; included?: Metered; percent?: Metered; carrier?: Metered; perUnit?: Metered[] }): string[] {
+    return [...new Set([plan.limit, plan.included, plan.percent, plan.carrier, ...(plan.perUnit ?? [])].filter((m): m is Metered => !!m).map((m) => m.metric))];
 }
 
 /** Platforms and hosts the connector answers for (vendors in spec-facts.json). */
