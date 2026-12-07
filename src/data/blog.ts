@@ -1539,9 +1539,9 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'speed',
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-07",
     faqs: [
-      { question: "Why is my Squarespace site slow?", answer: "Possible causes include heavy pages, media, fonts, custom code, third parties, embeds, redirects, consent state and platform-controlled work. Measure representative routes with field data where available and repeated lab tests before assigning the cause." },
+      { question: "Why is Squarespace so slow?", answer: "Possible causes include heavy pages, media, fonts, custom code, third parties, embeds, redirects, consent state and platform-controlled work. Measure representative routes with field data where available and repeated lab tests before assigning the cause." },
       { question: "Can I fix Squarespace speed without leaving the platform?", answer: "Often, depending on the measured cause. Follow Squarespace's current page-size and media guidance, reduce unnecessary fonts and third parties, review custom code and redirects, and retest. Platform-controlled constraints remain, but migration is not the automatic first step." },
       { question: "Does Squarespace hurt my Google rankings?", answer: "Squarespace does not impose one ranking outcome. Google uses many signals, and Core Web Vitals are part of broader page experience. Verify crawlability, content, metadata, internal links, structured data and route-level experience. Neither optimization nor migration guarantees rankings." },
       { question: "What is the best alternative to Squarespace for a fast site?", answer: "There is no universal fastest alternative. Compare the required editor, features, integrations, data, performance controls, portability and operating capability, then test a representative implementation under recorded conditions." },

@@ -1,6 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Code2, Gauge, Image as ImageIcon, Type } from "lucide-react";
+import { ArrowLeft, ArrowRight, Code2, Gauge, Image as ImageIcon, Sparkles, Type } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-27",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-07",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/squarespace-too-slow")],
@@ -78,7 +78,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/squarespace-too-slow"),
             description,
             datePublished: "2026-03-27",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-07",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -154,7 +154,7 @@ export default function SquarespaceTooSlowPage() {
                             after each change, and treat the platform as the limit only once those four are gone.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 8, 2026 against current Squarespace and Google documentation. Squarespace&apos;s speed and export guidance rechecked December 7, 2026.
+                            Squarespace&apos;s speed and export guidance rechecked December 7, 2026. Google documentation last reviewed October 8, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -183,17 +183,17 @@ export default function SquarespaceTooSlowPage() {
 
                     <h2 className="mt-12 mb-3 text-2xl font-bold text-charcoal">The four things that decide a Squarespace page&apos;s speed</h2>
                     <p className="mb-2 leading-relaxed text-stone-700">
-                        Nearly every slow Squarespace route we have opened comes down to one of four things, and three
-                        of them are content decisions rather than technical ones. Measurement tells you which. Media
-                        weight is the most common single cause, fonts the most commonly overlooked, and injected code
-                        the one that breaks the site when you remove it carelessly.
+                        In our experience, most slow Squarespace pages come down to one of these four, and all of them
+                        are decisions made in the editor. Measuring the page tells you which one it is. Image weight is
+                        the one we see most, fonts the one people overlook, and third-party code the one that breaks the
+                        site if you remove it carelessly.
                     </p>
                     <div className="my-8 grid gap-4 sm:grid-cols-4">
                         {[
-                            { icon: Gauge, title: "Measure", body: "Field distribution plus repeatable lab diagnostics." },
-                            { icon: ImageIcon, title: "Media", body: "Page weight, dimensions, video and loading priority." },
+                            { icon: ImageIcon, title: "Images", body: "Page weight, dimensions, video and loading priority." },
                             { icon: Type, title: "Fonts", body: "Families, weights, fallbacks and rendering behavior." },
-                            { icon: Code2, title: "Code", body: "Embeds, injection, analytics and third parties." },
+                            { icon: Sparkles, title: "Animations", body: "Section and image effects that delay when content appears." },
+                            { icon: Code2, title: "Third-party blocks", body: "Embeds, injected code, analytics and outside widgets." },
                         ].map(({ icon: Icon, title: cardTitle, body }) => (
                             <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
                                 <Icon className="mb-3 h-5 w-5 text-cognac" />
