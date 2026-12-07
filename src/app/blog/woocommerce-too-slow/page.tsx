@@ -566,8 +566,10 @@ export default function WooCommerceTooSlowPage() {
                     <BlogText>
                         <strong>HPOS compatibility sync was the largest cost.</strong> With sync on, WooCommerce writes
                         every order to both the HPOS tables and the old posts tables, and placing an order took about
-                        330 ms longer with one item and about 280 to 320 ms longer with ten. If your store moved to HPOS
-                        and sync is still on, that extra write happens on every order until you turn it off.
+                        330 ms longer with one item and about 280 ms longer with ten. If your store moved to HPOS
+                        and sync is still on, that extra write happens on every order until you turn it off. The legacy
+                        row is a store that hasn&apos;t switched yet: the old posts tables are in charge and sync copies
+                        each order to HPOS. It sat between the two HPOS results; the test shows that, not why.
                     </BlogText>
                     <BlogText>
                         <strong>Debug mode doubled the cost of a slow shipping rate.</strong> The carrier rate here is
@@ -611,7 +613,9 @@ export default function WooCommerceTooSlowPage() {
                         <strong> WooCommerce &rarr; Settings &rarr; Advanced &rarr; Features</strong>. Compatibility mode
                         keeps the legacy post tables in sync while you transition, which is the safe way to move but also
                         means you&apos;re writing orders twice until you turn it off. It can improve order-data operations, but it
-                        isn&apos;t a universal storefront cure and no fixed speedup applies to every store. Test on a
+                        isn&apos;t a universal storefront cure and no fixed speedup applies to every store. The double write
+                        does have a cost you can measure: <a href="#test-store" className={inlineLinkClass}>in our test store</a> it added about
+                        330 ms to each order placed. Test on a
                         production-like copy, verify extension compatibility, synchronize and reconcile data, exercise
                         every payment path and keep a rollback plan.
                     </BlogText>
