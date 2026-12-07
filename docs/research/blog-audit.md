@@ -20,8 +20,8 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 | 6 | webflow-true-cost | Done, live 6 Dec (Webflow cost calculator, partner price count) |
 | 7 | shopify-store-speed-optimization | Done, live 6 Dec |
 | 8 | woocommerce-too-slow | Title and FAQs done 7 Dec; benchmark in progress |
-| 9 | squarespace-too-slow | **Next** |
-| 10 | wix-too-slow | To do |
+| 9 | squarespace-too-slow | Title, opening and H2 done 7 Dec; data section to decide |
+| 10 | wix-too-slow | **Next** |
 | 11 | gohighlevel-website-speed | To do |
 | 12 | what-is-headless-commerce | To do |
 | 13 | cloudflare-emdash-wordpress-replacement | To do |

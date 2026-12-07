@@ -18,9 +18,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "squarespace-too-slow";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Squarespace Too Slow in 2026? Diagnose Before Migrating";
+const title = "Why Is Squarespace So Slow? 4 Causes and Fixes";
 const description =
-    "Measure Squarespace speed by page and device, cut page weight, fonts, custom code and third parties, then decide whether to optimize or migrate.";
+    "Most slow Squarespace sites trace to four things you control: image weight, fonts, animations and third-party blocks. How to find yours and fix it.";
 
 export const dynamic = "force-static";
 
@@ -145,15 +145,16 @@ export default function SquarespaceTooSlowPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Squarespace performance</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Squarespace Too Slow in 2026? <span className="italic text-cognac">Diagnose Before Migrating</span>
+                            Why Is Squarespace So Slow? <span className="italic text-cognac">4 Causes and Fixes</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Squarespace speed varies page by page, and with your content, fonts, custom code, third-party scripts, the device
-                            and network. Use field and lab evidence to find the constraint before treating the platform
-                            name as the cause or migration as the only fix.
+                            Squarespace is usually slow because of what&apos;s on the page, not the platform: oversized
+                            images, several font families, animations, and third-party blocks that load from hosts you
+                            don&apos;t control. All four are yours to fix in the editor. Measure the same page before and
+                            after each change, and treat the platform as the limit only once those four are gone.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 8, 2026 against current Squarespace and Google documentation.
+                            Reviewed October 8, 2026 against current Squarespace and Google documentation. Squarespace&apos;s speed and export guidance rechecked December 7, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -166,12 +167,9 @@ export default function SquarespaceTooSlowPage() {
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The diagnostic sequence</h2>
                         <p className="mb-4 leading-relaxed text-stone-700">
-                            A Squarespace site is usually slow because of what was put on the page rather than because
-                            of Squarespace: oversized images, several font families, animations, and third-party
-                            blocks that open connections to hosts you do not control. All four are yours to fix in the
-                            editor. Work through them in the order below, measuring the same route before and after
-                            each change, and only treat the platform as the constraint once the controllable causes
-                            are gone. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
+                            Before changing anything, rule out the things that make a fast site look slow: a platform
+                            incident, your own browser or network, or one low score in a single lab test. Then work
+                            through the checks in order, measuring the same route before and after each change.
                         </p>
                         <BlogList
                             items={[
@@ -235,8 +233,7 @@ export default function SquarespaceTooSlowPage() {
                             never loads the Squarespace dashboard, so a laggy editor changes nothing about what a
                             customer experiences. Separate them in two minutes: open the published URL in a private
                             window, signed out, on a different device or network. If that loads acceptably and only the
-                            editor drags, nothing else on this page applies to your problem. Checking the live page on a
-                            phone, signed out, is a quick second test, because visitors never load the editor.
+                            editor drags, nothing else on this page applies to your problem.
                         </BlogText>
                     </div>
                     <InsightBox variant="info" label="Why there is no platform score ceiling here">
@@ -290,6 +287,11 @@ export default function SquarespaceTooSlowPage() {
                         them has an explanation before you measure anything, and the 60-block ceiling in particular
                         catches long single-page designs that look fine in the editor and load nothing like it.
                         Use a network trace to confirm which content actually matters on the real route.
+                    </BlogText>
+                    <BlogHeader id="speed-up">How to speed up a Squarespace website</BlogHeader>
+                    <BlogText>
+                        Start with media, because it&apos;s the most common single cause, then fonts, animations and
+                        third-party blocks. Retest the same page after each change so you know which one helped.
                     </BlogText>
                     <BlogList
                         items={[
@@ -401,7 +403,7 @@ export default function SquarespaceTooSlowPage() {
                     <BlogText>
                         Squarespace&apos;s{" "}
                         <a href="https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>own export documentation</a>{" "}
-                        describes a WordPress-format XML file and lists what it leaves out, which as of August 2, 2026
+                        describes a WordPress-format XML file and lists what it leaves out, which as of December 7, 2026
                         includes store pages, portfolio and several other page types, product data and video. Confirm
                         what it actually produces for your account and your page types before you budget the work,
                         because that list changes. Whatever the export misses has to come out by hand or by script,
@@ -430,7 +432,8 @@ export default function SquarespaceTooSlowPage() {
                         listed on the{" "}
                         <Link href="/pricing" className={inlineLinkClass}>pricing page</Link>, and{" "}
                         <Link href="/work" className={inlineLinkClass}>our project work</Link>{" "}
-                        shows what a completed scope contains.
+                        shows what a completed scope contains. If the evidence does point to a rebuild, ours is a fixed
+                        price from $1,500 with no minimum project size, and you own the code at the end.
                     </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">

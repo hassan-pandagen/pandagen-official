@@ -1530,7 +1530,7 @@ export const blogPosts: BlogPost[] = [
     id: "squarespace-too-slow",
     cardStat: "Field + lab",
     cardStatLabel: "Diagnose representative routes",
-    title: "Squarespace Too Slow in 2026? Diagnose Before Migrating",
+    title: "Why Is Squarespace So Slow? 4 Causes and Fixes",
     excerpt: "Measure representative routes, inspect page weight, fonts, custom code, third parties and redirects, then choose an in-platform fix or a scoped migration.",
     category: "Squarespace",
     readTime: "10 min",
