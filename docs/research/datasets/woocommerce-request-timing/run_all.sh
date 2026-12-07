@@ -51,4 +51,15 @@ wp option update woocommerce_shipping_debug_mode yes
 run "simulated live rate + debug mode" "$N" "update"
 wp option update woocommerce_shipping_debug_mode no
 
+wp option update bench_sim_rate no
+wp eval '$z = new WC_Shipping_Zone(1); foreach ($z->get_shipping_methods() as $m) { if ($m->id === "bench_sim_rate") { $z->delete_shipping_method($m->instance_id); } }'
+
+# 7. HPOS sync with a 10-item cart, to see whether the cost grows with order size.
+run "baseline, 10 items" "$N" "10 items"
+wp wc hpos compatibility-mode enable
+wp wc hpos sync
+run "HPOS sync on, 10 items" "$N" "10 items"
+wp wc hpos compatibility-mode disable
+run "baseline again, 10 items" "$N" "10 items"
+
 echo "done: results.jsonl"

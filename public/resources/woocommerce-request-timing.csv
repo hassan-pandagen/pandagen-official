@@ -1,0 +1,23 @@
+scenario,request,samples,median_ms,min_ms,max_ms,median_response_bytes,measured_at
+baseline,classic add_to_cart,15,47.2,43.5,57.7,4521,2026-12-07T14:13:29
+baseline,classic get_refreshed_fragments,15,36.3,33.1,45.2,2901,2026-12-07T14:13:31
+baseline,block cart/add-item,15,60.9,56.0,129.9,4086,2026-12-07T14:13:34
+baseline,classic update_order_review,15,47.0,45.1,73.1,4116,2026-12-07T14:13:37
+baseline,block cart/update-customer,15,59.3,54.3,89.5,2922,2026-12-07T14:13:40
+baseline,block repeat update-customer,15,47.9,46.0,64.4,2922,2026-12-07T14:13:44
+baseline,block checkout (place order),15,488.2,459.9,556.6,935,2026-12-07T14:13:54
+second mini-cart,classic add_to_cart,15,54.6,46.9,89.2,16122,2026-12-07T14:14:03
+second mini-cart,classic get_refreshed_fragments,15,42.2,36.5,65.8,11301,2026-12-07T14:14:05
+second mini-cart,block cart/add-item,15,62.4,56.8,100.0,4086,2026-12-07T14:14:09
+HPOS sync on,block checkout (place order),15,815.7,744.4,869.4,935,2026-12-07T14:14:37
+"legacy order storage, sync on",block checkout (place order),15,591.4,560.5,637.7,935,2026-12-07T14:14:53
+baseline again,block checkout (place order),15,489.0,453.3,515.3,935,2026-12-07T14:15:09
+simulated live rate,classic update_order_review,15,299.5,296.0,304.9,4596,2026-12-07T14:15:24
+simulated live rate,block cart/update-customer,15,311.5,308.1,320.8,3299,2026-12-07T14:15:35
+simulated live rate,block repeat update-customer,15,51.0,46.2,65.1,3299,2026-12-07T14:15:47
+simulated live rate + debug mode,classic update_order_review,15,552.3,548.3,580.4,4596,2026-12-07T14:16:08
+simulated live rate + debug mode,block cart/update-customer,15,565.8,560.8,585.0,3299,2026-12-07T14:16:28
+simulated live rate + debug mode,block repeat update-customer,15,556.0,550.9,566.7,3299,2026-12-07T14:16:56
+"baseline, 10 items","block checkout, 10 items (place order)",15,1296.0,1234.8,1343.2,935,2026-12-07T14:24:25
+"HPOS sync on, 10 items","block checkout, 10 items (place order)",15,1572.6,1508.1,1654.1,935,2026-12-07T14:25:12
+"baseline again, 10 items","block checkout, 10 items (place order)",15,1252.2,1197.1,1308.1,935,2026-12-07T14:25:47

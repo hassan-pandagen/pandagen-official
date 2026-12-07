@@ -102,6 +102,16 @@ def block_repeat_update_customer(s):
     return s.req("POST", store("cart/update-customer"), json_body={"billing_address": addr, "shipping_address": ADDRESS})
 
 
+def block_place_order_10_items(s):
+    """Ten different products in the cart, then place the order."""
+    s.req("GET", store("cart"))
+    for pid in range(SIMPLE_A, SIMPLE_A + 10):
+        s.req("POST", store("cart/add-item"), json_body={"id": pid, "quantity": 1})
+    addr = {**ADDRESS, "email": "buyer@example.com"}
+    return s.req("POST", store("checkout"), json_body={"billing_address": addr, "shipping_address": ADDRESS,
+                                                      "payment_method": "cod"})
+
+
 TESTS = {
     "classic add_to_cart": classic_add_to_cart,
     "classic get_refreshed_fragments": classic_fragments,
@@ -110,6 +120,7 @@ TESTS = {
     "block cart/update-customer": block_update_customer,
     "block repeat update-customer": block_repeat_update_customer,
     "block checkout (place order)": block_place_order,
+    "block checkout, 10 items (place order)": block_place_order_10_items,
 }
 
 

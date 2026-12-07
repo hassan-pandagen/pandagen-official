@@ -49,7 +49,15 @@ The slide-out cart added 4 HTML fragments (3 became 7), so each classic add-to-c
 | HPOS, compatibility sync on | 816 ms (+328 ms, +67%) |
 | Legacy posts table authoritative, sync on | 591 ms (+103 ms) |
 
-With sync on, each order is written to both order stores. In this test that added about a third of a second to every order placed.
+All rows are the block checkout's Store API request (`/wc/store/v1/checkout`), one item, Cash on delivery, guest buyer. Ranges are min to max of 15 runs: baseline 460 to 557 ms, sync on 744 to 869 ms, legacy 561 to 638 ms.
+
+With sync on, each order is written to both order stores. A 10-item cart showed about the same extra time, so the cost didn't grow with order size:
+
+| 10 items in the cart | Place order |
+|---|---|
+| HPOS, sync off | 1,296 ms (1,235 to 1,343) |
+| HPOS, compatibility sync on | 1,573 ms (1,508 to 1,654) |
+| HPOS, sync off, measured again | 1,252 ms (1,197 to 1,308) |
 
 ### Checkout recalculation: a slow shipping rate and Debug mode
 

@@ -17,3 +17,6 @@
 {"scenario": "simulated live rate + debug mode", "request": "classic update_order_review", "samples": 15, "median_ms": 552.3, "min_ms": 548.3, "max_ms": 580.4, "median_bytes": 4596, "measured_at": "2026-12-07T14:16:08"}
 {"scenario": "simulated live rate + debug mode", "request": "block cart/update-customer", "samples": 15, "median_ms": 565.8, "min_ms": 560.8, "max_ms": 585.0, "median_bytes": 3299, "measured_at": "2026-12-07T14:16:28"}
 {"scenario": "simulated live rate + debug mode", "request": "block repeat update-customer", "samples": 15, "median_ms": 556.0, "min_ms": 550.9, "max_ms": 566.7, "median_bytes": 3299, "measured_at": "2026-12-07T14:16:56"}
+{"scenario": "baseline, 10 items", "request": "block checkout, 10 items (place order)", "samples": 15, "median_ms": 1296.0, "min_ms": 1234.8, "max_ms": 1343.2, "median_bytes": 935, "measured_at": "2026-12-07T14:24:25"}
+{"scenario": "HPOS sync on, 10 items", "request": "block checkout, 10 items (place order)", "samples": 15, "median_ms": 1572.6, "min_ms": 1508.1, "max_ms": 1654.1, "median_bytes": 935, "measured_at": "2026-12-07T14:25:12"}
+{"scenario": "baseline again, 10 items", "request": "block checkout, 10 items (place order)", "samples": 15, "median_ms": 1252.2, "min_ms": 1197.1, "max_ms": 1308.1, "median_bytes": 935, "measured_at": "2026-12-07T14:25:47"}

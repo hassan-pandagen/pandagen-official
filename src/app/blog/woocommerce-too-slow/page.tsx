@@ -77,7 +77,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath(`/blog/${postId}`),
             datePublished: "2026-03-25",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-07",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -113,7 +113,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-03-25",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-07",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -158,7 +158,7 @@ export default function WooCommerceTooSlowPage() {
                             before buying another plugin or committing to a new architecture.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed against current Google and WooCommerce documentation on August 2, 2026. The add to cart and checkout sections were rechecked against WooCommerce&apos;s docs and source code on October 4, 2026.
+                            Reviewed against current Google and WooCommerce documentation on August 2, 2026. The add to cart and checkout sections were rechecked against WooCommerce&apos;s docs and source code on October 4, 2026. On December 7, 2026 we timed cart and checkout requests on a test store: <a href="#test-store" className={inlineLinkClass}>see what we measured</a>.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -389,7 +389,7 @@ export default function WooCommerceTooSlowPage() {
                             "Separate click responsiveness from the network request and UI update.",
                             "Inspect variation logic, stock checks, pricing rules, bundles and add-on extensions.",
                             "Trace Store API or AJAX requests, database queries and remote dependencies.",
-                            "Check for more than one mini-cart on the page. A theme cart, a slide-out cart plugin and a page-builder cart widget can each refresh fragments on the same click, so the work happens two or three times over.",
+                            "Check for more than one mini-cart on the page. A theme cart, a slide-out cart plugin and a page-builder cart widget each add their own HTML to the add-to-cart response. In our test store a second cart made that response about 3.6 times bigger but added little server time, so check what each cart plugin does on top.",
                             "Check whether analytics or personalization duplicates work after the action.",
                             "Test guest and signed-in states, simple and variable products, and an empty and populated cart.",
                         ]}
@@ -496,6 +496,93 @@ export default function WooCommerceTooSlowPage() {
                             retime the same requests after each change.
                         </li>
                     </ol>
+
+                    <BlogHeader id="test-store">What we measured on a WooCommerce test store</BlogHeader>
+                    <BlogText>
+                        On December 7, 2026 we built a WooCommerce test store and timed the requests above, changing one
+                        setting at a time. It ran WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.3, MariaDB 10.11 and the
+                        Storefront theme in Docker on one laptop, with a guest buyer paying by Cash on delivery. Each
+                        figure is the median of 15 runs, with the fastest and slowest run in brackets. A laptop has no
+                        network delay and no other traffic, so a hosted store&apos;s times will be higher. The finding
+                        is the difference between settings, not the raw speed. The{" "}
+                        <a href="/resources/woocommerce-request-timing.csv" className={inlineLinkClass}>raw results (CSV)</a>{" "}
+                        and{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/woocommerce-request-timing" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>the scripts to rerun the test</a>{" "}
+                        are published.
+                    </BlogText>
+                    {[
+                        {
+                            caption: "Placing an order with HPOS compatibility sync off and on (block checkout, Store API checkout request), measured December 7, 2026",
+                            head: ["Order storage", "Place order, median (range)"],
+                            rows: [
+                                ["HPOS, sync off, 1 item", "488 ms (460 to 557)"],
+                                ["HPOS, compatibility sync on, 1 item", "816 ms (744 to 869)"],
+                                ["Legacy posts table in charge, sync on, 1 item", "591 ms (561 to 638)"],
+                                ["HPOS, sync off, 10 items", "1,296 ms (1,235 to 1,343)"],
+                                ["HPOS, compatibility sync on, 10 items", "1,573 ms (1,508 to 1,654)"],
+                            ],
+                        },
+                        {
+                            caption: "Checkout recalculation with a simulated carrier rate that waits 250 ms, measured December 7, 2026",
+                            head: ["Request", "Flat rate only", "Plus simulated 250 ms carrier rate", "Same, shipping Debug mode on"],
+                            rows: [
+                                ["Classic update_order_review", "47 ms (45 to 73)", "300 ms (296 to 305)", "552 ms (548 to 580)"],
+                                ["Block cart/update-customer, new address", "59 ms (54 to 90)", "312 ms (308 to 321)", "566 ms (561 to 585)"],
+                                ["Block cart/update-customer, same address again", "48 ms (46 to 64)", "51 ms (46 to 65)", "556 ms (551 to 567)"],
+                            ],
+                        },
+                        {
+                            caption: "Add to cart with the theme's mini-cart only, then with a slide-out cart plugin added, measured December 7, 2026",
+                            head: ["Request", "Theme cart only", "Plus slide-out cart"],
+                            rows: [
+                                ["Classic wc-ajax=add_to_cart", "47 ms (44 to 58), 4.5 KB", "55 ms (47 to 89), 16.1 KB"],
+                                ["Classic get_refreshed_fragments", "36 ms (33 to 45), 2.9 KB", "42 ms (37 to 66), 11.3 KB"],
+                                ["Block cart/add-item", "61 ms (56 to 130), 4.1 KB", "62 ms (57 to 100), 4.1 KB"],
+                            ],
+                        },
+                    ].map((t) => (
+                        <div key={t.caption} className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label={t.caption}>
+                            <table className="min-w-[620px] w-full border-collapse border border-stone-300 text-sm">
+                                <caption className="caption-top pb-2 text-left text-sm font-semibold text-stone-700">{t.caption}</caption>
+                                <thead>
+                                    <tr className="bg-stone-100">
+                                        {t.head.map((h) => (
+                                            <th key={h} className="p-3 text-left font-bold border border-stone-300">{h}</th>
+                                        ))}
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {t.rows.map((r) => (
+                                        <tr key={r[0]}>
+                                            {r.map((c, i) => (
+                                                <td key={i} className="p-3 border border-stone-300 align-top">{c}</td>
+                                            ))}
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    ))}
+                    <BlogText>
+                        <strong>HPOS compatibility sync was the largest cost.</strong> With sync on, WooCommerce writes
+                        every order to both the HPOS tables and the old posts tables, and placing an order took about
+                        330 ms longer with one item and about 280 to 320 ms longer with ten. If your store moved to HPOS
+                        and sync is still on, that extra write happens on every order until you turn it off.
+                    </BlogText>
+                    <BlogText>
+                        <strong>Debug mode doubled the cost of a slow shipping rate.</strong> The carrier rate here is
+                        simulated: a shipping method that waits 250 ms, standing in for a live carrier call. With Debug
+                        mode off, sending the same address again reused WooCommerce&apos;s rate cache and skipped the
+                        wait. With Debug mode on, every recalculation took about 500 ms longer than flat rate alone, and
+                        repeating the address didn&apos;t help.
+                    </BlogText>
+                    <BlogText>
+                        <strong>A second mini-cart grew the response more than the wait.</strong> The slide-out cart
+                        plugin (Side Cart for WooCommerce, free) added four HTML fragments to each classic add-to-cart
+                        response, making it about 3.6 times bigger. Server time rose by only 6 to 8 ms on this setup.
+                        The block cart&apos;s Store API response didn&apos;t change, because it returns cart data rather
+                        than HTML.
+                    </BlogText>
 
                     <BlogHeader id="admin">Why is the WooCommerce backend (wp-admin) slow?</BlogHeader>
                     <BlogText>
