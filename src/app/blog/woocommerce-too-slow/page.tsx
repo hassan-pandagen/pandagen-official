@@ -20,9 +20,9 @@ const PageSpeedAnimation = dynamicImport(() => import("@/components/blog/PageSpe
 const postId = "woocommerce-too-slow";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "WooCommerce Too Slow? Fix Checkout and Add to Cart (2026)";
+const title = "WooCommerce Checkout Slow? Causes and Fixes (2026)";
 const description =
-    "Why WooCommerce checkout, add to cart and admin pages slow down, how to measure each layer, and which fixes to try before considering headless or a replacement.";
+    "Why WooCommerce checkout, add to cart and wp-admin slow down, how to time each request in your browser, and which fixes to try before a rebuild.";
 
 export const dynamic = "force-static";
 
@@ -198,7 +198,7 @@ export default function WooCommerceTooSlowPage() {
                         Field data tells you what real customers experienced and can&apos;t tell you why. A lab trace
                         tells you why and can&apos;t tell you how common it is. Backend measurement is the only thing
                         that sees server time, and commerce timing is the only thing that sees whether the order got
-                        placed. Collect all four before deciding anything. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
+                        placed. Collect all four before deciding anything.
                     </p>
                     <div className="my-8 grid gap-4 sm:grid-cols-4">
                         {[
@@ -658,7 +658,7 @@ export default function WooCommerceTooSlowPage() {
                     <BlogHeader id="terms">PandaCodeGen terms and performance acceptance</BlogHeader>
                     <BlogText>
                         PandaCodeGen&apos;s published tiers start at $1,500, $3,500 and $5,000, with custom
-                        scope where needed. A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed.
+                        scope where needed. There&apos;s no minimum project size, and you own the code at the end. A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed.
                         Package discussions may start with 15 calendar days of launch defect support on Starter and 30 on Growth and Scale; support applies only where the accepted project terms record it.
                         A 90-plus score means the pages named in your quote, tested on phone and desktop, passing three
                         times each. That is a test-bench score. It is not

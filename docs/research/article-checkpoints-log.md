@@ -427,3 +427,10 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 | 5 | /blog/shopify-app-costs-real-monthly-bill | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Fshopify-app-costs-real-monthly-bill) | |
 | 6 | /blog/webflow-true-cost | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Fwebflow-true-cost) | |
 | 7 | /blog/shopify-store-speed-optimization | [Inspect](https://search.google.com/search-console/inspect?resource_id=sc-domain%3Apandacodegen.com&id=https%3A%2F%2Fwww.pandacodegen.com%2Fblog%2Fshopify-store-speed-optimization) | |
+
+## 7 Dec 2026: blog audit batch 1, post 8 of 15: /blog/woocommerce-too-slow
+
+- Baseline (GSC 7 Sep to 6 Dec 2026): 1,402 impressions, 3 clicks, average position 32.2. Indexed, last crawled 29 Nov. Top queries: "woocommerce checkout slow" 189 at 42.9; "woocommerce add to cart slow" 72 at 28.8; "why is woocommerce so slow" 51 at 33.3; "woocommerce backend very slow" 16 at 24.1; "woocommerce performance" 21 at 6.6. Volumes (seodata.dev, US): speed up woocommerce 70; woocommerce optimization 50 ($16.71 CPC); speed up woocommerce backend 30 ($16.66); woocommerce checkout slow 20; woocommerce add to cart slow 20.
+- Tothbot review: rank problem, not CTR; title should lead with the searched phrase; add backend FAQs; keep the 2023 release dates (correct history); keep URL and 2026 label; benchmark of request timings is the information-gain upgrade.
+- Changed: title "WooCommerce Too Slow? Fix Checkout and Add to Cart (2026)" to "WooCommerce Checkout Slow? Causes and Fixes (2026)"; new meta description; two FAQs from the page's own wp-admin section; $1,500 pitch sentence moved out of the evidence paragraph into the terms section; server requirements FAQ rechecked 7 Dec 2026 (unchanged, adds "tested up to PHP 8.4"). lastModified not bumped (title and FAQ only).
+- Next: local request-timing benchmark (owner approved 7 Dec), then decide on a paid-host rerun. Check back 21 Dec and 4 Jan 2027.
