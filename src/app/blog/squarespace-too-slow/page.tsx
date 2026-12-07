@@ -228,12 +228,10 @@ export default function SquarespaceTooSlowPage() {
                     </BlogText>
                     <div data-speakable="true">
                         <BlogText>
-                            The last one on that list deserves its own test, because it is the one most advice blurs.{" "}
-                            <strong>Editor lag affects you. Site slowness affects your visitors.</strong> A visitor
-                            never loads the Squarespace dashboard, so a laggy editor changes nothing about what a
-                            customer experiences. Separate them in two minutes: open the published URL in a private
-                            window, signed out, on a different device or network. If that loads acceptably and only the
-                            editor drags, nothing else on this page applies to your problem.
+                            If only the Squarespace editor drags, open the published URL in a private window, signed
+                            out, on another device. Visitors never load the editor, so if that page loads well, nothing
+                            else here applies. The same check is covered step by step in{" "}
+                            <Link href="/blog/wix-too-slow#editor-or-site" className={inlineLinkClass}>editor lag vs a slow site on Wix</Link>.
                         </BlogText>
                     </div>
                     <InsightBox variant="info" label="Why there is no platform score ceiling here">
