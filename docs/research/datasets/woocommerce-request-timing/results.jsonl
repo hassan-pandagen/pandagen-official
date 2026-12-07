@@ -1,0 +1,19 @@
+{"scenario": "baseline", "request": "classic add_to_cart", "samples": 15, "median_ms": 47.2, "min_ms": 43.5, "max_ms": 57.7, "median_bytes": 4521, "measured_at": "2026-12-07T14:13:29"}
+{"scenario": "baseline", "request": "classic get_refreshed_fragments", "samples": 15, "median_ms": 36.3, "min_ms": 33.1, "max_ms": 45.2, "median_bytes": 2901, "measured_at": "2026-12-07T14:13:31"}
+{"scenario": "baseline", "request": "block cart/add-item", "samples": 15, "median_ms": 60.9, "min_ms": 56.0, "max_ms": 129.9, "median_bytes": 4086, "measured_at": "2026-12-07T14:13:34"}
+{"scenario": "baseline", "request": "classic update_order_review", "samples": 15, "median_ms": 47.0, "min_ms": 45.1, "max_ms": 73.1, "median_bytes": 4116, "measured_at": "2026-12-07T14:13:37"}
+{"scenario": "baseline", "request": "block cart/update-customer", "samples": 15, "median_ms": 59.3, "min_ms": 54.3, "max_ms": 89.5, "median_bytes": 2922, "measured_at": "2026-12-07T14:13:40"}
+{"scenario": "baseline", "request": "block repeat update-customer", "samples": 15, "median_ms": 47.9, "min_ms": 46.0, "max_ms": 64.4, "median_bytes": 2922, "measured_at": "2026-12-07T14:13:44"}
+{"scenario": "baseline", "request": "block checkout (place order)", "samples": 15, "median_ms": 488.2, "min_ms": 459.9, "max_ms": 556.6, "median_bytes": 935, "measured_at": "2026-12-07T14:13:54"}
+{"scenario": "second mini-cart", "request": "classic add_to_cart", "samples": 15, "median_ms": 54.6, "min_ms": 46.9, "max_ms": 89.2, "median_bytes": 16122, "measured_at": "2026-12-07T14:14:03"}
+{"scenario": "second mini-cart", "request": "classic get_refreshed_fragments", "samples": 15, "median_ms": 42.2, "min_ms": 36.5, "max_ms": 65.8, "median_bytes": 11301, "measured_at": "2026-12-07T14:14:05"}
+{"scenario": "second mini-cart", "request": "block cart/add-item", "samples": 15, "median_ms": 62.4, "min_ms": 56.8, "max_ms": 100.0, "median_bytes": 4086, "measured_at": "2026-12-07T14:14:09"}
+{"scenario": "HPOS sync on", "request": "block checkout (place order)", "samples": 15, "median_ms": 815.7, "min_ms": 744.4, "max_ms": 869.4, "median_bytes": 935, "measured_at": "2026-12-07T14:14:37"}
+{"scenario": "legacy order storage, sync on", "request": "block checkout (place order)", "samples": 15, "median_ms": 591.4, "min_ms": 560.5, "max_ms": 637.7, "median_bytes": 935, "measured_at": "2026-12-07T14:14:53"}
+{"scenario": "baseline again", "request": "block checkout (place order)", "samples": 15, "median_ms": 489.0, "min_ms": 453.3, "max_ms": 515.3, "median_bytes": 935, "measured_at": "2026-12-07T14:15:09"}
+{"scenario": "simulated live rate", "request": "classic update_order_review", "samples": 15, "median_ms": 299.5, "min_ms": 296.0, "max_ms": 304.9, "median_bytes": 4596, "measured_at": "2026-12-07T14:15:24"}
+{"scenario": "simulated live rate", "request": "block cart/update-customer", "samples": 15, "median_ms": 311.5, "min_ms": 308.1, "max_ms": 320.8, "median_bytes": 3299, "measured_at": "2026-12-07T14:15:35"}
+{"scenario": "simulated live rate", "request": "block repeat update-customer", "samples": 15, "median_ms": 51.0, "min_ms": 46.2, "max_ms": 65.1, "median_bytes": 3299, "measured_at": "2026-12-07T14:15:47"}
+{"scenario": "simulated live rate + debug mode", "request": "classic update_order_review", "samples": 15, "median_ms": 552.3, "min_ms": 548.3, "max_ms": 580.4, "median_bytes": 4596, "measured_at": "2026-12-07T14:16:08"}
+{"scenario": "simulated live rate + debug mode", "request": "block cart/update-customer", "samples": 15, "median_ms": 565.8, "min_ms": 560.8, "max_ms": 585.0, "median_bytes": 3299, "measured_at": "2026-12-07T14:16:28"}
+{"scenario": "simulated live rate + debug mode", "request": "block repeat update-customer", "samples": 15, "median_ms": 556.0, "min_ms": 550.9, "max_ms": 566.7, "median_bytes": 3299, "measured_at": "2026-12-07T14:16:56"}

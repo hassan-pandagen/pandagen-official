@@ -1,0 +1,37 @@
+# Local WooCommerce test store for the request-timing benchmark (7 Dec 2026).
+# One laptop, no network latency: results are only valid as differences between runs.
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_ROOT_PASSWORD: bench
+      MARIADB_DATABASE: wp
+      MARIADB_USER: wp
+      MARIADB_PASSWORD: wp
+    volumes: [db:/var/lib/mysql]
+  wp:
+    image: wordpress:php8.3-apache
+    depends_on: [db]
+    ports: ["8089:80"]
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: wp
+      WORDPRESS_DB_NAME: wp
+      WORDPRESS_CONFIG_EXTRA: "define('WP_MEMORY_LIMIT','256M');"
+    volumes: [site:/var/www/html]
+  cli:
+    image: wordpress:cli-php8.3
+    depends_on: [db, wp]
+    user: "33:33"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: wp
+      WORDPRESS_DB_NAME: wp
+    volumes: [site:/var/www/html, ./:/bench:ro]
+    entrypoint: ["wp"]
+    profiles: [cli]
+volumes:
+  db:
+  site:
