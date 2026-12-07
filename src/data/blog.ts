@@ -1384,8 +1384,8 @@ export const blogPosts: BlogPost[] = [
     id: "wix-too-slow",
     cardStat: "2 views",
     cardStatLabel: "Field and lab checks to run",
-    title: "Wix Website Too Slow? A 2026 Diagnostic and Fix Guide",
-    excerpt: "Use Wix field data and controlled lab tests to isolate media, fonts, apps, custom code, third parties, redirects and platform-controlled work before deciding to optimize or migrate.",
+    title: "Why Is Wix So Slow? Causes and Fixes (2026)",
+    excerpt: "A slow Wix site usually comes down to media, fonts, apps and third-party scripts. How to tell editor lag from a slow site, find the cause and fix it inside Wix.",
     category: "Wix",
     readTime: "11 min",
     date: "Apr 10",
@@ -1393,13 +1393,14 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'speed',
-    lastModified: "2026-10-09",
+    lastModified: "2026-12-07",
     faqs: [
-      { question: "Why is my Wix website slow?", answer: "Possible causes include heavy pages, media, fonts, animation, apps, custom code, third parties, redirects, consent state and platform-controlled work. Segment Wix field data where available and reproduce the affected route with controlled lab tests before assigning a cause." },
+      { question: "Why is Wix so slow?", answer: "A slow published Wix site usually comes down to what's on the page: large images and video, extra fonts and animations, and apps and third-party scripts. Wix's own guidance says to limit the apps and widgets on each page and remove code that doesn't provide clear value. If only the editor is slow, that's the builder in your browser, not what visitors get." },
+      { question: "How do I speed up a Wix site?", answer: "Resize images and cut media you don't need above the fold, reduce font families and weights, remove apps, widgets and scripts that don't earn their place, and simplify heavy sections and effects. Make one change at a time and recheck in Wix's Site Speed dashboard, which shows data once a site has 10 or more sessions in the last 7 days." },
       { question: "What PageSpeed score does a Wix site get?", answer: "There is no defensible universal Wix score. Lighthouse results vary by URL, content, device, network, test version and run. Use field Core Web Vitals for real-user experience where data exists and repeat lab tests under recorded conditions for diagnosis." },
       { question: "Can I fix Wix speed without leaving the platform?", answer: "Often, depending on the measured cause. Optimize media and fonts, remove unnecessary apps and third parties, review custom code and animation, simplify heavy pages and retest. Platform-controlled work may remain, but migration is not the automatic first step." },
       { question: "How much does it cost to migrate from Wix?", answer: "PandaCodeGen planning tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale. Final price depends on pages, templates, CMS data, commerce, apps, design, integrations, SEO, accessibility, QA, launch and support. No speed or payback outcome is automatic." },
-      { question: "Will I lose my Google rankings when I leave Wix?", answer: "Leaving Wix changes the URL shape for most pages, so the redirect map is the job, not a detail of it. Crawl the live site and pull Search Console before you design the new structure. A brief dip while search engines reprocess is expected; what is not expected is a page with no destination, and that is entirely within your control." },
+      { question: "Will I lose my Google rankings when I leave Wix?", answer: "Leaving Wix changes the URL shape for most pages, so the redirect map is the job, not a detail of it. Crawl the live site and pull Search Console before you design the new structure. After launch, check Search Console's page indexing report for 404s and dropped pages every week until the old addresses are processed. Every old page having a destination is fully within your control." },
     ]
   },
   {

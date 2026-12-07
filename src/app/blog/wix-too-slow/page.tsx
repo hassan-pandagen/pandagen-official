@@ -17,9 +17,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "wix-too-slow";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Why Is My Wix Site So Slow? A 2026 Measurement and Fix Guide";
+const title = "Why Is Wix So Slow? Causes and Fixes (2026)";
 const description =
-    "Diagnose a slow Wix site with real-user and lab data, fix media, fonts, apps, scripts and layout, then decide whether moving off Wix is justified.";
+    "A slow Wix site usually comes down to media, fonts, apps and third-party scripts. How to tell editor lag from a slow site, find the cause and fix it inside Wix.";
 
 export const dynamic = "force-static";
 
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-10",
-        modifiedTime: "2026-10-09T00:00:00-05:00",
+        modifiedTime: "2026-12-07T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wix-too-slow")],
@@ -64,7 +64,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/wix-too-slow"),
             description,
             datePublished: "2026-04-10",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-07",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -128,13 +128,15 @@ export default function WixTooSlowPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Wix performance</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Why Is My Wix Site So Slow? <span className="italic text-cognac">Measure Before Migrating</span>
+                            Why Is Wix So Slow? <span className="italic text-cognac">Causes and Fixes</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Wix speed varies page by page. It depends on your content, who is visiting, which apps you run, what scripts load and how the page is designed. Use the
-                            property&apos;s real-user and lab evidence to identify the slow layer before paying for a fix.
+                            A slow Wix site usually comes down to what&apos;s on the page: large images and video, extra fonts
+                            and animations, and apps and third-party scripts that load on pages that don&apos;t use them. Wix&apos;s
+                            Site Speed dashboard shows which pages are slow for real visitors, and your browser&apos;s Network
+                            panel shows what loads there, so you can find the cause in a few minutes before paying for a fix or a move.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Reviewed against current Wix and Google documentation on October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Wix&apos;s Site Speed dashboard and Core Web Vitals guidance rechecked December 7, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="wix-too-slow" />
@@ -173,11 +175,10 @@ export default function WixTooSlowPage() {
                     <BlogHeader id="editor-or-site">First: is the site slow, or is the editor slow?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            These are different problems with different fixes, and most advice on this question blends
-                            them. <BlogHighlight>Editor lag affects you. Site slowness affects your visitors.</BlogHighlight>{" "}
-                            A laggy Wix Editor or Wix Studio while you are building changes nothing about what a
-                            customer experiences, because visitors never load the editor. They load the published
-                            site.
+                            Many &quot;why is Wix so slow&quot; searches are about the builder, not the website.{" "}
+                            <BlogHighlight>Visitors never load the Wix Editor or Wix Studio; they load the published site.</BlogHighlight>{" "}
+                            So a builder that drags while you edit tells you nothing about what a customer gets, and
+                            the fixes for the two problems don&apos;t overlap.
                         </BlogText>
                     </div>
                     <BlogText>
@@ -212,13 +213,6 @@ export default function WixTooSlowPage() {
                             "Save the report date, tool version and release state.",
                         ]}
                     />
-                    <InsightBox variant="info" label="Why there is no platform average here">
-                        We do not publish a single average speed figure for Wix sites. Any such number depends entirely
-                        on which sites were sampled, their templates, apps, media weight and traffic, and a figure
-                        produced without a stated sample and method is not one you should plan around. Measure your own
-                        site with field data from the Chrome UX Report and a controlled lab run, and compare it against
-                        itself over time rather than against a platform-wide claim.
-                    </InsightBox>
                     <BlogText>
                         If the difference between field and lab evidence is new to you,{" "}
                         <Link href="/blog/core-web-vitals-explained" className={inlineLinkClass}>Core Web Vitals explained</Link>{" "}
@@ -255,17 +249,15 @@ export default function WixTooSlowPage() {
                             "Platform-controlled behavior that the site owner cannot change directly.",
                         ]}
                     />
-                    <BlogText>
-                        These are hypotheses until a trace or controlled change supports them. A visible Wix script is
-                        not automatically waste, and an app count is not a performance diagnosis.
-                    </BlogText>
 
                     <BlogHeader id="apps">The app pattern worth checking first</BlogHeader>
                     <BlogText>
                         The finding worth ruling out first on a slow Wix site is not one heavy page. It is a set of apps that
-                        each load on <em>every</em> page, whether or not the feature is visible there. A chat widget that
-                        nobody opens still ships its JavaScript on your product pages. A booking app loads scheduling code
-                        on your About page. Individually each is small; stacked, they set a floor you cannot optimize below while they remain installed.
+                        each load on <em>every</em> page, whether or not the feature is visible there. A chat widget installed
+                        site-wide can load its script on product pages where nobody opens it, and a booking app can load
+                        scheduling code on your About page. Wix&apos;s own Core Web Vitals guidance says to limit the
+                        number of apps and widgets on each page and to remove third-party code that doesn&apos;t provide
+                        clear value.
                     </BlogText>
                     <BlogList
                         items={[
