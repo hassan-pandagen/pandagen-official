@@ -1634,8 +1634,8 @@ export const blogPosts: BlogPost[] = [
     id: "gohighlevel-website-speed",
     cardStat: "3 runs",
     cardStatLabel: "Per agreed page and mobile or desktop test profile",
-    title: "GoHighLevel Site Slow? Diagnose and Fix It in 2026",
-    excerpt: "A measured workflow for PageSpeed, Core Web Vitals, in-platform fixes and deciding whether a hybrid frontend is justified.",
+    title: "HighLevel Site Slow? How to Speed Up GoHighLevel (2026)",
+    excerpt: "How to speed up a HighLevel (GoHighLevel) site: the two built-in speed settings, nine in-platform fixes, how to test your page, and when a hybrid frontend is justified.",
     category: "GoHighLevel",
     readTime: "23 min",
     date: "Mar 22",
@@ -1643,7 +1643,7 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'performance',
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-07",
     faqs: [
       { question: "What PageSpeed score does a typical GoHighLevel site get?", answer: "HighLevel's own troubleshooting guide (modified 25 September 2026) says a well-optimized GoHighLevel page typically scores above 80 on mobile and above 95 on desktop, including pages with tracking codes and high-resolution images. That's HighLevel's figure, not one we measured, and results still vary by page, custom code, media, third parties, device and network, so compare your own pages against it with at least three runs each." },
       { question: "Does a low mobile Lighthouse score directly hurt rankings?", answer: "Lighthouse is a lab diagnostic, not a direct ranking grade. Google uses Core Web Vitals in its ranking systems but says good scores don't guarantee top rankings and relevance remains fundamental. Review field data, search output, content and the rest of the page experience." },
@@ -1653,8 +1653,8 @@ export const blogPosts: BlogPost[] = [
       { question: "Can I migrate one funnel first?", answer: "Yes, if DNS, routing, attribution, consent and CRM behavior allow a safe split. Define the pilot URL, traffic, integration tests, success criteria, rollback, and the evidence that would justify the next phase." },
       { question: "Will custom form submissions reach HighLevel pipelines?", answer: "They can, through a supported, scoped integration. Test authentication, validation, spam controls, duplicate settings, field mapping, the specific workflow trigger, errors, retries and notifications. A contact appearing in HighLevel doesn't prove the whole pipeline works." },
       { question: "Does PandaCodeGen guarantee 90+ PageSpeed?", answer: "A 90+ Lighthouse target applies only when accepted project terms name representative pages, mobile and desktop profiles, the exact environment, three passing runs per page and profile, exclusions and remedy. It is not a ranking, lead, conversion or revenue guarantee." },
-      { question: "Are GoHighLevel websites good for SEO?", answer: "HighLevel sites are indexable and can rank. The platform doesn't block search engines, and it gives you control of titles, descriptions, URLs, headings and alt text. What it constrains is the delivery layer. That's what Core Web Vitals pick up, and they're one input among many, not the deciding one. Most HighLevel sites that underperform in search are losing on thin pages, one landing page trying to rank for everything, no internal linking and no topical depth, not on speed. Those are content decisions, and you can fix them without changing platform." },
-      { question: "How do I make GoHighLevel faster?", answer: "Start with HighLevel's own controls: enable Optimize Javascript and Image optimization in funnel settings, use native HighLevel forms instead of third-party embeds, and reuse blocks with Global Sections so headers, footers and CTAs aren't duplicated. Then resize and compress images before you upload them (HighLevel's troubleshooting FAQ, read October 4, 2026, puts above-the-fold images at under 200 KB), check tracking code and custom code elements for third-party scripts, move forms, calendars, review widgets and maps below the fold, remove unused sections, duplicate mobile or desktop blocks and inherited template code, reduce font variants, and defer or replace heavy embeds such as chat and calendars. Retest forms, calendars, attribution and consent after every change, and measure the same route under the same test profile before and after, so you know what moved." },
+      { question: "Are GoHighLevel websites good for SEO?", answer: "Yes. HighLevel sites are indexable and can rank, and you control titles, descriptions, URLs, headings and alt text. Speed is one input among many. What usually holds a HighLevel site back is thin content and weak internal linking, which you can fix without changing platform; the SEO section above has the detail." },
+      { question: "How do I make GoHighLevel faster?", answer: "Switch on Optimize JavaScript and Image optimization in your funnel or website settings, then make the page lighter: smaller above-the-fold images, fewer tracking scripts and embeds, fewer font weights and no unused sections. The nine steps above, taken from HighLevel's own guides, go in order. Retest the same page after each change, and check that forms, calendars and tracking still work." },
     ]
   },
   {

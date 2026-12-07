@@ -20,9 +20,9 @@ const PageSpeedAnimation = dynamicImport(() => import("@/components/blog/PageSpe
 const postId = "gohighlevel-website-speed";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = "https://www.pandacodegen.com/blog/gohighlevel-website-speed";
-const title = "GoHighLevel Site Slow? Diagnose and Fix It in 2026";
+const title = "HighLevel Site Slow? How to Speed Up GoHighLevel (2026)";
 const description =
-    "A measured GoHighLevel performance workflow covering PageSpeed, Core Web Vitals, in-platform fixes and the evidence required before replacing the frontend.";
+    "How to speed up a HighLevel (GoHighLevel) site: the two built-in speed settings, nine in-platform fixes, how to test your page, and when replacing the frontend is worth it.";
 
 export const dynamic = "force-static";
 
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-22",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-07",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/gohighlevel-website-speed")],
@@ -89,7 +89,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/gohighlevel-website-speed"),
             datePublished: "2026-03-22",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-07",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -125,7 +125,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath("/blog/gohighlevel-website-speed") },
             datePublished: "2026-03-22",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-07",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -158,16 +158,17 @@ export default function HighLevelSpeedGuide() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">GoHighLevel performance</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            GoHighLevel Site Slow? <span className="italic text-cognac">Diagnose Before You Rebuild</span>
+                            HighLevel Site Slow? <span className="italic text-cognac">How to Speed Up GoHighLevel</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Three things decide how fast a GoHighLevel page loads, and you can check all three on your
-                            own page in about five minutes: how much of the content arrives as HTML before any
+                            HighLevel speed optimization starts with what&apos;s on your page: images, fonts, embeds
+                            and third-party scripts, which you can fix inside the builder. If a Go High Level page is
+                            still slow after that, we check three things on the platform side, and you can check them
+                            on your own page in about five minutes: how much of the content arrives as HTML before any
                             JavaScript runs, how much script loads whatever the page contains, and whether the
-                            response is cached at the edge. Your images, fonts and third-party scripts count too, and
-                            you can fix those inside HighLevel. The first three are in the platform&apos;s hands, not
-                            yours. GoHighLevel sites don&apos;t share one PageSpeed score, so measure your own route
-                            instead of trusting a quoted range.
+                            response is cached at the edge. Those three are in the platform&apos;s hands, not yours.
+                            GoHighLevel sites don&apos;t share one PageSpeed score, so measure your own route instead
+                            of trusting a quoted range.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Reviewed August 3, 2026 against current Google, Chrome and HighLevel primary guidance. HighLevel&apos;s speed guidance rechecked October 4, 2026.
@@ -182,7 +183,7 @@ export default function HighLevelSpeedGuide() {
                         name="Hassan Jamal"
                         role="Co-founder and Lead Engineer"
                         postId="gohighlevel-website-speed" published="2026-03-22"
-                        readTime="11 min read"
+                        readTime="23 min read"
                         bio="Hassan is PandaCodeGen's co-founder and lead engineer. He runs repeatable performance diagnostics and builds hybrid frontends that keep HighLevel as the CRM while the public site is served as custom Next.js."
                         linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                     />
@@ -197,7 +198,7 @@ export default function HighLevelSpeedGuide() {
                             Most of what makes a GoHighLevel page slow is your own content, and you can fix it without
                             leaving the builder. What you can&apos;t change is how the platform renders and delivers the
                             page. Work the fixable half first, measure your own routes against HighLevel&apos;s own published benchmark (above 80 on mobile, above 95 on desktop), and
-                            only cost a frontend replacement once the causes left are the ones you don&apos;t control. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
+                            only cost a frontend replacement once the causes left are the ones you don&apos;t control.
                         </p>
                         <ul className="space-y-3 text-sm leading-relaxed text-stone-700">
                             <li><strong>Why is my GoHighLevel site slow?</strong> Usually because of what&apos;s on the page, not what HighLevel does with it: oversized images, a page built from stacked sections, animations and hidden blocks, and third-party scripts sitting on the critical path. HighLevel documents all three itself, and they&apos;re yours to fix. What&apos;s left after that is architectural, and that part is real: content that arrives only after JavaScript runs, a bundle built to serve every possible page and not yours in particular, and per-request assembly instead of edge caching all delay the largest paint.</li>
@@ -298,6 +299,20 @@ export default function HighLevelSpeedGuide() {
                         the test profile below, three runs at a time.
                     </InsightBox>
 
+                    <BlogHeader id="test-your-page">How to test your HighLevel page</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            To test a HighLevel page, run its public URL through Google&apos;s PageSpeed Insights on
+                            mobile three times, and note the score, the LCP time and the LCP element each time.
+                            HighLevel&apos;s own guide also points to GTmetrix. Our{" "}
+                            <Link href="/free-audit" className={sourceLinkClass}>free website audit</Link>{" "}
+                            runs the same Lighthouse mobile test and also checks whether your headline and body copy
+                            are in the page&apos;s HTML, the first of the platform-side checks below. It needs no
+                            signup. No outside tool can see inside HighLevel&apos;s builder, so these tell you what
+                            loads, not which setting caused it.
+                        </BlogText>
+                    </div>
+
                     <BlogHeader id="record-a-defensible-test-profile">Record a defensible test profile</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
@@ -324,10 +339,17 @@ export default function HighLevelSpeedGuide() {
                     </BlogText>
 
                     <BlogQuote>
-                        Three things decide how fast a HighLevel page loads, and you can check all three yourself in about five minutes.
+                        Fix what&apos;s on the page first. Three checks then show what&apos;s left in HighLevel&apos;s hands.
                     </BlogQuote>
 
                     <BlogHeader id="architecture">What you control on a HighLevel page, and what you don&apos;t</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            You control the images, fonts, layout, embeds and third-party scripts on a HighLevel page.
+                            HighLevel controls how the page is rendered, cached and delivered, and gives you no
+                            setting for that.
+                        </BlogText>
+                    </div>
                     <BlogText>
                         Most GoHighLevel speed advice stops at images and scripts. Those count, and they&apos;re yours
                         to fix. The rest of a load time comes from how the platform renders and delivers the page,
@@ -395,7 +417,7 @@ export default function HighLevelSpeedGuide() {
                             "Retest forms, calendars, attribution and consent after every performance change.",
                         ]}
                     />
-                    <h3 id="speed-up-step-by-step" className="mt-10 mb-4 text-2xl font-bold text-charcoal">How to speed up a GoHighLevel website, step by step</h3>
+                    <h3 id="speed-up-step-by-step" className="mt-10 mb-4 text-2xl font-bold text-charcoal">How to speed up a HighLevel website, step by step</h3>
                     <div data-speakable="true">
                         <BlogText>
                             To speed up a GoHighLevel website, switch on HighLevel&apos;s two speed settings, then make
@@ -579,7 +601,7 @@ export default function HighLevelSpeedGuide() {
                     <BlogHeader id="migration-and-acceptance-controls">Migration and acceptance controls</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            A hybrid build fails at the integration boundary, not at the page, so acceptance has to test the funnel and not the render. Five controls cover that. Contact fields, duplicate handling, workflows, calendars and error behavior all need naming in the scope, because the business runs on those.
+                            If you replace the frontend, test that every form, calendar and workflow still reaches HighLevel, not only that the pages load fast. A hybrid build fails where the new site hands data to HighLevel, so acceptance has to test the funnel. Five controls cover that. Contact fields, duplicate handling, workflows, calendars and error behavior all need naming in the scope, because the business runs on those.
                         </BlogText>
                     </div>
                     <BlogList
@@ -616,7 +638,8 @@ export default function HighLevelSpeedGuide() {
                         <h2 className="mb-3 font-serif text-3xl">Get your GoHighLevel migration plan</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
                             We&apos;ll benchmark representative routes, find the work you can control, test the native
-                            fixes, and scope a hybrid frontend only when the evidence supports it.
+                            fixes, and scope a hybrid frontend only when the evidence supports it. If it does, ours is
+                            a fixed price from $1,500 with no minimum project size, and you own the code at the end.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">
                             Book a 15-min call <ArrowRight className="h-4 w-4" />
