@@ -154,7 +154,7 @@ export default function SquarespaceTooSlowPage() {
                             after each change, and treat the platform as the limit only once those four are gone.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Squarespace&apos;s speed and export guidance rechecked December 7, 2026. Google documentation last reviewed October 8, 2026.
+                            Squarespace&apos;s speed and export guidance rechecked December 7, 2026. Google documentation last reviewed October 8, 2026. On December 7, 2026 we also measured 26 live Squarespace home pages: <a href="#sample" className={inlineLinkClass}>see how heavy they were</a>.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -287,6 +287,112 @@ export default function SquarespaceTooSlowPage() {
                         them has an explanation before you measure anything, and the 60-block ceiling in particular
                         catches long single-page designs that look fine in the editor and load nothing like it.
                         Use a network trace to confirm which content actually matters on the real route.
+                    </BlogText>
+                    <BlogHeader id="sample">How heavy are real Squarespace sites? We measured 26</BlogHeader>
+                    <BlogText>
+                        On December 7, 2026 we measured 26 live Squarespace home pages against those budgets. We found
+                        them by searching for &ldquo;powered by squarespace&rdquo; with 12 types of small business in
+                        the US, and kept a site only if its own HTML carried Squarespace&apos;s markers. Each home page
+                        got one Google PageSpeed Insights run on mobile (Lighthouse 13.6). Page weight is the total
+                        bytes transferred for every request the page made, including third-party scripts and fonts, as
+                        Lighthouse reports it; Squarespace doesn&apos;t say exactly how it measures its 5 MB, so treat
+                        the comparison as close, not exact. Blocks are the elements marked 
+                        <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">sqs-block</code> in the
+                        page&apos;s HTML. An image counts as over 500 KB when the file the page requested was larger
+                        than 512,000 bytes as transferred.
+                    </BlogText>
+                    <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Squarespace budget results">
+                        <table className="min-w-[560px] w-full border-collapse border border-stone-300 text-sm">
+                            <caption className="caption-top pb-2 text-left text-sm font-semibold text-stone-700">26 live Squarespace home pages against Squarespace&apos;s own page budgets, measured December 7, 2026</caption>
+                            <thead>
+                                <tr className="bg-stone-100">
+                                    <th className="p-3 text-left font-bold border border-stone-300">Squarespace guidance</th>
+                                    <th className="p-3 text-left font-bold border border-stone-300">Home pages over it</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {[
+                                    ["Keep each page to 5 MB or less", "9 of 26"],
+                                    ["1 MB is the safest size for cellular connections", "26 of 26 (none met it)"],
+                                    ["No more than 60 blocks per page", "11 of 26"],
+                                    ["Keep images below 500 KB", "8 of 26 had at least one larger image"],
+                                ].map(([g, n]) => (
+                                    <tr key={g}>
+                                        <td className="p-3 border border-stone-300">{g}</td>
+                                        <td className="p-3 border border-stone-300">{n}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        The median home page weighed 4.09 MB and had 48.5 blocks. None of the 26 got under the 1 MB
+                        Squarespace calls safest for cellular, which is guidance rather than a limit, and about a third
+                        went past the 5 MB it asks for. The three law firm sites were the lightest (1.5 to 1.9 MB), and
+                        their scores of 61 to 64 were among the highest; three sites is too few to say anything about
+                        law firms in general, and the best score, 70, went to a 2.25 MB page.
+                    </BlogText>
+                    <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Per-site Squarespace results">
+                        <table className="min-w-[680px] w-full border-collapse border border-stone-300 text-sm">
+                            <caption className="caption-top pb-2 text-left text-sm font-semibold text-stone-700">Each home page, by business type only, measured December 7, 2026</caption>
+                            <thead>
+                                <tr className="bg-stone-100">
+                                    {["Site", "Business type", "Page weight (MB)", "Blocks", "Largest image (KB)", "Images over 500 KB", "Mobile score"].map((h) => (
+                                        <th key={h} className="p-3 text-left font-bold border border-stone-300">{h}</th>
+                                    ))}
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {[
+                                ["S01", "photographer", "4.07", "127", "102", "0", "41"],
+                                ["S02", "photographer", "5.91", "30", "859", "2", "59"],
+                                ["S03", "photographer", "3.38", "67", "196", "0", "51"],
+                                ["S04", "restaurant", "8.73", "69", "372", "0", "42"],
+                                ["S05", "restaurant", "5.80", "47", "310", "0", "44"],
+                                ["S06", "therapist", "8.31", "63", "112", "0", "38"],
+                                ["S07", "therapist", "3.44", "76", "589", "1", "41"],
+                                ["S08", "therapist", "3.85", "43", "783", "1", "47"],
+                                ["S09", "architect", "2.64", "49", "101", "0", "53"],
+                                ["S10", "architect", "3.20", "27", "81", "0", "46"],
+                                ["S11", "architect", "7.62", "51", "235", "0", "41"],
+                                ["S12", "bakery", "4.07", "63", "204", "0", "50"],
+                                ["S13", "bakery", "10.10", "95", "569", "1", "29"],
+                                ["S14", "law firm", "1.86", "14", "274", "0", "61"],
+                                ["S15", "law firm", "1.65", "13", "54", "0", "64"],
+                                ["S16", "law firm", "1.48", "11", "146", "0", "62"],
+                                ["S17", "wedding planner", "4.20", "45", "540", "1", "42"],
+                                ["S18", "wedding planner", "2.80", "37", "127", "0", "50"],
+                                ["S19", "wedding planner", "4.51", "72", "139", "0", "37"],
+                                ["S20", "hair salon", "4.10", "100", "906", "1", "44"],
+                                ["S21", "hair salon", "3.78", "73", "452", "0", "42"],
+                                ["S22", "dentist", "6.48", "72", "313", "0", "25"],
+                                ["S23", "nonprofit", "5.39", "44", "525", "1", "33"],
+                                ["S24", "interior designer", "5.22", "28", "803", "1", "37"],
+                                ["S25", "interior designer", "4.14", "48", "120", "0", "45"],
+                                ["S26", "interior designer", "2.25", "11", "343", "0", "70"],
+                                ].map((r) => (
+                                    <tr key={r[0]}>
+                                        {r.map((c, i) => (
+                                            <td key={i} className="p-3 border border-stone-300">{c}</td>
+                                        ))}
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        What this sample can&apos;t tell you: the sites were found through search, not picked at
+                        random, and sites that print &ldquo;Powered by Squarespace&rdquo; may differ from those that
+                        don&apos;t. It covers home pages only, with one run each. We counted font files, not font
+                        families, so it says nothing about Squarespace&apos;s two-font rule. PageSpeed&apos;s lab load
+                        time (LCP) had a median of 15.5 seconds, but that&apos;s on a simulated slow mobile connection,
+                        and we use the median so one 41-second outlier doesn&apos;t skew it. Only 5 of the 26 had
+                        real-visitor data from Google, all site-wide, and their 75th-percentile LCP was 2.1 to 3.2
+                        seconds. The{" "}
+                        <a href="/resources/squarespace-page-budgets.csv" className={inlineLinkClass}>raw results (CSV)</a>{" "}
+                        and{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/squarespace-page-budgets" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>the method and script</a>{" "}
+                        are published; no site is named.
                     </BlogText>
                     <BlogHeader id="speed-up">How to speed up a Squarespace website</BlogHeader>
                     <BlogText>
