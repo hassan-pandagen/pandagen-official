@@ -25,7 +25,7 @@ First-party data for /blog/wix-too-slow.
 | Third-party JS on the home page, median | 145 KB; more than Wix's own on 3 |
 | Home pages with no third-party JS | 22 |
 | Same third-party domain on both pages | 27 (Google Tag Manager 19, facebook.net 6, doubleclick.net 6) |
-| Third-party JS on the home page only | 10 |
+| Third-party JS on the home page only (no third-party script on the inner page) | 10 |
 | Home page LCP element | image 52, text 7 |
 | Home page weight, median | 3.0 MB; 12 over 5 MB |
 | Mobile performance score, median | 75 (30 to 100) |

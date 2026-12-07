@@ -309,7 +309,9 @@ export default function WixTooSlowPage() {
                         code and installed Wix apps. Some of it may come from apps an owner could remove. Two pages
                         aren&apos;t a whole site, and each page got one run. Business types are uneven, so we make no
                         claims by type. PageSpeed&apos;s lab LCP had a median of 6.6 seconds, but that&apos;s on a
-                        simulated slow phone, and only 2 of the 59 had real-visitor data from Google. The{" "}
+                        simulated slow phone, and only 2 of the 59 had real-visitor data from Google. The median mobile
+                        score of 75 comes from the same runs: LCP is a quarter of Lighthouse&apos;s score, so a page
+                        with a slow LCP and good results elsewhere can still score in the 70s. The{" "}
                         <a href="/resources/wix-third-party-scripts.csv" className={inlineLinkClass}>raw results (CSV)</a>{" "}
                         and{" "}
                         <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/wix-third-party-scripts" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>the method and script</a>{" "}
