@@ -250,10 +250,77 @@ export default function WixTooSlowPage() {
                         ]}
                     />
 
-                    <BlogHeader id="apps">The app pattern worth checking first</BlogHeader>
+                    <BlogHeader id="sample">What loads on real Wix sites? We tested 59</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            On 59 live Wix sites we tested on December 7, 2026, most of the JavaScript on the home page was
+                            Wix&apos;s own: a median of 1,145 KB, against 145 KB from third parties. The largest element on the
+                            home page, the one Largest Contentful Paint (LCP) times, was an image on 52 of the 59.
+                            Twenty-two home pages loaded no third-party JavaScript at all.
+                        </BlogText>
+                    </div>
+                    <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Wix sample results">
+                        <table className="min-w-[560px] w-full border-collapse border border-stone-300 text-sm">
+                            <caption className="caption-top pb-2 text-left text-sm font-semibold text-stone-700">59 live Wix sites, home page plus one inner page each, measured December 7, 2026</caption>
+                            <thead>
+                                <tr className="bg-stone-100">
+                                    <th className="p-3 text-left font-bold border border-stone-300">What we measured</th>
+                                    <th className="p-3 text-left font-bold border border-stone-300">Result</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {[
+                                    ["Wix's own JavaScript on the home page (median, bytes transferred)", "1,145 KB; over 1 MB on 35 of 59"],
+                                    ["Third-party JavaScript on the home page (median, bytes transferred)", "145 KB; more than Wix's own on 3 of 59"],
+                                    ["Home pages loading no third-party JavaScript", "22 of 59"],
+                                    ["Sites loading a script from the same third-party domain on both pages tested", "27 of 59"],
+                                    ["Most common of those domains", "Google Tag Manager (19 sites), Meta's facebook.net (6), Google's DoubleClick ad network (6)"],
+                                    ["Largest element on the home page", "An image on 52, text on 7"],
+                                    ["Home page weight (median, total bytes transferred)", "3.0 MB; 12 of 59 over 5 MB"],
+                                ].map(([m, n]) => (
+                                    <tr key={m}>
+                                        <td className="p-3 border border-stone-300">{m}</td>
+                                        <td className="p-3 border border-stone-300">{n}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
                     <BlogText>
-                        The finding worth ruling out first on a slow Wix site is not one heavy page. It is a set of apps that
-                        each load on <em>every</em> page, whether or not the feature is visible there. A chat widget installed
+                        We found the sites the same way as our{" "}
+                        <Link href="/blog/squarespace-too-slow#sample" className={inlineLinkClass}>Squarespace sample</Link>,
+                        and that page explains the method in full. For Wix we tested two pages per site: the home page,
+                        and one inner page taken from the home page&apos;s links. About and Contact pages were picked
+                        first (33 About, 12 Contact, 14 other), so the inner page wasn&apos;t chosen at random. We
+                        checked 168 candidates from search. 62 no longer loaded and 46 weren&apos;t built on Wix, which
+                        left 60, and PageSpeed failed on one of those. A script counts as Wix&apos;s own when it comes
+                        from a Wix domain. Wix&apos;s error-monitoring script from Sentry, found on 58 of the 59, is
+                        counted as neither Wix&apos;s nor third-party.
+                    </BlogText>
+                    <BlogText>
+                        On most of these sites, check images first, because an image was the LCP element on 52 of 59.
+                        Third-party scripts are the second check. 27 sites loaded a script from the same third-party
+                        domain on both pages we tested, most often analytics such as Google Tag Manager, which a site
+                        may want on every page. We didn&apos;t judge whether each one was needed.
+                    </BlogText>
+                    <BlogText>
+                        What this sample can&apos;t tell you: Wix serves its own apps, such as Wix Bookings, Wix Chat
+                        and Wix Forms, from Wix&apos;s servers, so the 1,145 KB can&apos;t be split into Wix&apos;s core
+                        code and installed Wix apps. Some of it may come from apps an owner could remove. Two pages
+                        aren&apos;t a whole site, and each page got one run. Business types are uneven, so we make no
+                        claims by type. PageSpeed&apos;s lab LCP had a median of 6.6 seconds, but that&apos;s on a
+                        simulated slow phone, and only 2 of the 59 had real-visitor data from Google. The{" "}
+                        <a href="/resources/wix-third-party-scripts.csv" className={inlineLinkClass}>raw results (CSV)</a>{" "}
+                        and{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/wix-third-party-scripts" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>the method and script</a>{" "}
+                        are published; no site is named.
+                    </BlogText>
+
+                    <BlogHeader id="apps">Apps and scripts that load on more than one page</BlogHeader>
+                    <BlogText>
+                        After images, check for apps that load on every page, whether or not the feature is visible
+                        there. In our sample, 27 of 59 sites loaded a script from the same third-party domain on both
+                        pages we tested. A chat widget installed
                         site-wide can load its script on product pages where nobody opens it, and a booking app can load
                         scheduling code on your About page. Wix&apos;s own Core Web Vitals guidance says to limit the
                         number of apps and widgets on each page and to remove third-party code that doesn&apos;t provide

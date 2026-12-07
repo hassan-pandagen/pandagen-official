@@ -1,0 +1,2482 @@
+{
+ "summary": {
+  "collected": "2026-12-07",
+  "sites": 59,
+  "selection": {
+   "candidates checked": 168,
+   "excluded: no Wix markers": 46,
+   "excluded: home page did not load": 62,
+   "excluded: PageSpeed failed": 1
+  },
+  "sites_with_site_wide_third_party_scripts": 27,
+  "median_site_wide_hosts": 0,
+  "max_site_wide_hosts": 7,
+  "sites_by_site_wide_category": {
+   "analytics and ads": 22,
+   "other": 8,
+   "apps hosted on Wix": 5,
+   "embeds and widgets": 5,
+   "code libraries and file hosting": 3,
+   "chat": 1,
+   "booking and forms": 1
+  },
+  "median_home_page_mb": 3.0,
+  "median_home_wix_js_kb": 1145,
+  "median_home_third_party_js_kb": 145,
+  "home_lcp_element": {
+   "image": 52,
+   "text": 7
+  },
+  "median_home_lab_lcp_s": 6.6,
+  "with_field_data": 2
+ },
+ "sites": [
+  {
+   "id": "W02",
+   "business_type": "restaurant",
+   "inner_page_kind": "about-us",
+   "home": {
+    "page_bytes": 1689897,
+    "wix_js_bytes": 912600,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 8179,
+    "lcp_element": "image",
+    "performance_score": 75,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1647964,
+    "wix_js_bytes": 877641,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1574,
+    "lcp_element": "text",
+    "performance_score": 98,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W03",
+   "business_type": "restaurant",
+   "inner_page_kind": "contact",
+   "home": {
+    "page_bytes": 2335833,
+    "wix_js_bytes": 859445,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 297831,
+    "third_party_script_hosts": [
+     "static.elfsight.com",
+     "universe-static.elfsightcdn.com"
+    ],
+    "lab_lcp_ms": 9306,
+    "lcp_element": "image",
+    "performance_score": 70,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1471651,
+    "wix_js_bytes": 855577,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1401,
+    "lcp_element": "text",
+    "performance_score": 100,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W04",
+   "business_type": "restaurant",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 3258845,
+    "wix_js_bytes": 1262249,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 458647,
+    "third_party_script_hosts": [
+     "maps.googleapis.com"
+    ],
+    "lab_lcp_ms": 8368,
+    "lcp_element": "image",
+    "performance_score": 72,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2069645,
+    "wix_js_bytes": 1117531,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1683,
+    "lcp_element": "text",
+    "performance_score": 98,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W05",
+   "business_type": "restaurant",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 3144265,
+    "wix_js_bytes": 1441427,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 6856,
+    "lcp_element": "image",
+    "performance_score": 75,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2385297,
+    "wix_js_bytes": 1200190,
+    "platform_monitoring_js_bytes": 45172,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1526,
+    "lcp_element": "text",
+    "performance_score": 99,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W06",
+   "business_type": "restaurant",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 4603568,
+    "wix_js_bytes": 1673391,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 184214,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 18620,
+    "lcp_element": "image",
+    "performance_score": 38,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3278359,
+    "wix_js_bytes": 1110570,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 184310,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 10455,
+    "lcp_element": "image",
+    "performance_score": 68,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W07",
+   "business_type": "yoga studio",
+   "inner_page_kind": "contact-us",
+   "home": {
+    "page_bytes": 3370365,
+    "wix_js_bytes": 1243659,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 4676,
+    "lcp_element": "image",
+    "performance_score": 82,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2269881,
+    "wix_js_bytes": 1288820,
+    "platform_monitoring_js_bytes": 45172,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1708,
+    "lcp_element": "text",
+    "performance_score": 99,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W08",
+   "business_type": "yoga studio",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 6803196,
+    "wix_js_bytes": 1760884,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 10704,
+    "lcp_element": "image",
+    "performance_score": 54,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2437570,
+    "wix_js_bytes": 1154367,
+    "platform_monitoring_js_bytes": 45172,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 4777,
+    "lcp_element": "image",
+    "performance_score": 79,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W09",
+   "business_type": "yoga studio",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 5402624,
+    "wix_js_bytes": 2861037,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 148848,
+    "third_party_script_hosts": [
+     "www.google-analytics.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 7608,
+    "lcp_element": "image",
+    "performance_score": 44,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 4276629,
+    "wix_js_bytes": 2501349,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 148823,
+    "third_party_script_hosts": [
+     "www.google-analytics.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 6030,
+    "lcp_element": "image",
+    "performance_score": 74,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "google-analytics.com",
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 2
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W10",
+   "business_type": "yoga studio",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 3167910,
+    "wix_js_bytes": 1559614,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 286721,
+    "third_party_script_hosts": [
+     "cf06bdf3-5bab-4f20-b165-97fb723dac6a.wixappcloud.com",
+     "connect.facebook.net",
+     "omnisnippet1.com",
+     "wix.salesdish.com"
+    ],
+    "lab_lcp_ms": 6781,
+    "lcp_element": "image",
+    "performance_score": 70,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3015412,
+    "wix_js_bytes": 1460399,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 283757,
+    "third_party_script_hosts": [
+     "cf06bdf3-5bab-4f20-b165-97fb723dac6a.wixappcloud.com",
+     "connect.facebook.net",
+     "omnisnippet1.com",
+     "wix.salesdish.com"
+    ],
+    "lab_lcp_ms": 2404,
+    "lcp_element": "text",
+    "performance_score": 87,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "facebook.net",
+    "omnisnippet1.com",
+    "salesdish.com",
+    "wixappcloud.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 2,
+    "other": 1,
+    "apps hosted on Wix": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W11",
+   "business_type": "yoga studio",
+   "inner_page_kind": "about-us",
+   "home": {
+    "page_bytes": 3080675,
+    "wix_js_bytes": 952392,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 506505,
+    "third_party_script_hosts": [
+     "googleads.g.doubleclick.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 2587,
+    "lcp_element": "text",
+    "performance_score": 93,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3530586,
+    "wix_js_bytes": 1209281,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 506634,
+    "third_party_script_hosts": [
+     "googleads.g.doubleclick.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 3238,
+    "lcp_element": "text",
+    "performance_score": 76,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "doubleclick.net",
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 2
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W12",
+   "business_type": "therapist",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 1667889,
+    "wix_js_bytes": 856886,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 3993,
+    "lcp_element": "image",
+    "performance_score": 87,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1840940,
+    "wix_js_bytes": 1011060,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1545,
+    "lcp_element": "text",
+    "performance_score": 100,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W13",
+   "business_type": "therapist",
+   "inner_page_kind": "contact",
+   "home": {
+    "page_bytes": 1339860,
+    "wix_js_bytes": 808407,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 4524,
+    "lcp_element": "image",
+    "performance_score": 84,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1285194,
+    "wix_js_bytes": 800273,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 5504,
+    "lcp_element": "image",
+    "performance_score": 79,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W14",
+   "business_type": "therapist",
+   "inner_page_kind": "contact-us",
+   "home": {
+    "page_bytes": 8008126,
+    "wix_js_bytes": 847901,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 200839,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 5578,
+    "lcp_element": "image",
+    "performance_score": 79,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2213917,
+    "wix_js_bytes": 899618,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 659034,
+    "third_party_script_hosts": [
+     "maps.googleapis.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 2712,
+    "lcp_element": "image",
+    "performance_score": 92,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W15",
+   "business_type": "therapist",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 1875721,
+    "wix_js_bytes": 854415,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 7768,
+    "lcp_element": "image",
+    "performance_score": 75,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1602107,
+    "wix_js_bytes": 826874,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 8677,
+    "lcp_element": "text",
+    "performance_score": 75,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W16",
+   "business_type": "therapist",
+   "inner_page_kind": "contact",
+   "home": {
+    "page_bytes": 2721077,
+    "wix_js_bytes": 1171244,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 458195,
+    "third_party_script_hosts": [
+     "maps.googleapis.com"
+    ],
+    "lab_lcp_ms": 4294,
+    "lcp_element": "image",
+    "performance_score": 82,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2479270,
+    "wix_js_bytes": 1115630,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 458647,
+    "third_party_script_hosts": [
+     "maps.googleapis.com"
+    ],
+    "lab_lcp_ms": 3692,
+    "lcp_element": "image",
+    "performance_score": 85,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "googleapis.com"
+   ],
+   "site_wide_categories": {
+    "embeds and widgets": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W17",
+   "business_type": "architect",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 1418813,
+    "wix_js_bytes": 789090,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1398,
+    "lcp_element": "text",
+    "performance_score": 99,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1245469,
+    "wix_js_bytes": 768578,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1390,
+    "lcp_element": "text",
+    "performance_score": 99,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W18",
+   "business_type": "architect",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 2089774,
+    "wix_js_bytes": 1081552,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 297241,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 3922,
+    "lcp_element": "image",
+    "performance_score": 83,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2072586,
+    "wix_js_bytes": 1083542,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 297241,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 1384,
+    "lcp_element": "text",
+    "performance_score": 99,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W19",
+   "business_type": "architect",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 2227373,
+    "wix_js_bytes": 937831,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 148849,
+    "third_party_script_hosts": [
+     "www.google-analytics.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 6862,
+    "lcp_element": "image",
+    "performance_score": 76,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1918882,
+    "wix_js_bytes": 845799,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 148849,
+    "third_party_script_hosts": [
+     "www.google-analytics.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 1545,
+    "lcp_element": "text",
+    "performance_score": 100,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "google-analytics.com",
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 2
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W20",
+   "business_type": "architect",
+   "inner_page_kind": "our-story",
+   "home": {
+    "page_bytes": 1906415,
+    "wix_js_bytes": 848914,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 316538,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 5135,
+    "lcp_element": "image",
+    "performance_score": 80,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1720620,
+    "wix_js_bytes": 842077,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 316617,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 5730,
+    "lcp_element": "image",
+    "performance_score": 78,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W21",
+   "business_type": "architect",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 1334974,
+    "wix_js_bytes": 794056,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 6646,
+    "lcp_element": "image",
+    "performance_score": 77,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1208658,
+    "wix_js_bytes": 763475,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1400,
+    "lcp_element": "text",
+    "performance_score": 100,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W22",
+   "business_type": "wedding planner",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 2468069,
+    "wix_js_bytes": 1210970,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 10134,
+    "lcp_element": "image",
+    "performance_score": 72,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2271576,
+    "wix_js_bytes": 1217561,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 5423,
+    "lcp_element": "image",
+    "performance_score": 77,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W23",
+   "business_type": "wedding planner",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 1964766,
+    "wix_js_bytes": 834165,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 6353,
+    "lcp_element": "image",
+    "performance_score": 77,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1278938,
+    "wix_js_bytes": 762849,
+    "platform_monitoring_js_bytes": 45172,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1385,
+    "lcp_element": "text",
+    "performance_score": 100,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W24",
+   "business_type": "wedding planner",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 3169432,
+    "wix_js_bytes": 1599235,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 10583,
+    "lcp_element": "image",
+    "performance_score": 68,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2515147,
+    "wix_js_bytes": 1367895,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 2862,
+    "lcp_element": "text",
+    "performance_score": 87,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W25",
+   "business_type": "wedding planner",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 2270653,
+    "wix_js_bytes": 925967,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 200821,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 11181,
+    "lcp_element": "image",
+    "performance_score": 73,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2827013,
+    "wix_js_bytes": 1125499,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 200816,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 12972,
+    "lcp_element": "image",
+    "performance_score": 66,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W26",
+   "business_type": "wedding planner",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 2486854,
+    "wix_js_bytes": 1259441,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 8238,
+    "lcp_element": "image",
+    "performance_score": 74,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2173112,
+    "wix_js_bytes": 1151847,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1564,
+    "lcp_element": "text",
+    "performance_score": 98,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W27",
+   "business_type": "hair salon",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 8390550,
+    "wix_js_bytes": 1630684,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 687589,
+    "third_party_script_hosts": [
+     "acsbapp.com",
+     "googleads.g.doubleclick.net",
+     "js.hs-scripts.com",
+     "js.zi-scripts.com",
+     "s.pinimg.com",
+     "tags.clickagy.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 13945,
+    "lcp_element": "image",
+    "performance_score": 37,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3043529,
+    "wix_js_bytes": 1386195,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 688812,
+    "third_party_script_hosts": [
+     "acsbapp.com",
+     "googleads.g.doubleclick.net",
+     "js.hs-scripts.com",
+     "js.zi-scripts.com",
+     "s.pinimg.com",
+     "tags.clickagy.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 7785,
+    "lcp_element": "image",
+    "performance_score": 53,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "acsbapp.com",
+    "clickagy.com",
+    "doubleclick.net",
+    "googletagmanager.com",
+    "hs-scripts.com",
+    "pinimg.com",
+    "zi-scripts.com"
+   ],
+   "site_wide_categories": {
+    "embeds and widgets": 1,
+    "analytics and ads": 5,
+    "chat": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W28",
+   "business_type": "hair salon",
+   "inner_page_kind": "contact",
+   "home": {
+    "page_bytes": 21056535,
+    "wix_js_bytes": 1183325,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 2475,
+    "third_party_script_hosts": [
+     "wix.salesdish.com"
+    ],
+    "lab_lcp_ms": 4919,
+    "lcp_element": "image",
+    "performance_score": 68,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2645207,
+    "wix_js_bytes": 1371684,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 2475,
+    "third_party_script_hosts": [
+     "wix.salesdish.com"
+    ],
+    "lab_lcp_ms": 2017,
+    "lcp_element": "text",
+    "performance_score": 93,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "salesdish.com"
+   ],
+   "site_wide_categories": {
+    "other": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W29",
+   "business_type": "dentist",
+   "inner_page_kind": "contact-us",
+   "home": {
+    "page_bytes": 18187712,
+    "wix_js_bytes": 2079879,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 574730,
+    "third_party_script_hosts": [
+     "app-worker.visitor-analytics.io",
+     "assets1.adroll.com",
+     "d.adroll.com",
+     "s.adroll.com",
+     "scripts.clarity.ms",
+     "www.clarity.ms",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 19613,
+    "lcp_element": "image",
+    "performance_score": 39,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3260049,
+    "wix_js_bytes": 1395060,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 574693,
+    "third_party_script_hosts": [
+     "app-worker.visitor-analytics.io",
+     "assets1.adroll.com",
+     "d.adroll.com",
+     "s.adroll.com",
+     "scripts.clarity.ms",
+     "www.clarity.ms",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 20262,
+    "lcp_element": "text",
+    "performance_score": 42,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "adroll.com",
+    "clarity.ms",
+    "googletagmanager.com",
+    "visitor-analytics.io"
+   ],
+   "site_wide_categories": {
+    "other": 1,
+    "analytics and ads": 3
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W30",
+   "business_type": "dentist",
+   "inner_page_kind": "about-us",
+   "home": {
+    "page_bytes": 4572903,
+    "wix_js_bytes": 1599176,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 448207,
+    "third_party_script_hosts": [
+     "a415efaf-9dcb-4e86-87ca-ceb25bc9f1d4.wixappcloud.com",
+     "app-worker.visitor-analytics.io",
+     "googleads.g.doubleclick.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 15453,
+    "lcp_element": "image",
+    "performance_score": 38,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3714400,
+    "wix_js_bytes": 1376442,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 448003,
+    "third_party_script_hosts": [
+     "a415efaf-9dcb-4e86-87ca-ceb25bc9f1d4.wixappcloud.com",
+     "app-worker.visitor-analytics.io",
+     "googleads.g.doubleclick.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 10853,
+    "lcp_element": "image",
+    "performance_score": 39,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "doubleclick.net",
+    "googletagmanager.com",
+    "visitor-analytics.io",
+    "wixappcloud.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 3,
+    "apps hosted on Wix": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W31",
+   "business_type": "nonprofit",
+   "inner_page_kind": "about-us",
+   "home": {
+    "page_bytes": 5089367,
+    "wix_js_bytes": 1452566,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 26067,
+    "third_party_script_hosts": [
+     "ddwl4m2hdecbv.cloudfront.net",
+     "r2.leadsy.ai"
+    ],
+    "lab_lcp_ms": 8758,
+    "lcp_element": "image",
+    "performance_score": 30,
+    "field_lcp_p75_ms": 3430,
+    "field_scope": "origin",
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3341115,
+    "wix_js_bytes": 1616113,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 26055,
+    "third_party_script_hosts": [
+     "ddwl4m2hdecbv.cloudfront.net",
+     "r2.leadsy.ai"
+    ],
+    "lab_lcp_ms": 12855,
+    "lcp_element": "image",
+    "performance_score": 57,
+    "field_lcp_p75_ms": 3430,
+    "field_scope": "origin",
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "cloudfront.net",
+    "leadsy.ai"
+   ],
+   "site_wide_categories": {
+    "other": 2
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W32",
+   "business_type": "nonprofit",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 4936407,
+    "wix_js_bytes": 1066232,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 1503461,
+    "third_party_script_hosts": [
+     "analytics.sitewit.com",
+     "cf06bdf3-5bab-4f20-b165-97fb723dac6a.wixappcloud.com",
+     "connect.facebook.net",
+     "googleads.g.doubleclick.net",
+     "unpkg.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 16283,
+    "lcp_element": "image",
+    "performance_score": 41,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3316481,
+    "wix_js_bytes": 1113471,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 844124,
+    "third_party_script_hosts": [
+     "analytics.sitewit.com",
+     "cf06bdf3-5bab-4f20-b165-97fb723dac6a.wixappcloud.com",
+     "connect.facebook.net",
+     "googleads.g.doubleclick.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 6350,
+    "lcp_element": "image",
+    "performance_score": 53,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "doubleclick.net",
+    "facebook.net",
+    "googletagmanager.com",
+    "sitewit.com",
+    "wixappcloud.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 4,
+    "apps hosted on Wix": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W33",
+   "business_type": "nonprofit",
+   "inner_page_kind": "contact",
+   "home": {
+    "page_bytes": 86624556,
+    "wix_js_bytes": 2219028,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 217707,
+    "third_party_script_hosts": [
+     "cdnjs.cloudflare.com",
+     "code.jquery.com",
+     "script.hotjar.com",
+     "static.cloudflareinsights.com",
+     "static.hotjar.com",
+     "w.blocky-app.com",
+     "wixwebsitespeedy11.b-cdn.net"
+    ],
+    "lab_lcp_ms": 17504,
+    "lcp_element": "image",
+    "performance_score": 37,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 85810564,
+    "wix_js_bytes": 2053468,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 217756,
+    "third_party_script_hosts": [
+     "cdnjs.cloudflare.com",
+     "code.jquery.com",
+     "script.hotjar.com",
+     "static.cloudflareinsights.com",
+     "static.hotjar.com",
+     "w.blocky-app.com",
+     "wixwebsitespeedy11.b-cdn.net"
+    ],
+    "lab_lcp_ms": 19158,
+    "lcp_element": "image",
+    "performance_score": 43,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "b-cdn.net",
+    "blocky-app.com",
+    "cloudflare.com",
+    "cloudflareinsights.com",
+    "hotjar.com",
+    "jquery.com"
+   ],
+   "site_wide_categories": {
+    "code libraries and file hosting": 3,
+    "embeds and widgets": 1,
+    "analytics and ads": 2
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W34",
+   "business_type": "interior designer",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 4701077,
+    "wix_js_bytes": 1676099,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 1051665,
+    "third_party_script_hosts": [
+     "app-worker.visitor-analytics.io",
+     "cf06bdf3-5bab-4f20-b165-97fb723dac6a.wixappcloud.com",
+     "connect.facebook.net",
+     "googleads.g.doubleclick.net",
+     "s.pinimg.com",
+     "static-tracking.klaviyo.com",
+     "static.klaviyo.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 2024,
+    "lcp_element": "text",
+    "performance_score": 76,
+    "field_lcp_p75_ms": 2579,
+    "field_scope": "origin",
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 4322983,
+    "wix_js_bytes": 1470397,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 1051485,
+    "third_party_script_hosts": [
+     "app-worker.visitor-analytics.io",
+     "cf06bdf3-5bab-4f20-b165-97fb723dac6a.wixappcloud.com",
+     "connect.facebook.net",
+     "googleads.g.doubleclick.net",
+     "s.pinimg.com",
+     "static-tracking.klaviyo.com",
+     "static.klaviyo.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 22656,
+    "lcp_element": "text",
+    "performance_score": 50,
+    "field_lcp_p75_ms": 2579,
+    "field_scope": "origin",
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "doubleclick.net",
+    "facebook.net",
+    "googletagmanager.com",
+    "klaviyo.com",
+    "pinimg.com",
+    "visitor-analytics.io",
+    "wixappcloud.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 6,
+    "apps hosted on Wix": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W35",
+   "business_type": "interior designer",
+   "inner_page_kind": "contact-us",
+   "home": {
+    "page_bytes": 9224734,
+    "wix_js_bytes": 1006590,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 183730,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 8967,
+    "lcp_element": "image",
+    "performance_score": 63,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2502138,
+    "wix_js_bytes": 1106008,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 183740,
+    "third_party_script_hosts": [
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 1696,
+    "lcp_element": "text",
+    "performance_score": 99,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W36",
+   "business_type": "interior designer",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 11842312,
+    "wix_js_bytes": 102882,
+    "platform_monitoring_js_bytes": 0,
+    "third_party_js_bytes": 744222,
+    "third_party_script_hosts": [
+     "services.leadconnectorhq.com",
+     "stcdn.leadconnectorhq.com",
+     "web.cmp.usercentrics.eu",
+     "widgets.leadconnectorhq.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 4279,
+    "lcp_element": "image",
+    "performance_score": 83,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2970956,
+    "wix_js_bytes": 88073,
+    "platform_monitoring_js_bytes": 0,
+    "third_party_js_bytes": 744212,
+    "third_party_script_hosts": [
+     "services.leadconnectorhq.com",
+     "stcdn.leadconnectorhq.com",
+     "web.cmp.usercentrics.eu",
+     "widgets.leadconnectorhq.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 3908,
+    "lcp_element": "image",
+    "performance_score": 85,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "googletagmanager.com",
+    "leadconnectorhq.com",
+    "usercentrics.eu"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 1,
+    "booking and forms": 1,
+    "embeds and widgets": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W37",
+   "business_type": "plumber",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 3828205,
+    "wix_js_bytes": 1044783,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 1132859,
+    "third_party_script_hosts": [
+     "maps.googleapis.com",
+     "static-eu-west-2.servicem8.com",
+     "www.google.com",
+     "www.gstatic.com"
+    ],
+    "lab_lcp_ms": 5951,
+    "lcp_element": "image",
+    "performance_score": 67,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1927076,
+    "wix_js_bytes": 964649,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 2405,
+    "lcp_element": "text",
+    "performance_score": 88,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W38",
+   "business_type": "plumber",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 2534494,
+    "wix_js_bytes": 1172825,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 156118,
+    "third_party_script_hosts": [
+     "googleads.g.doubleclick.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 5296,
+    "lcp_element": "image",
+    "performance_score": 78,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2346975,
+    "wix_js_bytes": 1144397,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 155913,
+    "third_party_script_hosts": [
+     "googleads.g.doubleclick.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 1405,
+    "lcp_element": "text",
+    "performance_score": 98,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "doubleclick.net",
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 2
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W39",
+   "business_type": "plumber",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 2042797,
+    "wix_js_bytes": 885333,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 458339,
+    "third_party_script_hosts": [
+     "maps.googleapis.com"
+    ],
+    "lab_lcp_ms": 5126,
+    "lcp_element": "image",
+    "performance_score": 80,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1317847,
+    "wix_js_bytes": 769472,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 5288,
+    "lcp_element": "image",
+    "performance_score": 80,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W40",
+   "business_type": "plumber",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 1329681,
+    "wix_js_bytes": 863596,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1222,
+    "lcp_element": "text",
+    "performance_score": 100,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1153758,
+    "wix_js_bytes": 755689,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1258,
+    "lcp_element": "text",
+    "performance_score": 100,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W41",
+   "business_type": "plumber",
+   "inner_page_kind": "contact-us",
+   "home": {
+    "page_bytes": 3533226,
+    "wix_js_bytes": 1392610,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 34166,
+    "third_party_script_hosts": [
+     "app-worker.visitor-analytics.io"
+    ],
+    "lab_lcp_ms": 13956,
+    "lcp_element": "image",
+    "performance_score": 70,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2933186,
+    "wix_js_bytes": 1576469,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 34166,
+    "third_party_script_hosts": [
+     "app-worker.visitor-analytics.io"
+    ],
+    "lab_lcp_ms": 7834,
+    "lcp_element": "image",
+    "performance_score": 73,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "visitor-analytics.io"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W42",
+   "business_type": "real estate agent",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 2548167,
+    "wix_js_bytes": 1363500,
+    "platform_monitoring_js_bytes": 45172,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 6488,
+    "lcp_element": "image",
+    "performance_score": 76,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1701265,
+    "wix_js_bytes": 1071812,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 5276,
+    "lcp_element": "image",
+    "performance_score": 80,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W43",
+   "business_type": "florist",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 3912237,
+    "wix_js_bytes": 1332644,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 582816,
+    "third_party_script_hosts": [
+     "cdnjs.cloudflare.com",
+     "cf06bdf3-5bab-4f20-b165-97fb723dac6a.wixappcloud.com",
+     "code.jquery.com",
+     "connect.facebook.net",
+     "smartarget.online",
+     "w-gcb-app.herokuapp.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 10657,
+    "lcp_element": "image",
+    "performance_score": 58,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3200670,
+    "wix_js_bytes": 1142393,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 543222,
+    "third_party_script_hosts": [
+     "cdnjs.cloudflare.com",
+     "cf06bdf3-5bab-4f20-b165-97fb723dac6a.wixappcloud.com",
+     "code.jquery.com",
+     "connect.facebook.net",
+     "smartarget.online",
+     "w-gcb-app.herokuapp.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 17248,
+    "lcp_element": "image",
+    "performance_score": 49,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "cloudflare.com",
+    "facebook.net",
+    "googletagmanager.com",
+    "herokuapp.com",
+    "jquery.com",
+    "smartarget.online",
+    "wixappcloud.com"
+   ],
+   "site_wide_categories": {
+    "code libraries and file hosting": 2,
+    "analytics and ads": 2,
+    "other": 1,
+    "embeds and widgets": 1,
+    "apps hosted on Wix": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W44",
+   "business_type": "tattoo studio",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 6212932,
+    "wix_js_bytes": 1447886,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 651835,
+    "third_party_script_hosts": [
+     "apis.google.com",
+     "connect.facebook.net",
+     "wix-engage-visitors-prod-4.firebaseapp.com",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 15532,
+    "lcp_element": "image",
+    "performance_score": 55,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 5056438,
+    "wix_js_bytes": 1210508,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 512946,
+    "third_party_script_hosts": [
+     "connect.facebook.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 6480,
+    "lcp_element": "image",
+    "performance_score": 62,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "facebook.net",
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "analytics and ads": 2
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W45",
+   "business_type": "cafe",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 2380931,
+    "wix_js_bytes": 1144445,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1687,
+    "lcp_element": "text",
+    "performance_score": 98,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1719158,
+    "wix_js_bytes": 864557,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1694,
+    "lcp_element": "text",
+    "performance_score": 99,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W46",
+   "business_type": "chiropractor",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 3240230,
+    "wix_js_bytes": 1521197,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 458194,
+    "third_party_script_hosts": [
+     "maps.googleapis.com"
+    ],
+    "lab_lcp_ms": 5572,
+    "lcp_element": "image",
+    "performance_score": 58,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1877019,
+    "wix_js_bytes": 1117263,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 9773,
+    "lcp_element": "image",
+    "performance_score": 71,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W47",
+   "business_type": "chiropractor",
+   "inner_page_kind": "contact-us",
+   "home": {
+    "page_bytes": 1449112,
+    "wix_js_bytes": 806533,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 576,
+    "third_party_script_hosts": [
+     "firebasestorage.googleapis.com"
+    ],
+    "lab_lcp_ms": 8790,
+    "lcp_element": "image",
+    "performance_score": 64,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1346944,
+    "wix_js_bytes": 802204,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 569,
+    "third_party_script_hosts": [
+     "firebasestorage.googleapis.com"
+    ],
+    "lab_lcp_ms": 7842,
+    "lcp_element": "image",
+    "performance_score": 73,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "googleapis.com"
+   ],
+   "site_wide_categories": {
+    "other": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W48",
+   "business_type": "chiropractor",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 1932049,
+    "wix_js_bytes": 818500,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 458645,
+    "third_party_script_hosts": [
+     "maps.googleapis.com"
+    ],
+    "lab_lcp_ms": 1404,
+    "lcp_element": "text",
+    "performance_score": 98,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1222129,
+    "wix_js_bytes": 768985,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1408,
+    "lcp_element": "text",
+    "performance_score": 100,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W49",
+   "business_type": "church",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 3434232,
+    "wix_js_bytes": 1185383,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 904480,
+    "third_party_script_hosts": [
+     "cdnjs.cloudflare.com",
+     "maps.googleapis.com",
+     "static.ctctcdn.com",
+     "www.google.com",
+     "www.gstatic.com"
+    ],
+    "lab_lcp_ms": 17683,
+    "lcp_element": "image",
+    "performance_score": 57,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1790208,
+    "wix_js_bytes": 869549,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 8659,
+    "lcp_element": "image",
+    "performance_score": 74,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W50",
+   "business_type": "church",
+   "inner_page_kind": "about-us",
+   "home": {
+    "page_bytes": 1653488,
+    "wix_js_bytes": 886855,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 6267,
+    "lcp_element": "image",
+    "performance_score": 77,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1702650,
+    "wix_js_bytes": 888397,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1536,
+    "lcp_element": "text",
+    "performance_score": 99,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W51",
+   "business_type": "church",
+   "inner_page_kind": "about-us",
+   "home": {
+    "page_bytes": 2108669,
+    "wix_js_bytes": 1188136,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 3555,
+    "lcp_element": "image",
+    "performance_score": 90,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2099954,
+    "wix_js_bytes": 1179440,
+    "platform_monitoring_js_bytes": 45172,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 4075,
+    "lcp_element": "image",
+    "performance_score": 86,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W52",
+   "business_type": "church",
+   "inner_page_kind": "about-us",
+   "home": {
+    "page_bytes": 3767501,
+    "wix_js_bytes": 1822752,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 138619,
+    "third_party_script_hosts": [
+     "apis.google.com",
+     "wix-engage-visitors-prod-24.firebaseapp.com"
+    ],
+    "lab_lcp_ms": 4592,
+    "lcp_element": "image",
+    "performance_score": 55,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2606249,
+    "wix_js_bytes": 1241600,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 6781,
+    "lcp_element": "image",
+    "performance_score": 72,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W53",
+   "business_type": "church",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 1369933,
+    "wix_js_bytes": 768851,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 4837,
+    "lcp_element": "image",
+    "performance_score": 82,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1333732,
+    "wix_js_bytes": 761016,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 5746,
+    "lcp_element": "image",
+    "performance_score": 79,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W54",
+   "business_type": "musician",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 4069178,
+    "wix_js_bytes": 1208943,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 8778,
+    "lcp_element": "image",
+    "performance_score": 69,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2359272,
+    "wix_js_bytes": 1175024,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 5749,
+    "lcp_element": "image",
+    "performance_score": 78,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W55",
+   "business_type": "musician",
+   "inner_page_kind": "other",
+   "home": {
+    "page_bytes": 81336107,
+    "wix_js_bytes": 2117404,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 1967555,
+    "third_party_script_hosts": [
+     "apis.google.com",
+     "cdn.jsdelivr.net",
+     "cdnjs.cloudflare.com",
+     "embed-cdn.spotifycdn.com",
+     "static.doubleclick.net",
+     "wix-engage-visitors-prod-21.firebaseapp.com",
+     "worker-visa.session-replays.io",
+     "www.google.com",
+     "www.youtube.com"
+    ],
+    "lab_lcp_ms": 17624,
+    "lcp_element": "image",
+    "performance_score": 37,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3515998,
+    "wix_js_bytes": 1700651,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 161544,
+    "third_party_script_hosts": [
+     "cdn.jsdelivr.net",
+     "cdnjs.cloudflare.com",
+     "worker-visa.session-replays.io"
+    ],
+    "lab_lcp_ms": 11891,
+    "lcp_element": "image",
+    "performance_score": 63,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "cloudflare.com",
+    "jsdelivr.net",
+    "session-replays.io"
+   ],
+   "site_wide_categories": {
+    "code libraries and file hosting": 2,
+    "other": 1
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W56",
+   "business_type": "musician",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 2587218,
+    "wix_js_bytes": 1124361,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 6977,
+    "lcp_element": "image",
+    "performance_score": 75,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 2422890,
+    "wix_js_bytes": 1116011,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 5725,
+    "lcp_element": "image",
+    "performance_score": 75,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W57",
+   "business_type": "musician",
+   "inner_page_kind": "contact",
+   "home": {
+    "page_bytes": 11399170,
+    "wix_js_bytes": 1186191,
+    "platform_monitoring_js_bytes": 43194,
+    "third_party_js_bytes": 973087,
+    "third_party_script_hosts": [
+     "appleid.cdn-apple.com",
+     "assets.prod.bandsintown.com",
+     "cdn.cookielaw.org",
+     "connect.facebook.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 5790,
+    "lcp_element": "image",
+    "performance_score": 56,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 10891748,
+    "wix_js_bytes": 1148459,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 973525,
+    "third_party_script_hosts": [
+     "appleid.cdn-apple.com",
+     "assets.prod.bandsintown.com",
+     "cdn.cookielaw.org",
+     "connect.facebook.net",
+     "www.googletagmanager.com"
+    ],
+    "lab_lcp_ms": 54567,
+    "lcp_element": "text",
+    "performance_score": 49,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [
+    "bandsintown.com",
+    "cdn-apple.com",
+    "cookielaw.org",
+    "facebook.net",
+    "googletagmanager.com"
+   ],
+   "site_wide_categories": {
+    "other": 3,
+    "analytics and ads": 2
+   },
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W58",
+   "business_type": "musician",
+   "inner_page_kind": "about",
+   "home": {
+    "page_bytes": 2592381,
+    "wix_js_bytes": 869074,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 651677,
+    "third_party_script_hosts": [
+     "embed-cdn.spotifycdn.com"
+    ],
+    "lab_lcp_ms": 4031,
+    "lcp_element": "image",
+    "performance_score": 79,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1524294,
+    "wix_js_bytes": 813272,
+    "platform_monitoring_js_bytes": 45173,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1377,
+    "lcp_element": "text",
+    "performance_score": 100,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W59",
+   "business_type": "life coach",
+   "inner_page_kind": "faq",
+   "home": {
+    "page_bytes": 2102212,
+    "wix_js_bytes": 1011182,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 6398,
+    "third_party_script_hosts": [
+     "ajax.googleapis.com"
+    ],
+    "lab_lcp_ms": 6183,
+    "lcp_element": "image",
+    "performance_score": 76,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 1485902,
+    "wix_js_bytes": 862025,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 1387,
+    "lcp_element": "text",
+    "performance_score": 99,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  },
+  {
+   "id": "W60",
+   "business_type": "life coach",
+   "inner_page_kind": "services",
+   "home": {
+    "page_bytes": 4092745,
+    "wix_js_bytes": 1790422,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 0,
+    "third_party_script_hosts": [],
+    "lab_lcp_ms": 2335,
+    "lcp_element": "text",
+    "performance_score": 83,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "inner": {
+    "page_bytes": 3707550,
+    "wix_js_bytes": 1527040,
+    "platform_monitoring_js_bytes": 43195,
+    "third_party_js_bytes": 375057,
+    "third_party_script_hosts": [
+     "apis.google.com",
+     "ssl.gstatic.com",
+     "www.youtube.com"
+    ],
+    "lab_lcp_ms": 8664,
+    "lcp_element": "image",
+    "performance_score": 59,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.6.0"
+   },
+   "site_wide_hosts": [],
+   "site_wide_categories": {},
+   "fetched": "2026-12-07"
+  }
+ ]
+}

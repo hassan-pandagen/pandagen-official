@@ -1,0 +1,63 @@
+What loads on live Wix sites: Wix's own JavaScript vs third-party scripts (measured 2026-12-07)
+"59 Wix sites found through search, by ID and business type only. Home page plus one inner page (About and Contact preferred, not random), one PageSpeed Insights mobile run each (Lighthouse 13.6). Sizes are bytes transferred. Wix JS = scripts from Wix domains, including Wix-hosted apps. Sentry monitoring is counted separately. Same-domain third-party scripts = a third-party domain whose scripts loaded on both pages. Method: https://www.pandacodegen.com/blog/wix-too-slow#sample"
+
+Site ID,Business type,Inner page,Home page weight (MB),Home Wix JS (KB),Home third-party JS (KB),Home third-party script domains,Inner page third-party script domains,Third-party domains on both pages,Home LCP element,Home lab LCP (s),Home mobile performance score,Inner page mobile performance score,Real-user LCP p75 (s),Real-user data scope,Measured
+W02,restaurant,about-us,1.61,891,0,0,0,,image,8.18,75,98,,,2026-12-07
+W03,restaurant,contact,2.23,839,291,2,0,,image,9.31,70,100,,,2026-12-07
+W04,restaurant,other,3.11,1233,448,1,0,,image,8.37,72,98,,,2026-12-07
+W05,restaurant,about,3.0,1408,0,0,0,,image,6.86,75,99,,,2026-12-07
+W06,restaurant,about,4.39,1634,180,1,1,googletagmanager.com,image,18.62,38,68,,,2026-12-07
+W07,yoga studio,contact-us,3.21,1215,0,0,0,,image,4.68,82,99,,,2026-12-07
+W08,yoga studio,about,6.49,1720,0,0,0,,image,10.7,54,79,,,2026-12-07
+W09,yoga studio,about,5.15,2794,145,2,2,google-analytics.com; googletagmanager.com,image,7.61,44,74,,,2026-12-07
+W10,yoga studio,about,3.02,1523,280,4,4,facebook.net; omnisnippet1.com; salesdish.com; wixappcloud.com,image,6.78,70,87,,,2026-12-07
+W11,yoga studio,about-us,2.94,930,495,2,2,doubleclick.net; googletagmanager.com,text,2.59,93,76,,,2026-12-07
+W12,therapist,other,1.59,837,0,0,0,,image,3.99,87,100,,,2026-12-07
+W13,therapist,contact,1.28,789,0,0,0,,image,4.52,84,79,,,2026-12-07
+W14,therapist,contact-us,7.64,828,196,1,2,googletagmanager.com,image,5.58,79,92,,,2026-12-07
+W15,therapist,about,1.79,834,0,0,0,,image,7.77,75,75,,,2026-12-07
+W16,therapist,contact,2.6,1144,447,1,1,googleapis.com,image,4.29,82,85,,,2026-12-07
+W17,architect,about,1.35,771,0,0,0,,text,1.4,99,99,,,2026-12-07
+W18,architect,about,1.99,1056,290,1,1,googletagmanager.com,image,3.92,83,99,,,2026-12-07
+W19,architect,about,2.12,916,145,2,2,google-analytics.com; googletagmanager.com,image,6.86,76,100,,,2026-12-07
+W20,architect,our-story,1.82,829,309,1,1,googletagmanager.com,image,5.13,80,78,,,2026-12-07
+W21,architect,about,1.27,775,0,0,0,,image,6.65,77,100,,,2026-12-07
+W22,wedding planner,about,2.35,1183,0,0,0,,image,10.13,72,77,,,2026-12-07
+W23,wedding planner,about,1.87,815,0,0,0,,image,6.35,77,100,,,2026-12-07
+W24,wedding planner,about,3.02,1562,0,0,0,,image,10.58,68,87,,,2026-12-07
+W25,wedding planner,other,2.17,904,196,1,1,googletagmanager.com,image,11.18,73,66,,,2026-12-07
+W26,wedding planner,about,2.37,1230,0,0,0,,image,8.24,74,98,,,2026-12-07
+W27,hair salon,about,8.0,1592,671,7,7,acsbapp.com; clickagy.com; doubleclick.net; googletagmanager.com; hs-scripts.com; pinimg.com; zi-scripts.com,image,13.95,37,53,,,2026-12-07
+W28,hair salon,contact,20.08,1156,2,1,1,salesdish.com,image,4.92,68,93,,,2026-12-07
+W29,dentist,contact-us,17.35,2031,561,7,7,adroll.com; clarity.ms; googletagmanager.com; visitor-analytics.io,image,19.61,39,42,,,2026-12-07
+W30,dentist,about-us,4.36,1562,438,4,4,doubleclick.net; googletagmanager.com; visitor-analytics.io; wixappcloud.com,image,15.45,38,39,,,2026-12-07
+W31,nonprofit,about-us,4.85,1419,25,2,2,cloudfront.net; leadsy.ai,image,8.76,30,57,3.43,origin,2026-12-07
+W32,nonprofit,other,4.71,1041,1468,6,5,doubleclick.net; facebook.net; googletagmanager.com; sitewit.com; wixappcloud.com,image,16.28,41,53,,,2026-12-07
+W33,nonprofit,contact,82.61,2167,213,7,7,b-cdn.net; blocky-app.com; cloudflare.com; cloudflareinsights.com; hotjar.com; jquery.com,image,17.5,37,43,,,2026-12-07
+W34,interior designer,about,4.48,1637,1027,8,8,doubleclick.net; facebook.net; googletagmanager.com; klaviyo.com; pinimg.com; visitor-analytics.io; wixappcloud.com,text,2.02,76,50,2.58,origin,2026-12-07
+W35,interior designer,contact-us,8.8,983,179,1,1,googletagmanager.com,image,8.97,63,99,,,2026-12-07
+W36,interior designer,about,11.29,100,727,5,5,googletagmanager.com; leadconnectorhq.com; usercentrics.eu,image,4.28,83,85,,,2026-12-07
+W37,plumber,other,3.65,1020,1106,4,0,,image,5.95,67,88,,,2026-12-07
+W38,plumber,about,2.42,1145,152,2,2,doubleclick.net; googletagmanager.com,image,5.3,78,98,,,2026-12-07
+W39,plumber,other,1.95,865,448,1,0,,image,5.13,80,80,,,2026-12-07
+W40,plumber,about,1.27,843,0,0,0,,text,1.22,100,100,,,2026-12-07
+W41,plumber,contact-us,3.37,1360,33,1,1,visitor-analytics.io,image,13.96,70,73,,,2026-12-07
+W42,real estate agent,other,2.43,1332,0,0,0,,image,6.49,76,80,,,2026-12-07
+W43,florist,about,3.73,1301,569,7,7,cloudflare.com; facebook.net; googletagmanager.com; herokuapp.com; jquery.com; smartarget.online; wixappcloud.com,image,10.66,58,49,,,2026-12-07
+W44,tattoo studio,about,5.93,1414,637,4,2,facebook.net; googletagmanager.com,image,15.53,55,62,,,2026-12-07
+W45,cafe,other,2.27,1118,0,0,0,,text,1.69,98,99,,,2026-12-07
+W46,chiropractor,about,3.09,1486,447,1,0,,image,5.57,58,71,,,2026-12-07
+W47,chiropractor,contact-us,1.38,788,1,1,1,googleapis.com,image,8.79,64,73,,,2026-12-07
+W48,chiropractor,other,1.84,799,448,1,0,,text,1.4,98,100,,,2026-12-07
+W49,church,about,3.28,1158,883,5,0,,image,17.68,57,74,,,2026-12-07
+W50,church,about-us,1.58,866,0,0,0,,image,6.27,77,99,,,2026-12-07
+W51,church,about-us,2.01,1160,0,0,0,,image,3.56,90,86,,,2026-12-07
+W52,church,about-us,3.59,1780,135,2,0,,image,4.59,55,72,,,2026-12-07
+W53,church,other,1.31,751,0,0,0,,image,4.84,82,79,,,2026-12-07
+W54,musician,other,3.88,1181,0,0,0,,image,8.78,69,78,,,2026-12-07
+W55,musician,other,77.57,2068,1921,9,3,cloudflare.com; jsdelivr.net; session-replays.io,image,17.62,37,63,,,2026-12-07
+W56,musician,about,2.47,1098,0,0,0,,image,6.98,75,75,,,2026-12-07
+W57,musician,contact,10.87,1158,950,5,5,bandsintown.com; cdn-apple.com; cookielaw.org; facebook.net; googletagmanager.com,image,5.79,56,49,,,2026-12-07
+W58,musician,about,2.47,849,636,1,0,,image,4.03,79,100,,,2026-12-07
+W59,life coach,faq,2.0,987,6,1,0,,image,6.18,76,99,,,2026-12-07
+W60,life coach,services,3.9,1748,0,0,3,,text,2.33,83,59,,,2026-12-07
