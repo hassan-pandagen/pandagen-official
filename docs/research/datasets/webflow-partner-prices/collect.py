@@ -10,7 +10,7 @@ Writes partners-YYYY-MM-DD.json beside this file, prints the summary, and writes
 /blog/webflow-true-cost shows to src/data/webflow-partner-prices.json.
 `--summary-only` rebuilds that file from the newest saved run. First run: 5 Dec 2026.
 """
-import collections, datetime, html, json, re, statistics, sys, time, urllib.request
+import collections, csv, datetime, html, json, re, statistics, sys, time, urllib.request
 from pathlib import Path
 
 BASE = "https://webflow.com/certified-partners/browse?5b5090bd_page={}"
@@ -126,13 +126,14 @@ def write_site_summary() -> None:
     # The citable download linked from the post: totals only, no partner names.
     labels = {"all": "All partners with a starting price", "agency": "Agencies", "freelancer": "Freelancers",
               "enterprise": "Enterprise-labelled partners", "us": "Based in the United States", "outsideUs": "Based elsewhere"}
-    lines = [f"# Starting prices in Webflow's Certified Partner directory, read {d['collected']}. Source: {out['source']}",
-             f"# {out['partners']} listings, {out['priced']} with a starting price, {out['noCountry']} of those with no country. "
-             "Self-reported minimum project prices in USD, not invoices. Compiled by PandaCodeGen: https://www.pandacodegen.com/blog/webflow-true-cost",
-             "group,listings,median_usd,p25_usd,p75_usd"]
-    lines += [f"{labels[k]},{v['n']},{v['median']:.0f},{v['q1']:.0f},{v['q3']:.0f}" for k, v in out["summary"].items()]
-    lines += ["", "share_listing_under_usd,percent"] + [f"{k},{v}" for k, v in out["percentUnder"].items()]
-    CSV_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    rows = [[f"Starting prices in Webflow's Certified Partner directory, read {d['collected']}. Source: {out['source']}"],
+            [f"{out['partners']} listings, {out['priced']} with a starting price, {out['noCountry']} of those with no country. "
+             "Self-reported minimum project prices in USD, not invoices. Compiled by PandaCodeGen: https://www.pandacodegen.com/blog/webflow-true-cost"],
+            [], ["Group", "Listings", "Median starting price (USD)", "Lower quartile (USD)", "Upper quartile (USD)"]]
+    rows += [[labels[k], v["n"], f"{v['median']:.0f}", f"{v['q1']:.0f}", f"{v['q3']:.0f}"] for k, v in out["summary"].items()]
+    rows += [[], ["Starting price below (USD)", "Share of listings (%)"]] + [[k, v] for k, v in out["percentUnder"].items()]
+    with CSV_OUT.open("w", encoding="utf-8", newline="") as f:  # csv quotes the notes so Excel keeps each in one cell
+        csv.writer(f, lineterminator="\n").writerows(rows)
     print("wrote", CSV_OUT)
 
 

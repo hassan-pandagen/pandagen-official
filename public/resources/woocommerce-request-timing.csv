@@ -1,4 +1,7 @@
-scenario,request,samples,median_ms,min_ms,max_ms,median_response_bytes,measured_at
+WooCommerce request timings on a local test store (measured 2026-12-07)
+"Each row: 15 samples, fresh guest session each, after a warm-up. Local Docker store, so compare rows with each other, not with live hosting. Method and scripts: https://www.pandacodegen.com/blog/woocommerce-too-slow#test-store"
+
+Scenario,Request,Samples,Median (ms),Fastest (ms),Slowest (ms),Median response size (bytes),Measured at
 baseline,classic add_to_cart,15,47.2,43.5,57.7,4521,2026-12-07T14:13:29
 baseline,classic get_refreshed_fragments,15,36.3,33.1,45.2,2901,2026-12-07T14:13:31
 baseline,block cart/add-item,15,60.9,56.0,129.9,4086,2026-12-07T14:13:34

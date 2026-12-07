@@ -1,27 +1,30 @@
-id,business_type,page_bytes_transferred,blocks_in_html,image_requests,largest_image_bytes,images_over_500kb,font_files,lab_lcp_ms,performance_score,field_lcp_p75_ms,field_scope,measured
-S01,photographer,4268132,127,18,104937,0,27,22928,41,2847,origin,2026-12-07
-S02,photographer,6194582,30,29,880012,2,22,13287,59,,,2026-12-07
-S03,photographer,3548276,67,18,200852,0,15,5603,51,,,2026-12-07
-S04,restaurant,9150318,69,34,380990,0,26,5378,42,2247,origin,2026-12-07
-S05,restaurant,6076532,47,18,317393,0,7,15530,44,,,2026-12-07
-S06,therapist,8717600,63,21,114343,0,8,41410,38,,,2026-12-07
-S07,therapist,3602843,76,13,603596,1,10,20040,41,2517,origin,2026-12-07
-S08,therapist,4034129,43,11,801539,1,7,14307,47,,,2026-12-07
-S09,architect,2767720,49,30,103907,0,10,9823,53,,,2026-12-07
-S10,architect,3354424,27,27,82576,0,10,16115,46,,,2026-12-07
-S11,architect,7985397,51,43,240251,0,30,4713,41,,,2026-12-07
-S12,bakery,4269586,63,26,208806,0,10,25005,50,,,2026-12-07
-S13,bakery,10589358,95,43,582540,1,30,9162,29,2093,origin,2026-12-07
-S14,law firm,1946878,14,2,280446,0,23,10453,61,,,2026-12-07
-S15,law firm,1733711,13,5,55633,0,19,10833,64,,,2026-12-07
-S16,law firm,1551204,11,4,149486,0,11,9160,62,,,2026-12-07
-S17,wedding planner,4404955,45,20,552766,1,6,17917,42,,,2026-12-07
-S18,wedding planner,2937401,37,17,130080,0,7,16254,50,,,2026-12-07
-S19,wedding planner,4724949,72,13,142215,0,9,6055,37,,,2026-12-07
-S20,hair salon,4303204,100,26,927951,1,7,16168,44,,,2026-12-07
-S21,hair salon,3961246,73,26,463088,0,11,15391,42,,,2026-12-07
-S22,dentist,6795827,72,25,320841,0,27,18671,25,3162,origin,2026-12-07
-S23,nonprofit,5652022,44,18,537715,1,19,30669,33,,,2026-12-07
-S24,interior designer,5471212,28,13,822581,1,19,19219,37,,,2026-12-07
-S25,interior designer,4341547,48,11,123311,0,18,24293,45,,,2026-12-07
-S26,interior designer,2355887,11,7,351040,0,16,12625,70,,,2026-12-07
+Live Squarespace home pages measured against Squarespace's own page-size guidance (measured 2026-12-07)
+"26 sites found through search, by ID and business type only. One PageSpeed Insights mobile run each. Page weight = bytes transferred including third parties. Method: https://www.pandacodegen.com/blog/squarespace-too-slow#sample"
+
+Site ID,Business type,Page weight (MB),Page weight (bytes),Blocks in HTML,Image requests,Largest image (KB),Images over 500 KB,Font files,Lab LCP (s),Mobile performance score,Real-user LCP p75 (s),Real-user data scope,Measured
+S01,photographer,4.07,4268132,127,18,102,0,27,22.9,41,2.8,origin,2026-12-07
+S02,photographer,5.91,6194582,30,29,859,2,22,13.3,59,,,2026-12-07
+S03,photographer,3.38,3548276,67,18,196,0,15,5.6,51,,,2026-12-07
+S04,restaurant,8.73,9150318,69,34,372,0,26,5.4,42,2.2,origin,2026-12-07
+S05,restaurant,5.80,6076532,47,18,310,0,7,15.5,44,,,2026-12-07
+S06,therapist,8.31,8717600,63,21,112,0,8,41.4,38,,,2026-12-07
+S07,therapist,3.44,3602843,76,13,589,1,10,20.0,41,2.5,origin,2026-12-07
+S08,therapist,3.85,4034129,43,11,783,1,7,14.3,47,,,2026-12-07
+S09,architect,2.64,2767720,49,30,101,0,10,9.8,53,,,2026-12-07
+S10,architect,3.20,3354424,27,27,81,0,10,16.1,46,,,2026-12-07
+S11,architect,7.62,7985397,51,43,235,0,30,4.7,41,,,2026-12-07
+S12,bakery,4.07,4269586,63,26,204,0,10,25.0,50,,,2026-12-07
+S13,bakery,10.10,10589358,95,43,569,1,30,9.2,29,2.1,origin,2026-12-07
+S14,law firm,1.86,1946878,14,2,274,0,23,10.5,61,,,2026-12-07
+S15,law firm,1.65,1733711,13,5,54,0,19,10.8,64,,,2026-12-07
+S16,law firm,1.48,1551204,11,4,146,0,11,9.2,62,,,2026-12-07
+S17,wedding planner,4.20,4404955,45,20,540,1,6,17.9,42,,,2026-12-07
+S18,wedding planner,2.80,2937401,37,17,127,0,7,16.3,50,,,2026-12-07
+S19,wedding planner,4.51,4724949,72,13,139,0,9,6.1,37,,,2026-12-07
+S20,hair salon,4.10,4303204,100,26,906,1,7,16.2,44,,,2026-12-07
+S21,hair salon,3.78,3961246,73,26,452,0,11,15.4,42,,,2026-12-07
+S22,dentist,6.48,6795827,72,25,313,0,27,18.7,25,3.2,origin,2026-12-07
+S23,nonprofit,5.39,5652022,44,18,525,1,19,30.7,33,,,2026-12-07
+S24,interior designer,5.22,5471212,28,13,803,1,19,19.2,37,,,2026-12-07
+S25,interior designer,4.14,4341547,48,11,120,0,18,24.3,45,,,2026-12-07
+S26,interior designer,2.25,2355887,11,7,343,0,16,12.6,70,,,2026-12-07
