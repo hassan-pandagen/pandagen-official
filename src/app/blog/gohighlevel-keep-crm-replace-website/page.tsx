@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-04",
-        modifiedTime: "2026-11-30",
+        modifiedTime: "2026-12-08",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/gohighlevel-keep-crm-replace-website")],
@@ -70,7 +70,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-05-04",
-            dateModified: "2026-11-30",
+            dateModified: "2026-12-08",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -105,7 +105,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-05-04",
-            dateModified: "2026-11-30",
+            dateModified: "2026-12-08",
             inLanguage: "en-US",
         },
         {
@@ -159,7 +159,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         name="Hassan Jamal"
                         role="Co-founder and Lead Engineer"
                         postId="gohighlevel-keep-crm-replace-website" published="2026-05-04"
-                        readTime="11 min read"
+                        readTime="13 min read"
                         linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         bio="Hassan designs CRM-connected websites and search-sensitive migrations."
                     />
@@ -396,6 +396,59 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         One caveat, from the box above: this holds only for the events you actually
                         mapped and tested. A workflow triggered by something the new form no longer produces will stop
                         firing silently, and nobody notices until a month of leads has gone cold.
+                    </BlogText>
+
+                    <BlogHeader id="handoff-test">How fast does HighLevel handle a lead from a custom site? We tested it</BlogHeader>
+                    <BlogText>
+                        A lead sent from a custom site reached HighLevel&apos;s workflows within seconds in our tests. On
+                        8 December 2026 we sent test leads into our own HighLevel trial account the way a custom form
+                        backend does, through the contacts upsert API, and timed every step, 60 runs per test. The API
+                        answered in a median 0.73 seconds, the workflow tagged the lead in 2.8 seconds and created the
+                        pipeline opportunity in 6.8 seconds.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[820px] border-collapse text-left text-sm">
+                            <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
+                                Our HighLevel trial account, 8 December 2026. Timings run from the moment our server sent the request.
+                            </caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Test</th><th className="p-4">Runs</th><th className="p-4">Result</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Lead saved through the API</td><td className="p-4">60</td><td className="p-4">Median 0.73 s, slowest 2.0 s</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow adds a tag</td><td className="p-4">60</td><td className="p-4">Median 2.8 s, slowest 8.3 s</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow updates a contact field</td><td className="p-4">60</td><td className="p-4">Median 4.2 s; one run took 115 s</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow creates the pipeline opportunity</td><td className="p-4">60</td><td className="p-4">Median 6.8 s; one run took 119 s</td></tr>
+                                <tr><td className="p-4 font-bold">A second workflow, triggered by the first</td><td className="p-4">60</td><td className="p-4">Median 4.4 s, slowest 19 s</td></tr>
+                                <tr><td className="p-4 font-bold">50 leads sent at once, in two waves of 25</td><td className="p-4">50</td><td className="p-4">Workflow finished in a median 3.9 s in both waves, slowest 8.5 s</td></tr>
+                                <tr><td className="p-4 font-bold">Same email sent twice, 5 seconds apart</td><td className="p-4">60</td><td className="p-4">One contact and one opportunity every time; the second submission replaced the first name</td></tr>
+                                <tr><td className="p-4 font-bold">Same phone number, different email</td><td className="p-4">60</td><td className="p-4">Merged into one contact every time</td></tr>
+                                <tr><td className="p-4 font-bold">Two identical submissions at the same moment</td><td className="p-4">60</td><td className="p-4">One contact every time and one opportunity (in 2 runs it appeared after our 15-second check)</td></tr>
+                                <tr><td className="p-4 font-bold">Accents, emoji, other scripts and a 2,000-character note</td><td className="p-4">60</td><td className="p-4">Every value read back exactly as sent</td></tr>
+                                <tr><td className="p-4 font-bold">Invalid email, or no email and no phone</td><td className="p-4">10</td><td className="p-4">Rejected every time (errors 422 and 400); a 300-character first name was accepted in full</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow wait step of 5 minutes</td><td className="p-4">59</td><td className="p-4">Median 303 s, never early, latest 347 s</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow wait step of 1 hour</td><td className="p-4">60</td><td className="p-4">Median 3,603 s, never early, latest 3,606 s</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow webhook to a server that returns an error</td><td className="p-4">10</td><td className="p-4">5 attempts, at about 0 s, 5, 15, 30 and 50 minutes, then no more</td></tr>
+                                <tr><td className="p-4 font-bold">Two bookings for the same calendar slot at the same moment</td><td className="p-4">60 pairs</td><td className="p-4">Exactly one accepted every time</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        For a custom site, the handoff itself is fast and safe against double submits. The risks are
+                        elsewhere. A workflow step can occasionally take two minutes, so show the visitor their
+                        confirmation as soon as the API answers, not when the workflow finishes. A second form
+                        submission with the same email overwrites the contact&apos;s name. And HighLevel stops retrying a
+                        failed webhook after about 50 minutes, so if the receiving server is down longer than that, the
+                        event is gone unless something reconciles it later.
+                    </BlogText>
+                    <BlogText>
+                        Limits: one trial account and one day of tests; the API path only, not HighLevel&apos;s own form
+                        widget; no email or SMS steps. The first five rows were timed by checking the contact every
+                        second, so they are accurate to about a second. The webhook rows are timed by HighLevel&apos;s own
+                        calls to our test server, and two calls lost while we restarted that server are left out. The
+                        results are in a{" "}
+                        <a href="/resources/highlevel-handoff-tests.csv" className={sourceLinkClass}>CSV, one row per measurement</a>, with{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/highlevel-handoff" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>the scripts we used</a>.
                     </BlogText>
 
                     <BlogHeader>Can you use GoHighLevel calendars on your own site?</BlogHeader>
