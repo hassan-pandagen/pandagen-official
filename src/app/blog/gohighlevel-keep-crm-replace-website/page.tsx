@@ -334,9 +334,10 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         API key into your website, that instruction is out of date. HighLevel&apos;s rate-limits page
                         (read 8 December 2026) gives default limits of 100 requests per 10 seconds and 200,000 per day,
                         and says Private Integration tokens get the same defaults but are counted per token per location for
-                        the burst limit, with one shared daily counter per location. Our own trial account&apos;s Private
-                        Integration token reported lower limits in its headers on the same day: 25 requests per 10 seconds
-                        and 10,000 per day. The API returns X-RateLimit-Max, X-RateLimit-Remaining,
+                        the burst limit, with one shared daily counter per location. The Private Integration token on our
+                        own trial account reported lower limits in its headers on the same day: 25 requests per 10 seconds
+                        and 10,000 per day. That is one trial account&apos;s token, so your limits may differ by plan or
+                        token type; read the headers on your own account. The API returns X-RateLimit-Max, X-RateLimit-Remaining,
                         X-RateLimit-Limit-Daily and X-RateLimit-Daily-Remaining headers so you can see where you
                         stand. Available resources, versions, scopes and limits must still be checked for the target
                         account when the project is scoped, because these numbers are the vendor&apos;s to change.
@@ -474,11 +475,13 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">X-WH-Signature</code>, is no longer
                         in the guide. The guide also announces a signing-key rotation: from December 21, 2026, 07:30
                         UTC, webhooks are signed only with the new key. If you have inherited a HighLevel integration,
-                        check that it verifies X-GHL-Signature and has the new public key before that date.
+                        check that it verifies X-GHL-Signature and has the new public key before that date. We read this
+                        on December 8, 2026 and will recheck the guide after December 21 to confirm the change happened.
                     </BlogText>
                     <BlogText>
-                        Retries differ by source. The guide says app webhooks are retried up to 12 times with
-                        exponential backoff and jitter. In our test, a workflow&apos;s Webhook action pointed at a server
+                        Retries differ by source. For app webhooks, the guide (read December 8, 2026) says
+                        &ldquo;we retry up to 12 times, excluding the original attempt,&rdquo; using exponential backoff with
+                        random jitter. In our test, a workflow&apos;s Webhook action pointed at a server
                         that always failed got 5 attempts over about 50 minutes and then stopped. Either way, a receiver
                         that stays down long enough loses the event unless something reconciles it later.
                     </BlogText>
