@@ -151,7 +151,8 @@ export default function WordPressPluginSecurity2026Page() {
                             WordPress core is patched often, and its security releases install themselves on sites that
                             allow automatic background updates. Most of the risk sits in plugins, and in the gap between a
                             fix being published and a site installing it. In the 2026 incidents logged below, attacks began
-                            0 to 24 days after the fix or advisory went public, three of them within six days. To check your
+                            0 to 24 days after the fix or advisory went public (counted from whichever date the source
+                            gives), three of them within six days. To check your
                             plugins, list each one with its version and edition, look it up in a vulnerability database, and
                             apply security updates within days.
                         </p>
@@ -191,7 +192,8 @@ export default function WordPressPluginSecurity2026Page() {
                     <BlogHeader id="incident-log">2026 incident log: how long sites had to patch</BlogHeader>
                     <BlogText>
                         In the four 2026 incidents with dated attack reports, attempts began 0 to 24 days after the fix or
-                        advisory went public. We lined up the dates from the reports linked in each section below.
+                        advisory went public, counted from whichever of the two dates the source gives. We lined up the
+                        dates from the reports linked in each section below.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[860px] border-collapse text-left text-sm">
@@ -204,10 +206,10 @@ export default function WordPressPluginSecurity2026Page() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-3 font-bold">Super Forms file upload (CVE-2026-14894)</td><td className="p-3">8 Jul (6.3.314)</td><td className="p-3">9 Jul</td><td className="p-3">14 Jul</td><td className="p-3">6 from the fix</td><td className="p-3">Yes</td></tr>
-                                <tr><td className="p-3 font-bold">miniOrange SAML SSO, free edition (CVE-2026-15981)</td><td className="p-3">5.4.5 (date not published)</td><td className="p-3">23 Jul (CVE record)</td><td className="p-3">16 Aug (attempt detected)</td><td className="p-3">24 from the CVE record</td><td className="p-3">Yes</td></tr>
-                                <tr><td className="p-3 font-bold">miniOrange SAML SSO, six paid editions</td><td className="p-3">Patched, dates not published</td><td className="p-3">None; edition matrix supplied 18 Aug</td><td className="p-3">16 Aug</td><td className="p-3">No advisory to count from</td><td className="p-3">Not across version lines: manual upload</td></tr>
+                                <tr><td className="p-3 font-bold">miniOrange SAML SSO, free edition (CVE-2026-15981)</td><td className="p-3">5.4.5 (date not published)</td><td className="p-3">23 Jul (CVE record)</td><td className="p-3">16 Aug (attempt detected); a public exploit was out from 27 Jul</td><td className="p-3">24 from the CVE record, 20 from the public exploit</td><td className="p-3">Yes</td></tr>
+                                <tr><td className="p-3 font-bold">miniOrange SAML SSO, six paid editions</td><td className="p-3">Patched, dates not published</td><td className="p-3">None until the edition matrix on 18 Aug, two days after the attempt</td><td className="p-3">16 Aug</td><td className="p-3">No advisory to count from</td><td className="p-3">Not across version lines: manual upload</td></tr>
                                 <tr><td className="p-3 font-bold">Elementor Pro file upload (CVE-2026-32475)</td><td className="p-3">19 Aug (4.2.2)</td><td className="p-3">19 Aug</td><td className="p-3">19 Aug</td><td className="p-3">0</td><td className="p-3">Yes</td></tr>
-                                <tr><td className="p-3 font-bold">Rank Math PRO 3.0.123 malware (CVE-2026-111862)</td><td className="p-3">16 Oct (3.0.124)</td><td className="p-3">CVE 19 Oct</td><td className="p-3">Bad copies delivered 15 to 16 Oct</td><td className="p-3">Not applicable</td><td className="p-3">The update channel delivered the malware</td></tr>
+                                <tr><td className="p-3 font-bold">Rank Math PRO 3.0.123 malware (CVE-2026-111862)</td><td className="p-3">16 Oct (3.0.124)</td><td className="p-3">CVE 19 Oct</td><td className="p-3">Malware delivered 15 to 16 Oct</td><td className="p-3">Not applicable</td><td className="p-3">The update channel delivered the malware</td></tr>
                                 <tr><td className="p-3 font-bold">PHP2Shell, PHP itself (CVE-2026-109618, -109619)</td><td className="p-3">21 Oct</td><td className="p-3">21 Oct</td><td className="p-3">22 Oct (attempts, reported unsuccessful)</td><td className="p-3">1</td><td className="p-3">No; the host updates PHP</td></tr>
                                 <tr><td className="p-3 font-bold">Next.js image API, for comparison (our own stack)</td><td className="p-3">25 Aug</td><td className="p-3">25 Aug</td><td className="p-3">None in the sources we read</td><td className="p-3">None reported</td><td className="p-3">One install command; npm audit flagged it</td></tr>
                             </tbody>
@@ -215,8 +217,8 @@ export default function WordPressPluginSecurity2026Page() {
                     </div>
                     <BlogText>
                         When a fix and its advisory came out together, attackers moved within days: Elementor Pro the same
-                        day, PHP2Shell the next, Super Forms within a week. So a site updated once a month stays open for
-                        weeks after a critical fix. The two exceptions break the pattern in opposite directions. Paid
+                        day, PHP2Shell the next, Super Forms within a week. Our reading of the table: a site updated once a
+                        month would have stayed open for weeks after each of these fixes. The two exceptions break the pattern in opposite directions. Paid
                         editions of the SSO plugin had no advisory at all, so a careful owner had nothing to act on. And
                         Rank Math&apos;s own update carried the malware, so updating during that window installed it.
                     </BlogText>
@@ -229,10 +231,10 @@ export default function WordPressPluginSecurity2026Page() {
 
                     <BlogHeader id="wordpress-7-1-4">WordPress core updates: 7.1.4, 7.1.5 and 7.2</BlogHeader>
                     <BlogText>
-                        WordPress shipped two security releases this autumn,{" "}
+                        WordPress shipped two security releases in October and November 2026,{" "}
                         <a href="https://wordpress.org/news/2026/10/wordpress-7-1-4/" className={inlineLink}>7.1.4 on 28 October</a>{" "}
                         and{" "}
-                        <a href="https://wordpress.org/news/2026/11/wordpress-7-1-5-release/" className={inlineLink}>7.1.5 on 18 November 2026</a>,
+                        <a href="https://wordpress.org/news/2026/11/wordpress-7-1-5-release/" className={inlineLink}>7.1.5 on 18 November</a>,
                         and both say to update immediately. They fix vulnerabilities in WordPress core, separate from the
                         plugin incidents below. WordPress 7.2, the next major version, came out on 8 December 2026. A short
                         plugin list helps with upkeep; it doesn&apos;t replace core updates.
@@ -264,8 +266,8 @@ export default function WordPressPluginSecurity2026Page() {
                             comparison.
                         </BlogHighlight>{" "}
                         A vulnerability appearing is not the variable you control. Both WordPress and the framework this
-                        site runs on had a critical, unauthenticated, remote vulnerability in the news within ten days of
-                        each other. What differed was everything that happened afterwards: whether the advisory named your
+                        site runs on had a critical, unauthenticated, remote vulnerability in the news in August 2026, within
+                        ten days of each other. What differed was everything that happened afterwards: whether the advisory named your
                         version, whether a database could list it, whether a scanner could see it, and how many steps
                         the fix took.
                     </BlogText>
@@ -486,7 +488,7 @@ export default function WordPressPluginSecurity2026Page() {
                         asking about first.
                     </BlogText>
 
-                    <BlogHeader id="what-to-do">What should you do if you run this plugin?</BlogHeader>
+                    <BlogHeader id="what-to-do">What should you do if you run the miniOrange SAML plugin?</BlogHeader>
                     <BlogList
                         items={[
                             "Identify your edition, not just your version number. Free, Standard, Premium, Enterprise and VIP use separate version series, so a version alone tells you nothing about whether you are patched.",
