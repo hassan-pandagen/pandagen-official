@@ -24,6 +24,7 @@ const emdashFAQs = blogPosts.find((post) => post.id === "cloudflare-emdash-wordp
 
 // 4 Oct 2026: rewritten for EmDash 1.0. Version, sandbox limits and the registry
 // count come from spec-facts.json, each read off the source that day.
+// 8 Dec 2026: version, registry count, npm and GitHub figures reread (tothbot refresh); sandbox limits and docs not reread.
 const v = (id: string) => spec(id).value;
 
 const RelatedPosts = lazyLoad(() => import("@/components/ui/RelatedPosts"));
@@ -31,8 +32,8 @@ const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 
 export const dynamic = "force-static";
 
-const pageTitle = "Cloudflare EmDash vs WordPress in 2026: Readiness Guide";
-const pageDescription = "EmDash 1.0 shipped on 28 September 2026. What changed since Cloudflare's April launch, how the plugin sandbox works, Next.js support, and when to pilot it.";
+const pageTitle = "Is Cloudflare EmDash a WordPress Replacement?";
+const pageDescription = "Cloudflare EmDash is stable and at 1.7.1, but runs only inside Astro with a young plugin registry. When to pilot it, and when WordPress or a rebuild fits.";
 
 export const metadata: Metadata = {
     title: pageTitle,
@@ -56,7 +57,7 @@ export const metadata: Metadata = {
         description: pageDescription,
         type: "article",
         publishedTime: "2026-04-04",
-        modifiedTime: "2026-10-08T00:00:00-05:00",
+        modifiedTime: "2026-12-08T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/cloudflare-emdash-wordpress-replacement",
         images: [ogImageForPath("/blog/cloudflare-emdash-wordpress-replacement")],
@@ -78,7 +79,7 @@ const articleSchema = {
             "description": pageDescription,
             "image": ogImageUrlForPath("/blog/cloudflare-emdash-wordpress-replacement"),
             "datePublished": "2026-04-04T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-08T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -92,8 +93,8 @@ const articleSchema = {
                     "https://github.com/hassan-pandagen",
                 ],
             },
-            "wordCount": 3894,
-            "timeRequired": "PT19M",
+            "wordCount": 4880,
+            "timeRequired": "PT21M",
             "publisher": { "@id": "https://www.pandacodegen.com/#organization" },
             "mainEntityOfPage": { "@id": "https://www.pandacodegen.com/blog/cloudflare-emdash-wordpress-replacement#webpage" },
             "articleSection": "WordPress",
@@ -186,7 +187,7 @@ const articleSchema = {
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "primaryImageOfPage": { "@type": "ImageObject", "url": ogImageUrlForPath("/blog/cloudflare-emdash-wordpress-replacement") },
             "datePublished": "2026-04-04T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-08T00:00:00-05:00",
             "breadcrumb": { "@id": "https://www.pandacodegen.com/blog/cloudflare-emdash-wordpress-replacement#breadcrumb" },
             "inLanguage": "en-US",
         },
@@ -229,15 +230,15 @@ export default function CloudflareEmDashPage() {
                         </h1>
 
                         <p className="mb-6 text-xl leading-relaxed text-stone-600">
-                            Cloudflare calls EmDash the spiritual successor to WordPress. When we first wrote this guide in April it was a beta preview. It isn&apos;t anymore: EmDash 1.0 shipped on {v("emdash-1-0-release-date")}, and Cloudflare says it is &quot;ready to power a production website&quot;. Version 1.1 followed on 1 October and version {v("emdash-current-version")} on 6 October. Stable software and a mature ecosystem are different things, though. The new plugin registry listed {v("emdash-registry-plugin-count")} entries on 4 October, and EmDash runs only inside Astro, so it is not an option for a Next.js site. Here is how to compare EmDash, WordPress and a custom rebuild on the evidence. Where custom code is the answer, PandaCodeGen builds it from $1,500 at a fixed price, has no minimum project size, and hands you code you own.
+                            Yes for a pilot, not yet as a universal replacement. Cloudflare calls EmDash, its open-source CMS, the &quot;spiritual successor to WordPress&quot;, and it has been stable since 1.0 on {v("emdash-1-0-release-date")}; the current release is {v("emdash-current-version")}. But it runs only inside Astro, so it is not an option for a Next.js site, and its plugin registry listed {v("emdash-registry-plugin-count")} plugins on 8 December 2026, a long way from WordPress&apos;s directory. Here is how to compare EmDash, WordPress and a custom rebuild on the evidence.
                         </p>
 
                         <BlogAuthor
                             postId="cloudflare-emdash-wordpress-replacement" published="2026-04-04"
-                            readTime="19 min read"
+                            readTime="21 min read"
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
-                        <p className="mt-2 text-xs text-stone-500">Updated October 8, 2026 for EmDash 1.2. Release figures were read from npm that day; repository and registry figures from GitHub&apos;s public API and the EmDash plugin registry on October 4. Anyone can repeat the check.</p>
+                        <p className="mt-2 text-xs text-stone-500">Updated December 8, 2026 for EmDash 1.7.1. Release, download, repository and registry figures were read that day from npm, GitHub&apos;s public API and the EmDash plugin registry. Sandbox limits and documentation details date from October 4, 2026. Anyone can repeat the check.</p>
                         </div>
                         <div data-article-hero-screen>
                             <BlogCoverFigure id="cloudflare-emdash-wordpress-replacement" />
@@ -261,10 +262,10 @@ export default function CloudflareEmDashPage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">Key takeaways</h2>
                         <BlogList
                             items={[
-                                `EmDash 1.0 shipped on ${v("emdash-1-0-release-date")} and Cloudflare calls it "ready to power a production website", but its ecosystem is six months old, so pilot it before trusting it in production.`,
+                                `EmDash 1.0 shipped on ${v("emdash-1-0-release-date")} and Cloudflare calls it "ready to power a production website", but its ecosystem is eight months old, so pilot it before trusting it in production.`,
                                 "EmDash runs only inside Astro, on Cloudflare or Node.js, so it isn't an option for a Next.js site.",
                                 "EmDash plugins run sandboxed on Cloudflare and, since May 2026, on Node.js, but the CPU and subrequest limits are only enforced on Cloudflare.",
-                                `The official EmDash plugin registry showed ${v("emdash-registry-plugin-count")} entries on 4 October 2026, a long way from WordPress's plugin directory.`,
+                                `The official EmDash plugin registry listed ${v("emdash-registry-plugin-count")} plugins on 8 December 2026, up from 38 on 4 October, and still a long way from WordPress's plugin directory.`,
                                 "EmDash has no drag-and-drop page builder and no theme switcher, so changing the design means a developer.",
                             ]}
                         />
@@ -274,7 +275,7 @@ export default function CloudflareEmDashPage() {
                         <BlogHeader>What Cloudflare actually launched</BlogHeader>
 
                         <BlogText>
-                            Cloudflare announced EmDash on April 1, 2026 and described it as the &quot;spiritual successor to WordPress.&quot; That phrase is Cloudflare&apos;s positioning, not evidence that WordPress has been replaced. The launch post introduced an early developer beta. Six months later, on {v("emdash-1-0-release-date")}, Cloudflare released{" "}
+                            Cloudflare announced EmDash (one word, not the em dash punctuation mark) on April 1, 2026 and described it as the &quot;spiritual successor to WordPress.&quot; That phrase is Cloudflare&apos;s positioning, not evidence that WordPress has been replaced. The launch post introduced an early developer beta. Six months later, on {v("emdash-1-0-release-date")}, Cloudflare released{" "}
                             <a href="https://blog.cloudflare.com/emdash-cms-plugin-registry/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>
                                 EmDash 1.0
                             </a>{" "}
@@ -286,11 +287,11 @@ export default function CloudflareEmDashPage() {
                             <a href="https://github.com/emdash-cms/emdash" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>
                                 official EmDash repository
                             </a>
-                            , it is a full-stack TypeScript CMS built on Astro. It has an admin panel, custom content types, rich-text editing, drafts, revisions, scheduled publishing, media management, authentication, roles, a REST API, search, starter templates, a plugin API, an MCP server, and WordPress import. Version 1.1 added a publishing calendar, HTML and embed blocks that run in sandboxed iframes, and Microsoft Entra ID sign-in. Version 1.2, on 6 October, added a redesigned editor, video blocks and a tool for moving a site to a new domain.
+                            , it is a full-stack TypeScript CMS built on Astro. It has an admin panel, custom content types, rich-text editing, drafts, revisions, scheduled publishing, media management, authentication, roles, a REST API, search, starter templates, a plugin API, an MCP server, and WordPress import. Version 1.1 added a publishing calendar, HTML and embed blocks that run in sandboxed iframes, and Microsoft Entra ID sign-in. Version 1.2, on 6 October, added a redesigned editor, video blocks and a tool for moving a site to a new domain. Five more minor releases followed, 1.3 to 1.7, the latest being 1.7.1 on 7 December 2026; we haven&apos;t reviewed each one&apos;s features here.
                         </BlogText>
 
                         <BlogQuote>
-                            &quot;Stable&quot; describes the software. It does not describe the ecosystem around it, which is six months old. A serious platform decision has to hold both facts at once.
+                            &quot;Stable&quot; describes the software. It does not describe the ecosystem around it, which is eight months old. A serious platform decision has to hold both facts at once.
                         </BlogQuote>
 
                         <BlogText>
@@ -329,38 +330,49 @@ export default function CloudflareEmDashPage() {
                             <BlogText>
                                 No, and the announcement date is the only reason to wonder. Cloudflare published EmDash on
                                 April 1, 2026, and the project&apos;s own <a href="https://emdashcms.com/blog/emdash-1-0" className="underline underline-offset-2">1.0 announcement</a> admits that &quot;a lot of people
-                                thought it wasn&apos;t real&quot;. Here is the check anyone can repeat. Read from GitHub&apos;s public API on
-                                October 4, 2026, six months after the announcement, the{" "}
-                                <BlogHighlight>emdash-cms/emdash</BlogHighlight> repository was created on April 1, 2026,
-                                was last pushed to on October 3, 2026, and carries 13,326 stars, 1,259 forks and 365 open
-                                issues and pull requests under an MIT license. It shipped version 1.0 on {v("emdash-1-0-release-date")}.
-                                npm recorded 151,593 downloads of the emdash package in the 30 days to October 1, a count
-                                that includes automated installs, so it isn&apos;t a count of websites. A joke doesn&apos;t
-                                ship a 1.0. What these figures show is that the project is alive and moving, not how many
-                                businesses run it.
+                                thought it wasn&apos;t real&quot;. A joke doesn&apos;t ship a 1.0 and then five minor releases.
+                                The table is the check anyone can repeat with GitHub&apos;s public API, npm and the plugin
+                                registry. It shows a project that is alive and moving, not how many businesses run it: npm
+                                downloads include automated installs, so they aren&apos;t a count of websites.
                             </BlogText>
                         </div>
 
+                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                            <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                                <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
+                                    EmDash tracker. Repository figures are for emdash-cms/emdash (MIT licence); open issues include pull requests.
+                                    October registry figure from the listing page, December from the registry&apos;s search results. We plan to add a row each month.
+                                </caption>
+                                <thead className="bg-stone-100 text-charcoal">
+                                    <tr><th className="p-3">Read on</th><th className="p-3">Latest release</th><th className="p-3">GitHub stars</th><th className="p-3">Forks</th><th className="p-3">Open issues and PRs</th><th className="p-3">npm downloads, 30 days</th><th className="p-3">Registry plugins</th></tr>
+                                </thead>
+                                <tbody className="divide-y divide-stone-200 text-stone-700">
+                                    <tr><td className="p-3 font-bold">4 Oct 2026</td><td className="p-3">1.0.1 (1.2.0 on 6 Oct)</td><td className="p-3">13,326</td><td className="p-3">1,259</td><td className="p-3">365</td><td className="p-3">151,593 (to 1 Oct)</td><td className="p-3">38</td></tr>
+                                    <tr><td className="p-3 font-bold">8 Dec 2026</td><td className="p-3">1.7.1 (7 Dec)</td><td className="p-3">14,770</td><td className="p-3">1,435</td><td className="p-3">291</td><td className="p-3">629,994 (to 7 Dec)</td><td className="p-3">383</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+
                         <BlogText>
-                            The same query shows two more first-party repositories still moving:{" "}
+                            Two more first-party repositories are part of the same check:{" "}
                             <a href="https://github.com/emdash-cms/wp-emdash" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>
                                 emdash-cms/wp-emdash
                             </a>
-                            , the WordPress-side transition plugins, last pushed July 6, 2026 and licensed GPL-3.0 rather
+                            , the WordPress-side transition plugins, last pushed October 12, 2026 and licensed GPL-3.0 rather
                             than MIT, in line with the GPL licensing WordPress plugins normally use, and{" "}
                             <a href="https://github.com/emdash-cms/templates" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>
                                 emdash-cms/templates
                             </a>
-                            , the starter templates, last pushed October 1, 2026. Note the organization name while you are there: the code lives under <BlogHighlight>emdash-cms</BlogHighlight>, not under Cloudflare&apos;s own GitHub organization, which is a detail worth knowing before you write a dependency into
+                            , the starter templates, last pushed December 7, 2026 (both read December 8). Note the organization name while you are there: the code lives under <BlogHighlight>emdash-cms</BlogHighlight>, not under Cloudflare&apos;s own GitHub organization, which is a detail worth knowing before you write a dependency into
                             an architecture document.
                         </BlogText>
 
                         <InsightBox variant="info" label="What the version numbers say">
                             The 1.0 release is tagged <code>emdash@1.0.1</code> and was published on{" "}
-                            {v("emdash-1-0-release-date")}; <code>emdash@{v("emdash-current-version")}</code> followed
-                            on 6 October. The core packages (emdash, admin, auth, blocks and the Cloudflare adapter) are
-                            all on 1.2.0, while some side packages are still 0.x, including the Node.js sandbox runner,{" "}
-                            <code>@emdash-cms/sandbox-workerd@0.9.3</code>. One trap: npm also lists an{" "}
+                            {v("emdash-1-0-release-date")}; <code>emdash@{v("emdash-current-version")}</code> is the
+                            latest, from 7 December. The core packages (emdash, admin, auth, blocks and the Cloudflare adapter) are
+                            all on 1.7.1, while some side packages are still 0.x, including the Node.js sandbox runner,{" "}
+                            <code>@emdash-cms/sandbox-workerd@0.9.10</code> (npm, read December 8, 2026). One trap: npm also lists an{" "}
                             <code>emdash@1.0.0</code> from 27 April 2026 that was later deprecated. It isn&apos;t the 1.0
                             release, so date the 1.0 from the GitHub release, not from the version number.
                         </InsightBox>
@@ -403,7 +415,7 @@ export default function CloudflareEmDashPage() {
                             <a href="https://plugins.emdashcms.com/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>
                                 plugins.emdashcms.com
                             </a>
-                            . Site owners can find, inspect and install sandboxed plugins from it, and authors publish with an account on AT Protocol, the open network behind Bluesky, so publishers keep control of their plugins and other catalogs can list them, while EmDash&apos;s own catalog moderates what it shows. The registry supports only free plugins today; Cloudflare says it aims to add paid ones. On 4 October 2026 the registry showed {v("emdash-registry-plugin-count")} entries, one of them a test entry. They cover contact forms, SEO checks, analytics, email sending through Resend or SMTP, image optimization and AI alt text. That&apos;s a real start and a long way from WordPress&apos;s plugin directory.
+                            . Site owners can find, inspect and install sandboxed plugins from it, and authors publish with an account on AT Protocol, the open network behind Bluesky, so publishers keep control of their plugins and other catalogs can list them, while EmDash&apos;s own catalog moderates what it shows. On 4 October 2026 the registry showed 38 entries, one of them a test entry, all free, and Cloudflare said it aims to add paid ones. By 8 December its search results listed {v("emdash-registry-plugin-count")} plugins; we didn&apos;t recheck whether paid plugins have arrived. They cover contact forms, SEO checks, analytics, email sending through Resend or SMTP, image optimization and AI alt text. That&apos;s a real start and a long way from WordPress&apos;s plugin directory.
                         </BlogText>
 
                         <BlogHeader>EmDash vs WordPress is a requirements comparison</BlogHeader>
@@ -423,7 +435,7 @@ export default function CloudflareEmDashPage() {
                                 <p className="mt-2 font-semibold text-orange-200 sm:mt-0">EmDash 1.x</p>
                             </div>
                             {[
-                                ["Ecosystem", "Mature plugins, themes, hosts, and specialists", `Official registry with ${v("emdash-registry-plugin-count")} entries (October 2026) and a young community`],
+                                ["Ecosystem", "Mature plugins, themes, hosts, and specialists", `Official registry with ${v("emdash-registry-plugin-count")} entries (December 2026) and a young community`],
                                 ["Content model", "Flexible, often shaped by themes and plugins", "Structured content with Portable Text and typed collections"],
                                 ["Security", "Requires plugin governance, patching, and host controls", "Sandboxed plugins on Cloudflare or Node.js, with more limits enforced on Cloudflare"],
                                 ["Portability", "Broad hosting support, with plugin and theme dependencies", "Cloudflare or Node.js; Astro only, so no Next.js front end"],
@@ -440,7 +452,7 @@ export default function CloudflareEmDashPage() {
                         <BlogHeader>Is EmDash production ready in 2026?</BlogHeader>
 
                         <BlogText>
-                            Cloudflare says yes: it calls 1.0 &quot;ready to power a production website&quot;, and it moved its own blog onto EmDash on 12 August 2026, where it normally serves about 75 requests a second with spikes above 5,000. For your site the answer still depends on the site. The software is stable by its makers&apos; account; the ecosystem around it is six months old. A campaign site, internal prototype or isolated content pilot is a reasonable first use. A regulated portal, a high-volume store or a publishing operation that can&apos;t go down should pilot first and decide on the evidence, not on the version number.
+                            Cloudflare says yes: it calls 1.0 &quot;ready to power a production website&quot;, and it moved its own blog onto EmDash on 12 August 2026, where it normally serves about 75 requests a second with spikes above 5,000. For your site the answer still depends on the site. The software is stable by its makers&apos; account; the ecosystem around it is eight months old. A campaign site, internal prototype or isolated content pilot is a reasonable first use. A regulated portal, a high-volume store or a publishing operation that can&apos;t go down should pilot first and decide on the evidence, not on the version number.
                         </BlogText>
 
                         <BlogText>
@@ -464,7 +476,7 @@ export default function CloudflareEmDashPage() {
 
                         <BlogText>
                             Two specifics are worth having before anyone schedules a pilot. The number to put in front
-                            of a stakeholder is the version, {v("emdash-current-version")} as of October 2026, along with
+                            of a stakeholder is the version, {v("emdash-current-version")} as of December 2026, along with
                             the release notes for it. And the admin can be tried before anything is installed: the
                             EmDash Playground at try.emdashcms.com lets the person who will actually write on the site
                             judge the editor without a deployment or a migration decision attached to it.
@@ -504,7 +516,7 @@ export default function CloudflareEmDashPage() {
                             <BlogText>
                                 No. EmDash runs inside an Astro application: the CMS and the website are one deployed app,
                                 not a separate content service you can point a Next.js front end at. We found no Next.js
-                                integration in EmDash&apos;s documentation or release notes on 4 October 2026. The project
+                                integration in EmDash&apos;s documentation on 4 October 2026, or in its release notes up to 1.7.1 when we checked on 8 December 2026. The project
                                 says it chose Astro because it is &quot;the best framework for content-driven sites&quot;.
                             </BlogText>
                         </div>
@@ -625,7 +637,7 @@ export default function CloudflareEmDashPage() {
                         <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-cognac">Decision summary</p>
                         <h2 className="mb-5 text-2xl font-bold text-stone-900">Cloudflare EmDash vs WordPress in one minute</h2>
                         <ol className="list-inside list-decimal space-y-3 leading-relaxed text-stone-700">
-                            <li><strong>EmDash reached 1.0 on {v("emdash-1-0-release-date")}:</strong> the software is stable by its makers&apos; account, but the ecosystem around it is six months old, so test it against your own project before trusting it in production.</li>
+                            <li><strong>EmDash reached 1.0 on {v("emdash-1-0-release-date")}:</strong> the software is stable by its makers&apos; account, but the ecosystem around it is eight months old, so test it against your own project before trusting it in production.</li>
                             <li><strong>The security model is real, but it only goes so far:</strong> plugins run sandboxed on Cloudflare and, since May 2026, on Node.js, with fewer limits enforced on Node.js. You still have to secure everything around them yourself.</li>
                             <li><strong>It runs on Cloudflare or Node.js, and only with Astro:</strong> there is no Next.js version. Cloudflare&apos;s Next.js project, Vinext, is a separate product.</li>
                             <li><strong>WordPress is not automatically the wrong answer:</strong> if it is looked after and it does what your team needs, it can still be the right call.</li>
@@ -637,7 +649,7 @@ export default function CloudflareEmDashPage() {
                         <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-200">No-pressure fit check</p>
                         <h2 className="mb-4 text-2xl font-bold text-white">Get a migration plan before choosing the platform</h2>
                         <p className="mb-6 text-stone-300">
-                            We will inventory the current URLs, content model, integrations, search signals, operating constraints, and ownership requirements. Then we can tell you whether to maintain WordPress, pilot EmDash, or scope a different rebuild.
+                            We will inventory the current URLs, content model, integrations, search signals, operating constraints, and ownership requirements. Then we can tell you whether to maintain WordPress, pilot EmDash, or scope a different rebuild. Where custom code is the answer, we build it from $1,500 at a fixed price, with no minimum project size, and you own the code.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 font-bold text-charcoal transition-all hover:bg-stone-100">
                             Book a 15-min call <ArrowRight className="h-5 w-5" />

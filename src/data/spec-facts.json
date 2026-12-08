@@ -788,9 +788,9 @@
     "emdash-current-version": {
       "vendor": "EmDash",
       "label": "Current EmDash release",
-      "value": "1.2.0",
-      "qualifier": "published to npm on 6 October 2026; 1.0 was released on 28 September 2026 as emdash@1.0.1. An earlier emdash 1.0.0 on npm (27 April 2026) is deprecated and is not the 1.0 release",
-      "verifiedAt": "2026-10-08",
+      "value": "1.7.1",
+      "qualifier": "published to npm on 7 December 2026 (1.2.0 was 6 October); 1.0 was released on 28 September 2026 as emdash@1.0.1. An earlier emdash 1.0.0 on npm (27 April 2026) is deprecated and is not the 1.0 release",
+      "verifiedAt": "2026-12-08",
       "reviewDays": 30,
       "source": "https://www.npmjs.com/package/emdash"
     },
@@ -838,9 +838,9 @@
     "emdash-registry-plugin-count": {
       "vendor": "EmDash",
       "label": "Plugins listed in the EmDash plugin registry",
-      "value": "38",
-      "qualifier": "entries on the registry listing page, one of them a test entry; free plugins only so far",
-      "verifiedAt": "2026-10-04",
+      "value": "383",
+      "qualifier": "distinct plugin pages across the registry's search results, counted 8 December 2026. On 4 October 2026 the listing page showed 38 entries, one of them a test entry, all free",
+      "verifiedAt": "2026-12-08",
       "reviewDays": 30,
       "source": "https://plugins.emdashcms.com/"
     },
