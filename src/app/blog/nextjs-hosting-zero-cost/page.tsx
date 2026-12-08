@@ -332,7 +332,7 @@ export default function NextjsHostingZeroCostPage() {
                         <BlogHeader>The Vercel Free Tier: What You Get</BlogHeader>
 
                         <BlogText>
-                            Vercel Hobby is a real deployment plan for personal or non-commercial projects. These are the figures published on <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel&apos;s Hobby plan docs</a>, <a href="https://vercel.com/pricing" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">pricing page</a> and <a href="https://vercel.com/docs/limits/fair-use-guidelines" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">fair-use guidelines</a>, read in {asOf("vercel-hobby-compute")}:
+                            Vercel Hobby is a real deployment plan for personal or non-commercial projects. These are the figures published on <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel&apos;s Hobby plan docs</a> and <a href="https://vercel.com/pricing" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">pricing page</a>, read in {asOf("vercel-hobby-compute")}:
                         </BlogText>
 
                         <BlogList items={[
