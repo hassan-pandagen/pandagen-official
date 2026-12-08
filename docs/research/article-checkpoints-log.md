@@ -486,3 +486,11 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - "Is headless commerce faster than Shopify?" FAQ answer now states the result. Disclosure line reworded. readTime 15, wordCount 3660.
 - Dataset: docs/research/datasets/headless-vs-theme-stores (collect.py, dataset.json, to_csv.py, README); CSV public/resources/headless-vs-theme-stores.csv (88 rows). URL map in git-ignored output/.
 - Check back: 22 Dec and 5 Jan.
+
+### 2026-12-08 cloudflare-emdash-wordpress-replacement: tothbot final check fixes
+- Import summary now "The content came across; the structure around it (comments, menus, page nesting) didn't".
+- Scheduled-post row names the test post's date (1 Jan 2030, in the future), matching the docs line.
+- Date line: sandbox and other doc details are from 4 Oct and were not rechecked; only import docs reread 8 Dec.
+- Registry caption: October and December counts may not be comparable. Meta description: "Cloudflare calls EmDash stable".
+- Checked: title tag = H1, 11 FAQ answers match schema, both tables in server HTML, CSV link 200. "Six months" wording was already gone.
+- GSC comparison after indexing: 8 Sep to 7 Dec baseline (719 impressions, 1 click, position 18.5), judge on totals and "emdash" queries.

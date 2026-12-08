@@ -34,7 +34,7 @@ const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 export const dynamic = "force-static";
 
 const pageTitle = "Is Cloudflare EmDash a WordPress Replacement?";
-const pageDescription = "Cloudflare EmDash is stable and at 1.7.1, but runs only inside Astro with a young plugin registry. When to pilot it, and when WordPress or a rebuild fits.";
+const pageDescription = "Cloudflare calls EmDash stable, and it is at 1.7.1, but runs only inside Astro with a young plugin registry. When to pilot it, and when WordPress or a rebuild fits.";
 
 export const metadata: Metadata = {
     title: pageTitle,
@@ -239,7 +239,7 @@ export default function CloudflareEmDashPage() {
                             readTime="23 min read"
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
-                        <p className="mt-2 text-xs text-stone-500">Updated December 8, 2026 for EmDash 1.7.1. Release, download, repository and registry figures were read that day from npm, GitHub&apos;s public API and the EmDash plugin registry. Sandbox limits and documentation details date from October 4, 2026. Anyone can repeat the check.</p>
+                        <p className="mt-2 text-xs text-stone-500">Updated December 8, 2026 for EmDash 1.7.1. Release, download, repository and registry figures were read that day from npm, GitHub&apos;s public API and the EmDash plugin registry. Sandbox limits and the other documentation details are from our October 4, 2026 read and were not rechecked; only the import docs were reread on December 8. Anyone can repeat the check.</p>
                         </div>
                         <div data-article-hero-screen>
                             <BlogCoverFigure id="cloudflare-emdash-wordpress-replacement" />
@@ -342,7 +342,7 @@ export default function CloudflareEmDashPage() {
                             <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                                 <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
                                     EmDash tracker. Repository figures are for emdash-cms/emdash (MIT licence); open issues include pull requests.
-                                    October registry figure from the listing page, December from the registry&apos;s search results. We plan to add a row each month.
+                                    October registry figure from the listing page, December from the registry&apos;s search results, so the two counts may not be comparable. We plan to add a row each month.
                                 </caption>
                                 <thead className="bg-stone-100 text-charcoal">
                                     <tr><th className="p-3">Read on</th><th className="p-3">Latest release</th><th className="p-3">GitHub stars</th><th className="p-3">Forks</th><th className="p-3">Open issues and PRs</th><th className="p-3">npm downloads, 30 days</th><th className="p-3">Registry plugins</th></tr>
@@ -423,7 +423,7 @@ export default function CloudflareEmDashPage() {
 
                         <div data-speakable="true">
                             <BlogText>
-                                Everything that has a field in EmDash came across; the structure around it didn&apos;t. On
+                                The content came across; the structure around it (comments, menus, page nesting) didn&apos;t. On
                                 December 8, 2026 we converted WordPress&apos;s own theme test export, the file theme reviewers
                                 use because it holds the awkward cases, with EmDash 1.7.1&apos;s command-line importer on its
                                 default settings. All 79 posts and pages, all 37 media files and all 363 category and tag
@@ -443,7 +443,7 @@ export default function CloudflareEmDashPage() {
                                     <tr><td className="p-3 font-bold">Posts and pages</td><td className="p-3">79</td><td className="p-3">79</td></tr>
                                     <tr><td className="p-3 font-bold">Media files</td><td className="p-3">37</td><td className="p-3">37, downloaded</td></tr>
                                     <tr><td className="p-3 font-bold">Category and tag assignments</td><td className="p-3">363</td><td className="p-3">363</td></tr>
-                                    <tr><td className="p-3 font-bold">Scheduled post</td><td className="p-3">1</td><td className="p-3">1, still scheduled with its date</td></tr>
+                                    <tr><td className="p-3 font-bold">Scheduled post</td><td className="p-3">1</td><td className="p-3">1, still scheduled for its date (January 1, 2030, so still in the future, as the docs require)</td></tr>
                                     <tr><td className="p-3 font-bold">Comments</td><td className="p-3">33</td><td className="p-3">0</td></tr>
                                     <tr><td className="p-3 font-bold">Menu items</td><td className="p-3">70</td><td className="p-3">0 (menus are off in the default settings)</td></tr>
                                     <tr><td className="p-3 font-bold">Pages nested under a parent</td><td className="p-3">13</td><td className="p-3">0 kept their nesting: /level-1/level-2/level-3/ became /pages/level-3</td></tr>
