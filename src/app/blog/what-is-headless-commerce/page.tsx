@@ -23,7 +23,7 @@ const title = "What Is Headless Commerce? A 2026 Store Owner Guide";
 // from a non-US regional pricing page, so the two articles competed for the same
 // cost searches. It now keeps the concept: what headless commerce is and when it fits.
 const description =
-    "What headless commerce is, how it differs from a standard store, the Shopify and Medusa options, what changes for SEO and editing, and when it's worth it.";
+    "Headless commerce explained: how it differs from a standard store, the main platforms compared, what changes for SEO and editing, and when it's worth it.";
 
 export const dynamic = "force-static";
 
@@ -37,15 +37,15 @@ export const metadata: Metadata = {
         "headless commerce meaning",
         "headless commerce 2026",
         "headless vs traditional commerce",
-        "Shopify headless storefront",
-        "Medusa headless commerce",
+        "headless ecommerce",
+        "headless commerce platforms",
     ],
     openGraph: {
         title,
         description,
         type: "article",
         publishedTime: "2026-03-14",
-        modifiedTime: "2026-10-09",
+        modifiedTime: "2026-12-08",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/what-is-headless-commerce")],
@@ -62,6 +62,8 @@ const sources = [
     { name: "Sanity Visual Editing", url: "https://www.sanity.io/docs/visual-editing" },
     { name: "Hydrogen license (MIT)", url: "https://github.com/Shopify/hydrogen/blob/main/LICENSE.md" },
     { name: "Shopify: Hydrogen and Oxygen fundamentals, supported plans", url: "https://shopify.dev/docs/storefronts/headless/legacy/hydrogen/fundamentals" },
+    { name: "IDC MarketScape: Worldwide Headless Digital Commerce Applications for Enterprise, June 2024 (as distributed by BigCommerce)", url: "https://grow.bigcommerce.com/rs/904-GSB-901/images/researchreport_0624_idc_marketscape_headless_ent_en_us.pdf" },
+    { name: "BigCommerce GraphQL Storefront API overview", url: "https://developer.bigcommerce.com/docs/storefront/graphql" },
 ];
 
 const articleSchema = {
@@ -73,7 +75,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-14",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-08",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -89,8 +91,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Ecommerce",
             keywords: ["what is headless commerce", "headless commerce definition", "headless vs traditional commerce", "Medusa versus headless Shopify"],
-            wordCount: 2985,
-            timeRequired: "PT15M",
+            wordCount: 3330,
+            timeRequired: "PT14M",
             inLanguage: "en-US",
             about: [
                 { "@type": "Thing", name: "Headless commerce", sameAs: ["https://en.wikipedia.org/wiki/E-commerce"] },
@@ -110,7 +112,7 @@ const articleSchema = {
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             datePublished: "2026-03-14",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-08",
             inLanguage: "en-US",
         },
         {
@@ -145,8 +147,9 @@ export default function WhatIsHeadlessCommercePage() {
                             What Is Headless Commerce? <span className="italic text-cognac">A Store Owner Guide</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Headless commerce means you build the shop your customers see, and let one or more
-                            separate services handle the commerce behind it. That flexibility solves real
+                            Headless commerce (or headless ecommerce) is a setup where the shop your customers see is
+                            its own application, separate from the platform that runs products, carts, orders and
+                            checkout, and the two talk through APIs. That flexibility solves real
                             problems when you need a particular experience or need to connect to other
                             systems. It also leaves you with another application to secure, test and keep
                             running.
@@ -163,7 +166,7 @@ export default function WhatIsHeadlessCommercePage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="what-is-headless-commerce" published="2026-03-14" readTime="11 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="what-is-headless-commerce" published="2026-03-14" readTime="14 min read" />
 
                     <BlogText>
                         Two Shopify store owners, in their own words on r/shopify, on what apps and admin changes do to a themed store. Each quote links to the original post.
@@ -306,6 +309,31 @@ export default function WhatIsHeadlessCommercePage() {
                         <Link href="/blog/nextjs-hosting-zero-cost" className={linkClass}>what it takes to host a Next.js frontend</Link>.
                     </BlogText>
 
+                    <BlogHeader id="platforms">Headless commerce platforms</BlogHeader>
+                    <BlogText>
+                        Shopify, BigCommerce and Medusa are three common backends for a headless store. The first two
+                        are hosted platforms that keep running checkout and payments; Medusa is open-source software you
+                        host yourself. The question that separates them in practice is how much of each platform your
+                        storefront can reach through its APIs, so ask every vendor what share of its features each API
+                        exposes before you pick one.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[900px] border-collapse text-left text-sm">
+                            <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
+                                Checked against each vendor&apos;s documentation: Shopify and Medusa on August 2, 2026, BigCommerce on December 8, 2026.
+                                The BigCommerce coverage figures come from IDC&apos;s June 2024 report and may have changed since.
+                            </caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Platform</th><th className="p-4">Who runs the backend</th><th className="p-4">How the storefront connects</th><th className="p-4">API coverage to ask about</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Shopify</td><td className="p-4">Shopify (hosted), including checkout and payments</td><td className="p-4">Storefront API, with Hydrogen (React) or your own stack</td><td className="p-4">Storefront API covers products, collections, contextual pricing and carts; check customer accounts, checkout and app extensions in discovery</td></tr>
+                                <tr><td className="p-4 font-bold">BigCommerce</td><td className="p-4">BigCommerce (hosted), including checkout and payments</td><td className="p-4">REST and GraphQL Storefront APIs</td><td className="p-4">IDC (June 2024): about 100% of functionality through REST, about 40% through GraphQL. BigCommerce&apos;s docs say the GraphQL Storefront API is read-only for products, and payment handling and storefront tokens need REST</td></tr>
+                                <tr><td className="p-4 font-bold">Medusa</td><td className="p-4">You: a Node.js application, database and providers</td><td className="p-4">Store API routes with publishable keys, often a Next.js storefront</td><td className="p-4">You own the server, so a missing route is code you write rather than a vendor limit</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
                     <BlogHeader id="shopify">Shopify headless: Hydrogen or your own stack</BlogHeader>
                     <BlogText>
                         Shopify&apos;s Storefront API exposes commerce capabilities such as products, collections,
@@ -364,7 +392,7 @@ export default function WhatIsHeadlessCommercePage() {
                         how product references resolve, who can publish and what happens when one system is unavailable.
                     </BlogText>
 
-                    <BlogHeader id="what-each-benefit-costs">Design freedom, omnichannel and faster updates: what each one actually costs</BlogHeader>
+                    <BlogHeader id="what-each-benefit-costs">Benefits of headless commerce, and what each one costs</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             Those three are the benefits almost every headless explainer leads with, and all three are
@@ -436,9 +464,9 @@ export default function WhatIsHeadlessCommercePage() {
                             Going headless doesn&apos;t replace your commerce platform&apos;s bill; it adds a storefront
                             to it. On Shopify, the headless pieces themselves add little: Hydrogen is open source, and
                             Shopify offers Oxygen hosting at no extra charge on its paid plans. The real costs are the
-                            build, the apps you replace, and whoever keeps the storefront running after launch. Our{" "}
-                            <Link href="/blog/shopify-headless" className={linkClass}>headless Shopify cost guide</Link>{" "}
-                            prices each line, from the Shopify plan to the quarterly API upgrades Shopify recommends. If you host the storefront
+                            build, the apps you replace, and whoever keeps the storefront running after launch. The
+                            Shopify guide linked in the Shopify section prices each line, from the Shopify plan to the
+                            quarterly API upgrades Shopify recommends. If you host the storefront
                             yourself instead,{" "}
                             <Link href="/blog/nextjs-hosting-zero-cost" className={linkClass}>what it takes to host a Next.js frontend</Link>{" "}
                             sets out that line.
@@ -463,18 +491,6 @@ export default function WhatIsHeadlessCommercePage() {
                         their controls back.
                     </BlogText>
 
-                    <BlogHeader id="our-tiers">What we charge for this work</BlogHeader>
-                    <BlogText>
-                        A headless commerce build is normally custom scope rather than a standard tier. Our published
-                        tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale, and a storefront with
-                        its own commerce integration, content system, search, accounts and migration usually sits beyond
-                        Scale. Those are our prices, not a market average, and we would rather say so than anchor you on
-                        an entry figure that does not apply to this job. The full tier detail sits on the{" "}
-                        <Link href="/pricing" className={linkClass}>pricing page</Link>, and the line items that push a
-                        project past a standard tier are set out in the{" "}
-                        <Link href="/blog/website-rebuild-cost-2026" className={linkClass}>rebuild scoping guide</Link>.
-                    </BlogText>
-
                     <BlogHeader id="worth-it">Is headless commerce worth it?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
@@ -487,6 +503,13 @@ export default function WhatIsHeadlessCommercePage() {
                             not enough; the third one is where these projects quietly fail.
                         </BlogText>
                     </div>
+                    <BlogText>
+                        It helps to know who the enterprise platforms are built for. IDC&apos;s June 2024 MarketScape on
+                        headless commerce applications for enterprise, as distributed by BigCommerce, describes their
+                        buyers as &ldquo;typically multinational, multibrand firms transacting at a volume of $500+
+                        million in annual revenue.&rdquo; That is how IDC defines the buyer, not a rule about who can go
+                        headless, and a smaller store with a real blocked requirement can still justify it.
+                    </BlogText>
                     <BlogText>
                         The version of this question worth asking is not whether headless is better but what you are
                         buying instead. The same budget spent on the existing theme, its images, its app load and its
@@ -526,6 +549,18 @@ export default function WhatIsHeadlessCommercePage() {
                         A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. Refund is tied to
                         failure to deliver the signed scope. Where the accepted project terms record it, Starter includes 15 calendar days of launch defect support; Growth and Scale include 30. Performance acceptance applies only to the named pages,
                         profiles, environment, repeated runs, exclusions and remedy in the contract.
+                    </BlogText>
+
+                    <h3 id="our-tiers" className="mb-3 mt-8 text-xl font-bold text-charcoal">What we charge for this work</h3>
+                                        <BlogText>
+                        A headless commerce build is normally custom scope rather than a standard tier. Our published
+                        tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale, and a storefront with
+                        its own commerce integration, content system, search, accounts and migration usually sits beyond
+                        Scale. Those are our prices, not a market average, and we would rather say so than anchor you on
+                        an entry figure that does not apply to this job. The full tier detail sits on the{" "}
+                        <Link href="/pricing" className={linkClass}>pricing page</Link>, and the line items that push a
+                        project past a standard tier are set out in the{" "}
+                        <Link href="/blog/website-rebuild-cost-2026" className={linkClass}>rebuild scoping guide</Link>.
                     </BlogText>
 
                     {postFAQs.length > 0 && (

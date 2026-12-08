@@ -2300,13 +2300,13 @@ export const blogPosts: BlogPost[] = [
     title: "What Is Headless Commerce? A 2026 Store Owner Guide",
     excerpt: "Understand headless commerce architecture, Shopify and Medusa options, performance evidence, cost, operating tradeoffs and when a custom storefront is justified.",
     category: "E-Commerce",
-    readTime: "15 min",
+    readTime: "14 min",
     date: "Mar 14",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: 'sales',
-    lastModified: "2026-10-09",
+    lastModified: "2026-12-08",
     faqs: [
       { question: "Is headless commerce worth it?", answer: "For most stores, no. Headless buys you control of the storefront and costs you the theme editor and an ongoing engineering commitment. It is worth it when you can name a requirement the theme demonstrably cannot meet after you have actually tried, when somebody will own the storefront application after launch, and when the people who run campaigns can still change a page without filing a ticket. Two out of three is not enough, and the third is where these projects quietly fail. The same budget spent on the existing theme, its images, its app load and its data layer usually moves the numbers further and adds nothing to maintenance." },
       {
