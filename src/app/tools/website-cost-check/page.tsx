@@ -201,7 +201,13 @@ export default function WebsiteCostCheckPage() {
         <div className={`${styles.container} ${styles.split}`}>
           <header>
             <h2 id="add-it-heading">Add it to your assistant</h2>
-            <p>Use the same address in Claude, ChatGPT, or another assistant that supports custom remote MCP connectors.</p>
+            <p>
+              Install it in one click from{" "}
+              <a href="https://claude.ai/directory/connectors/website-cost-check" target="_blank" rel="noopener noreferrer">Claude&apos;s connector directory</a>{" "}
+              or{" "}
+              <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b15671857048191a8b74a08c7722269" target="_blank" rel="noopener noreferrer">ChatGPT&apos;s plugin directory</a>.
+              For another assistant that supports custom remote MCP connectors, use the address below.
+            </p>
           </header>
           <ol className={styles.steps}>
             <li>
