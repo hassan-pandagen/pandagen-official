@@ -35,6 +35,20 @@ Product-page field data was page-level for only 5 stores in each group (the rest
 - 20 headless stores, fewer than the 30 planned, because only 22 qualified.
 - It compares stores, not the same store before and after a move.
 
+## CSV columns
+
+One row per page (home and product) for each of the 44 stores.
+
+- `store_id`: H01... headless, T01... theme. Stores are not named.
+- `storefront`: hydrogen, next or theme.
+- `lighthouse_score`: mobile Lighthouse performance score, 0-100.
+- `lab_lcp_ms`: Largest Contentful Paint in the lab test, milliseconds.
+- `page_weight_bytes`, `own_js_bytes`, `third_party_js_bytes`: bytes transferred. Own JS is the store's domain plus Shopify, BigCommerce and vercel.app.
+- `real_user_lcp_p75_ms`: Chrome UX Report 75th-percentile LCP. Blank when Google has no data.
+- `real_user_data_scope`: `page` (this page's own data), `origin` (the whole site's figure) or `none`.
+- `product_jsonld_in_first_html`: yes if the product page's first HTML response already has Product JSON-LD. Same value on both rows of a store.
+- `tested_on`: date of the PageSpeed run.
+
 ## Files
 
 - `collect.py`: discovery, classification and measurement. Re-runnable; results change as the stores change.
