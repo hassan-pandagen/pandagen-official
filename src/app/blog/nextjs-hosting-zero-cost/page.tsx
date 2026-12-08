@@ -21,27 +21,27 @@ const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-    title: "Is Vercel Free? 2026 Pricing & the 100GB Cap",
-    description: "Vercel Hobby is free for personal, non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
+    title: "Is Vercel Free? 2026 Hobby Limits and Pro Pricing",
+    description: "Vercel Hobby is free for personal or non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
     alternates: {
         canonical: '/blog/nextjs-hosting-zero-cost',
     },
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     keywords: ["is vercel free", "vercel free tier bandwidth 100gb 2026", "vercel pricing next.js 2026", "free nextjs hosting", "vercel free tier", "free website hosting 2026", "nextjs hosting cost", "vercel vs wordpress hosting", "zero cost website hosting", "vercel free tier limits"],
     openGraph: {
-        title: "Is Vercel Free? 2026 Pricing, Limits & the 100GB Bandwidth Cap",
-        description: "Vercel Hobby is free for personal, non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
+        title: "Is Vercel Free? 2026 Hobby Limits and Pro Pricing",
+        description: "Vercel Hobby is free for personal or non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
         type: "article",
         publishedTime: "2026-03-13",
-        modifiedTime: "2026-10-20T00:00:00-05:00",
+        modifiedTime: "2026-12-09T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost",
         images: [ogImageForPath("/blog/nextjs-hosting-zero-cost")],
     },
     twitter: {
         card: "summary_large_image",
-        title: "Is Vercel Free? 2026 Pricing, Limits & the 100GB Bandwidth Cap",
-        description: "Vercel Hobby is free for personal, non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
+        title: "Is Vercel Free? 2026 Hobby Limits and Pro Pricing",
+        description: "Vercel Hobby is free for personal or non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
     },
 };
 
@@ -51,11 +51,11 @@ const articleSchema = {
         {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost#article",
-            "headline": "Is Vercel Free? 2026 Hobby Limits and Business Pricing",
-            "description": "Vercel Hobby is free for personal, non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
+            "headline": "Is Vercel Free? 2026 Hobby Limits and Pro Pricing",
+            "description": "Vercel Hobby is free for personal or non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
             "image": ogImageUrlForPath("/blog/nextjs-hosting-zero-cost"),
             "datePublished": "2026-03-13T00:00:00-05:00",
-            "dateModified": "2026-10-20T00:00:00-05:00",
+            "dateModified": "2026-12-09T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -70,8 +70,8 @@ const articleSchema = {
             "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost#webpage" },
             "articleSection": "Performance",
             "keywords": ["is Vercel free", "Vercel Hobby plan", "Vercel free tier bandwidth 100GB 2026", "free Next.js hosting", "Next.js hosting cost", "Vercel Pro pricing"],
-            "timeRequired": "PT26M",
-            "wordCount": 5184,
+            "timeRequired": "PT21M",
+            "wordCount": 4700,
             "about": [
                 {"@type": "Thing", "name": "Website Hosting Costs", "sameAs": "https://en.wikipedia.org/wiki/Web_hosting_service"},
                 {"@type": "Thing", "name": "Vercel", "sameAs": ["https://en.wikipedia.org/wiki/Vercel", "https://vercel.com"]},
@@ -104,12 +104,12 @@ const articleSchema = {
             "@type": "WebPage",
             "@id": "https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost#webpage",
             "url": "https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost",
-            "name": "Is Vercel Free? 2026 Hobby Limits and Business Pricing",
-            "description": "Vercel Hobby is free for personal, non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
+            "name": "Is Vercel Free? 2026 Hobby Limits and Pro Pricing",
+            "description": "Vercel Hobby is free for personal or non-commercial projects and includes 100 GB Fast Data Transfer. Pro for businesses starts at $20/month plus usage.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "primaryImageOfPage": { "@type": "ImageObject", "url": ogImageUrlForPath("/blog/nextjs-hosting-zero-cost") },
             "datePublished": "2026-03-13T00:00:00-05:00",
-            "dateModified": "2026-10-20T00:00:00-05:00",
+            "dateModified": "2026-12-09T00:00:00-05:00",
             "breadcrumb": { "@id": "https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost#breadcrumb" },
             "inLanguage": "en-US"
         },
@@ -149,7 +149,7 @@ export default function NextjsHostingZeroCostPage() {
                     />
 
                     {/* Breadcrumb Navigation */}
-                    <Breadcrumb schemaId={"https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost#breadcrumb"} items={postCrumbs("nextjs-hosting-zero-cost", "Is Vercel Free? 2026 Hobby Limits and Business Pricing")} />
+                    <Breadcrumb schemaId={"https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost#breadcrumb"} items={postCrumbs("nextjs-hosting-zero-cost", "Is Vercel Free? 2026 Hobby Limits and Pro Pricing")} />
 
                     {/* Back Button */}
                     {/* Title & Meta */}
@@ -157,7 +157,7 @@ export default function NextjsHostingZeroCostPage() {
                         <div data-article-hero="split" data-article-hero-variant="nested">
                           <div data-article-hero-copy>
                         <h1 className="text-5xl md:text-6xl font-bold mb-4 leading-tight">
-                            Is Vercel Free? The <span className="font-serif italic text-cognac">2026 Cost</span> of Next.js Hosting
+                            Is Vercel Free? <span className="font-serif italic text-cognac">2026 Hobby Limits</span> and Pro Pricing
                         </h1>
 
                         <p className="text-xl text-stone-600 mb-6 leading-relaxed">
@@ -165,12 +165,17 @@ export default function NextjsHostingZeroCostPage() {
                                 69% of this cluster's search demand is year-qualified, so a lifted
                                 sentence has to be independently dateable or it answers the wrong
                                 question. Never type a vendor's number in here by hand. */}
-                            {`Short answer: as of ${asOf("vercel-hobby-fast-data-transfer")}, Vercel's Hobby plan costs ${spec("vercel-hobby-price").value} for eligible personal, non-commercial projects and includes ${spec("vercel-hobby-fast-data-transfer").value} of Fast Data Transfer. A production business website should use Vercel Pro, which as of ${asOf("vercel-pro-price")} starts at ${spec("vercel-pro-price").value}, including one deploying seat, with metered usage on top. Here is the practical Vercel Hobby vs Pro comparison, including limits and commercial Next.js hosting costs.`}
+                            {`Short answer: as of ${asOf("vercel-hobby-fast-data-transfer")}, Vercel's Hobby plan costs ${spec("vercel-hobby-price").value} for personal or non-commercial projects and includes ${spec("vercel-hobby-fast-data-transfer").value} of Fast Data Transfer. A production business website should use Vercel Pro, which as of ${asOf("vercel-pro-price")} starts at ${spec("vercel-pro-price").value}, including one deploying seat, with metered usage on top.`}
+                        </p>
+                        <p className="mb-6 text-xs text-stone-500">
+                            Last checked 9 December 2026 against Vercel&apos;s pricing page, plan docs and terms of service
+                            (updated 19 October 2026). Each figure shows the month it was read. Netlify Pro figures were read in
+                            October 2026 and not rechecked.
                         </p>
 
                         <BlogAuthor
                             postId="nextjs-hosting-zero-cost" published="2026-03-13"
-                            readTime="22 min read"
+                            readTime="21 min read"
                             bio="Hassan is PandaCodeGen's co-founder and lead engineer. He plans Next.js migrations around four things: speed you can measure, search traffic that survives the move, code someone else can maintain, and infrastructure the client owns."
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
@@ -184,27 +189,6 @@ export default function NextjsHostingZeroCostPage() {
                     {/* Feature Visual */}
                     <div className="mb-12">
                         <FeatureVisual />
-                    </div>
-
-                    {/* Executive Summary */}
-                    <div className="bg-stone-50 border border-stone-200 rounded-lg p-6 mb-8 md:mb-12" data-speakable="true">
-                        <h2 className="font-bold text-charcoal mb-4 text-base">Executive Summary</h2>
-                        <BlogList items={[
-                            `Vercel's Hobby plan is a ${spec("vercel-hobby-price").value} plan for eligible personal, non-commercial projects, as of ${asOf("vercel-hobby-price")}. Its plan page lists ${spec("vercel-hobby-fast-data-transfer").value} of Fast Data Transfer as included usage, and Hobby can't buy more.`,
-                            `Vercel Pro is the starting point for commercial production websites and begins at ${spec("vercel-pro-price").value}, including one deploying seat, with metered usage on top, as of ${asOf("vercel-pro-price")}.`,
-                            "A Next.js rebuild can reduce server administration and request-time rendering without making infrastructure free.",
-                            "Use this guide to compare Vercel Hobby vs Pro and estimate a realistic Next.js hosting cost for a business website."
-                        ]} />
-                    </div>
-
-                    <p className="text-stone-700 leading-relaxed mb-6">Vercel pricing for business websites isn&apos;t determined only by traffic. Hobby is free for eligible personal, non-commercial work. It includes {spec("vercel-hobby-fast-data-transfer").value} of Fast Data Transfer and has published limits on functions, builds and image optimization. Commercial websites should begin on Pro, currently a $20 monthly platform fee that includes one deploying seat and a usage credit, even when their traffic would fit inside Hobby&apos;s technical allowances. Added seats and on-demand usage can increase the bill. Compare the full platform, maintenance, and usage costs before choosing between managed WordPress hosting and commercial Next.js hosting. If you want the site itself built, not just hosted, PandaCodeGen does that from $1,500 at a fixed price, with no minimum project size, and you own the code.</p>
-
-                    {/* About PandaCodeGen: brand anchor in first-third zone */}
-                    <div className="my-6 p-5 bg-stone-50 border-l-4 border-cognac rounded-r-xl">
-                        <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-2">About PandaCodeGen</p>
-                        <p className="text-sm text-stone-700 leading-relaxed">
-                            PandaCodeGen rebuilds suitable websites as custom Next.js code with documented migration, measurement, and handover requirements. Commercial Vercel projects launch in the client&apos;s own account on Pro, currently starting with a $20 monthly platform fee that includes one deploying seat, so the client pays Vercel directly with no hosting markup. Added seats and on-demand usage are billed by Vercel. PageSpeed targets, representative pages, test conditions, acceptance criteria, and any remedy are defined in the signed project scope. Full service pricing is on the <Link href="/pricing" className="text-cognac hover:underline font-medium">pricing page</Link>.
-                        </p>
                     </div>
 
                     {/* Content */}
@@ -269,7 +253,7 @@ export default function NextjsHostingZeroCostPage() {
                         </BlogText>
 
                         <BlogText>
-                            You administer fewer servers, deployments happen on their own, and you pay for what you use. Hobby can cost $0 for eligible personal, non-commercial projects. Commercial production sites should budget from Vercel Pro&apos;s $20 monthly platform fee, then add any extra seats and on-demand usage.
+                            You administer fewer servers, deployments happen on their own, and you pay for what you use.
                         </BlogText>
 
                         <BlogText>
@@ -345,19 +329,10 @@ export default function NextjsHostingZeroCostPage() {
                             </table>
                         </div>
 
-                        {/* Mid-Article CTA */}
-                        <div className="my-8 md:my-10 p-6 bg-stone-50 border border-stone-200 rounded-2xl text-center">
-                            <p className="font-bold text-charcoal mb-2">Does your current hosting still fit the workload?</p>
-                            <p className="text-stone-600 mb-4 text-sm">Drop your current site URL when you book. We review the current hosting invoices, performance profile, and likely commercial Next.js hosting cost before recommending a platform.</p>
-                            <CalModalButton className="inline-flex items-center gap-2 px-6 py-3 bg-charcoal text-white font-bold rounded-full text-sm hover:bg-stone-800 transition-all">
-                                    Schedule Free Call <ArrowRight className="w-4 h-4" />
-                                </CalModalButton>
-                        </div>
-
                         <BlogHeader>The Vercel Free Tier: What You Get</BlogHeader>
 
                         <BlogText>
-                            Vercel Hobby is a real deployment plan for eligible personal, non-commercial projects. These are the figures published on <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel&apos;s Hobby plan docs</a>, <a href="https://vercel.com/pricing" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">pricing page</a> and <a href="https://vercel.com/docs/limits/fair-use-guidelines" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">fair-use guidelines</a>, read in {asOf("vercel-hobby-compute")}:
+                            Vercel Hobby is a real deployment plan for personal or non-commercial projects. These are the figures published on <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel&apos;s Hobby plan docs</a>, <a href="https://vercel.com/pricing" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">pricing page</a> and <a href="https://vercel.com/docs/limits/fair-use-guidelines" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">fair-use guidelines</a>, read in {asOf("vercel-hobby-compute")}:
                         </BlogText>
 
                         <BlogList items={[
@@ -377,9 +352,8 @@ export default function NextjsHostingZeroCostPage() {
                                 You get paused, not billed. Vercel&apos;s Hobby documentation states that if you exceed
                                 your usage limits on the Hobby plan, you will in most cases have to wait until 30 days
                                 have passed before you can use the feature again. Hobby can&apos;t buy additional usage.
-                                Pro keeps serving. New Pro teams get Flat Rate CDN by default, so a one-day traffic spike
-                                above the included CDN capacity doesn&apos;t change the bill. Other usage, such as
-                                functions, comes out of the $20 monthly credit and is then billed on demand.
+                                Pro keeps serving; how Pro charges for traffic is under{" "}
+                                <a href="#pro-bandwidth-overage" className="text-cognac hover:underline font-medium">Flat Rate CDN</a> below.
                             </BlogText>
                         </div>
 
@@ -490,63 +464,41 @@ export default function NextjsHostingZeroCostPage() {
 
                         <div data-speakable="true">
                             <BlogText>
-                                No. Vercel&apos;s Fair Use Guidelines state that Hobby teams are restricted to
-                                non-commercial personal use only, and that all commercial usage of Vercel requires
-                                either a Pro or Enterprise plan. This is an eligibility rule, not a traffic test, so a
-                                site using 2 GB a month can breach it while a personal project using 90 GB doesn&apos;t.
+                                No. Vercel&apos;s{" "}
+                                <a href="https://vercel.com/legal/terms" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">terms of service</a>,
+                                updated 19 October 2026, say: &ldquo;You shall only use the Services under a Hobby plan for
+                                your personal or non-commercial use.&rdquo; A business site therefore needs a paid plan, Pro
+                                or Enterprise. It&apos;s a rule about use, not traffic, so a business site using 2 GB a month
+                                is still a business site.
                             </BlogText>
                         </div>
 
                         <BlogText>
-                            Vercel defines commercial usage as any deployment used for the financial gain of anyone
-                            involved in any part of the project&apos;s production, explicitly including a paid employee
-                            or consultant writing the code. That last clause is the one that catches freelancers and
-                            agencies: if you&apos;re being paid to build the site, the deployment is commercial even when
-                            the site itself sells nothing. Vercel lists these examples:
-                        </BlogText>
-
-                        <BlogList items={[
-                            "Any method of requesting or processing payment from visitors of the site.",
-                            "Advertising the sale of a product or service.",
-                            "Receiving payment to create, update, or host the site.",
-                            "Affiliate linking being the primary purpose of the site.",
-                            "Carrying advertisements, including platforms such as Google AdSense."
-                        ]} />
-
-                        <BlogText>
-                            Asking for donations does not count as commercial usage under Vercel&apos;s guidelines.
-                        </BlogText>
-
-                        <BlogText>
-                            A brochure site for a business, a client project you invoiced for, a store, a paid
-                            membership, and a lead-generation landing page are all commercial under that definition.
-                            A portfolio, a personal blog with no ads, a learning project and an unreleased prototype
-                            are not. If a project sits on the line, Vercel&apos;s guidelines direct you to ask their
-                            support team, not guess. Source: <a href="https://vercel.com/docs/limits/fair-use-guidelines" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel Fair Use Guidelines</a>, read in {asOf("vercel-hobby-commercial-use")}.
+                            Vercel&apos;s Fair Use Guidelines used to give examples of what counts as commercial. That section isn&apos;t on the
+                            page as of December 2026, so the terms are now the rule to read. In our reading, a client site, a
+                            store, a company brochure site or a lead-generation page is commercial, so we put those on Pro. A
+                            portfolio, a personal blog or a learning project fits Hobby. If a project is borderline, ask
+                            Vercel support.
                         </BlogText>
                         <BlogText>
-                            <a href="https://vercel.com/legal/terms" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel&apos;s terms</a>, last updated June 1, 2026 and read here in{" "}
-                            {asOf("vercel-terms-model-training")}, say {spec("vercel-terms-model-training").value}. Teams handling
-                            confidential or regulated material should review the current terms, data-processing
-                            agreement, account setting and approved data classification before deployment.
+                            The same terms, read on 9 December 2026, say {spec("vercel-terms-model-training").value}.
+                            Teams handling confidential or regulated material should review the current terms,
+                            data-processing agreement, account setting and approved data classification before deployment.
                         </BlogText>
 
-                        <BlogText>
-                            <strong>What happens when an eligible Hobby project reaches a cap.</strong> Hobby doesn&apos;t provide pay-as-you-go overage. If a project reaches a published usage limit, the affected service may be paused until the limit resets. Pro includes commercial use and metered usage options, so plan selection should account for availability requirements before launch, not after a traffic threshold arrives.
-                        </BlogText>
+                        <BlogHeader id="vercel-pricing">How much does Vercel cost for a business site?</BlogHeader>
 
-                        <BlogText>
-                            Managed WordPress and Vercel package different responsibilities. Compare the plan price, what usage is included, who maintains the plugins or dependencies, backups, security, support, recovery options, and the expected cost of traffic spikes on equivalent requirements.
-                        </BlogText>
-
-                        <BlogText>
-                            <strong>How should a business budget for Vercel Pro?</strong> Pro currently starts with a $20 monthly platform fee, one deploying seat, and a $20 monthly usage credit. Additional deploying seats and on-demand infrastructure usage can increase the bill. A business should compare the base price, included allowances, expected overage, team size, and support requirements with its current hosting stack. <BlogHighlight>Pro can reduce platform and operations spend for some workloads, but the saving must be calculated from real usage and invoices.</BlogHighlight> For a full breakdown of long-term costs, see our{" "}
-                            <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">
-                                3-year cost comparison of WordPress vs custom code
-                            </Link>. Full current limits are documented at <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel&apos;s Hobby plan docs</a> and <a href="https://vercel.com/pricing" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel&apos;s pricing page</a>.
-                        </BlogText>
-
-                        <BlogHeader>How to Estimate Vercel Pro Pricing for a Business Website</BlogHeader>
+                        <div data-speakable="true">
+                            <BlogText>
+                                As of {asOf("vercel-pro-price")}, Vercel Pro is {spec("vercel-pro-price").value} per team,
+                                including {spec("vercel-pro-included").value}. Each extra deploying seat is{" "}
+                                {spec("vercel-pro-additional-seat").value}, and usage past the credit is billed on demand or
+                                through Flat Rate CDN tiers. In the{" "}
+                                <a href="#worked-bill" className="text-cognac hover:underline font-medium">worked example below</a>,
+                                a three-person team with {BILL.views.toLocaleString("en-US")} page views a month pays $
+                                {BILL.platform + BILL.extraSeats * BILL.seatPrice} a month, and the seats cost more than the traffic.
+                            </BlogText>
+                        </div>
 
                         <BlogText>
                             A Next.js hosting estimate worth trusting starts with the workload, not a visitor-count shortcut. Two websites with the same monthly traffic can have very different bills: one may serve mostly cached pages, while the other runs authentication, search, personalization, image transformations, and API calls on every visit. Record the current architecture and expected production behavior before comparing Vercel Pro with managed WordPress, Cloudflare Workers, Netlify, or another commercial host.
@@ -567,7 +519,9 @@ export default function NextjsHostingZeroCostPage() {
                         ]} />
 
                         <BlogText>
-                            Compare the result with an equivalent current-state total. A managed WordPress invoice may already bundle backups, caching, security, support, and recovery. A Vercel invoice doesn&apos;t represent the entire application stack if the site also uses a headless CMS, database, search service, transactional email, commerce backend, or monitoring platform. This is why a credible three-year comparison shows every retained and replacement service instead of subtracting one hosting headline from another.
+                            Compare the result with an equivalent current-state total. A managed WordPress invoice may already bundle backups, caching, security, support, and recovery. A Vercel invoice doesn&apos;t represent the entire application stack if the site also uses a headless CMS, database, search service, transactional email, commerce backend, or monitoring platform. This is why a credible three-year comparison shows every retained and replacement service instead of subtracting one hosting headline from another; our{" "}
+                            <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="text-cognac hover:underline">3-year cost comparison of WordPress vs custom code</Link>{" "}
+                            works one through.
                         </BlogText>
 
                         <BlogQuote>
@@ -612,7 +566,7 @@ export default function NextjsHostingZeroCostPage() {
                         <BlogHeader>Vercel Hobby vs Pro: A Launch Checklist</BlogHeader>
 
                         <BlogText>
-                            Use Hobby for eligible personal, non-commercial work only. For a client site, company website, store, paid membership, lead-generation site, or other revenue-supporting production project, use Pro or another commercially permitted plan from launch. Then confirm the following in the written hosting and handover plan:
+                            For a commercial site on Pro, confirm the following in the written hosting and handover plan:
                         </BlogText>
 
                         <BlogList items={[
@@ -624,33 +578,28 @@ export default function NextjsHostingZeroCostPage() {
                             "The team rechecks current Vercel pricing and terms at proposal, launch, and renewal because plan features and limits can change."
                         ]} />
 
-                        <BlogHeader>Five Vercel Hosting Decisions to Recheck in 2026</BlogHeader>
+                        <BlogHeader>Four Vercel Hosting Decisions to Recheck in 2026</BlogHeader>
 
                         <BlogText>
-                            Vercel pricing, usage limits, deployment portability, and competing platforms have changed. These five checks affect a 2026 Next.js hosting decision.
+                            Vercel pricing, usage limits, deployment portability, and competing platforms have changed. These four checks affect a 2026 Next.js hosting decision.
                         </BlogText>
 
-                        <h3 id="hobby-hard-caps" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">1. Hobby has hard caps with no overage</h3>
-                        <BlogText>
-                            The four Hobby limits covered above (Fast Data Transfer, CDN requests, function invocations and compute hours) make usage planning important for eligible personal projects. Build minutes are left off that list on purpose: Vercel publishes no monthly Hobby build-minute allowance, and prices build usage per CPU minute on paid plans. Commercial teams should choose Pro from launch because plan eligibility isn&apos;t a traffic test. Review the current plan documentation and model expected usage before publishing. Source: <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel Hobby plan docs</a>.
-                        </BlogText>
-
-                        <h3 id="active-cpu-pricing" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">2. Active CPU pricing is the default Fluid Compute model since June 2025</h3>
+                        <h3 id="active-cpu-pricing" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">1. Active CPU pricing is the default Fluid Compute model since June 2025</h3>
                         <BlogText>
                             Vercel announced Active CPU pricing in June 2025 and made it the default Fluid Compute model for supported plans. The model separates Active CPU time from Provisioned Memory, so request shape and workload behavior affect cost. Commercial marketing and e-commerce teams should model their functions against Pro&apos;s included usage and overage rates instead of treating a technically small workload as Hobby-eligible. Source: <a href="https://vercel.com/blog/introducing-active-cpu-pricing-for-fluid-compute" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel Active CPU announcement</a>.
                         </BlogText>
 
-                        <h3 id="pro-bandwidth-overage" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">3. Pro CDN usage is flat-rate by default for new teams</h3>
+                        <h3 id="pro-bandwidth-overage" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">2. Pro CDN usage is flat-rate by default for new teams</h3>
                         <BlogText>
                             Vercel made Flat Rate CDN generally available on {spec("vercel-flat-rate-cdn-ga-date").value}. New Pro teams have it on by default, and existing teams can switch over in Billing settings. Pro includes the lowest capacity tier at no extra cost: {spec("vercel-pro-cdn-capacity").value}. Vercel says a one-day spike doesn&apos;t change your bill. If a whole billing cycle goes over capacity, Vercel moves you to a higher tier at the start of the next cycle; the next tier up is {spec("vercel-flat-rate-cdn-next-tier").value}. Teams without Flat Rate CDN, and teams above its highest tier, pay on-demand rates instead: {spec("vercel-fast-data-transfer-on-demand").value} for Fast Data Transfer. Flat Rate CDN doesn&apos;t cover Fast Origin Transfer or functions, and it isn&apos;t meant for bulk downloads or sites where media files make up most of the bandwidth, so image-heavy catalogs and downloads still need modeling. Sources: <a href="https://vercel.com/docs/plans/pro-plan" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel Pro plan docs</a>, <a href="https://vercel.com/docs/pricing/flat-rate-cdn" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Flat Rate CDN docs</a>, <a href="https://vercel.com/changelog/flat-rate-cdn-is-now-ga-for-pro-teams" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel changelog</a> and <a href="https://vercel.com/docs/pricing/regional-pricing" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">regional pricing</a>.
                         </BlogText>
 
-                        <h3 id="enterprise-floor" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">4. Vercel Enterprise pricing is custom, not a public floor</h3>
+                        <h3 id="enterprise-floor" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">3. Vercel Enterprise pricing is custom, not a public floor</h3>
                         <BlogText>
                             Vercel doesn&apos;t publish one universal Enterprise starting price. Pricing depends on the negotiated product, security, compliance, support, usage, and commercial terms. Treat third-party deal estimates as context, not a guaranteed floor, and request a current quote for an equivalent scope. Source: <a href="https://vercel.com/pricing" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel pricing</a>.
                         </BlogText>
 
-                        <h3 id="nextjs-16-build-adapters" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">5. Next.js 16.2 stabilized the Adapters API</h3>
+                        <h3 id="nextjs-16-build-adapters" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">4. Next.js 16.2 stabilized the Adapters API</h3>
                         <BlogText>
                             Next.js 16.2 made the Adapters API stable, giving deployment platforms a public contract for consuming Next.js build output. That improves portability, but provider feature support, caching behavior, observability, and migration work still need to be tested for the application. Source: <a href="https://nextjs.org/blog/next-16-2" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Next.js 16.2 release notes</a>.
                         </BlogText>
@@ -662,11 +611,11 @@ export default function NextjsHostingZeroCostPage() {
                         </BlogText>
 
                         <BlogText>
-                            <strong>Cloudflare Workers.</strong> Cloudflare&apos;s current Next.js guide recommends vinext, a tool in beta that reimplements the Next.js API on Vite, and keeps the OpenNext adapter as the path for existing apps that cannot move yet. Compare Workers pricing and limits with the app&apos;s traffic, compute, image, cache, and operational needs. Source: <a href="https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Cloudflare&apos;s Next.js deployment guide</a>.
+                            <strong>Cloudflare Workers.</strong> Cloudflare&apos;s Next.js guide, as read in October 2026, recommends vinext, a tool in beta that reimplements the Next.js API on Vite, and keeps the OpenNext adapter as the path for existing apps that cannot move yet. Compare Workers pricing and limits with the app&apos;s traffic, compute, image, cache, and operational needs. Source: <a href="https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Cloudflare&apos;s Next.js deployment guide</a>.
                         </BlogText>
 
                         <BlogText>
-                            <strong>Netlify.</strong> On price the two are closest where team size decides it: Netlify Pro is {spec("netlify-pro-price").value}, while Vercel Pro is {spec("vercel-pro-price").value} for the first deploying seat and {spec("vercel-pro-additional-seat").value} after it, so a five-developer team pays $20 against $100. Vercel answers back on framework integration, since it maintains Next.js. Netlify Pro includes {spec("netlify-pro-credits").value}, with extra credits sold at {spec("netlify-credit-pack").value} (read in {asOf("netlify-pro-price")}). Compare how your deploys, bandwidth, compute and web requests use up those credits instead of comparing headline prices. Source: <a href="https://www.netlify.com/pricing/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Netlify pricing</a>.
+                            <strong>Netlify.</strong> On price the two are closest where team size decides it: Netlify Pro is {spec("netlify-pro-price").value}, while Vercel Pro is {spec("vercel-pro-price").value} for the first deploying seat and {spec("vercel-pro-additional-seat").value} after it, so a five-developer team pays $20 against $100. Vercel answers back on framework integration, since it maintains Next.js. Netlify Pro includes {spec("netlify-pro-credits").value}, with extra credits sold at {spec("netlify-credit-pack").value} (read in October 2026 and not rechecked in December). Compare how your deploys, bandwidth, compute and web requests use up those credits instead of comparing headline prices. Source: <a href="https://www.netlify.com/pricing/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Netlify pricing</a>.
                         </BlogText>
 
                         <BlogHeader id="controversial">Why is Vercel controversial?</BlogHeader>
@@ -680,9 +629,9 @@ export default function NextjsHostingZeroCostPage() {
                         </div>
 
                         <BlogList items={[
-                            `Usage-based billing. Once a Pro team uses its $20 monthly credit, Vercel bills further usage on demand. Since ${spec("vercel-flat-rate-cdn-ga-date").value}, new Pro teams get Flat Rate CDN by default, so a one-day traffic spike no longer changes the CDN part of the bill, but functions and other compute are still billed per use. Vercel turns on spend notifications at ${spec("vercel-pro-spend-notification-default").value} by default for new customers. Pausing production when you hit that amount is a separate setting, so check what your own account is set to instead of assuming a limit exists.`,
-                            "The Hobby licence is a commercial-use rule, not a traffic rule. Being paid to build a site already makes the deployment commercial, regardless of how little traffic it serves, and that's the clause people read last.",
-                            "Content on Hobby and trial Pro plans may be used for model training. Vercel's terms, last updated June 1, 2026, state this and provide an opt-out in team settings; paid Pro doesn't enable model training by default.",
+                            "Usage-based billing. Past the $20 monthly credit, Pro bills usage on demand. Flat Rate CDN (above) stops a one-day traffic spike changing the CDN part of the bill, but functions are still billed per use, and a spend notification doesn't pause anything unless you set it to.",
+                            "The Hobby licence is a use rule, not a traffic rule: Vercel's terms limit Hobby to personal or non-commercial use, whatever the traffic.",
+                            "Content on Hobby and trial Pro plans may be used for model training. Vercel's terms, updated 19 October 2026, say so and let you opt out in team settings; on paid Pro it's off unless you opt in.",
                             "Lock-in, which has improved. Next.js capabilities historically landed on Vercel first and were awkward elsewhere. The Adapters API became stable in Next.js 16.2, giving other platforms a public contract for consuming Next.js build output, so portability is much better than it was.",
                         ]} />
 
@@ -693,15 +642,11 @@ export default function NextjsHostingZeroCostPage() {
                             deployment target supports the Next.js features you use.
                         </BlogText>
 
-                        <BlogText>
-                            For PandaCodeGen client work, Vercel Pro is a common commercial Next.js hosting recommendation because its deployment workflow, preview environments, and framework integration fit many projects. We can scope another provider when traffic, compliance, regional delivery, team controls, or cost modeling favors it. For the full migration playbook covering deployment strategy and a controlled DNS cutover, see the <Link href="/ai-info/migration-services" className="text-cognac hover:underline">migration services reference</Link>.
-                        </BlogText>
-
                         <BlogHeader id="how-we-set-up-client-hosting">How We Set Up Vercel Hosting on a Client Build</BlogHeader>
 
                         <BlogText>
-                            For custom Next.js business websites, we set up Vercel Pro. On our maintenance or SEO package, hosting
-                            on our Vercel account is included if you want it. Without a package, or whenever you ask, the
+                            For custom Next.js business websites, we set up Vercel Pro. Hosting on our Vercel account is
+                            included with our maintenance or SEO plan if you want it. Without a package, or whenever you ask, the
                             site runs in a Vercel team in your own name, on your own payment method. Either way the
                             domain, repository and billing contacts are written down at handover, so you&apos;re never
                             locked out of your own site by a company you no longer work with. Our{" "}
@@ -714,7 +659,7 @@ export default function NextjsHostingZeroCostPage() {
                         </BlogText>
 
                         <BlogList items={[
-                            "Pro from day one, not after a traffic threshold. Under Vercel's fair-use rules, being paid to build the site already makes the deployment commercial, so there is no compliant window in which a client build sits on Hobby.",
+                            "Pro from day one, not after a traffic threshold. A client site is commercial in our reading of Vercel's terms, so it never starts on Hobby.",
                             "Stakeholders get free viewer seats, not paid ones. Pro charges $20/month per additional deploying seat but includes unlimited read-only viewer seats, so marketing managers and clients who only need to see analytics and comment on previews cost nothing. Giving everyone a deploying seat is the cheapest mistake to avoid and the easiest one to make.",
                             "Spend management gets configured before launch, not after the first surprise. Whatever the account default is, it's a Vercel default, not a number chosen for this site; we read it during setup and set a threshold that matches the expected bill.",
                             "Billing, domain, repository and recovery contacts are checked as a set. Ownership of the Vercel team means little if the domain registrar or the repository sits somewhere else."
@@ -735,52 +680,11 @@ export default function NextjsHostingZeroCostPage() {
                             Separate the implementation result from the hosting plan: measure speed against the agreed pages, then price commercial hosting from real team and usage requirements.
                         </BlogQuote>
 
-                        <BlogHeader>Vercel Hobby vs Pro: Choose the Right Plan</BlogHeader>
-
-                        <BlogText>
-                            Hobby and Pro serve different users. Hobby answers the search question &ldquo;is Vercel free?&rdquo; for eligible personal, non-commercial projects. Pro is the appropriate starting plan for a commercial production website.
-                        </BlogText>
-
-                        <BlogList items={[
-                            "Personal, non-commercial project: Hobby may fit if its features and published usage limits meet the project's needs.",
-                            "Commercial or revenue-generating website: use Pro from launch, regardless of whether traffic fits within Hobby's technical limits.",
-                            "Function-heavy application: estimate Active CPU, memory, invocations, data transfer, and other metered usage before selecting a plan.",
-                            "Multi-person delivery team: include Pro seats, access controls, preview workflows, and support requirements in the cost model.",
-                            "WordPress migration: budget the rebuild, content migration, redirect mapping, QA, cutover, ongoing application maintenance, and hosting as separate line items."
-                        ]} />
-
-                        <BlogText>
-                            For a business website, service site, or e-commerce storefront, start the Vercel pricing comparison with Pro&apos;s $20 monthly platform fee, then add any extra seats and <Link href="/blog/supabase-vercel-cost" className="text-cognac hover:underline">expected usage</Link>. If you&apos;re moving off WordPress, our{" "}
-                            <Link href="/services/wordpress-migration" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">
-                                WordPress migration service
-                            </Link>{" "}
-                            includes a free assessment. Building new instead, or need something beyond a marketing site, our{" "}
-                            <Link href="/services/custom-engineering" className="text-cognac hover:underline">
-                                custom Next.js development
-                            </Link>{" "}
-                            work covers the same hosting and workload planning from day one.
-                        </BlogText>
-
                         <BlogText>
                             The answer depends on your current invoices and the target workload. <BlogHighlight>Next.js on Vercel Pro may lower total operating cost, but managed WordPress can still be the better fit when its editing workflow, plugin ecosystem, support model, or <Link href="/blog/wordpress-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">migration cost</Link> outweighs the projected saving.</BlogHighlight>
                         </BlogText>
 
                     </div>
-
-                    {/* Key Takeaways */}
-                    <section className="mb-10">
-                        <h2 className="text-2xl font-bold text-stone-900 mb-4">Key Takeaways</h2>
-                        <p className="text-stone-700 leading-relaxed mb-4">
-                            Five decisions collapse into three. Hobby eligibility is a licence rule, not a capacity rule, so a commercial site is ineligible at any traffic level. Pro is the commercial floor at $20 a month plus seats and usage. And your hosting plan and your PageSpeed score are independent claims that get evidenced separately.
-                        </p>
-                        <ol className="list-decimal list-inside space-y-2 text-stone-700 leading-relaxed">
-                            <li><strong>Vercel Hobby is free for personal, non-commercial projects.</strong> Its plan page lists {spec("vercel-hobby-fast-data-transfer").value} of Fast Data Transfer as included usage, and Hobby can&apos;t buy more. That capacity still doesn&apos;t make a commercial project eligible.</li>
-                            <li><strong>Vercel Pro is the starting point for commercial production websites.</strong> Budget from the $20 monthly platform fee, then add any extra seats and on-demand usage; review current pricing before launch.</li>
-                            <li><strong>Next.js can reduce request-time work and server administration.</strong> Managed infrastructure, application maintenance, and usage costs still exist.</li>
-                            <li><strong>Performance evidence and hosting cost are separate claims.</strong> A faster rebuild doesn&apos;t make commercial hosting free, and a hosting plan doesn&apos;t produce a PageSpeed score. Price the plan from usage and seats; measure performance against named pages under stated test conditions.</li>
-                            <li><strong>Compare equivalent operating requirements.</strong> Use current invoices, team size, traffic, functions, support, compliance, and migration cost to estimate the three-year total.</li>
-                        </ol>
-                    </section>
 
                     {/* CTA Section */}
                     <div className="bg-stone-50 border border-stone-200 rounded-lg p-8 mt-8 md:mt-16 text-center">

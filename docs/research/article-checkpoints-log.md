@@ -511,3 +511,12 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Not done: our own maintenance records (needs owner's numbers). Check back 22 Dec and 5 Jan; judge on totals and evergreen queries over a longer window.
 - 9 Dec tothbot check: opening and log intro say days are counted from the fix or advisory, whichever the source gives; SSO free row adds the 27 Jul public exploit (20 days); paid-edition row says the advisory gap ran past the 16 Aug attempt; Rank Math cell "Malware delivered"; "once a month" line labelled as our reading; "less secure" section dated August 2026; SSO heading names the plugin; core releases dated. Six CVE/SSO FAQs cut to 50-60 words so they don't repeat the body. 11 FAQs = schema; table in server HTML.
 - 9 Dec second check: Super Forms body uses 'six days after the fix'; log intro names the four dated incidents and marks Rank Math and Next.js as comparison; 'less secure' FAQ says 'In August 2026' like the body. Title tag = card = H1. Ready to push; change date 8 Dec.
+
+## 2026-12-09 nextjs-hosting-zero-cost (batch 1, post 15)
+
+- Baseline: last crawl 3 Dec 2026 (indexed). Tothbot review: focus on "is Vercel free", cut repetition, ~10 FAQs, answer-first pricing.
+- Commercial use: Vercel's Fair Use Guidelines (updated 12 Nov 2026) no longer define commercial use; the Terms (updated 19 Oct 2026) say Hobby is for "personal or non-commercial use". Page now quotes the terms, adds one history sentence, and marks the practical line as our reading (client sites, stores, lead-gen sites go on Pro; borderline, ask Vercel). Old "financial gain", "being paid to build counts", AdSense and donations lines removed everywhere.
+- One title everywhere: "Is Vercel Free? 2026 Hobby Limits and Pro Pricing". Executive Summary, About box, mid-article CTA, pitch paragraphs, "Choose the Right Plan" and Key Takeaways cut; answer-first opener kept with a last-checked line. New answer-first pricing H2 built on the worked bill. Hobby limits, commercial rule and Flat Rate CDN each stated once.
+- Facts rechecked 9 Dec in spec-facts (verifiedAt 2026-12-09): Hobby build disk 64 GB, commercial-use rule from the terms, training qualifier now terms of 19 Oct 2026. Netlify $20 / 3,000 credits marked read in October 2026, not rechecked.
+- FAQs 23 -> 11, schema matches the visible text (11/11). Word count about 4,700, read time 21 min.
+- Not done: owner's own Vercel bill (tothbot to review wording first); "Vercel alternatives" page (SERP check first). Request indexing after the push. Check back 23 Dec and 6 Jan.

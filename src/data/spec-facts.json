@@ -5,8 +5,8 @@
       "plan": "Hobby",
       "label": "Hobby plan price",
       "value": "$0",
-      "qualifier": "for eligible personal, non-commercial projects",
-      "verifiedAt": "2026-10-20",
+      "qualifier": "for personal or non-commercial projects",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 30,
       "source": "https://vercel.com/pricing"
     },
@@ -1401,8 +1401,8 @@
       "vendor": "Vercel",
       "plan": "Hobby",
       "label": "Build machine",
-      "value": "2 build vCPUs, 8 GB of build memory and a 32 GB build disk",
-      "verifiedAt": "2026-10-20",
+      "value": "2 build vCPUs, 8 GB of build memory and a 64 GB build disk",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 60,
       "source": "https://vercel.com/docs/plans/hobby"
     },
@@ -1411,7 +1411,7 @@
       "plan": "Hobby",
       "label": "Project limit",
       "value": "200",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 60,
       "source": "https://vercel.com/docs/plans/hobby"
     },
@@ -1420,7 +1420,7 @@
       "plan": "Pro",
       "label": "Deployments per day",
       "value": "6,000",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 60,
       "source": "https://vercel.com/docs/plans/hobby"
     },
@@ -1428,7 +1428,7 @@
       "vendor": "Vercel",
       "label": "Vercel Blob file size",
       "value": "up to 5 TB, but files above 512 MB are never cached",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 90,
       "source": "https://vercel.com/docs/vercel-blob/usage-and-pricing"
     },
@@ -1437,7 +1437,7 @@
       "plan": "Pro",
       "label": "Automatic usage notification",
       "value": "75% of the monthly credit",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 60,
       "source": "https://vercel.com/docs/plans/pro-plan"
     },
@@ -1445,18 +1445,18 @@
       "vendor": "Vercel",
       "plan": "Hobby",
       "label": "Permitted use",
-      "value": "Personal, non-commercial use only",
-      "qualifier": "All commercial use requires Pro or Enterprise",
-      "verifiedAt": "2026-10-20",
+      "value": "Personal or non-commercial use only",
+      "qualifier": "Vercel's terms of service, updated 19 October 2026. The Fair Use Guidelines no longer define commercial use (checked 9 December 2026)",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 90,
-      "source": "https://vercel.com/docs/limits/fair-use-guidelines"
+      "source": "https://vercel.com/legal/terms"
     },
     "vercel-terms-model-training": {
       "vendor": "Vercel",
       "label": "Model training in the Terms of Service",
       "value": "content on Hobby or a trial Pro plan may be used for model training, with an opt-out in team settings; on paid Pro it is off by default",
-      "qualifier": "Terms last updated June 1, 2026",
-      "verifiedAt": "2026-10-20",
+      "qualifier": "Terms last updated 19 October 2026",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 90,
       "source": "https://vercel.com/legal/terms"
     },
@@ -1485,7 +1485,7 @@
       "label": "Extra credits",
       "value": "1,500 credits for $10",
       "qualifier": "Bought as packs or by auto recharge",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 60,
       "source": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/"
     },
@@ -1781,7 +1781,7 @@
       "vendor": "Netlify",
       "label": "Personal plan price",
       "value": "$9 a month",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-09",
       "reviewDays": 60,
       "source": "https://www.netlify.com/pricing/"
     },
