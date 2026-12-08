@@ -21,7 +21,7 @@ const canonicalUrl = "https://www.pandacodegen.com/blog/gohighlevel-keep-crm-rep
 // paragraphs cut, answer-first openers, lead-source (UTM) step added, year out of the title.
 const title = "Keep GoHighLevel as Your CRM and Replace Only the Website";
 const description =
-    "Yes, you can keep GoHighLevel for contacts, workflows and calendars and replace only the website. How the hybrid works, what it costs from $1,500, and when to stay native.";
+    "Yes, you can keep GoHighLevel for contacts, workflows and calendars and replace only the website. How the hybrid works, our tests of the lead handoff, and when to stay native.";
 
 export const dynamic = "force-static";
 
@@ -59,6 +59,8 @@ const sources = [
     { name: "HighLevel webhook integration guide", url: "https://marketplace.gohighlevel.com/docs/webhook/WebhookIntegrationGuide/" },
     { name: "HighLevel website builder overview", url: "https://help.gohighlevel.com/support/solutions/articles/155000001633" },
     { name: "HighLevel MCP server", url: "https://marketplace.gohighlevel.com/docs/other/mcp" },
+    { name: "HighLevel API rate limits", url: "https://marketplace.gohighlevel.com/docs/other/rate-limits" },
+    { name: "Vercel: The rise of the AI crawler (Dec 17, 2024)", url: "https://vercel.com/blog/the-rise-of-the-ai-crawler" },
 ];
 
 const articleSchema = {
@@ -143,11 +145,12 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                             Yes, you can keep GoHighLevel as your CRM and replace only the website it builds. Your
                             contacts, workflows, calendars and pipeline stay in HighLevel. Only the pages customers and
                             search engines see move to a faster site, which sends each lead into HighLevel through a
-                            secure server connection. Our hybrid builds start at $1,500. It&apos;s worth it when the
+                            secure server connection. In our tests, a lead reached HighLevel&apos;s workflows within
+                            seconds. It&apos;s worth it when the
                             current site is costing you leads and someone will own the connection after launch.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed November 30, 2026. HighLevel developer and support documentation last checked October 8, 2026.
+                            Updated December 8, 2026. HighLevel&apos;s developer docs (webhooks, rate limits, MCP) and Vercel&apos;s crawler study rechecked December 8, 2026; HighLevel support articles on API keys last checked October 8, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -165,34 +168,22 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     />
 
                     <BlogText>
-                        Agency owners and developers have been describing the same website-builder problem on the HighLevel Ideas board and r/gohighlevel since 2024. These are their words, shortened where marked, with a link to each original post.
+                        Agency owners and developers have been describing the same website-builder problem on the HighLevel Ideas board and r/gohighlevel since 2024. Two of them, in their own words, with a link to each post. More in the same vein:{" "}
+                        <a href="https://ideas.gohighlevel.com/website/p/extremely-slow-mobile-website-load-speed" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>slow mobile loads on the Ideas board</a>,{" "}
+                        <a href="https://www.reddit.com/r/gohighlevel/comments/1ef21su/mobile_page_speed_debacle_please_help/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>a stripped-down page that stayed slow</a> and{" "}
+                        <a href="https://www.reddit.com/r/gohighlevel/comments/1kz7por/ghl_is_the_worst_possible_website_builder_for/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>an agency that avoids the builder for SEO work</a>.
                     </BlogText>
 
-                    {/* 8 Oct 2026: the first two quotes were reworded and the second one joined two comments from different threads. Both now match the cited posts word for word, and the second notes that HighLevel has marked that request complete. */}
-                    <BlogQuote>
-                        Mobile takes 3-5 seconds on average to load sites! … GHL&apos;s fonts alone took a whole second to load.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">Viktar Saikouski, GHL Ideas Board, May 7, 2025 · <a href="https://ideas.gohighlevel.com/website/p/extremely-slow-mobile-website-load-speed" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
+                    {/* 8 Dec 2026: trimmed from five quotes to two (tothbot); the other three are linked above. */}
                     <BlogQuote>
                         I&apos;m not sure if this was ever fixed or not but the issue still exists! Best I can get on any highlevel site is 47 on mobile performance!
                     </BlogQuote>
                     <p className="text-xs text-stone-500 mt-1 mb-4">Jeffrey Lemoine, GHL Ideas Board, November 27, 2024. HighLevel has since marked this request complete. · <a href="https://ideas.gohighlevel.com/website/p/fix-mobile-page-speed" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
 
                     <BlogQuote>
-                        I stripped everything off of the page. No images, no google fonts, no tracking js, no css, nothing. Just arial text on plain page. Page speed is extremely slow for such a basic page. … I love GHL but fear I&apos;m going to have to move to another LP solution due to these horrible load times.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/AdIllustrious7272, r/gohighlevel, July 29, 2024 · <a href="https://www.reddit.com/r/gohighlevel/comments/1ef21su/mobile_page_speed_debacle_please_help/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <BlogQuote>
-                        I&apos;m a huge advocate when it comes to not using the GHL site builder unless the client isn&apos;t concerned with SEO, site speed, or doesn&apos;t plan to scale. The system is janky, not customizable to a fault, and produces bloated code.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/Vibesushi, r/gohighlevel, May 30, 2025 · <a href="https://www.reddit.com/r/gohighlevel/comments/1kz7por/ghl_is_the_worst_possible_website_builder_for/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <BlogQuote>
                         …ghl api is way too slow for your frontend to rely on api calls to render or post - you would need a database layer in the middle and duplicate all fields and match schema exactly and still ghl sends webhooks one way and needs to be spoken to in api another way - not to mention their trailing slash nightmare.
                     </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/darkmaneckz, r/gohighlevel, April 17, 2026. Two days later they added: “i kinda take this back if u set up through oauth but you still need ur own state management.” · <a href="https://www.reddit.com/r/gohighlevel/comments/1sgjok7/anyone_running_a_headless_ghl_setup_nextjs/ognr9ag/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <p className="text-xs text-stone-500 mt-1 mb-4">u/darkmaneckz, r/gohighlevel, April 17, 2026. Two days later they added: “i kinda take this back if u set up through oauth but you still need ur own state management.” Our own test below found a median 0.73 seconds for the API call that saves a lead, on a trial account with the limits we list. · <a href="https://www.reddit.com/r/gohighlevel/comments/1sgjok7/anyone_running_a_headless_ghl_setup_nextjs/ognr9ag/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The architecture in one minute</h2>
@@ -271,8 +262,8 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     <BlogText>
                         Keeping HighLevel as your CRM also keeps its AI connection. HighLevel&apos;s MCP server lets an
                         AI assistant find contacts, book appointments, send messages and update deals in your account.
-                        Its documentation lists more than 700 actions across 38 HighLevel features, connected with your
-                        HighLevel login instead of an API key (checked 30 November 2026).
+                        Its documentation lists &ldquo;more than 700 actions across 38 HighLevel features&rdquo; (717 in its
+                        table), connected with your HighLevel login instead of an API key (checked 8 December 2026).
                     </BlogText>
                     <BlogText>
                         Replacing only the website doesn&apos;t touch that, because the contacts, calendars and
@@ -294,9 +285,6 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                             "A documented total-cost and risk comparison supports replacement instead of another native-site optimization pass.",
                         ]}
                     />
-                    <BlogText>
-                        Our hybrid builds start at $1,500.
-                    </BlogText>
                     <BlogText>
                         Work through the measured version of that decision before committing. Our guide to{" "}
                         <Link href="/blog/gohighlevel-website-speed" className={sourceLinkClass}>diagnosing a slow HighLevel site</Link>{" "}
@@ -343,9 +331,12 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         {/* 8 Oct 2026: was "keys unused for 90 days are deleted automatically". HighLevel's Private Integrations article now says they "may be marked as Expired". */}
                         API v1.0, which has reached end-of-life, that new v1 key creation is no longer supported, and
                         that keys unused for more than 90 days may be marked as expired. If a tutorial tells you to paste an
-                        API key into your website, that instruction is out of date. HighLevel&apos;s OAuth FAQ and
-                        rate-limits page currently publish marketplace-app limits of 100 requests per 10 seconds and 200,000
-                        requests per day, per app per resource, and the API returns X-RateLimit-Max, X-RateLimit-Remaining,
+                        API key into your website, that instruction is out of date. HighLevel&apos;s rate-limits page
+                        (read 8 December 2026) gives default limits of 100 requests per 10 seconds and 200,000 per day,
+                        and says Private Integration tokens get the same defaults but are counted per token per location for
+                        the burst limit, with one shared daily counter per location. Our own trial account&apos;s Private
+                        Integration token reported lower limits in its headers on the same day: 25 requests per 10 seconds
+                        and 10,000 per day. The API returns X-RateLimit-Max, X-RateLimit-Remaining,
                         X-RateLimit-Limit-Daily and X-RateLimit-Daily-Remaining headers so you can see where you
                         stand. Available resources, versions, scopes and limits must still be checked for the target
                         account when the project is scoped, because these numbers are the vendor&apos;s to change.
@@ -421,15 +412,15 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                                 <tr><td className="p-4 font-bold">Workflow creates the pipeline opportunity</td><td className="p-4">60</td><td className="p-4">Median 6.8 s; one run took 119 s</td></tr>
                                 <tr><td className="p-4 font-bold">A second workflow, triggered by the first</td><td className="p-4">60</td><td className="p-4">Median 4.4 s, slowest 19 s</td></tr>
                                 <tr><td className="p-4 font-bold">50 leads sent at once, in two waves of 25</td><td className="p-4">50</td><td className="p-4">Workflow finished in a median 3.9 s in both waves, slowest 8.5 s</td></tr>
-                                <tr><td className="p-4 font-bold">Same email sent twice, 5 seconds apart</td><td className="p-4">60</td><td className="p-4">One contact and one opportunity every time; the second submission replaced the first name</td></tr>
+                                <tr><td className="p-4 font-bold">Same email sent twice, 5 seconds apart</td><td className="p-4">60</td><td className="p-4">One contact and one opportunity every time; the first name from the second submission replaced the first one (the only field we changed)</td></tr>
                                 <tr><td className="p-4 font-bold">Same phone number, different email</td><td className="p-4">60</td><td className="p-4">Merged into one contact every time</td></tr>
-                                <tr><td className="p-4 font-bold">Two identical submissions at the same moment</td><td className="p-4">60</td><td className="p-4">One contact every time and one opportunity (in 2 runs it appeared after our 15-second check)</td></tr>
+                                <tr><td className="p-4 font-bold">Two identical submissions at the same moment</td><td className="p-4">60</td><td className="p-4">One contact and one opportunity every time; in 2 runs the opportunity took longer than our 15-second check to appear</td></tr>
                                 <tr><td className="p-4 font-bold">Accents, emoji, other scripts and a 2,000-character note</td><td className="p-4">60</td><td className="p-4">Every value read back exactly as sent</td></tr>
                                 <tr><td className="p-4 font-bold">Invalid email, or no email and no phone</td><td className="p-4">10</td><td className="p-4">Rejected every time (errors 422 and 400); a 300-character first name was accepted in full</td></tr>
-                                <tr><td className="p-4 font-bold">Workflow wait step of 5 minutes</td><td className="p-4">59</td><td className="p-4">Median 303 s, never early, latest 347 s</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow wait step of 5 minutes</td><td className="p-4">59 of 60</td><td className="p-4">Median 303 s, never early, latest 347 s (one call was lost while we restarted our test server)</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow wait step of 1 hour</td><td className="p-4">60</td><td className="p-4">Median 3,603 s, never early, latest 3,606 s</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow webhook to a server that returns an error</td><td className="p-4">10</td><td className="p-4">5 attempts, at about 0 s, 5, 15, 30 and 50 minutes, then no more</td></tr>
-                                <tr><td className="p-4 font-bold">Two bookings for the same calendar slot at the same moment</td><td className="p-4">60 pairs</td><td className="p-4">Exactly one accepted every time</td></tr>
+                                <tr><td className="p-4 font-bold">Two bookings for the same calendar slot at the same moment</td><td className="p-4">60 pairs</td><td className="p-4">Exactly one accepted every time (one confirmation webhook was lost in the same restart)</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -437,15 +428,17 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         For a custom site, the handoff itself is fast and safe against double submits. The risks are
                         elsewhere. A workflow step can occasionally take two minutes, so show the visitor their
                         confirmation as soon as the API answers, not when the workflow finishes. A second form
-                        submission with the same email overwrites the contact&apos;s name. And HighLevel stops retrying a
+                        submission with the same email replaces the first name with the new one; we didn&apos;t test other fields. And HighLevel stops retrying a
                         failed webhook after about 50 minutes, so if the receiving server is down longer than that, the
                         event is gone unless something reconciles it later.
                     </BlogText>
                     <BlogText>
-                        Limits: one trial account and one day of tests; the API path only, not HighLevel&apos;s own form
-                        widget; no email or SMS steps. The first five rows were timed by checking the contact every
+                        Limits: one 14-day trial of HighLevel&apos;s Starter plan and one day of tests; the API path only,
+                        not HighLevel&apos;s own form widget; no email or SMS steps; and we tested a failing webhook
+                        receiver, not HighLevel&apos;s own API being down. The first five rows were timed by checking the contact every
                         second, so they are accurate to about a second. The webhook rows are timed by HighLevel&apos;s own
-                        calls to our test server, and two calls lost while we restarted that server are left out. The
+                        calls to our test server, and the two calls lost while we restarted that server are left out.
+                        Vendor behaviour changes, so treat these as December 8, 2026 results. The
                         results are in a{" "}
                         <a href="/resources/highlevel-handoff-tests.csv" className={sourceLinkClass}>CSV, one row per measurement</a>, with{" "}
                         <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/highlevel-handoff" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>the scripts we used</a>.
@@ -474,18 +467,20 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         reply, so verify every webhook and acknowledge it at once.
                     </BlogText>
                     <BlogText>
-                        HighLevel&apos;s webhook guide identifies{" "}
-                        <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">X-GHL-Signature</code>{" "}
-                        with Ed25519 as the current header, to be used whenever it is present. The legacy
-                        RSA-SHA256 header{" "}
-                        <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">X-WH-Signature</code>{" "}
-                        {/* 8 Oct 2026: this called September 1, 2026 a live deadline. That date has passed, and the guide (read today) still gives it without saying whether the switch has happened. */}
-                        is documented as deprecated on September 1, 2026, after which webhooks are signed with
-                        the Ed25519 header only. That date has now passed, and when we read the guide on October 8,
-                        2026 it still gave the same date without saying whether the switch had happened. If you have inherited a HighLevel
-                        integration, search the codebase for that legacy string now: anything still verifying
-                        against it alone will start rejecting or, worse, silently accepting unverified webhooks
-                        once the legacy header stops arriving. Recheck the guide before release, because vendor dates move.
+                        {/* 8 Dec 2026: reread. The guide no longer mentions X-WH-Signature (RSA) at all; it now announces a signing-key rotation on 21 Dec 2026. */}
+                        HighLevel&apos;s webhook guide, read December 8, 2026, names only one signature header,{" "}
+                        <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">X-GHL-Signature</code>, an Ed25519
+                        signature of the raw request body. The older RSA header,{" "}
+                        <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">X-WH-Signature</code>, is no longer
+                        in the guide. The guide also announces a signing-key rotation: from December 21, 2026, 07:30
+                        UTC, webhooks are signed only with the new key. If you have inherited a HighLevel integration,
+                        check that it verifies X-GHL-Signature and has the new public key before that date.
+                    </BlogText>
+                    <BlogText>
+                        Retries differ by source. The guide says app webhooks are retried up to 12 times with
+                        exponential backoff and jitter. In our test, a workflow&apos;s Webhook action pointed at a server
+                        that always failed got 5 attempts over about 50 minutes and then stopped. Either way, a receiver
+                        that stays down long enough loses the event unless something reconciles it later.
                     </BlogText>
                     <BlogList
                         items={[
@@ -523,8 +518,8 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     </BlogText>
                     <BlogText>
                         Google can render JavaScript. AI crawlers are a different case: Vercel&apos;s crawler analysis,
-                        published in December 2024, found that GPTBot and Claude&apos;s crawler request JavaScript files but
-                        don&apos;t run them. That&apos;s a dated finding about specific bots, worth re-checking, and one more
+                        published December 17, 2024 and rechecked December 8, 2026, found that GPTBot and Claude&apos;s crawler
+                        fetch JavaScript files but don&apos;t execute them. That&apos;s a dated finding about specific bots, and one more
                         reason to serve the main content in the page itself.
                     </BlogText>
                     <BlogList
@@ -578,7 +573,8 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         lists what should be in a client-controlled name before sign-off. For budget planning, the{" "}
                         <Link href="/pricing" className={sourceLinkClass}>published planning tiers</Link> and the{" "}
                         <Link href="/blog/how-much-does-a-website-cost" className={sourceLinkClass}>breakdown of what shapes a custom website cost</Link>{" "}
-                        give a starting range, and a{" "}
+                        give a starting range. Our hybrid builds start at $1,500 for a small site with one form sending
+                        leads into HighLevel; each extra form, booking or other connection adds to that, and a{" "}
                         <Link href="/contact" className={sourceLinkClass}>scoping conversation</Link> turns it into a number for the actual account.
                     </BlogText>
 

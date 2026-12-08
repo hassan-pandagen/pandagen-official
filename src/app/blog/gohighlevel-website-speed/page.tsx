@@ -586,7 +586,7 @@ export default function HighLevelSpeedGuide() {
                         reading before you scope the integration, not after. Every workflow dependency must be
                         inventoried and tested. For the detailed architecture, see the{" "}
                         <Link href="/blog/gohighlevel-keep-crm-replace-website" className={sourceLinkClass}>
-                            guide to keeping HighLevel and replacing the website
+                            guide to keeping HighLevel and replacing the website, with our tests of how fast HighLevel handles a lead from a custom site
                         </Link>.
                     </BlogText>
                     <BlogText>
