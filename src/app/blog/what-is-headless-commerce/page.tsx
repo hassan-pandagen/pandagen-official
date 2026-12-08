@@ -154,7 +154,7 @@ export default function WhatIsHeadlessCommercePage() {
                             systems. It also leaves you with another application to secure, test and keep
                             running.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Shopify product details on this page were read from Shopify&apos;s developer documentation on August 2, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Shopify and Medusa details on this page were read from their developer documentation on August 2, 2026 and were not reread for the December 8 update. BigCommerce details were read on December 8, 2026.</p>
                     <p className="mt-3 text-sm leading-relaxed text-stone-600">
                         Disclosure: PandaCodeGen builds headless storefronts, so we have a commercial interest in
                         one side of this question. That is why this page publishes no speed uplift, no conversion
@@ -311,7 +311,7 @@ export default function WhatIsHeadlessCommercePage() {
 
                     <BlogHeader id="platforms">Headless commerce platforms</BlogHeader>
                     <BlogText>
-                        Shopify, BigCommerce and Medusa are three common backends for a headless store. The first two
+                        Shopify, BigCommerce and Medusa are the three backends we compare here. The first two
                         are hosted platforms that keep running checkout and payments; Medusa is open-source software you
                         host yourself. The question that separates them in practice is how much of each platform your
                         storefront can reach through its APIs, so ask every vendor what share of its features each API
@@ -320,7 +320,7 @@ export default function WhatIsHeadlessCommercePage() {
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[900px] border-collapse text-left text-sm">
                             <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
-                                Checked against each vendor&apos;s documentation: Shopify and Medusa on August 2, 2026, BigCommerce on December 8, 2026.
+                                BigCommerce row checked against its documentation on December 8, 2026. Shopify and Medusa rows date from our August 2, 2026 reading and were not reread for this update.
                                 The BigCommerce coverage figures come from IDC&apos;s June 2024 report and may have changed since.
                             </caption>
                             <thead className="bg-stone-100 text-charcoal">
