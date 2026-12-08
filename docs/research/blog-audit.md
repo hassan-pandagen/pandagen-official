@@ -19,14 +19,15 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 | 5 | shopify-app-costs-real-monthly-bill | Done, live 6 Dec (app bill calculator) |
 | 6 | webflow-true-cost | Done, live 6 Dec (Webflow cost calculator, partner price count) |
 | 7 | shopify-store-speed-optimization | Done, live 6 Dec |
-| 8 | woocommerce-too-slow | Done 7 Dec, not pushed (title, FAQs, test-store benchmark section) |
-| 9 | squarespace-too-slow | Title, opening and H2 done 7 Dec, not pushed; live-site data collected (datasets/squarespace-page-budgets), page section waits on owner OK |
-| 10 | wix-too-slow | **Next** |
-| 11 | gohighlevel-website-speed | To do |
-| 12 | what-is-headless-commerce | To do |
-| 13 | cloudflare-emdash-wordpress-replacement | To do |
+| 8 | woocommerce-too-slow | Done 7 Dec (title, FAQs, test-store benchmark section) |
+| 9 | squarespace-too-slow | Done 7 Dec (title, opening, H2, 26-site data section) |
+| 10 | wix-too-slow | Done 7 Dec (title, 59-site data section) |
+| 11 | gohighlevel-website-speed | Done 7 Dec |
+| 12 | what-is-headless-commerce | Done 8 Dec (platforms table, IDC buyer profile); live-store scan running |
+| 13 | cloudflare-emdash-wordpress-replacement | **Next** |
 | 14 | wordpress-plugin-security-2026 | To do |
 | 15 | nextjs-hosting-zero-cost | To do |
+| extra | gohighlevel-keep-crm-replace-website | Done 8 Dec (HighLevel handoff test data); not in the original 15 |
 
 **New pages, after batch 1 (keyword volumes 6 Dec, seodata.dev, US):** Webflow vs WordPress (1,600 a month), Shopify cost per month (about 740), Webflow vs Wix (720), website maintenance cost (about 1,700; rewrite website-monthly-running-cost, and only once a maintenance price is on /pricing). Check that webflow-vs-custom-website doesn't already show for the Webflow comparisons first.
 
