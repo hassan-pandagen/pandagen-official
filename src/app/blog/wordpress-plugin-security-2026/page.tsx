@@ -8,10 +8,9 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
-import { spec, asOf } from "@/data/spec-facts";
+import { spec } from "@/data/spec-facts";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
-import MoveOffer from "@/components/blog/MoveOffer";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
@@ -19,9 +18,9 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "wordpress-plugin-security-2026";
 const postFAQs = blogPosts.find((p) => p.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "WordPress Security 2026: PHP, Core & Plugin Vulnerabilities";
+const title = "WordPress Plugin Security in 2026: Checks and Fixes";
 const description =
-    "Check WordPress core, plugin and PHP security issues, including PHP2Shell. Learn which versions are affected, what to update and how to recover.";
+    "Is WordPress secure? How to check your plugins, a dated 2026 incident log of days from fix to first attacks, and the core and PHP updates to apply.";
 
 export const dynamic = "force-static";
 
@@ -47,7 +46,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-27",
-        modifiedTime: "2026-10-29",
+        modifiedTime: "2026-12-08",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath(`/blog/${postId}`)],
@@ -65,7 +64,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath(`/blog/${postId}`),
             datePublished: "2026-08-27T00:00:00-05:00",
-            dateModified: "2026-10-29T00:00:00-05:00",
+            dateModified: "2026-12-08T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -82,6 +81,7 @@ const articleSchema = {
             inLanguage: "en-US",
             citation: [
                 { "@type": "CreativeWork", name: "WordPress 7.1.4 security release", url: "https://wordpress.org/news/2026/10/wordpress-7-1-4/" },
+                { "@type": "CreativeWork", name: "WordPress 7.1.5 security release", url: "https://wordpress.org/news/2026/11/wordpress-7-1-5-release/" },
                 { "@type": "CreativeWork", name: "WordPress 7.1.4 detailed release documentation", url: "https://wordpress.org/documentation/wordpress-version/version-7-1-4/" },
                 { "@type": "CreativeWork", name: "NVD: CVE-2026-15981", url: "https://nvd.nist.gov/vuln/detail/cve-2026-15981" },
                 { "@type": "CreativeWork", name: "NVD: CVE-2026-61979", url: "https://nvd.nist.gov/vuln/detail/cve-2026-61979" },
@@ -95,7 +95,7 @@ const articleSchema = {
                 { "@type": "CreativeWork", name: "Full Disclosure: SAML signature algorithm confusion", url: "https://seclists.org/fulldisclosure/2026/Aug/33" },
                 { "@type": "CreativeWork", name: "WordPress.org: SAML Single Sign On plugin", url: "https://wordpress.org/plugins/miniorange-saml-20-single-sign-on/" },
             ],
-            timeRequired: "PT11M",
+            timeRequired: "PT13M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             about: [
                 { "@type": "Thing", name: "WordPress", sameAs: ["https://en.wikipedia.org/wiki/WordPress"] },
@@ -144,20 +144,22 @@ export default function WordPressPluginSecurity2026Page() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">WordPress</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            WordPress plugin security:{" "}
-                            <span className="italic text-cognac">checks, patching and recovery</span>
+                            WordPress plugin security in 2026:{" "}
+                            <span className="italic text-cognac">checks and fixes</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            In the second half of August 2026, attempts to exploit a critical authentication bypass in a
-                            WordPress single sign-on plugin were reported, and a critical remote code execution was
-                            disclosed and patched in Next.js. Both landed within ten days of each other. We
-                            patched the second one on our own site, which is why this is not an article about how custom
-                            code is safe.
+                            WordPress core is patched often, and its security releases install themselves on sites that
+                            allow automatic background updates. Most of the risk sits in plugins, and in the gap between a
+                            fix being published and a site installing it. In the 2026 incidents logged below, attacks began
+                            0 to 24 days after the fix or advisory went public, three of them within six days. To check your
+                            plugins, list each one with its version and edition, look it up in a vulnerability database, and
+                            apply security updates within days.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            The SSO and Next.js figures were read at their primary records on 26 August 2026, the Super
-                            Forms and Elementor Pro figures on 5 September, and all of them rechecked on 8 October 2026.
-                            Every source is linked. Where two sources disagree, both are given.
+                            Last checked 8 December 2026: WordPress and PHP release pages, the SSO plugin&apos;s WordPress.org
+                            listing and the CVE records on NVD. Each incident&apos;s own reports were read when it happened,
+                            between August and October 2026, and are linked in its section. Where two sources disagree, both
+                            are given.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -171,22 +173,81 @@ export default function WordPressPluginSecurity2026Page() {
                         bio="Hassan rebuilds WordPress and Shopify stores as custom Next.js applications, and patches the dependencies underneath them."
                     />
 
-                    <BlogHeader id="wordpress-7-1-4">28 October update: WordPress core needs patching too</BlogHeader>
+                    <BlogHeader id="check-your-plugins">How do you check your WordPress plugins for vulnerabilities?</BlogHeader>
                     <BlogText>
-                        WordPress released <a href="https://wordpress.org/news/2026/10/wordpress-7-1-4/" className={inlineLink}>7.1.4 on 28 October 2026</a>{" "}
-                        and recommends updating immediately. This release fixes multiple vulnerabilities in WordPress
-                        core, separate from the plugin incidents below. Keeping a short plugin list helps with upkeep;
-                        it does not replace core updates.
+                        Know exactly what&apos;s installed, look each item up, and have someone apply security fixes within
+                        days. Seven checks cover it, and the last one is for a site you think is already hacked.
+                    </BlogText>
+                    <BlogList items={[
+                        "List every plugin and theme with its exact version. Tools, Site Health, Info in WordPress shows them. For paid plugins, note the edition too (free, Pro, Enterprise), because some vendors number each edition separately.",
+                        "Look each one up in a vulnerability database. Wordfence, Patchstack and WPScan all publish searchable databases. A clean result covers only what the database knows about, as the SSO case below shows.",
+                        "Turn on automatic updates for plugins you trust, or give a named person a deadline in days for security updates. Most attacks in the log below began within a week of the fix.",
+                        "Delete plugins you don't use instead of only deactivating them.",
+                        "Check which PHP version your server runs (same Site Health screen) and keep it on a supported branch. On most hosting plans that's the host's job.",
+                        "Keep a backup you have actually restored once, so a bad update or a break-in can be undone.",
+                        "If you think the site is already hacked, look for administrator accounts you don't recognise and unfamiliar files or scheduled tasks, then restore from a clean backup and change every password and key. The Rank Math section below walks through one vendor's full procedure.",
+                    ]} />
+
+                    <BlogHeader id="incident-log">2026 incident log: how long sites had to patch</BlogHeader>
+                    <BlogText>
+                        In the four 2026 incidents with dated attack reports, attempts began 0 to 24 days after the fix or
+                        advisory went public. We lined up the dates from the reports linked in each section below.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[860px] border-collapse text-left text-sm">
+                            <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
+                                Dates from each vendor&apos;s advisory or changelog, the CVE record on NVD and the security firms&apos; reports
+                                linked below. &quot;First attacks reported&quot; is the earliest date a source reported attempts.
+                            </caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-3">Incident</th><th className="p-3">Fix released</th><th className="p-3">Advisory public</th><th className="p-3">First attacks reported</th><th className="p-3">Days to attacks</th><th className="p-3">Did the normal update deliver the fix?</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-3 font-bold">Super Forms file upload (CVE-2026-14894)</td><td className="p-3">8 Jul (6.3.314)</td><td className="p-3">9 Jul</td><td className="p-3">14 Jul</td><td className="p-3">6 from the fix</td><td className="p-3">Yes</td></tr>
+                                <tr><td className="p-3 font-bold">miniOrange SAML SSO, free edition (CVE-2026-15981)</td><td className="p-3">5.4.5 (date not published)</td><td className="p-3">23 Jul (CVE record)</td><td className="p-3">16 Aug (attempt detected)</td><td className="p-3">24 from the CVE record</td><td className="p-3">Yes</td></tr>
+                                <tr><td className="p-3 font-bold">miniOrange SAML SSO, six paid editions</td><td className="p-3">Patched, dates not published</td><td className="p-3">None; edition matrix supplied 18 Aug</td><td className="p-3">16 Aug</td><td className="p-3">No advisory to count from</td><td className="p-3">Not across version lines: manual upload</td></tr>
+                                <tr><td className="p-3 font-bold">Elementor Pro file upload (CVE-2026-32475)</td><td className="p-3">19 Aug (4.2.2)</td><td className="p-3">19 Aug</td><td className="p-3">19 Aug</td><td className="p-3">0</td><td className="p-3">Yes</td></tr>
+                                <tr><td className="p-3 font-bold">Rank Math PRO 3.0.123 malware (CVE-2026-111862)</td><td className="p-3">16 Oct (3.0.124)</td><td className="p-3">CVE 19 Oct</td><td className="p-3">Bad copies delivered 15 to 16 Oct</td><td className="p-3">Not applicable</td><td className="p-3">The update channel delivered the malware</td></tr>
+                                <tr><td className="p-3 font-bold">PHP2Shell, PHP itself (CVE-2026-109618, -109619)</td><td className="p-3">21 Oct</td><td className="p-3">21 Oct</td><td className="p-3">22 Oct (attempts, reported unsuccessful)</td><td className="p-3">1</td><td className="p-3">No; the host updates PHP</td></tr>
+                                <tr><td className="p-3 font-bold">Next.js image API, for comparison (our own stack)</td><td className="p-3">25 Aug</td><td className="p-3">25 Aug</td><td className="p-3">None in the sources we read</td><td className="p-3">None reported</td><td className="p-3">One install command; npm audit flagged it</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        When a fix and its advisory came out together, attackers moved within days: Elementor Pro the same
+                        day, PHP2Shell the next, Super Forms within a week. So a site updated once a month stays open for
+                        weeks after a critical fix. The two exceptions break the pattern in opposite directions. Paid
+                        editions of the SSO plugin had no advisory at all, so a careful owner had nothing to act on. And
+                        Rank Math&apos;s own update carried the malware, so updating during that window installed it.
+                    </BlogText>
+                    <p className="mt-2 mb-8 text-sm leading-relaxed text-stone-600">
+                        What this log can&apos;t show: the first reported attack date can be later than the first real attempt,
+                        and an attempt isn&apos;t a break-in. No source we read publishes how many sites were compromised, so we
+                        don&apos;t either. It covers the incidents this page tracked from July to October 2026, not every
+                        WordPress vulnerability that year. We&apos;ll add a row when another incident gets dated attack reports.
+                    </p>
+
+                    <BlogHeader id="wordpress-7-1-4">WordPress core updates: 7.1.4, 7.1.5 and 7.2</BlogHeader>
+                    <BlogText>
+                        WordPress shipped two security releases this autumn,{" "}
+                        <a href="https://wordpress.org/news/2026/10/wordpress-7-1-4/" className={inlineLink}>7.1.4 on 28 October</a>{" "}
+                        and{" "}
+                        <a href="https://wordpress.org/news/2026/11/wordpress-7-1-5-release/" className={inlineLink}>7.1.5 on 18 November 2026</a>,
+                        and both say to update immediately. They fix vulnerabilities in WordPress core, separate from the
+                        plugin incidents below. WordPress 7.2, the next major version, came out on 8 December 2026. A short
+                        plugin list helps with upkeep; it doesn&apos;t replace core updates.
                     </BlogText>
                     <BlogText>
-                        The <a href="https://wordpress.org/documentation/wordpress-version/version-7-1-4/" className={inlineLink}>detailed release notes</a>{" "}
+                        The 7.1.5 announcement lists fixes including a multisite privilege escalation, two cross-site
+                        scripting issues and an SQL injection in WP_Meta_Query. The 7.1.4{" "}
+                        <a href="https://wordpress.org/documentation/wordpress-version/version-7-1-4/" className={inlineLink}>detailed release notes</a>{" "}
                         describe an update-process race condition that could allow code execution, stored cross-site
                         scripting, denial of service and access-control or information-disclosure issues. Several
                         require a logged-in user with a particular role. The release announcement does not report
                         exploitation in the wild; that is not evidence that no attacks have occurred.
                     </BlogText>
                     <BlogList items={[
-                        "Check the installed WordPress version and the current official update advice. For the 7.1 branch, this release is 7.1.4. Check older branches against their listed fixes and plan a move to the actively supported release.",
+                        "Check the installed WordPress version and the current official update advice. For the 7.1 branch, the latest security release is 7.1.5; 7.2 is the current major version. Check older branches against their listed fixes and plan a move to the actively supported release.",
                         "Confirm a recent backup of both database and site files, plus a usable restore route, with your host.",
                         "Apply the security update promptly. Use an expedited staging check where available and agree who handles automatic updates so the fix does not wait for routine maintenance.",
                         "Verify the installed version afterwards, then test login, editing, forms and checkout where applicable. Record the result and keep monitoring for errors."
@@ -225,8 +286,7 @@ export default function WordPressPluginSecurity2026Page() {
                         is an authentication bypass at {spec("wp-saml-cve-15981").value}, affecting free-edition versions
                         up to and including 5.4.4 and fixed in 5.4.5.{" "}
                         <a href="https://nvd.nist.gov/vuln/detail/cve-2026-61979" target="_blank" rel="noopener noreferrer" className={sourceLink}>CVE-2026-61979</a>{" "}
-                        is an unauthenticated privilege escalation at {spec("wp-saml-cve-61979").value}. Checked{" "}
-                        {asOf("wp-saml-cve-15981")}.
+                        is an unauthenticated privilege escalation at {spec("wp-saml-cve-61979").value}.
                     </BlogText>
                     <BlogText>
                         A note on that second score, because the published numbers disagree. Patchstack assigned the CVE
@@ -270,11 +330,10 @@ export default function WordPressPluginSecurity2026Page() {
                         and VIP multisite. The public advisories covered the free edition only.
                     </BlogText>
                     <BlogText>
-                        Patchstack reported on 21 August 2026 that the six paid editions were patched with no public
-                        changelog entry and no advisory, so no vulnerability database listed them, and vulnerable sites
-                        were reported as unaffected. Checked {asOf("wp-saml-editions")}. That state ended on 18 August
-                        2026, when miniOrange supplied the full edition and version matrix and Patchstack updated its
-                        database.
+                        Until 18 August 2026, the six paid editions were patched with no public changelog entry and no
+                        advisory, so no vulnerability database listed them, and vulnerable sites were reported as
+                        unaffected. On 18 August miniOrange supplied the full edition and version matrix and Patchstack
+                        updated its database. Patchstack described all of this in a write-up published on 21 August.
                     </BlogText>
                     <BlogText>
                         Sit with what that means for a site owner doing everything right. You run a scanner: it reports
@@ -326,7 +385,7 @@ export default function WordPressPluginSecurity2026Page() {
                     <BlogText>
                         The free plugin currently reports {spec("wp-saml-installs").value} active installations on
                         WordPress.org. Install counts for the six paid editions are not published anywhere, so the size
-                        of the exposed population is genuinely unknown. Checked {asOf("wp-saml-installs")}.
+                        of the exposed population is genuinely unknown.
                     </BlogText>
 
                     <BlogHeader id="our-own">We patched a critical remote code execution the same week</BlogHeader>
@@ -336,7 +395,7 @@ export default function WordPressPluginSecurity2026Page() {
                         The one that applied to this site was{" "}
                         {spec("nextjs-avif-rce").value}: an unauthenticated remote code execution in the image
                         optimization API, reachable when an attacker-controlled AVIF image is processed, caused by a
-                        flaw in the libheif library underneath sharp. Checked {asOf("nextjs-avif-rce")}.
+                        flaw in the libheif library underneath sharp.
                     </BlogText>
                     <BlogText>
                         This site was running a vulnerable version with AVIF enabled. Here is the whole remediation:
@@ -431,7 +490,7 @@ export default function WordPressPluginSecurity2026Page() {
                     <BlogList
                         items={[
                             "Identify your edition, not just your version number. Free, Standard, Premium, Enterprise and VIP use separate version series, so a version alone tells you nothing about whether you are patched.",
-                            "The free edition needs 5.4.7 or later. 5.4.5 fixed the two bypasses above, but a third flaw, CVE-2026-19842 (CVSS 8.8, published 19 August 2026), stayed open until 5.4.7: the plugin stored a SAML certificate without checking its signature, and an administrator could be led to trust it in one click. The current free release is 6.0.0. For the paid lines, compare against the matrix miniOrange supplied on 18 August 2026 rather than assuming the dashboard would have told you.",
+                            "The free edition needs 5.4.7 or later. 5.4.5 fixed the two bypasses above, but a third flaw, CVE-2026-19842 (CVSS 8.8, published 19 August 2026), stayed open until 5.4.7: the plugin stored a SAML certificate without checking its signature, and an administrator could be led to trust it in one click. The current free release is 6.4.0, from 4 December 2026. For the paid lines, compare against the matrix miniOrange supplied on 18 August 2026 rather than assuming the dashboard would have told you.",
                             "If the dashboard offers no update and you are on an older line, expect a manual upload. The absence of an update prompt is not evidence that you are current.",
                             "Audit for administrator accounts you do not recognise, and for recent logins to accounts that should be dormant. Exploitation was underway before the advisories covered the paid editions, so a clean scan today does not describe last month.",
                             "Check the separate OAuth plugin too. CVE-2026-57807 is a CVSS 9.8 authentication bypass affecting that plugin through 38.5.8, disclosed in July.",
@@ -521,6 +580,11 @@ export default function WordPressPluginSecurity2026Page() {
                         ]}
                     />
                     <BlogText>
+                        As of 8 December 2026 the newest release on each branch is PHP 8.5.13, 8.4.28, 8.3.37 or 8.2.36,
+                        all from 19 November, and PHP 8.6.0 came out the same day. All of them are later than the
+                        PHP2Shell fixes.
+                    </BlogText>
+                    <BlogText>
                         A site that doesn&apos;t run PHP, such as a Next.js site on Vercel, isn&apos;t exposed to these two
                         flaws.{" "}
                         <a href="https://vercel.com/kb/bulletin/php2shell-security-bulletin" target="_blank" rel="noopener noreferrer" className={sourceLink}>Vercel&apos;s bulletin</a>{" "}
@@ -564,12 +628,6 @@ export default function WordPressPluginSecurity2026Page() {
                     <BlogQuote>
                         Ask what someone patched last month, not how fast they promise to patch next time.
                     </BlogQuote>
-                    <BlogText>
-                        If you want to keep WordPress and need someone to repair it and look after updates, our{' '}
-                        <Link href="/services/wordpress" className={inlineLink}>WordPress website service</Link>{' '}
-                        covers fixes, redesigns and new builds. The written quote names who handles updates, backups and
-                        security patches after launch.
-                    </BlogText>
 
                     <BlogHeader id="honest-conclusion">So is a custom build safer?</BlogHeader>
                     <BlogText>
@@ -606,7 +664,12 @@ export default function WordPressPluginSecurity2026Page() {
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Not sure what your site is running?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Our{" "}
+                            If you&apos;d like someone to check your plugins and take over updates, our{" "}
+                            <Link href="/services/wordpress" className="font-semibold text-orange-300 underline underline-offset-4">
+                                WordPress website service
+                            </Link>{" "}
+                            covers repairs and ongoing care, and the written quote names who handles updates, backups and
+                            security patches. Our{" "}
                             <Link href="/free-audit" className="font-semibold text-orange-300 underline underline-offset-4">
                                 free technical audit
                             </Link>{" "}
@@ -620,7 +683,6 @@ export default function WordPressPluginSecurity2026Page() {
                     </section>
 
                     <BlogFaq faqs={postFAQs} />
-                    <MoveOffer platform="WordPress" />
 
                     <BlogText>
                         Related reading:{" "}

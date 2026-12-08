@@ -501,3 +501,11 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Examples paragraph marks Shopify, Medusa and Sanity facts as read 2 Aug and not reread.
 - FAQ "faster than Shopify?" answer matches; 9 FAQ answers identical in schema and visible HTML.
 - After push: request indexing (last crawl 17 Nov); compare 8 Sep-7 Dec vs after on "what is headless commerce", "headless commerce platforms", "benefits". No fifth scan-shaped test in this batch.
+
+### 2026-12-08 wordpress-plugin-security-2026 (post 14): evergreen guide with dated incident log
+- Baseline 8 Sep-7 Dec: 1,116 impressions, 1 click, position 8.5; bursts 8-19 Sep and 21-30 Oct, near zero since 17 Nov. Indexed, last crawl 30 Oct. Sibling posts don't show for the evergreen queries, so restructured in place.
+- One title everywhere: "WordPress Plugin Security in 2026: Checks and Fixes" (was "WordPress Security 2026: PHP, Core & Plugin Vulnerabilities"; card differed).
+- Answer-first opening (is WordPress secure + how to check plugins), 7-item checklist incl. "already hacked", incident log table (7 rows: fix, advisory, first attacks reported, days, did normal update deliver it) built from the page's own sources + NVD published dates read 8 Dec. Finding: 0 to 24 days, three within six days.
+- Facts refreshed 8 Dec: WordPress 7.1.5 security release (18 Nov) and 7.2 (8 Dec); PHP 8.5.13/8.4.28/8.3.37/8.2.36 and 8.6.0 (19 Nov, bug-fix releases); SAML free 6.4.0 (4 Dec). One "last checked" line replaces the per-section and FAQ "Checked" labels.
+- Date order fixed (state ended 18 Aug, Patchstack write-up 21 Aug), page and FAQ. MoveOffer box and mid-page service paragraph removed; one soft offer at the end. 2 new FAQs (Is WordPress secure? / How do I check my plugins?), 11 total, schema = visible.
+- Not done: our own maintenance records (needs owner's numbers). Check back 22 Dec and 5 Jan; judge on totals and evergreen queries over a longer window.
