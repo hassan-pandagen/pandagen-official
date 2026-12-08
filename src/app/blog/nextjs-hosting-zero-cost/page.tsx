@@ -71,7 +71,7 @@ const articleSchema = {
             "articleSection": "Performance",
             "keywords": ["is Vercel free", "Vercel Hobby plan", "Vercel free tier bandwidth 100GB 2026", "free Next.js hosting", "Next.js hosting cost", "Vercel Pro pricing"],
             "timeRequired": "PT21M",
-            "wordCount": 4700,
+            "wordCount": 4950,
             "about": [
                 {"@type": "Thing", "name": "Website Hosting Costs", "sameAs": "https://en.wikipedia.org/wiki/Web_hosting_service"},
                 {"@type": "Thing", "name": "Vercel", "sameAs": ["https://en.wikipedia.org/wiki/Vercel", "https://vercel.com"]},
@@ -562,6 +562,31 @@ export default function NextjsHostingZeroCostPage() {
                             at the start of the following cycle. From then the bill would be ${BILL.platform + BILL.extraSeats * BILL.seatPrice + BILL.nextTier} a month. The same team on Netlify Pro would
                             pay one $20 fee for all three people, and the question there becomes how many of its{" "}
                             {spec("netlify-pro-credits").value} that traffic uses.
+                        </BlogText>
+                        <BlogHeader id="what-we-pay">What we actually pay for Vercel Pro</BlogHeader>
+                        <BlogText>
+                            The example above is made up. This is our own bill. Our Vercel team is on Pro with one seat, not
+                            three, and hosts 18 projects, 9 of them on custom domains. Across the six invoices from June to
+                            November 2026 we paid between $21.32 and $25.99 a month, tax included. In four of those months the
+                            $20 usage credit covered all usage, so the bill was the $20 seat fee plus $1.32 tax. Usage went over
+                            the credit twice, by $0.70 in July and $4.39 in November (pre-tax figures from the invoices).
+                        </BlogText>
+                        <BlogText>
+                            In the billing cycle that ended on 9 November 2026, we used 58.67 GB of data transfer, about 6% of
+                            the 1 TB included, and 2.9 million CDN requests (Vercel used to call them Edge Requests). Our team
+                            is still on the older on-demand CDN billing, which includes 10 million requests. A new Pro team on
+                            Flat Rate CDN gets 1 million, so the same traffic would move it up a tier. Usage that cycle came to
+                            $24.39 before the credit. The four largest lines were ISR writes ($8.42), build CPU minutes
+                            ($3.89), Fast Origin Transfer ($3.54) and Fluid Active CPU ($3.45). On our account, which is mostly
+                            cached content, page regeneration and builds cost more than bandwidth. Yours may differ. Checked
+                            in our Vercel dashboard on 9 December 2026.
+                        </BlogText>
+                        <BlogText>
+                            Whatever your plan, set a budget in{" "}
+                            <a href="https://vercel.com/docs/spend-management" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Spend Management</a>{" "}
+                            so a traffic spike can&apos;t turn into a surprise bill. New Pro teams start with a $200 on-demand
+                            budget, and you can lower it. You can also have Vercel pause all projects when the limit is reached.
+                            That stops the charges, but it also takes the sites offline, so pick the limit with that in mind.
                         </BlogText>
                         <BlogHeader>Vercel Hobby vs Pro: A Launch Checklist</BlogHeader>
 
