@@ -24,6 +24,7 @@ const emdashFAQs = blogPosts.find((post) => post.id === "cloudflare-emdash-wordp
 
 // 4 Oct 2026: rewritten for EmDash 1.0. Version, sandbox limits and the registry
 // count come from spec-facts.json, each read off the source that day.
+// 8 Dec 2026: import test added (#import-test, docs/research/datasets/emdash-wordpress-import).
 // 8 Dec 2026: version, registry count, npm and GitHub figures reread (tothbot refresh); sandbox limits and docs not reread.
 const v = (id: string) => spec(id).value;
 
@@ -93,8 +94,8 @@ const articleSchema = {
                     "https://github.com/hassan-pandagen",
                 ],
             },
-            "wordCount": 4880,
-            "timeRequired": "PT21M",
+            "wordCount": 5330,
+            "timeRequired": "PT23M",
             "publisher": { "@id": "https://www.pandacodegen.com/#organization" },
             "mainEntityOfPage": { "@id": "https://www.pandacodegen.com/blog/cloudflare-emdash-wordpress-replacement#webpage" },
             "articleSection": "WordPress",
@@ -235,7 +236,7 @@ export default function CloudflareEmDashPage() {
 
                         <BlogAuthor
                             postId="cloudflare-emdash-wordpress-replacement" published="2026-04-04"
-                            readTime="21 min read"
+                            readTime="23 min read"
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
                         <p className="mt-2 text-xs text-stone-500">Updated December 8, 2026 for EmDash 1.7.1. Release, download, repository and registry figures were read that day from npm, GitHub&apos;s public API and the EmDash plugin registry. Sandbox limits and documentation details date from October 4, 2026. Anyone can repeat the check.</p>
@@ -299,7 +300,7 @@ export default function CloudflareEmDashPage() {
                             <a href="https://docs.emdashcms.com/migration/from-wordpress/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>
                                 two import routes
                             </a>
-                            : upload a WXR export file, or install the EmDash Exporter plugin on the WordPress site. The exporter brings more across, including comments, menus, site settings, Yoast or Rank Math SEO fields, and Advanced Custom Fields values when the new collection has matching fields. Pointing EmDash at a WordPress URL without the exporter only probes the public REST API; it can count your posts but can&apos;t import them. Scheduled posts arrive as drafts, and the docs say scheduled dates aren&apos;t reconstructed, so check every imported draft before you publish it. EmDash runs on Cloudflare with D1, R2, KV and Workers, or on Node.js with SQLite, Turso, or PostgreSQL, S3-compatible or local storage, and Redis or file sessions. That makes it a real WordPress alternative, not a one-for-one replacement.
+                            : upload a WXR export file, or install the EmDash Exporter plugin on the WordPress site. The exporter brings more across, including comments, menus, site settings, Yoast or Rank Math SEO fields, and Advanced Custom Fields values when the new collection has matching fields. Pointing EmDash at a WordPress URL without the exporter only probes the public REST API; it can count your posts but can&apos;t import them. EmDash&apos;s docs, read December 8, 2026, say a scheduled post keeps its schedule only if its date is still in the future; otherwise it arrives as a draft, so check every imported draft before you publish it. Our own conversion test, below, shows what else changes on the way. EmDash runs on Cloudflare with D1, R2, KV and Workers, or on Node.js with SQLite, Turso, or PostgreSQL, S3-compatible or local storage, and Redis or file sessions. That makes it a real WordPress alternative, not a one-for-one replacement.
                         </BlogText>
 
                         <BlogText>
@@ -416,6 +417,60 @@ export default function CloudflareEmDashPage() {
                                 plugins.emdashcms.com
                             </a>
                             . Site owners can find, inspect and install sandboxed plugins from it, and authors publish with an account on AT Protocol, the open network behind Bluesky, so publishers keep control of their plugins and other catalogs can list them, while EmDash&apos;s own catalog moderates what it shows. On 4 October 2026 the registry showed 38 entries, one of them a test entry, all free, and Cloudflare said it aims to add paid ones. By 8 December its search results listed {v("emdash-registry-plugin-count")} plugins; we didn&apos;t recheck whether paid plugins have arrived. They cover contact forms, SEO checks, analytics, email sending through Resend or SMTP, image optimization and AI alt text. That&apos;s a real start and a long way from WordPress&apos;s plugin directory.
+                        </BlogText>
+
+                        <BlogHeader id="import-test">What survives a WordPress import? We converted a test site</BlogHeader>
+
+                        <div data-speakable="true">
+                            <BlogText>
+                                Everything that has a field in EmDash came across; the structure around it didn&apos;t. On
+                                December 8, 2026 we converted WordPress&apos;s own theme test export, the file theme reviewers
+                                use because it holds the awkward cases, with EmDash 1.7.1&apos;s command-line importer on its
+                                default settings. All 79 posts and pages, all 37 media files and all 363 category and tag
+                                assignments arrived. The 33 comments, the 70 menu items and the page nesting did not.
+                            </BlogText>
+                        </div>
+
+                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                            <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                                <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
+                                    WordPress theme test data converted with <code>emdash import wordpress</code> (EmDash 1.7.1), December 8, 2026.
+                                </caption>
+                                <thead className="bg-stone-100 text-charcoal">
+                                    <tr><th className="p-3">Item</th><th className="p-3">In the WordPress export</th><th className="p-3">After conversion</th></tr>
+                                </thead>
+                                <tbody className="divide-y divide-stone-200 text-stone-700">
+                                    <tr><td className="p-3 font-bold">Posts and pages</td><td className="p-3">79</td><td className="p-3">79</td></tr>
+                                    <tr><td className="p-3 font-bold">Media files</td><td className="p-3">37</td><td className="p-3">37, downloaded</td></tr>
+                                    <tr><td className="p-3 font-bold">Category and tag assignments</td><td className="p-3">363</td><td className="p-3">363</td></tr>
+                                    <tr><td className="p-3 font-bold">Scheduled post</td><td className="p-3">1</td><td className="p-3">1, still scheduled with its date</td></tr>
+                                    <tr><td className="p-3 font-bold">Comments</td><td className="p-3">33</td><td className="p-3">0</td></tr>
+                                    <tr><td className="p-3 font-bold">Menu items</td><td className="p-3">70</td><td className="p-3">0 (menus are off in the default settings)</td></tr>
+                                    <tr><td className="p-3 font-bold">Pages nested under a parent</td><td className="p-3">13</td><td className="p-3">0 kept their nesting: /level-1/level-2/level-3/ became /pages/level-3</td></tr>
+                                    <tr><td className="p-3 font-bold">Password-protected post</td><td className="p-3">1</td><td className="p-3">Became a draft; EmDash has no per-post passwords</td></tr>
+                                    <tr><td className="p-3 font-bold">Sticky post</td><td className="p-3">1</td><td className="p-3">No longer marked sticky</td></tr>
+                                    <tr><td className="p-3 font-bold">Content blocks</td><td className="p-3">1,022</td><td className="p-3">936 as EmDash blocks, 86 kept as raw HTML</td></tr>
+                                    <tr><td className="p-3 font-bold">Links and images pointing at the old WordPress address</td><td className="p-3"></td><td className="p-3">193 left in the content</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <BlogText>
+                            On a real migration, those gaps are the work. Menus have to be rebuilt, every nested address
+                            needs a decision about where it lands, the 86 raw HTML blocks need checking by hand, and the
+                            old internal links need rewriting. EmDash&apos;s docs say the admin import rewrites URLs and that
+                            comments and menus come across with the EmDash Exporter plugin, version 1.2.0 or later, so the
+                            route you pick changes the list. The importer did write a redirect for all 79 old addresses.
+                        </BlogText>
+
+                        <BlogText>
+                            What this test doesn&apos;t cover: it is one test file and the command-line route only, which
+                            writes files rather than loading a live site. We couldn&apos;t try the Exporter plugin, because
+                            EmDash only connects to WordPress at a public web address, and a real business site adds page
+                            builders, plugins and custom fields this file doesn&apos;t have. The counts are in a{" "}
+                            <a href="/resources/emdash-wordpress-import.csv" className={sourceLinkClass}>CSV</a>, with{" "}
+                            <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/emdash-wordpress-import" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>the commands and scripts</a>{" "}
+                            to repeat it.
                         </BlogText>
 
                         <BlogHeader>EmDash vs WordPress is a requirements comparison</BlogHeader>

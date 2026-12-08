@@ -1436,7 +1436,7 @@ export const blogPosts: BlogPost[] = [
     title: "Is Cloudflare EmDash a WordPress Replacement?",
     excerpt: "Yes for a pilot, not yet as a universal replacement. EmDash is stable and at 1.7.1, runs only inside Astro, and has a young plugin registry. What to check before you move.",
     category: "WordPress",
-    readTime: "21 min",
+    readTime: "23 min",
     date: "Apr 4",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
@@ -1444,6 +1444,7 @@ export const blogPosts: BlogPost[] = [
     illustrationType: 'plugins',
     lastModified: "2026-12-08",
     faqs: [
+      { question: "What survives when you move a WordPress site to EmDash?", answer: "In our test on December 8, 2026, EmDash 1.7.1's command-line importer carried over all 79 posts and pages, all 37 media files and all 363 category and tag assignments from WordPress's theme test export. It did not carry the 33 comments, the 70 menu items or the page nesting, turned the password-protected post into a draft, and left 193 links pointing at the old address. EmDash's docs say the admin import rewrites URLs and the Exporter plugin brings comments and menus." },
       { question: "What is Cloudflare EmDash?", answer: `EmDash is an open-source content management system announced by Cloudflare on April 1, 2026. Cloudflare describes it as the spiritual successor to WordPress. It is a TypeScript CMS that runs inside an Astro site, with an admin panel, structured content, authentication, media, sandboxed plugins, WordPress import, and Cloudflare or Node.js hosting. Version 1.0 shipped on ${spec("emdash-1-0-release-date").value} and Cloudflare now calls it stable; the current release is ${spec("emdash-current-version").value}.` },
       { question: "Is Cloudflare EmDash an April Fools joke?", answer: `No. Cloudflare announced it on April 1, 2026, which is why people wondered, but it shipped a stable 1.0 on ${spec("emdash-1-0-release-date").value} and five minor releases since; the current one is ${spec("emdash-current-version").value}. On 8 December 2026 its GitHub repository had 14,770 stars and npm recorded 629,994 downloads in 30 days.` },
       { question: "Is EmDash production ready, or still beta?", answer: `It is out of beta. EmDash 1.0 shipped on ${spec("emdash-1-0-release-date").value}, and Cloudflare calls it ready to power a production website. From 1.0, breaking changes ship only in a new major version, and the current release is ${spec("emdash-current-version").value}. Stable software is not the same as a mature ecosystem: the plugin registry listed ${spec("emdash-registry-plugin-count").value} plugins on 8 December 2026. Production readiness is a property of a specific system and operating plan, not of the CMS, so pilot it against your hardest integration before setting a launch date.` },

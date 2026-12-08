@@ -1,0 +1,17 @@
+item,in_wordpress_export,after_emdash_cli_conversion,note
+Posts and pages,79,79,
+Media files,37,37,downloaded
+Categories assigned,175,175,
+Tags assigned,188,188,
+Post formats assigned,13,0,no field in the converted files
+Comments,33,0,EmDash docs: comments need the Exporter plugin 1.2.0+
+Menu items,70,0,all 70 skipped: the default config turns menus off
+Scheduled posts,1,1,"kept as scheduled, with the date"
+Drafts,1,2,includes the password-protected post
+Password-protected posts,1,0,became a draft; EmDash has no per-entry passwords
+Sticky posts,1,0,no field in the converted files
+Nested pages (with a parent),13,0,flattened: /level-1/level-2/level-3/ maps to /pages/level-3
+Redirects written for old URLs,79,79,_redirects.json
+Featured images,6,6,
+Content blocks converted,1022,936,86 kept as raw HTML blocks
+Links or images still pointing at the old WordPress domain,,193,the CLI does not rewrite URLs; EmDash docs say the admin import does
