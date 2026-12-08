@@ -91,8 +91,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Ecommerce",
             keywords: ["what is headless commerce", "headless commerce definition", "headless vs traditional commerce", "Medusa versus headless Shopify"],
-            wordCount: 3330,
-            timeRequired: "PT14M",
+            wordCount: 3660,
+            timeRequired: "PT15M",
             inLanguage: "en-US",
             about: [
                 { "@type": "Thing", name: "Headless commerce", sameAs: ["https://en.wikipedia.org/wiki/E-commerce"] },
@@ -157,7 +157,7 @@ export default function WhatIsHeadlessCommercePage() {
                         <p className="mt-4 text-xs text-stone-500">Shopify and Medusa details on this page were read from their developer documentation on August 2, 2026 and were not reread for the December 8 update. BigCommerce details were read on December 8, 2026.</p>
                     <p className="mt-3 text-sm leading-relaxed text-stone-600">
                         Disclosure: PandaCodeGen builds headless storefronts, so we have a commercial interest in
-                        one side of this question. That is why this page publishes no speed uplift, no conversion
+                        one side of this question. That is why this page publishes measurements of live stores instead of a speed uplift, and no conversion
                         figure and no market cost band, and why it puts the case for staying on a theme first.
                     </p>
                       </div>
@@ -166,7 +166,7 @@ export default function WhatIsHeadlessCommercePage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="what-is-headless-commerce" published="2026-03-14" readTime="14 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="what-is-headless-commerce" published="2026-03-14" readTime="15 min read" />
 
                     <BlogText>
                         Two Shopify store owners, in their own words on r/shopify, on what apps and admin changes do to a themed store. Each quote links to the original post.
@@ -277,13 +277,53 @@ export default function WhatIsHeadlessCommercePage() {
                         <Link href="/blog/how-to-achieve-100-pagespeed" className={linkClass}>what a PageSpeed score represents</Link>{" "}
                         explains why a single lab run settles nothing.
                     </BlogText>
-                    <InsightBox variant="info" label="Why there is no before-and-after number here">
-                        We do not put a headline speed improvement on this page, because going headless does not carry
-                        one. The result depends on what the storefront renders, what it caches, how much media and
-                        script it ships and how the data layer is built, and a replatform done carelessly can land
-                        slower than the theme it replaced. Establish your current numbers on the journeys that matter
-                        to you first, then hold any proposed architecture to those same measurements.
-                    </InsightBox>
+                    <h3 id="what-we-measured" className="mt-10 mb-3 text-xl font-bold text-charcoal">What we measured on 44 live stores</h3>
+                    <BlogText>
+                        For real visitors, no. On December 8, 2026 we ran 20 headless storefronts (Shopify Hydrogen or
+                        Next.js) and 24 Shopify theme stores through PageSpeed Insights. Where Google had real-user data
+                        for the home page itself, the median Largest Contentful Paint was 1.48 seconds for headless and
+                        1.45 seconds for themes. The lab test told a different story: headless stores painted faster but
+                        scored lower, because they ship more of their own JavaScript.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                            <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
+                                Medians. Mobile PageSpeed Insights, Lighthouse 13.7.0, one run per page on December 8, 2026. Real-user
+                                figures are Chrome UX Report 75th-percentile LCP, counted only where Google reports the page itself.
+                            </caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Measure</th><th className="p-4">Headless (20 stores)</th><th className="p-4">Theme (24 stores)</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Real-user LCP, home page</td><td className="p-4">1.48 s (16 stores with data)</td><td className="p-4">1.45 s (20 stores with data)</td></tr>
+                                <tr><td className="p-4 font-bold">Home pages within 2.5 s for real users</td><td className="p-4">16 of 16</td><td className="p-4">19 of 20</td></tr>
+                                <tr><td className="p-4 font-bold">Lighthouse score, home / product</td><td className="p-4">62.5 / 62</td><td className="p-4">72.5 / 65.5</td></tr>
+                                <tr><td className="p-4 font-bold">Lab LCP, home / product</td><td className="p-4">3.5 s / 3.9 s</td><td className="p-4">4.2 s / 4.6 s</td></tr>
+                                <tr><td className="p-4 font-bold">Store&apos;s own JavaScript, home / product</td><td className="p-4">696 KB / 721 KB</td><td className="p-4">439 KB / 477 KB</td></tr>
+                                <tr><td className="p-4 font-bold">Third-party JavaScript, home / product</td><td className="p-4">1,067 KB / 1,056 KB</td><td className="p-4">959 KB / 1,072 KB</td></tr>
+                                <tr><td className="p-4 font-bold">Page weight, home / product</td><td className="p-4">4.8 MB / 3.3 MB</td><td className="p-4">4.8 MB / 4.5 MB</td></tr>
+                                <tr><td className="p-4 font-bold">Product data (JSON-LD) in the first HTML</td><td className="p-4">16 of 20</td><td className="p-4">20 of 24</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        So the rebuild alone didn&apos;t buy these stores a faster experience for shoppers. Both groups were
+                        already fast for real users, and both carried about a megabyte of third-party script (reviews,
+                        analytics, chat, ads), which no architecture removes for you. If your theme store already
+                        passes on real-user data, speed isn&apos;t a reason to go headless. If it fails, check the apps and
+                        scripts first; the{" "}
+                        <Link href="/blog/shopify-store-speed-optimization" className={linkClass}>Shopify speed guide</Link> covers that.
+                    </BlogText>
+                    <p className="mt-2 mb-8 text-sm leading-relaxed text-stone-600">
+                        What this sample can&apos;t show: the stores came from &quot;best store&quot; and &quot;built with
+                        Hydrogen&quot; showcase articles, so they lean toward larger, well-funded brands. Only 22 headless
+                        stores qualified out of 676 domains we checked, and 20 finished testing. It compares different stores,
+                        not one store before and after a rebuild, and product-page real-user data was mostly whole-site, so we
+                        left it out. Stores are listed by ID only. Method and scripts are in{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/headless-vs-theme-stores" className={linkClass}>the dataset folder</a>, and
+                        every page&apos;s numbers are in{" "}
+                        <a href="/resources/headless-vs-theme-stores.csv" className={linkClass}>the CSV (88 rows)</a>.
+                    </p>
 
                     <BlogHeader id="examples">Examples of headless commerce patterns</BlogHeader>
                     <BlogText>

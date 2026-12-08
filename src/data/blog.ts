@@ -2300,7 +2300,7 @@ export const blogPosts: BlogPost[] = [
     title: "What Is Headless Commerce? A 2026 Store Owner Guide",
     excerpt: "Understand headless commerce architecture, Shopify and Medusa options, performance evidence, cost, operating tradeoffs and when a custom storefront is justified.",
     category: "E-Commerce",
-    readTime: "14 min",
+    readTime: "15 min",
     date: "Mar 14",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
@@ -2331,7 +2331,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Is headless commerce faster than Shopify?",
-        answer: "Headless can support deliberate rendering, caching and data strategies, but it can also be slow. Compare representative product, collection, search, cart and content routes using field Core Web Vitals where available and repeated lab tests under recorded conditions."
+        answer: "Not for real visitors, in the stores we measured. On December 8, 2026 we tested 20 headless storefronts and 24 Shopify theme stores with PageSpeed Insights: where Google had real-user data for the home page, the median Largest Contentful Paint was 1.48 seconds for headless and 1.45 seconds for themes. Headless stores painted faster in the lab test but scored lower, because they shipped more of their own JavaScript."
       },
       {
         question: "What are some headless commerce examples?",

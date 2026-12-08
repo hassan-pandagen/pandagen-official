@@ -1,0 +1,43 @@
+# Headless storefronts vs Shopify theme stores (8 Dec 2026)
+
+Used on /blog/what-is-headless-commerce, section "What we measured on 44 live stores".
+
+## Method
+
+1. `collect.py` searched Google (Serper) with 15 showcase queries, such as "shopify hydrogen store examples" and "best shopify stores design inspiration". Every outbound domain in those articles became a candidate: 676 domains.
+2. Each home page was fetched once and sorted by its own HTML and headers:
+   - **Hydrogen:** a Hydrogen or Oxygen header, or React Router/Remix context plus Shopify CDN assets.
+   - **Next.js:** `/_next/` assets or `__NEXT_DATA__` plus Shopify or BigCommerce assets.
+   - **Theme:** Shopify's `Shopify.theme` object in the HTML.
+   - Everything else was dropped: 216 were none of these and 256 did not load. Another 55 matched but had no product link on the home page (Hydrogen 11, Next.js 26, theme 18).
+3. That left 22 headless (12 Hydrogen, 10 Next.js) and 127 theme stores. All headless stores and the first 30 theme stores were run through PageSpeed Insights (mobile, Lighthouse 13.7.0): the home page and one product page linked from it. 20 headless and 24 theme stores finished; the rest failed on PageSpeed timeouts or a fetch error.
+4. Recorded per page: performance score, lab LCP, page weight, JavaScript split into the store's own (its domain, Shopify, BigCommerce, vercel.app) and third-party, and Chrome UX Report field LCP (75th percentile) where Google has it. `field_scope` says whether that field figure is for the page itself or the whole site (Google's origin fallback). For each product page we also checked whether the first HTML response already carries Product JSON-LD.
+
+## Results (medians)
+
+| | Headless (20) | Theme (24) |
+|---|---|---|
+| Real-user LCP, home, page-level data only | 1.48 s (16 stores) | 1.45 s (20 stores) |
+| Home pages within the 2.5 s "good" line | 16 of 16 | 19 of 20 |
+| Lighthouse score, home / product | 62.5 / 62 | 72.5 / 65.5 |
+| Lab LCP, home / product | 3.5 s / 3.9 s | 4.2 s / 4.6 s |
+| Own JavaScript, home / product | 696 KB / 721 KB | 439 KB / 477 KB |
+| Third-party JavaScript, home / product | 1,067 KB / 1,056 KB | 959 KB / 1,072 KB |
+| Page weight, home / product | 4.8 MB / 3.3 MB | 4.8 MB / 4.5 MB |
+| Product JSON-LD in first HTML | 16 of 20 | 20 of 24 |
+
+Product-page field data was page-level for only 5 stores in each group (the rest was the whole site's figure), so it is not compared.
+
+## Limits
+
+- Showcase articles list known brands, so this is a sample of larger, well-funded stores, not small shops.
+- One mobile PageSpeed run per page on one day. Lab scores move a few points between runs.
+- 20 headless stores, fewer than the 30 planned, because only 22 qualified.
+- It compares stores, not the same store before and after a move.
+
+## Files
+
+- `collect.py`: discovery, classification and measurement. Re-runnable; results change as the stores change.
+- `dataset.json`: per-store results by ID (H01, T01...), no URLs.
+- `to_csv.py`: writes `public/resources/headless-vs-theme-stores.csv`.
+- The ID-to-URL map is written to `output/headless-vs-theme-urls.json`, which git ignores. Stores are not named.

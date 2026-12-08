@@ -1,0 +1,1214 @@
+{
+ "summary": {
+  "collected": "2026-12-08",
+  "selection": {
+   "excluded: not Hydrogen, Next.js commerce or a Shopify theme": 216,
+   "excluded: home page did not load": 256,
+   "excluded: theme, no product link on home page": 18,
+   "excluded: hydrogen, no product link on home page": 11,
+   "excluded: next, no product link on home page": 26
+  },
+  "found": {
+   "hydrogen": 12,
+   "next": 10,
+   "theme": 127
+  },
+  "headless": {
+   "stores": 20,
+   "by_storefront": {
+    "hydrogen": 11,
+    "next": 9
+   },
+   "product_schema_in_first_html": 16,
+   "home": {
+    "median_score": 62.5,
+    "median_lab_lcp_s": 3.5,
+    "median_page_mb": 4.8,
+    "median_own_js_kb": 696.4,
+    "median_third_party_js_kb": 1067.3,
+    "field_lcp_p75_s_median": 1.6,
+    "with_field_data": 18
+   },
+   "product": {
+    "median_score": 62.0,
+    "median_lab_lcp_s": 3.9,
+    "median_page_mb": 3.3,
+    "median_own_js_kb": 720.5,
+    "median_third_party_js_kb": 1055.8,
+    "field_lcp_p75_s_median": 2.0,
+    "with_field_data": 18
+   }
+  },
+  "theme": {
+   "stores": 24,
+   "by_storefront": {
+    "theme": 24
+   },
+   "product_schema_in_first_html": 20,
+   "home": {
+    "median_score": 72.5,
+    "median_lab_lcp_s": 4.2,
+    "median_page_mb": 4.8,
+    "median_own_js_kb": 438.6,
+    "median_third_party_js_kb": 958.9,
+    "field_lcp_p75_s_median": 1.6,
+    "with_field_data": 22
+   },
+   "product": {
+    "median_score": 65.5,
+    "median_lab_lcp_s": 4.6,
+    "median_page_mb": 4.5,
+    "median_own_js_kb": 477.2,
+    "median_third_party_js_kb": 1071.7,
+    "field_lcp_p75_s_median": 1.3,
+    "with_field_data": 22
+   }
+  }
+ },
+ "stores": [
+  {
+   "id": "H01",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 78,
+    "lab_lcp_ms": 2710,
+    "page_bytes": 3293173,
+    "own_js_bytes": 682717,
+    "third_party_js_bytes": 880048,
+    "field_lcp_p75_ms": 1463,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 71,
+    "lab_lcp_ms": 5702,
+    "page_bytes": 14475719,
+    "own_js_bytes": 724377,
+    "third_party_js_bytes": 958814,
+    "field_lcp_p75_ms": 2156,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H02",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 67,
+    "lab_lcp_ms": 2107,
+    "page_bytes": 16208935,
+    "own_js_bytes": 587928,
+    "third_party_js_bytes": 2080350,
+    "field_lcp_p75_ms": 1761,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 60,
+    "lab_lcp_ms": 3927,
+    "page_bytes": 3629316,
+    "own_js_bytes": 630779,
+    "third_party_js_bytes": 2096825,
+    "field_lcp_p75_ms": 1654,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H03",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 33,
+    "lab_lcp_ms": 5931,
+    "page_bytes": 5925774,
+    "own_js_bytes": 774687,
+    "third_party_js_bytes": 2349343,
+    "field_lcp_p75_ms": 1690,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 31,
+    "lab_lcp_ms": 15113,
+    "page_bytes": 5500047,
+    "own_js_bytes": 773075,
+    "third_party_js_bytes": 2171980,
+    "field_lcp_p75_ms": 3985,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H04",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 52,
+    "lab_lcp_ms": 3542,
+    "page_bytes": 55092290,
+    "own_js_bytes": 263468,
+    "third_party_js_bytes": 2016230,
+    "field_lcp_p75_ms": 1498,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 67,
+    "lab_lcp_ms": 3014,
+    "page_bytes": 3616040,
+    "own_js_bytes": 327819,
+    "third_party_js_bytes": 2023827,
+    "field_lcp_p75_ms": 1394,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": false,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H05",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 100,
+    "lab_lcp_ms": 1502,
+    "page_bytes": 691378,
+    "own_js_bytes": 202986,
+    "third_party_js_bytes": 0,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 87,
+    "lab_lcp_ms": 3874,
+    "page_bytes": 811000,
+    "own_js_bytes": 400286,
+    "third_party_js_bytes": 0,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H07",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 77,
+    "lab_lcp_ms": 2337,
+    "page_bytes": 1169758,
+    "own_js_bytes": 457019,
+    "third_party_js_bytes": 0,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 76,
+    "lab_lcp_ms": 2182,
+    "page_bytes": 1205268,
+    "own_js_bytes": 456050,
+    "third_party_js_bytes": 0,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H08",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 96,
+    "lab_lcp_ms": 2026,
+    "page_bytes": 1084776,
+    "own_js_bytes": 316315,
+    "third_party_js_bytes": 0,
+    "field_lcp_p75_ms": 2254,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 100,
+    "lab_lcp_ms": 1881,
+    "page_bytes": 877106,
+    "own_js_bytes": 352622,
+    "third_party_js_bytes": 0,
+    "field_lcp_p75_ms": 2079,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H09",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 42,
+    "lab_lcp_ms": 7045,
+    "page_bytes": 3643274,
+    "own_js_bytes": 783097,
+    "third_party_js_bytes": 1179337,
+    "field_lcp_p75_ms": 2244,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 53,
+    "lab_lcp_ms": 3317,
+    "page_bytes": 3692479,
+    "own_js_bytes": 858899,
+    "third_party_js_bytes": 1316020,
+    "field_lcp_p75_ms": 2244,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H10",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 46,
+    "lab_lcp_ms": 8932,
+    "page_bytes": 9861139,
+    "own_js_bytes": 1352391,
+    "third_party_js_bytes": 1157671,
+    "field_lcp_p75_ms": 1789,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 50,
+    "lab_lcp_ms": 6907,
+    "page_bytes": 4476943,
+    "own_js_bytes": 1417623,
+    "third_party_js_bytes": 1157796,
+    "field_lcp_p75_ms": 1992,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H11",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 61,
+    "lab_lcp_ms": 4885,
+    "page_bytes": 3340801,
+    "own_js_bytes": 549327,
+    "third_party_js_bytes": 1913683,
+    "field_lcp_p75_ms": 1739,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 70,
+    "lab_lcp_ms": 3545,
+    "page_bytes": 2757547,
+    "own_js_bytes": 563533,
+    "third_party_js_bytes": 1921981,
+    "field_lcp_p75_ms": 1773,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H12",
+   "storefront": "hydrogen",
+   "home": {
+    "performance_score": 80,
+    "lab_lcp_ms": 2131,
+    "page_bytes": 2816426,
+    "own_js_bytes": 516280,
+    "third_party_js_bytes": 1264220,
+    "field_lcp_p75_ms": 1201,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 75,
+    "lab_lcp_ms": 2551,
+    "page_bytes": 2219552,
+    "own_js_bytes": 552006,
+    "third_party_js_bytes": 1265163,
+    "field_lcp_p75_ms": 1555,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H13",
+   "storefront": "next",
+   "home": {
+    "performance_score": 50,
+    "lab_lcp_ms": 4448,
+    "page_bytes": 2318499,
+    "own_js_bytes": 1224648,
+    "third_party_js_bytes": 234159,
+    "field_lcp_p75_ms": 2137,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 54,
+    "lab_lcp_ms": 4989,
+    "page_bytes": 2196679,
+    "own_js_bytes": 1220769,
+    "third_party_js_bytes": 234048,
+    "field_lcp_p75_ms": 2160,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": false,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H14",
+   "storefront": "next",
+   "home": {
+    "performance_score": 57,
+    "lab_lcp_ms": 3376,
+    "page_bytes": 5222460,
+    "own_js_bytes": 2071043,
+    "third_party_js_bytes": 1004520,
+    "field_lcp_p75_ms": 1453,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 50,
+    "lab_lcp_ms": 4150,
+    "page_bytes": 3762510,
+    "own_js_bytes": 2038275,
+    "third_party_js_bytes": 1004508,
+    "field_lcp_p75_ms": 1615,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H15",
+   "storefront": "next",
+   "home": {
+    "performance_score": 83,
+    "lab_lcp_ms": 1576,
+    "page_bytes": 4756956,
+    "own_js_bytes": 418371,
+    "third_party_js_bytes": 2348391,
+    "field_lcp_p75_ms": 1011,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 61,
+    "lab_lcp_ms": 2776,
+    "page_bytes": 40498932,
+    "own_js_bytes": 454916,
+    "third_party_js_bytes": 2350274,
+    "field_lcp_p75_ms": 2180,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H16",
+   "storefront": "next",
+   "home": {
+    "performance_score": 65,
+    "lab_lcp_ms": 7156,
+    "page_bytes": 2564524,
+    "own_js_bytes": 882091,
+    "third_party_js_bytes": 322809,
+    "field_lcp_p75_ms": 1085,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 55,
+    "lab_lcp_ms": 5797,
+    "page_bytes": 2233096,
+    "own_js_bytes": 908395,
+    "third_party_js_bytes": 322809,
+    "field_lcp_p75_ms": 1466,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H17",
+   "storefront": "next",
+   "home": {
+    "performance_score": 76,
+    "lab_lcp_ms": 3038,
+    "page_bytes": 11664610,
+    "own_js_bytes": 735923,
+    "third_party_js_bytes": 1028123,
+    "field_lcp_p75_ms": 1392,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 63,
+    "lab_lcp_ms": 7946,
+    "page_bytes": 2099932,
+    "own_js_bytes": 751305,
+    "third_party_js_bytes": 980112,
+    "field_lcp_p75_ms": 1368,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": false,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H18",
+   "storefront": "next",
+   "home": {
+    "performance_score": 35,
+    "lab_lcp_ms": 8627,
+    "page_bytes": 5536132,
+    "own_js_bytes": 690365,
+    "third_party_js_bytes": 868179,
+    "field_lcp_p75_ms": 2916,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 47,
+    "lab_lcp_ms": 7702,
+    "page_bytes": 2636695,
+    "own_js_bytes": 710269,
+    "third_party_js_bytes": 868168,
+    "field_lcp_p75_ms": 2916,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H19",
+   "storefront": "next",
+   "home": {
+    "performance_score": 48,
+    "lab_lcp_ms": 6002,
+    "page_bytes": 21627143,
+    "own_js_bytes": 1857272,
+    "third_party_js_bytes": 1402703,
+    "field_lcp_p75_ms": 1408,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 72,
+    "lab_lcp_ms": 2027,
+    "page_bytes": 7154058,
+    "own_js_bytes": 2349523,
+    "third_party_js_bytes": 1816267,
+    "field_lcp_p75_ms": 2049,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H20",
+   "storefront": "next",
+   "home": {
+    "performance_score": 49,
+    "lab_lcp_ms": 6453,
+    "page_bytes": 10727854,
+    "own_js_bytes": 979655,
+    "third_party_js_bytes": 1479669,
+    "field_lcp_p75_ms": 1325,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 49,
+    "lab_lcp_ms": 4876,
+    "page_bytes": 3407599,
+    "own_js_bytes": 1052794,
+    "third_party_js_bytes": 1661842,
+    "field_lcp_p75_ms": 898,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "H21",
+   "storefront": "next",
+   "home": {
+    "performance_score": 64,
+    "lab_lcp_ms": 2180,
+    "page_bytes": 15252936,
+    "own_js_bytes": 1328930,
+    "third_party_js_bytes": 309843,
+    "field_lcp_p75_ms": 2080,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 69,
+    "lab_lcp_ms": 2176,
+    "page_bytes": 8602641,
+    "own_js_bytes": 1350089,
+    "third_party_js_bytes": 309837,
+    "field_lcp_p75_ms": 2104,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": false,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T23",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 71,
+    "lab_lcp_ms": 5143,
+    "page_bytes": 2131109,
+    "own_js_bytes": 528371,
+    "third_party_js_bytes": 54822,
+    "field_lcp_p75_ms": 1878,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 75,
+    "lab_lcp_ms": 4553,
+    "page_bytes": 2142916,
+    "own_js_bytes": 596120,
+    "third_party_js_bytes": 115832,
+    "field_lcp_p75_ms": 1288,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T26",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 74,
+    "lab_lcp_ms": 3905,
+    "page_bytes": 4049494,
+    "own_js_bytes": 449481,
+    "third_party_js_bytes": 1063617,
+    "field_lcp_p75_ms": 1314,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 81,
+    "lab_lcp_ms": 2478,
+    "page_bytes": 3798451,
+    "own_js_bytes": 483111,
+    "third_party_js_bytes": 1064117,
+    "field_lcp_p75_ms": 1365,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T27",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 90,
+    "lab_lcp_ms": 3526,
+    "page_bytes": 2086686,
+    "own_js_bytes": 219419,
+    "third_party_js_bytes": 213272,
+    "field_lcp_p75_ms": 2878,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 98,
+    "lab_lcp_ms": 2326,
+    "page_bytes": 1782724,
+    "own_js_bytes": 376729,
+    "third_party_js_bytes": 171587,
+    "field_lcp_p75_ms": 2878,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T28",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 87,
+    "lab_lcp_ms": 4059,
+    "page_bytes": 13772759,
+    "own_js_bytes": 395543,
+    "third_party_js_bytes": 183702,
+    "field_lcp_p75_ms": 1673,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 93,
+    "lab_lcp_ms": 3160,
+    "page_bytes": 1961068,
+    "own_js_bytes": 413990,
+    "third_party_js_bytes": 183704,
+    "field_lcp_p75_ms": 918,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T29",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 81,
+    "lab_lcp_ms": 3983,
+    "page_bytes": 23662900,
+    "own_js_bytes": 659767,
+    "third_party_js_bytes": 624,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 87,
+    "lab_lcp_ms": 3526,
+    "page_bytes": 2532346,
+    "own_js_bytes": 707473,
+    "third_party_js_bytes": 649,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T30",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 43,
+    "lab_lcp_ms": 7876,
+    "page_bytes": 6496848,
+    "own_js_bytes": 487717,
+    "third_party_js_bytes": 1020358,
+    "field_lcp_p75_ms": 3808,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 36,
+    "lab_lcp_ms": 6938,
+    "page_bytes": 7847637,
+    "own_js_bytes": 664406,
+    "third_party_js_bytes": 1159396,
+    "field_lcp_p75_ms": 3861,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": false,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T31",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 77,
+    "lab_lcp_ms": 5483,
+    "page_bytes": 3862778,
+    "own_js_bytes": 242366,
+    "third_party_js_bytes": 979134,
+    "field_lcp_p75_ms": 1125,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 58,
+    "lab_lcp_ms": 5747,
+    "page_bytes": 3287991,
+    "own_js_bytes": 472155,
+    "third_party_js_bytes": 1028762,
+    "field_lcp_p75_ms": 1218,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T32",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 78,
+    "lab_lcp_ms": 5926,
+    "page_bytes": 2951244,
+    "own_js_bytes": 300209,
+    "third_party_js_bytes": 125126,
+    "field_lcp_p75_ms": 1418,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 91,
+    "lab_lcp_ms": 3150,
+    "page_bytes": 2409239,
+    "own_js_bytes": 494265,
+    "third_party_js_bytes": 189189,
+    "field_lcp_p75_ms": 1160,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T33",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 67,
+    "lab_lcp_ms": 6506,
+    "page_bytes": 3606211,
+    "own_js_bytes": 448707,
+    "third_party_js_bytes": 700581,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 43,
+    "lab_lcp_ms": 3446,
+    "page_bytes": 2464873,
+    "own_js_bytes": 384493,
+    "third_party_js_bytes": 700528,
+    "field_lcp_p75_ms": null,
+    "field_scope": null,
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T36",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 100,
+    "lab_lcp_ms": 788,
+    "page_bytes": 5857,
+    "own_js_bytes": 0,
+    "third_party_js_bytes": 0,
+    "field_lcp_p75_ms": 1481,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 100,
+    "lab_lcp_ms": 788,
+    "page_bytes": 5851,
+    "own_js_bytes": 0,
+    "third_party_js_bytes": 0,
+    "field_lcp_p75_ms": 1606,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T37",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 84,
+    "lab_lcp_ms": 3546,
+    "page_bytes": 23403286,
+    "own_js_bytes": 261060,
+    "third_party_js_bytes": 1080261,
+    "field_lcp_p75_ms": 1148,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 37,
+    "lab_lcp_ms": 11741,
+    "page_bytes": 32358934,
+    "own_js_bytes": 261607,
+    "third_party_js_bytes": 3007848,
+    "field_lcp_p75_ms": 1277,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T38",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 64,
+    "lab_lcp_ms": 4280,
+    "page_bytes": 3312187,
+    "own_js_bytes": 427664,
+    "third_party_js_bytes": 368689,
+    "field_lcp_p75_ms": 1933,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 70,
+    "lab_lcp_ms": 5551,
+    "page_bytes": 3008544,
+    "own_js_bytes": 443629,
+    "third_party_js_bytes": 328960,
+    "field_lcp_p75_ms": 1933,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T39",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 57,
+    "lab_lcp_ms": 3976,
+    "page_bytes": 4379021,
+    "own_js_bytes": 504299,
+    "third_party_js_bytes": 1934164,
+    "field_lcp_p75_ms": 2041,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 44,
+    "lab_lcp_ms": 6230,
+    "page_bytes": 4271173,
+    "own_js_bytes": 528130,
+    "third_party_js_bytes": 1943564,
+    "field_lcp_p75_ms": 1233,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T40",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 68,
+    "lab_lcp_ms": 8401,
+    "page_bytes": 4391313,
+    "own_js_bytes": 290477,
+    "third_party_js_bytes": 1158116,
+    "field_lcp_p75_ms": 1891,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 65,
+    "lab_lcp_ms": 14626,
+    "page_bytes": 5241125,
+    "own_js_bytes": 482021,
+    "third_party_js_bytes": 1287553,
+    "field_lcp_p75_ms": 2543,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T41",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 77,
+    "lab_lcp_ms": 3451,
+    "page_bytes": 12294886,
+    "own_js_bytes": 407817,
+    "third_party_js_bytes": 1372427,
+    "field_lcp_p75_ms": 1267,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 61,
+    "lab_lcp_ms": 4079,
+    "page_bytes": 6929894,
+    "own_js_bytes": 435034,
+    "third_party_js_bytes": 2878058,
+    "field_lcp_p75_ms": 1279,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": false,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T42",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 54,
+    "lab_lcp_ms": 4201,
+    "page_bytes": 5671535,
+    "own_js_bytes": 570843,
+    "third_party_js_bytes": 2435958,
+    "field_lcp_p75_ms": 1190,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 44,
+    "lab_lcp_ms": 5401,
+    "page_bytes": 5333933,
+    "own_js_bytes": 639256,
+    "third_party_js_bytes": 2821158,
+    "field_lcp_p75_ms": 982,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T43",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 72,
+    "lab_lcp_ms": 4681,
+    "page_bytes": 6170615,
+    "own_js_bytes": 485237,
+    "third_party_js_bytes": 1024310,
+    "field_lcp_p75_ms": 1832,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 70,
+    "lab_lcp_ms": 2894,
+    "page_bytes": 33257166,
+    "own_js_bytes": 597762,
+    "third_party_js_bytes": 1362637,
+    "field_lcp_p75_ms": 1442,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T44",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 62,
+    "lab_lcp_ms": 4201,
+    "page_bytes": 6434092,
+    "own_js_bytes": 792407,
+    "third_party_js_bytes": 1580070,
+    "field_lcp_p75_ms": 878,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 61,
+    "lab_lcp_ms": 5402,
+    "page_bytes": 5959377,
+    "own_js_bytes": 794778,
+    "third_party_js_bytes": 1630133,
+    "field_lcp_p75_ms": 1290,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T46",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 41,
+    "lab_lcp_ms": 6683,
+    "page_bytes": 5962681,
+    "own_js_bytes": 502248,
+    "third_party_js_bytes": 1708666,
+    "field_lcp_p75_ms": 2284,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 69,
+    "lab_lcp_ms": 4651,
+    "page_bytes": 5198669,
+    "own_js_bytes": 509685,
+    "third_party_js_bytes": 1867724,
+    "field_lcp_p75_ms": 1480,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T47",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 51,
+    "lab_lcp_ms": 6858,
+    "page_bytes": 37701907,
+    "own_js_bytes": 385767,
+    "third_party_js_bytes": 984795,
+    "field_lcp_p75_ms": 1425,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 42,
+    "lab_lcp_ms": 5851,
+    "page_bytes": 9386840,
+    "own_js_bytes": 380075,
+    "third_party_js_bytes": 1130768,
+    "field_lcp_p75_ms": 1476,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": false,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T48",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 44,
+    "lab_lcp_ms": 5256,
+    "page_bytes": 4245674,
+    "own_js_bytes": 532390,
+    "third_party_js_bytes": 895962,
+    "field_lcp_p75_ms": 2486,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 38,
+    "lab_lcp_ms": 10846,
+    "page_bytes": 44360274,
+    "own_js_bytes": 808535,
+    "third_party_js_bytes": 1687432,
+    "field_lcp_p75_ms": 2252,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": false,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T49",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 80,
+    "lab_lcp_ms": 2776,
+    "page_bytes": 4499283,
+    "own_js_bytes": 423497,
+    "third_party_js_bytes": 2332008,
+    "field_lcp_p75_ms": 1105,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 45,
+    "lab_lcp_ms": 3301,
+    "page_bytes": 10207358,
+    "own_js_bytes": 447101,
+    "third_party_js_bytes": 3660299,
+    "field_lcp_p75_ms": 1027,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T51",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 73,
+    "lab_lcp_ms": 7576,
+    "page_bytes": 5952745,
+    "own_js_bytes": 496460,
+    "third_party_js_bytes": 290820,
+    "field_lcp_p75_ms": 1272,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 66,
+    "lab_lcp_ms": 8574,
+    "page_bytes": 6416208,
+    "own_js_bytes": 601321,
+    "third_party_js_bytes": 303556,
+    "field_lcp_p75_ms": 793,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  },
+  {
+   "id": "T52",
+   "storefront": "theme",
+   "home": {
+    "performance_score": 91,
+    "lab_lcp_ms": 1998,
+    "page_bytes": 10931072,
+    "own_js_bytes": 540283,
+    "third_party_js_bytes": 36088,
+    "field_lcp_p75_ms": 1620,
+    "field_scope": "page",
+    "lighthouse_version": "13.7.0"
+   },
+   "product": {
+    "performance_score": 83,
+    "lab_lcp_ms": 1426,
+    "page_bytes": 2302488,
+    "own_js_bytes": 607003,
+    "third_party_js_bytes": 1165,
+    "field_lcp_p75_ms": 643,
+    "field_scope": "origin",
+    "lighthouse_version": "13.7.0"
+   },
+   "product_schema_in_first_html": true,
+   "fetched": "2026-12-08"
+  }
+ ]
+}
