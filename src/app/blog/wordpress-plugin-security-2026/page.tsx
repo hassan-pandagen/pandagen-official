@@ -192,8 +192,9 @@ export default function WordPressPluginSecurity2026Page() {
                     <BlogHeader id="incident-log">2026 incident log: how long sites had to patch</BlogHeader>
                     <BlogText>
                         In the four 2026 incidents with dated attack reports, attempts began 0 to 24 days after the fix or
-                        advisory went public, counted from whichever of the two dates the source gives. We lined up the
-                        dates from the reports linked in each section below.
+                        advisory went public, counted from whichever of the two dates the source gives. Those four are
+                        Super Forms, the miniOrange SSO plugin, Elementor Pro and PHP2Shell; Rank Math and our own Next.js
+                        patch are shown for comparison. We lined up the dates from the reports linked in each section below.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[860px] border-collapse text-left text-sm">
@@ -454,7 +455,7 @@ export default function WordPressPluginSecurity2026Page() {
                         CVE-2026-14894 is an unauthenticated arbitrary file upload in Super Forms, scored CVSS 9.8,
                         caused by a public AJAX endpoint that performed no file-type validation and no capability check.
                         Super Forms 6.3.314 fixed it on 8 July 2026 and Wordfence published the advisory on 9 July.
-                        Attacks began on 14 July, five days after that advisory, and were heaviest between 18 and 25
+                        Attacks began on 14 July, six days after the fix, and were heaviest between 18 and 25
                         August, peaking above 40,000 requests in a single day. Attackers were still hammering unpatched
                         sites six weeks after the fix shipped.
                     </BlogText>
