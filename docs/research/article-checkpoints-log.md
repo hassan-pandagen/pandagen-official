@@ -494,3 +494,10 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Registry caption: October and December counts may not be comparable. Meta description: "Cloudflare calls EmDash stable".
 - Checked: title tag = H1, 11 FAQ answers match schema, both tables in server HTML, CSV link 200. "Six months" wording was already gone.
 - GSC comparison after indexing: 8 Sep to 7 Dec baseline (719 impressions, 1 click, position 18.5), judge on totals and "emdash" queries.
+
+### 2026-12-08 what-is-headless-commerce: tothbot check on the measured section
+- Opening softened to "In the stores we measured, real-user load times were about the same"; gives the 16/20 stores with page-level data; lab LCP vs score explained (own JS a likely reason), product score gap noted (62 vs 65.5).
+- Real-user rows say "with data"; caption says the 4 stores per group without data are left out. Limits name why 2 headless stores dropped (PSI timeout or page error).
+- Examples paragraph marks Shopify, Medusa and Sanity facts as read 2 Aug and not reread.
+- FAQ "faster than Shopify?" answer matches; 9 FAQ answers identical in schema and visible HTML.
+- After push: request indexing (last crawl 17 Nov); compare 8 Sep-7 Dec vs after on "what is headless commerce", "headless commerce platforms", "benefits". No fifth scan-shaped test in this batch.

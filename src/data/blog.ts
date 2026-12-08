@@ -2331,7 +2331,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Is headless commerce faster than Shopify?",
-        answer: "Not for real visitors, in the stores we measured. On December 8, 2026 we tested 20 headless storefronts and 24 Shopify theme stores with PageSpeed Insights: where Google had real-user data for the home page, the median Largest Contentful Paint was 1.48 seconds for headless and 1.45 seconds for themes. Headless stores painted faster in the lab test but scored lower, because they shipped more of their own JavaScript."
+        answer: "In the stores we measured, real-user load times were about the same. On December 8, 2026 we tested 20 headless storefronts and 24 Shopify theme stores with PageSpeed Insights. For the 16 headless and 20 theme home pages with real-user data, the median Largest Contentful Paint was 1.48 seconds for headless and 1.45 seconds for themes. Headless home pages painted faster in the lab test but scored lower, and they shipped more of their own JavaScript. The sample is showcase stores, compared with each other, not one store before and after a rebuild."
       },
       {
         question: "What are some headless commerce examples?",

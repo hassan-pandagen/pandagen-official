@@ -279,24 +279,28 @@ export default function WhatIsHeadlessCommercePage() {
                     </BlogText>
                     <h3 id="what-we-measured" className="mt-10 mb-3 text-xl font-bold text-charcoal">What we measured on 44 live stores</h3>
                     <BlogText>
-                        For real visitors, no. On December 8, 2026 we ran 20 headless storefronts (Shopify Hydrogen or
-                        Next.js) and 24 Shopify theme stores through PageSpeed Insights. Where Google had real-user data
-                        for the home page itself, the median Largest Contentful Paint was 1.48 seconds for headless and
-                        1.45 seconds for themes. The lab test told a different story: headless stores painted faster but
-                        scored lower, because they ship more of their own JavaScript.
+                        In the stores we measured, real-user load times were about the same. On December 8, 2026 we ran
+                        20 headless storefronts (Shopify Hydrogen or Next.js) and 24 Shopify theme stores through PageSpeed
+                        Insights. Google had real-user data for the home page itself on 16 headless and 20 theme stores; for
+                        those, the median Largest Contentful Paint was 1.48 seconds for headless and 1.45 seconds for themes.
+                        The lab test differed: headless home pages painted faster (3.5 s against 4.2 s) but scored lower
+                        (62.5 against 72.5). They also shipped more of their own JavaScript, a likely reason, since the
+                        Lighthouse score counts script work as well as paint time. On product pages the score gap was
+                        smaller (62 against 65.5).
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
                                 Medians. Mobile PageSpeed Insights, Lighthouse 13.7.0, one run per page on December 8, 2026. Real-user
-                                figures are Chrome UX Report 75th-percentile LCP, counted only where Google reports the page itself.
+                                figures are Chrome UX Report 75th-percentile LCP, counted only where Google reports the page itself; the
+                                4 stores in each group without that data are left out of both real-user rows.
                             </caption>
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Measure</th><th className="p-4">Headless (20 stores)</th><th className="p-4">Theme (24 stores)</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-4 font-bold">Real-user LCP, home page</td><td className="p-4">1.48 s (16 stores with data)</td><td className="p-4">1.45 s (20 stores with data)</td></tr>
-                                <tr><td className="p-4 font-bold">Home pages within 2.5 s for real users</td><td className="p-4">16 of 16</td><td className="p-4">19 of 20</td></tr>
+                                <tr><td className="p-4 font-bold">Home pages within 2.5 s for real users</td><td className="p-4">16 of 16 with data</td><td className="p-4">19 of 20 with data</td></tr>
                                 <tr><td className="p-4 font-bold">Lighthouse score, home / product</td><td className="p-4">62.5 / 62</td><td className="p-4">72.5 / 65.5</td></tr>
                                 <tr><td className="p-4 font-bold">Lab LCP, home / product</td><td className="p-4">3.5 s / 3.9 s</td><td className="p-4">4.2 s / 4.6 s</td></tr>
                                 <tr><td className="p-4 font-bold">Store&apos;s own JavaScript, home / product</td><td className="p-4">696 KB / 721 KB</td><td className="p-4">439 KB / 477 KB</td></tr>
@@ -307,7 +311,7 @@ export default function WhatIsHeadlessCommercePage() {
                         </table>
                     </div>
                     <BlogText>
-                        So the rebuild alone didn&apos;t buy these stores a faster experience for shoppers. Both groups were
+                        Going headless didn&apos;t show up as a faster experience for shoppers in this sample. Both groups were
                         already fast for real users, and both carried about a megabyte of third-party script (reviews,
                         analytics, chat, ads), which no architecture removes for you. If your theme store already
                         passes on real-user data, speed isn&apos;t a reason to go headless. If it fails, check the apps and
@@ -317,7 +321,8 @@ export default function WhatIsHeadlessCommercePage() {
                     <p className="mt-2 mb-8 text-sm leading-relaxed text-stone-600">
                         What this sample can&apos;t show: the stores came from &quot;best store&quot; and &quot;built with
                         Hydrogen&quot; showcase articles, so they lean toward larger, well-funded brands. Only 22 headless
-                        stores qualified out of 676 domains we checked, and 20 finished testing. It compares different stores,
+                        stores qualified out of 676 domains we checked; 20 finished testing, and the other 2 failed when
+                        PageSpeed Insights timed out or the page returned an error. It compares different stores,
                         not one store before and after a rebuild, and product-page real-user data was mostly whole-site, so we
                         left it out. Stores are listed by ID only. Method and scripts are in{" "}
                         <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/headless-vs-theme-stores" className={linkClass}>the dataset folder</a>, and
@@ -339,7 +344,7 @@ export default function WhatIsHeadlessCommercePage() {
                         ]}
                     />
                     <BlogText>
-                        These are architecture examples, not outcome claims. Shopify documents a versioned Storefront
+                        These are architecture examples, not outcome claims. As read on August 2, 2026 and not reread since: Shopify documents a versioned Storefront
                         API and recommends stable-version updates each quarter. Medusa documents a separate server,
                         admin and storefront. Sanity documents visual editing for connected frontends. Current product
                         behavior and plan limits still need to be checked when scoping a project. We describe the
