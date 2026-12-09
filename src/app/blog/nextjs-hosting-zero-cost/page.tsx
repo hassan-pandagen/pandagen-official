@@ -583,10 +583,11 @@ export default function NextjsHostingZeroCostPage() {
                         </BlogText>
                         <BlogText>
                             Check your build machine too. Build CPU minutes were the second-largest line on our November
-                            bill. Our team default was Turbo, Vercel&apos;s largest build machine (30 vCPUs and 60 GB of memory),
+                            bill, a total across all 18 projects. Our team default was Turbo, Vercel&apos;s largest build machine (30 vCPUs and 60 GB of memory),
                             though most of our projects had their own smaller setting and only a few still built on Turbo. On
                             9 December 2026 we switched every project to Elastic, the option Vercel marks as recommended, which
-                            scales between 4 and 30 vCPUs as a build needs them. You&apos;ll find it under Team Settings, then
+                            scales between 4 and 30 vCPUs based on recent build times, and the default for new Pro accounts
+                            (machine specs from Vercel&apos;s build docs, read on 9 December 2026). You&apos;ll find it under Team Settings, then
                             Build and Deployment. We expect it to lower build cost for projects that were on a large machine,
                             but we don&apos;t have the numbers yet. We&apos;ll add them here after a full billing cycle.
                         </BlogText>
