@@ -592,6 +592,57 @@ export default function NextjsHostingZeroCostPage() {
                             but we don&apos;t have the numbers yet. We&apos;ll add them here after a full billing cycle.
                         </BlogText>
                         <BlogText>
+                            What a build minute costs: Vercel bills every build machine on Pro at $0.0035 per CPU minute,
+                            where a CPU minute is one minute of build time multiplied by the machine&apos;s vCPUs, and each
+                            build&apos;s time is rounded up to the next whole minute{" ("}<a href="https://vercel.com/docs/builds/managing-builds" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel&apos;s build docs</a>,
+                            read on 9 December 2026). One minute of build time therefore costs:
+                        </BlogText>
+                        <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Scrollable table">
+                            <table className="w-full border-collapse text-sm min-w-[480px] responsive-stack-table">
+                                <thead>
+                                    <tr className="bg-stone-100">
+                                        <th className="text-left p-4 font-bold text-charcoal border border-stone-300">Build machine</th>
+                                        <th className="text-left p-4 font-bold text-charcoal border border-stone-300">vCPUs</th>
+                                        <th className="text-left p-4 font-bold text-charcoal border border-stone-300">Cost per build minute</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td className="p-4 border border-stone-300 font-medium">Basic</td>
+                                        <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">2</td>
+                                        <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.007</td>
+                                    </tr>
+                                    <tr className="bg-stone-50">
+                                        <td className="p-4 border border-stone-300 font-medium">Standard</td>
+                                        <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">4</td>
+                                        <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.014</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="p-4 border border-stone-300 font-medium">Enhanced</td>
+                                        <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">8</td>
+                                        <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.028</td>
+                                    </tr>
+                                    <tr className="bg-stone-50">
+                                        <td className="p-4 border border-stone-300 font-medium">Turbo</td>
+                                        <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">30</td>
+                                        <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.105</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="p-4 border border-stone-300 font-medium">Elastic</td>
+                                        <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">4 to 30</td>
+                                        <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.014 to $0.105</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <BlogText>
+                            A 9-minute build costs about $0.95 on Turbo and about $0.13 on a 4-vCPU machine, if it runs no
+                            slower. The cheapest machine isn&apos;t always Elastic, though: it starts at 4 vCPUs, so a small
+                            project that builds in under a minute costs twice as much per build as it would on Basic. As
+                            Vercel&apos;s docs put it, a larger machine lowers build CPU minutes only if it cuts build time by at least
+                            as much as it adds vCPUs.
+                        </BlogText>
+                        <BlogText>
                             Whatever your plan, set a budget in{" "}
                             <a href="https://vercel.com/docs/spend-management" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Spend Management</a>{" "}
                             so a traffic spike can&apos;t turn into a surprise bill. New Pro teams start with a $200 on-demand
