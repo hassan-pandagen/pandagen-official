@@ -70,8 +70,8 @@ const articleSchema = {
             "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost#webpage" },
             "articleSection": "Performance",
             "keywords": ["is Vercel free", "Vercel Hobby plan", "Vercel free tier bandwidth 100GB 2026", "free Next.js hosting", "Next.js hosting cost", "Vercel Pro pricing"],
-            "timeRequired": "PT21M",
-            "wordCount": 4950,
+            "timeRequired": "PT24M",
+            "wordCount": 5300,
             "about": [
                 {"@type": "Thing", "name": "Website Hosting Costs", "sameAs": "https://en.wikipedia.org/wiki/Web_hosting_service"},
                 {"@type": "Thing", "name": "Vercel", "sameAs": ["https://en.wikipedia.org/wiki/Vercel", "https://vercel.com"]},
@@ -175,7 +175,7 @@ export default function NextjsHostingZeroCostPage() {
 
                         <BlogAuthor
                             postId="nextjs-hosting-zero-cost" published="2026-03-13"
-                            readTime="21 min read"
+                            readTime="24 min read"
                             bio="Hassan is PandaCodeGen's co-founder and lead engineer. He plans Next.js migrations around four things: speed you can measure, search traffic that survives the move, code someone else can maintain, and infrastructure the client owns."
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
@@ -576,7 +576,7 @@ export default function NextjsHostingZeroCostPage() {
                             the 1 TB included, and 2.9 million CDN requests (Vercel used to call them Edge Requests). Our team
                             is still on the older on-demand CDN billing, which includes 10 million requests. A new Pro team on
                             Flat Rate CDN gets 1 million, so the same traffic would move it up a tier. Usage that cycle came to
-                            $24.39 before the credit. The four largest lines were ISR writes ($8.42), build CPU minutes
+                            $24.39 before the credit, which is where the $4.39 overage comes from ($24.39 minus the $20 credit). The four largest lines were ISR writes ($8.42), build CPU minutes
                             ($3.89), Fast Origin Transfer ($3.54) and Fluid Active CPU ($3.45). On our account, which is mostly
                             cached content, page regeneration and builds cost more than bandwidth. Yours may differ. Checked
                             in our Vercel dashboard on 9 December 2026.

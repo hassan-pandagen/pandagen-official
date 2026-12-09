@@ -1743,7 +1743,7 @@ export const blogPosts: BlogPost[] = [
     title: "Is Vercel Free? 2026 Hobby Limits and Pro Pricing",
     excerpt: "Vercel Hobby is free for personal, non-commercial projects only. Compare its included usage limits with Vercel Pro pricing for commercial Next.js hosting in 2026.",
     category: "Performance",
-    readTime: "21 min",
+    readTime: "24 min",
     date: "Mar 13",
     author: "Hassan",
     role: "Lead Engineer",
