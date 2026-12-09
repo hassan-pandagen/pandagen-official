@@ -29,6 +29,8 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 | 15 | nextjs-hosting-zero-cost | Done 9 Dec, live 9 Dec (terms quote as the Hobby rule, one title, 13 FAQs, our own Vercel bill, build-minute table, surprise-bill section); add Elastic build numbers after the ~10 Jan 2027 invoice |
 | extra | gohighlevel-keep-crm-replace-website | Done 8 Dec, live 9 Dec (HighLevel handoff test data); not in the original 15 |
 
+**17 Dec plan for class-registration-software-vs-custom-booking-system (locked until then):** impressions went from 1 (23-29 Nov) to 299 (30 Nov-6 Dec) after the 3 Dec rework, position 30.3, 0 clicks. If it's still on page 2-3 on 17 Dec: say which of the 7 tools have a free plan and its limits; add a dated price row per tool and where to read reviews; turn the long queries (vendor support, calendar-year setup) into FAQs.
+
 **Next: batch 2.** Pick the next 15 from Search Console (highest impressions not yet reworked), buyer pages first.
 
 **New pages, after batch 1 (keyword volumes 6 Dec, seodata.dev, US):** Webflow vs WordPress (1,600 a month), Shopify cost per month (about 740), Webflow vs Wix (720), website maintenance cost (about 1,700; rewrite website-monthly-running-cost, and only once a maintenance price is on /pricing). Check that webflow-vs-custom-website doesn't already show for the Webflow comparisons first.
