@@ -70,8 +70,8 @@ const articleSchema = {
             "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost#webpage" },
             "articleSection": "Performance",
             "keywords": ["is Vercel free", "Vercel Hobby plan", "Vercel free tier bandwidth 100GB 2026", "free Next.js hosting", "Next.js hosting cost", "Vercel Pro pricing"],
-            "timeRequired": "PT24M",
-            "wordCount": 5300,
+            "timeRequired": "PT25M",
+            "wordCount": 5500,
             "about": [
                 {"@type": "Thing", "name": "Website Hosting Costs", "sameAs": "https://en.wikipedia.org/wiki/Web_hosting_service"},
                 {"@type": "Thing", "name": "Vercel", "sameAs": ["https://en.wikipedia.org/wiki/Vercel", "https://vercel.com"]},
@@ -175,7 +175,7 @@ export default function NextjsHostingZeroCostPage() {
 
                         <BlogAuthor
                             postId="nextjs-hosting-zero-cost" published="2026-03-13"
-                            readTime="24 min read"
+                            readTime="25 min read"
                             bio="Hassan is PandaCodeGen's co-founder and lead engineer. He plans Next.js migrations around four things: speed you can measure, search traffic that survives the move, code someone else can maintain, and infrastructure the client owns."
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
@@ -642,12 +642,40 @@ export default function NextjsHostingZeroCostPage() {
                             Vercel&apos;s docs put it, a larger machine lowers build CPU minutes only if it cuts build time by at least
                             as much as it adds vCPUs.
                         </BlogText>
+                        <h3 id="avoid-surprise-bill" className="text-xl md:text-2xl font-bold text-charcoal mt-10 mb-3 leading-tight">How we keep the Vercel bill from surprising us</h3>
                         <BlogText>
-                            Whatever your plan, set a budget in{" "}
-                            <a href="https://vercel.com/docs/spend-management" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Spend Management</a>{" "}
-                            so a traffic spike can&apos;t turn into a surprise bill. New Pro teams start with a $200 on-demand
-                            budget, and you can lower it. You can also have Vercel pause all projects when the limit is reached.
-                            That stops the charges, but it also takes the sites offline, so pick the limit with that in mind.
+                            Surprise Vercel bills are a common worry. Developers have posted a 
+                            <a href="https://www.reddit.com/r/webdev/comments/1f0b7ok/vercel_bills_too_high_full_source_code_of/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">thread on Vercel bills being too high</a> 
+                            (2024), a 
+                            <a href="https://www.reddit.com/r/nextjs/comments/1ijic43/vercel_billing_rant/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel billing rant</a> 
+                            (2025) and a 
+                            <a href="https://www.reddit.com/r/nextjs/comments/1tjc8vy/cautionary_tale_i_got_a_1477_vercel_bill_from/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">$1,477 bill from bots scraping an unreleased project</a> 
+                            (2026). Each is one person&apos;s report. Three things keep our bill close to the $20 base:
+                        </BlogText>
+                        <ul className="list-disc pl-6 space-y-2 my-4 text-stone-700">
+                            <li>
+                                A budget in 
+                                <a href="https://vercel.com/docs/spend-management" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Spend Management</a>.
+                                Ours is $30 of on-demand usage, the spend beyond the $20 credit, and it only notifies us, by
+                                email and in the dashboard, at 50%, 75% and 100%. New Pro teams start with a $200 budget. Vercel
+                                can also pause production at the limit, but at team level that takes every project offline
+                                until someone resumes it, so we leave pausing off for our store and client sites. The $1,477
+                                poster says their limit didn&apos;t stop the charges, so treat a budget as an alarm, not a cap.
+                            </li>
+                            <li>Watching the Usage page for sudden jumps, so we see a spike before the invoice does.</li>
+                            <li>
+                                <a href="https://vercel.com/docs/bot-management" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Bot Protection</a>,
+                                a managed firewall ruleset Vercel offers on all plans (docs read on 9 December 2026). On one of
+                                our store projects, in a 24-hour window checked on 9 December 2026, the firewall challenged
+                                2.3k requests, denied 6 and rate-limited 22, and Bot Protection triggered about 2.6k times.
+                                That shows the traffic the rules handled, not money saved, and our plan keeps only 24 hours of
+                                firewall history. Vercel&apos;s docs also say Bot Protection doesn&apos;t work well behind a reverse
+                                proxy such as Cloudflare.
+                            </li>
+                        </ul>
+                        <BlogText>
+                            This is one account, mostly cached content. A store or app with heavy server functions can see
+                            bigger swings.
                         </BlogText>
                         <BlogHeader>Vercel Hobby vs Pro: A Launch Checklist</BlogHeader>
 
