@@ -2,13 +2,13 @@
 
 Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's customer test) and freshness, using real Search Console searches. Posts change one at a time, after the tothbot review and owner approval; nothing is deleted from ranking pages.
 
-## Status: where we are (updated 7 Dec 2026)
+## Status: where we are (updated 9 Dec 2026)
 
 **Rule: posts marked Done are locked.** Don't rework them again until their check-back date. The only edits allowed before then are fact rechecks the spec guard flags (prices, dates) or a change the owner asks for. Details of each change are in `article-checkpoints-log.md`.
 
 **Done: Part 1 (15 posts, reworked 30 Nov to 3 Dec, live).** divi-theme-slow, cheap-web-developer, wix-migration-cost, website-rebuild-cost-2026, custom-website-5000-whats-included, wix-vs-custom-website, webflow-vs-custom-website, gohighlevel-keep-crm-replace-website, fix-meta-ad-tracking-2026, build-vs-buy-software-2026-cost-comparison, wordpress-april-2026-evidence, class-registration-software-vs-custom-booking-system, why-competitor-outranks-you, how-to-document-business-workflows, agentic-browsing-pagespeed-score.
 
-**Done: Batch 1, posts 1 to 7 (pushed 6 Dec 2026, origin/main ca652a06).** Check back 20 Dec, 3 Jan 2027 and 6 Mar 2027.
+**Done: Batch 1, all 15 posts plus one extra.** Posts 1 to 7 pushed 6 Dec 2026 (ca652a06); posts 8 to 15 and the extra pushed 9 Dec 2026 (a44acd29). Check back 20 Dec, 3 Jan 2027 and 6 Mar 2027 for posts 1 to 7; 23 Dec, 6 Jan 2027 and 9 Mar 2027 for posts 8 to 15. Request indexing for posts 8 to 15 after the 9 Dec deploy.
 
 | Order | Post | Status |
 |---|---|---|
@@ -19,15 +19,17 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 | 5 | shopify-app-costs-real-monthly-bill | Done, live 6 Dec (app bill calculator) |
 | 6 | webflow-true-cost | Done, live 6 Dec (Webflow cost calculator, partner price count) |
 | 7 | shopify-store-speed-optimization | Done, live 6 Dec |
-| 8 | woocommerce-too-slow | Done 7 Dec (title, FAQs, test-store benchmark section) |
-| 9 | squarespace-too-slow | Done 7 Dec (title, opening, H2, 26-site data section) |
-| 10 | wix-too-slow | Done 7 Dec (title, 59-site data section) |
-| 11 | gohighlevel-website-speed | Done 7 Dec |
-| 12 | what-is-headless-commerce | Done 8 Dec (platforms table, IDC buyer profile); live-store scan running |
-| 13 | cloudflare-emdash-wordpress-replacement | **Next** |
-| 14 | wordpress-plugin-security-2026 | To do |
-| 15 | nextjs-hosting-zero-cost | To do |
-| extra | gohighlevel-keep-crm-replace-website | Done 8 Dec (HighLevel handoff test data); not in the original 15 |
+| 8 | woocommerce-too-slow | Done 7 Dec, live 9 Dec (title, FAQs, test-store benchmark section) |
+| 9 | squarespace-too-slow | Done 7 Dec, live 9 Dec (title, opening, H2, 26-site data section) |
+| 10 | wix-too-slow | Done 7 Dec, live 9 Dec (title, 59-site data section) |
+| 11 | gohighlevel-website-speed | Done 7 Dec, live 9 Dec |
+| 12 | what-is-headless-commerce | Done 8 Dec, live 9 Dec (platforms table, IDC buyer profile, 44-store measured table and CSV) |
+| 13 | cloudflare-emdash-wordpress-replacement | Done 8 Dec, live 9 Dec (import wording, dates, stable wording); tracker row early Jan |
+| 14 | wordpress-plugin-security-2026 | Done 9 Dec, live 9 Dec (evergreen guide, checklist, 7-row incident log, facts to 8 Dec) |
+| 15 | nextjs-hosting-zero-cost | Done 9 Dec, live 9 Dec (terms quote as the Hobby rule, one title, 13 FAQs, our own Vercel bill, build-minute table, surprise-bill section); add Elastic build numbers after the ~10 Jan 2027 invoice |
+| extra | gohighlevel-keep-crm-replace-website | Done 8 Dec, live 9 Dec (HighLevel handoff test data); not in the original 15 |
+
+**Next: batch 2.** Pick the next 15 from Search Console (highest impressions not yet reworked), buyer pages first.
 
 **New pages, after batch 1 (keyword volumes 6 Dec, seodata.dev, US):** Webflow vs WordPress (1,600 a month), Shopify cost per month (about 740), Webflow vs Wix (720), website maintenance cost (about 1,700; rewrite website-monthly-running-cost, and only once a maintenance price is on /pricing). Check that webflow-vs-custom-website doesn't already show for the Webflow comparisons first.
 
