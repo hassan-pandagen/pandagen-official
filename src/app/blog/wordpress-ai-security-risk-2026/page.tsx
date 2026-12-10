@@ -269,7 +269,7 @@ export default function WordPressAiSecurityRiskPage() {
 
                     <BlogHeader id="advisories">What the dated AI Engine advisories actually say</BlogHeader>
                     <BlogText>
-                        The following entries are a July 24, 2026 snapshot of public Wordfence records. They are examples,
+                        The following entries are a July 24, 2026 snapshot of public Wordfence records, with fixed versions confirmed against the December 11 dataset. They are examples,
                         not a complete replacement for a current vulnerability scan, and newer advisories have been
                         published since (see the box above). All five below are fixed in 3.6.2 or earlier, so any
                         site on 3.9.8 or later has those fixes, and the{" "}
@@ -298,20 +298,20 @@ export default function WordPressAiSecurityRiskPage() {
                                 <tr>
                                     <td className="p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-27407" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-27407</a></td>
                                     <td className="p-4">3.4.9 and earlier</td>
-                                    <td className="p-4">Authenticated Editor or higher as recorded in the linked entry</td>
-                                    <td className="p-4">Open the linked record for the patched version, then update past it</td>
+                                    <td className="p-4">Authenticated Editor or higher</td>
+                                    <td className="p-4">Update to 3.5.0 or later</td>
                                 </tr>
                                 <tr>
                                     <td className="p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-23802" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-23802</a></td>
                                     <td className="p-4">3.3.2 and earlier</td>
-                                    <td className="p-4">Authenticated Editor or higher as recorded in the linked entry</td>
-                                    <td className="p-4">Open the linked record for the patched version, then update past it</td>
+                                    <td className="p-4">Authenticated Editor or higher</td>
+                                    <td className="p-4">Update to 3.3.3 or later</td>
                                 </tr>
                                 <tr>
                                     <td className="p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-0746" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-0746</a></td>
                                     <td className="p-4">3.3.2 and earlier</td>
                                     <td className="p-4">Authenticated Subscriber or higher, with the plugin&apos;s Public API enabled and allow_url_fopen on at the server</td>
-                                    <td className="p-4">Open the linked record for the patched version, then update past it</td>
+                                    <td className="p-4">Update to 3.3.3 or later</td>
                                 </tr>
                             </tbody>
                         </table>
