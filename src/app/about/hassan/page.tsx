@@ -1,4 +1,5 @@
 import { EditorialCoverageList } from "@/components/redesign/QuotedIn";
+import { editorialCoverage } from "@/data/editorial-coverage";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -44,6 +45,14 @@ const profileSchema = {
         "https://www.linkedin.com/in/hassan-jamal-713ba6228/",
         "https://github.com/hassan-pandagen",
       ],
+      // Articles that quote Hassan go in subjectOf, not sameAs: sameAs is only for profiles that are him.
+      subjectOf: editorialCoverage.map(item => ({
+        "@type": "Article",
+        headline: item.title,
+        url: item.url,
+        datePublished: item.published,
+        publisher: { "@type": "Organization", name: item.publication },
+      })),
       knowsAbout: [
         "Next.js",
         "Website migration",
@@ -140,6 +149,7 @@ export default function HassanProfilePage() {
         <div className="mx-auto max-w-6xl">
           <h2 id="hassan-press" className="scroll-mt-28 text-3xl font-bold md:text-4xl">Quoted in</h2>
           <EditorialCoverageList />
+          <p className="mt-6 max-w-3xl text-sm leading-relaxed">Hassan answers expert-source questions from publications. Editors selected these answers. We paid for none of these mentions.</p>
         </div>
       </section>
 
