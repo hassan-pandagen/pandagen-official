@@ -203,12 +203,13 @@ export default function WillMigratingHurtSeoPage() {
                     <div className="grid grid-cols-2 md:grid-cols-3 gap-4 my-8">
                         <StatCard stat="123 of 123" label="Old URLs work" context="Each ends on a live page (status 200)" />
                         <StatCard stat="0" label="Broken or sent home" context="No 404s, no redirects to the homepage" />
-                        <StatCard stat="1 hop" label="Per redirect" context="Straight to the final page, no chains" />
+                        <StatCard stat="Max 1" label="Redirect per URL" context="No old URL took more than one redirect" />
                     </div>
                     <BlogText>
                         Search Console for the site, comparing the 49 days before launch with the 49 days after:
                     </BlogText>
                     <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Search Console before and after the A Step Above Medical migration">
+                        <p className="text-xs text-stone-500 mb-2">Organic Google Search only, from the site&apos;s Search Console.</p>
                         <table className="w-full min-w-[480px] border-collapse text-sm">
                             <thead>
                                 <tr className="bg-stone-100 text-left">
@@ -382,16 +383,6 @@ export default function WillMigratingHurtSeoPage() {
                         for classes, students, payments and certificates. Ask your migration partner to demonstrate
                         those staff journeys as well as the visitor journey before approving launch.
                     </BlogText>
-                    <BlogText>
-                        The case study also includes <Link href="/work/a-step-above-medical#search-visibility" className="text-cognac underline">dated Search Console screenshots after ASAM&apos;s relaunch</Link>. Visibility rose in the supplied charts, but this is one client&apos;s observation, not a promise for every migration. Our <Link href="/blog/ai-search-visibility-tracking#measure-ai-search-visibility" className="text-cognac underline">AI visibility measurement guide</Link> explains how to separate appearances in search from visits and enquiries.
-                    </BlogText>
-                    <BlogText>
-                        <Link href="/contact" className="text-cognac underline font-semibold">Discuss your migration with Hassan and Imran</Link>.
-                        Send the current website, the platform you want to leave, your target launch window and the
-                        integrations you depend on. We can use that to define the discovery work and a proposal
-                        with explicit migration responsibilities. Our <Link href="/blog/website-migration-cost-2026" className="text-cognac underline">migration cost guide</Link> explains the main scope decisions.
-                    </BlogText>
-
                     <BlogHeader id="recovery-timeline">SEO recovery after a migration</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
@@ -497,42 +488,12 @@ export default function WillMigratingHurtSeoPage() {
                         A rebuild can improve measured performance when the implementation, content, media, third parties and infrastructure support it. Validate that result on its own terms rather than reading it as a search forecast.
                     </BlogText>
 
-                    <BlogHeader id="how-we-reduce-risk">How we reduce avoidable search risk</BlogHeader>
-                    <BlogText>
-                        Pre-launch inventories and validation catch defects while rollback is still simple. Here is what
-                        our search-risk control process looks like in practice.
-                    </BlogText>
-                    <BlogList items={[
-                        "Audit your current site and inventory every ranking URL, title tag, description, and piece of structured data before touching anything.",
-                        "Give every existing URL a documented disposition and use a server-side permanent redirect only where there is a relevant successor.",
-                        "Preserve your metadata and content structure rather than letting a new platform reset them to defaults.",
-                        <>{"Test every agreed representative page under the recorded mobile and desktop conditions; lab acceptance remains separate from field "}<Link href="/blog/core-web-vitals-explained" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Core Web Vitals</Link>{" and search outcomes."}</>,
-                        "Monitor indexed pages, crawl errors, landing pages, queries, and conversions for the period stated in the accepted scope.",
-                    ]} />
-                    <BlogText>
-                        For the full technical walkthrough, see our <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="text-cognac hover:underline font-medium">step-by-step WordPress to Next.js guide</Link>. The <Link href="/pricing" className="text-cognac hover:underline font-medium">pricing page</Link> shows planning anchors; scope, acceptance, support, ownership, payment milestones, and any conditional remedy belong in the accepted project terms.
-                    </BlogText>
-
-                    {/* Mid CTA */}
                     <div className="my-10 p-6 bg-charcoal rounded-2xl text-center">
-                        <p className="text-white font-bold text-lg mb-2">Worried a migration will cost you rankings?</p>
-                        <p className="text-stone-300 text-sm mb-5 max-w-lg mx-auto">Send your current site and we will identify the main migration risks, controls and evidence without promising a search outcome.</p>
+                        <p className="text-white font-bold text-lg mb-2">Planning a migration?</p>
+                        <p className="text-stone-300 text-sm mb-5 max-w-lg mx-auto">Send us your current site and we&apos;ll point out the main migration risks for it and how we&apos;d check them. Our <Link href="/services/wordpress-migration" className="text-white underline">migration service</Link> and the <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="text-white underline">WordPress to Next.js guide</Link> show the full process.</p>
                         <CalModalButton className="inline-flex items-center gap-2 px-6 py-3 bg-cognac text-white font-semibold rounded-full hover:bg-amber-700 transition-colors">
                             Book a 15-minute call with Hassan <ArrowRight className="w-4 h-4" />
                         </CalModalButton>
-                    </div>
-
-                    <div className="my-6 p-5 bg-stone-50 border-l-4 border-cognac rounded-r-xl">
-                        <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-2">About PandaCodeGen</p>
-                        <p className="text-sm text-stone-700 leading-relaxed">
-                            PandaCodeGen handles <Link href="/services/wordpress-migration" className="text-cognac hover:underline font-medium">website migrations</Link> by listing existing pages, redirecting addresses that change, checking search settings and page content, testing before launch and monitoring afterward. The technical step-by-step is in our <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="text-cognac hover:underline font-medium">WordPress to Next.js migration guide</Link>.
-                        </p>
-                    </div>
-                    <div className="my-8 p-6 bg-amber-50 border border-amber-200 rounded-2xl">
-                        <p className="text-xs font-bold text-amber-800 uppercase tracking-wide mb-2 flex items-center gap-2"><TrendingUp className="w-4 h-4" /> How we label our own evidence</p>
-                        <p className="text-sm text-stone-700 leading-relaxed">
-                            Panda Patches is owned by a PandaCodeGen co-founder, so it is not independent client proof. Its migration informed our URL-inventory, redirect, metadata, and monitoring process, but any dated search or performance result must be shown with the exact reporting period, comparable baseline, measurement source, and limitations. See the published results and their limits on our <Link href="/work" className="text-cognac hover:underline font-medium">work page</Link>.
-                        </p>
                     </div>
 
                     <BlogFaq faqs={seoMigrationFAQs} heading="Frequently Asked Questions" id="faq" />
