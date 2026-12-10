@@ -50,7 +50,8 @@ const profileSchema = {
         "@type": "Article",
         headline: item.title,
         url: item.url,
-        datePublished: item.published,
+        // Google wants a time and time zone; only the day is known, so noon US Eastern keeps it on that date.
+        datePublished: `${item.published}T12:00:00-05:00`,
         publisher: { "@type": "Organization", name: item.publication },
       })),
       knowsAbout: [
