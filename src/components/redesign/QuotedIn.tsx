@@ -9,8 +9,8 @@ export function QuotedIn({ detailed = false }: { detailed?: boolean }) {
       <aside aria-labelledby="home-quoted-in" className="mx-auto max-w-[1520px] px-6 py-10 md:px-10">
         <div className="border-t-4 border-cognac bg-paper px-5 py-6 sm:px-8 md:py-8">
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-            <h2 id="home-quoted-in" className="text-4xl leading-none uppercase md:text-5xl">Quoted in the press</h2>
-            <Link href="/about/hassan#hassan-press" className="font-sans text-sm font-semibold text-cognac underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">See all press mentions <span aria-hidden="true">→</span></Link>
+            <h2 id="home-quoted-in" className="text-4xl leading-none uppercase md:text-5xl">Quoted in</h2>
+            <Link href="/about/hassan#hassan-press" className="font-sans text-sm font-semibold text-cognac underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">See all</Link>
           </div>
           <ul className="mt-6 grid divide-y divide-black/15 border-y border-black/20 lg:grid-cols-3 lg:divide-x lg:divide-y-0">
             {items.map(item => (
