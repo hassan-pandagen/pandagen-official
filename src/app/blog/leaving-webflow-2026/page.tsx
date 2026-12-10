@@ -15,7 +15,7 @@ import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
@@ -290,7 +290,7 @@ export default function LeavingWebflow2026Page() {
                         </BlogText>
 
                         <BlogText>
-                            Second, Webflow simplified its Site plans beginning May 13, 2026. CMS and Business were combined into a Premium plan. Webflow&apos;s current help documentation lists Premium at $25 per month when billed yearly or $39 when billed monthly, with 20,000 CMS items. Existing Business sites moving to Premium receive 50 GB of included bandwidth, and eligible sites can add more. Transition dates depend on the account, workspace type, renewal, and whether a billable change occurs. Your own Webflow billing screen is therefore the source of truth for the plan and effective date that apply to your site. See Webflow&apos;s <a href="https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">May 2026 pricing FAQ</a> and <a href="https://webflow.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">current pricing page</a> before making a budget decision.
+                            Second, Webflow simplified its Site plans beginning May 13, 2026. CMS and Business were combined into a Premium plan. Webflow&apos;s pricing page, read on December 5, 2026, lists Premium at $25 per month when billed yearly or $39 when billed monthly, with 20,000 CMS items. Existing Business sites moving to Premium receive 50 GB of included bandwidth, and eligible sites can add more. Transition dates depend on the account, workspace type, renewal, and whether a billable change occurs. Your own Webflow billing screen is therefore the source of truth for the plan and effective date that apply to your site. See Webflow&apos;s <a href="https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">May 2026 pricing FAQ</a> and <a href="https://webflow.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">current pricing page</a> before making a budget decision.
                         </BlogText>
 
                     <BlogQuote>
@@ -504,7 +504,7 @@ export default function LeavingWebflow2026Page() {
                         <BlogHeader>Checking Webflow&apos;s outage history</BlogHeader>
 
                         <BlogText>
-                            We counted Webflow&apos;s <a href="https://status.webflow.com/history" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">status history</a> on December 11, 2026. In the 12 months from December 11, 2025 it logged 41 incidents, and 14 of them affected hosted sites, 5 rated major. Most were fixed within a few hours (the median across all 41 was 1.9 hours), but the April 14 outage on hosted sites ran for 15.9 hours, and form notification emails failed for 24.9 hours in February and 40.3 hours in September. Most incidents say &quot;some hosted sites&quot;, so not every site went down each time. The count and script are in our <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">public dataset</a>.
+                            We counted Webflow&apos;s <a href="https://status.webflow.com/history" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">status history</a> on December 11, 2026. In the 12 months from December 11, 2025 it logged 41 incidents. 14 of them affected hosted sites, and Webflow rated 5 of those 14 &quot;major&quot;, its second-highest impact level after &quot;critical&quot;. Most incidents were fixed within a few hours (the median across all 41 was 1.9 hours), but the April 14 outage on hosted sites ran for 15.9 hours. A further 5 incidents delayed form notification emails, and two of them, both rated critical, lasted 24.9 hours in February and 40.3 hours in September. Most incidents say &quot;some hosted sites&quot;, so not every site went down each time. The count and script are in our <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">public dataset</a>.
                         </BlogText>
 
                     <BlogQuote>
@@ -587,10 +587,6 @@ export default function LeavingWebflow2026Page() {
                         <BlogText>
                             In our view there are three realistic destinations, and each answers a different row of that table. <strong>Framer</strong> keeps visual autonomy and suits designers, but it&apos;s another managed platform, so the portability and cost rows look much the same afterwards. <strong>AI-assisted custom code</strong> (tools such as Cursor or Claude Code) gets a first version up fast, but someone still has to own updates, hosting, monitoring and the second year of changes. A <strong>headless CMS with a custom front end</strong> is the heaviest build, and it pays off when a team publishes constantly and the site works more like an application than a brochure.
                         </BlogText>
-                        <InsightBox variant="info">
-                            <strong>None of this means Webflow is finished.</strong> These questions are about your
-                            site, not the company. If your current setup meets your exit criteria, stay.
-                        </InsightBox>
 
                         <BlogHeader>How to move off Webflow without losing search traffic</BlogHeader>
 
@@ -632,7 +628,7 @@ export default function LeavingWebflow2026Page() {
                         </BlogText>
 
                         <BlogText>
-                            Small, content-light sites move quickly. Ecommerce, memberships, localization, large CMS archives, regulated data and several approvers all add time, so ask for a phased plan with its assumptions written down.
+                            In our view, small, content-light sites move quickly. Ecommerce, memberships, localization, large CMS archives, regulated data and several approvers all add time, so ask for a phased plan with its assumptions written down.
                         </BlogText>
 
                         <div className="rounded-2xl border border-stone-200 bg-stone-50 p-6">

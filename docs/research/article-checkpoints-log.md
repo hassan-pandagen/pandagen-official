@@ -557,6 +557,7 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
   - FAQs: "still relevant", "enterprise vs DXP" and "professional vs in-house" added. The cost answer is now 2 sentences and points to the cost guide. The SEO answer is labelled as our view, the timeline answer no longer says "weeks rather than months", and the Vercel FAQ was removed. That leaves 9 FAQs, and all 9 match the schema.
   - dateModified and lastModified set to 11 Dec.
 - **Added the same day:** a count of Webflow's status history (41 incidents in 12 months, 14 on hosted sites, 5 of them major; dataset in docs/research/datasets/webflow-status-2026-12). readTime set to 14 min.
+- **tothbot second pass (11 Dec):** the outage line now says the 5 major incidents are among the 14 on hosted sites, and that "major" is Webflow's label. It also counts the 5 form-email incidents. Premium price dated "read December 5, 2026". "In our view" added to the timeline line. The "Webflow is finished" box was cut. All 9 FAQs match the server HTML. Judge over 90 days on "webflow alternatives", "leaving webflow" and the new FAQ queries, not "webflow migration cost".
 - **Not done:** no paid code-export test.
 - **Check back:** 25 Dec and 8 Jan 2027, then 90 days against this baseline. Request indexing after the push.
 
