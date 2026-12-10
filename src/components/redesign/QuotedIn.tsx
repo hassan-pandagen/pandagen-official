@@ -7,16 +7,19 @@ export function QuotedIn({ detailed = false }: { detailed?: boolean }) {
     // Homepage version: outlet, date and the real headline, plus the disclosure line.
     return (
       <aside aria-labelledby="home-quoted-in" className="mx-auto max-w-[1520px] px-6 py-10 md:px-10">
-        <div className="border-y border-black/15 py-6">
-          <div className="flex flex-wrap items-baseline gap-x-6 gap-y-2">
-            <h2 id="home-quoted-in" className="text-xs font-bold uppercase tracking-widest">Quoted in</h2>
-            <Link href="/about/hassan#hassan-press" className="text-sm text-cognac underline underline-offset-4 md:ml-auto">See all</Link>
+        <div className="border-t-4 border-cognac bg-paper px-5 py-6 sm:px-8 md:py-8">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+            <h2 id="home-quoted-in" className="text-4xl leading-none uppercase md:text-5xl">Quoted in the press</h2>
+            <Link href="/about/hassan#hassan-press" className="font-sans text-sm font-semibold text-cognac underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">See all press mentions <span aria-hidden="true">→</span></Link>
           </div>
-          <ul className="mt-4 grid gap-4 md:grid-cols-3">
+          <ul className="mt-6 grid divide-y divide-black/15 border-y border-black/20 lg:grid-cols-3 lg:divide-x lg:divide-y-0">
             {items.map(item => (
-              <li key={item.id}>
-                <p className="text-sm font-semibold">{item.publication} <span aria-hidden="true">&middot;</span> <time dateTime={item.published}>{item.dateLabel}</time></p>
-                <a href={item.url} className="mt-1 block underline decoration-black/30 underline-offset-4 hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-4">{item.title}</a>
+              <li key={item.id} className="py-5 lg:px-6 lg:first:pl-0 lg:last:pr-0">
+                <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1 font-sans">
+                  <span className="text-sm font-bold text-cognac">{item.publication}</span>
+                  <time className="text-xs" dateTime={item.published}>{item.dateLabel}</time>
+                </p>
+                <a href={item.url} className="mt-2 block w-fit text-balance font-serif text-2xl leading-tight underline decoration-black/30 decoration-1 underline-offset-4 hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-4">{item.title}</a>
               </li>
             ))}
           </ul>
