@@ -218,8 +218,9 @@ export default function WordPressAiSecurityRiskPage() {
                         AI Engine version 4.0.0, released December 10, 2026, and 90,000-plus active installations when
                         read on December 11, 2026. That installation figure is not the number of vulnerable, exposed or
                         compromised sites. Between October 9 and December 5, 2026, 15 new advisories were published for
-                        the plugin: 7 missing permission checks, 5 cross-site scripting, 1 cross-site request forgery
-                        (the highest score, CVSS 8.8, fixed in 3.8.9), 1 path traversal and 1 limited file upload. All 15
+                        the plugin: 7 missing permission checks, 5 cross-site scripting, 1 path traversal, 1 limited file
+                        upload and 1 cross-site request forgery. That cross-site request forgery flaw had the highest
+                        score of the 15 (CVSS 8.8) and was fixed in 3.8.9. All 15
                         are fixed in 3.9.8 or earlier, so a site on 4.0.0 has every published fix. The count and script
                         are in our{" "}
                         <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/ai-engine-advisories-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">public dataset</a>.
@@ -242,11 +243,13 @@ export default function WordPressAiSecurityRiskPage() {
                         ))}
                     </div>
 
-                    <BlogHeader id="anthropic-core-reports">October update: Anthropic credited for core reports</BlogHeader>
+                    <BlogHeader id="anthropic-core-reports">Anthropic credited for two WordPress core reports</BlogHeader>
                     <BlogText>
                         WordPress credits Anthropic for two reports in its{' '}
                         <a href="https://wordpress.org/news/2026/10/wordpress-7-1-4/" className="text-cognac hover:underline">28 October 2026 security release</a>.
-                        These concern core privacy-removal requests and user logins, rather than the AI Engine plugin.
+                        These concern core privacy-removal requests and user logins, rather than the AI Engine plugin,
+                        and the fixes are in WordPress 7.1.4 and every later release, including 7.1.5 (18 November)
+                        and 7.2 (8 December).
                         The announcement names the reporter but does not describe the tools used or the time taken
                         to find the issues. Our{' '}
                         <Link href="/blog/wordpress-plugin-security-2026#wordpress-7-1-4" className="text-cognac hover:underline">core security update and checklist</Link>{' '}
@@ -268,8 +271,11 @@ export default function WordPressAiSecurityRiskPage() {
                     <BlogText>
                         The following entries are a July 24, 2026 snapshot of public Wordfence records. They are examples,
                         not a complete replacement for a current vulnerability scan, and newer advisories have been
-                        published since (see the box above). Read the authoritative record
-                        before acting because affected versions, conditions and remediation can differ.
+                        published since (see the box above). All five below are fixed in 3.6.2 or earlier, so any
+                        site on 3.9.8 or later has those fixes, and the{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/ai-engine-advisories-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">December 11 dataset</a>{" "}
+                        lists the 15 published since. Read the authoritative record before acting because affected
+                        versions, conditions and remediation can differ.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[1100px] border-collapse text-left text-sm">
@@ -491,14 +497,8 @@ export default function WordPressAiSecurityRiskPage() {
                         reach, how it handles data, how fast it has to be, or who owns it. Migrating brings its own
                         risks to your data, your search traffic, who has access, and the switchover itself, so it needs
                         a signed scope and an agreed way to sign it off. It is
-                        not an automatic response to one patched CVE. If the conversation gets that far, our{" "}
-                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline">WordPress migration service</Link>{" "}
-                        describes the scope, the inputs behind a figure are in{" "}
-                        <Link href="/blog/wordpress-migration-cost" className="text-cognac hover:underline">WordPress migration cost</Link>, the
-                        technical sequence is in{" "}
-                        <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="text-cognac hover:underline">how to migrate WordPress to Next.js</Link>, and
-                        the search risk is addressed in{" "}
-                        <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline">will migrating hurt my SEO</Link>.
+                        not an automatic response to one patched CVE. The technical steps are in{" "}
+                        <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="text-cognac hover:underline">how to migrate WordPress to Next.js</Link>.
                     </BlogText>
 
                     <BlogHeader id="checklist">WordPress AI security review checklist</BlogHeader>
