@@ -54,6 +54,11 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 14. how-to-fix-slow-wordpress
 15. shopify-dawn-theme-slow
 
+**Does first-party data help? (set 11 Dec, judge at the 90-day checks)**
+- The test: compare pages that gained our own data with pages that only got rewrites, on the queries each one targeted, over equal 90-day windows. Pages with data: will-migrating-hurt-my-seo (123-URL test), wordpress-ai-security-risk-2026 (AI Engine count), leaving-webflow-2026 (outage count), cloudflare-emdash-wordpress-replacement, what-is-headless-commerce. One page proves nothing, so look for a pattern across several.
+- Every few weeks, search ChatGPT and Perplexity for each page's key numbers, for example "AI Engine 15 advisories" and "Webflow 41 incidents", and note whether our page is cited.
+- Key figures sit in plain HTML tables in the server HTML, with the dataset linked and dated. The CSV or JSON files are proof, not a traffic source. All 14 datasets carry Dataset schema from 11 Dec (src/data/datasets.ts).
+
 **New pages, after batch 1 (keyword volumes 6 Dec, seodata.dev, US):** Webflow vs WordPress (1,600 a month), Shopify cost per month (about 740), Webflow vs Wix (720), website maintenance cost (about 1,700; rewrite website-monthly-running-cost, and only once a maintenance price is on /pricing). Check that webflow-vs-custom-website doesn't already show for the Webflow comparisons first.
 
 ## Part 1: the 15 posts reworked 30 Nov to 3 Dec

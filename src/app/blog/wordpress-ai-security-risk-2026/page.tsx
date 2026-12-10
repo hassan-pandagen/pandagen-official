@@ -230,6 +230,21 @@ export default function WordPressAiSecurityRiskPage() {
                         compromised.
                     </InsightBox>
 
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200">
+                        <table className="w-full border-collapse text-left text-sm">
+                            <caption className="px-3 pt-3 text-left text-xs text-stone-500">AI Engine advisories published October 9 to December 5, 2026, by weakness type (checked December 11, 2026)</caption>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-3">Missing authorization (permission check)</td><td className="p-3 font-semibold">7</td></tr>
+                                <tr><td className="p-3">Cross-site scripting</td><td className="p-3 font-semibold">5</td></tr>
+                                <tr><td className="p-3">Cross-site request forgery (highest score, CVSS 8.8)</td><td className="p-3 font-semibold">1</td></tr>
+                                <tr><td className="p-3">Path traversal</td><td className="p-3 font-semibold">1</td></tr>
+                                <tr><td className="p-3">Limited file upload</td><td className="p-3 font-semibold">1</td></tr>
+                                <tr><td className="p-3">Total, all fixed in 3.9.8 or earlier</td><td className="p-3 font-semibold">15</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+
                     <div className="my-8 grid gap-4 sm:grid-cols-4">
                         {[
                             { icon: Bot, title: "Ability", body: "What an AI client or plugin tool is allowed to do." },
