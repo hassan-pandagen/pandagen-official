@@ -556,5 +556,6 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
   - Takeaway 1 is fixed: the legacy Editor was removed on 4 Aug. "webflow migration cost" was dropped from the keywords.
   - FAQs: "still relevant", "enterprise vs DXP" and "professional vs in-house" added. The cost answer is now 2 sentences and points to the cost guide. The SEO answer is labelled as our view, the timeline answer no longer says "weeks rather than months", and the Vercel FAQ was removed. That leaves 9 FAQs, and all 9 match the schema.
   - dateModified and lastModified set to 11 Dec.
-- **Not done:** no count from Webflow's status history, and no paid code-export test.
+- **Added the same day:** a count of Webflow's status history (41 incidents in 12 months, 14 on hosted sites, 5 of them major; dataset in docs/research/datasets/webflow-status-2026-12). readTime set to 14 min.
+- **Not done:** no paid code-export test.
 - **Check back:** 25 Dec and 8 Jan 2027, then 90 days against this baseline. Request indexing after the push.

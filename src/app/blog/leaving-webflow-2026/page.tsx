@@ -241,7 +241,7 @@ export default function LeavingWebflow2026Page() {
 
                         <BlogAuthor
                             postId="leaving-webflow-2026" published="2026-04-06"
-                            readTime="17 min read"
+                            readTime="14 min read"
                             bio="Hassan is PandaCodeGen's co-founder and Lead Engineer. He scopes platform migrations around content, integrations, performance, redirects, testing, launch, and handover."
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
@@ -504,7 +504,7 @@ export default function LeavingWebflow2026Page() {
                         <BlogHeader>Checking Webflow&apos;s outage history</BlogHeader>
 
                         <BlogText>
-                            Webflow publishes a <a href="https://status.webflow.com/history" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">status and incident history</a>. It records incidents affecting hosted sites, publishing, login, and other services. Outages hurt, as these posts from the April 2026 incident show, but every host has them, so compare the plans you&apos;d actually be on.
+                            We counted Webflow&apos;s <a href="https://status.webflow.com/history" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">status history</a> on December 11, 2026. In the 12 months from December 11, 2025 it logged 41 incidents, and 14 of them affected hosted sites, 5 rated major. Most were fixed within a few hours (the median across all 41 was 1.9 hours), but the April 14 outage on hosted sites ran for 15.9 hours, and form notification emails failed for 24.9 hours in February and 40.3 hours in September. Most incidents say &quot;some hosted sites&quot;, so not every site went down each time. The count and script are in our <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">public dataset</a>.
                         </BlogText>
 
                     <BlogQuote>
@@ -518,7 +518,7 @@ export default function LeavingWebflow2026Page() {
                     <p className="text-xs text-stone-500 mt-1 mb-4">u/eweber911 · r/webflow · Apr 14, 2026 · 6 upvotes · <a href="https://www.reddit.com/r/webflow/comments/1sl9ubw/is_webflow_down_no_access_to_anything_bad_gateway/og5hi3n/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
 
                         <BlogText>
-                            Define the business requirement first: acceptable downtime, recovery target, support response, monitoring, deployment rollback, geographic needs, and any contractual service level. Then compare the exact Webflow plan with the exact target hosting plan. No host offers zero downtime, and failover across providers adds cost.
+                            Every host has outages, so compare the plan you&apos;re on with the one you&apos;d move to. Define the business requirement first: acceptable downtime, recovery target, support response, monitoring, deployment rollback, geographic needs, and any contractual service level. Then compare the exact Webflow plan with the exact target hosting plan. No host offers zero downtime, and failover across providers adds cost.
                         </BlogText>
 
                         <BlogHeader>When to stay, fix or leave Webflow</BlogHeader>
