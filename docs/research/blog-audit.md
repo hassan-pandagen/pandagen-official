@@ -35,7 +35,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 - pagepro-alternatives (258 filtered impressions, position 2 to 3, 0 clicks) is automated. Every "naturaily / pagepro / blazity alternatives" impression is desktop, spread over about 20 mostly European countries, many at position 1. That's rank tracking, not buyers. Drop it from batch 2's top 3.
 - The three biggest real gaps were already changed in batch 1: top-nextjs-agencies-2026 (313, positions 5.6 to 8.2), website-migration-cost-2026 (201, positions 7.2 to 9.9), squarespace-too-slow (197, positions 8.4 to 9.5). Judge them at the 20 and 23 Dec check-backs before touching titles again.
 - Small real candidates (30 to 50 impressions in 90 days, so small prizes): woocommerce-low-conversion-rate (position 6.3), wordpress-traffic-drop-speed (position 5.2), is-squarespace-bad-for-seo (position 9.0).
-- The AWR benchmark sheet from Steve's note isn't available to us, so no "expected clicks" figure is claimed. Every candidate above had 0 clicks.
+- Benchmarked 10 Dec against the Advanced Web Ranking web CTR figures in Steve's CTR Benchmarker sheet (position 1 30.37%, 5 3.61%, 10 0.85%), positions 1 to 20, same filters, competitor-name queries out: all 33 scored rows sit below benchmark, but the gap adds up to only about 25 clicks in 90 days. Largest: website-migration-cost-2026 about 8, top-nextjs-agencies-2026 about 6, nextjs-hosting-zero-cost about 5, squarespace-too-slow about 2; every other page 1 or less. Titles aren't the bottleneck; positions 6 to 11 are. Batch 2 is content work, not title tests.
 
 **Next: batch 2.** Pick the next 15 from Search Console (highest impressions not yet reworked), buyer pages first.
 
