@@ -65,7 +65,8 @@ const schema = {
       description: "Dillon and Jaime Lynch, owners of A Step Above Medical, review the website PandaCodeGen rebuilt for their phlebotomy and IV therapy school. Recorded December 1, 2026. The case study has the measured results: 7 website bookings in the 30 days before launch and 37 in the first 30 days after.",
       thumbnailUrl: [`https://www.pandacodegen.com${VIDEO_REVIEW.poster}`],
       contentUrl: `https://www.pandacodegen.com${VIDEO_REVIEW.src}`,
-      uploadDate: VIDEO_REVIEW.recordedOn,
+      // Google wants a full datetime with a time zone; noon US Eastern keeps it on 1 Dec everywhere.
+      uploadDate: `${VIDEO_REVIEW.recordedOn}T12:00:00-05:00`,
       duration: "PT25S",
       inLanguage: "en-US",
       transcript: VIDEO_REVIEW.transcript,
