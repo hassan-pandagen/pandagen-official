@@ -2027,15 +2027,23 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'security',
-    lastModified: "2026-10-29",
+    lastModified: "2026-12-11",
     faqs: [
       {
         question: "What are WordPress Abilities and the MCP Adapter?",
         answer: "The Abilities API lets WordPress functionality be registered in a standardized form. The official MCP Adapter can expose selected abilities as tools to AI clients. Each exposed action still needs appropriate authentication, authorization, validation, logging and a business need."
       },
       {
-        question: "Is WordPress AI safe to use?",
-        answer: "Safety depends on the installed versions, enabled capabilities, authentication, permissions, data flows and operations. Keep a current inventory, patch supported software, disable unused endpoints, use least privilege, protect and rotate secrets, monitor actions and maintain tested incident and recovery plans."
+        question: "Is it safe to connect AI to WordPress?",
+        answer: "Yes, if you keep the AI plugin updated, switch on only the AI and MCP features you use, and give AI tools the lowest role that does the job. AI Engine had 15 security advisories published between 9 October and 5 December 2026, all fixed by version 3.9.8, and the most common flaw was a missing permission check. Rotate any token an advisory says could have leaked, and log what AI tools do on the site."
+      },
+      {
+        question: "What is the latest AI Engine vulnerability?",
+        answer: "The newest advisories, published on 5 December 2026, covered cross-site scripting and a missing permission check, fixed in AI Engine 3.9.6 and 3.9.8. Version 4.0.0, released 10 December 2026, includes every published fix. Check your installed version in Plugins, then update and test before touching the live site."
+      },
+      {
+        question: "Does connecting AI to WordPress send my content to the AI provider?",
+        answer: "Usually, yes. Prompts, page content, documents and anything visitors type into an AI chatbot are sent to the model provider you connect, under that provider's retention terms. List what leaves the site and who receives it, and don't send confidential or personal data just because a plugin makes the connection easy."
       },
       {
         question: "What was the WordPress AI Engine plugin vulnerability?",
@@ -2043,7 +2051,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Did the AI Engine advisory mean 100,000 sites were hacked?",
-        answer: "No. WordPress.org's 100,000-plus figure was the plugin's active-installation band when Wordfence reported the flaw, not a count of exposed or compromised sites. The listing showed 90,000-plus on 8 October 2026. Applicability depends on version and configuration, while compromise requires site-specific evidence."
+        answer: "No. WordPress.org's 100,000-plus figure was the plugin's active-installation band when Wordfence reported the flaw, not a count of exposed or compromised sites. The listing showed 90,000-plus on 11 December 2026. Applicability depends on version and configuration, while compromise requires site-specific evidence."
       },
       {
         question: "Should I use WordPress for sites that handle sensitive data?",

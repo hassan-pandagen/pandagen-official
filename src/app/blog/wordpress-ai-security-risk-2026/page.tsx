@@ -17,9 +17,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "wordpress-ai-security-risk-2026";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "WordPress AI Plugin Security in 2026: AI Engine Advisory Guide";
+const title = "Is It Safe to Connect AI to WordPress? AI Plugin and MCP Security";
 const description =
-    "A dated guide to the AI Engine and WordPress MCP security advisories: affected setups, patching, token rotation, permissions and incident response.";
+    "Is WordPress AI safe? What 15 AI Engine advisories in two months show, how to check your version and settings, and how to lock down AI and MCP access.";
 
 export const dynamic = "force-static";
 
@@ -35,13 +35,15 @@ export const metadata: Metadata = {
         "CVE-2026-8719",
         "CVE-2025-11749",
         "WordPress AI plugin security",
+        "is it safe to connect AI to WordPress",
+        "WordPress AI privacy",
     ],
     openGraph: {
         title,
         description,
         type: "article",
         publishedTime: "2026-06-23",
-        modifiedTime: "2026-10-29",
+        modifiedTime: "2026-12-11",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wordpress-ai-security-risk-2026")],
@@ -91,7 +93,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/wordpress-ai-security-risk-2026"),
             description,
             datePublished: "2026-06-23",
-            dateModified: "2026-10-29",
+            dateModified: "2026-12-11",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -151,16 +153,17 @@ export default function WordPressAiSecurityRiskPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">WordPress security</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            WordPress AI Plugin Security: <span className="italic text-cognac">Read the Advisory Precisely</span>
+                            Is it safe to connect <span className="italic text-cognac">AI to WordPress?</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            AI and MCP features can hand out powerful control over your site. How much risk you are
-                            carrying depends on which version you have installed, which of those features you actually
-                            turned on, who can log in and what they are allowed to do, and whether anyone has been
-                            caught using the hole.
+                            Yes, if you keep the AI plugin updated, switch on only the AI and MCP features you use, and
+                            give AI tools the lowest role that does the job. The risk is real: AI Engine had 15 security
+                            advisories published between October 9 and December 5, 2026, all fixed by version 3.9.8. The
+                            most common flaw (7 of the 15) was a missing permission check, which let a logged-in user do
+                            more than their role allowed.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Advisory and plugin-directory records rechecked October 8, 2026. Security records can change after publication.
+                            Advisory and plugin-directory records rechecked December 11, 2026. Security records can change after publication.
                         </p>
                         <p className="mt-3 text-sm leading-relaxed text-stone-600">
                             Disclosure: PandaCodeGen sells migrations off WordPress, so we have a commercial interest
@@ -209,19 +212,19 @@ export default function WordPressAiSecurityRiskPage() {
                         />
                     </section>
 
-                    {/* 8 Oct 2026: this box said 3.6.2 (July 16) with 100,000-plus installs, read July 24, and that a store on the current release was clear. Newer advisories cover 3.6.2, so it no longer is. */}
+                    {/* 11 Dec 2026: this box said 3.8.4 (Oct 8) and five advisories since July 24. Rechecked with docs/research/datasets/ai-engine-advisories-2026-12. */}
                     <InsightBox variant="warning" label="This is not a compromise count">
                         The <a href="https://wordpress.org/plugins/ai-engine/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline">WordPress.org directory listing</a> showed
-                        AI Engine version 3.8.4, released October 8, 2026, and
-                        90,000-plus active installations when read on October 8, 2026. That installation figure is not
-                        the number of vulnerable, exposed or compromised sites. Every advisory in the table below is
-                        fixed in a version at or before 3.6.2, but 3.6.2 is no longer safe: Wordfence has published
-                        five more AI Engine advisories since our July 24 snapshot, the latest (CVE-2026-96561, September
-                        30) covering 3.8.0 and earlier. The directory changelog records two further security fixes in 3.8.4:
-                        permission checks for chatbot shortcode overrides and administrator-only access to the settings
-                        search endpoint. Review the current vendor release before updating; the older table is not a
-                        complete current patch checklist. Updating closes addressed paths but does not establish that
-                        a previously exposed site was never compromised.
+                        AI Engine version 4.0.0, released December 10, 2026, and 90,000-plus active installations when
+                        read on December 11, 2026. That installation figure is not the number of vulnerable, exposed or
+                        compromised sites. Between October 9 and December 5, 2026, 15 new advisories were published for
+                        the plugin: 7 missing permission checks, 5 cross-site scripting, 1 cross-site request forgery
+                        (the highest score, CVSS 8.8, fixed in 3.8.9), 1 path traversal and 1 limited file upload. All 15
+                        are fixed in 3.9.8 or earlier, so a site on 4.0.0 has every published fix. The count and script
+                        are in our{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/ai-engine-advisories-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">public dataset</a>.
+                        Updating closes the addressed paths but doesn&apos;t prove a previously exposed site was never
+                        compromised.
                     </InsightBox>
 
                     <div className="my-8 grid gap-4 sm:grid-cols-4">

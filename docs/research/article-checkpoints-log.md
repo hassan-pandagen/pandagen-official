@@ -559,3 +559,15 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - **Added the same day:** a count of Webflow's status history (41 incidents in 12 months, 14 on hosted sites, 5 of them major; dataset in docs/research/datasets/webflow-status-2026-12). readTime set to 14 min.
 - **Not done:** no paid code-export test.
 - **Check back:** 25 Dec and 8 Jan 2027, then 90 days against this baseline. Request indexing after the push.
+
+## 11 Dec 2026: wordpress-ai-security-risk-2026
+
+- **Baseline (12 Sep to 10 Dec 2026):** 2 clicks, 543 impressions, average position 9.2. Submitted and indexed, last crawled 8 Dec. Most impressions come from anonymised queries. The named ones: "wordpressaiplugin" (7 impressions, position 16.9), "is it safe to connect ai to wordpress" (3, 10.7), "how to secure wordpress when using ai automation" (2, 24), "wordpress ai privacy" (2, 13). US volumes: wordpress ai 880, ai wordpress 720, wordpress ai plugin 110. No data for "is wordpress ai safe" or "wordpress mcp".
+- **Fresh data:** the AI Engine records were two months old. A recheck on 11 Dec found version 4.0.0 (10 Dec) and 15 new advisories between 9 Oct and 5 Dec, all fixed by 3.9.8. Dataset: docs/research/datasets/ai-engine-advisories-2026-12.
+- **Changes:**
+  - Title and H1 are now "Is it safe to connect AI to WordPress?", with the answer first and the advisory count in the opening.
+  - The warning box was rewritten with the 11 Dec figures, and the recheck date updated.
+  - FAQs: "Is WordPress AI safe to use?" became "Is it safe to connect AI to WordPress?", now answered first with the count. Added "What is the latest AI Engine vulnerability?" and "Does connecting AI to WordPress send my content to the AI provider?". All 7 match the schema.
+  - dateModified and lastModified set to 11 Dec.
+- **Not done:** the July 24 advisory table is kept as dated examples, and the body sections are unchanged. No tothbot review yet.
+- **Check back:** 25 Dec and 8 Jan 2027, then 90 days against this baseline. Request indexing after the push.
