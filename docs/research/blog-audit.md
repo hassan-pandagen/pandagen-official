@@ -31,6 +31,12 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 
 **17 Dec plan for class-registration-software-vs-custom-booking-system (locked until then):** impressions went from 1 (23-29 Nov) to 299 (30 Nov-6 Dec) after the 3 Dec rework, position 30.3, 0 clicks. If it's still on page 2-3 on 17 Dec: say which of the 7 tools have a free plan and its limits; add a dated price row per tool and where to read reviews; turn the long queries (vendor support, calendar-year setup) into FAQs.
 
+**CTR check, 10 Dec 2026 (Search Console 9 Sep to 8 Dec).** Filters: brand queries out, search operators and `site.vercel.com` rows out, queries over 7 words out, under 30 impressions per query out, positions 1 to 10 only. Of 2,328 page and query rows, 24 survived. Result: no page is a clean title test today.
+- pagepro-alternatives (258 filtered impressions, position 2 to 3, 0 clicks) is automated. Every "naturaily / pagepro / blazity alternatives" impression is desktop, spread over about 20 mostly European countries, many at position 1. That's rank tracking, not buyers. Drop it from batch 2's top 3.
+- The three biggest real gaps were already changed in batch 1: top-nextjs-agencies-2026 (313, positions 5.6 to 8.2), website-migration-cost-2026 (201, positions 7.2 to 9.9), squarespace-too-slow (197, positions 8.4 to 9.5). Judge them at the 20 and 23 Dec check-backs before touching titles again.
+- Small real candidates (30 to 50 impressions in 90 days, so small prizes): woocommerce-low-conversion-rate (position 6.3), wordpress-traffic-drop-speed (position 5.2), is-squarespace-bad-for-seo (position 9.0).
+- The AWR benchmark sheet from Steve's note isn't available to us, so no "expected clicks" figure is claimed. Every candidate above had 0 clicks.
+
 **Next: batch 2.** Pick the next 15 from Search Console (highest impressions not yet reworked), buyer pages first.
 
 **New pages, after batch 1 (keyword volumes 6 Dec, seodata.dev, US):** Webflow vs WordPress (1,600 a month), Shopify cost per month (about 740), Webflow vs Wix (720), website maintenance cost (about 1,700; rewrite website-monthly-running-cost, and only once a maintenance price is on /pricing). Check that webflow-vs-custom-website doesn't already show for the Webflow comparisons first.
