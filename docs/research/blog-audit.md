@@ -37,7 +37,22 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 - Small real candidates (30 to 50 impressions in 90 days, so small prizes): woocommerce-low-conversion-rate (position 6.3), wordpress-traffic-drop-speed (position 5.2), is-squarespace-bad-for-seo (position 9.0).
 - Benchmarked 10 Dec against the Advanced Web Ranking web CTR figures in Steve's CTR Benchmarker sheet (position 1 30.37%, 5 3.61%, 10 0.85%), positions 1 to 20, same filters, competitor-name queries out: all 33 scored rows sit below benchmark, but the gap adds up to only about 25 clicks in 90 days. Largest: website-migration-cost-2026 about 8, top-nextjs-agencies-2026 about 6, nextjs-hosting-zero-cost about 5, squarespace-too-slow about 2; every other page 1 or less. Titles aren't the bottleneck; positions 6 to 11 are. Batch 2 is content work, not title tests.
 
-**Next: batch 2.** Pick the next 15 from Search Console (highest impressions not yet reworked), buyer pages first.
+**Batch 2 (picked 10 Dec, Search Console 8 Sep to 7 Dec, buyer pages first).** Done marks the posts reworked, with their commits in article-checkpoints-log.md.
+1. pagepro-alternatives: left as is (automated impressions), recheck 23 Dec
+2. leaving-webflow-2026: done 11 Dec
+3. wordpress-ai-security-risk-2026: done 11 Dec
+4. will-migrating-hurt-my-seo: done 10 Dec
+5. squarespace-migration-cost: done 11 Dec
+6. best-website-builder-for-gohighlevel-agencies
+7. website-redesign-cost
+8. webflow-migration-cost (now owns "webflow migration cost"; leaving-webflow links to it)
+9. top-custom-web-development-agencies-usa-2026
+10. meta-conversions-api-setup-cost
+11. shopify-headless
+12. elementor-kills-seo
+13. webflow-user-accounts-sunset-date-2026 (check dates aren't stale)
+14. how-to-fix-slow-wordpress
+15. shopify-dawn-theme-slow
 
 **New pages, after batch 1 (keyword volumes 6 Dec, seodata.dev, US):** Webflow vs WordPress (1,600 a month), Shopify cost per month (about 740), Webflow vs Wix (720), website maintenance cost (about 1,700; rewrite website-monthly-running-cost, and only once a maintenance price is on /pricing). Check that webflow-vs-custom-website doesn't already show for the Webflow comparisons first.
 

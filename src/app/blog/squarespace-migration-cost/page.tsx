@@ -48,7 +48,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-09",
-        modifiedTime: "2026-10-08T00:00:00-05:00",
+        modifiedTime: "2026-12-11T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/squarespace-migration-cost")],
@@ -90,7 +90,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/squarespace-migration-cost"),
             description,
             datePublished: "2026-04-09",
-            dateModified: "2026-10-08T00:00:00-05:00",
+            dateModified: "2026-12-11T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -157,18 +157,18 @@ export default function SquarespaceMigrationCostPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Squarespace migration</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Squarespace Migration Cost in 2026: <span className="italic text-cognac">Scope Before Price</span>
+                            How much does it cost to <span className="italic text-cognac">migrate from Squarespace?</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            How many pages you have is only the first thing that matters. The cost depends on
-                            how many kinds of content there are, how much of the design has to be rebuilt,
-                            whether you sell or take bookings, whether you have members, what your forms do,
-                            what has to keep talking to what, how much work protecting your search traffic
-                            takes, how much data has to move, how you sign it off, and how you intend to run
-                            the site afterwards. Our own terms, so you can check them against any quote: from $1,500 at a fixed price agreed before we start, no minimum project size, and the code, design files and accounts are yours at the end.
+                            Our fixed prices start at $1,500 for a small presentation site, $3,500 for a larger
+                            marketing site with a CMS, and $5,000 for stores or sites that connect several systems.
+                            What moves a Squarespace site up a tier is what Squarespace won&apos;t export: store,
+                            portfolio, album and index pages aren&apos;t in its export file, and product images
+                            don&apos;t come with the product CSV, so those parts are rebuilt by hand. Page count
+                            matters less than the kinds of pages you have.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 8, 2026 against current Squarespace and Google documentation.
+                            Squarespace export rules checked October 20, 2026; pricing and terms checked December 11, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -177,18 +177,6 @@ export default function SquarespaceMigrationCostPage() {
                     </header>
 
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="squarespace-migration-cost" published="2026-04-09" readTime="11 min read" />
-
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">PandaCodeGen planning tiers</h2>
-                        <BlogList
-                            items={[
-                                "Starter from $1,500 for a small, well-defined presentation-site scope.",
-                                "Growth from $3,500 for a broader marketing site with agreed CMS and integration needs.",
-                                "Scale from $5,000 for bigger sites, shops or anything connecting several systems. Above that is priced on its own.",
-                                "Your written quote sets the final price, what you get, and what is not included.",
-                            ]}
-                        />
-                    </section>
 
                     <div className="my-8 grid gap-4 sm:grid-cols-4">
                         {[
@@ -205,7 +193,7 @@ export default function SquarespaceMigrationCostPage() {
                         ))}
                     </div>
 
-                    <BlogHeader>1. Inventory what Squarespace will not export</BlogHeader>
+                    <BlogHeader>What Squarespace lets you export</BlogHeader>
                     <BlogText>
                         Squarespace exports certain content to a WordPress-format XML file, not a complete portable
                         copy of the site. Its current guidance lists layout pages, one blog and selected blocks as
@@ -233,9 +221,9 @@ export default function SquarespaceMigrationCostPage() {
                         covers the requirements that decide whether to move at all.
                     </BlogText>
 
-                    <BlogHeader>2. Price page systems, not raw page count</BlogHeader>
+                    <BlogHeader>What sets the price of a Squarespace migration</BlogHeader>
                     <BlogText>
-                        Five drivers set the price, and each one has to be evidenced rather than asserted. Templates are priced from an annotated route and component inventory, content from a field map with an exception count, features from accepted requirements and workflow tests, integrations from a data-flow and responsibility map, and quality from an acceptance matrix with a named test profile. The third column is the point of the table.
+                        Five things set the price. For each one, the right-hand column shows what a quote should be based on, so you can tell a priced scope from a guess.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[780px] border-collapse text-left text-sm">
@@ -262,7 +250,7 @@ export default function SquarespaceMigrationCostPage() {
                         How many pages you have is the wrong first question. What kind of pages they are is the right one.
                     </BlogQuote>
 
-                    <BlogHeader>3. Know what pushes a Squarespace move to the top of its range</BlogHeader>
+                    <BlogHeader>What makes a Squarespace migration cost more</BlogHeader>
                     <BlogText>
                         Two sites with the same page count can be very different projects. These are the drivers that
                         move a Squarespace migration up a tier, and each one should appear in the inventory before a
@@ -278,7 +266,19 @@ export default function SquarespaceMigrationCostPage() {
                         ]}
                     />
 
-                    <BlogHeader>4. Decide honestly whether to stay</BlogHeader>
+                    <BlogHeader>Moving to WordPress, Shopify or custom code</BlogHeader>
+                    <BlogText>
+                        Where you&apos;re going changes how much carries over. To <strong>WordPress</strong>, Squarespace&apos;s
+                        export is already in WordPress format, so layout pages and one blog import directly, but album,
+                        cover, index, portfolio and store pages don&apos;t come across (<a href="https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Squarespace export guide</a>).
+                        To <strong>Shopify</strong>, products export to a CSV file, up to 10,000 of them, but without featured
+                        images, variant images, image alt text or customer reviews, so those are re-attached by hand (<a href="https://support.squarespace.com/hc/en-us/articles/360000694948-Export-products-to-a-csv" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>product export guide</a>).
+                        To <strong>custom code</strong>, there&apos;s no shortcut: Squarespace&apos;s developer APIs cover
+                        commerce data such as products, orders and inventory, with no API for pages or content (<a href="https://developers.squarespace.com/commerce-apis/overview" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Commerce APIs overview</a>),
+                        so content moves through the export file plus a crawl of the live site.
+                    </BlogText>
+
+                    <BlogHeader>Should you stay on Squarespace?</BlogHeader>
                     <BlogText>
                         A renewal increase, a disappointing mobile score or a feature you cannot reach is a prompt to
                         run the numbers. On its own it is not a reason to rebuild. Staying put is the right answer more
@@ -294,9 +294,9 @@ export default function SquarespaceMigrationCostPage() {
                         ]}
                     />
 
-                    <BlogHeader>5. Preserve search signals without promising rankings</BlogHeader>
+                    <BlogHeader>Keeping your Google rankings when you leave Squarespace</BlogHeader>
                     <BlogText>
-                        Six controls protect search visibility across a Squarespace migration, and the first two carry most of the weight: keep existing URLs where practical, and map every changed one to a relevant destination with a permanent redirect tested on the new host. Google warns that significant moves can cause temporary ranking fluctuations while URLs are recrawled and reindexed, so no agency can guarantee unchanged rankings, complete reindexing or a fixed recovery date.
+                        Six controls protect search visibility across a Squarespace migration, and the first two carry most of the weight: keep existing URLs where practical, and map every changed one to a relevant destination with a permanent redirect tested on the new host. On Squarespace that matters more than usual, because its collection prefixes (such as /blog/post-name or /shop/p/product-name) are built into the URLs.
                     </BlogText>
                     <BlogList
                         items={[
@@ -309,15 +309,13 @@ export default function SquarespaceMigrationCostPage() {
                         ]}
                     />
                     <BlogText>
-                        Google warns that significant moves can cause temporary ranking fluctuations while URLs are
-                        recrawled and reindexed. No agency can guarantee unchanged rankings, complete reindexing or a
-                        fixed recovery date. We go through that period in more detail in{" "}
+                        Google says rankings can fluctuate for a while after a move as pages are recrawled. We go through that period in more detail in{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className={inlineLinkClass}>what a migration does to search visibility</Link>,
                         and the platform-side controls in{" "}
                         <Link href="/blog/is-squarespace-bad-for-seo" className={inlineLinkClass}>what Squarespace gives you to work with for SEO</Link>.
                     </BlogText>
 
-                    <BlogHeader>6. Include launch risk and continuity</BlogHeader>
+                    <BlogHeader>Launch, downtime and moving your domain</BlogHeader>
                     <BlogText>
                         A parallel build can reduce disruption, but “zero downtime” is an outcome claim, not a planning
                         step. Plan the domain switch and how to restore the previous site if needed. During launch, check that pages open, forms reach your inbox, checkout works and tracking still records the agreed events. See where launch fits in the wider schedule in{" "}
@@ -351,7 +349,7 @@ export default function SquarespaceMigrationCostPage() {
                         .com and a .io are not the same line item, and a range copied from a summary is not a quote.
                     </BlogText>
 
-                    <BlogHeader>7. Include current and future vendor cost</BlogHeader>
+                    <BlogHeader>Running costs before and after the move</BlogHeader>
                     <BlogText>
                         Squarespace plan families and features can differ by account and region, so read your own account rather than a published summary. Transaction and
                         processing fees also vary by plan, product type, payment method and country. Use the account&apos;s
@@ -359,21 +357,20 @@ export default function SquarespaceMigrationCostPage() {
                         search, monitoring, security, backups and maintenance.
                     </BlogText>
 
-                    <BlogHeader>8. Define PandaCodeGen commercial terms correctly</BlogHeader>
+                    <BlogHeader>What our quote includes</BlogHeader>
                     <BlogText>
-                        Your written quote controls all of this. What follows is the starting position, not the contract. Paying 30% up front and 70% on delivery is the usual split rather than the only one, refunds attach to failure to deliver signed scope rather than to a change of preference, and support days apply only where the accepted terms record them. Anything not written down is not included.
+                        Your written quote is the contract. This is where it usually starts, and anything not written down isn&apos;t included.
                     </BlogText>
                     <BlogList
                         items={[
                             "A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed.",
-                            "A refund applies according to the accepted contract when PandaCodeGen fails to deliver the signed scope, not merely because preferences change.",
-                            "Refund timing is contract-specific; PandaCodeGen normally initiates an approved refund promptly and publishes an outside expectation of 10 to 12 business days for bank processing.",
+                                                        "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days.",
                             "Where your quote includes it, Starter comes with 15 working days of fixes after launch, and Growth and Scale come with 30.",
                             "Minor accepted fixes can be included; new or expanded scope follows written change control and agreed pricing.",
                         ]}
                     />
 
-                    <BlogHeader>9. Define performance acceptance</BlogHeader>
+                    <BlogHeader>Speed targets in our contract</BlogHeader>
                     <BlogText>
                         Where contracted, PandaCodeGen targets a 90-plus <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> score for agreed representative
                         pages under recorded mobile and desktop profiles, using three consecutive tests per page and
@@ -388,7 +385,7 @@ export default function SquarespaceMigrationCostPage() {
                         <Link href="/blog/how-to-speed-up-your-website" className={inlineLinkClass}>method for speeding up a website</Link>.
                     </BlogText>
 
-                    <BlogHeader>10. Compare ownership and handoff</BlogHeader>
+                    <BlogHeader>Who owns the site afterwards</BlogHeader>
                     <BlogText>
                         Client content and data remain the client&apos;s. Rights in fully paid custom deliverables,
                         PandaCodeGen&apos;s reusable and pre-existing tools, and third-party components are defined in the
@@ -398,7 +395,7 @@ export default function SquarespaceMigrationCostPage() {
                         <Link href="/blog/do-you-own-your-website" className={inlineLinkClass}>do you actually own your website</Link>.
                     </BlogText>
 
-                    <BlogHeader>11. Build a TCO scenario, not a payback promise</BlogHeader>
+                    <BlogHeader>Comparing the cost of staying with the cost of moving</BlogHeader>
                     <BlogText>
                         There is no universal second-year payback, so what you build is a scenario with visible inputs rather than a promise with a number on it. Six inputs go in, and two of them are the ones people leave out: internal time, and a risk range for schedule, data, SEO, integrations and adoption. Report measured post-launch benefits without assuming causation.
                     </BlogText>
@@ -421,7 +418,7 @@ export default function SquarespaceMigrationCostPage() {
                         <Link href="/services/squarespace" className={inlineLinkClass}>Squarespace migration service page</Link>.
                     </BlogText>
 
-                    <BlogHeader>12. Ask these before you sign anything</BlogHeader>
+                    <BlogHeader>Questions to ask before you sign</BlogHeader>
                     <BlogText>
                         Two quotes are only comparable once both providers have priced the same inventory. Normalize the scope first, then compare the numbers: a higher quote often describes more of the work rather than more margin, and a lower one frequently has not found the work yet. Six questions expose the difference.
                     </BlogText>
@@ -435,10 +432,6 @@ export default function SquarespaceMigrationCostPage() {
                             "Who monitors crawl, index and error behavior after launch, for how long, and what triggers a rollback?",
                         ]}
                     />
-                    <BlogText>
-                        Two quotes are only comparable once both providers have priced the same inventory. Normalize the scope first, then compare the numbers. A higher quote often describes more of the work rather
-                        than more margin, and a lower one frequently has not found the work yet.
-                    </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <ReceiptText className="mb-4 h-7 w-7 text-amber-300" />

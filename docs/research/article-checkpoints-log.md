@@ -572,3 +572,16 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
   - dateModified and lastModified set to 11 Dec.
 - **tothbot pass (11 Dec):** the CVSS 8.8 flaw is now named as the cross-site request forgery item. The July table says all five are fixed in 3.6.2 or earlier and links the new dataset. The 5 Dec advisories are confirmed fixed in 3.9.6 and 3.9.8 (from the feed's "fixed in" versions). The Anthropic core note now says the fixes are in 7.1.4 and later (7.1.5 on 18 Nov, 7.2 on 8 Dec). The mid-page migration links are cut to one guide link, leaving one CTA, after the FAQ. Search Console shows no overlap with the plugin-security posts on AI queries. All 7 FAQs match the server HTML. Judge on "is it safe to connect ai to wordpress" and the privacy queries.
 - **Check back:** 25 Dec and 8 Jan 2027, then 90 days against this baseline. Request indexing after the push.
+
+## 11 Dec 2026: squarespace-migration-cost
+
+- **Baseline (12 Sep to 10 Dec 2026):** 0 clicks, 221 impressions, average position 9.0. Submitted and indexed, last crawled 27 Sep. Named queries: "how much do migration services cost to move from squarespace to a visual no-code builder?" (27 impressions, position 6.1; website-migration-cost-2026 also shows for it at 2.4), "squarespace enterprise migration" (17, 18), "squarespace price increase" (3, 19.7). US volumes: squarespace to shopify 320, transfer squarespace to wordpress 260, export squarespace website 170, squarespace price increase 140, squarespace to wordpress 110.
+- **Changes:**
+  - The H1 is now the question, answered first with our published tiers. What doesn't export explains why sites move up a tier. The duplicate tiers box was cut.
+  - The numbered, writer-style headings were renamed as questions and statements a reader searches for.
+  - New section "Moving to WordPress, Shopify or custom code", from three dated Squarespace sources already in spec-facts: the export scope, the product CSV limits, and the Commerce APIs (no content API).
+  - **Refund line corrected.** It said 10 to 12 business days. It now uses the standard line: 100% refund of fees paid for signed scope not delivered, started within 4 to 5 business days.
+  - Cut a repeated no-guarantee sentence and a duplicated closing paragraph. The header date line was made accurate.
+  - FAQs: the cost answer now gives the tiers plus what doesn't export, and the timeline answer no longer claims "three to eight weeks". The PageSpeed FAQ (off-intent) was replaced with "How do I move from Squarespace to Shopify?", and the export question was renamed for the export searches. All 9 match the schema.
+  - dateModified and lastModified set to 11 Dec.
+- **Check back:** 25 Dec and 8 Jan 2027, then 90 days. Request indexing after the push.
