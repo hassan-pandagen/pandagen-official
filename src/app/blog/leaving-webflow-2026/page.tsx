@@ -42,14 +42,15 @@ export const metadata: Metadata = {
         "webflow problems 2026",
         "webflow bandwidth limit",
         "webflow code export limitations",
-        "webflow migration cost",
+        "is webflow still relevant",
+        "webflow alternatives",
     ],
     openGraph: {
         title: "Leaving Webflow in 2026: A Practical Decision Framework",
         description: "Decide whether to stay, optimize, or migrate using current Webflow plan terms, total cost, export constraints, performance data, and SEO migration controls.",
         type: "article",
         publishedTime: "2026-04-06",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-11",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/leaving-webflow-2026",
         images: [ogImageForPath("/blog/leaving-webflow-2026")],
@@ -71,7 +72,7 @@ const articleSchema = {
             "description": "A practical framework for deciding whether to stay on Webflow, optimize the current implementation, or plan an SEO-safe migration.",
             "image": ogImageUrlForPath("/blog/leaving-webflow-2026"),
             "datePublished": "2026-04-06T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-11T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -166,7 +167,7 @@ const articleSchema = {
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "primaryImageOfPage": { "@type": "ImageObject", "url": ogImageUrlForPath("/blog/leaving-webflow-2026") },
             "datePublished": "2026-04-06T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-11T00:00:00-05:00",
             "breadcrumb": { "@id": "https://www.pandacodegen.com/blog/leaving-webflow-2026#breadcrumb" },
             "inLanguage": "en-US",
         },
@@ -250,32 +251,20 @@ export default function LeavingWebflow2026Page() {
                         </div>
                     </header>
 
-                    <BlogText>
-                        Webflow users put the pricing and downtime frustrations into their own words on r/webflow in 2026. Every quote is reproduced as posted and links back to the thread it came from.
-                    </BlogText>
-
-                    <BlogQuote>
-                        I&apos;ve been using Webflow for years and NEVER have been able to understand the pricing models nor fully communicate to my clients which plan they needed and why. It&apos;s so convoluted and counterintuitive but it&apos;s seems the confusion is part of the business model here.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/proteanradish · r/webflow · Feb 6, 2026 · 16 upvotes · <a href="https://www.reddit.com/r/webflow/comments/1qxsin3/client_seats_and_pricing_update_webflow_just_made/o3yx308/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <BlogQuote>
-                        Webflow should credit us downtime.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/Jambajamba90 (Webflow Community MVP) · r/webflow · Apr 14, 2026 · 15 upvotes · <a href="https://www.reddit.com/r/webflow/comments/1sl9ubw/is_webflow_down_no_access_to_anything_bad_gateway/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <BlogQuote>
-                        Really screwing up our development schedule. Hired people can&apos;t continue website development because of these issues events.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/eweber911 · r/webflow · Apr 14, 2026 · 6 upvotes · <a href="https://www.reddit.com/r/webflow/comments/1sl9ubw/is_webflow_down_no_access_to_anything_bad_gateway/og5hi3n/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <div className="rounded-xl border border-stone-200 bg-stone-50 p-6 mb-10" data-speakable="true">
+                        <p className="font-semibold text-charcoal mb-3">The short answer</p>
+                        <p className="text-stone-700 leading-relaxed">
+                            Stay on Webflow if the visual editor and your current plan will still cover what you need for the next two or three years. Fix the site first if the problem is one template, one heavy asset, one script or one workflow. Plan a move when several problems stack up at once: the bill keeps climbing, you can&apos;t export what you need, it won&apos;t run the application logic you want, you have governance rules it can&apos;t meet, or it&apos;s still slow after you&apos;ve measured and optimized it.
+                        </p>
+                    </div>
 
                     <section className="mb-12 rounded-2xl border border-stone-200 bg-stone-950 p-5 text-white md:p-8" aria-label="Four controls for deciding whether to leave Webflow">
                         <div className="mb-6 flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
                             <div>
                                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-300">Migration decision controls</p>
-                                <h2 className="mt-2 text-2xl font-bold md:text-3xl">Do not migrate from one frustration.</h2>
+                                <h2 className="mt-2 text-2xl font-bold md:text-3xl">Should you leave Webflow? Four things to check</h2>
                             </div>
-                            <p className="max-w-xs text-sm leading-relaxed text-stone-300">Build the case from four connected constraints.</p>
+                            <p className="max-w-xs text-sm leading-relaxed text-stone-300">One problem on its own is rarely enough. Check all four.</p>
                         </div>
                         <div className="grid gap-3 sm:grid-cols-2">
                             {decisionSignals.map(({ icon: Icon, title, text }, index) => (
@@ -293,15 +282,8 @@ export default function LeavingWebflow2026Page() {
                         </div>
                     </section>
 
-                    <div className="rounded-xl border border-stone-200 bg-stone-50 p-6 mb-10" data-speakable="true">
-                        <p className="font-semibold text-charcoal mb-3">The short answer</p>
-                        <p className="text-stone-700 leading-relaxed">
-                            Stay on Webflow if the visual editor, the plan you are on and the features it supports will still cover what you need for the next two or three years. Fix things first if the problem is one template, one heavy asset, one script or one workflow. Start thinking about leaving when several documented problems stack up at once: the bill keeps climbing, you cannot export what you need, it will not run the application logic you want, you have governance rules it cannot meet, or it is still slow after you have properly measured and optimized it. Where custom code is the answer, PandaCodeGen builds it from $1,500 at a fixed price, has no minimum project size, and hands you code you own.
-                        </p>
-                    </div>
-
                     <div className="space-y-8">
-                        <BlogHeader>What Actually Changed in Webflow Pricing and Limits</BlogHeader>
+                        <BlogHeader>What changed in Webflow pricing and limits</BlogHeader>
 
                         <BlogText>
                             Two plan updates matter when evaluating Webflow in 2026. First, Webflow&apos;s official July 2024 plan notice changed bandwidth limits for new purchases and certain billable plan changes. Basic moved from 50 GB to 10 GB, CMS from 200 GB to 50 GB, and Business from 400 GB to 100 GB. Webflow also introduced bandwidth and CMS-item add-ons for eligible plans. The same notice explains that unchanged legacy plans were not all moved immediately, so a blanket statement that every customer lost 75 percent of bandwidth on the same day would be inaccurate. Read the <a href="https://help.webflow.com/hc/en-us/articles/33961218328595-Updates-to-our-Site-Workspace-plans-for-July-2024" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">official July 2024 plan update</a> for the transition rules.
@@ -311,6 +293,11 @@ export default function LeavingWebflow2026Page() {
                             Second, Webflow simplified its Site plans beginning May 13, 2026. CMS and Business were combined into a Premium plan. Webflow&apos;s current help documentation lists Premium at $25 per month when billed yearly or $39 when billed monthly, with 20,000 CMS items. Existing Business sites moving to Premium receive 50 GB of included bandwidth, and eligible sites can add more. Transition dates depend on the account, workspace type, renewal, and whether a billable change occurs. Your own Webflow billing screen is therefore the source of truth for the plan and effective date that apply to your site. See Webflow&apos;s <a href="https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">May 2026 pricing FAQ</a> and <a href="https://webflow.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">current pricing page</a> before making a budget decision.
                         </BlogText>
 
+                    <BlogQuote>
+                        I&apos;ve been using Webflow for years and NEVER have been able to understand the pricing models nor fully communicate to my clients which plan they needed and why. It&apos;s so convoluted and counterintuitive but it&apos;s seems the confusion is part of the business model here.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4">u/proteanradish · r/webflow · Feb 6, 2026 · 16 upvotes · <a href="https://www.reddit.com/r/webflow/comments/1qxsin3/client_seats_and_pricing_update_webflow_just_made/o3yx308/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+
                         <div className="my-6 rounded-xl border-l-4 border-cognac bg-stone-50 p-5">
                             <p className="text-xs font-bold uppercase tracking-wide text-cognac mb-2">Important distinction</p>
                             <p className="text-stone-700 leading-relaxed">
@@ -318,21 +305,11 @@ export default function LeavingWebflow2026Page() {
                             </p>
                         </div>
 
-                        <BlogHeader>Feature Deprecations Are a Planning Signal, Not a Panic Button</BlogHeader>
+                        <BlogHeader>Which Webflow features have been removed</BlogHeader>
 
                         <BlogText>
-                            Webflow announced that Logic would sunset on June 27, 2025 and User Accounts on January 29, 2026. The company said it was moving those needs to specialist partners such as Zapier, Make, Outseta, and Memberstack. These dates are documented in Webflow&apos;s <a href="https://webflow.com/updates/deprecating-logic-and-user-accounts" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">official deprecation notice</a>. User Accounts functionality and related APIs were disabled on January 29, 2026.
-                        </BlogText>
-
-                        <BlogText>
-                            A third deprecation followed those two.
-                            Webflow&apos;s <a href="https://help.webflow.com/hc/en-us/articles/48412420902675-Legacy-Editor-deprecation-FAQ" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">legacy Editor deprecation FAQ</a> confirms the legacy Editor and legacy
-                            Editor whitelabeling were removed on <strong>August 4, 2026</strong>,
-                            and that existing legacy Editor users were moved to a free client seat or a
-                            limited seat as part of the migration. If clients or non-technical colleagues used to publish
-                            through the legacy Editor, that workflow moved to seats, roles and permissions rather than
-                            vanishing, so check that each of them has the seat and role they need. The full sequence of Webflow sunsets is set out in{" "}
-                            <Link href="/blog/webflow-user-accounts-sunset-date-2026" className="text-cognac underline underline-offset-2">our guide to the User Accounts sunset and the dates around it</Link>.
+                            Webflow removed three features in 2025 and 2026. Logic ended on June 27, 2025 and User Accounts on January 29, 2026, with Webflow pointing customers to partners such as Zapier, Make, Outseta and Memberstack (<a href="https://webflow.com/updates/deprecating-logic-and-user-accounts" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">Webflow&apos;s deprecation notice</a>). The legacy Editor and its whitelabeling were removed on <strong>August 4, 2026</strong>, and its users moved to client or limited seats (<a href="https://help.webflow.com/hc/en-us/articles/48412420902675-Legacy-Editor-deprecation-FAQ" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">legacy Editor FAQ</a>). The full timeline is in{" "}
+                            <Link href="/blog/webflow-user-accounts-sunset-date-2026" className="text-cognac underline underline-offset-2">our guide to the User Accounts sunset</Link>.
                         </BlogText>
 
                         <BlogText>
@@ -350,11 +327,7 @@ export default function LeavingWebflow2026Page() {
                             </div>
                         </div>
 
-                        <BlogQuote>
-                            A feature deprecation is a planning signal, not a reason to panic and migrate overnight.
-                        </BlogQuote>
-
-                        <BlogHeader>Treat Ecommerce and Membership as Separate Architecture Decisions</BlogHeader>
+                        <BlogHeader>Webflow ecommerce and memberships after User Accounts</BlogHeader>
 
                         <BlogText>
                             An Ecommerce site should not leave Webflow because somebody encountered a cart problem on a different store. Reproduce the issue on the affected site and document the browser, device, product, variant, promotion, payment method, consent state, and network request. Confirm whether the failure comes from the Webflow feature, custom code, an app, analytics, a payment configuration, or a release. A forum report can suggest a test case, but it is not evidence that every Webflow checkout has the same defect.
@@ -368,7 +341,7 @@ export default function LeavingWebflow2026Page() {
                             Webflow publishes the numbers that decide whether its Ecommerce plans still fit, and one
                             interaction between them catches stores out. Read on Webflow&apos;s{" "}
                             <a href="https://webflow.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">pricing page</a>{" "}
-                            on August 3, 2026: Standard is $29 per month billed yearly with 500 ecommerce items and a
+                            on December 5, 2026: Standard is $29 per month billed yearly with 500 ecommerce items and a
                             2% transaction fee, Plus is $74 with 5,000 items and no transaction fee, and Advanced is
                             $212 with 15,000 items and no transaction fee, all quoted per site in USD before tax.
                         </BlogText>
@@ -405,7 +378,7 @@ export default function LeavingWebflow2026Page() {
                             </ul>
                         </div>
 
-                        <BlogHeader>How to Decide Whether Webflow Is Too Expensive</BlogHeader>
+                        <BlogHeader>Is Webflow too expensive for your site?</BlogHeader>
 
                         <BlogText>
                             "Webflow is too expensive" is not a useful conclusion until the comparison includes equivalent capabilities. A $39 Site plan and a custom application with a CMS, search, authentication, transactional email, analytics, backups, monitoring, and developer support are not substitutes at the same scope. Build a twelve-month and thirty-six-month model using the actual invoices and expected roadmap.
@@ -440,17 +413,13 @@ export default function LeavingWebflow2026Page() {
                         </div>
 
                         <BlogText>
-                            Include the migration as a one-time investment, then model recurring costs under realistic traffic and team assumptions. Do not write "unlimited" for a target service unless its current terms actually say that. Infrastructure providers meter bandwidth, requests, compute, storage, seats, or support in different ways. For example, Vercel&apos;s <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">current pricing page</a> lists Pro from $20 per month with included usage credit and usage-based charges. Its free Hobby plan is restricted to personal, non-commercial use under the <a href="https://vercel.com/legal/terms" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">current terms</a>. A revenue-generating client site should therefore be budgeted on a commercially permitted plan, not presented as free hosting.
+                            Count the migration as a one-time cost, then model the running costs on realistic traffic. Hosting isn&apos;t free for a business site either: Vercel&apos;s <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">pricing page</a> lists Pro from $20 a month plus usage, and its free Hobby plan is limited to personal, non-commercial use under the <a href="https://vercel.com/legal/terms" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">current terms</a>. For what the move itself costs, see our <Link href="/blog/webflow-migration-cost" className="text-cognac underline underline-offset-2">Webflow migration cost guide</Link>.
                         </BlogText>
 
-                        <BlogText>
-                            A migration may reduce or increase total cost depending on traffic, integrations, editorial needs, reliability requirements, and ongoing engineering. The defensible decision is the one supported by a written model, not a universal claim that custom code is always cheaper.
-                        </BlogText>
-
-                        <BlogHeader>What Webflow Code Export Does and Does Not Give You</BlogHeader>
+                        <BlogHeader>Can you export your Webflow code?</BlogHeader>
 
                         <BlogText>
-                            Webflow supports code export on paid Workspace plans. The export includes HTML, CSS, JavaScript, and assets. That is useful, but it is not a complete portable copy of every Webflow feature. According to Webflow&apos;s <a href="https://help.webflow.com/hc/en-us/articles/33961386739347-How-do-I-export-my-Webflow-site-code" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">official code export documentation</a>, CMS, User Accounts, Ecommerce databases and functionality, code components, localized content, password protection, form processing, reCAPTCHA, and site search are not included or do not function as they did on Webflow hosting.
+                            Yes, but only the front end. Code export on paid Workspace plans gives you HTML, CSS, JavaScript and assets, not a working copy of the whole site. According to Webflow&apos;s <a href="https://help.webflow.com/hc/en-us/articles/33961386739347-How-do-I-export-my-Webflow-site-code" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">official code export documentation</a>, CMS, User Accounts, Ecommerce databases and functionality, code components, localized content, password protection, form processing, reCAPTCHA, and site search are not included or do not function as they did on Webflow hosting.
                         </BlogText>
 
                         <BlogText>
@@ -478,7 +447,7 @@ export default function LeavingWebflow2026Page() {
                             </ul>
                         </div>
 
-                        <BlogHeader>Do Not Diagnose a Platform From One PageSpeed Score</BlogHeader>
+                        <BlogHeader>Is Webflow slow? Check before you blame the platform</BlogHeader>
 
                         <BlogText>
                             Webflow does not impose one universal PageSpeed ceiling, and Next.js does not guarantee a 90-plus score. Results vary by page template, device, network, images, fonts, third-party scripts, consent configuration, client-side code, and caching. A slow page can be caused by implementation choices that are fixable without a migration. A custom rebuild can also be slow if it repeats the same choices.
@@ -489,7 +458,7 @@ export default function LeavingWebflow2026Page() {
                         </BlogText>
 
                         <BlogText>
-                            Google says Core Web Vitals are used by its ranking systems, but good scores do not guarantee top rankings. Relevance, content quality, links, intent, and other signals still matter. The practical goal is a faster and more stable user experience, with any Lighthouse or PageSpeed target defined in the signed scope by page, device, test environment, and number of runs. Read Google&apos;s <a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">page experience guidance</a> before treating a score as a ranking forecast.
+                            Google uses Core Web Vitals in its ranking systems alongside relevance, content and links (<a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">page experience guidance</a>), so the goal is a faster page for visitors, not a score.
                         </BlogText>
 
                         <div className="my-6 rounded-xl border border-orange-200 bg-orange-50 p-5">
@@ -499,7 +468,7 @@ export default function LeavingWebflow2026Page() {
                             </p>
                         </div>
 
-                        <BlogHeader>Run an Evidence Sprint Before Approving a Rebuild</BlogHeader>
+                        <BlogHeader>What to check before approving a rebuild</BlogHeader>
 
                         <BlogText>
                             A short evidence sprint can prevent a team from spending migration money on the wrong problem. Give one owner access to billing, Webflow usage, Search Console, analytics, consent records, the status history, and the product roadmap. The deliverable is a decision memo with dated evidence, assumptions, and unresolved questions. It should be possible for a finance lead, marketer, editor, and engineer to review the same facts without relying on a sales presentation.
@@ -529,20 +498,30 @@ export default function LeavingWebflow2026Page() {
                         </div>
 
                         <BlogText>
-                            The result may be a migration plan, but "stay and fix these five issues" is also a successful outcome. Discovery should open the right door for the customer rather than force every Webflow review into a rebuild. If the evidence is incomplete, state what must be measured next and avoid presenting an estimate as a receipt.
+                            The answer may be a migration plan, or it may be "stay and fix these five issues". Both are good outcomes. If something couldn&apos;t be measured, write down what to measure next.
                         </BlogText>
 
-                        <BlogHeader>Use Outage History as an Operational Input</BlogHeader>
+                        <BlogHeader>Checking Webflow&apos;s outage history</BlogHeader>
 
                         <BlogText>
-                            Webflow publishes a <a href="https://status.webflow.com/history" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">status and incident history</a>. It records incidents affecting hosted sites, publishing, login, and other services. That history is useful during a risk review, but an incident count alone does not prove that every site should migrate or that another provider will never fail.
+                            Webflow publishes a <a href="https://status.webflow.com/history" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">status and incident history</a>. It records incidents affecting hosted sites, publishing, login, and other services. Outages hurt, as these posts from the April 2026 incident show, but every host has them, so compare the plans you&apos;d actually be on.
                         </BlogText>
+
+                    <BlogQuote>
+                        Webflow should credit us downtime.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4">u/Jambajamba90 (Webflow Community MVP) · r/webflow · Apr 14, 2026 · 15 upvotes · <a href="https://www.reddit.com/r/webflow/comments/1sl9ubw/is_webflow_down_no_access_to_anything_bad_gateway/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+
+                    <BlogQuote>
+                        Really screwing up our development schedule. Hired people can&apos;t continue website development because of these issues events.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4">u/eweber911 · r/webflow · Apr 14, 2026 · 6 upvotes · <a href="https://www.reddit.com/r/webflow/comments/1sl9ubw/is_webflow_down_no_access_to_anything_bad_gateway/og5hi3n/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
 
                         <BlogText>
-                            Define the business requirement first: acceptable downtime, recovery target, support response, monitoring, deployment rollback, geographic needs, and any contractual service level. Then compare the exact Webflow plan with the exact target hosting plan. A global edge network is not a zero-downtime guarantee. Multi-provider failover also adds cost and operational complexity. Reliability belongs in architecture and contract decisions, not marketing absolutes.
+                            Define the business requirement first: acceptable downtime, recovery target, support response, monitoring, deployment rollback, geographic needs, and any contractual service level. Then compare the exact Webflow plan with the exact target hosting plan. No host offers zero downtime, and failover across providers adds cost.
                         </BlogText>
 
-                        <BlogHeader>A Stay, Optimize, or Leave Webflow Framework</BlogHeader>
+                        <BlogHeader>When to stay, fix or leave Webflow</BlogHeader>
 
                         <div className="space-y-4">
                             <div className="rounded-xl border border-stone-200 p-5">
@@ -566,7 +545,7 @@ export default function LeavingWebflow2026Page() {
                             One signal is rarely enough. A low lab score may be fixable. A plan increase may still be cheaper than a rebuild. A feature gap may be solved by a well-supported app. The migration case becomes stronger when the same future requirements create cost, technical, operational, and ownership pressure at the same time.
                         </BlogText>
 
-                        <BlogHeader>Choose the Destination From Exit Criteria, Not Fashion</BlogHeader>
+                        <BlogHeader>Webflow alternatives: where to move next</BlogHeader>
 
                         <BlogText>
                             Leaving Webflow does not automatically mean Next.js, and choosing Next.js does not automatically mean Vercel or a particular CMS. A team may move to another managed visual platform, a traditional CMS, a headless CMS with a custom front end, or a commerce platform with a separate presentation layer. Start with exit criteria that explain what the new system must do better and what tradeoffs the team accepts.
@@ -606,39 +585,17 @@ export default function LeavingWebflow2026Page() {
                         </BlogText>
 
                         <BlogText>
-                            In practice most teams leaving Webflow in 2026 are choosing between three destinations,
-                            and each one answers a different row of that table. <strong>Framer</strong> is where
-                            designers most often go, because the Figma-adjacent workflow is a shorter trip than
-                            Webflow&apos;s and visual autonomy survives the move. It is another managed platform
-                            though, so the portability and cost rows read much the same afterwards: you are choosing
-                            a different vendor, not leaving the vendor model.
-                        </BlogText>
-                        <BlogText>
-                            The second is <strong>AI-assisted custom code</strong>, standing a site up quickly with
-                            tools like Cursor or Claude Code. Generating the first version is genuinely fast now. The
-                            row that catches people is reliability: <strong>producing a site and owning a maintainable
-                            one are different things</strong>, and somebody still has to hold dependency updates,
-                            hosting, monitoring and the second year of changes. That is a real option with a real
-                            owner attached, not a way to avoid having one.
-                        </BlogText>
-                        <BlogText>
-                            The third is a <strong>headless CMS with a custom front end</strong>, which is the heaviest
-                            to build and the one that answers editorial control and integrations properly when a team
-                            publishes constantly and the site is closer to an application than a brochure. It earns
-                            its cost on the rows above, or it does not earn it at all.
+                            In our view there are three realistic destinations, and each answers a different row of that table. <strong>Framer</strong> keeps visual autonomy and suits designers, but it&apos;s another managed platform, so the portability and cost rows look much the same afterwards. <strong>AI-assisted custom code</strong> (tools such as Cursor or Claude Code) gets a first version up fast, but someone still has to own updates, hosting, monitoring and the second year of changes. A <strong>headless CMS with a custom front end</strong> is the heaviest build, and it pays off when a team publishes constantly and the site works more like an application than a brochure.
                         </BlogText>
                         <InsightBox variant="info">
-                            Worth saying plainly, because the discussion around this gets loud: <strong>none of this
-                            means Webflow is finished.</strong> A platform can be a poor fit for your requirements and
-                            a good fit for plenty of others at the same time, and the questions above are about your
-                            site rather than about the company. If your exit criteria come back satisfied by what you
-                            already have, the correct answer is to stay and stop reading migration content.
+                            <strong>None of this means Webflow is finished.</strong> These questions are about your
+                            site, not the company. If your current setup meets your exit criteria, stay.
                         </InsightBox>
 
-                        <BlogHeader>How to Migrate From Webflow Without Treating SEO as a Guarantee</BlogHeader>
+                        <BlogHeader>How to move off Webflow without losing search traffic</BlogHeader>
 
                         <BlogText>
-                            A platform migration can preserve most of the existing search foundation when it is planned carefully, but no agency can guarantee unchanged rankings. Google states that site moves can create temporary ranking fluctuations while pages are recrawled and reindexed. The goal is to control avoidable technical changes, not promise that search results will never move.
+                            A move keeps most of your search traffic when every old URL reaches its matching new page and the content comes across intact. Google says rankings can fluctuate for a while during a site move as pages are recrawled. When we tested a 123-URL client migration, every old URL Google knew reached a live page with no more than one redirect; the <Link href="/blog/will-migrating-hurt-my-seo#our-migration-data" className="text-cognac underline underline-offset-2">method and data are here</Link>.
                         </BlogText>
 
                         <div className="my-6 space-y-3">
@@ -668,14 +625,14 @@ export default function LeavingWebflow2026Page() {
                             Keep the Webflow site live while testing the replacement. Agree who switches the domain, when the switch happens, which forms and pages to check, and how to restore the previous site if needed. Allow time for the new domain settings to reach visitors and check connected services after launch.
                         </BlogText>
 
-                        <BlogHeader>Timeline and Migration Cost Depend on the Inventory</BlogHeader>
+                        <BlogHeader>How long a Webflow migration takes</BlogHeader>
 
                         <BlogText>
-                            Page count alone does not define Webflow migration cost or duration. Ten application-like pages with account states, complex forms, localization, and integrations may take longer than fifty editorial pages using two repeatable templates. The estimate should be built from the URL inventory, content model, design system, interaction complexity, data volume, integrations, accessibility requirements, testing matrix, migration controls, and approval process.
+                            Page count alone doesn&apos;t set how long a Webflow migration takes. Ten application-like pages with account states, complex forms, localization, and integrations may take longer than fifty editorial pages using two repeatable templates. The estimate should be built from the URL inventory, content model, design system, interaction complexity, data volume, integrations, accessibility requirements, testing matrix, migration controls, and approval process.
                         </BlogText>
 
                         <BlogText>
-                            A useful discovery output is not a single promise such as "four weeks for every site." It is a phased plan with assumptions and dependencies. Small, content-light sites can move quickly. Ecommerce, membership, localization, large CMS archives, regulated data, and multi-team approvals add work. Review our <Link href="/blog/webflow-migration-cost" className="text-cognac underline underline-offset-2">Webflow migration cost guide</Link> for the cost drivers, then use the inventory to request an actual scope.
+                            Small, content-light sites move quickly. Ecommerce, memberships, localization, large CMS archives, regulated data and several approvers all add time, so ask for a phased plan with its assumptions written down.
                         </BlogText>
 
                         <div className="rounded-2xl border border-stone-200 bg-stone-50 p-6">
@@ -697,7 +654,7 @@ export default function LeavingWebflow2026Page() {
                             </ul>
                         </div>
 
-                        <BlogHeader>What Ownership Means After a Custom Rebuild</BlogHeader>
+                        <BlogHeader>What you own after leaving Webflow</BlogHeader>
 
                         <BlogText>
                             "You own everything" is too broad unless the contract defines everything. A common structure is that custom deliverables transfer after full payment, while the agency retains reusable internal tools, templates, and pre-existing code. The client keeps its content and business data. Third-party packages and services remain subject to their original licenses and terms.
@@ -706,31 +663,16 @@ export default function LeavingWebflow2026Page() {
                         <BlogText>
                             The strongest anti-lock-in arrangement puts the domain, hosting project, repository, CMS, analytics, email, payment, and other business accounts under client-controlled identities whenever practical. Documentation should explain deployments, environment variables, backups, integrations, billing, and recovery. If the client asks the agency to manage those accounts, the agreement should still define access, handover, and exit responsibilities.
                         </BlogText>
-
-                        <BlogText>
-                            Performance targets, refunds, payment milestones, ownership transfer, support days, and remedies should come from the signed statement of work. They should not be universal promises embedded in an educational article. A representative mobile PageSpeed target may be appropriate for one project, but its pages, environment, number of runs, exclusions, and remedy need to be written before work begins.
-                        </BlogText>
-
-                        <BlogHeader>The Practical Conclusion for Leaving Webflow in 2026</BlogHeader>
-
-                        <BlogText>
-                            Webflow remains a valid choice for teams that value visual production and fit its current plan and product boundaries. The 2024 bandwidth changes, the 2026 plan restructure, the completed Logic and User Accounts sunsets and the legacy Editor deprecation dated August 4, 2026 are real inputs, but none of them is a universal instruction to leave. Use your actual account terms, invoices, usage, field performance, roadmap, and governance requirements.
-                        </BlogText>
-
-                        <BlogText>
-                            Keep Webflow when it still does the job and a focused fix can solve the problem. Consider moving when several limits get in the way of how customers buy or staff work. Plan the content, business connections, search settings, accessibility, privacy choices, testing and support together, with a clear price and handover.
-                        </BlogText>
                     </div>
 
                     <section className="mt-12 mb-10" data-speakable="true">
                         <h2 className="text-2xl font-bold text-stone-900 mb-4">Key Takeaways</h2>
                         <ol className="list-decimal list-inside space-y-3 text-stone-700 leading-relaxed">
-                            <li><strong>Webflow changed plans and limits in 2024 and 2026, and deprecations are still landing.</strong> Check your current dashboard and official plan documentation before comparing costs, and note that the legacy Editor and its whitelabeling end on August 4, 2026.</li>
+                            <li><strong>Webflow changed plans and limits in 2024 and 2026, and deprecations are still landing.</strong> Check your current dashboard and Webflow&apos;s plan documentation before comparing costs. The legacy Editor and its whitelabeling were removed on August 4, 2026.</li>
                             <li><strong>Stay, optimize, or migrate based on several constraints.</strong> One outage, bill, or lab score is not a complete business case.</li>
                             <li><strong>Code export is not a complete application export.</strong> CMS data, Ecommerce functionality, accounts, forms, search, localization, and other services require separate planning.</li>
                             <li><strong>Performance is measured, not inherited from a framework.</strong> Webflow has no universal ceiling, and Next.js does not guarantee a score or ranking outcome.</li>
-                            <li><strong>An SEO-safe migration controls risk but cannot guarantee rankings.</strong> Inventory URLs, map dispositions, preserve signals, test, monitor, and keep relevant redirects for at least a year.</li>
-                            <li><strong>Commercial hosting and project promises belong in the budget and contract.</strong> Do not assume free business hosting or universal performance, refund, ownership, and support terms.</li>
+                            <li><strong>Search traffic survives a move when every old URL is accounted for.</strong> Inventory URLs, redirect each one to its match, test, monitor, and keep redirects for at least a year.</li>
                         </ol>
                     </section>
 

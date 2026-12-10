@@ -543,3 +543,18 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
   - The website-migration-cost-2026, how-to-migrate-wordpress-to-nextjs and wordpress-migration-cost posts already link here.
 - **Owner decision:** the page states only the current, verifiable result. Before-fix details stay out of the post and out of the public dataset.
 - **Check back:** 24 Dec and 7 Jan 2027, and 90 days against the baseline on the checklist terms. Request indexing after the push.
+
+## 11 Dec 2026: leaving-webflow-2026
+
+- **Baseline (9 Sep to 8 Dec 2026):** 1 click, 648 impressions, average position 12.0. Submitted and indexed, last crawled 22 Oct. Top queries: "webflow migration cost 2026" (76 impressions, position 13.3), "is webflow enterprise-ready enough to replace a legacy dxp?" (11, 6.8), "is webflow still relevant in 2026" (10, 10.0), "what's included in a professional webflow migration vs in-house?" (7, 5.3), "when should i migrate off webflow?" (6, 6.7).
+- **Overlap:** "webflow migration cost" was split across leaving-webflow, webflow-true-cost and webflow-migration-cost, and none of them ranked well. That query now belongs to webflow-migration-cost, and this page only links to it.
+- **Changes:**
+  - Short answer moved under the H1, with the pitch taken out of it. The Reddit quotes moved into the pricing and outage sections.
+  - Headings renamed to match searches, for example "Can you export your Webflow code?" and "Webflow alternatives: where to move next". The "Practical Conclusion" section was cut.
+  - Ecommerce prices re-dated to 5 Dec, matching spec-facts. The deprecation section was shortened and now links to the User Accounts sunset post.
+  - The Framer, AI-code and headless paragraphs became one paragraph labelled as our view. The no-guarantee repeats were cut. The SEO section links to the 123-URL test.
+  - Takeaway 1 is fixed: the legacy Editor was removed on 4 Aug. "webflow migration cost" was dropped from the keywords.
+  - FAQs: "still relevant", "enterprise vs DXP" and "professional vs in-house" added. The cost answer is now 2 sentences and points to the cost guide. The SEO answer is labelled as our view, the timeline answer no longer says "weeks rather than months", and the Vercel FAQ was removed. That leaves 9 FAQs, and all 9 match the schema.
+  - dateModified and lastModified set to 11 Dec.
+- **Not done:** no count from Webflow's status history, and no paid code-export test.
+- **Check back:** 25 Dec and 8 Jan 2027, then 90 days against this baseline. Request indexing after the push.
