@@ -6,6 +6,7 @@ import PreviewShell from "@/components/redesign/PreviewShell";
 import { CAL_BOOKING_URL } from "@/lib/booking";
 import actions from "@/components/redesign/SalesActions.module.css";
 import SystemProof from "@/components/redesign/SystemProof";
+import { QuotedIn } from "@/components/redesign/QuotedIn";
 import AsamCompactProof from "@/components/redesign/AsamCompactProof";
 import { monthly, monthlyAiAverage } from "@/data/ai-referral-facts";
 import { HOME_HEADLINE, HOME_INTRO } from "@/data/home-content";
@@ -169,6 +170,8 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
           says the same; its links are in WorkIndex and SystemProof) and ProcessSplit too
           (a short version is the "How it runs" row in HowWeWork). QuotedIn moved down
           to sit with the proof. */}
+      {/* 10 Dec 2026, Hassan's decision: the Quoted in strip returns, below the first screen. */}
+      <QuotedIn detailed />
       <SystemProof />
       {/* 22 Nov 2026, journey review: services moved from screen 14 to third, as one compact
           block; reviews moved up to follow the checklist. */}

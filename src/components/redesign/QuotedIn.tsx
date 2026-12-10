@@ -1,13 +1,36 @@
 import Link from "next/link";
 import { editorialCoverage } from "@/data/editorial-coverage";
 
-export function QuotedIn() {
+export function QuotedIn({ detailed = false }: { detailed?: boolean }) {
+  const items = editorialCoverage.filter(item => item.id !== "womans-world");
+  if (detailed) {
+    // Homepage version: outlet, date and the real headline, plus the disclosure line.
+    return (
+      <aside aria-labelledby="home-quoted-in" className="mx-auto max-w-[1520px] px-6 py-10 md:px-10">
+        <div className="border-y border-black/15 py-6">
+          <div className="flex flex-wrap items-baseline gap-x-6 gap-y-2">
+            <h2 id="home-quoted-in" className="text-xs font-bold uppercase tracking-widest">Quoted in</h2>
+            <Link href="/about/hassan#hassan-press" className="text-sm text-cognac underline underline-offset-4 md:ml-auto">See all</Link>
+          </div>
+          <ul className="mt-4 grid gap-4 md:grid-cols-3">
+            {items.map(item => (
+              <li key={item.id}>
+                <p className="text-sm font-semibold">{item.publication} <span aria-hidden="true">&middot;</span> <time dateTime={item.published}>{item.dateLabel}</time></p>
+                <a href={item.url} className="mt-1 block underline decoration-black/30 underline-offset-4 hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-4">{item.title}</a>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4 text-sm leading-relaxed">Hassan answers expert-source questions from publications. Editors selected these answers. We paid for none of these mentions.</p>
+        </div>
+      </aside>
+    );
+  }
   return (
     <aside aria-label="Editorial quotes" className="mx-auto max-w-[1520px] px-6 md:px-10">
       <div className="flex flex-wrap items-baseline gap-x-6 gap-y-3 border-y border-black/15 py-4">
         <p className="text-xs font-bold uppercase tracking-widest">Quoted in</p>
         <ul className="flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold">
-          {editorialCoverage.filter(item => item.id !== "womans-world").map(item => (
+          {items.map(item => (
             <li key={item.id}>
               <a href={item.url} className="underline decoration-black/30 underline-offset-4 hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-4">{item.publication}</a>
             </li>
