@@ -437,7 +437,7 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "ranking",
-    lastModified: "2026-11-10",
+    lastModified: "2026-12-10",
     faqs: [
       {
         question: "Will I lose my Google rankings if I migrate my website?",
@@ -462,6 +462,10 @@ export const blogPosts: BlogPost[] = [
       {
         question: "How does PandaCodeGen reduce migration SEO risk?",
         answer: "The accepted plan can include a dated URL inventory, stable URLs where practical, relevant redirect mapping, rendered metadata and canonical checks, internal-link and sitemap validation, analytics, Search Console monitoring, release evidence and rollback triggers. Rankings, traffic and recovery timing are not guaranteed."
+      },
+      {
+        question: "Do redirect chains hurt SEO?",
+        answer: "Redirect chains rarely stop Google reaching a page, but every extra hop costs a crawl request and slows visitors down, so point each old URL straight at its final page. When we tested A Step Above Medical's migration on 10 December 2026, all 123 old URLs Google knew reached a working page in one redirect."
       }
     ]
   },

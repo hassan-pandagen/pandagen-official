@@ -528,3 +528,18 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - 9 Dec: build-minute cost table added under the build machine note (Vercel docs read 9 Dec: $0.0035 per CPU minute on all machines, rounded up to whole minutes; Basic $0.007, Standard $0.014, Enhanced $0.028, Turbo $0.105, Elastic $0.014-$0.105 per build minute). Worked line: 9-min build ~$0.95 Turbo vs ~$0.13 on 4 vCPU; Elastic costs 2x Basic for sub-minute builds. Google AI Overview called Basic/Standard $0.014 'lowest'; docs say Basic is $0.007.
 - 9 Dec tothbot review: overage line now says $4.39 = $24.39 usage minus $20 credit. Elastic claims rechecked on Vercel's managing-builds docs 9 Dec (auto-scales on recent build durations, default for new Pro accounts, billed per CPU minute from 4 vCPUs, so $0.014-$0.105 per build minute holds). Read time 24 min / wordCount 5,300 after the additions (5,309 rendered). FAQ schema exact match 12/12. Bot protection and Reddit section waiting on thread URLs and the owner's pause-or-notify setting.
 - 9 Dec: h3 #avoid-surprise-bill 'How we keep the Vercel bill from surprising us' replaces the old Spend Management paragraph. Owner's budget: $30 on-demand (beyond the $20 credit), notify-only at 50/75/100%, pause off (team-level pause takes all projects offline; checked in dashboard 9 Dec). Three owner-supplied Reddit threads linked with years from IDs (2024, 2025, 2026), described by title only; $1,477 poster's 'limit didn't stop charges' noted. Bot Protection: managed ruleset on all plans, doesn't work well behind a reverse proxy (Vercel docs 9 Dec); one store project, 24-hour snapshot 9 Dec (2.3k challenged, 6 denied, 22 rate limited, ~2.6k Bot Protection triggers), no savings claim, project unnamed. New FAQ 'How do I avoid a surprise Vercel bill?' (13 FAQs, schema 13/13). Read time 25 min (5,518 words). Owner to confirm the form/checkout bypass rule scope.
+
+## 10 Dec 2026: will-migrating-hurt-my-seo (batch 2, post 1)
+
+- **Baseline (9 Sep to 8 Dec):** 244 impressions, 0 clicks, average position 62.9. Indexed, last crawled 1 Nov. Top query was "website migration seo impact" (162 impressions, position 81). Volume (seodata, US): website migration seo 1,600; website migration seo checklist 720.
+- **Filtered CTR check:** not a title test, because position 54 to 82 is a content gap.
+- **Changed:**
+  - Answer-first opening.
+  - New section "What happened when we migrated a 123-URL site": A Step Above Medical, all 123 old URLs that Google knew end on a live page in one redirect, with no 404s and none sent to the homepage. Search Console over 49 days before and after: clicks 261 to 1,263, impressions 2,649 to 23,148, with the limits stated.
+  - Dataset: docs/research/datasets/migration-redirect-test-2026-12.
+  - Headings: "Website migration SEO checklist", "Common SEO migration problems beyond redirects", "SEO recovery after a migration". The recovery text was kept, since the page holds position 6.3 for that query.
+  - Caveat repeats cut. The About and evidence boxes moved to the end, leaving one CTA.
+  - New FAQ "Do redirect chains hurt SEO?". dateModified and lastModified set to 10 Dec.
+  - The website-migration-cost-2026, how-to-migrate-wordpress-to-nextjs and wordpress-migration-cost posts already link here.
+- **Owner decision:** the page states only the current, verifiable result. Before-fix details stay out of the post and out of the public dataset.
+- **Check back:** 24 Dec and 7 Jan 2027, and 90 days against the baseline on the checklist terms. Request indexing after the push.

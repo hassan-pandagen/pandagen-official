@@ -1,6 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowRight, CheckCircle2, AlertTriangle, TrendingUp, Link2, Search, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2, AlertTriangle, TrendingUp, Link2, Search } from "lucide-react";
 import Link from "next/link";
 import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
@@ -65,7 +65,7 @@ const articleSchema = {
             "description": "A website-migration SEO guide covering URL inventories, page-level redirects, metadata and canonical checks, crawl validation, rollback planning, and post-launch Search Console monitoring.",
             "image": ogImageUrlForPath("/blog/will-migrating-hurt-my-seo"),
             "datePublished": "2026-06-03T00:00:00-05:00",
-            "dateModified": "2026-11-10",
+            "dateModified": "2026-12-10",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -115,7 +115,7 @@ const articleSchema = {
             "description": "The controls that reduce avoidable website-migration SEO risk, plus the outcomes and timelines no agency can guarantee.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-06-03T00:00:00-05:00",
-            "dateModified": "2026-11-10",
+            "dateModified": "2026-12-10",
             "breadcrumb": { "@id": "https://www.pandacodegen.com/blog/will-migrating-hurt-my-seo#breadcrumb" },
             "inLanguage": "en-US"
         },
@@ -145,11 +145,10 @@ export default function WillMigratingHurtSeoPage() {
                             <span className="font-serif italic text-cognac">The honest answer, not the sales pitch.</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
-                            A migration can genuinely cost you search traffic if URLs, the content that
-                            renders, metadata, canonicals, internal links or crawl rules change in the wrong
-                            way. Running it carefully removes the avoidable technical risk. It cannot
-                            guarantee your rankings, your traffic, that pages get indexed, or a date by which
-                            anything recovers. Here is the process, and the evidence you should insist on.
+                            Yes, a website migration can cost you search traffic. It usually comes down to three
+                            things: old URLs that don&apos;t redirect to the right page, content or metadata lost in
+                            the move, and crawl settings left blocking Google. All three can be checked before launch.
+                            Below is the checklist we use, and what we found when we tested a client migration of our own.
                         </p>
                         <BlogAuthor
                             postId="will-migrating-hurt-my-seo" published="2026-06-03"
@@ -173,9 +172,8 @@ export default function WillMigratingHurtSeoPage() {
                     <div className="mb-10 p-6 bg-amber-50 border border-amber-200 rounded-2xl" data-speakable="true">
                         <p className="font-bold text-charcoal mb-3 text-sm uppercase tracking-wide">The Short Answer</p>
                         <p className="text-sm text-stone-700 leading-relaxed mb-3">
-                            A migration can move your search performance. Planning carefully removes the risk you can
-                            control. It cannot make crawling, indexing, rankings, traffic or the recovery date certain.
-                            The controls below should exist before launch:
+                            A migration can move your search traffic. Careful planning removes the risk you can control,
+                            but nobody can promise rankings or a recovery date. These four controls should exist before launch:
                         </p>
                         <ul className="space-y-2 text-sm text-stone-700">
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-amber-700 mt-0.5 shrink-0" /> <span>Every old URL receives a documented disposition: keep it stable, redirect it to a relevant successor, retire it with the correct status, or investigate it.</span></li>
@@ -183,14 +181,12 @@ export default function WillMigratingHurtSeoPage() {
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-amber-700 mt-0.5 shrink-0" /> <span>Representative journeys are tested for rendered content, functionality, and performance before cutover.</span></li>
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-amber-700 mt-0.5 shrink-0" /> <span>The agreed monitoring window covers Search Console, analytics continuity, crawl errors, redirects, and rollback triggers.</span></li>
                         </ul>
-                        <p className="text-sm text-stone-700 leading-relaxed mt-3">
-                            These controls reduce preventable implementation errors. They do not make ranking or traffic outcomes certain.
-                        </p>
                     </div>
 
                     <ArticleJumpLinks
                         label="Find what you need"
                         links={[
+                            { id: "our-migration-data", text: "Our migration test" },
                             { id: "migration-seo-checklist", text: "Migration checklist" },
                             { id: "url-disposition", text: "What to do with old URLs" },
                             { id: "recovery-timeline", text: "Recovery timeline" },
@@ -198,28 +194,43 @@ export default function WillMigratingHurtSeoPage() {
                         ]}
                     />
 
+                    <BlogHeader id="our-migration-data">What happened when we migrated a 123-URL site</BlogHeader>
                     <BlogText>
-                        This question matters because the site you have works. It might be slow, dated or expensive to run, but it brings in leads. The terror of a migration is not the rebuild, it is the thought that you could move it and watch your Google traffic, the thing that actually feeds your business, fall off a cliff. That fear is legitimate, and anyone who waves it away is not being straight with you.
+                        A Step Above Medical, a phlebotomy and IV therapy training school, moved from WordPress to Next.js
+                        on 20 October 2026. On 10 December 2026 we took every URL Google showed for the old site in Search
+                        Console, 123 in all, and tested where each one lands on the new site today.
                     </BlogText>
+                    <div className="grid grid-cols-2 md:grid-cols-3 gap-4 my-8">
+                        <StatCard stat="123 of 123" label="Old URLs work" context="Each ends on a live page (status 200)" />
+                        <StatCard stat="0" label="Broken or sent home" context="No 404s, no redirects to the homepage" />
+                        <StatCard stat="1 hop" label="Per redirect" context="Straight to the final page, no chains" />
+                    </div>
                     <BlogText>
-                        Migration outcomes vary. A controlled process reduces avoidable technical risk, while search
-                        engines still control indexing, rankings, traffic, and recovery timing. Implementation quality
-                        is one factor alongside site history, content, competition, demand, algorithm changes and
-                        measurement.
+                        Search Console for the site, comparing the 49 days before launch with the 49 days after:
                     </BlogText>
-
-                    <div className="grid grid-cols-2 md:grid-cols-3 gap-4 my-10">
-                        <StatCard stat="4" label="Control groups" context="URLs, content, technical signals, monitoring" />
-                        <StatCard stat="No" label="Ranking guarantee" context="Search engines control the outcome" />
-                        <StatCard stat="Page-level" label="Redirect mapping" context="Only to a relevant successor" />
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Search Console before and after the A Step Above Medical migration">
+                        <table className="w-full min-w-[480px] border-collapse text-sm">
+                            <thead>
+                                <tr className="bg-stone-100 text-left">
+                                    <th className="border border-stone-300 px-4 py-3 font-bold text-charcoal">Google Search</th>
+                                    <th className="border border-stone-300 px-4 py-3 font-bold text-charcoal">1 Sep to 19 Oct 2026 (before)</th>
+                                    <th className="border border-stone-300 px-4 py-3 font-bold text-charcoal">20 Oct to 7 Dec 2026 (after)</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-700">
+                                <tr><td className="border border-stone-300 px-4 py-3 font-medium">Clicks</td><td className="border border-stone-300 px-4 py-3">261</td><td className="border border-stone-300 px-4 py-3">1,263</td></tr>
+                                <tr className="bg-stone-50"><td className="border border-stone-300 px-4 py-3 font-medium">Impressions</td><td className="border border-stone-300 px-4 py-3">2,649</td><td className="border border-stone-300 px-4 py-3">23,148</td></tr>
+                            </tbody>
+                        </table>
                     </div>
-
-                    <div className="my-6 p-5 bg-stone-50 border-l-4 border-cognac rounded-r-xl">
-                        <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-2">About PandaCodeGen</p>
-                        <p className="text-sm text-stone-700 leading-relaxed">
-                            PandaCodeGen handles <Link href="/services/wordpress-migration" className="text-cognac hover:underline font-medium">website migrations</Link> by listing existing pages, redirecting addresses that change, checking search settings and page content, testing before launch and monitoring afterward. The technical step-by-step is in our <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="text-cognac hover:underline font-medium">WordPress to Next.js migration guide</Link>.
-                        </p>
-                    </div>
+                    <BlogText>
+                        This is one site, and its content and ad campaigns changed along with the platform, so the move
+                        isn&apos;t the only cause of the rise. It does show a migration doesn&apos;t have to cost a site its
+                        search traffic. The URL list, test script and results are in our{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/migration-redirect-test-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">public dataset</a>,
+                        so you can run the same test on your own site. More detail is in the{" "}
+                        <Link href="/work/a-step-above-medical#search-visibility" className="text-cognac hover:underline">A Step Above Medical case study</Link>.
+                    </BlogText>
 
                     <BlogHeader id="url-disposition">URL changes and redirects</BlogHeader>
                     <BlogText>
@@ -234,10 +245,10 @@ export default function WillMigratingHurtSeoPage() {
                     </InsightBox>
 
                     <BlogHighlight>
-                        The redirect map, metadata inventory, rendered-content checks, analytics validation, rollback plan, and acceptance evidence should exist before cutover. A percentage cannot meaningfully describe migration success without a defined dataset and methodology.
+                        The redirect map, metadata inventory, rendered-content checks, analytics validation, rollback plan, and acceptance evidence should exist before cutover.
                     </BlogHighlight>
 
-                    <BlogHeader id="migration-seo-checklist">What should a website migration SEO checklist include?</BlogHeader>
+                    <BlogHeader id="migration-seo-checklist">Website migration SEO checklist</BlogHeader>
                     <BlogText>
                         This checklist follows Google&apos;s guidance for{" "}
                         <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">site moves with URL changes</a>{" "}
@@ -277,7 +288,7 @@ export default function WillMigratingHurtSeoPage() {
                         "Keep the old hosting running until its traffic reaches zero. Before cancelling an old platform subscription, check it no longer supplies images, downloads, forms or redirects.",
                     ]} />
 
-                    <BlogHeader id="silent-killers">The Four Silent Killers Beyond Redirects</BlogHeader>
+                    <BlogHeader id="silent-killers">Common SEO migration problems beyond redirects</BlogHeader>
                     <BlogText>
                         Redirects are the big one, but four other mistakes cost you rankings without an obvious symptom. A proper migration checks all of them, before and after launch.
                     </BlogText>
@@ -381,7 +392,7 @@ export default function WillMigratingHurtSeoPage() {
                         with explicit migration responsibilities. Our <Link href="/blog/website-migration-cost-2026" className="text-cognac underline">migration cost guide</Link> explains the main scope decisions.
                     </BlogText>
 
-                    <BlogHeader id="recovery-timeline">The Honest Recovery Timeline</BlogHeader>
+                    <BlogHeader id="recovery-timeline">SEO recovery after a migration</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             Nobody can give you a date, and the only durable answer comes from Google rather
@@ -391,9 +402,6 @@ export default function WillMigratingHurtSeoPage() {
                             follows is what to watch inside it, in the order the evidence arrives.
                         </BlogText>
                     </div>
-                    <BlogText>
-                        Search behavior after a migration varies. Monitor from the launch baseline and investigate material changes rather than promising a standard dip or recovery curve.
-                    </BlogText>
 
                     <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <p className="text-xs text-stone-500 mb-2 md:hidden">Swipe to see the full table &rarr;</p>
@@ -438,12 +446,6 @@ export default function WillMigratingHurtSeoPage() {
                         and what evidence they will check before you sign the migration proposal.
                     </BlogQuote>
 
-                    <div className="my-8 p-6 bg-amber-50 border border-amber-200 rounded-2xl">
-                        <p className="text-xs font-bold text-amber-800 uppercase tracking-wide mb-2 flex items-center gap-2"><TrendingUp className="w-4 h-4" /> How we label our own evidence</p>
-                        <p className="text-sm text-stone-700 leading-relaxed">
-                            Panda Patches is owned by a PandaCodeGen co-founder, so it is not independent client proof. Its migration informed our URL-inventory, redirect, metadata, and monitoring process, but any dated search or performance result must be shown with the exact reporting period, comparable baseline, measurement source, and limitations. See the published results and their limits on our <Link href="/work" className="text-cognac hover:underline font-medium">work page</Link>.
-                        </p>
-                    </div>
 
                     <BlogHeader id="by-platform">The risk is not the same on every platform</BlogHeader>
                     <BlogText>
@@ -520,13 +522,17 @@ export default function WillMigratingHurtSeoPage() {
                         </CalModalButton>
                     </div>
 
-                    {/* Bottom CTA */}
-                    <div className="mt-12 p-6 bg-white border border-cognac/30 rounded-2xl flex items-start gap-3">
-                        <ShieldCheck className="w-6 h-6 text-cognac shrink-0 mt-1" />
-                        <div>
-                            <p className="font-bold text-charcoal mb-1">Control the migration risks you can control.</p>
-                            <p className="text-sm text-stone-700 leading-relaxed">URL mapping, redirect validation, metadata and canonical checks, rendered-output testing, rollback planning and post-launch monitoring. <Link href="/contact" className="text-cognac hover:underline font-medium">Tell me about your current site</Link> and I will give you a straight assessment of what is risky about yours specifically.</p>
-                        </div>
+                    <div className="my-6 p-5 bg-stone-50 border-l-4 border-cognac rounded-r-xl">
+                        <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-2">About PandaCodeGen</p>
+                        <p className="text-sm text-stone-700 leading-relaxed">
+                            PandaCodeGen handles <Link href="/services/wordpress-migration" className="text-cognac hover:underline font-medium">website migrations</Link> by listing existing pages, redirecting addresses that change, checking search settings and page content, testing before launch and monitoring afterward. The technical step-by-step is in our <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="text-cognac hover:underline font-medium">WordPress to Next.js migration guide</Link>.
+                        </p>
+                    </div>
+                    <div className="my-8 p-6 bg-amber-50 border border-amber-200 rounded-2xl">
+                        <p className="text-xs font-bold text-amber-800 uppercase tracking-wide mb-2 flex items-center gap-2"><TrendingUp className="w-4 h-4" /> How we label our own evidence</p>
+                        <p className="text-sm text-stone-700 leading-relaxed">
+                            Panda Patches is owned by a PandaCodeGen co-founder, so it is not independent client proof. Its migration informed our URL-inventory, redirect, metadata, and monitoring process, but any dated search or performance result must be shown with the exact reporting period, comparable baseline, measurement source, and limitations. See the published results and their limits on our <Link href="/work" className="text-cognac hover:underline font-medium">work page</Link>.
+                        </p>
                     </div>
 
                     <BlogFaq faqs={seoMigrationFAQs} heading="Frequently Asked Questions" id="faq" />
