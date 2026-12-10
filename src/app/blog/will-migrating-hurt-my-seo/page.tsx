@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowRight, CheckCircle2, AlertTriangle, TrendingUp, Link2, Search } from "lucide-react";
 import Link from "next/link";
@@ -58,6 +59,7 @@ export const metadata: Metadata = {
 const articleSchema = {
     "@context": "https://schema.org",
     "@graph": [
+        ...datasetSchemas("will-migrating-hurt-my-seo"),
         {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/will-migrating-hurt-my-seo#article",

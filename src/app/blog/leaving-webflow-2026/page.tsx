@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import {
     ArrowLeft,
@@ -65,6 +66,7 @@ export const metadata: Metadata = {
 const articleSchema = {
     "@context": "https://schema.org",
     "@graph": [
+        ...datasetSchemas("leaving-webflow-2026"),
         {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/leaving-webflow-2026#article",

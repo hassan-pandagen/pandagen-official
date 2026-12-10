@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -73,6 +74,7 @@ export const metadata: Metadata = {
 const articleSchema = {
     "@context": "https://schema.org",
     "@graph": [
+        ...datasetSchemas("cloudflare-emdash-wordpress-replacement"),
         {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/cloudflare-emdash-wordpress-replacement#article",

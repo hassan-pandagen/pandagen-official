@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { Activity, ArrowLeft, ArrowRight, Database, Gauge, ShoppingCart, Wrench } from "lucide-react";
 import Link from "next/link";
@@ -70,6 +71,7 @@ const sources = [
 const articleSchema = {
     "@context": "https://schema.org",
     "@graph": [
+        ...datasetSchemas("woocommerce-too-slow"),
         {
             "@type": "Article",
             "@id": `${canonicalUrl}#article`,

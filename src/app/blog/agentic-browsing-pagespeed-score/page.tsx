@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowRight, CheckCircle2, AlertTriangle, Bot, Sparkles } from "lucide-react";
 import Image from "next/image";
@@ -62,6 +63,7 @@ export const metadata: Metadata = {
 const articleSchema = {
     "@context": "https://schema.org",
     "@graph": [
+        ...datasetSchemas("agentic-browsing-pagespeed-score"),
         {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/agentic-browsing-pagespeed-score#article",

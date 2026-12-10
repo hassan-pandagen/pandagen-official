@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, Code2, Gauge, Image as ImageIcon, Sparkles, Type } from "lucide-react";
 import Link from "next/link";
@@ -71,6 +72,7 @@ const sources = [
 const articleSchema = {
     "@context": "https://schema.org",
     "@graph": [
+        ...datasetSchemas("squarespace-too-slow"),
         {
             "@type": "Article",
             "@id": `${canonicalUrl}#article`,

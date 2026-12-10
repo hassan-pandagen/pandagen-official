@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, SearchCheck, ShieldCheck } from "lucide-react";
 import Link from "next/link";
@@ -63,6 +64,7 @@ export const metadata: Metadata = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@graph": [
+        ...datasetSchemas("cheap-web-developer"),
     {
       "@type": "Article",
       "@id": "https://www.pandacodegen.com/blog/cheap-web-developer#article",

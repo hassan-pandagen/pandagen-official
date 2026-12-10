@@ -1,4 +1,5 @@
 import HeadingEmphasis from "@/components/redesign/HeadingEmphasis";
+import { datasetSchemas } from "@/data/datasets";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -84,6 +85,7 @@ const PARTNERS = partnerPrices;
 const articleSchema = {
     "@context": "https://schema.org",
     "@graph": [
+        ...datasetSchemas("webflow-true-cost"),
         {
             "@type": "Article",
             "@id": `${canonicalUrl}#article`,

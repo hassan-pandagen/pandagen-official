@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, CheckCircle2, Database, Globe2, Workflow } from "lucide-react";
 import Link from "next/link";
@@ -66,6 +67,7 @@ const sources = [
 const articleSchema = {
     "@context": "https://schema.org",
     "@graph": [
+        ...datasetSchemas("gohighlevel-keep-crm-replace-website"),
         {
             "@type": "Article",
             "@id": `${canonicalUrl}#article`,
