@@ -599,3 +599,7 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
   - FAQs: updated the cost, AI-builder, SEO, SaaS Mode and Webflow uptime answers. Added three from GSC queries: limited custom designs, cost for 50 client sites, and moving a SiteSwan site. 14 FAQs, all matching the schema.
   - dateModified and lastModified set to 11 Dec.
 - **Check back:** 25 Dec and 8 Jan 2027, then 90 days. Request indexing after the push.
+- **Tothbot round 1 (same day, before push):**
+  - Added two first-party tables. "What 50 client sites cost on each option" uses published list prices only, with "ask for a quote" wherever no price is public (Duda's extra-site price isn't shown). "What happens to client sites when you leave" quotes each vendor's own terms: HighLevel ToS (June 2026) and the Snapshot article, Simvoly white-label terms (1 Dec 2026), Duda terms (Sept 2026), the SiteSwan FAQ, and Webflow code export (20 Oct).
+  - Cut the thin checklist sections, the duplicate speed and SSR checks, the generic 3-year inputs table, and the middle 90+ pitch. Dates are now labelled per vendor. The verdict is labelled "in our view".
+  - FAQs: 14 became 12. Merged SEO with speed (now with Google's Core Web Vitals thresholds) and white-label with SaaS Mode, shortened the first answer, and replaced the SiteSwan FAQ with a general exit FAQ. All 12 match the schema. readTime 19 min.
