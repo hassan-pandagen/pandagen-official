@@ -603,3 +603,17 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
   - Added two first-party tables. "What 50 client sites cost on each option" uses published list prices only, with "ask for a quote" wherever no price is public (Duda's extra-site price isn't shown). "What happens to client sites when you leave" quotes each vendor's own terms: HighLevel ToS (June 2026) and the Snapshot article, Simvoly white-label terms (1 Dec 2026), Duda terms (Sept 2026), the SiteSwan FAQ, and Webflow code export (20 Oct).
   - Cut the thin checklist sections, the duplicate speed and SSR checks, the generic 3-year inputs table, and the middle 90+ pitch. Dates are now labelled per vendor. The verdict is labelled "in our view".
   - FAQs: 14 became 12. Merged SEO with speed (now with Google's Core Web Vitals thresholds) and white-label with SaaS Mode, shortened the first answer, and replaced the SiteSwan FAQ with a general exit FAQ. All 12 match the schema. readTime 19 min.
+
+## 11 Dec 2026: website-redesign-cost
+
+- **Baseline (GSC, 11 Sep to 10 Dec):** 153 impressions, 0 clicks, position 11.1. Submitted and indexed, last crawled 4 Sep. Google prefers this post for redesign queries: 44 redesign/revamp/refresh impressions, against 23 for website-rebuild-cost-2026. Top queries: "how much does a full-stack platform redesign typically cost" (16, 9.1), "website redesign total" (7, 22.6), "how do you scope a website redesign project" (6, 11.2), "is $1500 a good price for a website?" (1, 6).
+- **Data check:** the Upwork and Fiverr samples have no redesign listings, so there's no market data. Used our A Step Above Medical redirect test (123 URLs, 48 with clicks, all one hop) for the URL-map cost, in place of the unsupported "thousands of URLs" line.
+- **Changes:**
+  - The H1 is now the question, with the answer first: tiers, what moves the price, and when it's a rebuild instead.
+  - Short answer rewritten: update vs redesign vs rebuild, plus the redirect line.
+  - Cut the "no market-wide bands" hedge box.
+  - Headings are now reader questions. Fixed the "six items" count (it's seven).
+  - Refund line corrected to the standard wording. Shortened the performance box.
+  - FAQs: rewrote the how-often, payment, starting-price and redesign-vs-rebuild answers. Added three from GSC queries: is $1,500 a good price, full-stack platform redesign cost, how to scope a redesign. 12 FAQs, all matching the schema.
+  - Title, description and dates set to 11 Dec.
+- **Check back:** 25 Dec and 8 Jan 2027, then 90 days. Request indexing after the push.

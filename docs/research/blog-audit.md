@@ -44,7 +44,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 4. will-migrating-hurt-my-seo: done 10 Dec
 5. squarespace-migration-cost: done 11 Dec
 6. best-website-builder-for-gohighlevel-agencies: done 11 Dec
-7. website-redesign-cost
+7. website-redesign-cost: done 11 Dec
 8. webflow-migration-cost (now owns "webflow migration cost"; leaving-webflow links to it)
 9. top-custom-web-development-agencies-usa-2026
 10. meta-conversions-api-setup-cost

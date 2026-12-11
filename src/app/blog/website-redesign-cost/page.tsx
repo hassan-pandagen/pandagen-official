@@ -17,9 +17,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "website-redesign-cost";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Website Redesign Cost in 2026: Scope, Tiers and Buyer Guide";
+const title = "Website Redesign Cost in 2026: Our Prices and What Moves Them";
 const description =
-    "Price a same-platform redesign by UX, templates, design system, content, build, testing and rollout, without relying on unsupported market averages.";
+    "A same-platform website redesign starts at $1,500, $3,500 or $5,000 with us. What moves the price: templates, design system, content, approvers and the redirect map most quotes leave out.";
 
 export const dynamic = "force-static";
 
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-30",
-        modifiedTime: "2026-10-20",
+        modifiedTime: "2026-12-11",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/website-redesign-cost")],
@@ -54,6 +54,7 @@ export const metadata: Metadata = {
 const sources = [
     { name: "WCAG 2.2", url: "https://www.w3.org/TR/WCAG22/" },
     { name: "Nielsen Norman Group: A/B testing", url: "https://www.nngroup.com/articles/ab-testing/" },
+    { name: "Our redirect test on the A Step Above Medical relaunch (December 10, 2026)", url: "https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/migration-redirect-test-2026-12" },
 ];
 
 const articleSchema = {
@@ -65,7 +66,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-04-30",
-            dateModified: "2026-10-20",
+            dateModified: "2026-12-11",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -100,7 +101,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-04-30",
-            dateModified: "2026-10-20",
+            dateModified: "2026-12-11",
             inLanguage: "en-US",
         },
         {
@@ -130,14 +131,16 @@ export default function WebsiteRedesignCostPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Website pricing</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Website Redesign Cost: <span className="italic text-cognac">Scope Before Price</span>
+                            How much does a <span className="italic text-cognac">website redesign cost?</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A redesign changes the experience on the current platform. Price the actual templates,
-                            design system, content work, implementation, validation and rollout rather than a broad
-                            market average.
+                            We price a same-platform redesign from $1,500 for a small set of templates, $3,500 when a
+                            reusable design system is part of the work, and from $5,000 when there&apos;s heavy content,
+                            integrations or a staged rollout. The number of templates and approvers moves the price
+                            more than the page count does. If the platform changes too, it&apos;s a migration or a
+                            rebuild, and that costs more.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Reviewed October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Reviewed December 11, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="website-redesign-cost" />
@@ -150,10 +153,10 @@ export default function WebsiteRedesignCostPage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "PandaCodeGen planning tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale.",
-                                "Those are our own starting points, not a claim about the whole redesign market.",
-                                "A same-platform redesign should not be compared with a platform migration or full rebuild.",
-                                "Final price, review rounds, acceptance, schedule and change handling belong in the signed scope.",
+                                "An update (content, images, a page or two inside your current templates) takes hours or days and often fits inside a support plan.",
+                                "A redesign on the same platform starts at $1,500 Starter, $3,500 Growth or $5,000 Scale with us, at a fixed price once the scope is agreed.",
+                                "A migration or rebuild changes the platform too, so compare it only with other migration or rebuild quotes.",
+                                "The line most redesign quotes leave out is the redirect map for any URL that changes.",
                             ]}
                         />
                     </section>
@@ -176,7 +179,7 @@ export default function WebsiteRedesignCostPage() {
                     <BlogHeader id="cost">How much does a website redesign cost?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            We quote redesigns from $1,500 for a bounded template set, $3,500 once a reusable design system is part of the work, and $5,000 where content volume, integrations or a staged rollout are involved. Those are PandaCodeGen&apos;s own planning tiers rather than a market survey, and what moves a project between them is scope rather than page count.
+                            Our redesigns start at $1,500 for a bounded template set, $3,500 once a reusable design system is part of the work, and $5,000 where content volume, integrations or a staged rollout are involved. These are our own prices, not a market survey. Scope moves a project between tiers, and page count is the weakest guide to which one fits.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -192,13 +195,6 @@ export default function WebsiteRedesignCostPage() {
                             </tbody>
                         </table>
                     </div>
-                    <InsightBox variant="info" label="Why there are no market-wide bands here">
-                        The table above shows PandaCodeGen&apos;s own planning tiers. We do not publish market-wide price
-                        bands, hourly rate ranges or expected uplift percentages, because those figures average together
-                        projects with different scopes, teams and starting points, and a number built that way is not
-                        one you can plan a budget around. The rest of this page gives you a method for comparing the
-                        real proposals in front of you, which is the only comparison that reflects your project.
-                    </InsightBox>
                     <BlogText>
                         The same tiers are listed on our{" "}
                         <Link href="/pricing" className="text-cognac hover:underline">pricing page</Link>, and the inputs that move a
@@ -256,7 +252,7 @@ export default function WebsiteRedesignCostPage() {
                         A redesign changes the experience on the platform you already have. It is not the same project as a rebuild.
                     </BlogQuote>
 
-                    <BlogHeader id="variables">The four variables to price first</BlogHeader>
+                    <BlogHeader id="variables">What changes the price of a redesign?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             Four variables set the price of a redesign, and page count is not one of them: how deep the experience work goes, how much design system you are buying, how much content has to be written or restructured, and how much delivery work sits behind the finished templates. Settle those four before anyone counts pages.
@@ -286,7 +282,7 @@ export default function WebsiteRedesignCostPage() {
                         real date something has to be live, which is often later than the date first quoted to us.
                     </BlogText>
 
-                    <BlogHeader id="small-vs-midmarket">Small-business and mid-market scope</BlogHeader>
+                    <BlogHeader id="small-vs-midmarket">How does a small-business redesign differ from a mid-market one?</BlogHeader>
                     <BlogText>
                         A focused owner-led site may need a light journey review, a small component set and direct
                         approval. A mid-market site may add research, stakeholder workshops, more templates, a formal
@@ -294,7 +290,7 @@ export default function WebsiteRedesignCostPage() {
                         scope differences, not automatic labels based on employee count or page count.
                     </BlogText>
 
-                    <BlogHeader id="testing">A/B testing and staged rollout</BlogHeader>
+                    <BlogHeader id="testing">Should you A/B test a redesign?</BlogHeader>
                     <BlogText>
                         The reason to test at all is that a redesign is not automatically an improvement. A new layout
                         can bury an action that used to be obvious, and a navigation that looks cleaner can make the
@@ -312,7 +308,7 @@ export default function WebsiteRedesignCostPage() {
                         uplift or treat bounce rate alone as proof that the new design is better.
                     </BlogText>
 
-                    <BlogHeader id="project-type">Redesign vs rebuild vs migration</BlogHeader>
+                    <BlogHeader id="project-type">What&apos;s the difference between a redesign, a rebuild and a migration?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             These are three different projects with three different prices, so the first job is naming which one you are actually buying. A redesign changes the experience on the platform you already have. A migration changes the platform and keeps the approved structure. A rebuild changes both, which is why it is the most expensive of the three.
@@ -342,15 +338,15 @@ export default function WebsiteRedesignCostPage() {
                         <Link href="/services/wix" className="text-cognac hover:underline">Wix</Link> migration pages.
                     </BlogText>
 
-                    <BlogHeader id="hidden-costs">Hidden costs to put in the proposal</BlogHeader>
+                    <BlogHeader id="hidden-costs">What hidden costs should a redesign quote include?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            What overruns a redesign budget is rarely design. It is the redirect map nobody scoped, the content nobody had written, the extra template that appeared in the second round, and review cycles that ran longer than the schedule assumed. Six items belong in the proposal in writing, so they arrive as scope rather than as a variation later.
+                            What overruns a redesign budget is rarely design. It is the redirect map nobody scoped, the content nobody had written, the extra template that appeared in the second round, and review cycles that ran longer than the schedule assumed. Seven items belong in the proposal in writing, so they arrive as scope rather than as a variation later.
                         </BlogText>
                     </div>
                     <BlogList
                         items={[
-                            "The URL map and 301 redirects. If any address changes, every old URL needs a destination, and this is the line most often left out of a redesign quote entirely. It is scoped by URL count rather than page count, so a 40-page site with a decade of blog archive and campaign URLs can carry thousands of them.",
+                            "The URL map and 301 redirects. If any address changes, every old URL needs a destination, and this is the line most often left out of a redesign quote. It is scoped by URL count, not page count.",
                             "Content cleanup, missing assets, copy approval and localization.",
                             "Additional template, component, state and breakpoint work.",
                             "Accessibility review, analytics changes and regression testing.",
@@ -359,6 +355,17 @@ export default function WebsiteRedesignCostPage() {
                             "Training, launch monitoring, support and future maintenance.",
                         ]}
                     />
+                    <BlogText>
+                        For a sense of scale, take our own relaunch of{" "}
+                        <Link href="/work/a-step-above-medical" className="text-cognac hover:underline">A Step Above Medical</Link>.
+                        Search Console had shown 123 URLs for the old site between August 2025 and the October 2026
+                        launch, and 48 of them had earned at least one click. All 123 needed a destination. When we
+                        tested them on December 10, 2026, every one reached a live page in a single redirect, and none
+                        fell back to the homepage. The{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/migration-redirect-test-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">URL list and test script</a>{" "}
+                        are public. That was a platform move, so it&apos;s a bigger URL job than most same-platform
+                        redesigns, but any redesign that renames or merges pages starts the same list.
+                    </BlogText>
 
                     <BlogHeader id="design-system">What should the design system include?</BlogHeader>
                     <BlogText>
@@ -384,7 +391,7 @@ export default function WebsiteRedesignCostPage() {
                         pricing page, a resource hub or a location page needs its own layout decisions.
                     </BlogText>
 
-                    <BlogHeader id="billing">Fixed price vs hourly work</BlogHeader>
+                    <BlogHeader id="billing">Should a redesign be fixed price or hourly?</BlogHeader>
                     <BlogText>
                         {/* 8 Oct 2026: said "fixed, at $1,500, $3,500 or $5,000", which read as three set prices. Each tier is a starting price and Scale has no ceiling (company-facts.ts COMMERCIAL). */}
                         We quote redesigns at a fixed price, with tiers starting at $1,500, $3,500 and $5,000 depending
@@ -408,7 +415,7 @@ export default function WebsiteRedesignCostPage() {
                         <Link href="/blog/top-custom-web-development-agencies-usa-2026" className="text-cognac hover:underline">disclosed shortlist of US custom development agencies</Link>.
                     </BlogText>
 
-                    <BlogHeader id="cost-of-delay">How to evaluate the cost of no redesign</BlogHeader>
+                    <BlogHeader id="cost-of-delay">What does it cost to not redesign?</BlogHeader>
                     <BlogText>
                         The cost of leaving it alone is whatever the current site makes harder, measured on your own
                         numbers rather than an industry average: support contacts, task failure, accessibility defects,
@@ -437,7 +444,7 @@ export default function WebsiteRedesignCostPage() {
                         price a migration or a rebuild instead and read the guides linked above.
                     </BlogText>
 
-                    <BlogHeader id="stakeholders">How to justify the budget internally</BlogHeader>
+                    <BlogHeader id="stakeholders">How do you justify a redesign budget internally?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             An internal case is won on evidence about your own site, not on a benchmark drawn from someone else&apos;s. Seven items make the argument reviewable by people who will never open an analytics report, and the last one carries more weight than it looks: naming what the redesign will not fix is what makes the rest of it credible.
@@ -455,7 +462,7 @@ export default function WebsiteRedesignCostPage() {
                         ]}
                     />
 
-                    <BlogHeader id="reduce-cost">How to reduce redesign cost safely</BlogHeader>
+                    <BlogHeader id="reduce-cost">How can you lower the cost of a redesign?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             Cost comes out of a redesign by removing decisions and duplication, not by removing quality. Nine moves do that safely, and the two with the largest effect are settling who approves the work and merging thin pages before design starts, rather than paying to redesign pages you were going to consolidate anyway.
@@ -475,7 +482,7 @@ export default function WebsiteRedesignCostPage() {
                         ]}
                     />
 
-                    <BlogHeader id="contract">Questions to ask before signing</BlogHeader>
+                    <BlogHeader id="contract">What should you ask before signing a redesign quote?</BlogHeader>
                     <BlogText>
                         The ownership question is the one buyers most often leave until the end. Settle it first using{" "}
                         <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline">do you own your website</Link>.
@@ -500,19 +507,18 @@ export default function WebsiteRedesignCostPage() {
                         what is written into the scope, not on the figure at the bottom of the first page.
                     </InsightBox>
 
-                    <BlogHeader id="pandacodegen">PandaCodeGen offer and terms</BlogHeader>
+                    <BlogHeader id="pandacodegen">What our redesign quote includes</BlogHeader>
                     <BlogText>
                         We start with a <Link href="/free-audit" className="text-cognac hover:underline">free fit audit</Link> (share your website URL and email) and use it to
                         prepare a migration or redesign plan. Recent{" "}
-                        <Link href="/work" className="text-cognac hover:underline">project pages</Link> show the scope behind each build. A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. Refund is tied to failure to
-                        deliver the signed scope, not a preference change after work starts. Starter includes 15
+                        <Link href="/work" className="text-cognac hover:underline">project pages</Link> show the scope behind each build. A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. If we fail to deliver the signed
+                        scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Starter includes 15
                         calendar days of launch defect support and Growth and Scale carry 30, where the accepted terms include it. Minor tweaks may be
                         included when agreed, while larger changes require an approved scope change.
                     </BlogText>
                     <InsightBox variant="info" label="Performance acceptance">
-                        A 90+ <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> target applies only when the signed terms name representative pages, mobile
-                        and desktop profiles, the environment, three passing runs per page and profile, exclusions and
-                        remedy. It is not a platform-wide, ranking or revenue guarantee.
+                        If a 90+ <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> score matters, we write it into the signed terms with the pages, the
+                        phone and desktop profiles and three passing runs named. It isn&apos;t a ranking or revenue guarantee.
                     </InsightBox>
 
                     {postFAQs.length > 0 && (
