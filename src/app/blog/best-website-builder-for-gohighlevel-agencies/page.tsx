@@ -6,7 +6,7 @@ import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
@@ -21,7 +21,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
     title: { absolute: "Best Website Builder for GoHighLevel Agencies in 2026" },
-    description: "A source-linked framework for comparing GHL Native, Simvoly, SiteSwan, Duda, Webflow, and custom Next.js for agency client sites.",
+    description: "GHL Native, Simvoly, SiteSwan, Duda, Webflow and custom Next.js compared for GoHighLevel agencies, with prices checked December 2026 and what each lets you keep if you leave.",
     alternates: {
         canonical: "/blog/best-website-builder-for-gohighlevel-agencies",
     },
@@ -42,10 +42,10 @@ export const metadata: Metadata = {
     robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     openGraph: {
         title: "Best Website Builder for GoHighLevel Agencies in 2026 (Honest Comparison)",
-        description: "Compare six GHL agency website options by fit, integration, ownership, current vendor terms, and repeatable performance tests.",
+        description: "Six website options for GoHighLevel agencies, with December 2026 prices, per-sub-account add-on costs and what happens to client sites when you leave.",
         type: "article",
         publishedTime: "2026-05-13T00:00:00-05:00",
-        modifiedTime: "2026-10-08T00:00:00-05:00",
+        modifiedTime: "2026-12-11T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/best-website-builder-for-gohighlevel-agencies",
         images: [ogImageForPath("/blog/best-website-builder-for-gohighlevel-agencies")],
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Best Website Builder for GoHighLevel Agencies in 2026",
-        description: "Six GHL agency website options compared with current primary sources, explicit test limits, and scope-dependent costs.",
+        description: "Six website options for GoHighLevel agencies, with December 2026 prices and what each lets you keep if you leave.",
     },
 };
 
@@ -64,10 +64,10 @@ const articleSchema = {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/best-website-builder-for-gohighlevel-agencies#article",
             "headline": "Best Website Builder for GoHighLevel Agencies in 2026",
-            "description": "A source-linked framework for comparing GHL Native, Simvoly, SiteSwan, Duda, Webflow, and custom Next.js by fit, integration, ownership, cost, and measured performance.",
+            "description": "GHL Native, Simvoly, SiteSwan, Duda, Webflow and custom Next.js compared for GoHighLevel agencies by fit, December 2026 prices, per-sub-account costs and what each lets you keep if you leave.",
             "image": ogImageUrlForPath("/blog/best-website-builder-for-gohighlevel-agencies"),
             "datePublished": "2026-05-13T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-11T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -105,7 +105,8 @@ const articleSchema = {
                 { "@type": "CreativeWork", "name": "Duda Pricing", "url": "https://www.duda.co/pricing" },
                 { "@type": "CreativeWork", "name": "Webflow Pricing", "url": "https://webflow.com/pricing" },
                 { "@type": "CreativeWork", "name": "Webflow May 2026 Pricing Update", "url": "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026" },
-                { "@type": "CreativeWork", "name": "Webflow Status Page", "url": "https://status.webflow.com" }
+                { "@type": "CreativeWork", "name": "Webflow Status Page", "url": "https://status.webflow.com" },
+                { "@type": "Dataset", "name": "Webflow published incidents, 12 months to 11 December 2026", "url": "https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" }
             ]
         },
         {
@@ -122,12 +123,12 @@ const articleSchema = {
             "@id": "https://www.pandacodegen.com/blog/best-website-builder-for-gohighlevel-agencies#webpage",
             "url": "https://www.pandacodegen.com/blog/best-website-builder-for-gohighlevel-agencies",
             "name": "Best Website Builder for GoHighLevel Agencies in 2026",
-            "description": "Six GHL agency website options compared by fit, integration, ownership, current vendor terms, and repeatable performance testing.",
+            "description": "Six website options for GoHighLevel agencies compared by fit, December 2026 prices and exit terms.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "primaryImageOfPage": { "@type": "ImageObject", "url": ogImageUrlForPath("/blog/best-website-builder-for-gohighlevel-agencies") },
             "breadcrumb": { "@id": "https://www.pandacodegen.com/blog/best-website-builder-for-gohighlevel-agencies#breadcrumb" },
             "datePublished": "2026-05-13T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-11T00:00:00-05:00",
             "inLanguage": "en-US"
         }
     ]
@@ -156,7 +157,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                             <span className="font-serif italic text-cognac">GoHighLevel Agencies</span> in 2026
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
-                            This guide compares GHL Native, Simvoly, SiteSwan, Duda, Webflow, and custom Next.js without assigning invented platform-wide speed scores. HighLevel&apos;s own pricing page and the other vendor pages were all rechecked on October 8, 2026. Performance and cost still require a representative site, recorded test profile, current quote, and defined ownership requirements.
+                            For most GoHighLevel agencies, the best website builder is the one already inside HighLevel: it&apos;s included in every plan, and forms, calendars and workflows connect without extra work. Move a client to another builder only for a reason you can name. Duda&apos;s White Label plan puts the editor and dashboard under your brand, Webflow suits design-led sites with a CMS, and a custom Next.js site suits pages that need engineering no builder offers. Prices below were checked on December 11, 2026.
                         </p>
                         <BlogAuthor
                             name="Hassan Jamal"
@@ -185,19 +186,27 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     {/* Executive Summary */}
                     <div className="mb-8 md:mb-12 p-6 md:p-8 bg-stone-50 border-l-4 border-cognac rounded-r-xl" data-speakable="true">
-                        <p className="text-xs font-bold uppercase tracking-wider text-cognac mb-3">The Short Answer</p>
-                        <BlogList items={[
-                            "GHL Native is the first option to test when the priority is fast funnel launch and direct use of an existing HighLevel account.",
-                            "Simvoly and SiteSwan are reseller-oriented options; compare their current white-label controls, export limits, included sites, and quote.",
-                            "Duda publishes agency and white-label plans and an API; confirm the plan required for each branding and integration need.",
-                            "Webflow fits visual and CMS-led work; its May 2026 pricing change means old CMS and Business comparisons are now stale.",
-                            "Custom Next.js is a fit when documented rendering, bespoke interaction, repository control, or integration requirements justify engineering ownership.",
-                            "No platform wins on speed, ad efficiency, SEO, or three-year cost without a named workload, current prices, and repeatable measurement."
-                        ]} />
+                        <p className="text-xs font-bold uppercase tracking-wider text-cognac mb-3">Six options at a glance</p>
+                        <div className="-mx-2 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                            <table className="w-full text-sm border-collapse min-w-[640px] bg-white">
+                                <caption className="text-left text-xs text-stone-500 pb-2">Website options for GoHighLevel agencies, vendor pages checked December 11, 2026 unless noted</caption>
+                                <thead>
+                                    <tr className="bg-stone-100"><th className="p-3 text-left font-bold text-charcoal border border-stone-300">Option</th><th className="p-3 text-left font-bold text-charcoal border border-stone-300">Best for</th><th className="p-3 text-left font-bold text-charcoal border border-stone-300">Price we found</th><th className="p-3 text-left font-bold text-charcoal border border-stone-300">If you leave</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td className="p-3 font-bold text-charcoal border border-stone-300">GHL Native</td><td className="p-3 text-stone-600 border border-stone-300">Funnels and sites for clients already on HighLevel</td><td className="p-3 text-stone-600 border border-stone-300">Included in the $97, $297 or $497 monthly plan</td><td className="p-3 text-stone-600 border border-stone-300">Pages stay inside HighLevel</td></tr>
+                                    <tr className="bg-stone-50"><td className="p-3 font-bold text-charcoal border border-stone-300">Simvoly</td><td className="p-3 text-stone-600 border border-stone-300">Reselling a site builder under your own brand</td><td className="p-3 text-stone-600 border border-stone-300">Not listed on Simvoly&apos;s public pages; resellers sign up separately</td><td className="p-3 text-stone-600 border border-stone-300">Check export terms in the reseller agreement</td></tr>
+                                    <tr><td className="p-3 font-bold text-charcoal border border-stone-300">SiteSwan</td><td className="p-3 text-stone-600 border border-stone-300">Local small-business sites with prospecting tools</td><td className="p-3 text-stone-600 border border-stone-300">Flat monthly licence, amount not shown as text; Pro covers up to 100 sites, then $5 a site</td><td className="p-3 text-stone-600 border border-stone-300">Sites go offline; content and images can be downloaded, the site must be rebuilt</td></tr>
+                                    <tr className="bg-stone-50"><td className="p-3 font-bold text-charcoal border border-stone-300">Duda</td><td className="p-3 text-stone-600 border border-stone-300">Managed sites with a branded editor and dashboard</td><td className="p-3 text-stone-600 border border-stone-300">Agency $52, White Label $149 a month billed yearly ($69 and $199 monthly); 4 sites included</td><td className="p-3 text-stone-600 border border-stone-300">Not covered on Duda&apos;s pricing page; ask before signing</td></tr>
+                                    <tr><td className="p-3 font-bold text-charcoal border border-stone-300">Webflow</td><td className="p-3 text-stone-600 border border-stone-300">Design-led sites with a CMS</td><td className="p-3 text-stone-600 border border-stone-300">Basic $15, Premium $25 a month per site, billed yearly (checked December 5)</td><td className="p-3 text-stone-600 border border-stone-300">Code export as a ZIP, without CMS logic; CMS items export as CSV</td></tr>
+                                    <tr className="bg-stone-50"><td className="p-3 font-bold text-charcoal border border-stone-300">Custom Next.js</td><td className="p-3 text-stone-600 border border-stone-300">Pages that need custom engineering or full ownership</td><td className="p-3 text-stone-600 border border-stone-300">Our tiers: $1,500, $3,500 or $5,000, plus hosting</td><td className="p-3 text-stone-600 border border-stone-300">You keep the code, repository and accounts</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
                     </div>
 
                     {/* What GHL Agencies Need */}
-                    <BlogHeader id="what-ghl-agencies-need">What GoHighLevel Agencies Need from a Website Builder</BlogHeader>
+                    <BlogHeader id="what-ghl-agencies-need">What should a GoHighLevel agency look for in a website builder?</BlogHeader>
 
                     <BlogText>
                         A GoHighLevel agency may use GHL as its CRM and automation layer while choosing a separate public-site frontend. Compare six things: editor workflow, integration path, rendering and performance under the real workload, white-label controls, total operating cost, and what can be transferred when the relationship ends.
@@ -206,19 +215,12 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     <div className="my-6 p-5 bg-stone-50 border-l-4 border-cognac rounded-r-xl">
                         <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-2">Where we sit in this comparison</p>
                         <p className="text-sm text-stone-700 leading-relaxed">
-                            PandaCodeGen sells one of the six options compared here: we build custom Next.js frontends, so read our assessment of that row with that in mind. Our published planning anchors are $1,500 Starter, $3,500 Growth, and $5,000 Scale. A GHL-connected migration can use supported APIs, inbound webhooks, or embedded components according to the accepted scope. A 90+ <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> target applies only when the accepted terms name the pages, mobile and desktop profiles, three-run protocol, environment, and remedy. Our <Link href="/services/gohighlevel" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">GoHighLevel service page</Link> sets out what that engagement contains. Where custom code is the answer, PandaCodeGen builds it from $1,500 at a fixed price, has no minimum project size, and hands you code you own.
+                            PandaCodeGen sells one of the six options compared here: we build custom Next.js sites, so read that row with that in mind. Our published tiers are $1,500 Starter, $3,500 Growth and $5,000 Scale, at a fixed price with no minimum project size, and you own the code. If a 90+ <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> score matters, we write it into the quote with the pages and devices named. Our <Link href="/services/gohighlevel" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">GoHighLevel service page</Link> sets out what that engagement contains.
                         </p>
                     </div>
+                    <h3 id="sub-second-load-times" className="text-xl font-bold text-charcoal mt-6 mb-3">How to test landing-page speed</h3>
                     <BlogText>
-                        <BlogHighlight>Do not convert a slow lab run directly into a dollar-loss claim.</BlogHighlight> Segment landing-page field data, ad-platform metrics, device, campaign, and conversion history before attributing wasted spend to speed. Platform fees and performance are separate inputs in the decision.
-                    </BlogText>
-
-                    <h3 id="sub-second-load-times" className="text-xl font-bold text-charcoal mt-6 mb-3">Documented Landing-Page Performance Tests</h3>
-                    <BlogText>
-                        Landing-page experience can affect campaign outcomes, but there is no universal cost reduction attached to one load-time change. Record field <Link href="/blog/core-web-vitals-explained" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Core Web Vitals</Link> where available, repeat Lighthouse runs under named conditions, and compare ad metrics before and after while noting other campaign changes.
-                    </BlogText>
-                    <BlogText>
-                        If a 90-plus speed score matters, get it into your written quote: which pages, on phone and desktop, passing three times each. Ours is written in that way. Treat it as a warning sign if a supplier will not name the pages and the device profile they are testing. And do not assign a score ceiling to a platform without a dated sample of comparable URLs and test conditions.
+                        Test the pages your ads actually send people to. Record field <Link href="/blog/core-web-vitals-explained" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Core Web Vitals</Link> where Search Console has them, run Lighthouse three times on phone and desktop, and compare ad results before and after while noting any other campaign changes. If a 90-plus score matters, get it into the written quote: which pages, which devices, three passing runs each. Ours are written that way, and a supplier who won&apos;t name the pages they test is a warning sign.
                     </BlogText>
 
                     <h3 id="native-ghl-api-integration" className="text-xl font-bold text-charcoal mt-6 mb-3">Native GHL API and Webhook Integration</h3>
@@ -238,17 +240,14 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     <BlogText>
                         Google Search can render JavaScript, but Google still recommends server-side or pre-rendering because it helps users and crawlers, and not every bot runs JavaScript. Inspect the actual HTTP response, rendered DOM, status, canonical, internal links, and structured data for representative pages.
                     </BlogText>
-                    <BlogText>
-                        Do not assume how a platform builds pages from its name. Platforms change how they work, and a template or an embed can change the result. Test a real live site on the exact plan and implementation you intend to use.
-                    </BlogText>
 
                     <h3 id="predictable-cost-per-site" className="text-xl font-bold text-charcoal mt-6 mb-3">Predictable Cost Per Client Site at Scale</h3>
                     <BlogText>
-                        Most GHL agency owners think about pricing at one client first, not 50. The realistic question is what the current plan, build, hosting, maintenance, and usage will cost for that client. Native GHL capability adds no separate website charge to an existing subscription, which is genuinely the cheapest starting point, but several HighLevel add-ons are billed per sub-account rather than per agency, so the native option does not stay flat as the client list grows. Other builders and a custom Next.js implementation use different one-time and recurring cost models again. Validate the current vendor quote and commercial-use terms before comparing totals.
+                        Most GHL agency owners think about pricing at one client first, not 50. The realistic question is what the current plan, build, hosting, maintenance, and usage will cost for that client. Native GHL capability adds no separate website charge to an existing subscription, which makes it the cheapest starting point, but several HighLevel add-ons are billed per sub-account rather than per agency, so the native option does not stay flat as the client list grows. Other builders and a custom Next.js implementation use different one-time and recurring cost models again. Validate the current vendor quote and commercial-use terms before comparing totals.
                     </BlogText>
 
                     {/* Why GHL Native Falls Short */}
-                    <BlogHeader id="ghl-native-limitations">When to Compare GHL Native with a Separate Frontend</BlogHeader>
+                    <BlogHeader id="ghl-native-limitations">When should you look beyond the HighLevel builder?</BlogHeader>
                     <BlogText>
                         HighLevel&apos;s current public pricing includes a Website &amp; Funnel Builder in its core features. Compare a separate frontend only when a real requirement is not satisfied by the tested GHL implementation.
                     </BlogText>
@@ -262,9 +261,9 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     </BlogText>
 
                     {/* Comparison Table */}
-                    <BlogHeader id="comparison-table">Best Website Builders for GoHighLevel Agencies Compared</BlogHeader>
+                    <BlogHeader id="comparison-table">How the six website builders compare for GoHighLevel agencies</BlogHeader>
                     <BlogText>
-                        Vendor pages were rechecked October 8, 2026. Mutable prices and features still need a dated quote or saved plan page before a proposal is signed.
+                        Vendor pages were rechecked on December 11, 2026 (Webflow on December 5). Prices change, so save a dated quote or plan page before you sign a client proposal.
                     </BlogText>
 
                     <div className="my-6 -mx-6 md:mx-0 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -281,24 +280,21 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr><td className="p-3 font-bold text-charcoal border border-stone-300">GHL Native</td><td className="p-3 text-stone-600 border border-stone-300">GHL-centered funnels</td><td className="p-3 text-stone-600 border border-stone-300">Native components</td><td className="p-3 text-stone-600 border border-stone-300">Test target template and scripts</td><td className="p-3 text-center text-stone-600 border border-stone-300">Plan-specific</td><td className="p-3 text-stone-600 border border-stone-300">Included core feature; subscription required</td></tr>
+                                <tr><td className="p-3 font-bold text-charcoal border border-stone-300">GHL Native</td><td className="p-3 text-stone-600 border border-stone-300">GHL-centered funnels</td><td className="p-3 text-stone-600 border border-stone-300">Native components</td><td className="p-3 text-stone-600 border border-stone-300">Test target template and scripts</td><td className="p-3 text-center text-stone-600 border border-stone-300">Plan-specific</td><td className="p-3 text-stone-600 border border-stone-300">Included in the $97, $297 or $497 plan</td></tr>
                                 <tr className="bg-stone-50"><td className="p-3 font-bold text-charcoal border border-stone-300">Simvoly</td><td className="p-3 text-stone-600 border border-stone-300">White-label resellers</td><td className="p-3 text-stone-600 border border-stone-300">Verify API, webhook, or embed</td><td className="p-3 text-stone-600 border border-stone-300">Test production example</td><td className="p-3 text-center text-stone-600 border border-stone-300">Plan-specific</td><td className="p-3 text-stone-600 border border-stone-300">Current reseller quote</td></tr>
-                                <tr><td className="p-3 font-bold text-charcoal border border-stone-300">SiteSwan</td><td className="p-3 text-stone-600 border border-stone-300">Local-site resellers</td><td className="p-3 text-stone-600 border border-stone-300">Verify widget or custom HTML path</td><td className="p-3 text-stone-600 border border-stone-300">Test production example</td><td className="p-3 text-center text-stone-600 border border-stone-300">Reseller-focused</td><td className="p-3 text-stone-600 border border-stone-300">Current reseller quote</td></tr>
-                                <tr className="bg-stone-50"><td className="p-3 font-bold text-charcoal border border-stone-300">Duda</td><td className="p-3 text-stone-600 border border-stone-300">Managed agency sites</td><td className="p-3 text-stone-600 border border-stone-300">API, embed, or webhook scope</td><td className="p-3 text-stone-600 border border-stone-300">Test production example</td><td className="p-3 text-center text-stone-600 border border-stone-300">Agency vs White Label</td><td className="p-3 text-stone-600 border border-stone-300">Plan plus sites and add-ons</td></tr>
-                                <tr><td className="p-3 font-bold text-charcoal border border-stone-300">Webflow</td><td className="p-3 text-stone-600 border border-stone-300">Visual and CMS-led sites</td><td className="p-3 text-stone-600 border border-stone-300">API, app, embed, or webhook scope</td><td className="p-3 text-stone-600 border border-stone-300">Test published site</td><td className="p-3 text-center text-stone-600 border border-stone-300">Handoff-focused</td><td className="p-3 text-stone-600 border border-stone-300">Site, Workspace, seats, add-ons</td></tr>
-                                <tr className="bg-cognac/5"><td className="p-3 font-bold text-charcoal border border-stone-300">Custom Next.js</td><td className="p-3 text-stone-600 border border-stone-300">Bespoke controlled frontend</td><td className="p-3 text-stone-600 border border-stone-300">Scoped API, webhook, or embed</td><td className="p-3 text-stone-600 border border-stone-300">Contracted representative routes</td><td className="p-3 text-center text-stone-600 border border-stone-300">Client brand</td><td className="p-3 text-stone-600 border border-stone-300">Build plus vendors and support</td></tr>
+                                <tr><td className="p-3 font-bold text-charcoal border border-stone-300">SiteSwan</td><td className="p-3 text-stone-600 border border-stone-300">Local-site resellers</td><td className="p-3 text-stone-600 border border-stone-300">Verify widget or custom HTML path</td><td className="p-3 text-stone-600 border border-stone-300">Test production example</td><td className="p-3 text-center text-stone-600 border border-stone-300">Reseller-branded</td><td className="p-3 text-stone-600 border border-stone-300">Flat licence; Pro up to 100 sites</td></tr>
+                                <tr className="bg-stone-50"><td className="p-3 font-bold text-charcoal border border-stone-300">Duda</td><td className="p-3 text-stone-600 border border-stone-300">Managed agency sites</td><td className="p-3 text-stone-600 border border-stone-300">API, embed, or webhook scope</td><td className="p-3 text-stone-600 border border-stone-300">Test production example</td><td className="p-3 text-center text-stone-600 border border-stone-300">Agency vs White Label</td><td className="p-3 text-stone-600 border border-stone-300">$52 Agency or $149 White Label a month, billed yearly; 4 sites</td></tr>
+                                <tr><td className="p-3 font-bold text-charcoal border border-stone-300">Webflow</td><td className="p-3 text-stone-600 border border-stone-300">Visual and CMS-led sites</td><td className="p-3 text-stone-600 border border-stone-300">API, app, embed, or webhook scope</td><td className="p-3 text-stone-600 border border-stone-300">Test published site</td><td className="p-3 text-center text-stone-600 border border-stone-300">Handoff-focused</td><td className="p-3 text-stone-600 border border-stone-300">$15 or $25 a month per site, billed yearly, plus Workspace</td></tr>
+                                <tr className="bg-cognac/5"><td className="p-3 font-bold text-charcoal border border-stone-300">Custom Next.js</td><td className="p-3 text-stone-600 border border-stone-300">Bespoke controlled frontend</td><td className="p-3 text-stone-600 border border-stone-300">Scoped API, webhook, or embed</td><td className="p-3 text-stone-600 border border-stone-300">Contracted representative routes</td><td className="p-3 text-center text-stone-600 border border-stone-300">Client brand</td><td className="p-3 text-stone-600 border border-stone-300">From $1,500 build, plus hosting and support</td></tr>
                             </tbody>
                         </table>
                     </div>
 
                     {/* GHL Native */}
-                    <BlogQuote>
-                        Invented platform-wide speed scores are not in this comparison. What each builder actually does for a GoHighLevel agency is.
-                    </BlogQuote>
 
                     <BlogHeader id="ghl-native">GoHighLevel Native Builder for Lead-Gen and Automation Agencies</BlogHeader>
                     <BlogText>
-                        HighLevel&apos;s public pricing page lists the Website &amp; Funnel Builder among core features. Rechecked on October 8, 2026, the public plan prices are unchanged at $97 Starter, $297 Unlimited and $497 Agency Pro per month, with a 14-day free trial on any plan and a monthly-or-annual toggle. Annual billing is listed at $970, $2,970 and $4,970. Add-ons and usage are billed separately and are covered below. Confirm the required plan and in-app billing before quoting a client.
+                        HighLevel&apos;s pricing page lists the Website &amp; Funnel Builder among its core features. On December 11, 2026 the plans were $97 Starter, $297 Unlimited and $497 a month for the top plan, which HighLevel calls Agency Pro in its add-ons section and Founder on its plan cards. Every plan has a 14-day free trial. Add-ons and usage are billed separately and are covered below.
                     </BlogText>
 
                     <h3 id="ghl-strengths" className="text-xl font-bold text-charcoal mt-6 mb-3">Strengths Inside the GHL Ecosystem</h3>
@@ -313,25 +309,25 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <h3 id="ghl-pricing" className="text-xl font-bold text-charcoal mt-6 mb-3">Pricing Inside SaaS Mode</h3>
                     <BlogText>
-                        As reread on October 8, 2026, HighLevel lists Starter at $97 per month with three sub-accounts, Unlimited at $297 with unlimited sub-accounts and Basic API access, and Agency Pro at $497 with SaaS Mode, automated sub-account creation and Advanced API access. Contacts and users are unlimited on all three. Usage services and add-ons are billed separately, several of them per sub-account. Save the official quote and define which costs the agency or client pays.
+                        On December 11, 2026, HighLevel listed Starter at $97 a month with three sub-accounts, Unlimited at $297 with unlimited sub-accounts and Basic API access, and the $497 plan with everything in Unlimited plus its own extras. Usage services and add-ons are billed separately, several of them per sub-account. Decide which of those costs the agency pays and which the client pays before you set a retainer.
                     </BlogText>
 
                     <h3 id="ghl-per-subaccount" className="text-xl font-bold text-charcoal mt-6 mb-3">The Add-Ons That Are Billed Per Sub-Account</h3>
                     <div data-speakable="true">
                         <BlogText>
-                            <BlogHighlight>This is the line that breaks an agency margin model, and it is on HighLevel&apos;s own pricing page.</BlogHighlight> The plan fee is flat, but several add-ons are not: read on October 8, 2026, <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">HighLevel&apos;s pricing page</a> lists the Branded Client Portal App at $49/month <em>per sub-account</em>, the AI Employee Growth Plan at $50/month per sub-account, and the AI Employee Unlimited Plan at $97/month per sub-account, plus dedicated email IPs at $59/month per IP. A thirty-client agency that enables the branded portal for everyone is adding $1,470 a month to a $297 plan, and the plan price is the number most comparisons stop at.
+                            <BlogHighlight>This is the line that breaks an agency margin model, and it is on HighLevel&apos;s own pricing page.</BlogHighlight> The plan fee is flat, but several add-ons are not: read on December 11, 2026, <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">HighLevel&apos;s pricing page</a> lists the Branded Client Portal App at $49/month <em>per sub-account</em>, the AI Employee Growth Plan at $50/month per sub-account, and the AI Employee Unlimited Plan at $97/month per sub-account, plus dedicated email IPs at $59/month per IP. A thirty-client agency that enables the branded portal for everyone is adding $1,470 a month to a $297 plan, and the plan price is the number most comparisons stop at.
                         </BlogText>
                     </div>
                     <BlogText>
-                        The same page marks Conversation AI, Voice AI, Reviews AI, email and SMS marketing, and inbound and outbound calling with an asterisk for usage-based charges. Those scale with client activity rather than client count, which is a different curve again. Also read from <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">that page</a> on October 8, 2026: Agency Pro at $497 is the plan that lets you rebill phone and email <em>with markup</em>, while Unlimited at $297 rebills them at cost, so the right plan depends on whether you intend to make margin on usage or simply pass it through. Decide that before you price a retainer, not after the first invoice.
+                        The same page marks Conversation AI, Voice AI, Reviews AI, email and SMS marketing, and inbound and outbound calling with an asterisk for usage-based charges. Those grow with client activity, not client count. On rebilling, <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">that page</a> read two ways on December 11, 2026: the Unlimited plan card says &ldquo;pass-through billing for usage and add-ons&rdquo;, the add-ons section says most add-ons can be resold with your own markup on Agency Pro, and the FAQ says both Unlimited and Pro can rebill with a markup. Ask HighLevel which applies to your account before you plan to make margin on usage.
                     </BlogText>
                     <BlogText>
-                        The practical test: list the add-ons you will actually enable, multiply the per-sub-account ones by your real client count rather than by one, and add a usage estimate from a month of a representative client. Then compare that total against a builder&apos;s per-site fee. Native is frequently still cheaper, and now you can show the client why rather than assert it.
+                        The practical test: list the add-ons you&apos;ll actually enable, multiply the per-sub-account ones by your real client count, and add a month of usage from a typical client. Then compare that total with a builder&apos;s per-site fee. Native is often still cheaper, and now you can show the client why.
                     </BlogText>
 
                     <h3 id="ghl-ai-features" className="text-xl font-bold text-charcoal mt-6 mb-3">What HighLevel&apos;s AI Features Actually Are</h3>
                     <BlogText>
-                        Community summaries, YouTube videos and AI answers about GoHighLevel describe an &ldquo;AI Studio&rdquo; or &ldquo;Vibe Code&rdquo; website builder that clones an existing client site from a URL or generates pages from a text prompt. <BlogHighlight>Neither name appears on HighLevel&apos;s own pricing page, re-read October 8, 2026.</BlogHighlight> What that page did list among core features on that date was Funnel AI, Content AI, Conversation AI, Voice AI and Reviews AI, with asterisks marking usage-based charges on several of them. URL cloning and prompt-to-site generation are the two capabilities most often attributed to HighLevel in third-party summaries, and they are the two we could not find named on the vendor&apos;s own pricing page. Check the capability inside your own sub-account before you promise site generation to a client, and price the usage line while you are there.
+                        Community summaries, YouTube videos and AI answers about GoHighLevel describe an &ldquo;AI Studio&rdquo; or &ldquo;Vibe Code&rdquo; website builder that clones an existing client site from a URL or generates pages from a text prompt. <BlogHighlight>Neither name appears on HighLevel&apos;s own pricing page, re-read December 11, 2026.</BlogHighlight> What that page did list among core features on that date was Funnel AI, Content AI, Conversation AI, Voice AI and Reviews AI, with asterisks marking usage-based charges on several of them. URL cloning and prompt-to-site generation are the two capabilities most often attributed to HighLevel in third-party summaries, and they are the two we could not find named on the vendor&apos;s own pricing page. Check the capability inside your own sub-account before you promise site generation to a client, and price the usage line while you are there.
                     </BlogText>
 
                     <h3 id="ghl-best-fit" className="text-xl font-bold text-charcoal mt-6 mb-3">Best-Fit Agency Profile</h3>
@@ -357,12 +353,12 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <h3 id="simvoly-pricing" className="text-xl font-bold text-charcoal mt-6 mb-3">Pricing and Reseller Margin</h3>
                     <BlogText>
-                        Simvoly&apos;s public white-label registration page describes reseller discounts but the exact package and margin depend on the current quote and what you charge. Save the dated quote, included sites and funnels, bandwidth, transaction fees, add-ons, taxes, and cancellation or export terms before modeling margin.
+                        Simvoly&apos;s register and white-label pages, read December 11, 2026, don&apos;t list reseller prices. Partners sign up on a separate reseller page, and Simvoly says you set your own plans and prices for your clients. Get the package in writing before you model margin: included sites and funnels, bandwidth, transaction fees, add-ons, and cancellation or export terms.
                     </BlogText>
 
                     <h3 id="simvoly-best-fit" className="text-xl font-bold text-charcoal mt-6 mb-3">Best-Fit Agency Profile</h3>
                     <BlogText>
-                        Consider Simvoly when client self-service and reseller branding matter more than owning a bespoke frontend. Measure the intended template and scripts; there is no defensible platform-wide PageSpeed ceiling.
+                        Consider Simvoly when client self-service and reseller branding matter more than owning a bespoke site. Test the speed of the template you&apos;d actually use.
                     </BlogText>
 
                     {/* SiteSwan */}
@@ -373,7 +369,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <h3 id="siteswan-white-label" className="text-xl font-bold text-charcoal mt-6 mb-3">White-Label Branding Control</h3>
                     <BlogText>
-                        SiteSwan says the platform can operate under the reseller&apos;s brand. Confirm the login domain, editor, client emails, invoices, support surfaces, and transfer process in the selected plan. The FAQ on its <a href="https://siteswan.com/pricing" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</a>, read October 8, 2026, also addressed what happens to a site after cancellation. Read that answer as it stands today and get the transfer position in writing before you promise a client their site is portable.
+                        SiteSwan says the platform runs under the reseller&apos;s brand. The FAQ on its <a href="https://siteswan.com/pricing" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</a>, read December 11, 2026, is plain about leaving: &ldquo;At the time of cancellation, all of your sites will come offline,&rdquo; and &ldquo;Because SiteSwan is a proprietary platform, you cannot host your website somewhere else.&rdquo; You can download content and images, but the site has to be rebuilt from scratch. SiteSwan says it can sometimes move client sites to another reseller&apos;s account. Tell clients this before they sign.
                     </BlogText>
 
                     <h3 id="siteswan-prospecting" className="text-xl font-bold text-charcoal mt-6 mb-3">Built-In Prospecting and Sales Tools</h3>
@@ -383,7 +379,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <h3 id="siteswan-pricing" className="text-xl font-bold text-charcoal mt-6 mb-3">Pricing and Reseller Margin</h3>
                     <BlogText>
-                        The current pricing interface is dynamic, so use a dated SiteSwan quote for the chosen plan, included sites, extra-site blocks, custom HTML, prospecting, reputation management, and billing features. Margin is your client price minus all vendor, support, sales, tax, and labor costs, not a guaranteed reseller range.
+                        SiteSwan charges a flat monthly licence fee but doesn&apos;t show the amount as text on its pricing page. Its FAQ, read December 11, 2026, says the Pro plan includes up to 100 sites, extra sites cost $5 a month each, paying yearly gives two months free, daily reputation reporting is $14.99 a month per location, and there&apos;s no free trial. Margin is your client price minus the licence, support, sales and labour costs.
                     </BlogText>
 
                     <h3 id="siteswan-best-fit" className="text-xl font-bold text-charcoal mt-6 mb-3">Best-Fit Agency Profile</h3>
@@ -394,27 +390,27 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     {/* Duda */}
                     <BlogHeader id="duda">Duda for Managed Service GHL Agencies</BlogHeader>
                     <BlogText>
-                        Duda sells agency and white-label website-builder plans and documents REST APIs for automation. Its pricing page says hosted sites use AWS and CloudFront. Evaluate the exact plan, site count, API access, and client workflow required.
+                        Duda sells agency and white-label website-builder plans and documents REST APIs for automation. Check the plan, site count and API access each client needs.
                     </BlogText>
 
                     <h3 id="duda-white-label" className="text-xl font-bold text-charcoal mt-6 mb-3">White-Label Branding Control</h3>
                     <BlogText>
-                        As checked October 8, 2026, Duda lists Agency at $52 per month and White Label at $149 per month on annual billing, while monthly prices are higher. Duda says the White Label plan can brand the editor, dashboard, previews, and generated client emails. Recheck the live page before quoting.
+                        As checked December 11, 2026, Duda lists Agency at $52 a month and White Label at $149 a month billed yearly, or $69 and $199 billed monthly. Both include four sites. Duda says White Label presents the website editor, multi-site dashboard, preview pages and platform emails under your own brand.
                     </BlogText>
 
                     <h3 id="duda-design" className="text-xl font-bold text-charcoal mt-6 mb-3">Design System and CMS Flexibility</h3>
                     <BlogText>
-                        Build a small prototype and compare the design, the dynamic content, the languages, the widgets, who can edit what, and how it feels for your client to use. AWS and CloudFront describe infrastructure, not a guaranteed PageSpeed range; test the published implementation.
+                        Build a small prototype and compare the design, the dynamic content, the languages, the widgets, who can edit what, and how it feels for your client to use. Then test the speed of the published prototype.
                     </BlogText>
 
                     <h3 id="duda-pricing" className="text-xl font-bold text-charcoal mt-6 mb-3">Pricing and Reseller Margin</h3>
                     <BlogText>
-                        Duda&apos;s pricing page, checked October 8, 2026, lists annual-billing rates of $19 Basic, $29 Team, $52 Agency, and $149 White Label per month. The displayed page contains multiple billing views and plan details; save the selected quote and verify included sites, extra-site charges, seats, API limits, and taxes.
+                        Duda&apos;s pricing page, checked December 11, 2026, lists $19 Basic, $29 Team, $52 Agency and $149 White Label a month on annual billing ($25, $39, $69 and $199 monthly). Basic and Team include one site, Agency and White Label four, and more sites can be added. Save the quote and check extra-site charges, seats and API limits.
                     </BlogText>
 
                     <h3 id="duda-best-fit" className="text-xl font-bold text-charcoal mt-6 mb-3">Best-Fit Agency Profile</h3>
                     <BlogText>
-                        Consider Duda when agency operations, client permissions, branded management surfaces, and API automation matter. Compare its actual bandwidth and plan limits with the workload instead of assuming unlimited reliability or a competitor&apos;s failure.
+                        Consider Duda when agency operations, client permissions, branded management surfaces, and API automation matter. Check its plan limits against the client&apos;s traffic.
                     </BlogText>
 
                     {/* Webflow */}
@@ -430,10 +426,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <h3 id="webflow-uptime" className="text-xl font-bold text-charcoal mt-6 mb-3">Webflow Status and Operational Due Diligence</h3>
                     <BlogText>
-                        <BlogHighlight>Use Webflow&apos;s official status history and uptime view for a dated availability review.</BlogHighlight> Separate publishing or editor incidents from production-site availability, identify affected components and durations, and compare them with the client&apos;s recovery and campaign requirements.
-                    </BlogText>
-                    <BlogText>
-                        Do not turn an incident count into a loss estimate without the client&apos;s spend by minute, affected landing pages, status evidence, delivery logs, refunds or make-goods, and conversion baseline. A status-page event is not proof that every customer site was unavailable.
+                        <BlogHighlight>We counted Webflow&apos;s status history on December 11, 2026: 41 incidents in the previous 12 months, 14 of them affecting hosted sites, with a median of 1.9 hours from open to resolved.</BlogHighlight> Five incidents delayed form notification emails, and the two Webflow rated critical lasted 24.9 and 40.3 hours. If form emails are your lead alert, send each enquiry straight into HighLevel as well. The full count and method are in <Link href="/blog/leaving-webflow-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our Webflow outage review</Link>, and the raw data is <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">on GitHub</a>.
                     </BlogText>
 
                     <h3 id="webflow-ghl-integration" className="text-xl font-bold text-charcoal mt-6 mb-3">GHL Integration via API and Embeds</h3>
@@ -443,17 +436,17 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <h3 id="webflow-pricing" className="text-xl font-bold text-charcoal mt-6 mb-3">Pricing and Reseller Margin</h3>
                     <BlogText>
-                        Webflow changed Site plans on May 13, 2026. As checked October 8, 2026, new annual-billing Site prices are $15 per month for Basic and $25 per month for Premium; monthly billing is higher. Legacy timing varies, and Workspace, seats, bandwidth, localization, Analyze, Optimize, and other add-ons are separate. Use Webflow&apos;s pricing calculator for the account&apos;s transition date.
+                        Webflow changed Site plans on May 13, 2026. As checked December 5, 2026, Basic is $15 a month and Premium $25 a month per site, billed yearly; monthly billing costs more. Workspace, seats, bandwidth, localization, Analyze, Optimize and other add-ons are separate.
                     </BlogText>
 
                     <h3 id="webflow-bandwidth-ceiling" className="text-xl font-bold text-charcoal mt-6 mb-3">The Bandwidth Ceiling for Paid-Ad Landing Pages</h3>
                     <BlogText>
-                        Read from <a href="https://webflow.com/pricing" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Webflow&apos;s pricing page</a> on October 8, 2026, the Basic plan lists 10 GB monthly bandwidth, while Premium provides selectable higher tiers. Estimate transfer from measured page weight, cache behavior, bot traffic, downloads, and visit forecasts; then include growth and surge rules. Do not assume every landing page is 2 MB or that every paid campaign exceeds the Basic allowance.
+                        <a href="https://webflow.com/pricing" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Webflow&apos;s pricing page</a> listed 10 GB of monthly bandwidth on Basic when we read it on October 8, 2026. Premium includes 50 GB, and on December 5, 2026 its higher tiers ran from 100 GB for $20 a month extra (billed yearly) up to 2.5 TB. Estimate the transfer a campaign needs from the page weight you measure and the visits you expect, including bots.
                     </BlogText>
 
                     <h3 id="webflow-best-fit" className="text-xl font-bold text-charcoal mt-6 mb-3">Best-Fit Agency Profile</h3>
                     <BlogText>
-                        Consider Webflow when its visual workflow, CMS, publishing, and client-payment or handoff features fit the team. Test search output and performance on the intended build rather than applying an assumed SSR or uptime ceiling.
+                        Consider Webflow when its visual workflow, CMS, publishing, and client-payment or handoff features fit the team. Test search output and speed on the build you intend to ship.
                     </BlogText>
 
                     {/* Custom Next.js */}
@@ -467,12 +460,12 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                         Your public website and HighLevel account remain separate. Forms and agreed integrations pass the required information between them. Secret access keys stay off visitors&apos; devices, submissions are checked and protected against abuse, and failed deliveries are recorded and retried according to the agreed plan.
                     </BlogText>
                     <BlogText>
-                        The approach can support server-rendered HTML, tailored caching, and bespoke components. It does not guarantee sub-one-second loads, indexing, ranking, unlimited features, or zero platform cost. Each target and dependency belongs in the scope and test plan.
+                        The approach supports server-rendered HTML, tailored caching and bespoke components. It still has hosting and service costs, and any speed target belongs in the scope and test plan.
                     </BlogText>
 
                     <h3 id="custom-performance" className="text-xl font-bold text-charcoal mt-6 mb-3">Performance, SEO, and AI Search Advantages</h3>
                     <BlogText>
-                        Next.js can render important content into the initial HTML and lets the team control routes, metadata, canonicals, structured data, caching, and bundles. Those capabilities improve testability, not guaranteed indexing, ranking, or AI citation. A 90+ Lighthouse target applies only under the agreed representative-page protocol.
+                        Next.js can render important content into the initial HTML and lets the team control routes, metadata, canonicals, structured data, caching, and bundles. That makes results easier to test and fix; it doesn&apos;t guarantee indexing, rankings or AI citations.
                     </BlogText>
 
                     <h3 id="custom-flexibility" className="text-xl font-bold text-charcoal mt-6 mb-3">Custom Control and Its Boundaries</h3>
@@ -517,7 +510,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     {/* Pricing Comparison Table */}
                     <BlogHeader id="pricing-comparison">Website Builder Pricing for a Single GHL Client Site (3 Years)</BlogHeader>
                     <BlogText>
-                        A defensible three-year comparison uses the current quote plus the client&apos;s actual scope. Include build and migration labor, subscription and site plans, seats, bandwidth, integrations, support, maintenance, security, change requests, and exit work. Do not freeze October 2026 prices for three future years.
+                        A defensible three-year comparison uses the current quote plus the client&apos;s actual scope. Include build and migration labor, subscription and site plans, seats, bandwidth, integrations, support, maintenance, security, change requests, and exit work. Prices change, so redo the sheet each year.
                     </BlogText>
 
                     <div className="my-6 -mx-6 md:mx-0 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -572,7 +565,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <h3 id="audit-speed-before-commit" className="text-xl font-bold text-charcoal mt-6 mb-3">Audit Speed and SEO Before You Commit</h3>
                     <BlogText>
-                        Test comparable production examples, not hand-picked homepages. Save field data where available and three Lighthouse runs for agreed mobile and desktop profiles. Inspect initial and rendered HTML, metadata, canonicals, structured data, forms, consent, status history, and current plan limits. These checks identify risk; they do not predict fixed ad or ranking outcomes.
+                        Test comparable production examples, not hand-picked homepages. Save field data where available and three Lighthouse runs for agreed mobile and desktop profiles. Inspect initial and rendered HTML, metadata, canonicals, structured data, forms, consent, status history, and current plan limits.
                     </BlogText>
 
                     <h3 id="ssr-vs-csr-check" className="text-xl font-bold text-charcoal mt-6 mb-3">SSR vs Client-Side Rendering Quick Check</h3>
@@ -604,7 +597,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                         </BlogText>
                     </div>
                     <BlogText>
-                        Beyond that default: reseller platforms fit a high-volume white-label model, Webflow fits design- and CMS-led client work, and custom Next.js fits requirements that justify controlled architecture and engineering ownership. What none of them fit is a decision made from a comparison table alone, which is why the rest of this page is a test protocol rather than a scoreboard.
+                        Beyond that default: reseller platforms fit a high-volume white-label model, Webflow fits design- and CMS-led client work, and custom Next.js fits requirements that justify controlled architecture and engineering ownership. What none of them fit is a decision made from a comparison table alone.
                     </BlogText>
                     <BlogText>
                         Choose after a dated plan comparison, prototype, integration test, content and URL inventory, ownership review, and three-year cost worksheet. Record which requirements each option passes, fails, or makes scope-dependent.
@@ -632,9 +625,9 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     </div>
 
                     <section className="my-10 rounded-2xl border border-stone-200 bg-stone-50 p-6">
-                        <h2 className="text-xl font-bold text-charcoal mb-3">Primary vendor references, rechecked October 8, 2026</h2>
+                        <h2 className="text-xl font-bold text-charcoal mb-3">Primary vendor references, rechecked December 11, 2026</h2>
                         <p className="mb-4 text-sm leading-relaxed text-stone-700">
-                            Every price, plan limit and capability claim on this page comes from one of the vendor pages below. The HighLevel, Simvoly, SiteSwan, Duda and Webflow pages were all rechecked on October 8, 2026. Vendor pricing changes without notice, so open the page rather than quoting this one in a proposal.
+                            Every price, plan limit and capability claim on this page comes from one of the vendor pages below. The HighLevel, Simvoly, SiteSwan and Duda pages were rechecked on December 11, 2026, and Webflow&apos;s on December 5, 2026. Vendor pricing changes without notice, so open the page before quoting it in a proposal.
                         </p>
                         <ul className="space-y-2 text-sm">
                             <li><a className="text-cognac underline underline-offset-4" href="https://www.gohighlevel.com/pricing" target="_blank" rel="noreferrer">HighLevel pricing</a> and <a className="text-cognac underline underline-offset-4" href="https://help.gohighlevel.com/support/solutions/articles/155000006268-how-to-improve-funnel-website-page-speed" target="_blank" rel="noreferrer">page-speed guidance</a></li>
@@ -642,6 +635,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                             <li><a className="text-cognac underline underline-offset-4" href="https://siteswan.com/pricing" target="_blank" rel="noreferrer">SiteSwan reseller pricing and FAQ</a></li>
                             <li><a className="text-cognac underline underline-offset-4" href="https://www.duda.co/pricing" target="_blank" rel="noreferrer">Duda pricing and white-label details</a></li>
                             <li><a className="text-cognac underline underline-offset-4" href="https://webflow.com/pricing" target="_blank" rel="noreferrer">Webflow pricing</a>, <a className="text-cognac underline underline-offset-4" href="https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026" target="_blank" rel="noreferrer">May 2026 plan update</a>, and <a className="text-cognac underline underline-offset-4" href="https://status.webflow.com/history" target="_blank" rel="noreferrer">status history</a></li>
+                            <li><a className="text-cognac underline underline-offset-4" href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" target="_blank" rel="noreferrer">Our Webflow incident count, December 11, 2026</a> (raw data and script)</li>
                         </ul>
                     </section>
 

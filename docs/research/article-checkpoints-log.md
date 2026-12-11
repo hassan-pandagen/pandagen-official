@@ -585,3 +585,17 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
   - FAQs: the cost answer now gives the tiers plus what doesn't export, and the timeline answer no longer claims "three to eight weeks". The PageSpeed FAQ (off-intent) was replaced with "How do I move from Squarespace to Shopify?", and the export question was renamed for the export searches. All 9 match the schema.
   - dateModified and lastModified set to 11 Dec.
 - **Check back:** 25 Dec and 8 Jan 2027, then 90 days. Request indexing after the push.
+
+## 11 Dec 2026: best-website-builder-for-gohighlevel-agencies
+
+- **Baseline (GSC, 11 Sep to 10 Dec):** 325 impressions, 1 click, position 11.3. Submitted and indexed, last crawled 31 Oct. Named queries are few: "pandacodegen.com alternatives" (38, 8.4), "gohighlevel server side tracking" (13, 73), long AI-style questions such as "gohighlevel's website builder feels limited for custom designs. what should agencies use instead?" (6, 9.2) and "how are white-label website builder licenses typically priced for agencies managing 50 client sites?" (1, 6).
+- **Vendor recheck 11 Dec:** HighLevel $97 / $297 / $497 (the $497 card now reads "Founder"; the page is inconsistent on rebilling with markup), per-sub-account add-ons unchanged. Duda $52 Agency / $149 White Label billed yearly ($69 / $199 monthly), 4 sites on both. SiteSwan: Pro up to 100 sites, $5 per extra site, no free trial, and its FAQ says sites go offline at cancellation and can't be hosted elsewhere. Simvoly lists no reseller prices publicly. Webflow from spec-facts (5 Dec).
+- **Changes:**
+  - Answer-first opening: the HighLevel builder is the default, with three named reasons to move.
+  - The Short Answer bullets became a captioned table: best for, price found, and what happens if you leave.
+  - Writer-style headings became reader questions. Cut the repeated "don't assume / no platform-wide score" hedges and the pull quote.
+  - All prices re-dated to 11 Dec. Removed the unverified Duda AWS/CloudFront line and the Simvoly "reseller discounts" claim. SiteSwan's exit terms are now quoted.
+  - The Webflow uptime section now uses our 41-incident count (first-party dataset) in place of the generic advice.
+  - FAQs: updated the cost, AI-builder, SEO, SaaS Mode and Webflow uptime answers. Added three from GSC queries: limited custom designs, cost for 50 client sites, and moving a SiteSwan site. 14 FAQs, all matching the schema.
+  - dateModified and lastModified set to 11 Dec.
+- **Check back:** 25 Dec and 8 Jan 2027, then 90 days. Request indexing after the push.
