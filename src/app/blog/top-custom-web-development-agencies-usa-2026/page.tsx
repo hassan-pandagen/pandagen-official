@@ -400,6 +400,15 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                         ]}
                     />
 
+                    <BlogHeader>Where PandaCodeGen may fit</BlogHeader>
+                    <BlogText>
+                        PandaCodeGen builds <Link href="/services" className="text-cognac hover:underline">business websites</Link> and <Link href="/services/ecommerce" className="text-cognac hover:underline">online stores</Link>, including custom Next.js builds, moves off WordPress, and ongoing support for sites we didn&apos;t build. A Step Above Medical and Ladies 4 Jesus both moved from WordPress to Next.js with a Sanity editor; the{" "}
+                        <Link href="/work" className="text-cognac hover:underline">project pages</Link>{" "}
+                        set out the scope behind each one.{" "}
+                        <Link href="/pricing" className="text-cognac hover:underline">Starting prices</Link> are $1,500 Starter,
+                        $3,500 Growth and $5,000 Scale, paid 30% at the start and 70% on delivery.
+                    </BlogText>
+
                     <BlogHeader>Sources and limitations</BlogHeader>
                     <BlogText>
                         {/* 8 Oct 2026: removed "headquartered outside the US". We couldn't source it, and Lemon.io's own terms of use are governed by Delaware law. */}
@@ -437,15 +446,6 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                             </li>
                         ))}
                     </ul>
-
-                    <BlogHeader>Where PandaCodeGen may fit</BlogHeader>
-                    <BlogText>
-                        PandaCodeGen builds <Link href="/services" className="text-cognac hover:underline">business websites</Link> and <Link href="/services/ecommerce" className="text-cognac hover:underline">online stores</Link>, including custom Next.js builds, moves off WordPress, and ongoing support for sites we didn&apos;t build. A Step Above Medical and Ladies 4 Jesus both moved from WordPress to Next.js with a Sanity editor; the{" "}
-                        <Link href="/work" className="text-cognac hover:underline">project pages</Link>{" "}
-                        set out the scope behind each one.{" "}
-                        <Link href="/pricing" className="text-cognac hover:underline">Starting prices</Link> are $1,500 Starter,
-                        $3,500 Growth and $5,000 Scale, paid 30% at the start and 70% on delivery.
-                    </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Get a migration plan before choosing a vendor</h2>
