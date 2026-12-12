@@ -224,9 +224,10 @@ export default function WebflowMigrationCostPage() {
                         WordPress site with many templates, a store or several languages will land above it, and the
                         Webflow plan is billed on top. The full table by partner type, and a calculator for the yearly
                         plan cost, are in our{" "}
-                        <Link href="/blog/webflow-true-cost" className={sourceLinkClass}>Webflow pricing guide</Link>. Our own work
-                        is the other direction, moving sites off Webflow onto code you own, which is what the rest of
-                        this page prices.
+                        <Link href="/blog/webflow-true-cost" className={sourceLinkClass}>Webflow pricing guide</Link>. We can also
+                        take on a move onto Webflow, quoted in writing like any other project; our published case
+                        studies are custom builds rather than Webflow sites. The rest of this page prices the other
+                        direction, moving off Webflow onto code you own.
                     </BlogText>
 
                     <BlogHeader>The four planning tiers for a Webflow migration</BlogHeader>
