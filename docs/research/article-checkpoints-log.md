@@ -643,3 +643,14 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - FAQs 12 to 10: starting price merged with "is $1,500 a good price"; redesign/migration/rebuild merged with "cheaper to redesign or rebuild". Schema 10/10.
 - "What our redesign quote includes" moved below FAQs and sources, before the closing offer.
 - Internal links from how-much-does-a-website-cost and website-migration-cost-2026 already exist.
+
+### 2026-12-12 top-custom-web-development-agencies-usa-2026, tothbot round 2
+
+- Title tag "Top Custom Web Development Agencies USA (2026): Shortlist and Alternatives" and H1 "Custom Web Development Agencies in the USA, and PandaCodeGen Alternatives" both carry "alternatives"; logged 12 Dec.
+- Company-page facts (Platinum tier, Fueled, screened developers) now name the page they come from; 160 hours, 500 developers and the since-1998/2001/2009 years removed. Pick-someone-else list keeps no company facts and no price.
+- Rule added to the disclosure: facts only from each company's own pages, no rating or ranking.
+- Remote line matches company-facts: team works remotely from Karachi in US Eastern business hours.
+- Headless FAQ: negative claim now "we didn't find it on the homepages we read on 12 December".
+- Directory-ranking and red-flag sections cut to one paragraph each, red flags link to website-developer-agency.
+- "Where PandaCodeGen may fit" moved to the end, before the closing CTA. FAQ schema 8/8. About 2,500 words.
+- After push: request indexing; judge over 90 days against 144 impressions; rerun the AI alternatives test on a stated date and report it as one test.

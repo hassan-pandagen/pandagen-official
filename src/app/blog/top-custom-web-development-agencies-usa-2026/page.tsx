@@ -93,8 +93,8 @@ const articleSchema = {
                 { "@type": "Thing", name: "Web development", sameAs: ["https://en.wikipedia.org/wiki/Web_development"] },
                 { "@type": "Thing", name: "Outsourcing", sameAs: ["https://en.wikipedia.org/wiki/Outsourcing"] },
             ],
-            wordCount: 2900,
-            timeRequired: "PT13M",
+            wordCount: 2500,
+            timeRequired: "PT11M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
         },
@@ -142,7 +142,7 @@ const companies = [
     {
         name: "Barrel",
         type: "Agency",
-        publicFocus: "Shopify Platinum partner building commerce for consumer packaged goods brands",
+        publicFocus: "Commerce for consumer packaged goods brands on Shopify (Platinum tier in Shopify's directory)",
         verify: "Shopify plan, theme or custom app scope, integrations and who owns optimization",
         url: "https://www.shopify.com/partners/directory/partner/barrel",
     },
@@ -177,7 +177,7 @@ const companies = [
     {
         name: "Lemon.io",
         type: "Talent network",
-        publicFocus: "Vetted remote developers on contract or in-house, with a 160-hour minimum engagement",
+        publicFocus: "Vetted remote developers on contract or in-house",
         verify: "Who provides product, design, project management, QA and launch accountability",
         url: "https://lemon.io/",
     },
@@ -217,63 +217,44 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="top-custom-web-development-agencies-usa-2026" published="2026-04-08" readTime="13 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="top-custom-web-development-agencies-usa-2026" published="2026-04-08" readTime="11 min read" />
 
                     {/* 12 Dec 2026: removed the WooCommerce practitioner quote that opened the page; it was off-topic for an agency list and delayed the answer. */}
                     <InsightBox variant="warning" label="Commercial disclosure">
                         PandaCodeGen publishes this article, sells web development and appears in the list. We
-                        describe every company, ourselves included, only from what its own site said on December 12,
-                        2026. Agencies come first in alphabetical order, then the two talent marketplaces. Order
+                        describe every company, ourselves included, only with facts from its own pages as we read
+                        them on December 12, 2026, and we don&apos;t rate or rank anyone. Agencies come first in alphabetical order, then the two talent marketplaces. Order
                         carries no ranking, and no placement was paid for.
                     </InsightBox>
 
                     <BlogHeader id="when-to-pick-someone-else">When to pick someone else instead of PandaCodeGen</BlogHeader>
                     <BlogText>
-                        We&apos;re a small team building business websites and online stores, from $1,500. These are
-                        the projects where another name on this list describes itself as a closer fit, based on what
-                        each company says on its own site.
+                        We&apos;re a small team building business websites and online stores. These are the projects
+                        where another name on this list describes itself as a closer fit on its own pages, which are
+                        quoted in the sections below.
                     </BlogText>
                     <BlogList
                         items={[
-                            "A large WordPress publishing site with many editors: 10up, now the WordPress practice of Fueled, or an agency from WordPress VIP's service partner directory.",
-                            "A Shopify store for a consumer packaged goods brand that wants a Shopify Platinum partner: Barrel.",
+                            "A large WordPress publishing site with many editors: 10up, or an agency from WordPress VIP's service partner directory.",
+                            "A Shopify store for a consumer packaged goods brand: Barrel.",
                             "A new brand identity plus a large editorial or media site from one studio: Upstatement.",
                             "A Silicon Valley B2B or AI company that wants a local brand and web agency: Baunfire.",
                             "One New York vendor for the website, SEO, social and paid marketing together: Lounge Lizard.",
                             "You already have someone managing the project and need a WordPress freelancer for scoped work: Codeable.",
-                            "You need developers added to your own team for at least 160 hours: Lemon.io.",
-                            "You want in-person workshops. We work remotely, during US Eastern business hours.",
+                            "You need developers added to your own team for a longer engagement: Lemon.io.",
+                            "You want an on-site team or in-person workshops. Our team works remotely from Karachi, Pakistan, in US Eastern business hours.",
                             "Your budget is well under $1,500. A freelancer or a site builder fits that better than any agency here.",
                         ]}
                     />
 
-                    <BlogHeader id="reading-directories">How to read a directory ranking, including the ones you were just shown</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Search for this and you will mostly be handed listings from <strong>Clutch</strong> and{" "}
-                            <strong>DesignRush</strong>. They are useful and they are not neutral, and knowing what
-                            produces the order is more valuable than the order itself.
-                        </BlogText>
-                        <BlogList
-                            items={[
-                                "Position is heavily influenced by verified review volume. That measures how systematically a firm asks clients for reviews, which is a real operational signal but not the same thing as delivery quality. A team of four doing excellent work will sit below a team of forty with a review-collection process.",
-                                "Directories carry paid tiers. Labels along the lines of premier, sponsored or featured mark a commercial relationship rather than an assessment outcome, and they usually appear above unpaid entries.",
-                                "Filters shape the field before you see it. Minimum project size and location filters decide who is eligible to appear at all, so a list is a view of the directory's members that matched, not a survey of the market.",
-                                <>
-                                    Absence proves nothing. A firm that has not listed, or has not run a review campaign, is invisible to that ranking regardless of the work it does. PandaCodeGen does have profiles on both, on{" "}
-                                    <a href="https://clutch.co/profile/panda-code-gen" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">Clutch</a>{" "}
-                                    and on DesignRush, and the same limitation applies to us: where we sit in their rankings says more about how many reviews we have collected than about the work we do.
-                                </>,
-                            ]}
-                        />
-                        <BlogText>
-                            None of that makes the listings worthless. Use them the way they are actually good: as a
-                            way to <strong>find candidates</strong>, then verify each one yourself against the same
-                            written brief. Read the middling reviews rather than the top ones, check whether the
-                            reviewers describe the people you would be working with, and treat a rank number as
-                            evidence about a marketing process rather than about an engineering team.
-                        </BlogText>
-                    </div>
+                    <BlogHeader id="reading-directories">How to read Clutch and DesignRush rankings</BlogHeader>
+                    <BlogText>
+                        Directory order mostly reflects how many verified reviews a firm has collected, and paid tiers
+                        such as sponsored or featured placements usually sit above unpaid ones. Use the listings to find
+                        candidates, then check each one against the same written brief. PandaCodeGen is on{" "}
+                        <a href="https://clutch.co/profile/panda-code-gen" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">Clutch</a>{" "}
+                        and DesignRush too, and the same applies to our position there.
+                    </BlogText>
 
                     <BlogHeader id="compared">The eight options compared</BlogHeader>
                     <BlogText>
@@ -313,28 +294,28 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                     <BlogHeader>Enterprise and specialist agency fits</BlogHeader>
                     <BlogText>
                         <a href="https://10up.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>10up</a>
-                        {" "}describes itself as crafting &quot;websites &amp; tools for content creators&quot;, and its
-                        homepage now says its WordPress and CMS work is part of Fueled, which renamed 10up as its
-                        WordPress practice in 2025. Confirm which company you&apos;d be contracting with.
+                        {" "}describes itself on its homepage as crafting &quot;websites &amp; tools for content creators&quot;,
+                        and the same homepage says its WordPress and CMS work is now part of Fueled&apos;s WordPress
+                        practice. Confirm which company you&apos;d be contracting with.
                         <a href="https://www.baunfire.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}> Baunfire</a>
-                        {" "}calls itself a strategy-led B2B web and brand agency based in Silicon Valley since 2001, and
-                        lists website, branding, growth and maintenance projects.
+                        {" "}calls itself, on its homepage, a strategy-led B2B web and brand agency based in Silicon Valley,
+                        and lists website, branding, growth and maintenance projects.
                         <a href="https://upstatement.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}> Upstatement</a>
-                        {" "}is a design and technology studio &quot;with journalistic roots&quot; that lists brand
+                        {" "}describes itself on its homepage as a design and technology studio &quot;with journalistic roots&quot; and lists brand
                         identity, digital products, large-scale websites and editorial platforms.
                     </BlogText>
                     <BlogText>
                         <a href="https://www.loungelizard.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Lounge Lizard</a>
-                        {" "}is a family-owned New York agency, working since 1998, that sells web design, development
-                        on WordPress, Shopify and Magento, SEO, branding and digital marketing from one team. Decide
+                        {" "}describes itself on its homepage as a family-owned New York agency selling web design,
+                        development on WordPress, Shopify and Magento, SEO, branding and digital marketing. Decide
                         whether you need that breadth or whether a narrower specialist is easier to manage.
                     </BlogText>
                     <BlogText>
                         Shopify&apos;s partner directory lists
                         <a href="https://www.shopify.com/partners/directory/partner/barrel" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}> Barrel</a>
-                        {" "}as a Platinum partner that builds commerce for consumer packaged goods brands, on Shopify
-                        since 2009 and a Shopify Plus partner since 2017. Its listed services include storefront and
-                        theme customization, custom apps and platform migration. If the split storefront model is on the table,
+                        {" "}at its Platinum tier. The listing says Barrel builds commerce for consumer packaged goods
+                        brands and names services including storefront and theme customization, custom apps and
+                        platform migration. If the split storefront model is on the table,
                         read{" "}
                         <Link href="/blog/what-is-headless-commerce" className="text-cognac hover:underline">what headless commerce means</Link>{" "}
                         first, and see our{" "}
@@ -345,23 +326,14 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                     <BlogHeader>Agency versus marketplace is a material difference</BlogHeader>
                     <BlogText>
                         <a href="https://www.codeable.io/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Codeable</a>
-                        {" "}matches clients with freelance WordPress developers and says it has screened more than 500 of them.
+                        {" "}says on its homepage that it matches clients with freelance WordPress developers it has screened.
                         <a href="https://lemon.io/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}> Lemon.io</a>
-                        {" "}connects companies with vetted remote developers, with a 160-hour minimum engagement. Either can be a sensible choice when the buyer
+                        {" "}says on its homepage that it connects companies with vetted remote developers. Either can be a sensible choice when the buyer
                         already has people doing product direction, design, project management, security review, testing and release.
                         They should not be compared with a full-service agency as if accountability were identical. Our
                         guide to{" "}
                         <Link href="/blog/website-developer-agency" className="text-cognac hover:underline">what a website developer agency should own</Link>{" "}
                         lists the roles a marketplace leaves with you.
-                    </BlogText>
-
-                    <BlogHeader>Where PandaCodeGen may fit</BlogHeader>
-                    <BlogText>
-                        PandaCodeGen builds <Link href="/services" className="text-cognac hover:underline">business websites</Link> and <Link href="/services/ecommerce" className="text-cognac hover:underline">online stores</Link>, including custom Next.js builds, moves off WordPress, and ongoing support for sites we didn&apos;t build. A Step Above Medical and Ladies 4 Jesus both moved from WordPress to Next.js with a Sanity editor; the{" "}
-                        <Link href="/work" className="text-cognac hover:underline">project pages</Link>{" "}
-                        set out the scope behind each one.{" "}
-                        <Link href="/pricing" className="text-cognac hover:underline">Starting prices</Link> are $1,500 Starter,
-                        $3,500 Growth and $5,000 Scale, paid 30% at the start and 70% on delivery.
                     </BlogText>
 
                     <BlogHeader>What the quote does not cover</BlogHeader>
@@ -382,20 +354,12 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
 
                     <BlogHeader>Red flags in a discovery call</BlogHeader>
                     <BlogText>
-                        The discovery call is where most selling happens and where buyers are least equipped to push
-                        back. These are the moments worth slowing down on.
+                        Slow down if a provider won&apos;t write a measurable target into the contract, can&apos;t give you
+                        live URLs to check, bills hourly with no cap, leaves change orders or post-launch support
+                        undefined, or hesitates when you ask whether you&apos;ll own the code. Our guide to{" "}
+                        <Link href="/blog/website-developer-agency" className="text-cognac hover:underline">what a website developer agency should own</Link>{" "}
+                        covers each of these in more detail.
                     </BlogText>
-                    <BlogList
-                        items={[
-                            "No commitment you can reproduce. If a provider describes quality in adjectives but will not name a target, a page set and a measurement method that can be written into the contract, there is nothing to hold them to later.",
-                            "Reference work they cannot let you check. Any provider confident in a claim can hand you live URLs. Measure them yourself before the call ends rather than accepting screenshots.",
-                            "Hourly billing with no cap. Without a not-to-exceed figure or a fixed price, the commercial incentive runs against finishing. Ask for a cap in writing if the model stays hourly.",
-                            "Change orders undefined in the contract. If the document does not say what one is or how it gets priced, every later request becomes an open negotiation at the worst possible moment.",
-                            "Post-launch support left vague. A promise to look after you is not a term. Ask for the window, the coverage and the response expectation.",
-                            "Hedging on source-code ownership. Ask plainly whether you receive the repository, whether you can host it anywhere and whether you can hand it to another developer without restriction. Hesitation here is the answer.",
-                            "No stated minimum. If a provider's usual project size is well above your budget, both sides are better off knowing before discovery starts. Ask directly.",
-                        ]}
-                    />
 
                     <BlogHeader>Use one request for proposal across every provider</BlogHeader>
                     <BlogText>
@@ -441,7 +405,7 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                         {/* 8 Oct 2026: removed "headquartered outside the US". We couldn't source it, and Lemon.io's own terms of use are governed by Delaware law. */}
                         Codeable and Lemon.io are talent marketplaces, not agencies, included because US buyers use
                         them for the same jobs. We didn&apos;t verify any company&apos;s headquarters, staffing or delivery
-                        quality. The list started with ten names on July 24, 2026. On December 12, 2026 we reread
+                        quality. The first version, on July 24, 2026, listed ten names. On December 12, 2026 we reread
                         every company&apos;s homepage, and Barrel&apos;s Shopify directory listing; Big Drop and Huemor
                         came off that day because their sites refused our check, and we don&apos;t keep descriptions we
                         can&apos;t recheck.
@@ -473,6 +437,15 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                             </li>
                         ))}
                     </ul>
+
+                    <BlogHeader>Where PandaCodeGen may fit</BlogHeader>
+                    <BlogText>
+                        PandaCodeGen builds <Link href="/services" className="text-cognac hover:underline">business websites</Link> and <Link href="/services/ecommerce" className="text-cognac hover:underline">online stores</Link>, including custom Next.js builds, moves off WordPress, and ongoing support for sites we didn&apos;t build. A Step Above Medical and Ladies 4 Jesus both moved from WordPress to Next.js with a Sanity editor; the{" "}
+                        <Link href="/work" className="text-cognac hover:underline">project pages</Link>{" "}
+                        set out the scope behind each one.{" "}
+                        <Link href="/pricing" className="text-cognac hover:underline">Starting prices</Link> are $1,500 Starter,
+                        $3,500 Growth and $5,000 Scale, paid 30% at the start and 70% on delivery.
+                    </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Get a migration plan before choosing a vendor</h2>
