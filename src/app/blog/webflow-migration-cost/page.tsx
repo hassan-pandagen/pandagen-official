@@ -156,7 +156,7 @@ export default function WebflowMigrationCostPage() {
                             price more than page count does.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Webflow plan prices read on Webflow&apos;s pricing page on December 5, 2026. Partner prices are our count of Webflow&apos;s Certified Partner directory on the same day.
+                            Webflow plan prices read on Webflow&apos;s pricing page on December 5, 2026. Partner prices are our count of Webflow&apos;s Certified Partner directory on the same day. The Enterprise listing, the Basic plan limits and the CMS import rules were last read on August 2, 2026 and haven&apos;t been rechecked since.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -197,20 +197,14 @@ export default function WebflowMigrationCostPage() {
                     <BlogHeader id="which-direction">Which move are you actually making?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Most of this page prices moving off Webflow onto a custom build; the next section covers moving onto it. Two different jobs get called a
-                            &ldquo;Webflow migration&rdquo; and they do not cost the same. Rebuilding an existing site
-                            into Webflow is a build on a new platform. Moving off Webflow onto code you own is the one
-                            with real engineering in it, because the CMS, forms, search, localization and anything
-                            gated do not transfer, they get reproduced, and the URLs have to be mapped so the search
-                            traffic survives.
+                            Two different jobs get called a &ldquo;Webflow migration&rdquo;: rebuilding a site into
+                            Webflow, which is a build on a new platform, and moving off Webflow onto code you own, where
+                            the CMS, forms, search, localization and anything gated get rebuilt and every URL has to be
+                            mapped. A published range that mixes the two describes two jobs with one number, so check
+                            which one a quote covers; the same split across other platforms is in our{" "}
+                            <Link href="/blog/website-migration-cost-2026" className={sourceLinkClass}>website migration cost guide</Link>.
                         </BlogText>
                     </div>
-                    <BlogText>
-                        This is also why published Webflow migration ranges look so inconsistent. A range that mixes a
-                        rebuild into Webflow with a replatform off Webflow is describing two jobs with one number. For
-                        the same distinction across every platform we work with, see our{" "}
-                        <Link href="/blog/website-migration-cost-2026" className={sourceLinkClass}>website migration cost guide</Link>.
-                    </BlogText>
 
                     <BlogHeader id="cost-to-move-to-webflow">How much does it cost to move a site to Webflow?</BlogHeader>
                     <div data-speakable="true">
@@ -296,8 +290,7 @@ export default function WebflowMigrationCostPage() {
                     <BlogHeader id="fifty-to-hundred">Webflow migration cost for a 50 to 100 page website</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Most sites this size land in our Growth or Scale tier, so from $3,500 for Growth or from
-                            $5,000 for Scale, and which one depends on template count rather than URL count. Fifty URLs can be five templates repeated
+                            Most sites this size land in our Growth or Scale tier (see the table above), and which one depends on template count rather than URL count. Fifty URLs can be five templates repeated
                             with different content, or fifty unique layouts with their own interactions, and those are
                             not the same job. Count templates before you budget.
                         </BlogText>
@@ -341,7 +334,7 @@ export default function WebflowMigrationCostPage() {
                             Workspace, with additional sites and extras quoted by Webflow, read December 5, 2026. Enterprise is
                             quoted on request with no figure published anywhere on webflow.com, read August 2, 2026. The
                             migration side is not published by anyone, ours included, because at this size the cost is
-                            governance rather than pages. Our Scale tier starts at $5,000 and enterprise
+                            governance rather than pages. Our Scale tier is the starting point and enterprise
                             programs are scoped separately against the workstreams below.
                         </BlogText>
                     </div>
@@ -556,7 +549,7 @@ export default function WebflowMigrationCostPage() {
                     <BlogText>
                         The two models do not carry the same cost lines at all, which is why holding one monthly number
                         against another tells you very little. Build both columns from your own current invoices.
-                        Webflow reorganizes this lineup more often than most vendors, so re-read every figure above on
+                        Plan names and prices can change, so re-read every figure above on
                         the day you budget, with the monthly and yearly toggle set the way you actually intend to pay.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
