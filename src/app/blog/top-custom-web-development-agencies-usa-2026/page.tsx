@@ -1,13 +1,13 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Building2, ClipboardCheck, Scale, Search } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -17,9 +17,10 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "top-custom-web-development-agencies-usa-2026";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Top Custom Web Development Agencies USA (2026): A Disclosed Shortlist";
+// 12 Dec 2026: retitled toward the searches Search Console shows ("pandacodegen.com alternatives" at position 1.5, "web development agency alternative" at 33). Was "Top Custom Web Development Agencies USA (2026): A Disclosed Shortlist".
+const title = "Top Custom Web Development Agencies USA (2026): Shortlist and Alternatives";
 const description =
-    "A non-ranked 2026 shortlist of US web development partners and specialist alternatives, compared from their own service pages, with questions to verify.";
+    "Eight US web development agencies and talent marketplaces, described from their own pages on December 12, 2026, and the projects where you should pick one of them over us.";
 
 export const dynamic = "force-static";
 
@@ -30,6 +31,9 @@ export const metadata: Metadata = {
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     keywords: [
         "top custom web development agencies USA 2026",
+        "PandaCodeGen alternatives",
+        "web development agency alternatives",
+        "headless WordPress Next.js agency",
         "custom web development company USA",
         "website redesign agency USA",
         "WordPress migration agency",
@@ -40,7 +44,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-08",
-        modifiedTime: "2026-10-09",
+        modifiedTime: "2026-12-12",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/top-custom-web-development-agencies-usa-2026")],
@@ -50,14 +54,13 @@ export const metadata: Metadata = {
 
 const sources = [
     { name: "10up", url: "https://10up.com/" },
-    { name: "Huemor", url: "https://huemor.rocks/" },
     { name: "Baunfire", url: "https://www.baunfire.com/" },
     { name: "Lounge Lizard", url: "https://www.loungelizard.com/" },
-    { name: "Big Drop", url: "https://www.bigdropinc.com/" },
     { name: "Barrel in the Shopify Partner Directory", url: "https://www.shopify.com/partners/directory/partner/barrel" },
     { name: "Upstatement", url: "https://upstatement.com/" },
     { name: "Lemon.io", url: "https://lemon.io/" },
     { name: "Codeable", url: "https://www.codeable.io/" },
+    { name: "WordPress VIP service partner directory", url: "https://wpvip.com/partners/service-partners/directory/" },
     { name: "PandaCodeGen services", url: "https://www.pandacodegen.com/services" },
 ];
 
@@ -71,7 +74,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/top-custom-web-development-agencies-usa-2026"),
             description,
             datePublished: "2026-04-08",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-12",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -90,8 +93,8 @@ const articleSchema = {
                 { "@type": "Thing", name: "Web development", sameAs: ["https://en.wikipedia.org/wiki/Web_development"] },
                 { "@type": "Thing", name: "Outsourcing", sameAs: ["https://en.wikipedia.org/wiki/Outsourcing"] },
             ],
-            wordCount: 2207,
-            timeRequired: "PT11M",
+            wordCount: 2900,
+            timeRequired: "PT13M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
         },
@@ -119,75 +122,62 @@ const articleSchema = {
 const sourceLinkClass =
     "font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac";
 
+// 12 Dec 2026: every description below was reread on the company's own homepage (Barrel: Shopify's partner directory) on this date.
+// Big Drop and Huemor were removed the same day: both sites refused our check, and we don't keep descriptions we can't recheck.
 const companies = [
     {
         name: "10up",
         type: "Agency",
-        publicFocus: "Enterprise WordPress, content platforms and digital tools",
-        verify: "Relevant platform work, delivery team, accessibility and post-launch operation",
+        publicFocus: "WordPress and CMS websites and tools for content creators; now the WordPress practice of Fueled",
+        verify: "Which company you contract with, the assigned team, comparable WordPress work and post-launch operation",
         url: "https://10up.com/",
     },
     {
         name: "Baunfire",
         type: "Agency",
-        // 8 Oct 2026: was "for technology companies". Baunfire's own site says it builds for "industry-leading brands and startups in Silicon Valley" and doesn't say technology companies.
-        publicFocus: "Brand-led web design and development for Silicon Valley brands and startups",
-        verify: "Comparable B2B work, content scope, development stack and ongoing support",
+        publicFocus: "Strategy-led B2B web and brand agency in Silicon Valley, working with startups, AI, fintech and B2B enterprise",
+        verify: "Comparable B2B work, content scope, development stack and the maintenance terms",
         url: "https://www.baunfire.com/",
     },
     {
         name: "Barrel",
         type: "Agency",
-        publicFocus: "Shopify commerce for consumer brands",
-        verify: "Shopify tier, theme or headless scope, integrations and optimization ownership",
+        publicFocus: "Shopify Platinum partner building commerce for consumer packaged goods brands",
+        verify: "Shopify plan, theme or custom app scope, integrations and who owns optimization",
         url: "https://www.shopify.com/partners/directory/partner/barrel",
-    },
-    {
-        name: "Big Drop",
-        type: "Agency",
-        publicFocus: "Brand, web design, development and digital marketing",
-        verify: "Named delivery roles, technology, measurement plan and change-order terms",
-        url: "https://www.bigdropinc.com/",
-    },
-    {
-        name: "Huemor",
-        type: "Agency",
-        publicFocus: "B2B website redesign, development, content and support",
-        verify: "Fit for your sector, exact inclusions and current quote against its published scope",
-        url: "https://huemor.rocks/",
     },
     {
         name: "Lounge Lizard",
         type: "Agency",
-        publicFocus: "Full-service web, branding, SEO and digital marketing",
-        verify: "Whether one integrated vendor or a specialist team best fits the requirement",
+        publicFocus: "New York web design, development, e-commerce, SEO, branding and digital marketing",
+        verify: "Whether you need one vendor for site and marketing, and who on the team does each part",
         url: "https://www.loungelizard.com/",
     },
     {
         name: "PandaCodeGen",
         type: "Publisher",
-        publicFocus: "Business websites, online stores and ongoing website support",
-        verify: "Signed scope, acceptance evidence, ownership terms and relevant first-party work",
+        publicFocus: "Business websites and online stores, including custom Next.js builds and moves off WordPress, plus ongoing support",
+        verify: "Signed scope, acceptance evidence, ownership terms and the published project pages",
         url: "https://www.pandacodegen.com/services",
     },
     {
         name: "Upstatement",
         type: "Studio",
-        publicFocus: "Digital brands, large websites, products and editorial platforms",
+        publicFocus: "Design and technology studio: brand identity, digital products, large-scale websites and editorial platforms",
         verify: "Brand and editorial fit, implementation team, CMS and long-term operating model",
         url: "https://upstatement.com/",
     },
     {
         name: "Codeable",
         type: "Marketplace",
-        publicFocus: "Vetted WordPress specialists for scoped or ongoing work",
+        publicFocus: "Platform matching clients with screened freelance WordPress developers",
         verify: "Named expert, project governance, design and QA responsibility",
         url: "https://www.codeable.io/",
     },
     {
         name: "Lemon.io",
         type: "Talent network",
-        publicFocus: "Vetted software developers for team extension",
+        publicFocus: "Vetted remote developers on contract or in-house, with a 160-hour minimum engagement",
         verify: "Who provides product, design, project management, QA and launch accountability",
         url: "https://lemon.io/",
     },
@@ -208,16 +198,18 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Agency selection</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Custom Web Development Partners: <span className="italic text-cognac">A Disclosed 2026 Shortlist</span>
+                            Custom Web Development Agencies in the USA, <span className="italic text-cognac">and PandaCodeGen Alternatives</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            This is a shortlist to help you buy, not a league table. It keeps ten options worth
-                            considering, marks agencies and talent marketplaces with a Model column because they are not
-                            the same thing, and describes each company using only what that company currently says about
-                            itself.
+                            This is a disclosed shortlist of eight US web development agencies and talent marketplaces,
+                            written by PandaCodeGen, which is one of the eight. Pick 10up for large WordPress
+                            publishing sites, Barrel for Shopify, Upstatement for brand-led editorial work, Baunfire for
+                            Silicon Valley B2B brands, Lounge Lizard for one vendor covering site and marketing,
+                            Codeable or Lemon.io for developers you manage yourself, and us for small and mid-size
+                            business sites and stores from $1,500.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Researched July 24, 2026 and rechecked October 8, 2026. Service pages change, so confirm scope and terms directly.
+                            First researched July 24, 2026. Every company description was reread on its own site on December 12, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -225,59 +217,35 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="top-custom-web-development-agencies-usa-2026" published="2026-04-08" readTime="11 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="top-custom-web-development-agencies-usa-2026" published="2026-04-08" readTime="13 min read" />
 
-                    <BlogText>
-                        A WooCommerce practitioner describes the tradeoffs below. This is an attributed opinion, not comparative security or cost data.
-                    </BlogText>
-                    {/* 8 Oct 2026: removed quotation whose full source could not be independently rechecked. */}
-                    <BlogQuote>
-                        Plugin fatigue: people mention WooCommerce not working out of the box for their usecase, or having to install 30+ plugins and then when something goes wrong, troubleshooting becomes a nightmare. Fear of updating: people are scared that updating might break something basically. … Performance: people mentioning the store becoming sluggish.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/sunyatasattva</strong> (WooCommerce Core team lead, writing personally, not officially) · r/woocommerce · Apr 20, 2026 · 21 upvotes · <a href="https://www.reddit.com/r/woocommerce/comments/1sqom3t/i_am_a_woocommerce_core_team_lead_advocating_for/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
+                    {/* 12 Dec 2026: removed the WooCommerce practitioner quote that opened the page; it was off-topic for an agency list and delayed the answer. */}
                     <InsightBox variant="warning" label="Commercial disclosure">
-                        Every company below is described from its own public pages, read again on 8 October 2026.
-                        Positioning changes, so check each site on the day you shortlist.
-                        PandaCodeGen publishes this article, sells web-development services, and appears in the
-                        shortlist. We do not rank ourselves first or claim independent superiority. Agencies are listed first in alphabetical order, then the two talent marketplaces, because they are different things to buy. Position within each group carries no ranking, and no placement was purchased.
+                        PandaCodeGen publishes this article, sells web development and appears in the list. We
+                        describe every company, ourselves included, only from what its own site said on December 12,
+                        2026. Agencies come first in alphabetical order, then the two talent marketplaces. Order
+                        carries no ranking, and no placement was paid for.
                     </InsightBox>
 
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
-                        <BlogList
-                            items={[
-                                "Start with project type: migration, commerce, brand site, editorial platform or product.",
-                                "Choose an agency for accountable end-to-end delivery; choose a marketplace for targeted capacity you can manage.",
-                                "Compare the same signed scope, evidence and operating period, not a headline hourly rate.",
-                                "Treat current official pages as a shortlist signal, then verify every proposal and reference.",
-                            ]}
-                        />
-                    </section>
-
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: Search, title: "Discover", body: "Find specialists with relevant public work." },
-                            { icon: ClipboardCheck, title: "Verify", body: "Check scope, team, evidence and references." },
-                            { icon: Scale, title: "Compare", body: "Normalize price, risk and ongoing operation." },
-                            { icon: Building2, title: "Contract", body: "Put delivery and acceptance terms in writing." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <BlogHeader>How this shortlist was built</BlogHeader>
+                    <BlogHeader id="when-to-pick-someone-else">When to pick someone else instead of PandaCodeGen</BlogHeader>
                     <BlogText>
-                        We retained the original ten names because they span distinct buying models. On July 24, 2026,
-                        we checked each company&apos;s own site or an official platform directory for a current service
-                        description. We removed stale review totals, third-party rate bands, unverified headquarters,
-                        unsupported delivery criticisms, AI-recommendation experiments and universal performance
-                        claims. Inclusion is not a quality endorsement.
+                        We&apos;re a small team building business websites and online stores, from $1,500. These are
+                        the projects where another name on this list describes itself as a closer fit, based on what
+                        each company says on its own site.
                     </BlogText>
+                    <BlogList
+                        items={[
+                            "A large WordPress publishing site with many editors: 10up, now the WordPress practice of Fueled, or an agency from WordPress VIP's service partner directory.",
+                            "A Shopify store for a consumer packaged goods brand that wants a Shopify Platinum partner: Barrel.",
+                            "A new brand identity plus a large editorial or media site from one studio: Upstatement.",
+                            "A Silicon Valley B2B or AI company that wants a local brand and web agency: Baunfire.",
+                            "One New York vendor for the website, SEO, social and paid marketing together: Lounge Lizard.",
+                            "You already have someone managing the project and need a WordPress freelancer for scoped work: Codeable.",
+                            "You need developers added to your own team for at least 160 hours: Lemon.io.",
+                            "You want in-person workshops. We work remotely, during US Eastern business hours.",
+                            "Your budget is well under $1,500. A freelancer or a site builder fits that better than any agency here.",
+                        ]}
+                    />
 
                     <BlogHeader id="reading-directories">How to read a directory ranking, including the ones you were just shown</BlogHeader>
                     <div data-speakable="true">
@@ -307,9 +275,9 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                         </BlogText>
                     </div>
 
-                    <BlogHeader>The ten options compared without a hidden ranking</BlogHeader>
+                    <BlogHeader id="compared">The eight options compared</BlogHeader>
                     <BlogText>
-                        Read the fourth column first. Every entry in the third column is the provider's own public self-description, which tells you what they sell rather than how well they deliver it. The verification column is the part that does work for you, because it names what you would have to establish yourself before shortlisting any of them.
+                        The third column is each provider&apos;s own description of what it sells, reread on December 12, 2026. It tells you what they offer, not how well they deliver it, so the fourth column lists what you&apos;d need to confirm before shortlisting them.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[980px] border-collapse text-left text-sm">
@@ -342,38 +310,31 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                         </table>
                     </div>
 
-                    <BlogQuote>
-                        Ten options, no hidden ranking, and a Model column because an agency and a marketplace are not the same thing.
-                    </BlogQuote>
-
                     <BlogHeader>Enterprise and specialist agency fits</BlogHeader>
                     <BlogText>
                         <a href="https://10up.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>10up</a>
-                        {" "}publicly emphasizes enterprise WordPress, content-management solutions and digital tools.
-                        Since May 2025, 10up has been the name of Fueled&apos;s WordPress practice, so confirm which
-                        company you&apos;d be contracting with.
+                        {" "}describes itself as crafting &quot;websites &amp; tools for content creators&quot;, and its
+                        homepage now says its WordPress and CMS work is part of Fueled, which renamed 10up as its
+                        WordPress practice in 2025. Confirm which company you&apos;d be contracting with.
                         <a href="https://www.baunfire.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}> Baunfire</a>
-                        {" "}describes a Silicon Valley web-focused design and development practice.
+                        {" "}calls itself a strategy-led B2B web and brand agency based in Silicon Valley since 2001, and
+                        lists website, branding, growth and maintenance projects.
                         <a href="https://upstatement.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}> Upstatement</a>
-                        {" "}lists brand systems, large-scale websites, digital products and editorial platforms.
-                        These signals help establish potential fit, but the proposal must identify the team and
-                        deliverables for your exact platform.
+                        {" "}is a design and technology studio &quot;with journalistic roots&quot; that lists brand
+                        identity, digital products, large-scale websites and editorial platforms.
                     </BlogText>
                     <BlogText>
-                        <a href="https://huemor.rocks/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Huemor</a>
-                        {" "}currently focuses its homepage on B2B redesigns and publishes pricing information for
-                        its own scope. That is first-party pricing, not a market benchmark or quote for your project.
-                        <a href="https://www.loungelizard.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}> Lounge Lizard</a>
-                        {" "}and <a href="https://www.bigdropinc.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Big Drop</a>
-                        {" "}both describe broader combinations of brand, website and marketing services. Buyers should
-                        decide whether that breadth is required or whether a narrower specialist is easier to govern.
+                        <a href="https://www.loungelizard.com/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Lounge Lizard</a>
+                        {" "}is a family-owned New York agency, working since 1998, that sells web design, development
+                        on WordPress, Shopify and Magento, SEO, branding and digital marketing from one team. Decide
+                        whether you need that breadth or whether a narrower specialist is easier to manage.
                     </BlogText>
                     <BlogText>
-                        Shopify&apos;s official partner directory describes
+                        Shopify&apos;s partner directory lists
                         <a href="https://www.shopify.com/partners/directory/partner/barrel" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}> Barrel</a>
-                        {" "}as a commerce partner for consumer brands, including redesign, optimization, custom
-                        integrations and headless commerce. Confirm the proposed Shopify architecture, platform
-                        dependencies and who owns ongoing optimization. If the split storefront model is on the table,
+                        {" "}as a Platinum partner that builds commerce for consumer packaged goods brands, on Shopify
+                        since 2009 and a Shopify Plus partner since 2017. Its listed services include storefront and
+                        theme customization, custom apps and platform migration. If the split storefront model is on the table,
                         read{" "}
                         <Link href="/blog/what-is-headless-commerce" className="text-cognac hover:underline">what headless commerce means</Link>{" "}
                         first, and see our{" "}
@@ -384,9 +345,9 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                     <BlogHeader>Agency versus marketplace is a material difference</BlogHeader>
                     <BlogText>
                         <a href="https://www.codeable.io/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Codeable</a>
-                        {" "}is a WordPress specialist marketplace.
+                        {" "}matches clients with freelance WordPress developers and says it has screened more than 500 of them.
                         <a href="https://lemon.io/" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}> Lemon.io</a>
-                        {" "}matches companies with software developers. Either can be a sensible choice when the buyer
+                        {" "}connects companies with vetted remote developers, with a 160-hour minimum engagement. Either can be a sensible choice when the buyer
                         already has people doing product direction, design, project management, security review, testing and release.
                         They should not be compared with a full-service agency as if accountability were identical. Our
                         guide to{" "}
@@ -396,28 +357,12 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
 
                     <BlogHeader>Where PandaCodeGen may fit</BlogHeader>
                     <BlogText>
-                        PandaCodeGen builds <Link href="/services" className="text-cognac hover:underline">business websites</Link> and <Link href="/services/ecommerce" className="text-cognac hover:underline">online stores</Link>, including custom builds and WordPress sites. We also improve and manage existing websites, with migrations, integrations and custom application work scoped to the business. {" "}
-                        <Link href="/pricing" className="text-cognac hover:underline">Public starting tiers</Link> are $1,500 Starter,
-                        $3,500 Growth and $5,000 Scale, with larger work discussed separately. Standard
-                        payment is 30 percent at onboarding and 70 percent on delivery, subject to the signed project
-                        terms. The{" "}
+                        PandaCodeGen builds <Link href="/services" className="text-cognac hover:underline">business websites</Link> and <Link href="/services/ecommerce" className="text-cognac hover:underline">online stores</Link>, including custom Next.js builds, moves off WordPress, and ongoing support for sites we didn&apos;t build. A Step Above Medical and Ladies 4 Jesus both moved from WordPress to Next.js with a Sanity editor; the{" "}
                         <Link href="/work" className="text-cognac hover:underline">project pages</Link>{" "}
-                        set out the scope behind each build we publish.
+                        set out the scope behind each one.{" "}
+                        <Link href="/pricing" className="text-cognac hover:underline">Starting prices</Link> are $1,500 Starter,
+                        $3,500 Growth and $5,000 Scale, paid 30% at the start and 70% on delivery.
                     </BlogText>
-                    <BlogList
-                        items={[
-                            "A refund is tied to failure to deliver the signed scope, not a change of preference after work begins.",
-                            "Package discussions may start with 15 calendar days of launch defect support on Starter and 30 on Growth and Scale, and support applies only where the accepted project terms record it.",
-                            "Custom deliverables transfer after full payment under the contract; client content remains the client's.",
-                            "PandaCodeGen retains reusable tools and pre-existing code; third-party components keep their licenses.",
-                            "A 90+ performance target requires agreed representative pages, mobile and desktop profiles, three consecutive tests and a written remedy.",
-                        ]}
-                    />
-                    <InsightBox variant="info" label="No universal winner">
-                        A published price is useful transparency, but it is not evidence that one provider is better.
-                        Enterprise governance, specialist depth, capacity, domain experience or an existing stack can
-                        justify a different choice.
-                    </InsightBox>
 
                     <BlogHeader>What the quote does not cover</BlogHeader>
                     <BlogText>
@@ -494,10 +439,12 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                     <BlogHeader>Sources and limitations</BlogHeader>
                     <BlogText>
                         {/* 8 Oct 2026: removed "headquartered outside the US". We couldn't source it, and Lemon.io's own terms of use are governed by Delaware law. */}
-                        Two entries are not agencies. Codeable and Lemon.io are talent marketplaces, included because
-                        American buyers routinely use them rather than because they are US agencies. The rest position themselves as US providers on their own sites; we did not independently verify any company&apos;s headquarters. Company descriptions were checked against the official pages linked in the
-                        table on July 24, 2026 and again on October 8, 2026. We did not independently verify unpublished staffing, pricing, availability or delivery quality. Ask each provider for a dated proposal and directly
-                        contactable references for comparable work.
+                        Codeable and Lemon.io are talent marketplaces, not agencies, included because US buyers use
+                        them for the same jobs. We didn&apos;t verify any company&apos;s headquarters, staffing or delivery
+                        quality. The list started with ten names on July 24, 2026. On December 12, 2026 we reread
+                        every company&apos;s homepage, and Barrel&apos;s Shopify directory listing; Big Drop and Huemor
+                        came off that day because their sites refused our check, and we don&apos;t keep descriptions we
+                        can&apos;t recheck.
                     </BlogText>
 
                     <BlogHeader>Related reading</BlogHeader>

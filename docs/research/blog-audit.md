@@ -46,7 +46,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 6. best-website-builder-for-gohighlevel-agencies: done 11 Dec
 7. website-redesign-cost: done 11 Dec
 8. webflow-migration-cost: done 12 Dec (both directions; owns "webflow migration cost")
-9. top-custom-web-development-agencies-usa-2026
+9. top-custom-web-development-agencies-usa-2026: done 12 Dec (shortlist + alternatives, 8 entries rechecked)
 10. meta-conversions-api-setup-cost
 11. shopify-headless
 12. elementor-kills-seo
