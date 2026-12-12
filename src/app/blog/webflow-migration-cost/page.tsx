@@ -10,6 +10,8 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
+import partnerPrices from "@/data/webflow-partner-prices.json";
+import { money } from "@/lib/webflow-cost/webflowCost";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
@@ -17,9 +19,11 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "webflow-migration-cost";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Webflow Migration Cost 2026: What Leaving Webflow Costs";
+const title = "Webflow Migration Cost 2026: Moving to Webflow or Leaving It";
+// 12 Dec 2026: Search Console showed most impressions for moving TO Webflow, so the page answers both directions.
+const PARTNERS = partnerPrices.summary;
 const description =
-    "What it costs to move off Webflow: price it from your pages, CMS, exports, forms, localization, integrations and SEO, including 50 to 100 page sites.";
+    "Webflow migration cost both ways: what Webflow partners list to build a site on Webflow, and what moving off Webflow to a custom build costs.";
 
 export const dynamic = "force-static";
 
@@ -29,6 +33,8 @@ export const metadata: Metadata = {
     alternates: { canonical: `/blog/${postId}` },
     keywords: [
         "Webflow migration cost",
+        "cost to migrate to Webflow",
+        "WordPress to Webflow migration cost",
         "migrate Webflow to Next.js",
         "Webflow to custom website cost",
         "Webflow migration agency",
@@ -68,7 +74,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-25",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-12",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -105,7 +111,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-03-25",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-12",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -139,19 +145,18 @@ export default function WebflowMigrationCostPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Webflow migration</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Webflow Migration Cost: <span className="italic text-cognac">Scope, Tiers and Evidence</span>
+                            Webflow Migration Cost: <span className="italic text-cognac">Moving In or Moving Off</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Moving a site off Webflow onto a custom build starts at $1,500 with PandaCodeGen, $3,500 for a larger
-                            marketing site, and $5,000 where templates, CMS or integrations multiply. Those
-                            are our prices, not a market average. What decides which one you land in is rarely page
-                            count. It is how many distinct templates hide behind those pages, how your CMS collections
-                            reference each other, which features Webflow will not export at all, which systems have to
-                            keep talking to each other afterwards, how the URLs get mapped so the search traffic
-                            survives, and what you have to see before you sign it off. Our own terms, so you can check them against any quote: from $1,500 at a fixed price agreed before we start, no minimum project size, and the code, design files and accounts are yours at the end.
+                            It depends which way you&apos;re moving. To move a site onto Webflow, Webflow&apos;s own Certified
+                            Partners list a median starting price of {money(PARTNERS.all.median)}, and half of them list
+                            between {money(PARTNERS.all.q1)} and {money(PARTNERS.all.q3)}. To move off Webflow onto a custom
+                            build, our tiers start at $1,500, $3,500 and $5,000. In both directions, the number of distinct
+                            templates, how your CMS collections connect and what has to keep working after launch move the
+                            price more than page count does.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Every Webflow figure on this page was re-checked against Webflow&apos;s own pricing page and help centre on August 2, 2026.
+                            Webflow plan prices read on Webflow&apos;s pricing page on December 5, 2026. Partner prices are our count of Webflow&apos;s Certified Partner directory on the same day.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -159,25 +164,14 @@ export default function WebflowMigrationCostPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="webflow-migration-cost" published="2026-03-25" readTime="12 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="webflow-migration-cost" published="2026-03-25" readTime="19 min read" />
 
-                    <BlogText>
-                        These are Webflow site owners posting during the April 14, 2026 outage, in their own words, with a link to each original comment.
-                    </BlogText>
-                    <BlogQuote>
-                        We are down as well and of course we just issued one of our biggest press releases of the year. Perfect timing.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/SirBowsersniff</strong> · r/webflow · Apr 14, 2026 · 32-upvote outage thread · <a href="https://www.reddit.com/r/webflow/comments/1sl9ubw/is_webflow_down_no_access_to_anything_bad_gateway/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-                    <BlogQuote>
-                        This is the second time we&apos;ve had this type of long-term downtime this year, and it&apos;s been frustrating my clients with editor access. I&apos;ve been a Webflow customer for 7 years, and I&apos;m definitely considering switching to another platform.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/PureTrouble5575</strong> · r/webflow · Apr 14, 2026 · 7 upvotes · <a href="https://www.reddit.com/r/webflow/comments/1sl9ubw/is_webflow_down_no_access_to_anything_bad_gateway/og6tysb/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "PandaCodeGen's public planning tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale.",
+                                "Two jobs share the name: rebuilding a site into Webflow, and moving off Webflow onto code you own. They are priced differently, so check which one a quote describes.",
                                 "For a 50 to 100 page site we quote after sorting out how many templates you really have and tidying the content, not by multiplying one page price by 100.",
                                 "Webflow's code export gives you the front end, not the whole application. Your CMS, store, forms, search, other languages and anything behind a login all need separate work.",
                                 "The signed scope is where the final price, the schedule, who owns what, how you sign it off, support and refund terms all live.",
@@ -203,7 +197,7 @@ export default function WebflowMigrationCostPage() {
                     <BlogHeader id="which-direction">Which move are you actually making?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            This page prices moving off Webflow onto a custom build. Two different jobs get called a
+                            Most of this page prices moving off Webflow onto a custom build; the next section covers moving onto it. Two different jobs get called a
                             &ldquo;Webflow migration&rdquo; and they do not cost the same. Rebuilding an existing site
                             into Webflow is a build on a new platform. Moving off Webflow onto code you own is the one
                             with real engineering in it, because the CMS, forms, search, localization and anything
@@ -216,6 +210,29 @@ export default function WebflowMigrationCostPage() {
                         rebuild into Webflow with a replatform off Webflow is describing two jobs with one number. For
                         the same distinction across every platform we work with, see our{" "}
                         <Link href="/blog/website-migration-cost-2026" className={sourceLinkClass}>website migration cost guide</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="cost-to-move-to-webflow">How much does it cost to move a site to Webflow?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Webflow&apos;s Certified Partners list a median starting price of {money(PARTNERS.all.median)} to
+                            build a site, and half of them list between {money(PARTNERS.all.q1)} and{" "}
+                            {money(PARTNERS.all.q3)}. Agencies list a median of {money(PARTNERS.agency.median)} and
+                            freelancers {money(PARTNERS.freelancer.median)}; partners based in the United States list{" "}
+                            {money(PARTNERS.us.median)} and enterprise-labelled partners {money(PARTNERS.enterprise.median)}.
+                            We read all {partnerPrices.partners.toLocaleString("en-US")} listings in Webflow&apos;s{" "}
+                            <a href="https://webflow.com/certified-partners/browse" className={sourceLinkClass}>Certified Partner directory</a>{" "}
+                            on December 5, 2026.
+                        </BlogText>
+                    </div>
+                    <BlogText>
+                        Each figure is the partner&apos;s self-reported minimum project, not the price of a migration. A
+                        WordPress site with many templates, a store or several languages will land above it, and the
+                        Webflow plan is billed on top. The full table by partner type, and a calculator for the yearly
+                        plan cost, are in our{" "}
+                        <Link href="/blog/webflow-true-cost" className={sourceLinkClass}>Webflow pricing guide</Link>. Our own work
+                        is the other direction, moving sites off Webflow onto code you own, which is what the rest of
+                        this page prices.
                     </BlogText>
 
                     <BlogHeader>The four planning tiers for a Webflow migration</BlogHeader>
@@ -321,8 +338,7 @@ export default function WebflowMigrationCostPage() {
                         <BlogText>
                             Enterprise Webflow work carries two price tags and they are set in different places. Webflow
                             publishes the platform side: Team is $2,500/mo on an annual contract, including a site and
-                            Workspace, with additional sites and extras quoted by Webflow. We rechecked the Team bundle
-                            on September 18, 2026. Enterprise is
+                            Workspace, with additional sites and extras quoted by Webflow, read December 5, 2026. Enterprise is
                             quoted on request with no figure published anywhere on webflow.com, read August 2, 2026. The
                             migration side is not published by anyone, ours included, because at this size the cost is
                             governance rather than pages. Our Scale tier starts at $5,000 and enterprise
@@ -513,13 +529,13 @@ export default function WebflowMigrationCostPage() {
                     <BlogHeader id="webflow-hosting-cost">How much does it cost to host a Webflow site?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Read on Webflow&apos;s own pricing page on August 2, 2026: Site plans are Starter at $0,
+                            Read on Webflow&apos;s own pricing page on December 5, 2026: Site plans are Starter at $0,
                             Basic at $15/mo billed yearly and Premium at $25/mo billed yearly, all quoted per site in
                             USD before tax. Basic is described as being for &ldquo;simple sites that don&apos;t need a
-                            CMS&rdquo; and carries 300 static pages and 10 GB of bandwidth, so a single Collection puts
+                            CMS&rdquo; and carries 300 static pages and 10 GB of bandwidth (limits last read August 2, 2026), so a single Collection puts
                             you on Premium. Team is $2,500/mo on an annual contract and bundles a site and Workspace,
                             rather than adding a surcharge to the included site&apos;s plan. Additional sites and extras
-                            require a Webflow quote; we rechecked the Team bundle on September 18, 2026. Enterprise is
+                            require a Webflow quote. Enterprise is
                             quoted on request. Selling adds a separate Ecommerce plan: Standard $29/mo with a
                             2% transaction fee, Plus $74/mo and Advanced $212/mo at 0%. Add-ons sit on top: Optimize
                             from $299/mo, Analyze from $9/mo and Localize from $9/mo per added locale.
@@ -628,14 +644,7 @@ export default function WebflowMigrationCostPage() {
                         ]}
                     />
 
-                    <BlogHeader>PandaCodeGen commercial terms</BlogHeader>
-                    <BlogText>
-                        A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. A refund is tied to
-                        failure to deliver the signed scope, not a change of preference after work begins. Starter
-                        includes 15 calendar days of launch defect support; Growth and Scale include 30 calendar days.
-                        Custom deliverables transfer after full payment under the contract. PandaCodeGen retains
-                        reusable tools and pre-existing code, and third-party components keep their licenses.
-                    </BlogText>
+
 
                     {postFAQs.length > 0 && (
                         <>
@@ -653,6 +662,15 @@ export default function WebflowMigrationCostPage() {
                             </li>
                         ))}
                     </ul>
+
+                    <BlogHeader>PandaCodeGen commercial terms</BlogHeader>
+                    <BlogText>
+                        A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. A refund is tied to
+                        failure to deliver the signed scope, not a change of preference after work begins. Starter
+                        includes 15 calendar days of launch defect support; Growth and Scale include 30 calendar days.
+                        Custom deliverables transfer after full payment under the contract. PandaCodeGen retains
+                        reusable tools and pre-existing code, and third-party components keep their licenses.
+                    </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Get your Webflow migration plan</h2>
