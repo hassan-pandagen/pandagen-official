@@ -633,3 +633,13 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Changes: retitled "Top Custom Web Development Agencies USA (2026): Shortlist and Alternatives"; H1 adds "PandaCodeGen Alternatives"; two-sentence answer-first opening with disclosure directly beneath; new "When to pick someone else instead of PandaCodeGen" section (9 cases); WooCommerce quote, pull quote, short-answer box, icon cards, "No universal winner" box and the PandaCodeGen terms list cut; every competitor reread on its own site 12 Dec (Barrel via Shopify directory); Big Drop and Huemor removed (sites refused the check); Barrel headless claim removed (not in directory listing), Platinum tier added; WordPress VIP partner directory added as a source; FAQs 7 to 8 (added shortlist, PandaCodeGen alternatives, certified WordPress partner, headless WordPress/Next.js; dropped best agency, Next.js, review counts).
 - Checks: FAQ schema 8/8, tsc clean apart from the other session's PricingDesign error, unicode guard clean, deslop hits only in unchanged text.
 - Check back: 26 Dec and 9 Jan; judge over 90 days against 144 impressions on the alternatives and shortlist queries. Request indexing after deploy.
+
+### 2026-12-12 website-redesign-cost, tothbot round 2
+
+- 123-URL window dated exactly (1 Aug 2025 to 19 Oct 2026, the full Search Console list, under the 1,000-row export limit).
+- Tier prices now in the table and one FAQ only; the intro keeps "from $1,500"; short answer, cost paragraph, variables, fixed-price answer and two FAQs point to the table.
+- Opinions labelled: "most people want an update" (in our experience), "two-to-three year rule is a sales cycle" (in our view), "slightly higher quote is the smaller number" (in our experience).
+- NN/g "one in seven": reread 12 Dec; Tim Neusesser, 30 Aug 2024, cites VWO; now dated on the page.
+- FAQs 12 to 10: starting price merged with "is $1,500 a good price"; redesign/migration/rebuild merged with "cheaper to redesign or rebuild". Schema 10/10.
+- "What our redesign quote includes" moved below FAQs and sources, before the closing offer.
+- Internal links from how-much-does-a-website-cost and website-migration-cost-2026 already exist.
