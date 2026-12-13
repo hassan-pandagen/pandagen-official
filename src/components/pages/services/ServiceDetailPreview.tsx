@@ -36,7 +36,7 @@ const TOPIC: Record<string, string> = {
   wordpress: "WordPress website", "custom-engineering": "Custom software", ecommerce: "Online store", woocommerce: "WooCommerce store",
   wix: "Wix website", squarespace: "Squarespace website", webflow: "Webflow website", gohighlevel: "GoHighLevel website",
   "ai-seo": "AI SEO", "cms-development": "CMS", "backend-development": "Backend", "small-business-website-design": "Small business website",
-  "medical-website-design": "Medical website", "training-business-websites": "Class booking system",
+  "medical-website-design": "Medical website", "training-business-websites": "Class booking system", "website-maintenance": "Website maintenance",
 };
 // Owner, 3 Dec 2026: not locked to one stack.
 const STACK_LINE = "Our usual stack is Next.js, Sanity and Supabase, and we also build on the platform or cloud you already use when it fits better.";
@@ -59,7 +59,7 @@ const heroFocus: Record<string, string> = {
   woocommerce: "Keep", wix: "Redesign", squarespace: "redesigns", webflow: "migration",
   gohighlevel: "CRM", "ai-seo": "GEO", "cms-development": "business",
   "backend-development": "workflows", "small-business-website-design": "founders",
-  "medical-website-design": "clinics", "training-business-websites": "less admin",
+  "medical-website-design": "clinics", "training-business-websites": "less admin", "website-maintenance": "fixes",
 };
 
 export default function ServiceDetailPreview({ service }: { service: ServicePreview }) {

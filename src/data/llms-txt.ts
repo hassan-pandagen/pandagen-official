@@ -128,6 +128,7 @@ const PRIMARY_PAGES = `## Primary pages
 - [Backend development: logins, portals and databases](${BASE}/services/backend-development)
 - [Medical website design and development](${BASE}/services/medical-website-design)
 - [Small business website design](${BASE}/services/small-business-website-design)
+- [Website maintenance services and plans](${BASE}/services/website-maintenance)
 - [WordPress website design and development](${BASE}/services/wordpress)
 - [WordPress migration](${BASE}/services/wordpress-migration)
 - [Shopify and headless commerce](${BASE}/services/ecommerce)

@@ -179,11 +179,66 @@ export const audienceServices: ServicePreview[] = [
     relatedService: { name: "Medical websites for practices and clinics", href: "/services/medical-website-design" },
     costs: stackCosts,
   },
+  {
+    // 14 Dec 2026: new page for "website maintenance services" and "website maintenance plans"
+    // (seodata.dev, US: about 2,900 and 720 a month). "Website maintenance cost" stays with the
+    // guide /blog/website-monthly-running-cost; the two link to each other. Plan facts are the
+    // "Ongoing services" and "Hosting" entries in company-facts.ts. Owner confirmed 14 Dec: the
+    // plan takes sites built by someone else, and hosting is included only when we host.
+    slug: "website-maintenance", name: "Website maintenance", category: "Website maintenance services",
+    title: "Website maintenance services.", accent: "Updates, fixes and someone to ask.",
+    lead: "Monthly website maintenance from $500, for sites we built and sites someone else built. The Website Care & SEO Plan covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. Hosting is included when we host the site. You work directly with Hassan and Imran, and your domain, logins and code stay yours.",
+    image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, a client site on our maintenance plan", imageCaption: "Client website / A Step Above Medical / On our maintenance plan",
+    problemTitle: "Who looks after your website right now?", problemIntro: "Many small business websites have nobody watching them after launch. These are the four things we check first on a site we're asked to take over. The first review is free and in writing.",
+    checks: [
+      ["Updates", "Which plugins, libraries or framework versions are behind, and which of them have published security fixes."],
+      ["Backups and access", "Where backups are kept, who can restore one, and who holds the domain, hosting and admin logins."],
+      ["Forms and bookings", "Whether an enquiry sent today reaches the right inbox. We test it instead of assuming."],
+      ["Search health", "What Search Console reports: pages Google hasn't indexed, one page living at two addresses, and searches sitting just off page one."],
+    ],
+    detailsTitle: "What the Website Care & SEO Plan covers.", detailsIntro: "One plan, from $500 a month. Your written scope lists what's included for your site.",
+    details: [
+      ["Updates and security", "We watch for security advisories that affect your site, apply the relevant updates, test what the update touched and tell you what changed. We coordinate with your hosting provider when needed."],
+      ["Fixes and support", "Bugs and small problems are fixed as they come up, and you can ask the founders questions directly. The plan includes 2 developer hours a month. New pages and features are quoted separately."],
+      ["Content and on-page SEO", "4 blog posts a month, each approved by you before it goes live, plus on-page SEO and upkeep of the AI-search setup."],
+      ["Hosting", "Hosting is included when we host the site. If it stays on your own host, we agree in writing what takes hosting's place in the plan, or lower the price. Hosting moves to an account in your name on request or when the engagement ends."],
+      ["Sites we didn't build", "We take them, on WordPress or another platform. We review the site first and list what we're taking on: the platform, theme or code, plugins, backups and logins. You see that list before you commit."],
+      ["No lock-in", "No build requires a plan, and your site keeps working without one. While you're on a plan you still have your own copy of the code, documentation and accounts."],
+      ["Adding Google Ads", "The SEO + Google Ads Plan, from $1,300 a month, adds Google Ads management. Ad spend is paid to Google directly, and you approve every ad change."],
+    ],
+    workTitle: "One month of care for a training school.", workIntro: "On 30 November 2026 we sent A Step Above Medical a 10-page report under its maintenance plan. It covered four things: the 10 business listings we set up, how the site was doing in Google search, a review of the Google Business Profile with a fix for each problem, and that month's security work, which was a Next.js security patch on the website and the booking portal, library updates and 15 new automated tests. Their Search Console showed 56 clicks from Google for 18 to 31 August and 685 for 1 to 28 November. The site was rebuilt and relaunched on 20 October, so the rise isn't the plan's doing alone.",
+    workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
+    workDescription: asam.summary, workCaveat: asam.disclosure,
+    pathTitle: "Care on its own, or care with ads.",
+    paths: [
+      ["Care", "Website Care & SEO Plan", "Updates, fixes, support, 4 blog posts a month and on-page SEO, from $500 a month."],
+      ["Care and ads", "SEO + Google Ads Plan", "Everything in the care plan plus Google Ads management, from $1,300 a month. Ad spend goes to Google directly."],
+    ],
+    steps: [
+      ["Send us your site", "Share the address and who looks after it today. We review it free and reply in writing."],
+      ["Agree what the plan covers", "We list the updates, backups, hosting and content we're taking on, and what stays with you. The monthly price is fixed in writing."],
+      ["We take over the upkeep", "You give us the access we need. The domain, hosting and logins stay in your name."],
+      ["Check in each month", "You approve every blog post, and you can ask Hassan or Imran about anything we changed."],
+    ],
+    priceTitle: "How much does website maintenance cost?", price: "From $500 / month",
+    priceCopy: "The Website Care & SEO Plan starts at $500 a month and covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts and on-page SEO. Hosting is included when we host the site. If it stays on your own host, we agree in writing what takes hosting's place in the plan, or lower the price. The SEO + Google Ads Plan starts at $1,300 a month. Both are optional: no build requires a plan.",
+    scopeNotes: [["Included work", "The updates, fixes, content and hosting listed in your written scope."], ["Your accounts", "Domain, hosting and admin logins stay in your name."], ["Your approval", "You approve every blog post and every ad change first."]],
+    relatedService: { name: "WordPress speed repair, care and redesign", href: "/services/wordpress" },
+  },
 ];
 
 const delivery = (label: string) => fact(label).replace(/\.$/, "");
 
 export const audienceServiceFaqs: Record<string, [string, string][]> = {
+  "website-maintenance": [
+    ["How much does website maintenance cost?", "Our Website Care & SEO Plan starts at $500 a month. It covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. The SEO + Google Ads Plan, from $1,300 a month, adds Google Ads management, with ad spend paid to Google directly."],
+    ["Do you maintain websites you didn't build?", "Yes. The plan takes sites built by someone else as well as ours, on WordPress or another platform. We review the site first and list the platform, plugins, backups and logins we're taking on, so you see what the plan covers before you commit."],
+    ["What does website maintenance include?", "Updates and security patches, fixes for bugs and small problems, direct support from the founders, 2 developer hours a month, 4 blog posts you approve, on-page SEO and upkeep of the AI-search setup. New pages and features are quoted separately."],
+    ["Is hosting included in the maintenance plan?", "Hosting is included when we host the site. If it stays on your own host, we agree in writing what takes hosting's place in the plan, or lower the price."],
+    ["Do I need a maintenance plan after you build my website?", "No. No build requires a plan, and the site keeps working without one. Builds come with free support after launch, and bugs in the work we delivered stay covered afterwards. The plan is for owners who want updates, content and SEO handled every month."],
+    ["Do you maintain WordPress websites?", "Yes. We update the core, theme and plugins, check backups and fix what breaks. If the site is slow, we audit it free and tell you what we'd change before you pay anything; that repair is quoted to scope."],
+    ["What happens if I stop the plan?", "The site stays yours and keeps working. You already hold your own copy of the code, documentation and accounts. If we host the site, hosting moves to an account in your name."],
+  ],
   "small-business-website-design": [
     ["How much does a small business website cost?", `Our websites start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full move and redirect map, and ${startingPrice("Scale")} for larger sites. A website with booking, payments and automatic emails starts at $10,000. WordPress builds are quoted to scope. The price is fixed in writing before work starts.`],
     // 14 Dec 2026: for "small business website redesign" (seodata.dev, US).

@@ -25,6 +25,7 @@ const serviceGroups = [
   {
     title: "Improve or move your site",
     services: [
+      ["website-maintenance", "Website maintenance", "Updates, fixes, support and content each month, for any site."],
       ["wordpress-migration", "WordPress to Next.js migration", "Plan how your content, links and integrations carry across."],
       ["wix", "Wix websites", "Fix layout issues, redesign the site or plan a migration."],
       ["squarespace", "Squarespace websites", "Improve the site and its forms, scheduling or content."],

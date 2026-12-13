@@ -52,7 +52,7 @@ const MONEY_OVERRIDE: Record<string, string> = {
 // 14 Dec 2026: budget and ownership guides a small business owner reads before hiring.
 // Only one post linked to the small business page before this.
 const SMALL_BUSINESS_POSTS = new Set([
-    "how-much-does-a-website-cost", "website-monthly-running-cost", "do-you-own-your-website",
+    "how-much-does-a-website-cost", "do-you-own-your-website",
     "how-long-does-a-custom-website-take", "is-it-cheaper-to-build-your-own-website",
 ]);
 
@@ -108,6 +108,19 @@ export default function TopicUpLink({ postId }: { postId: string }) {
                         className="inline-flex items-center gap-1 font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac"
                     >
                         small business website design and redesign
+                        <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
+                    </Link>
+                    .
+                </p>
+            )}
+            {postId === "website-monthly-running-cost" && (
+                <p className="mt-3 leading-relaxed text-stone-700">
+                    Related service:{" "}
+                    <Link
+                        href="/services/website-maintenance"
+                        className="inline-flex items-center gap-1 font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac"
+                    >
+                        website maintenance services and plans
                         <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
                     </Link>
                     .

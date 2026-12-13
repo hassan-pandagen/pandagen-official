@@ -11,6 +11,12 @@
 // The six title-pilot pages (docs/research/seo-skill-pack-audit-2026-10-04/TITLE_PILOT.md)
 // get no new links here until the pilot reads, so they are left out on purpose.
 export const serviceGuides: Record<string, { title: string; href: string }[]> = {
+  "website-maintenance": [
+    { title: "What a website costs to run each month", href: "/blog/website-monthly-running-cost" },
+    { title: "How to fix a slow WordPress site", href: "/blog/how-to-fix-slow-wordpress" },
+    { title: "WordPress plugin security", href: "/blog/wordpress-plugin-security-2026" },
+    { title: "Do you own your website?", href: "/blog/do-you-own-your-website" },
+  ],
   "small-business-website-design": [
     { title: "How much a website costs, line by line", href: "/blog/how-much-does-a-website-cost" },
     { title: "What a website costs to run each month", href: "/blog/website-monthly-running-cost" },

@@ -702,3 +702,14 @@ Later on 14 Dec:
 - Webflow page title is now "Webflow Agency: Development, Redesign & Migration" (owner's call: a specialist partner can build, the founders stay the client's contact). Baseline 13 Sep to 11 Dec: 30 impressions, position 39.8.
 - Website and operations system is "from $10,000" everywhere; the "$12,000 full package" line is removed (959c04de).
 - Care plan: hosting is included when we host; on a client's own host, hosting is swapped for other work or the price is lowered (bd14b562).
+
+## 14 Dec 2026: new service page, /services/website-maintenance
+
+- Target: "website maintenance services" (about 2,900 a month) and "website maintenance plans" (about 720), seodata.dev, US. "Website maintenance cost" stays with /blog/website-monthly-running-cost, which now links to the page; the page lists that guide first.
+- No baseline: the page is new. No page of ours was aimed at these terms; the plan was only described on /pricing and /services/ai-seo.
+- Facts: the "Ongoing services" and "Hosting" entries in company-facts.ts, plus the owner's 14 Dec answers (outside sites accepted; hosting included only when we host; on a client's host, hosting is swapped for other work or the price is lowered).
+- Proof: the 30 Nov 2026 report sent to A Step Above Medical (listings, search, Google Business Profile, security updates; 56 clicks 18 to 31 Aug, 685 clicks 1 to 28 Nov). Owner says the client approved these numbers. The page says the relaunch happened in the same period.
+- Registered in: sitemap, main menu, services index, llms.txt, homepage markdown, markdown paths, service guides, TopicUpLink.
+- Checks: FAQ schema 7 of 7 in the page text, canonical self-referencing, type check clean, link guard OK.
+- Training page title put back to "Class Booking System for Training Schools". A 3 Dec note gives "class registration software" to the guide, and I had missed it.
+- To do: tothbot round; a redacted sample report to download; request indexing after deploy.

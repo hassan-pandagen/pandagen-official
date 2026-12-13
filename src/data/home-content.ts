@@ -26,6 +26,7 @@ Custom websites start at ${startingPrice("Starter")}. [See pricing and what's in
 - [Websites and booking systems for training businesses](${SITE_URL}/services/training-business-websites)
 - [Medical website design](${SITE_URL}/services/medical-website-design)
 - [Small business website design](${SITE_URL}/services/small-business-website-design)
+- [Website maintenance services and plans](${SITE_URL}/services/website-maintenance)
 - [Website migration: move off WordPress, Wix, Squarespace or Shopify with every URL redirected](${SITE_URL}/services/wordpress-migration)
 - [Online store development (Shopify and custom)](${SITE_URL}/services/ecommerce)
 - [AI SEO and generative engine optimization](${SITE_URL}/services/ai-seo)

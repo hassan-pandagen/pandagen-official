@@ -579,6 +579,7 @@ export const SERVICE_PORTABILITY: Record<string, PlatformId[]> = {
   "cms-development": [],
   "backend-development": [],
   "small-business-website-design": [],
+  "website-maintenance": [],
   "medical-website-design": [],
   "training-business-websites": [],
 };
