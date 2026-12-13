@@ -781,3 +781,8 @@ Later on 14 Dec:
 - Next.js: the Payload answer now says when we'd pick it over Sanity (editor and data on your own hosting).
 - Not changed: "$500 a month isn't on /pricing" (it is); the WordPress title (set 14 Dec to "WordPress Speed Repair, Maintenance & Redesign" for the speed and maintenance searches); llms.txt in every build (already stated in the AI SEO page's "Already in every build" row). No WordPress repair or care case study exists, so none is implied.
 - Open: the WordPress.com export table on /services/wordpress-migration was read 8 Oct 2026; reread before its 60-day review.
+
+## 14 Dec 2026: training page, tothbot round
+
+- "Our one training-school build so far" stated in the work intro and FAQ. The Search Console disclaimer is kept once (the project caveat) and removed from the FAQ. "google Ads" capitalisation fixed by keeping the ad note as its own sentence. Price block opens "The booking system starts at $10,000"; a course website without booking from $1,500. AI-search setup in the $10,000 line matches company-facts. Migration FAQ: "where your current tool allows it". QuickBooks every 30 minutes is stated as this client's sync.
+- Not changed, pending the owner: the client's "6x" quote. Imran approved it on 21 Nov in Dillon's exact words beside 7 to 37 with the ad note (SystemProof.tsx). It was removed from the WordPress page earlier today before that note was read.
