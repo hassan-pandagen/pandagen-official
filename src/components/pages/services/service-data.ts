@@ -38,6 +38,8 @@ export type ServicePreview = {
   workHref: string;
   workDescription: string;
   workCaveat: string;
+  /** A second link under the work caption, for a file such as the sample monthly report (14 Dec 2026). */
+  workExtraLink?: { label: string; href: string };
   secondWork?: { name: string; image: string; alt: string; href: string; description: string; caveat: string; related?: { label: string; href: string } };
   reviewId?: string;
   pathTitle: string;

@@ -210,6 +210,9 @@ export const audienceServices: ServicePreview[] = [
     workTitle: "One month of care for a training school.", workIntro: "On 30 November 2026 we sent A Step Above Medical a 10-page report under its maintenance plan. It covered four things: the 10 business listings we set up, how the site was doing in Google search, a review of the Google Business Profile with a fix for each problem, and that month's security work, which was a Next.js security patch on the website and the booking portal, library updates and 15 new automated tests. Their Search Console showed 56 clicks from Google for 18 to 31 August and 685 for 1 to 28 November. The site was rebuilt and relaunched on 20 October, so the rise isn't the plan's doing alone.",
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
     workDescription: asam.summary, workCaveat: asam.disclosure,
+    // 14 Dec 2026: a shortened copy of the 30 Nov report with private details removed (contact names,
+    // account notes, the profile findings, the search-by-search tables and the security specifics).
+    workExtraLink: { label: "See a sample monthly report", href: "/resources/sample-monthly-website-report.html" },
     pathTitle: "Care on its own, or care with ads.", pathIntro: "Two monthly plans. Start with care, and add ads when you want more enquiries than search alone brings.",
     process: { label: "04 / Taking over a site", title: "How we take over a website.", intro: "Nothing changes on your site until we've agreed in writing what the plan covers." },
     faqTitle: "Website maintenance questions, answered.", faqIntro: "Short answers first. Anything specific to your site goes in the written scope.",
