@@ -135,9 +135,9 @@ const sourceLinkClass =
 const agencies = [
     {
         name: "Bejamas",
-        clutch: "$10,000 minimum; $50–99/hr; most reviewed projects $10,000–$49,999",
+        clutch: "$10,000 minimum; $50–99/hr; most common project size in its Clutch reviews: $10,000–$49,999",
         clutchUrl: "https://clutch.co/profile/bejamas",
-        notIdealFor: "Projects under $10,000, its Clutch-listed minimum",
+        notIdealFor: "Listed minimum of $10,000+. Confirm smaller engagements directly.",
         triplet: "Bejamas is a Polish web agency that audits, migrates and runs modern content platforms, suited to companies leaving a legacy CMS.",
         overview: "Bejamas positions around auditing, migrating and operating modern content platforms, with public Next.js work. Its own site describes a first engagement as a fixed-price audit or discovery of two to six weeks.",
         basedIn: "Registered office: Tworków, Poland",
@@ -149,9 +149,9 @@ const agencies = [
     },
     {
         name: "Blazity",
-        clutch: "$10,000 minimum; $50–99/hr; most reviewed projects $10,000–$49,999",
+        clutch: "$10,000 minimum; $50–99/hr; most common project size in its Clutch reviews: $10,000–$49,999",
         clutchUrl: "https://clutch.co/profile/blazity",
-        notIdealFor: "Projects under $10,000, its Clutch-listed minimum",
+        notIdealFor: "Listed minimum of $10,000+. Confirm smaller engagements directly.",
         triplet: "Blazity is a Warsaw-based Next.js engineering firm built for revenue-critical platforms and complex migrations.",
         overview: "Blazity publicly focuses on Next.js platforms, performance and modernization, and its migration articles cover redirect maps and 301 redirects.",
         basedIn: "Registered office: Warsaw, Poland",
@@ -163,9 +163,9 @@ const agencies = [
     },
     {
         name: "Brainhub",
-        clutch: "$50,000 minimum; $50–99/hr; most reviewed projects $50,000–$199,999",
+        clutch: "$50,000 minimum; $50–99/hr; most common project size in its Clutch reviews: $50,000–$199,999",
         clutchUrl: "https://clutch.co/profile/brainhub",
-        notIdealFor: "Projects under $50,000, its Clutch-listed minimum",
+        notIdealFor: "Listed minimum of $50,000+. Confirm smaller engagements directly.",
         triplet: "Brainhub is a Polish software house for broader product engineering, where Next.js is one part of the work.",
         overview: "Brainhub presents broader software delivery, web development, modernization and team augmentation, with React, Node.js and TypeScript among its public technologies. Its homepage does not establish a dedicated Next.js practice by itself, so ask for current framework-specific work and the assigned team before treating it as a direct Next.js specialist.",
         basedIn: "Registered seat: Gliwice, Poland",
@@ -177,9 +177,9 @@ const agencies = [
     },
     {
         name: "FocusReactive",
-        clutch: "$10,000 minimum; $50–99/hr; most reviewed projects $50,000–$199,999",
+        clutch: "$10,000 minimum; $50–99/hr; most common project size in its Clutch reviews: $50,000–$199,999",
         clutchUrl: "https://clutch.co/profile/focusreactive",
-        notIdealFor: "Projects under $10,000, its Clutch-listed minimum",
+        notIdealFor: "Listed minimum of $10,000+. Confirm smaller engagements directly.",
         triplet: "FocusReactive is a Dutch Next.js and headless CMS agency suited to content-heavy, multi-market websites.",
         overview: "FocusReactive describes Next.js, composable CMS, ecommerce, localization and migration services, and its enterprise migration page covers redirect mapping at scale.",
         basedIn: "Dutch company; offices in Amsterdam, London, Warsaw and New York",
@@ -191,9 +191,9 @@ const agencies = [
     },
     {
         name: "Naturaily",
-        clutch: "$25,000 minimum; $50–99/hr; most reviewed projects < $49,999",
+        clutch: "$25,000 minimum; $50–99/hr; most common project size in its Clutch reviews: < $49,999",
         clutchUrl: "https://clutch.co/profile/naturaily",
-        notIdealFor: "Projects under $25,000, its Clutch-listed minimum",
+        notIdealFor: "Listed minimum of $25,000+. Confirm smaller engagements directly.",
         triplet: "Naturaily is a Polish Next.js and headless commerce agency suited to composable content and online stores.",
         overview: "Naturaily publishes Next.js, Vercel, CMS and commerce services, and its migration service lists URL mapping and a redirect plan.",
         basedIn: "Polish company (city not stated)",
@@ -205,9 +205,9 @@ const agencies = [
     },
     {
         name: "Netguru",
-        clutch: "$50,000 minimum; $50–99/hr; most reviewed projects $50,000–$199,999",
+        clutch: "$50,000 minimum; $50–99/hr; most common project size in its Clutch reviews: $50,000–$199,999",
         clutchUrl: "https://clutch.co/profile/netguru",
-        notIdealFor: "Projects under $50,000, its Clutch-listed minimum",
+        notIdealFor: "Listed minimum of $50,000+. Confirm smaller engagements directly.",
         triplet: "Netguru is a Polish software consultancy built for cross-functional product and commerce programmes, with Next.js as one of its technologies.",
         overview: "Netguru lists Next.js within a much broader product and commerce engineering practice. The choice depends on whether the project needs a focused website team or a wider cross-functional program.",
         basedIn: "Office: Poznań, Poland",
@@ -219,9 +219,9 @@ const agencies = [
     },
     {
         name: "Pagepro",
-        clutch: "$25,000 minimum; $50–99/hr; most reviewed projects $10,000–$49,999",
+        clutch: "$25,000 minimum; $50–99/hr; most common project size in its Clutch reviews: $10,000–$49,999",
         clutchUrl: "https://clutch.co/profile/pagepro",
-        notIdealFor: "Projects under $25,000, its Clutch-listed minimum",
+        notIdealFor: "Listed minimum of $25,000+. Confirm smaller engagements directly.",
         triplet: "Pagepro is a Next.js and React agency focused on front-end and content-platform work.",
         overview: "Pagepro publishes Next.js, React and headless CMS services and material about its reusable delivery foundation. Ask how much of the implementation is custom to your project.",
         basedIn: "Location not confirmed: its site blocked our check",
@@ -235,7 +235,7 @@ const agencies = [
         name: "PandaCodeGen",
         clutch: "$1,000+ minimum bracket (our published prices start at $1,500); rate not listed: we price fixed scopes, not hours",
         clutchUrl: "https://clutch.co/profile/pandacodegen",
-        notIdealFor: "Buyers who need an on-site team or round-the-clock support",
+        notIdealFor: "Published prices start at $1,500. No on-site team or round-the-clock support.",
         triplet: "PandaCodeGen is a fixed-price US web development company built for small and mid-size businesses that want a website, store or business system they own.",
         overview: "",
         basedIn: "US company, principal office in Stafford, Texas; remote delivery",
@@ -482,7 +482,7 @@ export default function TopNextjsAgenciesPage() {
                     <BlogHeader id="compared">The eight agencies compared</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Listed alphabetically and not ranked. The first three columns come from each firm&apos;s own site; the Clutch column is the firm&apos;s Clutch listing on December 5, 2026 (minimum project size, hourly rate, and the project size most of its reviews report), and &ldquo;Not ideal for&rdquo; follows from that minimum. Clutch star ratings are left out: all eight sit between 4.8 and 5.0, so they don&apos;t separate anyone. A registered office is where the company is incorporated, which is not always where its team works.
+                            Listed alphabetically and not ranked. The first three columns come from each firm&apos;s own site; the Clutch column is the firm&apos;s Clutch listing on December 5, 2026 (minimum project size, hourly rate, and the project size most of its reviews report), and &ldquo;Budget fit&rdquo; follows from that minimum. Clutch star ratings are left out: all eight sit between 4.8 and 5.0, so they don&apos;t separate anyone. A registered office is where the company is incorporated, which is not always where its team works.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -494,7 +494,7 @@ export default function TopNextjsAgenciesPage() {
                                     <th className="p-4">Potential fit</th>
                                     <th className="p-4">Verify before selection</th>
                                     <th className="p-4">On Clutch (Dec 5, 2026)</th>
-                                    <th className="p-4">Not ideal for</th>
+                                    <th className="p-4">Budget fit</th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
