@@ -751,4 +751,4 @@ Later on 14 Dec:
 - Online giving: added that card details stay with the provider. The package section swaps its two business cards for nonprofit ones (events and volunteer sign-up, newsletter and online giving). The Payload sentence is off this page. The lead now says we'll tell you if the current site can be fixed for less.
 - The Ladies 4 Jesus case study links to the page.
 - Not changed: tothbot's "$500 a month isn't on /pricing" (it is); no "church website design" targeting; the title keeps the phrase first.
-- Open with the owner: who qualifies for the reduced rate and whether proof is asked for; whether to say plainly that no donation flow has shipped yet.
+- Owner, 14 Dec: the reduced rate is given on the organization's word, no paperwork. Online giving stays as something we add; the page now says we've built Stripe and Square card payments before (case-study-facts.json) and a donation form uses the same setup.

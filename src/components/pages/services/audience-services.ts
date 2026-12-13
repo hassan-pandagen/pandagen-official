@@ -331,7 +331,8 @@ export const audienceServices: ServicePreview[] = [
     // 14 Dec 2026: new page for "nonprofit website design" and "web design for nonprofits"
     // (seodata.dev, US, about 1,600 and 1,000 a month). Owner's answers the same day: Ladies 4 Jesus
     // is the only nonprofit client we can name; no donation build yet, so the page says we can add
-    // one and does not claim past work; nonprofits get a reduced rate and extra help. No fee or
+    // one; payments with Stripe and Square are built (case-study-facts.json), donations are not yet;
+    // the reduced rate is given on the organization's word, no proof asked (owner, 14 Dec). No fee or
     // free-hosting detail about a named client goes on the page.
     slug: "nonprofit-website-design", name: "Nonprofit websites", category: "Nonprofit website design",
     title: "Nonprofit website design.", accent: "A site your team can run without a developer.",
@@ -348,9 +349,9 @@ export const audienceServices: ServicePreview[] = [
     details: [
       ["Pages and stories", "Home, about, programs, events, news and contact, plus stories or resources your team publishes itself."],
       ["An editor volunteers can use", "Your team edits text, images and posts in an editor we set up for the tasks they do. If the person who learned it moves on, we run the walkthrough again for whoever takes over."],
-      ["Online donations", "We can add online giving through a provider such as Stripe or Donorbox. Card details stay with the provider and never touch your website. Your quote names the provider and the fees it charges, which are paid to that provider."],
+      ["Online donations", "We add online giving through a provider such as Stripe, Square, PayPal or Donorbox. We've built Stripe and Square card payments before, and a donation form uses the same setup. Card details stay with the provider and never touch your website. Your quote names the provider and the fees it charges, which are paid to that provider."],
       ["Moving your current site", "We list every old URL, set a redirect from each one to its new page, and carry over page titles and descriptions. Posts and images move with them."],
-      ["A reduced rate, and extra help", "Nonprofits get a reduced rate on our published prices; the quote shows it. We also give extra training, and add small features at no charge when it's practical."],
+      ["A reduced rate, and extra help", "Nonprofits get a reduced rate on our published prices; the quote shows it. Tell us you're a nonprofit and we take your word for it, with no paperwork. We also give extra training, and add small features at no charge when it's practical."],
       ["Answering an RFP", "If you're running an RFP, send it. We reply with a table that answers each requirement, a fixed price and the names of the people who'd do the work."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
     ],
@@ -381,9 +382,9 @@ const delivery = (label: string) => fact(label).replace(/\.$/, "");
 
 export const audienceServiceFaqs: Record<string, [string, string][]> = {
   "nonprofit-website-design": [
-    ["How much does a nonprofit website cost?", `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Those are the prices before the nonprofit rate. Nonprofits get a reduced rate, and it shows as its own line in the written quote, fixed before work starts.`],
+    ["How much does a nonprofit website cost?", `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Those are the prices before the nonprofit rate. Nonprofits get a reduced rate, and it shows as its own line in the written quote, fixed before work starts. We take your word that you're a nonprofit and don't ask for paperwork.`],
     ["What happens when the volunteer who runs the site leaves?", "You keep the written instructions, and we run the editor walkthrough again for whoever takes over. Nonprofits get that extra training at no charge when it's practical."],
-    ["Can the website take online donations?", "Yes. We can add online giving through a provider such as Stripe or Donorbox. The provider's processing fees are paid to the provider, and your quote names them."],
+    ["Can the website take online donations?", "Yes. We add online giving through a provider such as Stripe, Square, PayPal or Donorbox. We've built Stripe and Square card payments before, and a donation form uses the same setup. The provider's processing fees are paid to the provider, and your quote names them."],
     ["Can staff and volunteers update the site themselves?", "Yes. We set up the editor for the tasks your team will do, such as posting news, events and stories, show them in a live walkthrough and leave written instructions."],
     ["Will the site be accessible?", "Every build targets WCAG 2.2 AA. We check with automated tools, a keyboard and a screen reader before launch."],
     ["Do you respond to RFPs?", "Yes. Send the RFP and we reply with a table that answers each requirement, a fixed price and the names of the people who'd do the work."],
