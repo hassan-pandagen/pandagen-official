@@ -380,7 +380,7 @@ export default function MetaCAPISetupCostPage() {
                                     <th className="p-3 text-left font-semibold text-stone-700">How the order was paid</th>
                                     <th className="p-3 text-left font-semibold text-stone-700">Paid orders, all sent and accepted</th>
                                     <th className="p-3 text-left font-semibold text-stone-700">Carried _fbc, _fbp or UTM</th>
-                                    <th className="p-3 text-left font-semibold text-stone-700">Carried none</th>
+                                    <th className="p-3 text-left font-semibold text-stone-700">No _fbc, _fbp or UTM</th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-100">
@@ -394,20 +394,26 @@ export default function MetaCAPISetupCostPage() {
                                         <td className="p-3 font-medium text-stone-700">{path}</td>
                                         <td data-label="Paid orders, all sent and accepted" className="p-3 text-stone-600">{paid}</td>
                                         <td data-label="Carried _fbc, _fbp or UTM" className="p-3 text-stone-600">{tracked}</td>
-                                        <td data-label="Carried none" className="p-3 text-stone-600">{untracked}</td>
+                                        <td data-label="No _fbc, _fbp or UTM" className="p-3 text-stone-600">{untracked}</td>
                                     </tr>
                                 ))}
                             </tbody>
                         </table>
+                        <p className="mt-2 text-xs text-stone-500">
+                            Founder-affiliated: Panda Patches, one account, November 10 to December 9, 2026, UTC. Paid
+                            orders only. &ldquo;No _fbc, _fbp or UTM&rdquo; means none of those three identifiers; it
+                            doesn&apos;t mean no customer data.
+                        </p>
                     </div>
                     <BlogText>
                         No order was paid on the store&apos;s own domain: even the website checkout hands payment to a
                         Square-hosted page, which is exactly where a browser-only pixel loses sight of the sale. Sending
                         the Purchase from the payment record covered all of them. The weak spot was matching, not
-                        delivery. All 10 website orders carried an identifier. 29 of the 149 events, about 19%, carried
+                        delivery. All 10 website orders carried an identifier. 29 of the 149 events (19.5%) carried
                         no click, browser or UTM identifier, and every one of those was a pay link (18) or a staff-made
-                        order (11). Only 38 of 149 orders carried _fbc, Meta&apos;s ad-click ID. That is the weaker
-                        matching described above, measured. This is one store over one month, and Meta&apos;s own
+                        order (11). Only 38 of 149 orders carried _fbc, Meta&apos;s ad-click ID. That measures
+                        identifier coverage, not match quality: we didn&apos;t check Event Match Quality for these
+                        orders. This is one store over one month, and Meta&apos;s own
                         Events Manager count for the same dates isn&apos;t included yet, so we don&apos;t claim the two
                         match.
                     </BlogText>

@@ -673,3 +673,4 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Tier sentence and cost FAQ checked: same wording, no contradiction. FAQ schema 6/6. About 2,620 words.
 - Next refresh: dedup test on a separate Meta test dataset (Imran OK'd 13 Dec), and Events Manager's count for 10 Nov to 9 Dec.
 - 13 Dec, tothbot on the table: added "about 19%", what "accepted" does and doesn't prove, all 10 website orders carried an identifier, a plain method note (no table or column names), and the 5 unpaid orders excluded. No date bump. Judge over 90 days.
+- 13 Dec, tothbot round 3: 19.5% stated exactly; last column "No _fbc, _fbp or UTM" with a caption (founder-affiliated, one account, UTC, paid orders only, not "no customer data"); coverage sentence says identifier coverage, not match quality (EMQ not checked for these orders). After push: request indexing, judge over 90 days against 186 impressions on the consultant, free and worth-it queries.
