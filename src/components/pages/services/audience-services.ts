@@ -237,7 +237,7 @@ export const audienceServices: ServicePreview[] = [
     // redesign" with the small business page; all three link to each other.
     slug: "website-redesign", name: "Website redesign", category: "Website redesign services",
     title: "Website redesign services.", accent: "A better site, with your search listings kept.",
-    lead: `Website redesign services for businesses whose site looks dated, loads slowly or has stopped bringing enquiries. Before any design work, we list every page and address on the current site, so the pages Google already knows keep working. A redesign built as a custom site starts at ${startingPrice("Starter")} with the price fixed in writing. If your platform still fits, we redesign the site where it is, and quote that work to its own scope.`,
+    lead: `Website redesign services for businesses whose site looks dated, loads slowly or has stopped bringing enquiries. Before any design work, we list every page and address on the current site, so the pages Google already knows keep working. A redesign starts at ${startingPrice("Starter")}, whether we redesign the site where it is or rebuild it, with the price fixed in writing.`,
     image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, rebuilt from WordPress", imageCaption: "Client website / A Step Above Medical / Rebuilt from WordPress",
     problemTitle: "What should the redesign fix?", problemIntro: "A redesign that only changes how the site looks can lose the traffic the old one earned. We check these four things first, and our free written check tells you what we found.",
     checks: [
@@ -246,12 +246,12 @@ export const audienceServices: ServicePreview[] = [
       ["What you can't edit", "The text, images and pages you have to ask a developer to change today."],
       ["What the platform limits", "Whether the problem is the design or the platform under it. That decides between a redesign in place and a rebuild."],
     ],
-    detailsTitle: "What a website redesign includes.", detailsIntro: "The written quote lists the pages, features and handover for your site. These are the published starting points for a rebuilt site.",
+    detailsTitle: "What a website redesign includes.", detailsIntro: "The written quote lists the pages, features and handover for your site. These are our starting prices for a redesign, in place or rebuilt. Which one applies depends on how many page layouts change, how much content moves and how many addresses need redirects.",
     details: [
       [`Starter, from ${startingPrice("Starter")}`, tier("Starter")],
       [`Growth, from ${startingPrice("Growth")}`, tier("Growth")],
       [`Scale, from ${startingPrice("Scale")}`, tier("Scale")],
-      ["Redesign on your current platform", "If WordPress, Wix, Squarespace or Webflow still fits, we redesign the site there: new layouts, clearer service pages and working forms. That work is quoted to scope."],
+      ["Redesign on your current platform", "If WordPress, Wix, Squarespace or Webflow still fits, we redesign the site there: new layouts, clearer service pages and working forms. It starts from the same three prices, and the free written check says which one fits."],
       ["Redirects and search listings", "We list every URL, keep the addresses that already work, and redirect each one that changes to its new page, and carry over page titles and descriptions. We test the redirects, internal links and canonical tags before launch, and watch Search Console afterwards. We don't promise rankings."],
       ["Content", "We agree who writes the words and supplies the photos. Existing pages and posts move across. New copy and photography are quoted if you need them."],
       ["If we don't deliver", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
@@ -274,7 +274,8 @@ export const audienceServices: ServicePreview[] = [
       ["Launch and check", "We switch the site over, test the forms and check the redirects in Search Console."],
     ],
     priceTitle: "How much does a website redesign cost?", price: `From ${startingPrice("Starter")}`,
-    priceCopy: `A redesign built as a custom site starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full redirect map, and ${startingPrice("Scale")} for larger sites. A redesign on your current platform is quoted to scope. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
+    // 14 Dec 2026: one definition with /blog/website-redesign-cost. The three starting prices apply to a redesign in place or a rebuild; scope sets the tier.
+    priceCopy: `A website redesign starts at ${startingPrice("Starter")} for a small site with a few page layouts, ${startingPrice("Growth")} for more layouts, more content and a full redirect map, and ${startingPrice("Scale")} for larger sites with integrations or a staged launch. The same starting prices apply whether we redesign the site where it is or rebuild it. A website with a client portal, bookings or payments is a business system, from $10,000. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
     faqTitle: "Website redesign questions: cost, rankings and timing.", faqIntro: "Your pages, platform and content go in the written quote.",
     scopeNotes: [["Included work", "Pages, redirects, content responsibilities and forms listed in the quote."], ["Your accounts", "Domain, hosting and editor accounts in your name."], ["Your team", "Written instructions and a live walkthrough of the editing tasks."]],
     relatedService: { name: "Small business website design", href: "/services/small-business-website-design" },
@@ -391,10 +392,10 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["Which nonprofits have you worked with?", "Ladies 4 Jesus, a community publishing site we moved from WordPress to a custom website. It's the one nonprofit client we can name."],
   ],
   "website-redesign": [
-    ["How much does a website redesign cost?", `A redesign built as a custom site starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full redirect map, and ${startingPrice("Scale")} for larger sites. A redesign on your current platform is quoted to scope. The price is fixed in writing before work starts.`],
+    ["How much does a website redesign cost?", `A website redesign starts at ${startingPrice("Starter")} for a small site with a few page layouts, ${startingPrice("Growth")} for more layouts, more content and a full redirect map, and ${startingPrice("Scale")} for larger sites with integrations or a staged launch. The same starting prices apply whether we redesign the site where it is or rebuild it. The price is fixed in writing before work starts.`],
     ["Will a website redesign hurt my Google rankings?", "It can if addresses, titles or internal links change without a plan. We list every URL before the redesign and redirect any that change. Google asks for those redirects to stay live for at least a year (Google's site move guide, read 21 November 2026). We don't promise rankings; we check that nothing indexed is left broken."],
     ["Should I redesign my website or rebuild it?", "Redesign in place when the platform still does what you need and the problem is layout, content or forms. Rebuild when the platform is the limit: you can't edit it, it's slow in ways a redesign won't fix, or it can't connect to the tools you use. Our free written check says which we'd choose."],
-    ["Can you redesign my site on WordPress, Wix, Squarespace or Webflow?", "Yes. If the platform still fits, we redesign the site where it is and quote that work to scope. You keep your editor, your plan and your addresses."],
+    ["Can you redesign my site on WordPress, Wix, Squarespace or Webflow?", "Yes. If the platform still fits, we redesign the site where it is, from the same starting prices. You keep your editor, your plan and your addresses."],
     ["How long does a website redesign take?", `A Starter redesign typically takes ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
     ["Do I have to rewrite all my content?", "No. Existing pages and posts move across, and we agree which ones need new words. If you want new copy or photography, we quote it."],
     // 14 Dec 2026 (ChatGPT review): four questions a redesign buyer asks before enquiring.

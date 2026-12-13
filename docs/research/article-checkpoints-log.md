@@ -760,3 +760,5 @@ Later on 14 Dec:
 - The Wix and Squarespace pages link to the redesign page as their related service.
 - Nonprofit page: PayPal added to the payments we've built (owner: on Panda Patches).
 - Not changed: the title (the small business page owns "small business website redesign"); the 30 / 70 payment and refund lines, which match company-facts and the owner's refund wording; the shared package section, which is the owners' 21 Nov decision. A before-and-after comparison is not built; it needs old-site screenshots.
+- Redesign price, one definition (owner asked, 14 Dec): the service page now matches /blog/website-redesign-cost. A redesign starts at $1,500, $3,500 or $5,000 by scope (page layouts, content, redirects), in place or rebuilt. "Quoted to scope" for an in-place redesign is gone from this page. The cost article is unchanged.
+- Shared package section (all service pages that show it): the label is now "What your project can include", and it says a website starts at $1,500 and becomes a business system, from $10,000, when a client portal, bookings or payments are added.

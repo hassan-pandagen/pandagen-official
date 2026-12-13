@@ -32,7 +32,7 @@ export default function ServicePackage({ store = false, nonprofit = false }: { s
   return (
     <section aria-labelledby="package-title" className={`${s.section} ${s.sectionAlt}`}>
       <div className={s.wrap}>
-        <p className={s.eyebrow}>Included with your new website</p>
+        <p className={s.eyebrow}>What your project can include</p>
         <h2 id="package-title" className={s.heading}>One package, not a pile of add-ons.</h2>
         <ul style={{ display: "grid", gap: 24, gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", marginTop: 32, padding: 0, listStyle: "none" }}>
           {parts.map(([title, body]) => (
@@ -43,7 +43,9 @@ export default function ServicePackage({ store = false, nonprofit = false }: { s
           ))}
         </ul>
         <p style={{ marginTop: 28, maxWidth: 820, fontSize: 16, lineHeight: 1.65, color: "#44403c" }}>
-          Fixed price in writing before work starts. Websites are paid 30 / 70; business systems 30 / 40 / 30, with the last 30% after a live
+          {/* 14 Dec 2026 (owner): a website alone does not cost $10,000; the portal, bookings and payments are what make it a system. */}
+          A website starts at $1,500. Add a client portal, bookings or payments and it becomes a business system, from $10,000. Fixed
+          price in writing before work starts. Websites are paid 30 / 70; business systems 30 / 40 / 30, with the last 30% after a live
           test. If we don&apos;t deliver your signed scope, you get 100% back. Free support after launch: 15 days on the $1,500 website, 30 days on
           everything else. Your accounts are in your name.
         </p>
