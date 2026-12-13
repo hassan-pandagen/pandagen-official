@@ -16,6 +16,7 @@ const serviceGroups = [
     title: "Build a website or store",
     services: [
       ["small-business-website-design", "Small business websites", "An editable site for your services, content and enquiries."],
+      ["nextjs-development", "Next.js development", "Websites, stores and portals built with Next.js."],
       ["wordpress", "WordPress websites", "Design, build or redesign a site your staff can update."],
       ["ecommerce", "Ecommerce websites", "Build or move an online store, including Shopify projects."],
       ["training-business-websites", "Training business websites", "Connect class bookings, payments, reminders and certificates."],
@@ -25,6 +26,7 @@ const serviceGroups = [
   {
     title: "Improve or move your site",
     services: [
+      ["website-redesign", "Website redesign", "A better site, with your old addresses and search listings kept."],
       ["website-maintenance", "Website maintenance", "Updates, fixes, support and content each month, for any site."],
       ["wordpress-migration", "WordPress to Next.js migration", "Plan how your content, links and integrations carry across."],
       ["wix", "Wix websites", "Fix layout issues, redesign the site or plan a migration."],

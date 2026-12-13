@@ -56,6 +56,17 @@ const SMALL_BUSINESS_POSTS = new Set([
     "how-long-does-a-custom-website-take", "is-it-cheaper-to-build-your-own-website",
 ]);
 
+// 14 Dec 2026: guides that sit beside one of the new service pages.
+const RELATED_SERVICE: Record<string, { href: string; anchor: string }> = {
+    "website-monthly-running-cost": { href: "/services/website-maintenance", anchor: "website maintenance services and plans" },
+    "website-redesign-cost": { href: "/services/website-redesign", anchor: "website redesign services" },
+    "website-rebuild-cost-2026": { href: "/services/website-redesign", anchor: "website redesign services" },
+    "nextjs-sanity-stack": { href: "/services/nextjs-development", anchor: "Next.js development services" },
+    "why-we-chose-nextjs-over-wordpress-2026": { href: "/services/nextjs-development", anchor: "Next.js development services" },
+    "wordpress-to-nextjs-migration-agencies": { href: "/services/nextjs-development", anchor: "Next.js development services" },
+    "top-nextjs-agencies-2026": { href: "/services/nextjs-development", anchor: "Next.js development services" },
+};
+
 export default function TopicUpLink({ postId }: { postId: string }) {
     const hub = hubForPost(postId);
 
@@ -113,14 +124,14 @@ export default function TopicUpLink({ postId }: { postId: string }) {
                     .
                 </p>
             )}
-            {postId === "website-monthly-running-cost" && (
+            {RELATED_SERVICE[postId] && (
                 <p className="mt-3 leading-relaxed text-stone-700">
                     Related service:{" "}
                     <Link
-                        href="/services/website-maintenance"
+                        href={RELATED_SERVICE[postId].href}
                         className="inline-flex items-center gap-1 font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac"
                     >
-                        website maintenance services and plans
+                        {RELATED_SERVICE[postId].anchor}
                         <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
                     </Link>
                     .

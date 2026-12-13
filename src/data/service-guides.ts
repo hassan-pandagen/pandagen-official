@@ -11,6 +11,17 @@
 // The six title-pilot pages (docs/research/seo-skill-pack-audit-2026-10-04/TITLE_PILOT.md)
 // get no new links here until the pilot reads, so they are left out on purpose.
 export const serviceGuides: Record<string, { title: string; href: string }[]> = {
+  "website-redesign": [
+    { title: "Website redesign cost and what moves it", href: "/blog/website-redesign-cost" },
+    { title: "What a website rebuild costs", href: "/blog/website-rebuild-cost-2026" },
+    { title: "What a website move means for SEO", href: "/blog/will-migrating-hurt-my-seo" },
+  ],
+  "nextjs-development": [
+    { title: "A disclosed shortlist of Next.js agencies", href: "/blog/top-nextjs-agencies-2026" },
+    { title: "Why we choose Next.js for some WordPress migrations", href: "/blog/why-we-chose-nextjs-over-wordpress-2026" },
+    { title: "The Next.js and Sanity stack", href: "/blog/nextjs-sanity-stack" },
+    { title: "The WordPress to Next.js migration steps", href: "/blog/how-to-migrate-wordpress-to-nextjs" },
+  ],
   "website-maintenance": [
     { title: "What a website costs to run each month", href: "/blog/website-monthly-running-cost" },
     { title: "How to fix a slow WordPress site", href: "/blog/how-to-fix-slow-wordpress" },

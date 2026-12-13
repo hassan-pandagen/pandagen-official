@@ -228,11 +228,125 @@ export const audienceServices: ServicePreview[] = [
     scopeNotes: [["Included work", "The updates, fixes, content and hosting listed in your written scope."], ["Your accounts", "Domain, hosting and admin logins stay in your name."], ["Your approval", "You approve every blog post and every ad change first."]],
     relatedService: { name: "WordPress speed repair, care and redesign", href: "/services/wordpress" },
   },
+  {
+    // 14 Dec 2026: new page for "website redesign services" (seodata.dev, US, about 8,100 a month).
+    // "Website redesign cost" stays with /blog/website-redesign-cost and "small business website
+    // redesign" with the small business page; all three link to each other.
+    slug: "website-redesign", name: "Website redesign", category: "Website redesign services",
+    title: "Website redesign services.", accent: "A better site, with your search listings kept.",
+    lead: `Website redesign services for businesses whose site looks dated, loads slowly or has stopped bringing enquiries. Before any design work, we list every page and address on the current site, so the pages Google already knows keep working. A rebuilt site starts at ${startingPrice("Starter")} with the price fixed in writing. If your platform still fits, we redesign the site where it is.`,
+    image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, rebuilt from WordPress", imageCaption: "Client website / A Step Above Medical / Rebuilt from WordPress",
+    problemTitle: "What should the redesign fix?", problemIntro: "A redesign that only changes how the site looks can lose the traffic the old one earned. We check these four things first, and our free written check tells you what we found.",
+    checks: [
+      ["What already works", "The pages that bring calls and enquiries, and the addresses that rank. These are kept or redirected, never dropped."],
+      ["What visitors struggle with", "Slow pages, a confusing menu, forms that fail on a phone. We test the main journeys on phone and desktop."],
+      ["What you can't edit", "The text, images and pages you have to ask a developer to change today."],
+      ["What the platform limits", "Whether the problem is the design or the platform under it. That decides between a redesign in place and a rebuild."],
+    ],
+    detailsTitle: "What a website redesign includes.", detailsIntro: "The written quote lists the pages, features and handover for your site. These are the published starting points for a rebuilt site.",
+    details: [
+      [`Starter, from ${startingPrice("Starter")}`, tier("Starter")],
+      [`Growth, from ${startingPrice("Growth")}`, tier("Growth")],
+      [`Scale, from ${startingPrice("Scale")}`, tier("Scale")],
+      ["Redesign on your current platform", "If WordPress, Wix, Squarespace or Webflow still fits, we redesign the site there: new layouts, clearer service pages and working forms. That work is quoted to scope."],
+      ["Redirects and search listings", "We list every old URL, set a redirect from each one to its new page, and carry over page titles, descriptions and canonical tags. We check the redirects in Search Console after launch. We don't promise rankings."],
+      ["Content", "We agree who writes the words and supplies the photos. Existing pages and posts move across. New copy and photography are quoted if you need them."],
+      ["If we don't deliver", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
+      ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
+    ],
+    workTitle: "A WordPress site rebuilt, and the month after.", workIntro: `A Step Above Medical's website was rebuilt from WordPress with Next.js and Sanity, with online booking added. ${asam.firstMonthResult}`,
+    workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
+    workDescription: asam.summary, workCaveat: asam.disclosure,
+    secondWork: { name: "Ladies 4 Jesus", image: "/work/ladies-4-jesus.png", alt: "Ladies 4 Jesus publishing website", href: "/work/ladies-4-jesus", description: "A WordPress community website rebuilt with Next.js and Sanity, so the owner can publish content and moderate visitor submissions without a developer.", caveat: "Independent client." },
+    pathTitle: "Redesign in place, or rebuild.", pathIntro: "The platform decides it. We look at yours before recommending either.",
+    paths: [
+      ["Redesign", "Keep your platform", "New layouts, pages and forms on the platform you already pay for and know how to edit."],
+      ["Rebuild", "A new site, old addresses kept", "A custom site with an editor you can use, and a redirect from every old URL."],
+    ],
+    process: { label: "04 / From review to launch", title: "The old site is listed before the new one is designed.", intro: "We review the current site free, agree the pages and price in writing, show you the new site on a private link, then launch and check the redirects." },
+    steps: [
+      ["Free written check", "Send us the address. We reply in writing with what works, what doesn't and which route we'd take."],
+      ["Agree the pages and price", "The quote lists the pages, redirects, content responsibilities and running costs."],
+      ["Review a private preview", "See the new site on a private link, on phone and desktop, and try the editing tasks."],
+      ["Launch and check", "We switch the site over, test the forms and check the redirects in Search Console."],
+    ],
+    priceTitle: "How much does a website redesign cost?", price: `From ${startingPrice("Starter")}`,
+    priceCopy: `A rebuilt site starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full redirect map, and ${startingPrice("Scale")} for larger sites. A redesign on your current platform is quoted to scope. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
+    faqTitle: "Website redesign questions: cost, rankings and timing.", faqIntro: "Your pages, platform and content go in the written quote.",
+    scopeNotes: [["Included work", "Pages, redirects, content responsibilities and forms listed in the quote."], ["Your accounts", "Domain, hosting and editor accounts in your name."], ["Your team", "Written instructions and a live walkthrough of the editing tasks."]],
+    relatedService: { name: "Small business website design", href: "/services/small-business-website-design" },
+  },
+  {
+    // 14 Dec 2026: new page for "next.js development company" and "next.js development agency"
+    // (seodata.dev, US, about 390 and 140 a month). The shortlist post /blog/top-nextjs-agencies-2026
+    // keeps the "best next.js agency" searches it already ranks for; the two link to each other.
+    slug: "nextjs-development", name: "Next.js development", category: "Next.js development services",
+    title: "Next.js development company.", accent: "Websites, stores and portals.",
+    lead: `We're a Next.js development company for websites, online stores and the portals behind them. Our usual stack is Next.js on Vercel, with Sanity for content and Supabase for logins and records, and this website is built with Next.js too. Builds start at ${startingPrice("Starter")} with the price fixed in writing, and you work directly with Hassan and Imran.`,
+    image: "/work/a-step-above-medical-portal-classes.png", imageAlt: "A Step Above Medical staff portal showing the class schedule", imageCaption: "Client build / A Step Above Medical / Next.js website and portal",
+    problemTitle: "Is Next.js the right choice for your project?", problemIntro: "Next.js isn't the answer to every website. These are the questions we go through before recommending it.",
+    checks: [
+      ["Who edits the site", "Next.js needs a content editor added for people who don't code. We set up Sanity for the pages and fields your team will change."],
+      ["What it connects to", "Payments, bookings, a CRM or accounting. We list each connection and who pays for it."],
+      ["Where it's hosted", "Vercel, or the cloud you already use. Without a monthly plan, hosting sits in an account in your name."],
+      ["Whether something simpler would do", "If WordPress or a site builder covers the job, we say so before you pay for a custom build."],
+    ],
+    detailsTitle: "What we build with Next.js.", detailsIntro: "The written proposal lists the pages, features and accounts for your project.",
+    details: [
+      [`Websites, from ${startingPrice("Starter")}`, tier("Starter")],
+      [`Larger sites and migrations, from ${startingPrice("Growth")}`, tier("Growth")],
+      [`Stores and multi-language sites, from ${startingPrice("Scale")}`, tier("Scale")],
+      ["A website with a business system, from $10,000", "A custom website and a staff or customer portal with online bookings, payments and automated emails. We include QuickBooks sync when your workflow needs it."],
+      ["Moving to Next.js", "From WordPress, Wix, Squarespace or Webflow. We list every old URL, redirect each one to its new page and carry over titles and descriptions."],
+      ["Search and AI-search setup", "Every build includes answer-first pages, structured data and an llms.txt file for AI tools."],
+      ["Security updates", "Under a maintenance or SEO plan, we watch for Next.js security advisories, apply the patched release, test what it touched and tell you what changed."],
+      ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
+    ],
+    workTitle: "Next.js builds that are live.", workIntro: `${asam.summary} ${asam.firstMonthResult}`,
+    workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
+    workDescription: "A course website, a content editor and a staff portal for classes, students, payments and certificates.", workCaveat: asam.disclosure,
+    secondWork: { name: "Ladies 4 Jesus", image: "/work/ladies-4-jesus.png", alt: "Ladies 4 Jesus publishing website", href: "/work/ladies-4-jesus", description: "A WordPress community website rebuilt with Next.js and Sanity, so the owner can publish content and moderate visitor submissions without a developer.", caveat: "Independent client." },
+    pathTitle: "A new build, or a move to Next.js.", pathIntro: "Both end in the same place: a Next.js site your team can edit.",
+    paths: [
+      ["Build", "A new Next.js site", "Designed and built for your pages, content and editing needs."],
+      ["Move", "Your current site, rebuilt", "Your content and addresses carried across from WordPress or a site builder, with a redirect from every old URL."],
+    ],
+    process: { label: "04 / From call to launch", title: "You review a working site on a private link.", intro: "Talk to Hassan or Imran, agree the scope and price in writing, review the site before it's public, and launch with a walkthrough." },
+    steps: [
+      ["Talk to the founders", "Tell Hassan or Imran what the site has to do and what it connects to. You don't need a technical brief."],
+      ["Agree the scope and price", "Pages, editor, integrations, hosting and running costs in a written proposal."],
+      ["Review a private preview", "Try the pages, forms and editing tasks on a private link before launch."],
+      ["Launch with a walkthrough", "We hand over access and written instructions, and show your team the editor live."],
+    ],
+    priceTitle: "How much does Next.js development cost?", price: `From ${startingPrice("Starter")}`,
+    priceCopy: `A Next.js website starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages, and ${startingPrice("Scale")} for larger sites and stores. A website with a business system starts at $10,000. Websites are paid 30 percent at onboarding and 70 percent at launch. The price is fixed in writing before work starts.`,
+    faqTitle: "Next.js development questions: cost, editing and ownership.", faqIntro: "Your pages, integrations and hosting go in the written proposal.",
+    scopeNotes: [["Included work", "Pages, editor, integrations and handover listed in the proposal."], ["Your accounts", "Domain, hosting, database and editor accounts in your name."], ["Your team", "Written instructions and a live walkthrough of the editing tasks."]],
+    relatedService: { name: "Custom software and CRM development", href: "/services/custom-engineering" },
+  },
 ];
 
 const delivery = (label: string) => fact(label).replace(/\.$/, "");
 
 export const audienceServiceFaqs: Record<string, [string, string][]> = {
+  "website-redesign": [
+    ["How much does a website redesign cost?", `A rebuilt site starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full redirect map, and ${startingPrice("Scale")} for larger sites. A redesign on your current platform is quoted to scope. The price is fixed in writing before work starts.`],
+    ["Will a website redesign hurt my Google rankings?", "It can if addresses, titles or internal links change without a plan. We list every URL before the redesign and redirect any that change. Google asks for those redirects to stay live for at least a year. We don't promise rankings; we check that nothing indexed is left broken."],
+    ["Should I redesign my website or rebuild it?", "Redesign in place when the platform still does what you need and the problem is layout, content or forms. Rebuild when the platform is the limit: you can't edit it, it's slow in ways a redesign won't fix, or it can't connect to the tools you use. Our free written check says which we'd choose."],
+    ["Can you redesign my site on WordPress, Wix, Squarespace or Webflow?", "Yes. If the platform still fits, we redesign the site where it is and quote that work to scope. You keep your editor, your plan and your addresses."],
+    ["How long does a website redesign take?", `A rebuilt Starter site takes ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
+    ["Do I have to rewrite all my content?", "No. Existing pages and posts move across, and we agree which ones need new words. If you want new copy or photography, we quote it."],
+    ["What if you don't deliver?", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
+  ],
+  "nextjs-development": [
+    ["How much does a Next.js website cost?", `Our Next.js builds start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites and stores. A website with bookings, payments and a staff or customer portal starts at $10,000. The price is fixed in writing before work starts.`],
+    ["Should I use Next.js or WordPress?", "Next.js suits sites that need a custom design, fast pages or connections to other systems. WordPress is often quicker and cheaper when its themes and plugins cover the job. We build on both and say which we'd pick for your site."],
+    ["Can my team edit a Next.js website?", "Yes. We add a Sanity editor for the pages, images and fields you'll change, show you the tasks in a live walkthrough and give you written instructions."],
+    ["Do you only work with Next.js, Sanity and Supabase?", "No. That's our usual stack, and we also build on the platform or cloud you already use when it fits better."],
+    ["Who owns the code?", "You do. You receive the project code and design files we create for you, plus documentation and control of the production accounts."],
+    ["How long does a Next.js build take?", `Starter builds take ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
+    ["Who keeps Next.js updated after launch?", "On a maintenance or SEO plan, we do: we watch for security advisories, apply the patched release and test what it touched. Without a plan, the site keeps working and updates are your team's job or quoted work."],
+  ],
   "website-maintenance": [
     ["How much does website maintenance cost?", "Our Website Care & SEO Plan starts at $500 a month. It covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. The SEO + Google Ads Plan, from $1,300 a month, adds Google Ads management, with ad spend paid to Google directly."],
     ["Do you maintain websites you didn't build?", "Yes. The plan takes sites built by someone else as well as ours, on WordPress or another platform. We review the site first and list the platform, plugins, backups and logins we're taking on, so you see what the plan covers before you commit."],

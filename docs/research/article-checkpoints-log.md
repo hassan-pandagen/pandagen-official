@@ -714,3 +714,12 @@ Later on 14 Dec:
 - Training page title put back to "Class Booking System for Training Schools". A 3 Dec note gives "class registration software" to the guide, and I had missed it.
 - To do: tothbot round; a redacted sample report to download; request indexing after deploy.
 - Later 14 Dec: owner confirmed every plan client gets a monthly written report, with extra tracking added when it's simple; stated on the page. The steps, paths and FAQ headings and intros are now written for this page (new optional pathIntro and faqIntro fields on the service template). The package and ownership sections stay as they are, by the owner's choice.
+
+## 14 Dec 2026: two more new service pages, and the template wording
+
+- /services/website-redesign: target "website redesign services" (about 8,100 a month, seodata.dev, US; a broad, crowded term). The cost search stays with /blog/website-redesign-cost and "small business website redesign" with the small business page. Proof: A Step Above Medical (rebuilt from WordPress, first-month bookings) and Ladies 4 Jesus.
+- /services/nextjs-development: target "next.js development company" (about 390) and "next.js development agency" (about 140). The shortlist post keeps "best next.js agency" (72 impressions at position 7.9) and now links to this page.
+- Both are registered in the sitemap, menu, services index, llms.txt, homepage markdown and service guides. Seven guides link to them through TopicUpLink's RELATED_SERVICE map.
+- Template wording: the steps heading and intro, the paths intro, the FAQ heading and the FAQ intro are now written per page on all service pages (82aa623e). The stack sentence still follows the paths intro on build pages.
+- Not built: nonprofit website design (needs the owner's answers on donation tools and proof). Titles for the services index, ecommerce and backend pages are unchanged; Search Console kept dropping the per-page query pull.
+- Check back: 12 Jan 2027.

@@ -580,6 +580,8 @@ export const SERVICE_PORTABILITY: Record<string, PlatformId[]> = {
   "backend-development": [],
   "small-business-website-design": [],
   "website-maintenance": [],
+  "website-redesign": [],
+  "nextjs-development": [],
   "medical-website-design": [],
   "training-business-websites": [],
 };

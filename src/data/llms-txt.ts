@@ -129,6 +129,8 @@ const PRIMARY_PAGES = `## Primary pages
 - [Medical website design and development](${BASE}/services/medical-website-design)
 - [Small business website design](${BASE}/services/small-business-website-design)
 - [Website maintenance services and plans](${BASE}/services/website-maintenance)
+- [Website redesign services](${BASE}/services/website-redesign)
+- [Next.js development](${BASE}/services/nextjs-development)
 - [WordPress website design and development](${BASE}/services/wordpress)
 - [WordPress migration](${BASE}/services/wordpress-migration)
 - [Shopify and headless commerce](${BASE}/services/ecommerce)
