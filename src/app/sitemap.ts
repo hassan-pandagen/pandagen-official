@@ -30,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/contact', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/free-audit', changeFrequency: 'monthly', priority: 0.7 },
 
-    { path: '/services/cms-development', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-10-11' },
+    { path: '/services/cms-development', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
     { path: '/services/backend-development', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-10-11' },
 
     // 2. Service Pillars
@@ -38,11 +38,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/services/small-business-website-design', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
     { path: '/services/website-redesign', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
     { path: '/services/nextjs-development', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
+    { path: '/services/nonprofit-website-design', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
     { path: '/services/website-maintenance', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
     { path: '/services/medical-website-design', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-11-14' },
     { path: '/services/training-business-websites', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
     { path: '/services/wordpress-migration', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-10-11' },
-    { path: '/services/ecommerce', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-10-11' },
+    { path: '/services/ecommerce', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-12-14' },
     { path: '/services/ai-seo', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-10-11' },
     { path: '/services/custom-engineering', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-10-11' },
 

@@ -4,7 +4,7 @@
 export const MARKDOWN_SERVICE_SLUGS = [
   "wordpress-migration", "wordpress", "woocommerce", "wix", "squarespace", "webflow", "gohighlevel",
   "ecommerce", "ai-seo", "cms-development", "backend-development", "custom-engineering",
-  "training-business-websites", "medical-website-design", "small-business-website-design", "website-maintenance", "website-redesign", "nextjs-development",
+  "training-business-websites", "medical-website-design", "small-business-website-design", "website-maintenance", "website-redesign", "nextjs-development", "nonprofit-website-design",
 ] as const;
 
 export const MARKDOWN_BLOG_SLUGS = [

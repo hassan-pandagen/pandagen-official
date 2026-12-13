@@ -234,7 +234,7 @@ export const audienceServices: ServicePreview[] = [
     // redesign" with the small business page; all three link to each other.
     slug: "website-redesign", name: "Website redesign", category: "Website redesign services",
     title: "Website redesign services.", accent: "A better site, with your search listings kept.",
-    lead: `Website redesign services for businesses whose site looks dated, loads slowly or has stopped bringing enquiries. Before any design work, we list every page and address on the current site, so the pages Google already knows keep working. A rebuilt site starts at ${startingPrice("Starter")} with the price fixed in writing. If your platform still fits, we redesign the site where it is.`,
+    lead: `Website redesign services for businesses whose site looks dated, loads slowly or has stopped bringing enquiries. Before any design work, we list every page and address on the current site, so the pages Google already knows keep working. A redesign built as a custom site starts at ${startingPrice("Starter")} with the price fixed in writing. If your platform still fits, we redesign the site where it is, and quote that work to its own scope.`,
     image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, rebuilt from WordPress", imageCaption: "Client website / A Step Above Medical / Rebuilt from WordPress",
     problemTitle: "What should the redesign fix?", problemIntro: "A redesign that only changes how the site looks can lose the traffic the old one earned. We check these four things first, and our free written check tells you what we found.",
     checks: [
@@ -254,7 +254,7 @@ export const audienceServices: ServicePreview[] = [
       ["If we don't deliver", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
     ],
-    workTitle: "A WordPress site rebuilt, and the month after.", workIntro: `A Step Above Medical's website was rebuilt from WordPress with Next.js and Sanity, with online booking added. ${asam.firstMonthResult}`,
+    workTitle: "A WordPress site rebuilt, and the month after.", workIntro: `A Step Above Medical's website was rebuilt from WordPress with Next.js and Sanity, with online booking added. ${asam.firstMonthResult} ${asam.adBudgetNote} The website wasn't the only thing that changed.`,
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
     workDescription: asam.summary, workCaveat: asam.disclosure,
     secondWork: { name: "Ladies 4 Jesus", image: "/work/ladies-4-jesus.png", alt: "Ladies 4 Jesus publishing website", href: "/work/ladies-4-jesus", description: "A WordPress community website rebuilt with Next.js and Sanity, so the owner can publish content and moderate visitor submissions without a developer.", caveat: "Independent client." },
@@ -271,7 +271,7 @@ export const audienceServices: ServicePreview[] = [
       ["Launch and check", "We switch the site over, test the forms and check the redirects in Search Console."],
     ],
     priceTitle: "How much does a website redesign cost?", price: `From ${startingPrice("Starter")}`,
-    priceCopy: `A rebuilt site starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full redirect map, and ${startingPrice("Scale")} for larger sites. A redesign on your current platform is quoted to scope. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
+    priceCopy: `A redesign built as a custom site starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full redirect map, and ${startingPrice("Scale")} for larger sites. A redesign on your current platform is quoted to scope. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
     faqTitle: "Website redesign questions: cost, rankings and timing.", faqIntro: "Your pages, platform and content go in the written quote.",
     scopeNotes: [["Included work", "Pages, redirects, content responsibilities and forms listed in the quote."], ["Your accounts", "Domain, hosting and editor accounts in your name."], ["Your team", "Written instructions and a live walkthrough of the editing tasks."]],
     relatedService: { name: "Small business website design", href: "/services/small-business-website-design" },
@@ -293,16 +293,16 @@ export const audienceServices: ServicePreview[] = [
     ],
     detailsTitle: "What we build with Next.js.", detailsIntro: "The written proposal lists the pages, features and accounts for your project.",
     details: [
-      [`Websites, from ${startingPrice("Starter")}`, tier("Starter")],
-      [`Larger sites and migrations, from ${startingPrice("Growth")}`, tier("Growth")],
-      [`Stores and multi-language sites, from ${startingPrice("Scale")}`, tier("Scale")],
+      [`Starter, from ${startingPrice("Starter")}`, tier("Starter")],
+      [`Growth, from ${startingPrice("Growth")}`, tier("Growth")],
+      [`Scale, from ${startingPrice("Scale")}`, tier("Scale")],
       ["A website with a business system, from $10,000", "A custom website and a staff or customer portal with online bookings, payments and automated emails. We include QuickBooks sync when your workflow needs it."],
       ["Moving to Next.js", "From WordPress, Wix, Squarespace or Webflow. We list every old URL, redirect each one to its new page and carry over titles and descriptions."],
       ["Search and AI-search setup", "Every build includes answer-first pages, structured data and an llms.txt file for AI tools."],
       ["Security updates", "Under a maintenance or SEO plan, we watch for Next.js security advisories, apply the patched release, test what it touched and tell you what changed."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
     ],
-    workTitle: "Next.js builds that are live.", workIntro: `${asam.summary} ${asam.firstMonthResult}`,
+    workTitle: "Next.js builds that are live.", workIntro: `${asam.summary} ${asam.firstMonthResult} ${asam.adBudgetNote} The website wasn't the only thing that changed.`,
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
     workDescription: "A course website, a content editor and a staff portal for classes, students, payments and certificates.", workCaveat: asam.disclosure,
     secondWork: { name: "Ladies 4 Jesus", image: "/work/ladies-4-jesus.png", alt: "Ladies 4 Jesus publishing website", href: "/work/ladies-4-jesus", description: "A WordPress community website rebuilt with Next.js and Sanity, so the owner can publish content and moderate visitor submissions without a developer.", caveat: "Independent client." },
@@ -324,17 +324,74 @@ export const audienceServices: ServicePreview[] = [
     scopeNotes: [["Included work", "Pages, editor, integrations and handover listed in the proposal."], ["Your accounts", "Domain, hosting, database and editor accounts in your name."], ["Your team", "Written instructions and a live walkthrough of the editing tasks."]],
     relatedService: { name: "Custom software and CRM development", href: "/services/custom-engineering" },
   },
+  {
+    // 14 Dec 2026: new page for "nonprofit website design" and "web design for nonprofits"
+    // (seodata.dev, US, about 1,600 and 1,000 a month). Owner's answers the same day: Ladies 4 Jesus
+    // is the only nonprofit client we can name; no donation build yet, so the page says we can add
+    // one and does not claim past work; nonprofits get a reduced rate and extra help. No fee or
+    // free-hosting detail about a named client goes on the page.
+    slug: "nonprofit-website-design", name: "Nonprofit websites", category: "Nonprofit website design",
+    title: "Nonprofit website design.", accent: "A site your team can run without a developer.",
+    lead: "Nonprofit website design for charities, ministries and community groups that need a clear site and an editor staff and volunteers can use. We offer nonprofits a reduced rate on our published prices, fixed in writing before work starts. Every build targets WCAG 2.2 AA accessibility, and you work directly with Hassan and Imran.",
+    image: "/work/ladies-4-jesus-hero.png", imageAlt: "Ladies 4 Jesus website homepage, a nonprofit client site built by PandaCodeGen", imageCaption: "Client website / Ladies 4 Jesus / Moved from WordPress",
+    problemTitle: "What does your nonprofit's website need to do?", problemIntro: "Most nonprofit sites have a few jobs: say what you do, show the work, and make it easy to give, join or get help. We plan those first, then the pages.",
+    checks: [
+      ["Who updates it", "Staff, volunteers or a board member. We set up the editor for the tasks they'll do, and show them live."],
+      ["What visitors come for", "Programs, events, stories, ways to give or ways to get help. Each one gets a clear path from the home page."],
+      ["Accessibility", "We build to WCAG 2.2 AA and check with automated tools, a keyboard and a screen reader."],
+      ["Running costs", "Hosting, domain and any paid tools listed before you sign, so the board sees the yearly cost."],
+    ],
+    detailsTitle: "What a nonprofit website includes.", detailsIntro: "The written quote lists the pages, features and handover for your organization.",
+    details: [
+      ["Pages and stories", "Home, about, programs, events, news and contact, plus stories or resources your team publishes itself."],
+      ["An editor volunteers can use", "Your team edits text, images and posts in Sanity. We also build on Payload, an open-source CMS under the MIT licence that runs inside your Next.js app. There's no licence fee; you pay for the hosting and database it runs on (Payload's site and GitHub, read 14 December 2026)."],
+      ["Online donations", "We can add online giving through a provider such as Stripe or Donorbox. Your quote names the provider and the fees it charges, which are paid to that provider."],
+      ["Moving your current site", "We list every old URL, set a redirect from each one to its new page, and carry over page titles and descriptions. Posts and images move with them."],
+      ["A reduced rate, and extra help", "Nonprofits get a reduced rate on our published prices; the quote shows it. We also give extra training, and add small features at no charge when it's practical."],
+      ["Answering an RFP", "If you're running an RFP, send it. We reply with a table that answers each requirement, a fixed price and the names of the people who'd do the work."],
+      ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
+    ],
+    workTitle: "A community site its owner runs herself.", workIntro: "Ladies 4 Jesus is a community publishing site. We moved it from WordPress to a custom website. The owner now publishes devotionals and stories, and reviews what visitors submit, in a Sanity editor.",
+    workName: "Ladies 4 Jesus", workImage: "/work/ladies-4-jesus.png", workAlt: "Ladies 4 Jesus publishing website", workHref: "/work/ladies-4-jesus",
+    workDescription: "A WordPress community website rebuilt with Next.js and Sanity, so the owner can publish content and moderate visitor submissions without a developer.", workCaveat: "Independent client. It's the one nonprofit client we can name.",
+    pathTitle: "Improve the site you have, or build a new one.", pathIntro: "A smaller budget often goes further on the site you already have. We say which route we'd take and why.",
+    paths: [
+      ["Improve", "Keep your current site", "Clearer pages, working forms and an editor your team can use, on the platform you already have."],
+      ["Build", "A new website", "A custom site with a redirect from every old address, built around your programs and stories."],
+    ],
+    process: { label: "04 / From first call to launch", title: "Your team is trained before the site goes live.", intro: "Talk to Hassan or Imran, agree the pages and price in writing, review the site on a private link, and launch with a walkthrough for staff and volunteers." },
+    steps: [
+      ["Talk to the founders", "Tell us about the organization, who updates the site and what your budget is. You don't need a technical brief."],
+      ["Agree the pages and price", "Pages, editor, donations, running costs and the reduced rate, in a written quote your board can read."],
+      ["Review a private preview", "See the site on a private link and try the editing tasks before launch."],
+      ["Launch with a walkthrough", "We hand over access and written instructions, and show your team the editor live."],
+    ],
+    priceTitle: "How much does a nonprofit website cost?", price: `From ${startingPrice("Starter")}`,
+    priceCopy: `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Nonprofits get a reduced rate on those prices, shown in the written quote. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
+    faqTitle: "Nonprofit website questions: cost, donations and editing.", faqIntro: "Your programs, pages and budget go in the written quote.",
+    scopeNotes: [["Included work", "Pages, editor, forms and handover listed in the quote."], ["Your accounts", "Domain, hosting and editor accounts in the organization's name."], ["Your team", "Written instructions and a live walkthrough for staff and volunteers."]],
+    relatedService: { name: "Small business website design", href: "/services/small-business-website-design" },
+  },
 ];
 
 const delivery = (label: string) => fact(label).replace(/\.$/, "");
 
 export const audienceServiceFaqs: Record<string, [string, string][]> = {
+  "nonprofit-website-design": [
+    ["How much does a nonprofit website cost?", `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Nonprofits get a reduced rate on those prices. The amount is fixed in writing before work starts.`],
+    ["Do you offer a nonprofit discount?", "Yes. Nonprofits get a reduced rate on our published prices, and the written quote shows it. We also give extra training, and add small features at no charge when it's practical."],
+    ["Can the website take online donations?", "Yes. We can add online giving through a provider such as Stripe or Donorbox. The provider's processing fees are paid to the provider, and your quote names them."],
+    ["Can staff and volunteers update the site themselves?", "Yes. We set up the editor for the tasks your team will do, such as posting news, events and stories, show them in a live walkthrough and leave written instructions."],
+    ["Will the site be accessible?", "Every build targets WCAG 2.2 AA. We check with automated tools, a keyboard and a screen reader before launch."],
+    ["Do you respond to RFPs?", "Yes. Send the RFP and we reply with a table that answers each requirement, a fixed price and the names of the people who'd do the work."],
+    ["Which nonprofits have you worked with?", "Ladies 4 Jesus, a community publishing site we moved from WordPress to a custom website. It's the one nonprofit client we can name."],
+  ],
   "website-redesign": [
-    ["How much does a website redesign cost?", `A rebuilt site starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full redirect map, and ${startingPrice("Scale")} for larger sites. A redesign on your current platform is quoted to scope. The price is fixed in writing before work starts.`],
-    ["Will a website redesign hurt my Google rankings?", "It can if addresses, titles or internal links change without a plan. We list every URL before the redesign and redirect any that change. Google asks for those redirects to stay live for at least a year. We don't promise rankings; we check that nothing indexed is left broken."],
+    ["How much does a website redesign cost?", `A redesign built as a custom site starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full redirect map, and ${startingPrice("Scale")} for larger sites. A redesign on your current platform is quoted to scope. The price is fixed in writing before work starts.`],
+    ["Will a website redesign hurt my Google rankings?", "It can if addresses, titles or internal links change without a plan. We list every URL before the redesign and redirect any that change. Google asks for those redirects to stay live for at least a year (Google's site move guide, read 21 November 2026). We don't promise rankings; we check that nothing indexed is left broken."],
     ["Should I redesign my website or rebuild it?", "Redesign in place when the platform still does what you need and the problem is layout, content or forms. Rebuild when the platform is the limit: you can't edit it, it's slow in ways a redesign won't fix, or it can't connect to the tools you use. Our free written check says which we'd choose."],
     ["Can you redesign my site on WordPress, Wix, Squarespace or Webflow?", "Yes. If the platform still fits, we redesign the site where it is and quote that work to scope. You keep your editor, your plan and your addresses."],
-    ["How long does a website redesign take?", `A rebuilt Starter site takes ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
+    ["How long does a website redesign take?", `A Starter redesign typically takes ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
     ["Do I have to rewrite all my content?", "No. Existing pages and posts move across, and we agree which ones need new words. If you want new copy or photography, we quote it."],
     ["What if you don't deliver?", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
   ],
@@ -342,9 +399,9 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["How much does a Next.js website cost?", `Our Next.js builds start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites and stores. A website with bookings, payments and a staff or customer portal starts at $10,000. The price is fixed in writing before work starts.`],
     ["Should I use Next.js or WordPress?", "Next.js suits sites that need a custom design, fast pages or connections to other systems. WordPress is often quicker and cheaper when its themes and plugins cover the job. We build on both and say which we'd pick for your site."],
     ["Can my team edit a Next.js website?", "Yes. We add a Sanity editor for the pages, images and fields you'll change, show you the tasks in a live walkthrough and give you written instructions."],
-    ["Do you only work with Next.js, Sanity and Supabase?", "No. That's our usual stack, and we also build on the platform or cloud you already use when it fits better."],
+    ["Do you only work with Next.js, Sanity and Supabase?", "No. That's our usual stack. We also build on Payload CMS, which is open source and runs inside the Next.js app, and on the platform or cloud you already use when it fits better."],
     ["Who owns the code?", "You do. You receive the project code and design files we create for you, plus documentation and control of the production accounts."],
-    ["How long does a Next.js build take?", `Starter builds take ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
+    ["How long does a Next.js build take?", `Starter builds typically take ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
     ["Who keeps Next.js updated after launch?", "On a maintenance or SEO plan, we do: we watch for security advisories, apply the patched release and test what it touched. Without a plan, the site keeps working and updates are your team's job or quoted work."],
   ],
   "website-maintenance": [

@@ -13,7 +13,10 @@ const canonical = "https://www.pandacodegen.com/services/ecommerce";
 // 3 Dec 2026: GSC showed 89 of 101 query impressions were "pandacodegen.com" (branded). seodata (US/month):
 // "ecommerce website development" 1,900, "shopify website development" 1,000, "shopify development services" 720.
 // Kept under 60 characters with the brand (tothbot review, 3 Dec); platforms go in the description.
-const name = "Ecommerce Website Development";
+// 14 Dec 2026: "design" added; "ecommerce website design" is searched about twice as often as
+// "ecommerce website development" (seodata.dev, US: about 3,600 and 1,900 a month). The page
+// ranked only for our own name, so there was no ranking to protect.
+const name = "Ecommerce Website Design & Development";
 const description = "Ecommerce website development on Shopify, WooCommerce or custom: product pages, checkout, order tracking and migration. From $1,500, fixed price in writing.";
 
 export const metadata: Metadata = {

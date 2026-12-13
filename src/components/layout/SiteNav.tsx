@@ -51,6 +51,7 @@ const buying = [
   { name: "Small business websites", href: "/services/small-business-website-design" },
   { name: "Medical websites", href: "/services/medical-website-design" },
   { name: "Training business websites", href: "/services/training-business-websites" },
+  { name: "Nonprofit websites", href: "/services/nonprofit-website-design" },
   { name: "WordPress websites & care", href: "/services/wordpress" },
   { name: "WordPress migration", href: "/services/wordpress-migration" },
   { name: "Website redesign", href: "/services/website-redesign" },

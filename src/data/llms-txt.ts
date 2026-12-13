@@ -131,6 +131,7 @@ const PRIMARY_PAGES = `## Primary pages
 - [Website maintenance services and plans](${BASE}/services/website-maintenance)
 - [Website redesign services](${BASE}/services/website-redesign)
 - [Next.js development](${BASE}/services/nextjs-development)
+- [Nonprofit website design](${BASE}/services/nonprofit-website-design)
 - [WordPress website design and development](${BASE}/services/wordpress)
 - [WordPress migration](${BASE}/services/wordpress-migration)
 - [Shopify and headless commerce](${BASE}/services/ecommerce)

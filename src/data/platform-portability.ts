@@ -582,6 +582,7 @@ export const SERVICE_PORTABILITY: Record<string, PlatformId[]> = {
   "website-maintenance": [],
   "website-redesign": [],
   "nextjs-development": [],
+  "nonprofit-website-design": [],
   "medical-website-design": [],
   "training-business-websites": [],
 };

@@ -723,3 +723,12 @@ Later on 14 Dec:
 - Template wording: the steps heading and intro, the paths intro, the FAQ heading and the FAQ intro are now written per page on all service pages (82aa623e). The stack sentence still follows the paths intro on build pages.
 - Not built: nonprofit website design (needs the owner's answers on donation tools and proof). Titles for the services index, ecommerce and backend pages are unchanged; Search Console kept dropping the per-page query pull.
 - Check back: 12 Jan 2027.
+
+## 14 Dec 2026: nonprofit page, Payload CMS, and the tothbot round on two service pages
+
+- /services/nonprofit-website-design: new. Target "nonprofit website design" (about 1,600 a month) and "web design for nonprofits" (about 1,000), seodata.dev, US. Owner's answers the same day: Ladies 4 Jesus is the one nonprofit client we can name; no donation build yet, so the page says we can add online giving through a provider and claims no past work; nonprofits get a reduced rate, extra training and small features at no charge when practical. No figure for the reduced rate and nothing about what a named client paid or got free. Registered in the sitemap, menu, services index, llms.txt, homepage markdown and service guides.
+- Payload CMS: added to the CMS page (a details row), the Next.js page (stack FAQ) and the nonprofit page. Wording is limited to what Payload publishes (open source, MIT licence, runs inside the Next.js app; read 14 Dec 2026). No client deployment is claimed.
+- Tothbot round, /services/website-redesign and /services/nextjs-development: the ad-spend note now follows the bookings figure, timelines say "typically", the redirect answer names Google's site move guide and its read date, the Next.js tiers use the names Starter, Growth and Scale, and the redesign price says the tiers are for a custom rebuild while an in-platform redesign is quoted to its own scope. Not changed: tothbot said $500 a month isn't on /pricing; it is.
+- Titles for the three "page 1, no clicks" pages: Search Console (13 Sep to 11 Dec) shows the services index, ecommerce and backend pages appear only for our own name (107, 89 and 49 impressions). A title change wouldn't win clicks there. The ecommerce title now says "Ecommerce Website Design & Development" because "design" is the larger search (about 3,600 against 1,900).
+- Untouched pages (medical, WooCommerce, Wix, Squarespace, custom engineering, AI SEO): their titles already match the largest term we found for each, so they stay.
+- Check back: 12 Jan 2027.
