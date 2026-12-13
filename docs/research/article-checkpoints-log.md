@@ -805,3 +805,9 @@ Later on 14 Dec:
 
 - Cost FAQ timelines say "typically". The package section's portal and payments cards become "Your pages, posts and images moved" and "Your search listings kept" on the Wix and Squarespace pages.
 - Not changed: "$500 isn't on /pricing" (it is); the "Quoted in" strip is shared. The portability register (67 quotes from 54 vendor pages, read 8 Oct 2026) is due a reread; flagged by the WordPress and Wix reviews.
+
+## 14 Dec 2026: Squarespace page, tothbot round; 6x quote dated
+
+- Dillon's "6x" now reads "in a message to us on 21 November 2026, his words rather than our count" on the training, WordPress, AI SEO and WordPress migration pages, and the homepage caption names him with the date. Source: the ASAM group chat, 21 Nov 2026, 1:30 am; owner confirms Dillon is happy to be quoted by name.
+- Squarespace: the work intro says we haven't published a Squarespace migration yet. Timelines say "typically". The agency FAQ uses the standard refund wording; the three reference calls stand (three references on file). Redirect wording: each address that changes.
+- Not changed: "$500 isn't on /pricing" (it is); Squarespace plan prices and limits are in the portability register, due a reread.

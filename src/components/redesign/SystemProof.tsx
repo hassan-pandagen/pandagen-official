@@ -55,7 +55,7 @@ export default function SystemProof() {
               </p>
               <p className="mt-4 text-[18px] leading-[1.45]" style={{ fontFamily: BODY }}>
                 &ldquo;We did 6x technically since the business launched the new website.&rdquo;
-                <span className="mt-1 block text-sm" style={{ fontFamily: UI, color: T.body }}>{review.name}</span>
+                <span className="mt-1 block text-sm" style={{ fontFamily: UI, color: T.body }}>Dillon Lynch, founder, in a message to us on 21 November 2026</span>
               </p>
               <p className="mt-3 text-xs leading-relaxed" style={{ fontFamily: UI, color: T.quiet }}>
                 The new Google Ads campaigns ran over the same period, with about 27% more ad spend.
