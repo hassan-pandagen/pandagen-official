@@ -744,3 +744,11 @@ Later on 14 Dec:
 - Reread on 14 Dec 2026 from Shopify's own pages: Oxygen plans and limits, the Headless channel price, API versioning, and the Storefront API wording, now quoted: requests from real buyers "aren't subject to a fixed request-per-minute limit".
 - Shopify plan prices: the automated read on 14 Dec showed lower figures, which was not the US view. The owner checked shopify.com/pricing in a US browser the same day: Basic $39 ($29 yearly), Grow $105 ($89), Advanced $399 ($359), Plus from $2,300. The stored prices were right; their read date is now 14 Dec.
 - lastModified 2026-12-14. Request indexing after the push; judge over 90 days.
+
+## 14 Dec 2026: nonprofit page, tothbot round
+
+- Price: the page now says the published prices are before the nonprofit rate and the reduction shows as its own line in the quote. The cost and discount FAQs are merged; the freed slot answers what happens when the volunteer who runs the site leaves (written instructions plus a repeat walkthrough).
+- Online giving: added that card details stay with the provider. The package section swaps its two business cards for nonprofit ones (events and volunteer sign-up, newsletter and online giving). The Payload sentence is off this page. The lead now says we'll tell you if the current site can be fixed for less.
+- The Ladies 4 Jesus case study links to the page.
+- Not changed: tothbot's "$500 a month isn't on /pricing" (it is); no "church website design" targeting; the title keeps the phrase first.
+- Open with the owner: who qualifies for the reduced rate and whether proof is asked for; whether to say plainly that no donation flow has shipped yet.

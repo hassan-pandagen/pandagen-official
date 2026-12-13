@@ -11,7 +11,7 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 const path = "/services/nonprofit-website-design";
 const name = "Nonprofit Website Design";
 const title = "Nonprofit Website Design | Reduced Rates for Nonprofits";
-const description = "Nonprofit website design with a reduced rate for charities, ministries and community groups. An editor volunteers can use, WCAG 2.2 AA, price fixed in writing.";
+const description = "Websites for charities, ministries and community groups: a reduced rate, an editor volunteers can use, WCAG 2.2 AA targets and a price fixed in writing.";
 
 export const metadata: Metadata = {
   title,

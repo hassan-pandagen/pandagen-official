@@ -20,8 +20,15 @@ const STORE_PARTS: Readonly<Record<string, [string, string]>> = {
   "Bookings and payments": ["Checkout and order emails", "Online payment, order confirmations and shipping emails, set up and tested before launch."],
 };
 
-export default function ServicePackage({ store = false }: { store?: boolean }) {
-  const parts = store ? PARTS.map(([title, body]) => STORE_PARTS[title] ?? [title, body]) : PARTS;
+// 14 Dec 2026 (tothbot review): the nonprofit page swaps the same two cards for nonprofit ones.
+const NONPROFIT_PARTS: Readonly<Record<string, [string, string]>> = {
+  "Backend and client portal": ["Events and volunteer sign-up", "An events calendar and sign-up forms that reach the right inbox, where your organization needs them."],
+  "Bookings and payments": ["Newsletter and online giving", "Newsletter sign-up, and online giving through a provider such as Stripe or Donorbox. The provider holds the card details."],
+};
+
+export default function ServicePackage({ store = false, nonprofit = false }: { store?: boolean; nonprofit?: boolean }) {
+  const swap = store ? STORE_PARTS : nonprofit ? NONPROFIT_PARTS : null;
+  const parts = swap ? PARTS.map(([title, body]) => swap[title] ?? [title, body]) : PARTS;
   return (
     <section aria-labelledby="package-title" className={`${s.section} ${s.sectionAlt}`}>
       <div className={s.wrap}>

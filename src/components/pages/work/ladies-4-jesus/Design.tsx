@@ -130,6 +130,9 @@ export function Ladies4JesusCaseStudyPreview({ faqs = [] }: { faqs?: CaseStudyFa
             <Link href="/services/cms-development" className="text-[14px] font-medium underline underline-offset-4" style={{ color: T.onDarkQuiet }}>
               Explore CMS website development
             </Link>
+            <Link href="/services/nonprofit-website-design" className="text-[14px] font-medium underline underline-offset-4" style={{ color: T.onDarkQuiet }}>
+              Explore nonprofit website design
+            </Link>
           </div>
         </div>
       </section>

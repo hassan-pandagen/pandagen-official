@@ -335,7 +335,7 @@ export const audienceServices: ServicePreview[] = [
     // free-hosting detail about a named client goes on the page.
     slug: "nonprofit-website-design", name: "Nonprofit websites", category: "Nonprofit website design",
     title: "Nonprofit website design.", accent: "A site your team can run without a developer.",
-    lead: "Nonprofit website design for charities, ministries and community groups that need a clear site and an editor staff and volunteers can use. We offer nonprofits a reduced rate on our published prices, fixed in writing before work starts. Every build targets WCAG 2.2 AA accessibility, and you work directly with Hassan and Imran.",
+    lead: "Nonprofit website design for charities, ministries and community groups that need a clear site and an editor staff and volunteers can use. Nonprofits get a reduced rate on our published prices, shown as its own line in the written quote. If the site you have can be fixed for less than a rebuild, we'll say so. Every build targets WCAG 2.2 AA accessibility, and you work directly with Hassan and Imran.",
     image: "/work/ladies-4-jesus-hero.png", imageAlt: "Ladies 4 Jesus website homepage, a nonprofit client site built by PandaCodeGen", imageCaption: "Client website / Ladies 4 Jesus / Moved from WordPress",
     problemTitle: "What does your nonprofit's website need to do?", problemIntro: "Most nonprofit sites have a few jobs: say what you do, show the work, and make it easy to give, join or get help. We plan those first, then the pages.",
     checks: [
@@ -347,8 +347,8 @@ export const audienceServices: ServicePreview[] = [
     detailsTitle: "What a nonprofit website includes.", detailsIntro: "The written quote lists the pages, features and handover for your organization.",
     details: [
       ["Pages and stories", "Home, about, programs, events, news and contact, plus stories or resources your team publishes itself."],
-      ["An editor volunteers can use", "Your team edits text, images and posts in Sanity. We also build on Payload, an open-source CMS under the MIT licence that runs inside your Next.js app. There's no licence fee; you pay for the hosting and database it runs on (Payload's site and GitHub, read 14 December 2026)."],
-      ["Online donations", "We can add online giving through a provider such as Stripe or Donorbox. Your quote names the provider and the fees it charges, which are paid to that provider."],
+      ["An editor volunteers can use", "Your team edits text, images and posts in an editor we set up for the tasks they do. If the person who learned it moves on, we run the walkthrough again for whoever takes over."],
+      ["Online donations", "We can add online giving through a provider such as Stripe or Donorbox. Card details stay with the provider and never touch your website. Your quote names the provider and the fees it charges, which are paid to that provider."],
       ["Moving your current site", "We list every old URL, set a redirect from each one to its new page, and carry over page titles and descriptions. Posts and images move with them."],
       ["A reduced rate, and extra help", "Nonprofits get a reduced rate on our published prices; the quote shows it. We also give extra training, and add small features at no charge when it's practical."],
       ["Answering an RFP", "If you're running an RFP, send it. We reply with a table that answers each requirement, a fixed price and the names of the people who'd do the work."],
@@ -370,7 +370,7 @@ export const audienceServices: ServicePreview[] = [
       ["Launch with a walkthrough", "We hand over access and written instructions, and show your team the editor live."],
     ],
     priceTitle: "How much does a nonprofit website cost?", price: `From ${startingPrice("Starter")}`,
-    priceCopy: `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Nonprofits get a reduced rate on those prices, shown in the written quote. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
+    priceCopy: `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Those are the prices before the nonprofit rate. The reduction shows as its own line in your written quote, so the board sees both figures. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
     faqTitle: "Nonprofit website questions: cost, donations and editing.", faqIntro: "Your programs, pages and budget go in the written quote.",
     scopeNotes: [["Included work", "Pages, editor, forms and handover listed in the quote."], ["Your accounts", "Domain, hosting and editor accounts in the organization's name."], ["Your team", "Written instructions and a live walkthrough for staff and volunteers."]],
     relatedService: { name: "Small business website design", href: "/services/small-business-website-design" },
@@ -381,8 +381,8 @@ const delivery = (label: string) => fact(label).replace(/\.$/, "");
 
 export const audienceServiceFaqs: Record<string, [string, string][]> = {
   "nonprofit-website-design": [
-    ["How much does a nonprofit website cost?", `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Nonprofits get a reduced rate on those prices. The amount is fixed in writing before work starts.`],
-    ["Do you offer a nonprofit discount?", "Yes. Nonprofits get a reduced rate on our published prices, and the written quote shows it. We also give extra training, and add small features at no charge when it's practical."],
+    ["How much does a nonprofit website cost?", `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Those are the prices before the nonprofit rate. Nonprofits get a reduced rate, and it shows as its own line in the written quote, fixed before work starts.`],
+    ["What happens when the volunteer who runs the site leaves?", "You keep the written instructions, and we run the editor walkthrough again for whoever takes over. Nonprofits get that extra training at no charge when it's practical."],
     ["Can the website take online donations?", "Yes. We can add online giving through a provider such as Stripe or Donorbox. The provider's processing fees are paid to the provider, and your quote names them."],
     ["Can staff and volunteers update the site themselves?", "Yes. We set up the editor for the tasks your team will do, such as posting news, events and stories, show them in a live walkthrough and leave written instructions."],
     ["Will the site be accessible?", "Every build targets WCAG 2.2 AA. We check with automated tools, a keyboard and a screen reader before launch."],
