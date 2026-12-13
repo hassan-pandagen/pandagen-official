@@ -370,7 +370,8 @@ export default function MetaCAPISetupCostPage() {
                         independent client proof. From November 10 to December 9, 2026 (30 days, UTC, by order date),
                         the store had 149 paid orders. Its server sent a Purchase event to Meta for every one, and Meta
                         accepted all 149: the stored API response showed no error and one event received for each.
-                        We publish counts only, no customer details.
+                        &ldquo;Accepted&rdquo; means only that. It doesn&apos;t prove deduplication, attribution or that
+                        Meta matched the order to an ad. We publish counts only, no customer details.
                     </BlogText>
                     <div className="responsive-stack-wrap my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="responsive-stack-table w-full min-w-[560px] border-collapse text-sm">
@@ -403,11 +404,20 @@ export default function MetaCAPISetupCostPage() {
                         No order was paid on the store&apos;s own domain: even the website checkout hands payment to a
                         Square-hosted page, which is exactly where a browser-only pixel loses sight of the sale. Sending
                         the Purchase from the payment record covered all of them. The weak spot was matching, not
-                        delivery: 29 of the 149 events carried no click or browser identifier, and every one of those
-                        was a pay link or a staff-made order. Only 38 orders carried _fbc, Meta&apos;s ad-click ID. We
-                        left out 17 trade orders from a reseller portal, which aren&apos;t paid at checkout and send no
-                        Purchase. This is one store over one month. Meta&apos;s own Events Manager count for the same
-                        dates isn&apos;t included yet.
+                        delivery. All 10 website orders carried an identifier. 29 of the 149 events, about 19%, carried
+                        no click, browser or UTM identifier, and every one of those was a pay link (18) or a staff-made
+                        order (11). Only 38 of 149 orders carried _fbc, Meta&apos;s ad-click ID. That is the weaker
+                        matching described above, measured. This is one store over one month, and Meta&apos;s own
+                        Events Manager count for the same dates isn&apos;t included yet, so we don&apos;t claim the two
+                        match.
+                    </BlogText>
+                    <BlogText>
+                        How we counted: orders by creation date in UTC; &ldquo;paid&rdquo; means an amount was paid;
+                        &ldquo;sent&rdquo; and &ldquo;accepted&rdquo; come from the Meta response stored on each order;
+                        an order counts as carrying an identifier if it had _fbc (or an fbclid), _fbp or a UTM source.
+                        We left out 17 trade orders from a reseller portal, which aren&apos;t paid at checkout and send no
+                        Purchase, and 5 staff-made orders that weren&apos;t paid, because a Purchase is only sent once an
+                        order is paid.
                     </BlogText>
 
                     <BlogHeader>How PandaCodeGen scopes the work</BlogHeader>
