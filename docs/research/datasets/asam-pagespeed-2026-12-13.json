@@ -1,0 +1,14 @@
+{
+  "url": "https://astepabovemed.com/",
+  "tool": "Google PageSpeed Insights API v5",
+  "strategy": "mobile",
+  "fetchTime": "2026-12-13T21:57:08.433Z",
+  "runs": 1,
+  "scores": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "note": "Three API calls on 14 Dec 2026 returned the same cached run. Old-site baseline (17 Oct 2026, phone, home page): performance 62, accessibility 82; from the baseline report sent to the client, not re-runnable because the old site was replaced on 20 Oct 2026."
+}

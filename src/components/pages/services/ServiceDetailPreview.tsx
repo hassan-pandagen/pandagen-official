@@ -148,6 +148,16 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
         </FadeIn> : <><FadeIn delay={2}><figure className={v.review}><p className={`${s.eyebrow} ${v.eyebrow}`}>{reviewMatchesProject ? "The client, in their own words" : "A separate client review"}</p><blockquote>“{review.quote}”</blockquote><figcaption><strong>{review.name}</strong><span>{review.platform} · {review.date}</span><a href={review.href} target="_blank" rel="noopener noreferrer">Read the source ↗</a></figcaption></figure>{!reviewMatchesProject && <p className={v.reviewNote}>This review describes the client&apos;s experience working with us. It is separate from the featured project and does not verify its technical outcomes.</p>}</FadeIn></>}
 
       </div>
+      {service.changes && <FadeIn>
+        <h3 style={{ fontSize: 22, fontWeight: 650, margin: "48px 0 8px" }}>{service.changes.title}</h3>
+        <div tabIndex={0} role="region" aria-label={service.changes.title} style={{ overflowX: "auto" }}>
+          <table style={{ width: "100%", minWidth: 640, borderCollapse: "collapse", fontSize: 16, lineHeight: 1.55, textAlign: "left" }}>
+            <thead><tr>{["What", "Before", "After"].map((h) => <th key={h} scope="col" style={{ padding: "10px 12px", borderBottom: "1px solid rgba(28,25,23,.3)", fontSize: 13, letterSpacing: ".06em", textTransform: "uppercase" }}>{h}</th>)}</tr></thead>
+            <tbody>{service.changes.rows.map(([what, before, after]) => <tr key={what}><th scope="row" style={{ padding: "12px", borderBottom: "1px solid rgba(28,25,23,.14)", fontWeight: 650, verticalAlign: "top" }}>{what}</th><td style={{ padding: "12px", borderBottom: "1px solid rgba(28,25,23,.14)", verticalAlign: "top" }}>{before}</td><td style={{ padding: "12px", borderBottom: "1px solid rgba(28,25,23,.14)", verticalAlign: "top" }}>{after}</td></tr>)}</tbody>
+          </table>
+        </div>
+        <p className={v.caveat}>{service.changes.note}</p>
+      </FadeIn>}
     </div></section>
 
     <section id="review" className={`${s.section} ${v.reviewSection}`}><div className={s.wrap}>

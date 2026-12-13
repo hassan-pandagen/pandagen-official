@@ -40,6 +40,8 @@ export type ServicePreview = {
   workCaveat: string;
   /** A second link under the work caption, for a file such as the sample monthly report (14 Dec 2026). */
   workExtraLink?: { label: string; href: string };
+  /** A before-and-after table under the work section (14 Dec 2026). Rows are [what, before, after]. */
+  changes?: { title: string; note: string; rows: [string, string, string][] };
   secondWork?: { name: string; image: string; alt: string; href: string; description: string; caveat: string; related?: { label: string; href: string } };
   reviewId?: string;
   pathTitle: string;
