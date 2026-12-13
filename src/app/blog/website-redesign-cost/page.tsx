@@ -528,7 +528,8 @@ export default function WebsiteRedesignCostPage() {
                     <BlogHeader id="pandacodegen">What our redesign quote includes</BlogHeader>
                     <BlogText>
                         We start with a <Link href="/free-audit" className="text-cognac hover:underline">free fit audit</Link> (share your website URL and email) and use it to
-                        prepare a migration or redesign plan. Recent{" "}
+                        prepare a migration or redesign plan. Our{" "}
+                        <Link href="/services/small-business-website-design" className="text-cognac hover:underline">small business website design and redesign</Link> page lists what each tier covers. Recent{" "}
                         <Link href="/work" className="text-cognac hover:underline">project pages</Link> show the scope behind each build. A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. If we fail to deliver the signed
                         scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Starter includes 15
                         calendar days of launch defect support and Growth and Scale carry 30, where the accepted terms include it. Minor tweaks may be

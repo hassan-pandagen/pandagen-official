@@ -11,14 +11,18 @@ import { startingPrice } from "@/data/company-facts";
 
 const path = "/services/small-business-website-design";
 const name = "Small Business Website Design";
-const description = `Small business website design from ${startingPrice("Starter")}, built with the founders. WordPress or a custom site with an editor you can use, price agreed in writing first.`;
+// 14 Dec 2026: title and description now name redesign and the starting price. The page sat on
+// page 1 (position 9.1, 13 Sep to 11 Dec) with no clicks, and "small business website redesign"
+// is searched about as often as "small business web design" (seodata.dev, US, 14 Dec).
+const title = `Small Business Website Design & Redesign | From ${startingPrice("Starter")}`;
+const description = `Small business web design and redesign from ${startingPrice("Starter")}, price fixed in writing first. A new site or a rebuild of the one you have, with an editor you can use. You work with the founders.`;
 
 export const metadata: Metadata = {
-  title: name,
+  title,
   description,
   alternates: { canonical: path },
-  openGraph: { title: `${name} | PandaCodeGen`, description, url: `https://www.pandacodegen.com${path}`, siteName: "PandaCodeGen", type: "website", images: [ogImageForPath(path)] },
-  twitter: { card: "summary_large_image", title: `${name} | PandaCodeGen`, description },
+  openGraph: { title: `${title} | PandaCodeGen`, description, url: `https://www.pandacodegen.com${path}`, siteName: "PandaCodeGen", type: "website", images: [ogImageForPath(path)] },
+  twitter: { card: "summary_large_image", title: `${title} | PandaCodeGen`, description },
 };
 
 export default function SmallBusinessWebsiteDesignPage() {

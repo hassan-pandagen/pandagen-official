@@ -548,7 +548,9 @@ Total: ____ / 20`}</pre>
             The domain, hosting, code and design files are yours at the end. If we fail to deliver the signed
             scope, we refund 100 percent of the fees paid under it. The signed terms say how delivery is
             checked and the steps to put a problem right first. Every tier is on the{" "}
-            <Link href="/pricing" className="text-cognac hover:underline">pricing page</Link>.
+            <Link href="/pricing" className="text-cognac hover:underline">pricing page</Link>, and the{" "}
+            <Link href="/services/small-business-website-design" className="text-cognac hover:underline">small business website design</Link> page
+            shows what a build includes.
           </BlogText>
           <BlogText>
             We work US Eastern business hours, and your named lead answers your messages the same day. Three

@@ -199,7 +199,9 @@ export default function CustomWebsite5000Page() {
                         not just the headline. The tiers themselves sit on our{" "}
                         <Link href="/pricing" className="text-cognac hover:underline font-medium">pricing page</Link>, and our{" "}
                         <Link href="/blog/how-much-does-a-website-cost" className="text-cognac hover:underline font-medium">website cost guide</Link>{" "}
-                        explains which scope inputs move a project between them.
+                        explains which scope inputs move a project between them. For a smaller site, our{" "}
+                        <Link href="/services/small-business-website-design" className="text-cognac hover:underline font-medium">small business website design</Link>{" "}
+                        page covers the tiers below Scale.
                     </BlogText>
 
                     <div className="my-10 grid gap-4 sm:grid-cols-3">
