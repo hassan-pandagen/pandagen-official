@@ -98,6 +98,8 @@ const BEFORE_AFTER: [string, string, string][] = [
   ["Booking and payment", "An enquiry form. The team replied by email with a Stripe payment link.", "Students book a class and pay by Stripe directly on the website."],
   ["Messages to students", "Nothing automatic.", "Automatic emails, including reminders of fees, dates and venue."],
   ["Certificates", "Made by hand.", "Issued from the portal, using a PDF certificate template we designed."],
+  // 14 Dec 2026 (owner): payments now reach QuickBooks without anyone entering them.
+  ["Accounting", "Not connected to the website.", "Payments and refunds sync to QuickBooks automatically."],
   ["Student contact details", "Email addresses only. The site never collected phone numbers.", "Registration collects a phone number. For students imported from the old site, the team collects it in class."],
   ["Class schedule", "The Events Calendar and Events Calendar Pro, with Event Tickets.", "Class schedule, enrolment and payments in the portal; course and location pages edited in Sanity."],
   ["Forms", "Ninja Forms.", "Booking and contact forms built into the website."],
