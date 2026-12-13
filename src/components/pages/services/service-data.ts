@@ -174,7 +174,7 @@ export const servicePreviews: ServicePreview[] = [
   },
   {
     slug: "wix", name: "Wix design, redesign & migration", category: "Wix website design, redesign & migration",
-    relatedService: { name: "CMS website development", href: "/services/cms-development" },
+    relatedService: { name: "Website redesign services", href: "/services/website-redesign" },
     title: "Wix website design and migration.", accent: "Move off Wix without losing pages.",
     lead: "Wix can't give you a copy of your website. Its help center says Wix sites must run on Wix's servers, so leaving means a rebuild. We rebuild it as a custom site your team can edit, list every old URL, redirect each one and carry over titles, descriptions, posts and links. Need a Wix website designer instead? We redesign on Wix too.",
     image: "/work/panda-publisher.png", imageAlt: "Panda Publisher custom publishing website", imageCaption: "Related publishing work / not a Wix migration",
@@ -197,7 +197,7 @@ export const servicePreviews: ServicePreview[] = [
   },
   {
     slug: "squarespace", name: "Squarespace design, redesign & migration", category: "Squarespace website design, redesign & migration",
-    relatedService: { name: "CMS website development", href: "/services/cms-development" },
+    relatedService: { name: "Website redesign services", href: "/services/website-redesign" },
     title: "Squarespace web design and migration.", accent: "Redesign it, or move without losing pages.",
     lead: "Squarespace exports one blog and some basic pages as a WordPress file. Your design, product pages, drafts and custom CSS stay behind. We plan the move around that: every page and URL listed, a redirect for each changed address, the same titles and descriptions, and every post carried across. Need a Squarespace web designer instead? We redesign it there too.",
     image: "/work/emblematic-studio.png", imageAlt: "Emblematic Studio homepage showing an embroidered mountain patch and custom patch studio branding", imageCaption: "Independent client / Emblematic Studio homepage",

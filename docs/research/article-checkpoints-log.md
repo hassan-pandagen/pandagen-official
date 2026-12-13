@@ -752,3 +752,11 @@ Later on 14 Dec:
 - The Ladies 4 Jesus case study links to the page.
 - Not changed: tothbot's "$500 a month isn't on /pricing" (it is); no "church website design" targeting; the title keeps the phrase first.
 - Owner, 14 Dec: the reduced rate is given on the organization's word, no paperwork. Online giving stays as something we add; the page now says we've built Stripe and Square card payments before (case-study-facts.json) and a donation form uses the same setup.
+
+## 14 Dec 2026: website redesign page, ChatGPT review
+
+- Redirect wording: unchanged addresses are kept, changed ones are redirected; redirects, internal links and canonical tags are tested before launch (redesign, nonprofit and one other audience page that used the same sentence).
+- Four FAQs added: revisions, a site another agency built, downtime during the redesign, domain and email. The page now has 11.
+- The Wix and Squarespace pages link to the redesign page as their related service.
+- Nonprofit page: PayPal added to the payments we've built (owner: on Panda Patches).
+- Not changed: the title (the small business page owns "small business website redesign"); the 30 / 70 payment and refund lines, which match company-facts and the owner's refund wording; the shared package section, which is the owners' 21 Nov decision. A before-and-after comparison is not built; it needs old-site screenshots.

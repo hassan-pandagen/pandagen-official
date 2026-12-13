@@ -61,7 +61,7 @@ export const audienceServices: ServicePreview[] = [
       [`Growth, from ${startingPrice("Growth")}`, tier("Growth")],
       [`Scale, from ${startingPrice("Scale")}`, tier("Scale")],
       ["Website and business system, from $10,000", "Your website plus online booking, payments, automatic emails and a staff or customer portal. We include QuickBooks sync when needed and can include small features or automations in your written scope."],
-      ["Moving from Wix, Squarespace or WordPress", "We list every old URL, set a redirect from each one to its new page, and carry over page titles, descriptions and canonical tags. Posts and internal links move with them. Your domain and business email are moved without downtime, and we check the redirects in Search Console after launch."],
+      ["Moving from Wix, Squarespace or WordPress", "We list every URL, keep the addresses that already work, and redirect each one that changes to its new page, and carry over page titles, descriptions and canonical tags. Posts and internal links move with them. Your domain and business email are moved without downtime, and we check the redirects in Search Console after launch."],
       ["Redesigning the website you have", "If your current platform still fits, we redesign the site where it is: new layouts, clearer service pages and working forms on WordPress, Wix or Squarespace. If it doesn't fit, we rebuild it as a custom site and redirect every old address. The written quote says which one we recommend and why."],
       ["WordPress", "WordPress builds are quoted to their own scope, with the theme, plugins, hosting and who handles updates named in the quote."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
@@ -252,7 +252,7 @@ export const audienceServices: ServicePreview[] = [
       [`Growth, from ${startingPrice("Growth")}`, tier("Growth")],
       [`Scale, from ${startingPrice("Scale")}`, tier("Scale")],
       ["Redesign on your current platform", "If WordPress, Wix, Squarespace or Webflow still fits, we redesign the site there: new layouts, clearer service pages and working forms. That work is quoted to scope."],
-      ["Redirects and search listings", "We list every old URL, set a redirect from each one to its new page, and carry over page titles, descriptions and canonical tags. We check the redirects in Search Console after launch. We don't promise rankings."],
+      ["Redirects and search listings", "We list every URL, keep the addresses that already work, and redirect each one that changes to its new page, and carry over page titles and descriptions. We test the redirects, internal links and canonical tags before launch, and watch Search Console afterwards. We don't promise rankings."],
       ["Content", "We agree who writes the words and supplies the photos. Existing pages and posts move across. New copy and photography are quoted if you need them."],
       ["If we don't deliver", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
@@ -264,7 +264,7 @@ export const audienceServices: ServicePreview[] = [
     pathTitle: "Redesign in place, or rebuild.", pathIntro: "The platform decides it. We look at yours before recommending either.",
     paths: [
       ["Redesign", "Keep your platform", "New layouts, pages and forms on the platform you already pay for and know how to edit."],
-      ["Rebuild", "A new site, old addresses kept", "A custom site with an editor you can use, and a redirect from every old URL."],
+      ["Rebuild", "A new site, old addresses kept", "A custom site with an editor you can use, and a redirect from every address that changes."],
     ],
     process: { label: "04 / From review to launch", title: "The old site is listed before the new one is designed.", intro: "We review the current site free, agree the pages and price in writing, show you the new site on a private link, then launch and check the redirects." },
     steps: [
@@ -331,7 +331,7 @@ export const audienceServices: ServicePreview[] = [
     // 14 Dec 2026: new page for "nonprofit website design" and "web design for nonprofits"
     // (seodata.dev, US, about 1,600 and 1,000 a month). Owner's answers the same day: Ladies 4 Jesus
     // is the only nonprofit client we can name; no donation build yet, so the page says we can add
-    // one; payments with Stripe and Square are built (case-study-facts.json), donations are not yet;
+    // one; payments with Stripe, Square and PayPal are built (Panda Patches, owner 14 Dec), donations are not yet;
     // the reduced rate is given on the organization's word, no proof asked (owner, 14 Dec). No fee or
     // free-hosting detail about a named client goes on the page.
     slug: "nonprofit-website-design", name: "Nonprofit websites", category: "Nonprofit website design",
@@ -349,8 +349,8 @@ export const audienceServices: ServicePreview[] = [
     details: [
       ["Pages and stories", "Home, about, programs, events, news and contact, plus stories or resources your team publishes itself."],
       ["An editor volunteers can use", "Your team edits text, images and posts in an editor we set up for the tasks they do. If the person who learned it moves on, we run the walkthrough again for whoever takes over."],
-      ["Online donations", "We add online giving through a provider such as Stripe, Square, PayPal or Donorbox. We've built Stripe and Square card payments before, and a donation form uses the same setup. Card details stay with the provider and never touch your website. Your quote names the provider and the fees it charges, which are paid to that provider."],
-      ["Moving your current site", "We list every old URL, set a redirect from each one to its new page, and carry over page titles and descriptions. Posts and images move with them."],
+      ["Online donations", "We add online giving through a provider such as Stripe, Square, PayPal or Donorbox. We've built Stripe, Square and PayPal payments before, and a donation form uses the same setup. Card details stay with the provider and never touch your website. Your quote names the provider and the fees it charges, which are paid to that provider."],
+      ["Moving your current site", "We list every URL, keep the addresses that already work, and redirect each one that changes to its new page, and carry over page titles and descriptions. Posts and images move with them."],
       ["A reduced rate, and extra help", "Nonprofits get a reduced rate on our published prices; the quote shows it. Tell us you're a nonprofit and we take your word for it, with no paperwork. We also give extra training, and add small features at no charge when it's practical."],
       ["Answering an RFP", "If you're running an RFP, send it. We reply with a table that answers each requirement, a fixed price and the names of the people who'd do the work."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
@@ -384,7 +384,7 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
   "nonprofit-website-design": [
     ["How much does a nonprofit website cost?", `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Those are the prices before the nonprofit rate. Nonprofits get a reduced rate, and it shows as its own line in the written quote, fixed before work starts. We take your word that you're a nonprofit and don't ask for paperwork.`],
     ["What happens when the volunteer who runs the site leaves?", "You keep the written instructions, and we run the editor walkthrough again for whoever takes over. Nonprofits get that extra training at no charge when it's practical."],
-    ["Can the website take online donations?", "Yes. We add online giving through a provider such as Stripe, Square, PayPal or Donorbox. We've built Stripe and Square card payments before, and a donation form uses the same setup. The provider's processing fees are paid to the provider, and your quote names them."],
+    ["Can the website take online donations?", "Yes. We add online giving through a provider such as Stripe, Square, PayPal or Donorbox. We've built Stripe, Square and PayPal payments before, and a donation form uses the same setup. The provider's processing fees are paid to the provider, and your quote names them."],
     ["Can staff and volunteers update the site themselves?", "Yes. We set up the editor for the tasks your team will do, such as posting news, events and stories, show them in a live walkthrough and leave written instructions."],
     ["Will the site be accessible?", "Every build targets WCAG 2.2 AA. We check with automated tools, a keyboard and a screen reader before launch."],
     ["Do you respond to RFPs?", "Yes. Send the RFP and we reply with a table that answers each requirement, a fixed price and the names of the people who'd do the work."],
@@ -397,6 +397,11 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["Can you redesign my site on WordPress, Wix, Squarespace or Webflow?", "Yes. If the platform still fits, we redesign the site where it is and quote that work to scope. You keep your editor, your plan and your addresses."],
     ["How long does a website redesign take?", `A Starter redesign typically takes ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
     ["Do I have to rewrite all my content?", "No. Existing pages and posts move across, and we agree which ones need new words. If you want new copy or photography, we quote it."],
+    // 14 Dec 2026 (ChatGPT review): four questions a redesign buyer asks before enquiring.
+    ["How many revisions are included in a website redesign?", "Your written terms say how many review rounds are included and what each one covers. We correct anything that falls short of the agreed scope. New features, extra pages or a change of direction after approval are quoted separately before work continues."],
+    ["Can you redesign a website another agency built?", "Yes. We start with a free written check of the site as it is, then say whether to redesign it where it is or rebuild it."],
+    ["Will my website go offline during the redesign?", "No. We build the new site on a private link while your current site stays live. The switch happens at launch, once you've approved the preview."],
+    ["Will I keep my domain and email?", "Yes. The domain stays in your name. At launch we change only the records that point to the website, so your email keeps working."],
     ["What if you don't deliver?", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
   ],
   "nextjs-development": [
