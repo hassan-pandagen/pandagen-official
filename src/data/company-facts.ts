@@ -134,9 +134,7 @@ export const COMMERCIAL: readonly Fact[] = [
     { label: 'Fixed scope and changes', value: 'The price is fixed once the written scope is agreed. Additional work is priced separately and starts only after the client approves the scope and price change in writing. An expanded scope can increase the total project price.' },
     { label: 'Above that range', value: 'Quoted after a scoping call. The accepted written terms control the final price.' },
     // 14 Nov 2026, Imran's brief: the pricing page's fourth card.
-    // 21 Nov 2026, Imran's decisions: published from $10,000; the full package is quoted at
-    // $12,000 and reaches $10,000 only by removing named parts, never a plain discount.
-    { label: 'Website + operations system', value: 'From $10,000. The package covers the website, a client portal, and the backend that runs bookings, payments, reminders, follow-ups and accounting sync, plus the AI-search setup, starting with a free written check of how you work. A lower budget is met by removing named parts, such as the portal or the accounting sync; the booking core and the AI-search setup always stay. There is no mandatory PandaCodeGen retainer.' },
+    { label: 'Website + operations system', value: 'From $10,000. The package includes a custom website, a staff or customer portal, online bookings and payments, automated confirmation, reminder and follow-up emails, and AI-search setup. We include QuickBooks sync when your workflow needs it and can include small features or automations that fit the build. We start with a free written check and confirm the scope and fixed price in your proposal. There is no mandatory PandaCodeGen retainer.' },
     { label: 'Delivery, Starter', value: '1 to 2 weeks.' },
     { label: 'Delivery, Growth', value: '2 to 4 weeks.' },
     { label: 'Delivery, Scale', value: '3 to 6 weeks. Ranges overlap on purpose: a complex Growth build can take as long as a simple Scale one, and the accepted written terms give the dates for your project.' },

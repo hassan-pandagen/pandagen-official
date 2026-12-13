@@ -3,6 +3,8 @@ import { requiredMetric } from "@/data/case-study-facts";
 
 const hosting = COMMERCIAL.find((fact) => fact.label === "Hosting")?.value;
 if (!hosting) throw new Error("Homepage FAQ requires the canonical hosting policy.");
+const systemOffer = COMMERCIAL.find((fact) => fact.label === "Website + operations system")?.value;
+if (!systemOffer) throw new Error("Homepage FAQ requires the website and operations system offer.");
 
 /**
  * Homepage FAQs. Moved out of src/app/page.tsx on 24 Sep 2026, unchanged, so
@@ -17,7 +19,7 @@ export const homeFaqs = [
   // are in their own name.
   {
     q: "How much does a website with a booking and business system cost?",
-    a: "From $10,000. That covers the website, a client portal, and the backend that runs your bookings, payments, reminders, follow-ups and accounting sync, plus the AI-search setup. It starts with a free written check of how you work today. If your budget is lower, we take named parts out of the scope, such as the portal or the accounting sync; the booking core and the AI-search setup always stay. Custom websites on their own start at $1,500.",
+    a: `${systemOffer} Custom websites on their own start at $1,500.`,
   },
   {
     q: "Do I get a refund if the project doesn't work out?",

@@ -20,7 +20,8 @@ function header(title: string, path: string) {
 
 const offer = `## Working with PandaCodeGen
 
-- Websites from $1,500. Website + business system (bookings, payments, reminders, client portal, accounting sync, AI-search setup) from $10,000.
+- Custom websites from $1,500.
+- **Website and operations system.** ${fact("Website + operations system")}
 - ${fact("Ongoing services")}
 - ${fact("Payment structure")}
 - If we don't deliver the signed scope, we refund 100% of the fees paid for it, starting within 4 to 5 business days.

@@ -153,7 +153,7 @@ export default function Page() {
       ["Regpack", "Programmes that need payment plans and accounting sync", "Small schools, given the annual commitment", `${money(usd("regpack-pricing"))} or ${money(usd("regpack-pricing", 1))} a month, billed annually`, "Not listed", "QuickBooks"],
       ["Bookwhen", "Low-cost group and course bookings", "Certification and accounting", `Free for free events, then ${money(usd("bookwhen-pricing"))} to ${money(usd("bookwhen-pricing", 2))} a month`, "Not listed", "Not listed"],
       ["Acuity Scheduling", "Recurring group classes alongside appointments", "Certification and employer bookings", `${money(usd("acuity-pricing"))} to ${money(usd("acuity-pricing", 5))} a month`, "Not listed", "QuickBooks customer list and payments"],
-      ["Custom booking system (PandaCodeGen)", "Schools whose booking, certificates and accounts span several tools", "One course type, one location, standard cards", `${systemPrice} build, quoted in writing`, "Your own template, after approval", "QuickBooks every 30 minutes"],
+      ["Custom booking system (PandaCodeGen)", "Schools whose booking, certificates and accounts span several tools", "One course type, one location, standard cards", `From ${systemPrice}, quoted in writing`, "Your own template, after approval", "QuickBooks sync when needed"],
     ]} />
     <p>&ldquo;Not listed&rdquo; means the feature doesn&apos;t appear on the vendor pages we read. Ask the vendor before you rule a tool out.</p>
 
@@ -256,7 +256,7 @@ export default function Page() {
       "Staff can download their records as spreadsheets, and the database is in the school's own account",
     ]} />
     <p>In his Clutch review, founder Dillon Lynch reported more than 100 scheduled classes managed in one system, and wrote: &ldquo;They delivered on time everything that was requested.&rdquo; <Link href="/work/a-step-above-medical">Read the full case study</Link>.</p>
-    <p><strong>Pricing:</strong> website and business system builds start at {systemPrice}, quoted in writing after a call (<Link href="/pricing">pricing</Link>). Hosting is included with our maintenance or SEO plan.</p>
+    <p><strong>Pricing:</strong> a course website and staff portal with bookings, payments, automated emails, attendance and certificates starts at {systemPrice}. We include QuickBooks sync when you need it and can include small automations in the written scope. <Link href="/pricing#systems">See the package and how we quote it</Link>. Hosting is included with our maintenance or SEO plan.</p>
     <p><strong>Best for:</strong> schools that teach in several cities, issue their own certificates, take employer group bookings or need payments in their accounts.</p>
     <p><strong>Not ideal for:</strong> a school with one course type, one location and standard AHA or Red Cross cards. A monthly tool from the list above costs less and starts sooner.</p>
 

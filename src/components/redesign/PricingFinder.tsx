@@ -66,10 +66,10 @@ export default function PricingFinder() {
               <span>from</span> <PriceAmount value="$10,000" onDark />
             </p>
             <p className={styles.featuredBody}>
-              Connect your website, client portal, bookings, payments, reminders, follow-ups and accounting around how your business works. Every build includes AI-search setup, and we start with a free written check.
+              Get a custom website and staff or customer portal with online bookings, payments, automated emails and AI-search setup. We include QuickBooks sync when your workflow needs it.
             </p>
             <p className={styles.featuredDetail}>
-              The full package is usually $12,000. We reach $10,000 by leaving out parts you don&apos;t need, such as the client portal or accounting sync. Pay 30 / 40 / 30.
+              We can include small features or automations that fit the build. Your written proposal sets the scope and price. Pay 30 / 40 / 30.
             </p>
             <CalModalButton fallbackHref={CAL_BOOKING_URL} className={`${styles.button} ${styles.featuredAction}`}>
               Book a free 15-minute call <ArrowRight size={17} aria-hidden="true" />
