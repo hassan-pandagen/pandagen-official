@@ -10,15 +10,18 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 
 const path = "/services/webflow";
+// 14 Dec 2026: title names "Webflow agency" (seodata.dev, US, about 590 a month). Owner's call:
+// Webflow builds can be done by a specialist partner; the founders stay the client's contact.
 const name = "Webflow Development, Redesign & Migration";
-const description = "Build or redesign a Webflow website. Improve CMS editing, mobile layouts and forms, or plan a custom site with content, integrations and redirects in scope.";
+const title = "Webflow Agency: Development, Redesign & Migration";
+const description = "A Webflow agency for builds, redesigns and migrations. Improve CMS editing, mobile layouts and forms, or plan a custom site with content, integrations and redirects in scope.";
 
 export const metadata: Metadata = {
-  title: name,
+  title,
   description,
   alternates: { canonical: path },
-  openGraph: { title: `${name} | PandaCodeGen`, description, url: `https://www.pandacodegen.com${path}`, siteName: "PandaCodeGen", type: "website", images: [ogImageForPath("/services/webflow")] },
-  twitter: { card: "summary_large_image", title: `${name} | PandaCodeGen`, description },
+  openGraph: { title: `${title} | PandaCodeGen`, description, url: `https://www.pandacodegen.com${path}`, siteName: "PandaCodeGen", type: "website", images: [ogImageForPath("/services/webflow")] },
+  twitter: { card: "summary_large_image", title: `${title} | PandaCodeGen`, description },
 };
 
 export default function WebflowServicePage() {

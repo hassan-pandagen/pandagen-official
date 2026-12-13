@@ -697,3 +697,8 @@ Changes:
 Not done, waiting on the owner: Webflow "agency" wording (evidence question), titles for the services index, ecommerce and backend pages (need each page's query list first), new pages (maintenance, redesign, nonprofit, Next.js development).
 
 Check back: 12 Jan 2027, US clicks and impressions on /services/* and enquiries.
+
+Later on 14 Dec:
+- Webflow page title is now "Webflow Agency: Development, Redesign & Migration" (owner's call: a specialist partner can build, the founders stay the client's contact). Baseline 13 Sep to 11 Dec: 30 impressions, position 39.8.
+- Website and operations system is "from $10,000" everywhere; the "$12,000 full package" line is removed (959c04de).
+- Care plan: hosting is included when we host; on a client's own host, hosting is swapped for other work or the price is lowered (bd14b562).
