@@ -811,3 +811,8 @@ Later on 14 Dec:
 - Dillon's "6x" now reads "in a message to us on 21 November 2026, his words rather than our count" on the training, WordPress, AI SEO and WordPress migration pages, and the homepage caption names him with the date. Source: the ASAM group chat, 21 Nov 2026, 1:30 am; owner confirms Dillon is happy to be quoted by name.
 - Squarespace (owner's call, same day): no "we haven't published a Squarespace migration" line; the work intro says why businesses move off Squarespace instead. Timelines say "usually". The agency FAQ drops the reference calls and keeps the standard refund wording. Redirect wording: each address that changes. The existing caveat under Emblematic Studio stays.
 - Not changed: "$500 isn't on /pricing" (it is); Squarespace plan prices and limits are in the portability register, due a reread.
+
+## 14 Dec 2026: maintenance page, tothbot round
+
+- The build-package section no longer shows on this page. Hosting rule stated in the details and its FAQ only. The lead says the plan is care plus content in one. Clicks labelled unpaid, with both window lengths and the relaunch between them. The project caveat is specific to the 30 Nov report instead of the 11 Nov screenshot note. Description now mentions the monthly report. The "after a build" FAQ no longer mentions post-launch support.
+- Open with the owner: a maintenance-only option; contract term and notice; response and patch timing; what happens when an update breaks the site; backups; what 2 developer hours cover and what happens past them; whether AI-search upkeep draws from those hours.
