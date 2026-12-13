@@ -1,7 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -100,7 +99,7 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Measurement",
             inLanguage: "en-US",
-            wordCount: 2470,
+            wordCount: 2620,
             timeRequired: "PT11M",
             about: [
                 { "@type": "Thing", name: "Conversions API", sameAs: ["https://developers.facebook.com/docs/marketing-api/conversions-api/"] },
@@ -164,7 +163,7 @@ export default function MetaCAPISetupCostPage() {
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             {/* 13 Dec 2026: the April 15, 2026 announcement quote was dropped; we couldn't find it on Meta's news page today. */}
-                            Meta&apos;s Conversions API, Gateway and deduplication documentation and Stape&apos;s pricing were reread on December 13, 2026. The Panda Patches screenshots are from the founders&apos; own store and don&apos;t show a capture year.
+                            Meta&apos;s Conversions API, Gateway and deduplication documentation and Stape&apos;s pricing were reread on December 13, 2026. The Panda Patches figures are counts from the founders&apos; own store for November 10 to December 9, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -298,10 +297,12 @@ export default function MetaCAPISetupCostPage() {
 
                     <BlogHeader>Deduplication must be tested, not promised</BlogHeader>
                     <BlogText>
-                        Meta&apos;s deduplication guide says the pixel&apos;s event ID must match the server&apos;s
-                        event_id and the event names must match, and that matching events sent to the same pixel
-                        &ldquo;within 48 hours&rdquo; are discarded after the first (read December 13, 2026). So test
-                        it rather than trusting a promise that nothing double-counts.
+                        Meta&apos;s developer page &ldquo;Deduplicate Pixel and Server Events&rdquo; (read December 13,
+                        2026) says the pixel&apos;s eventID must match the server&apos;s event_id and the event names must
+                        match. In Meta&apos;s words: &ldquo;If we find the same server key combination (event_id and
+                        event_name) and browser key combination (eventID and event) sent to the same Pixel ID within
+                        48 hours, we discard the subsequent events.&rdquo; So test it instead of trusting a promise that
+                        nothing double-counts.
                     </BlogText>
                     <BlogList
                         items={[
@@ -353,7 +354,7 @@ export default function MetaCAPISetupCostPage() {
                     <BlogList
                         items={[
                             "Which events will be sent, from which system, and what record proves each one? Include refunds, cancellations and test orders.",
-                            "Which route (one-click, partner, gateway, server-side tagging or direct), and which processors and recurring charges come with it?",
+                            "Which of the four routes (one-click or partner, Gateway, server-side tagging, or direct), and which processors and recurring charges come with it?",
                             "Who holds the access token and the pixel or dataset, and do they stay in your business account if you part ways?",
                             "How is each customer field sourced, normalized, permitted and sent, and what happens when someone withholds consent?",
                             "Which deduplication tests will be shown in Test Events: refunds, retries, delayed events and manual orders?",
@@ -362,29 +363,52 @@ export default function MetaCAPISetupCostPage() {
                         ]}
                     />
 
-                    <BlogHeader>An example from the founders&apos; own store</BlogHeader>
+                    <BlogHeader id="example">An example from the founders&apos; own store: 149 of 149 paid orders reached Meta</BlogHeader>
                     <BlogText>
+                        {/* 13 Dec 2026: counts from read-only SELECT queries on the Panda Patches orders table, run by the owners; method kept so it can be rerun. Replaces two undated screenshots. */}
                         Panda Patches is owned by PandaCodeGen co-founder Imran Raza Ladhani, so this isn&apos;t
-                        independent client proof. In our own monitoring tool, 19 of 36 events sent to Meta in one
-                        window carried click identifiers and 17 didn&apos;t; the 17 were orders created without _fbc,
-                        _fbp or UTM values. In Meta&apos;s Events Manager the same account showed Event Match Quality of
-                        9.0 for Lead, 8.8 for Initiate checkout, 8.6 for Contact, 6.7 for Purchase and 6.2 for PageView.
-                        Purchase sits lower because the store sends manual orders without click identifiers. Neither
-                        screenshot shows its capture year, so read them as one account&apos;s pattern, not a benchmark.
+                        independent client proof. From November 10 to December 9, 2026 (30 days, UTC, by order date),
+                        the store had 149 paid orders. Its server sent a Purchase event to Meta for every one, and Meta
+                        accepted all 149: the stored API response showed no error and one event received for each.
+                        We publish counts only, no customer details.
                     </BlogText>
-                    <figure className="my-8 overflow-hidden rounded-2xl border border-stone-200 bg-stone-50">
-                        <Image
-                            src="/blog-images/capi-tracked-vs-untracked.png"
-                            alt="Internal dashboard tiles showing tracked and untracked Conversions API events, with the untracked count annotated as missing fbc, fbp and UTM values"
-                            width={1589}
-                            height={583}
-                            className="h-auto w-full"
-                        />
-                        <figcaption className="p-4 text-sm leading-relaxed text-stone-600">
-                            Founder-affiliated: Panda Patches, in our own monitoring tool. Capture year not shown. The
-                            other tiles relate to that store&apos;s quote workflow, not Conversions API.
-                        </figcaption>
-                    </figure>
+                    <div className="responsive-stack-wrap my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="responsive-stack-table w-full min-w-[560px] border-collapse text-sm">
+                            <thead>
+                                <tr className="border-b border-stone-300 bg-stone-50">
+                                    <th className="p-3 text-left font-semibold text-stone-700">How the order was paid</th>
+                                    <th className="p-3 text-left font-semibold text-stone-700">Paid orders, all sent and accepted</th>
+                                    <th className="p-3 text-left font-semibold text-stone-700">Carried _fbc, _fbp or UTM</th>
+                                    <th className="p-3 text-left font-semibold text-stone-700">Carried none</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-100">
+                                {[
+                                    ["Website calculator, paid on Square's hosted page", "10", "10", "0"],
+                                    ["Pay link sent by staff, paid on Square's or PayPal's hosted page", "67", "49", "18"],
+                                    ["Order made by staff in the CRM (phone, email, quote)", "72", "61", "11"],
+                                    ["Total", "149", "120", "29"],
+                                ].map(([path, paid, tracked, untracked]) => (
+                                    <tr key={path} className="hover:bg-stone-50">
+                                        <td className="p-3 font-medium text-stone-700">{path}</td>
+                                        <td data-label="Paid orders, all sent and accepted" className="p-3 text-stone-600">{paid}</td>
+                                        <td data-label="Carried _fbc, _fbp or UTM" className="p-3 text-stone-600">{tracked}</td>
+                                        <td data-label="Carried none" className="p-3 text-stone-600">{untracked}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        No order was paid on the store&apos;s own domain: even the website checkout hands payment to a
+                        Square-hosted page, which is exactly where a browser-only pixel loses sight of the sale. Sending
+                        the Purchase from the payment record covered all of them. The weak spot was matching, not
+                        delivery: 29 of the 149 events carried no click or browser identifier, and every one of those
+                        was a pay link or a staff-made order. Only 38 orders carried _fbc, Meta&apos;s ad-click ID. We
+                        left out 17 trade orders from a reseller portal, which aren&apos;t paid at checkout and send no
+                        Purchase. This is one store over one month. Meta&apos;s own Events Manager count for the same
+                        dates isn&apos;t included yet.
+                    </BlogText>
 
                     <BlogHeader>How PandaCodeGen scopes the work</BlogHeader>
                     <BlogText>

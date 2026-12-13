@@ -665,3 +665,10 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Tier sentence in one place (scoping section) plus the cost FAQ. Offer above the FAQs, CTA at the end. FAQs 6 to 6 rewritten: cost, consultant or DIY, is it free, is it worth it, consent, pixel alone. FAQ schema 6/6. About 2,470 words, from 4,066.
 - Not done, needs Imran's OK (live tracking test rule): the dedup test in a Meta test dataset and the reconciliation table from the Panda Patches account.
 - After push: request indexing; judge over 90 days against 186 impressions. Check back 27 Dec and 10 Jan.
+
+## 2026-12-13 meta-conversions-api-setup-cost (tothbot round 2)
+- Checklist names the four routes the same way as the routes list (one-click or partner, Gateway, server-side tagging, direct).
+- 48-hour claim now quotes Meta's "Deduplicate Pixel and Server Events" page word for word, dated 13 Dec.
+- Undated screenshots replaced by a dated Panda Patches table (Imran approved): 10 Nov to 9 Dec 2026, 149 paid orders, 149 Purchase events sent and accepted, 120 with _fbc/_fbp/UTM, 29 with none (pay links 18, staff-made 11), 38 with _fbc. 0 paid on own domain (Square/PayPal hosted pages); 17 reseller orders excluded. Read-only SELECTs on the orders table; method in the Panda Patches session's notes. Counts only.
+- Tier sentence and cost FAQ checked: same wording, no contradiction. FAQ schema 6/6. About 2,620 words.
+- Next refresh: dedup test on a separate Meta test dataset (Imran OK'd 13 Dec), and Events Manager's count for 10 Nov to 9 Dec.
