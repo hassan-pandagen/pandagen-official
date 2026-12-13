@@ -41,6 +41,10 @@ export type ServicePreview = {
   secondWork?: { name: string; image: string; alt: string; href: string; description: string; caveat: string; related?: { label: string; href: string } };
   reviewId?: string;
   pathTitle: string;
+  /** Replaces the shared intro under the paths heading (14 Dec 2026). */
+  pathIntro?: string;
+  /** Replaces the shared intro beside the FAQ heading (14 Dec 2026). */
+  faqIntro?: string;
   paths: [string, string, string][];
   process?: { label: string; title: string; intro: string };
   steps: [string, string][];

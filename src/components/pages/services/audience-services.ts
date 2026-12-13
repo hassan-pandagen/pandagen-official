@@ -187,7 +187,7 @@ export const audienceServices: ServicePreview[] = [
     // plan takes sites built by someone else, and hosting is included only when we host.
     slug: "website-maintenance", name: "Website maintenance", category: "Website maintenance services",
     title: "Website maintenance services.", accent: "Updates, fixes and someone to ask.",
-    lead: "Monthly website maintenance from $500, for sites we built and sites someone else built. The Website Care & SEO Plan covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. Hosting is included when we host the site. You work directly with Hassan and Imran, and your domain, logins and code stay yours.",
+    lead: "Monthly website maintenance from $500, for sites we built and sites someone else built. The Website Care & SEO Plan covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. Hosting is included when we host the site. Every client gets a written report each month. You work directly with Hassan and Imran, and your domain, logins and code stay yours.",
     image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, a client site on our maintenance plan", imageCaption: "Client website / A Step Above Medical / On our maintenance plan",
     problemTitle: "Who looks after your website right now?", problemIntro: "Many small business websites have nobody watching them after launch. These are the four things we check first on a site we're asked to take over. The first review is free and in writing.",
     checks: [
@@ -201,6 +201,7 @@ export const audienceServices: ServicePreview[] = [
       ["Updates and security", "We watch for security advisories that affect your site, apply the relevant updates, test what the update touched and tell you what changed. We coordinate with your hosting provider when needed."],
       ["Fixes and support", "Bugs and small problems are fixed as they come up, and you can ask the founders questions directly. The plan includes 2 developer hours a month. New pages and features are quoted separately."],
       ["Content and on-page SEO", "4 blog posts a month, each approved by you before it goes live, plus on-page SEO and upkeep of the AI-search setup."],
+      ["A report every month", "Every client gets a written report each month: what we updated and fixed, and how the site is doing in Google search. If you want something else tracked and it's simple to add, we add it."],
       ["Hosting", "Hosting is included when we host the site. If it stays on your own host, we agree in writing what takes hosting's place in the plan, or lower the price. Hosting moves to an account in your name on request or when the engagement ends."],
       ["Sites we didn't build", "We take them, on WordPress or another platform. We review the site first and list what we're taking on: the platform, theme or code, plugins, backups and logins. You see that list before you commit."],
       ["No lock-in", "No build requires a plan, and your site keeps working without one. While you're on a plan you still have your own copy of the code, documentation and accounts."],
@@ -209,7 +210,9 @@ export const audienceServices: ServicePreview[] = [
     workTitle: "One month of care for a training school.", workIntro: "On 30 November 2026 we sent A Step Above Medical a 10-page report under its maintenance plan. It covered four things: the 10 business listings we set up, how the site was doing in Google search, a review of the Google Business Profile with a fix for each problem, and that month's security work, which was a Next.js security patch on the website and the booking portal, library updates and 15 new automated tests. Their Search Console showed 56 clicks from Google for 18 to 31 August and 685 for 1 to 28 November. The site was rebuilt and relaunched on 20 October, so the rise isn't the plan's doing alone.",
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
     workDescription: asam.summary, workCaveat: asam.disclosure,
-    pathTitle: "Care on its own, or care with ads.",
+    pathTitle: "Care on its own, or care with ads.", pathIntro: "Two monthly plans. Start with care, and add ads when you want more enquiries than search alone brings.",
+    process: { label: "04 / Taking over a site", title: "How we take over a website.", intro: "Nothing changes on your site until we've agreed in writing what the plan covers." },
+    faqTitle: "Website maintenance questions, answered.", faqIntro: "Short answers first. Anything specific to your site goes in the written scope.",
     paths: [
       ["Care", "Website Care & SEO Plan", "Updates, fixes, support, 4 blog posts a month and on-page SEO, from $500 a month."],
       ["Care and ads", "SEO + Google Ads Plan", "Everything in the care plan plus Google Ads management, from $1,300 a month. Ad spend goes to Google directly."],
@@ -218,7 +221,7 @@ export const audienceServices: ServicePreview[] = [
       ["Send us your site", "Share the address and who looks after it today. We review it free and reply in writing."],
       ["Agree what the plan covers", "We list the updates, backups, hosting and content we're taking on, and what stays with you. The monthly price is fixed in writing."],
       ["We take over the upkeep", "You give us the access we need. The domain, hosting and logins stay in your name."],
-      ["Check in each month", "You approve every blog post, and you can ask Hassan or Imran about anything we changed."],
+      ["Get a report each month", "The report says what we updated and fixed and how the site is doing in Google search. You approve every blog post, and you can ask Hassan or Imran about anything we changed."],
     ],
     priceTitle: "How much does website maintenance cost?", price: "From $500 / month",
     priceCopy: "The Website Care & SEO Plan starts at $500 a month and covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts and on-page SEO. Hosting is included when we host the site. If it stays on your own host, we agree in writing what takes hosting's place in the plan, or lower the price. The SEO + Google Ads Plan starts at $1,300 a month. Both are optional: no build requires a plan.",
@@ -233,7 +236,7 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
   "website-maintenance": [
     ["How much does website maintenance cost?", "Our Website Care & SEO Plan starts at $500 a month. It covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. The SEO + Google Ads Plan, from $1,300 a month, adds Google Ads management, with ad spend paid to Google directly."],
     ["Do you maintain websites you didn't build?", "Yes. The plan takes sites built by someone else as well as ours, on WordPress or another platform. We review the site first and list the platform, plugins, backups and logins we're taking on, so you see what the plan covers before you commit."],
-    ["What does website maintenance include?", "Updates and security patches, fixes for bugs and small problems, direct support from the founders, 2 developer hours a month, 4 blog posts you approve, on-page SEO and upkeep of the AI-search setup. New pages and features are quoted separately."],
+    ["What does website maintenance include?", "Updates and security patches, fixes for bugs and small problems, direct support from the founders, 2 developer hours a month, 4 blog posts you approve, on-page SEO and upkeep of the AI-search setup. You get a written report every month, and we can track something extra if it's simple to add. New pages and features are quoted separately."],
     ["Is hosting included in the maintenance plan?", "Hosting is included when we host the site. If it stays on your own host, we agree in writing what takes hosting's place in the plan, or lower the price."],
     ["Do I need a maintenance plan after you build my website?", "No. No build requires a plan, and the site keeps working without one. Builds come with free support after launch, and bugs in the work we delivered stay covered afterwards. The plan is for owners who want updates, content and SEO handled every month."],
     ["Do you maintain WordPress websites?", "Yes. We update the core, theme and plugins, check backups and fix what breaks. If the site is slow, we audit it free and tell you what we'd change before you pay anything; that repair is quoted to scope."],

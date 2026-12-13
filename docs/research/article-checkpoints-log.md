@@ -713,3 +713,4 @@ Later on 14 Dec:
 - Checks: FAQ schema 7 of 7 in the page text, canonical self-referencing, type check clean, link guard OK.
 - Training page title put back to "Class Booking System for Training Schools". A 3 Dec note gives "class registration software" to the guide, and I had missed it.
 - To do: tothbot round; a redacted sample report to download; request indexing after deploy.
+- Later 14 Dec: owner confirmed every plan client gets a monthly written report, with extra tracking added when it's simple; stated on the page. The steps, paths and FAQ headings and intros are now written for this page (new optional pathIntro and faqIntro fields on the service template). The package and ownership sections stay as they are, by the owner's choice.
