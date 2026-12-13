@@ -70,7 +70,7 @@ export const audienceServices: ServicePreview[] = [
     workName: "Ladies 4 Jesus", workImage: "/work/ladies-4-jesus.png", workAlt: "Ladies 4 Jesus publishing website", workHref: "/work/ladies-4-jesus",
     workDescription: "A community publishing site moved from WordPress to a custom website, with a Sanity editor the owner uses for devotionals and stories.", workCaveat: "Independent client.",
     secondWork: { name: "Emblematic Studio", image: "/work/emblematic-studio.png", alt: "Emblematic Studio product catalogue website", href: "/work/emblematic-studio", description: "A product catalogue website where customers browse and request quotes instead of checking out.", caveat: "Independent client." },
-    pathTitle: "Choose the build that fits.",
+    pathTitle: "Choose the build that fits.", pathIntro: "WordPress suits some small business sites and a custom build suits others. We say which we'd pick for yours and why.", process: { label: "04 / From first call to launch", title: "You see the site before it's live.", intro: "You talk to Hassan or Imran, agree the pages and price in writing, review the site on a private link and launch with a walkthrough." }, faqTitle: "Small business website questions: cost, time and ownership.", faqIntro: "The details for your own site go in the written quote.",
     paths: [
       ["WordPress", "A familiar way to publish", "Choose WordPress when its themes, plugins and editor fit the site you need and the upkeep you can manage."],
       ["Custom build", "A site built around your business", `A Next.js website with a Sanity editor, from ${startingPrice("Starter")}. We explain the difference and the running costs before you choose.`],
@@ -113,7 +113,7 @@ export const audienceServices: ServicePreview[] = [
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical live course website", workHref: "/work/a-step-above-medical",
     workDescription: asam.summary, workCaveat: asam.disclosure,
     secondWork: { name: "Medical practice demo", image: "/work/medical-template-hero.png", alt: "Medical practice website demo homepage with treatment navigation", href: "/work/medical-template", description: "A practice website demo with treatment pages, care steps and a consultation journey.", caveat: "Portfolio demo. Every name, treatment and detail is invented; it is not a real practice." },
-    pathTitle: "Improve your site or build a new one.",
+    pathTitle: "Improve your site or build a new one.", pathIntro: "If your current site can be improved, we start there. A new build is for when the pages, booking or editing can't be fixed in place.", faqIntro: "Your practice's booking system, locations and compliance needs go in the written quote.",
     paths: [
       ["Improve", "Keep your current website", "If your WordPress or builder site mostly works, we fix the pages, forms or editing problems first."],
       ["Build", "A custom medical website", "Next.js and Sanity, plus Supabase when you need logins or records, scoped around your services, staff and booking route."],
@@ -161,7 +161,7 @@ export const audienceServices: ServicePreview[] = [
     workTitle: "Class registration and certificates for a medical school.", workIntro: `A Step Above Medical teaches phlebotomy and IV therapy courses. We rebuilt its WordPress website. Students now book and pay online with Stripe. The staff portal runs classes, rosters and certificates. Payments sync to QuickBooks every 30 minutes. ${asam.firstMonthResult} Founder Dillon Lynch: "We did 6x technically since the business launched the new website." ${asam.adBudgetNote} So the website isn't the only cause.`,
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
     workDescription: asam.summary, workCaveat: asam.disclosure,
-    pathTitle: "Connect what you have, or build it new.",
+    pathTitle: "Connect what you have, or build it new.", pathIntro: "You don't have to replace a website that works. We can add booking, payments or a staff portal next to it, or build the whole system.", process: { label: "04 / From call to first class", title: "Start with a 15-minute call.", intro: "Show us how a student books today. We agree the first release and price in writing, you test it on a private link, and your team is trained at launch." }, faqTitle: "Class booking system questions: cost, payments and certificates.", faqIntro: "Your courses, booking rules and integrations go in the written proposal.",
     paths: [
       ["Connect", "Keep your current website", "If your website works for you, we can start with booking, payments or a staff portal alongside it."],
       ["Build", "A custom training system", "A course website and staff portal scoped around your classes, payments and certificates."],

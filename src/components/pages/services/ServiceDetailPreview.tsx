@@ -41,6 +41,9 @@ const TOPIC: Record<string, string> = {
 // Owner, 3 Dec 2026: not locked to one stack.
 const STACK_LINE = "Our usual stack is Next.js, Sanity and Supabase, and we also build on the platform or cloud you already use when it fits better.";
 
+// Pages where the stack sentence does not belong: no build is being chosen there.
+const NO_STACK_LINE = new Set(["medical-website-design", "website-maintenance", "ai-seo"]);
+
 const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: string }>> = {
   "training-business-websites": {
     text: "At A Step Above Medical, students book and pay online. Reminders go out automatically, and staff approve course completion before certificates are sent.",
@@ -157,7 +160,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
 
 
     <section id="approach" className={s.section}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.slug === "ai-seo" ? "03 / AI search services" : "03 / Make the right call"}</p><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.pathIntro ? service.pathIntro : service.slug === "ai-seo" ? "AEO and GEO are overlapping parts of one monthly service. The agreed buyer questions, pages and search surfaces decide the work." : `We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing.${service.slug === "medical-website-design" ? "" : ` ${STACK_LINE}`}`}</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.slug === "ai-seo" ? "03 / AI search services" : "03 / Make the right call"}</p><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.slug === "ai-seo" && !service.pathIntro ? "AEO and GEO are overlapping parts of one monthly service. The agreed buyer questions, pages and search surfaces decide the work." : `${service.pathIntro ?? "We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing."}${NO_STACK_LINE.has(service.slug) ? "" : ` ${STACK_LINE}`}`}</p></FadeIn>
       <div className={v.pathGrid}>{service.paths.map(([label, title, body], index) => <FadeIn className={v.path} delay={(index + 1) as 1 | 2} key={title}><span className={`${s.eyebrow} ${v.eyebrow}`}>{service.slug === "ai-seo" ? "Service area" : `Path ${index + 1}`} / {label}</span><h3>{title}</h3><p>{body}</p><span className={v.pathRule} aria-hidden="true" /></FadeIn>)}</div>
     </div></section>
 
