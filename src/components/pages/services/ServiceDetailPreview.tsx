@@ -187,7 +187,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     {isMedical && <section aria-label="Website editing and technical setup" className={s.section}><div className={s.wrap}>{details}</div></section>}
     {isMedical && <ServiceSearchFoundations slug={service.slug} />}
 
-    {service.slug !== "training-business-websites" && !isMedical && <ServicePackage store={service.slug === "ecommerce" || service.slug === "woocommerce"} nonprofit={service.slug === "nonprofit-website-design"} />}
+    {service.slug !== "training-business-websites" && !isMedical && <ServicePackage store={service.slug === "ecommerce" || service.slug === "woocommerce"} nonprofit={service.slug === "nonprofit-website-design"} wordpress={service.slug === "wordpress"} />}
 
     {keeps && <OwnershipCompare platforms={keeps} serviceSlug={service.slug} number="06" />}
 

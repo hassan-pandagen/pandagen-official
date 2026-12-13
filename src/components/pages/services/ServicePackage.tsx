@@ -26,8 +26,14 @@ const NONPROFIT_PARTS: Readonly<Record<string, [string, string]>> = {
   "Bookings and payments": ["Newsletter and online giving", "Newsletter sign-up, and online giving through a provider such as Stripe or Donorbox. The provider holds the card details."],
 };
 
-export default function ServicePackage({ store = false, nonprofit = false }: { store?: boolean; nonprofit?: boolean }) {
-  const swap = store ? STORE_PARTS : nonprofit ? NONPROFIT_PARTS : null;
+// 14 Dec 2026 (tothbot review): the WordPress page swaps them for the work it sells.
+const WORDPRESS_PARTS: Readonly<Record<string, [string, string]>> = {
+  "Backend and client portal": ["Speed repair", "A free audit of your WordPress site first, then the repair quoted to scope and tested against your own starting numbers."],
+  "Bookings and payments": ["Safe host moves and redesigns", "Every URL, title and SEO-plugin setting saved before the change, and a redirect for each address that moves."],
+};
+
+export default function ServicePackage({ store = false, nonprofit = false, wordpress = false }: { store?: boolean; nonprofit?: boolean; wordpress?: boolean }) {
+  const swap = store ? STORE_PARTS : nonprofit ? NONPROFIT_PARTS : wordpress ? WORDPRESS_PARTS : null;
   const parts = swap ? PARTS.map(([title, body]) => swap[title] ?? [title, body]) : PARTS;
   return (
     <section aria-labelledby="package-title" className={`${s.section} ${s.sectionAlt}`}>

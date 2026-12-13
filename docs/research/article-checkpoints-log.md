@@ -774,3 +774,10 @@ Later on 14 Dec:
 - Proof: the A Step Above Medical first-month bookings result, with the ad-spend note, added to the work intro.
 - Removed the "What happens after launch?" FAQ, which repeated the support row. 9 FAQs.
 - Not changed: tothbot's "$500 a month isn't on /pricing" (it is); the "Quoted in" strip is shared across pages. A nonprofit link can't sit in this page's plain-text fields; the menu and services index link to it.
+
+## 14 Dec 2026: WordPress page and Next.js second round, tothbot
+
+- WordPress: the client's "6x" quote is off this page (no definition, next to a measured 7 to 37). The work intro now says the three projects moved off WordPress and shows our redesign and migration work, with the ad-spend note. The hosting rule is stated once (care row). Price: a WordPress build or repair is quoted to scope; a custom site replacing WordPress starts at $1,500. Four generic FAQs removed (plugins, being technical, hosting and backups, timing with no timeline). Kinsta and Hostinger no longer named (no dated read). The package section swaps its portal and payments cards for speed repair and safe host moves.
+- Next.js: the Payload answer now says when we'd pick it over Sanity (editor and data on your own hosting).
+- Not changed: "$500 a month isn't on /pricing" (it is); the WordPress title (set 14 Dec to "WordPress Speed Repair, Maintenance & Redesign" for the speed and maintenance searches); llms.txt in every build (already stated in the AI SEO page's "Already in every build" row). No WordPress repair or care case study exists, so none is implied.
+- Open: the WordPress.com export table on /services/wordpress-migration was read 8 Oct 2026; reread before its 60-day review.
