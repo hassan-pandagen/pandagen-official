@@ -165,7 +165,7 @@ export function WordPressMigrationPreview() {
     </div></section>
 
     {/* 4 Oct 2026: what moves off WordPress and what you keep from our build. */}
-    <ServicePackage />
+    <ServicePackage slug="wordpress-migration" />
 
     <OwnershipCompare platforms={SERVICE_PORTABILITY["wordpress-migration"]} serviceSlug="wordpress-migration" number="06" alt={false} />
 

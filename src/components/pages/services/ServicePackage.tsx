@@ -32,8 +32,18 @@ const WORDPRESS_PARTS: Readonly<Record<string, [string, string]>> = {
   "Bookings and payments": ["Safe host moves and redesigns", "Every URL, title and SEO-plugin setting saved before the change, and a redirect for each address that moves."],
 };
 
-export default function ServicePackage({ store = false, nonprofit = false, wordpress = false }: { store?: boolean; nonprofit?: boolean; wordpress?: boolean }) {
-  const swap = store ? STORE_PARTS : nonprofit ? NONPROFIT_PARTS : wordpress ? WORDPRESS_PARTS : null;
+// 14 Dec 2026 (tothbot review): the redesign page swaps them for what a redesign protects.
+const REDESIGN_PARTS: Readonly<Record<string, [string, string]>> = {
+  "Backend and client portal": ["Your search listings kept", "Every URL listed first, working addresses kept, and a tested redirect for each one that changes."],
+  "Bookings and payments": ["A free written check first", "We review the current site and say whether to redesign it where it is or rebuild it, before you pay anything."],
+};
+
+const SWAPS: Readonly<Record<string, Readonly<Record<string, [string, string]>>>> = {
+  ecommerce: STORE_PARTS, woocommerce: STORE_PARTS, "nonprofit-website-design": NONPROFIT_PARTS, wordpress: WORDPRESS_PARTS, "website-redesign": REDESIGN_PARTS,
+};
+
+export default function ServicePackage({ slug }: { slug: string }) {
+  const swap = SWAPS[slug];
   const parts = swap ? PARTS.map(([title, body]) => swap[title] ?? [title, body]) : PARTS;
   return (
     <section aria-labelledby="package-title" className={`${s.section} ${s.sectionAlt}`}>

@@ -792,3 +792,11 @@ Later on 14 Dec:
 - Medical: the HIPAA answer now says we can scope one but haven't delivered a HIPAA project yet, and that compliance is shared. The BAA-providers question is merged into the cheapest-HIPAA answer, which names its source pages and read date. The clinician-review process is stated as our standard scope, with the clinician responsible for clinical accuracy. Google Business Profile work is listed and priced in the proposal. The cost answer says we haven't built a medical practice site at these prices yet. 13 FAQs.
 - Not changed: the hero review is a separate client's, and the template labels it as such.
 - Owner, 14 Dec: keep Dillon's "6x" quote as Imran approved it (21 Nov). Restored on the WordPress page; it stays on the training page.
+
+## 14 Dec 2026: redesign page, tothbot second round
+
+- Clicks row: September (153, 30 days, before launch) against 1 to 28 November (685, 28 days), labelled unpaid Google Search results. The earlier 18 to 31 Aug window was 14 days against 28. The maintenance page now uses the same pair.
+- Scores labelled lab tests, not real-visitor data, with the note that the platform and code changed as well as the design. "The look" row says it was kept on purpose and the redesign here was the platform and booking.
+- Package section: the portal and payments cards become "Your search listings kept" and "A free written check first". ServicePackage now takes the page slug.
+- The offline and domain-and-email FAQs are merged. 10 FAQs.
+- Not changed: "$500 isn't on /pricing" (it is); the "Quoted in" strip is shared.
