@@ -1,13 +1,13 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Boxes, GitBranch, SearchCheck, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight, GitBranch } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { asOf, spec } from "@/data/spec-facts";
@@ -91,7 +91,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/shopify-headless"),
             description,
             datePublished: "2026-02-15",
-            dateModified: "2026-10-03",
+            dateModified: "2026-12-14",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -111,7 +111,7 @@ const articleSchema = {
                 { "@type": "Thing", name: "Ecommerce", sameAs: ["https://en.wikipedia.org/wiki/E-commerce"] },
                 { "@type": "Thing", name: "Web performance", sameAs: ["https://en.wikipedia.org/wiki/Web_performance"] },
             ],
-            wordCount: 3480,
+            wordCount: 3210,
             timeRequired: "PT17M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
@@ -163,12 +163,10 @@ export default function ShopifyHeadlessPage() {
                             Headless Shopify cost in 2026: <span className="italic text-cognac">every line on the bill</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Headless Shopify costs your Shopify plan, the storefront build and someone to run it. The
-                            headless parts cost nothing extra: Hydrogen is {spec("shopify-hydrogen-license").value}, Oxygen
-                            hosting comes at no extra charge on every paid plan from Starter to Plus, and the Headless
-                            channel that issues your Storefront API keys is {spec("shopify-headless-channel-price").value}.
-                            You don&apos;t need Shopify Plus. The money goes on the build, on replacing storefront apps,
-                            and on upkeep, because Shopify releases {spec("shopify-api-version-support").value}.
+                            Headless Shopify costs your Shopify plan (from {spec("shopify-plan-basic").value}, US price,
+                            {asOf("shopify-plan-basic")}) plus the storefront build and the upkeep. Hydrogen, Oxygen hosting
+                            and the Headless channel add no charge on paid plans, so the money goes on the build, which
+                            starts at our Scale tier from $5,000, and on upkeep. You don&apos;t need Shopify Plus.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Prices and plan rules read from Shopify&apos;s own pages in {asOf("shopify-plan-basic")}, as
@@ -190,11 +188,11 @@ export default function ShopifyHeadlessPage() {
                     <BlogHeader id="cost-line-by-line">Headless Shopify cost, line by line</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Headless Shopify costs your Shopify plan, from {spec("shopify-plan-basic").value} on Basic,
-                            plus the build and the upkeep. Hydrogen, Oxygen hosting and the Headless channel add nothing
-                            to that bill. Shopify publishes the first four lines below, so you can check them today; the
-                            other four depend on your store and your team, which is where quotes differ. Shopify prices
-                            are US prices as of {asOf("shopify-plan-basic")}.
+                            Shopify publishes the first four lines below, so you can check them today. The other four
+                            depend on your store and your team, which is where quotes differ. The build is quoted to your
+                            scope: ours starts at the Scale tier, $5,000, and we publish no market price band, because one
+                            figure wouldn&apos;t describe your project. Shopify prices are US prices as of{" "}
+                            {asOf("shopify-plan-basic")}.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Headless Shopify cost by line">
@@ -213,7 +211,7 @@ export default function ShopifyHeadlessPage() {
                                 </tr>
                                 <tr><td className="p-4 font-bold">Hydrogen</td><td className="p-4">$0</td><td className="p-4">{spec("shopify-hydrogen-license").value}. You can host it on Oxygen or anywhere else.</td></tr>
                                 <tr><td className="p-4 font-bold">Oxygen hosting</td><td className="p-4">No extra charge</td><td className="p-4">On {spec("shopify-oxygen-hosting").value.replace("no extra charge on paid plans: ", "")}. Not on Agentic plans.</td></tr>
-                                <tr><td className="p-4 font-bold">Headless channel and Storefront API</td><td className="p-4">Free channel</td><td className="p-4">The channel issues your API keys. Shopify sets {spec("shopify-storefront-api-buyer-limits").value}.</td></tr>
+                                <tr><td className="p-4 font-bold">Headless channel and Storefront API</td><td className="p-4">Free channel</td><td className="p-4">The channel issues your API keys. Shopify&apos;s Storefront API reference says requests from real buyers &quot;aren&apos;t subject to a fixed request-per-minute limit&quot; (read 14 December 2026). Checkout creation is throttled per minute.</td></tr>
                                 <tr><td className="p-4 font-bold">Hosting outside Oxygen</td><td className="p-4">Vercel Pro {spec("vercel-pro-price").value}, plus usage</td><td className="p-4">Only if you build in Next.js or another framework. <Link href="/blog/nextjs-hosting-zero-cost" className={inlineLinkClass}>What Vercel really costs</Link> breaks down the usage side.</td></tr>
                                 <tr><td className="p-4 font-bold">Storefront apps</td><td className="p-4">Varies</td><td className="p-4">Apps that draw on the theme need replacing or rebuilding. <Link href="/blog/shopify-app-costs-real-monthly-bill" className={inlineLinkClass}>Audit the app bill first</Link>.</td></tr>
                                 <tr><td className="p-4 font-bold">The build</td><td className="p-4">Your written quote</td><td className="p-4">Ours starts at the Scale tier, $5,000. A store with its own content system, search, accounts and migration is quoted after a scoping call.</td></tr>
@@ -221,6 +219,23 @@ export default function ShopifyHeadlessPage() {
                             </tbody>
                         </table>
                     </div>
+
+                    <BlogHeader id="oxygen-free">Is Shopify Oxygen hosting free?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            On paid plans, yes. Shopify&apos;s developer documentation says &quot;Oxygen is available at no
+                            extra charge on paid Shopify plans&quot; and lists Starter, Basic, Grow, Advanced, Plus, and Pause
+                            and build. Oxygen isn&apos;t available on Agentic plans. Development stores and trial plans can
+                            build and test a Hydrogen storefront, but they don&apos;t include public environments, so their
+                            preview links need a store login.
+                        </BlogText>
+                    </div>
+                    <BlogText>
+                        The limits are on the worker, and none of them is a bill. Each worker must be 10 MB or less, gets
+                        30 seconds of CPU time per request and can use up to 128 MB of memory. We read this on Shopify&apos;s
+                        Hydrogen and Oxygen fundamentals page on 14 December 2026. That page covers Hydrogen versions
+                        2026-04 and earlier, so check the latest Hydrogen docs if your storefront is on a newer version.
+                    </BlogText>
 
                     <BlogHeader id="plus">Do you need Shopify Plus to go headless?</BlogHeader>
                     <div data-speakable="true">
@@ -232,10 +247,8 @@ export default function ShopifyHeadlessPage() {
                         </BlogText>
                     </div>
                     <BlogText>
-                        One planning catch: development stores and trial plans can build and test a Hydrogen storefront,
-                        but they get no public environments, so their preview links always need a store login. The
-                        number of public environments differs by paid plan, so check that limit before you promise
-                        anyone a shareable preview.
+                        One planning catch: the number of public environments differs by paid plan, so check that limit
+                        before you promise anyone a shareable preview.
                     </BlogText>
 
                     <BlogHeader id="oxygen-or-vercel">Hydrogen on Oxygen or Next.js on Vercel: the running cost</BlogHeader>
@@ -253,54 +266,6 @@ export default function ShopifyHeadlessPage() {
                         storefront: Hydrogen keeps you on Shopify&apos;s conventions and release tooling, and Next.js
                         suits a team that already ships one or needs to bring in other systems. Both talk to the same
                         Storefront API, and both send shoppers to the same Shopify checkout.
-                    </BlogText>
-
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">The 2026 decision in one view</h2>
-                        <p className="mb-4 leading-relaxed text-stone-700">
-                            Stay on a theme unless a named requirement forces you off it. If something does force you
-                            off, the two headless paths differ mainly by how much wiring your team wants to own:
-                            Hydrogen gives you Shopify&apos;s conventions and less choice, a custom Storefront API
-                            client gives you framework freedom and more integration work. And whichever you pick,
-                            search, analytics, consent and checkout are inside the migration scope rather than
-                            afterthoughts.
-                        </p>
-                        <BlogList
-                            items={[
-                                "Stay on a theme if it already does what you need and your team would rather run one system than two.",
-                                "Choose Hydrogen when Shopify's official React stack and its commerce conventions fit the team.",
-                                "Build your own Storefront API client if you genuinely need to pick your own framework, and your team is willing to do the wiring.",
-                                "Your search traffic, analytics, accessibility, consent banner, checkout and day-to-day running are part of the migration, not afterthoughts.",
-                            ]}
-                        />
-                    </section>
-
-                    <h2 className="mt-12 mb-3 text-2xl font-bold text-charcoal">Four parts of your business to check before replacing the storefront</h2>
-                    <p className="mb-2 leading-relaxed text-stone-700">
-                        Score a headless proposal on all four of these or it will look better than it is. Commerce
-                        mostly stays where it is, which is the reassuring part. Experience is what you are buying.
-                        Discovery is what you can lose if the migration is careless. Operation is the one that keeps
-                        costing after launch, and it is the dimension quotes leave out.
-                    </p>
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: Boxes, title: "Commerce", body: "What you sell and how people buy it." },
-                            { icon: GitBranch, title: "Experience", body: "The pages themselves, and who edits them." },
-                            { icon: SearchCheck, title: "Discovery", body: "Whether Google and shoppers can still find you." },
-                            { icon: ShieldCheck, title: "Operation", body: "Keeping it safe, shipping changes, and who owns it." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-                    <BlogText>
-                        One dated dependency to check before you scope anything: if your operation ran on Stocky for
-                        purchase orders or demand forecasting, Shopify made it unavailable after August 31, 2026. See{" "}
-                        <Link href="/blog/shopify-stocky-sunset-date-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our guide to that deadline</Link>{" "}
-                        for what stopped working, and export what you still need before a replatform starts.
                     </BlogText>
 
                     <BlogHeader id="is-it-worth-it">Is headless Shopify worth it?</BlogHeader>
@@ -338,8 +303,6 @@ export default function ShopifyHeadlessPage() {
                         candidate than a two-million-dollar store with an engineering team. If nobody will own it, the
                         right call is a better 2.0 theme, and the sections below show when it isn&apos;t.
                     </BlogText>
-
-                    <BlogHeader>What going headless on Shopify changes</BlogHeader>
                     <BlogText>
                         Your storefront team takes over how pages render, how routing works, what the interface does,
                         how content gets in, and most of the analytics and deployment. Shopify keeps running the
@@ -348,21 +311,11 @@ export default function ShopifyHeadlessPage() {
                         <Link href="/blog/what-is-headless-commerce" className={inlineLinkClass}>what headless commerce means in practice</Link>{" "}
                         covers the architecture in plainer terms first.
                     </BlogText>
-                    <InsightBox variant="info" label="Why there is no market price band here">
-                        This page gives Shopify&apos;s published prices and ours, but no industry band for a headless
-                        build and no predicted ranking or conversion gain. Both depend on what you ask for, what you
-                        connect it to and who runs it afterwards, so one figure would tell you nothing about your
-                        project. Headless isn&apos;t automatically faster either: Shopify ties performance to how well
-                        the storefront is built, and moving rendering into your own frontend moves that responsibility
-                        onto you. Scope the work against your requirements, then measure the build you ship.
-                    </InsightBox>
-
-                    <BlogHeader>What can a Shopify theme not do?</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            The case for headless is a requirement a theme cannot meet, not a theme somebody dislikes. Five requirements qualify, and they share one property: each needs control over rendering, routing or composition that Liquid and sections do not hand you. If your reason is not on this list, a theme project is the cheaper answer.
-                        </BlogText>
-                    </div>
+                    <BlogText>
+                        Headless is justified by a requirement a theme can&apos;t meet. Five qualify, and each needs
+                        control over rendering, routing or composition that Liquid and sections don&apos;t hand you. If
+                        your reason isn&apos;t on this list, a theme project is the cheaper answer.
+                    </BlogText>
                     <BlogList
                         items={[
                             "A differentiated interaction model that is impractical within accepted theme constraints.",
@@ -372,6 +325,10 @@ export default function ShopifyHeadlessPage() {
                             "Rendering, caching or personalization control supported by a clear operating model.",
                         ]}
                     />
+                    <BlogText>
+                        Headless isn&apos;t automatically faster either. Shopify ties performance to how well the
+                        storefront is built, and moving rendering into your own frontend moves that job onto you.
+                    </BlogText>
                     <BlogText>
                         If the real problem is one slow page, look at the theme, the apps, the images and the third-party
                         scripts first. A separate frontend can reproduce every one of those problems and add some of
@@ -521,14 +478,30 @@ export default function ShopifyHeadlessPage() {
                             "Internal product, design, analytics and engineering time.",
                         ]}
                     />
-                    <InsightBox variant="info" label="PandaCodeGen commercial context">
-                        Our published Scale tier starts at $5,000. A headless storefront with its own content system,
-                        search, customer accounts and migration usually goes beyond Scale and is quoted after a scoping
-                        call. That&apos;s our price, not an industry benchmark. Final scope, third-party costs,
-                        ownership, support and acceptance terms are agreed in writing before work starts. See the{" "}
-                        <Link href="/services/ecommerce" className={inlineLinkClass}>ecommerce development service</Link> and the{" "}
-                        <Link href="/pricing" className={inlineLinkClass}>pricing page</Link> for what each tier covers.
-                    </InsightBox>
+
+                    <BlogHeader id="tracker">The cost lines we track, and when we last read them</BlogHeader>
+                    <BlogText>
+                        Every vendor figure on this page comes from the vendor&apos;s own page. This table gives the date
+                        we last read each one. On the lines reread on 14 December 2026, nothing had changed since the
+                        read before. Next read: January 2027.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Cost lines and the date each was last read">
+                        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Cost line</th><th className="p-4">What the vendor&apos;s page says</th><th className="p-4">Last read</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Shopify Basic, Grow and Advanced</td><td className="p-4">{spec("shopify-plan-basic").value}, {spec("shopify-plan-grow").value} and {spec("shopify-plan-advanced").value}, US prices</td><td className="p-4">{spec("shopify-plan-basic").verifiedAt}</td></tr>
+                                <tr><td className="p-4 font-bold">Shopify Plus</td><td className="p-4">From {spec("shopify-plan-plus").value}</td><td className="p-4">{spec("shopify-plan-plus").verifiedAt}</td></tr>
+                                <tr><td className="p-4 font-bold">Oxygen hosting</td><td className="p-4">No extra charge on paid plans; not on Agentic plans</td><td className="p-4">2026-12-14</td></tr>
+                                <tr><td className="p-4 font-bold">Oxygen worker limits</td><td className="p-4">10 MB or less, 30 seconds of CPU time per request, 128 MB of memory</td><td className="p-4">2026-12-14</td></tr>
+                                <tr><td className="p-4 font-bold">Headless channel</td><td className="p-4">Free on the Shopify App Store</td><td className="p-4">2026-12-14</td></tr>
+                                <tr><td className="p-4 font-bold">Storefront API, buyer traffic</td><td className="p-4">No fixed request-per-minute limit; checkout creation is throttled per minute</td><td className="p-4">2026-12-14</td></tr>
+                                <tr><td className="p-4 font-bold">Shopify API versions</td><td className="p-4">A new version every three months, each supported for at least 12 months</td><td className="p-4">2026-12-14</td></tr>
+                                <tr><td className="p-4 font-bold">Vercel Pro</td><td className="p-4">{spec("vercel-pro-price").value}, plus usage</td><td className="p-4">{spec("vercel-pro-price").verifiedAt}</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
 
                     <BlogHeader id="sequence">The migration sequence, in order</BlogHeader>
                     <div data-speakable="true">
@@ -547,16 +520,6 @@ export default function ShopifyHeadlessPage() {
                             "Keep checkout on Shopify. It's what you want Shopify to keep owning, and it is where PCI scope, fraud tooling and payment integrations already live.",
                         ]}
                     />
-                    <BlogText>
-                        One rule answers a lot of the app-compatibility questions and saves a lot of discovery time:{" "}
-                        <strong>apps that talk to the Shopify admin generally keep working, and apps that inject
-                        themselves into the theme generally stop existing.</strong> Order management, fulfillment,
-                        accounting sync and anything operating behind the scenes is unaffected because it never touched
-                        the storefront. Reviews widgets, upsell blocks, cookie banners, chat launchers and page builders
-                        all rendered through the theme, so on a headless storefront they have to be rebuilt, replaced
-                        with an API-based equivalent, or dropped. Run your app list through that question before
-                        anyone quotes the work.
-                    </BlogText>
 
                     <BlogHeader>Can you roll back a headless Shopify launch?</BlogHeader>
                     <div data-speakable="true">
@@ -583,8 +546,6 @@ export default function ShopifyHeadlessPage() {
                         <h2 className="mb-3 text-xl font-bold text-charcoal">Related reading</h2>
                         <p className="leading-relaxed text-stone-700">
                             On the storefront performance side, read{" "}
-                            <Link href="/blog/shopify-slow-losing-sales" className={inlineLinkClass}>testing storefront speed against conversion data</Link>{" "}
-                            and{" "}
                             <Link href="/blog/shopify-slow-losing-sales" className={inlineLinkClass}>how to tell whether a slow store is costing sales</Link>.
                         </p>
                     </section>
@@ -595,6 +556,14 @@ export default function ShopifyHeadlessPage() {
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             We will map URLs, commerce requirements, app dependencies, data flows, test conditions and
                             ownership before recommending Hydrogen, a custom storefront or a Shopify-native solution.
+                        </p>
+                        <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
+                            Our published Scale tier starts at $5,000. A headless storefront with its own content system,
+                            search, customer accounts and migration usually goes beyond Scale and is quoted after a scoping
+                            call. Scope, third-party costs, ownership and acceptance terms are agreed in writing before work
+                            starts. See the{" "}
+                            <Link href="/services/ecommerce" className="font-medium text-amber-300 hover:underline">ecommerce development service</Link> and the{" "}
+                            <Link href="/pricing" className="font-medium text-amber-300 hover:underline">pricing page</Link>.
                         </p>
                         <QuoteModalButton cta="shopify_headless_migration_plan" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us about your site <ArrowRight className="h-4 w-4" />

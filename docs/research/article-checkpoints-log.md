@@ -734,3 +734,13 @@ Later on 14 Dec:
 - Check back: 12 Jan 2027.
 - Sample monthly report: /resources/sample-monthly-website-report.pdf, linked from the maintenance page. A shortened copy of the 30 Nov A Step Above Medical report. Kept: the four headline figures, the period table and the section outline. Removed: contact names, listing links, account notes, address and profile findings, the search-by-search and page tables, and the security specifics. The HTML source is not in the repo.
 - Sample monthly report: /resources/sample-monthly-website-report.html (noindex), linked from the maintenance page. A shortened copy of the 30 Nov A Step Above Medical report. Kept: the four headline figures, the period table and the section outline. Removed: contact names, listing links, account notes, address and profile findings, the search-by-search and page tables, and the security specifics. It is a web page because the repo ignores every PDF.
+
+## 14 Dec 2026: shopify-headless, tothbot round
+
+- Baseline (Search Console, before this edit): 380 impressions, 0 clicks, average position 25.4; "shopify oxygen hosting pricing" at position 10.
+- Opening now gives the cost answer in two sentences. New section "Is Shopify Oxygen hosting free?" sits under the cost table. New table of each cost line with the date it was last read.
+- Removed: "The 2026 decision in one view", the four-parts block, the Stocky paragraph, both mid-page boxes and the repeated app rule after the migration steps. "What changes" and "What can a theme not do" are folded into "Is headless Shopify worth it?". The offer and price now appear once, at the end.
+- FAQs: the cost question now asks about the build; three added (cost factors, monthly cost after launch, cost against a theme); the Oxygen answer is shorter because the section holds the detail. Schema matches 11 of 11.
+- Reread on 14 Dec 2026 from Shopify's own pages: Oxygen plans and limits, the Headless channel price, API versioning, and the Storefront API wording, now quoted: requests from real buyers "aren't subject to a fixed request-per-minute limit".
+- Open: the automated read of shopify.com/pricing on 14 Dec showed different Basic, Grow and Advanced prices from the ones stored on 6 Dec. Shopify prices by country and the fetch location is unknown, so the stored US prices stay until someone checks in a US browser.
+- lastModified 2026-12-14. Request indexing after the push; judge over 90 days.
