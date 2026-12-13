@@ -38,8 +38,15 @@ const REDESIGN_PARTS: Readonly<Record<string, [string, string]>> = {
   "Bookings and payments": ["A free written check first", "We review the current site and say whether to redesign it where it is or rebuild it, before you pay anything."],
 };
 
+// 14 Dec 2026 (tothbot review): pages about leaving a site builder swap them for what the move protects.
+const PLATFORM_MOVE_PARTS: Readonly<Record<string, [string, string]>> = {
+  "Backend and client portal": ["Your pages, posts and images moved", "Everything on the current site listed first, then rebuilt or copied across and checked against that list."],
+  "Bookings and payments": ["Your search listings kept", "Working addresses kept where possible, and a tested redirect for each one that changes."],
+};
+
 const SWAPS: Readonly<Record<string, Readonly<Record<string, [string, string]>>>> = {
   ecommerce: STORE_PARTS, woocommerce: STORE_PARTS, "nonprofit-website-design": NONPROFIT_PARTS, wordpress: WORDPRESS_PARTS, "website-redesign": REDESIGN_PARTS,
+  wix: PLATFORM_MOVE_PARTS, squarespace: PLATFORM_MOVE_PARTS,
 };
 
 export default function ServicePackage({ slug }: { slug: string }) {

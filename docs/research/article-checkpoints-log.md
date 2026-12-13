@@ -800,3 +800,8 @@ Later on 14 Dec:
 - Package section: the portal and payments cards become "Your search listings kept" and "A free written check first". ServicePackage now takes the page slug.
 - The offline and domain-and-email FAQs are merged. 10 FAQs.
 - Not changed: "$500 isn't on /pricing" (it is); the "Quoted in" strip is shared.
+
+## 14 Dec 2026: Wix page, tothbot round
+
+- Cost FAQ timelines say "typically". The package section's portal and payments cards become "Your pages, posts and images moved" and "Your search listings kept" on the Wix and Squarespace pages.
+- Not changed: "$500 isn't on /pricing" (it is); the "Quoted in" strip is shared. The portability register (67 quotes from 54 vendor pages, read 8 Oct 2026) is due a reread; flagged by the WordPress and Wix reviews.
