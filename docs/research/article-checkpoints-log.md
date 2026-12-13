@@ -809,5 +809,5 @@ Later on 14 Dec:
 ## 14 Dec 2026: Squarespace page, tothbot round; 6x quote dated
 
 - Dillon's "6x" now reads "in a message to us on 21 November 2026, his words rather than our count" on the training, WordPress, AI SEO and WordPress migration pages, and the homepage caption names him with the date. Source: the ASAM group chat, 21 Nov 2026, 1:30 am; owner confirms Dillon is happy to be quoted by name.
-- Squarespace: the work intro says we haven't published a Squarespace migration yet. Timelines say "typically". The agency FAQ uses the standard refund wording; the three reference calls stand (three references on file). Redirect wording: each address that changes.
+- Squarespace (owner's call, same day): no "we haven't published a Squarespace migration" line; the work intro says why businesses move off Squarespace instead. Timelines say "usually". The agency FAQ drops the reference calls and keeps the standard refund wording. Redirect wording: each address that changes. The existing caveat under Emblematic Studio stays.
 - Not changed: "$500 isn't on /pricing" (it is); Squarespace plan prices and limits are in the portability register, due a reread.
