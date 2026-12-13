@@ -765,3 +765,12 @@ Later on 14 Dec:
 - Redesign page, before and after: no old-site screenshots exist, and the owner says the look barely changed. The page now has a table of what changed on A Step Above Medical: look kept, WordPress to Next.js and Sanity, the team portal, phone speed 62 to 99, accessibility 82 to 100, Google clicks 56 to 685. Record: docs/research/datasets/asam-pagespeed-2026-12-13.json.
 - Owner, 14 Dec: before the rebuild the school ran registration by hand (message, confirmation call, then a payment link). The table's registration row now says so.
 - Same day: the hand-run registration story is also on the training page, and the case study table has an Accounting row (QuickBooks sync). The 21 Oct case study note says the team replied by email and the old site never collected phone numbers, so the wording is "replied, confirmed the place, sent a payment link" and no confirmation call is claimed.
+
+## 14 Dec 2026: small business page, tothbot round
+
+- Prices: Starter no longer says "moving your current site included" (the Growth tier carries the full move and redirect map). A redesign in place starts from the same prices as a new site, matching the redesign page and /blog/website-redesign-cost. WordPress builds stay quoted to scope (the page never said "WordPress, from $1,500").
+- Platform facts dated: Wix export and domain transfer, Squarespace export (help centres, read October 2026; spec-facts wix-domain-transfer-rules, squarespace-export-scope; the Wix export point is sourced in /blog/wix-migration-cost).
+- "Moved without downtime" replaced with what we do: change only the website's records at launch. Timelines say "typically". Redirect wording: addresses that change.
+- Proof: the A Step Above Medical first-month bookings result, with the ad-spend note, added to the work intro.
+- Removed the "What happens after launch?" FAQ, which repeated the support row. 9 FAQs.
+- Not changed: tothbot's "$500 a month isn't on /pricing" (it is); the "Quoted in" strip is shared across pages. A nonprofit link can't sit in this page's plain-text fields; the menu and services index link to it.
