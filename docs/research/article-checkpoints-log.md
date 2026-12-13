@@ -786,3 +786,9 @@ Later on 14 Dec:
 
 - "Our one training-school build so far" stated in the work intro and FAQ. The Search Console disclaimer is kept once (the project caveat) and removed from the FAQ. "google Ads" capitalisation fixed by keeping the ad note as its own sentence. Price block opens "The booking system starts at $10,000"; a course website without booking from $1,500. AI-search setup in the $10,000 line matches company-facts. Migration FAQ: "where your current tool allows it". QuickBooks every 30 minutes is stated as this client's sync.
 - Not changed, pending the owner: the client's "6x" quote. Imran approved it on 21 Nov in Dillon's exact words beside 7 to 37 with the ad note (SystemProof.tsx). It was removed from the WordPress page earlier today before that note was read.
+
+## 14 Dec 2026: medical page, tothbot round; 6x decision
+
+- Medical: the HIPAA answer now says we can scope one but haven't delivered a HIPAA project yet, and that compliance is shared. The BAA-providers question is merged into the cheapest-HIPAA answer, which names its source pages and read date. The clinician-review process is stated as our standard scope, with the clinician responsible for clinical accuracy. Google Business Profile work is listed and priced in the proposal. The cost answer says we haven't built a medical practice site at these prices yet. 13 FAQs.
+- Not changed: the hero review is a separate client's, and the template labels it as such.
+- Owner, 14 Dec: keep Dillon's "6x" quote as Imran approved it (21 Nov). Restored on the WordPress page; it stays on the training page.
