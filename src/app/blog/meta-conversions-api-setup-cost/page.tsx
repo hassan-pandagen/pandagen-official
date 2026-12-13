@@ -1,6 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, CheckCircle2, Database, Server, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -18,9 +18,10 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "meta-conversions-api-setup-cost";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Meta Conversions API Setup Cost: A Scope-Based Guide";
+// 13 Dec 2026: retitled for the top query, "meta conversions api consultant" (tothbot review).
+const title = "Meta Conversions API Setup: Consultant, DIY and Cost";
 const description =
-    "Plan Meta Conversions API cost from events, systems, consent, matching, deduplication, QA and monitoring, with a carefully labeled Panda Patches screenshot.";
+    "What a Meta Conversions API consultant sets up, the four routes from Meta's no-fee one-click setup to a custom build, and what moves the cost. Meta's documentation reread December 13, 2026.";
 
 export const dynamic = "force-static";
 
@@ -38,6 +39,9 @@ export const metadata: Metadata = {
         "server side tracking cost",
         "conversions API vs pixel",
         "is conversions API worth it",
+        "meta conversions api consultant",
+        "conversions api gateway",
+        "is meta conversions api free",
     ],
     robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     openGraph: {
@@ -45,7 +49,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-06-14",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-13",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/meta-conversions-api-setup-cost")],
@@ -62,6 +66,11 @@ const sources = [
         name: "Meta developer documentation: deduplicate Pixel and server events",
         url: "https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events/",
     },
+    {
+        name: "Meta developer documentation: Conversions API Gateway",
+        url: "https://developers.facebook.com/docs/marketing-api/gateway-products/conversions-api-gateway",
+    },
+    { name: "Stape: Meta CAPI Gateway pricing (read December 13, 2026)", url: "https://stape.io/fb-capi-gateway" },
     { name: "Meta Business Tools Terms", url: "https://www.facebook.com/legal/terms/businesstools" },
     { name: "Meta Data Processing Terms", url: "https://www.facebook.com/legal/terms/dataprocessing" },
 ];
@@ -76,7 +85,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/meta-conversions-api-setup-cost"),
             description,
             datePublished: "2026-06-14",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-13",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -91,8 +100,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Measurement",
             inLanguage: "en-US",
-            wordCount: 4066,
-            timeRequired: "PT18M",
+            wordCount: 2470,
+            timeRequired: "PT11M",
             about: [
                 { "@type": "Thing", name: "Conversions API", sameAs: ["https://developers.facebook.com/docs/marketing-api/conversions-api/"] },
                 { "@type": "Thing", name: "Meta Pixel", sameAs: ["https://www.facebook.com/business/tools/meta-pixel"] },
@@ -110,7 +119,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-06-14",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-13",
             inLanguage: "en-US",
         },
         {
@@ -143,18 +152,19 @@ export default function MetaCAPISetupCostPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Measurement architecture</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Meta Conversions API Cost <span className="italic text-cognac">Starts With Scope</span>
+                            Meta Conversions API Setup: <span className="italic text-cognac">What a Consultant Does and What It Costs</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Nobody can quote Conversions API honestly without knowing your setup. What it costs depends
-                            on how many events you send, which systems they come from, how you handle consent, what
-                            customer details you are allowed to include, how you stop the same event counting twice, and
-                            how much testing it takes before you trust the numbers. Doing it well can get more of your
-                            events through to Meta. It does not guarantee more accurate attribution, cheaper campaigns,
-                            or extra sales.
+                            A Conversions API consultant connects your store, booking tool or CRM to Meta, so sales and
+                            leads are reported from the record that knows they happened. You should get an event map,
+                            deduplication between pixel and server, tests in Meta&apos;s Test Events and a check against your
+                            own orders. Many stores need none of that: Meta&apos;s one-click setup has no setup fees. When
+                            you do need a custom build, the price depends on how many events and systems are involved, your
+                            consent rules and who watches it afterwards.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 8, 2026 against current Meta documentation and founder-affiliated first-party evidence.
+                            {/* 13 Dec 2026: the April 15, 2026 announcement quote was dropped; we couldn't find it on Meta's news page today. */}
+                            Meta&apos;s Conversions API, Gateway and deduplication documentation and Stape&apos;s pricing were reread on December 13, 2026. The Panda Patches screenshots are from the founders&apos; own store and don&apos;t show a capture year.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -162,311 +172,81 @@ export default function MetaCAPISetupCostPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="meta-conversions-api-setup-cost" published="2026-06-14" readTime="18 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="meta-conversions-api-setup-cost" published="2026-06-14" readTime="11 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">What a responsible estimate covers</h2>
+                        <h2 className="mb-4 text-2xl font-bold text-charcoal">What you should get from whoever sets it up</h2>
                         <BlogList
                             items={[
-                                "Which system is the source of truth, and exactly which business events you are sending.",
-                                "What you have lawful consent to collect, and which customer details you are allowed to include.",
-                                "How a browser event and a server event are recognized as the same event, so nothing counts twice, and what happens when a send fails.",
-                                "Testing it with Test Events, checking the live numbers against your own records, and naming who watches it afterwards.",
-                                "What your partner, payment gateway, cloud provider and ongoing maintenance cost, not just the hours to build it.",
+                                "An event map: each tracked action, what triggers it and which record proves it happened.",
+                                "Deduplication between the pixel and the server, using the same event name and event ID on both.",
+                                "Tests in Meta's Test Events, then a check of live events against your own orders or leads.",
+                                "Consent rules written down: what you may send about a customer, and what happens when they opt out.",
+                                "A handover: who owns the access token, who gets the alert when events stop, and what each route costs to run.",
                             ]}
                         />
                     </section>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-3">
-                        {[
-                            { icon: Database, title: "Data map", body: "Source, purpose, fields, consent state, retention, recipients and deletion path." },
-                            { icon: Server, title: "Delivery", body: "Trigger, validation, event ID, deduplication, retries, errors and monitoring." },
-                            { icon: ShieldCheck, title: "Governance", body: "Terms, notices, access, secrets, processors, incident handling and evidence." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
                     <BlogHeader>What Meta Conversions API does</BlogHeader>
                     <BlogText>
-                        Conversions API sends supported marketing data from a server, website platform, app, CRM or
-                        other business system to Meta. It can complement browser events. Browser delivery can be
-                        affected by loading, connectivity, browser controls and implementation failures, but the size
-                        of any missing-event gap must be measured against the business&apos;s own accepted system of
-                        record.
+                        Conversions API sends events from a server, store platform, CRM or other business system to
+                        Meta. It runs alongside the Meta Pixel. The pixel runs in your customer&apos;s browser, so it only
+                        reports what that browser manages to send; Conversions API reports the sale or lead from the
+                        record that knows it happened. You normally run both and give Meta a shared event ID so one
+                        sale isn&apos;t counted twice. How many events the browser loses has to be measured against your
+                        own records, not assumed.
                     </BlogText>
                     <BlogText>
-                        Sending events from your own server does not get you around consent rules. Before you build it,
-                        write down why you are collecting each thing, what gives you the right to, what you tell people,
-                        what happens when someone opts out, which fields you are allowed to send, how long you keep
-                        them, who can see them, and who processes them for you. Get privacy counsel to look at it where
-                        that matters. Meta&apos;s Business Tools and Data Processing Terms apply on top of all of that.
+                        Sending events from your own server doesn&apos;t get you around consent rules. Before you build it,
+                        write down why you collect each field, what gives you the right to, what you tell people, what
+                        happens when someone opts out, how long you keep it and who processes it for you. Get privacy
+                        counsel to look at it where that matters. Meta&apos;s Business Tools Terms and Data Processing
+                        Terms apply on top of all of that.
                     </BlogText>
 
-                    <InsightBox variant="tip" label="If you are not the person who will build this">
-                        The short version, before the detail. Your Meta pixel runs in your customer&apos;s browser, so it
-                        only reports what that browser manages to send. Conversions API is the other half: your own
-                        systems report the sale directly to Meta from the record that knows it happened. You normally run
-                        both, and you give Meta a shared reference so one sale is not counted twice. What you are buying
-                        is not a product with a price on it, it is the work of deciding which events matter, where the
-                        truth about each one lives, what you are allowed to send about the customer, and how anyone
-                        proves afterwards that it works. That is why the rest of this article talks about scope rather
-                        than quoting you a number.
-                    </InsightBox>
-
-                    <BlogHeader id="routes">Is the Conversions API free, and what are you actually paying for?</BlogHeader>
+                    <BlogHeader id="routes">Is Meta Conversions API free? The four routes, cheapest first</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            The API itself is free. What costs money is the route you take to it, and there are four.
-                            <strong> Start at the top of this list and stop at the first one that works for you</strong>,
-                            because the cheapest route that covers your events is the right answer and most stores never
-                            need to go past the second.
+                            Many stores can switch it on without paying anyone. What costs money is the route you take,
+                            and there are four. Start at the top and stop at the first one that covers your events.
                         </BlogText>
                     </div>
                     <BlogList
                         items={[
-                            "Meta-enabled Conversions API. Meta announced this on April 15, 2026 and describes it as a one-click option requiring \u201cno technical expertise, no costs, no ongoing maintenance\u201d. Confirm eligibility, event coverage, matching and deduplication in Events Manager before deciding whether a custom integration is needed. The announcement alone does not establish coverage of every business event.",
-                            "A platform or partner integration. If you are on Shopify, WooCommerce or a similar platform, the native integration is included in what you already pay and is usually a setting rather than a project. Same rule: free first.",
-                            "Meta's Conversions API Gateway, or a hosted server-side container. A monthly service fee plus whatever infrastructure it runs on. Worth it when you need to send events the Pixel cannot see, or to control payload across several destinations at once.",
-                            "A custom server-side build. This is the only route with real engineering in it, and the only one where a four-figure number is honest. You are paying for event mapping, identifier handling, consent, deduplication, retries, logging and the tests that prove it works.",
+                            "Meta's one-click setup or your platform's partner integration. Meta's developer documentation says website events can be set up \u201cin one click from Meta Events Manager, with no code, configuration, or setup fees\u201d (read December 13, 2026). Shopify, WooCommerce, Wix and BigCommerce stores sending standard events usually stop here. Check in Events Manager that the events you care about are covered.",
+                            "The Conversions API Gateway, run in your own cloud account or hosted by a partner. Worth it when you want server-side delivery without writing code and your events are still close to standard. Costs are covered in the next section.",
+                            "Server-side Google Tag Manager on your own cloud instance. Worth it mainly when you already run server-side tagging for other tools, so Meta is one more tag rather than a new system.",
+                            "A direct integration written against your own order database, payment webhook or CRM. The only route that fits when the conversion isn't a standard ecommerce event, when the value is worked out later, when refunds and cancellations must flow back, or when the sale happens by phone or in a CRM. This is the route with real engineering in it.",
                         ]}
                     />
-                    <BlogText>
-                        The reason published ranges disagree so violently is that they average those four routes into one
-                        number. A $0 toggle and a bespoke integration are both truthfully called &ldquo;setting up the
-                        Conversions API&rdquo;. Establish which route you need before you accept any figure, including
-                        ours, and re-run your reconciliation after the free options are on. If the gap closes, you are
-                        finished and you have spent nothing.
-                    </BlogText>
-
-                    <BlogQuote>
-                        Nobody can quote the Conversions API honestly without knowing your setup first.
-                    </BlogQuote>
-
-                    <BlogHeader>Why cost ranges without scope are misleading</BlogHeader>
-                    <BlogText>
-                        We do not publish a market price range for a Conversions API build, and we would treat one you find elsewhere with caution. Published ranges disagree so violently because they average unlike routes into one number. Five variables move the real figure, and the first is the one most quotes never establish: how many events, across how many systems, with what data quality already in place.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "One lead form and one thank-you event is not equivalent to catalog, checkout, refunds, subscriptions and offline sales.",
-                            "A native platform or partner integration is different from a direct custom integration across several systems.",
-                            "Existing consent, identity, CRM and order data quality can reduce or increase implementation work.",
-                            "Historical backfill, offline events, multiple pixels, markets, domains and business units add design and test cases.",
-                            "Monitoring, vendor changes, incident response and future event changes create ongoing ownership work.",
-                        ]}
-                    />
-                    <InsightBox variant="info" label="Why there is no market price range here">
-                        We do not publish a market price range for a Conversions API build, and we would treat one you
-                        find elsewhere with caution. What the work costs depends on how many events you need, whether
-                        your checkout is hosted, which systems hold the source of truth, how consent is handled and who
-                        maintains it afterwards. A range quoted without those specifics is describing a different project
-                        from yours. Price the system in front of you using the drivers below, and ask any vendor to do
-                        the same rather than quoting from a table.
+                    <InsightBox variant="warning">
+                        The most common expensive mistake is <strong>buying a custom integration for a store whose
+                        events the free partner integration already supports.</strong> Before you commission any work,
+                        check in Events Manager whether your platform is a Meta partner and whether the events you need
+                        are in its standard set.
                     </InsightBox>
-
-                    <BlogHeader>A practical discovery worksheet</BlogHeader>
                     <BlogText>
-                        Before asking for a price, agree what will be tracked, which business records will be used to check it, and how you will know the work is complete. The worksheet below also covers permission to send customer information, recurring costs, support and the process for fixing failed checks. These details let you compare quotes for the same work.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "List each tracked action, what triggers it and which record confirms it happened. Include rules for cancellations, refunds and test activity.",
-                            "Record the browser event name, server event name and shared event ID used for deduplication.",
-                            "Map every customer-information parameter to its source, normalization, permission and transmission rule.",
-                            "Choose direct, partner or gateway delivery and name every processor, account owner and recurring charge.",
-                            "Agree what to demonstrate in Test Events, how closely live tracking must match business records, who receives alerts and how failed deliveries are recorded and retried.",
-                            "Agree the sign-off checks, the time allowed to fix failures, the support included and how later changes will be priced.",
-                        ]}
-                    />
-
-                    <BlogHeader>Deduplication must be tested, not promised</BlogHeader>
-                    <BlogText>
-                        When browser and server channels send the same logical event, Meta documents deduplication using
-                        matching event identity. The implementation should create that identity at the appropriate
-                        business action, reuse it across both channels and verify behavior in Meta&apos;s tools. Duplicate
-                        suppression, retries and delayed events require explicit tests. “Never double-counts” is not a
-                        responsible guarantee.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Generate the event ID at the business action, not in the browser and again on the server, so both channels can carry the same value.",
-                            "Send the same event name on both channels. Meta matches on event name plus event ID, so a browser Purchase and a server purchase_completed will not deduplicate.",
-                            "Store the event ID against the order or lead record. A retry hours later must reuse the original ID, not mint a new one.",
-                            "Test the awkward paths explicitly: a refund, a canceled order, a duplicate form submission, a delayed webhook and a manually created order.",
-                        ]}
-                    />
-
-                    <BlogHeader>How the integration is actually put together</BlogHeader>
-                    <BlogText>
-                        The engineering is not exotic, but every step is a decision that has to be written down before it
-                        can be priced. This is the sequence we work through on a build.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Capture ad click identifiers on landing. Meta's fbclid arrives on the URL and becomes the _fbc cookie; _fbp is the browser cookie Meta's own script sets. Persist both against the visitor so a purchase three days later can still carry them.",
-                            "Pick the system of record for each event. A paid order should be reported by whatever system knows the payment succeeded, usually the order database or the payment webhook, not a thank-you page that may never load.",
-                            "Fire the server event from that system, with the event ID, event time, action source and the customer-information parameters the consent state permits.",
-                            "Normalize and hash the match keys before sending. Meta requires SHA-256 hashing for email, phone, name, city and similar fields, with trimming and lower-casing applied first. Get the normalization wrong and the hash will simply never match.",
-                            "Handle the hosted-checkout handoff deliberately. Stripe, Square, Calendly and CRM-hosted forms move the buyer off your domain, which is exactly where a browser-only pixel loses sight of the conversion. A server event from the payment record covers that hop.",
-                            "Decide what happens to offline, phone and manually created orders. They can be sent, but they arrive without _fbc, _fbp or UTM values, so plan for weaker matching rather than pretending it is equivalent.",
-                            "Wire up retries, dead-letter logging and an alert for a drop in accepted events, then name the person who owns that alert.",
-                        ]}
-                    />
-                    <BlogText>
-                        None of this recovers a user who opted out, and none of it repairs an attribution gap on its own.
-                        It changes how the events you are permitted to send get delivered and matched, which is a
-                        measurement change, not a demand-generation one.
+                        This is also why published price ranges for &ldquo;setting up the Conversions API&rdquo;
+                        disagree so much: they mix a free toggle and a custom build into one number. We don&apos;t
+                        publish a market range for that reason. Find out which route you need before you accept any
+                        figure, including ours.
                     </BlogText>
 
-                    <BlogHeader>Match keys are what move Event Match Quality</BlogHeader>
+                    <BlogHeader id="gateway">What the Conversions API Gateway costs</BlogHeader>
                     <BlogText>
-                        Event Match Quality reflects how much usable customer information travels with an event. One
-                        hashed email is thin. Email plus _fbp, IP and user agent is better. Email plus _fbc, _fbp, IP,
-                        user agent and campaign parameters is better again. That single mechanism explains most of the
-                        variation you will see between events on the same account.
-                    </BlogText>
-                    <InsightBox variant="info" label="The mechanism, without the dashboard">
-                        We previously illustrated this with a screenshot of our own order-level monitoring view. It has
-                        been removed because the customer column was not adequately redacted, and no marketing point is
-                        worth publishing customer names. The pattern it showed is simple enough to state: orders carrying
-                        only an email address estimate lower than orders carrying an email plus _fbc, _fbp, IP address,
-                        user agent and UTM values. More signals present at the moment of the event, higher the match
-                        quality. You can observe the same thing in your own data without anyone else seeing it.
-                    </InsightBox>
-
-                    <BlogHeader>What the Panda Patches screenshot shows</BlogHeader>
-                    <figure className="my-8 overflow-hidden rounded-2xl border border-stone-200 bg-stone-50">
-                        <Image
-                            src="/blog-images/capi-conversions-lift-10pct.jpeg"
-                            alt="Owner-provided Panda Patches Meta Events Manager screenshot showing a seven-day Lead comparison and Lead Event Match Quality"
-                            width={1600}
-                            height={900}
-                            className="h-auto w-full"
-                        />
-                        <figcaption className="p-4 text-sm leading-relaxed text-stone-600">
-                            Founder-affiliated first-party screenshot. Panda Patches is owned and operated by
-                            PandaCodeGen co-founder Imran Raza Ladhani, so this is not independent client proof. The
-                            visible interface reports about 10.4% more Lead events through Conversions API alongside the
-                            pixel for a displayed seven-day view and shows Lead Event Match Quality of 9.0/10. The
-                            capture year is not visible in the image. This is one account over one short window, a
-                            change in what the platform reports rather than evidence of more leads occurring, and it is
-                            not a forecast, benchmark or audited experiment.
-                        </figcaption>
-                    </figure>
-                    <BlogText>
-                        The same view shows Event Match Quality per event on that account: Lead 9.0/10, Initiate
-                        checkout 8.8, Contact 8.6, Purchase 6.7 and PageView 6.2. The spread is instructive rather than
-                        impressive. Lead events carry a form submission with identifiable fields. PageView is anonymous
-                        traffic with almost nothing to match against, so it caps low on any account and chasing that
-                        number is wasted effort. Purchase sits lower here because the account sends offline and
-                        manually created orders that arrive without click identifiers.
-                    </BlogText>
-                    <BlogText>
-                        Event Match Quality tells you one thing: how much customer detail you managed to send Meta for
-                        matching. A good score does not prove you have consent, that your own records are right, that
-                        events are not being counted twice, that attribution is correct, or that your campaigns are
-                        working any better. Check the events Meta accepted against your own system of record, and keep a
-                        note of the date, the filters you used, and what was live at the time.
+                        Meta describes the Conversions API Gateway as &ldquo;a self-serve configuration option in Events
+                        Manager&rdquo; and says &ldquo;the only cost of the Conversions API Gateway is the associated
+                        cloud resource or partner fees.&rdquo; You either run it in a cloud account your business owns
+                        (Meta lists AWS EKS, AWS ECS Express and Google Cloud) or pay a partner to host it. Stape, one
+                        such host, lists its Meta CAPI Gateway from $8 per pixel per month billed annually, with a
+                        7-day free trial. Meta also notes that if you only need to send website events, its one-click
+                        setup does the job without you hosting anything. We read both pages on December 13, 2026;
+                        check them again before you buy, because the prices and options change.
                     </BlogText>
 
-                    <BlogHeader>Diagnose before you buy</BlogHeader>
+                    <BlogHeader id="price">What actually moves the price of a custom setup</BlogHeader>
                     <BlogText>
-                        Run this sequence before accepting any quote. It usually takes an afternoon and it either
-                        justifies the project or saves you the money.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Count the real conversions in your own system of record for a fixed period, by date and market. That number is the denominator for everything else.",
-                            "Compare it against what Events Manager reports for the same period and the same event, with the same attribution window and filters.",
-                            "Open the Diagnostics tab and read the actual warnings. Missing parameters, unhashed data, invalid event times and redundant purchase events are common and are usually implementation faults rather than a reason to buy anything.",
-                            "Segment the gap by path. Orders that completed on your own domain, orders that completed on a hosted checkout, and orders created by staff by phone or in person behave very differently.",
-                            "Check whether the events you are losing arrive with any click identifier at all. If they do not, server delivery will send them but will match them weakly.",
-                            "Only then decide what to build, and write the observed numbers into the scope so acceptance can be tested against them.",
-                        ]}
-                    />
-                    <figure className="my-8 overflow-hidden rounded-2xl border border-stone-200 bg-stone-50">
-                        <Image
-                            src="/blog-images/capi-tracked-vs-untracked.png"
-                            alt="Internal dashboard tiles showing tracked and untracked Conversions API events, with the untracked count annotated as missing fbc, fbp and UTM values"
-                            width={1589}
-                            height={583}
-                            className="h-auto w-full"
-                        />
-                        <figcaption className="p-4 text-sm leading-relaxed text-stone-600">
-                            Founder-affiliated evidence from the same Panda Patches account, shown in our own internal
-                            monitoring tool rather than Meta&apos;s interface. Of 36 events sent to Meta in the window
-                            displayed, 19 carried click identifiers and 17 did not, the untracked group being orders
-                            created without _fbc, _fbp or UTM values. This is the diagnostic split worth measuring on
-                            your own account. It is a very small sample from one account and the other tiles on this
-                            dashboard relate to that store&apos;s internal quote workflow, not to Conversions API.
-                        </figcaption>
-                    </figure>
-
-                    <BlogHeader>Direct, partner and gateway approaches</BlogHeader>
-                    <BlogText>
-                        Each route trades a different thing away. “No middleware subscription” is not the same as zero ongoing cost or no third party, because a direct integration still depends on Meta and on your own hosting, databases or queues. A native or partner integration reduces custom work and brings its own supported-event set and recurring charges. A gateway centralizes delivery and adds infrastructure you now operate.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "A native or partner integration may reduce custom work but introduces its own supported-event set, terms, data path and recurring charges.",
-                            "A gateway can centralize delivery while adding infrastructure, configuration and processor responsibilities.",
-                            "A direct integration offers implementation control but still uses Meta and hosting services and requires maintenance, monitoring and secure credential handling.",
-                        ]}
-                    />
-                    <BlogText>
-                        “No middleware subscription” is not the same as zero ongoing cost or no third party. The
-                        application still depends on Meta and its hosting, databases or queues. Compare current vendor
-                        terms, commercial-use permissions, included usage and support before accepting an option.
-                    </BlogText>
-
-                    <BlogHeader id="which-path">Which of the four paths is actually enough for you</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            There are four routes to a working Conversions API, and most published comparisons rank them
-                            by price. Price is the wrong sort order, because three of the four are cheap and the
-                            question that matters is which one still works for your setup. Ranked instead by what they
-                            can carry:
-                        </BlogText>
-
-                        <BlogList
-                            items={[
-                                "Meta's own one-click setup or a commerce partner integration, in Events Manager. Free, no infrastructure, and genuinely the right answer for a standard Shopify, WooCommerce, Wix or BigCommerce store sending standard events. If this covers you, stop here. Anything else is money spent on capability you will not use.",
-                                "A hosted CAPI gateway, such as Stape. You deploy Meta's packaged container on someone else's infrastructure for a monthly fee that scales with pixels or event volume. Reasonable when you want server-side delivery without operating a server, and when your events are still close to standard.",
-                                "Server-side Google Tag Manager, on your own cloud instance. Worth it mainly when you are already running server-side GTM for other destinations, because then Meta is one more tag rather than a new system. On its own, for Meta only, you are renting and maintaining infrastructure to solve a problem the free path may already solve.",
-                                "A direct integration written against your own system of record. The only route that fits when the conversion is not a standard ecommerce event, when the value is calculated after the fact, when refunds and cancellations must flow back, or when the event lives in a CRM or ERP rather than a checkout.",
-                            ]}
-                        />
-
-                        <InsightBox variant="warning">
-                            The order above is also the order to try them in. The most common expensive mistake on this
-                            is not choosing the wrong vendor, it is <strong>buying a custom integration for a store
-                            whose events the free partner integration already supports.</strong> Before commissioning
-                            any work, open Events Manager and check whether your platform is on Meta&apos;s supported
-                            partner list and whether the events you care about are in its standard set. That check
-                            costs nothing and rules out the most expensive option first.
-                        </InsightBox>
-
-                        <BlogText>
-                            This also explains why our own number sits above the figure usually quoted for
-                            &ldquo;a developer to set up CAPI&rdquo;. A cheap integration ends when events start
-                            arriving. The scope below ends when deduplication has been tested against real traffic,
-                            match keys have been validated through Event Match Quality, consent behaviour has been
-                            proven, and acceptance evidence exists. Those are different deliverables, and the gap
-                            between them is where most of the disappointing CAPI projects live.
-                        </BlogText>
-                    </div>
-
-                    <BlogHeader>What actually moves the price</BlogHeader>
-                    <BlogText>
-                        {/* 8 Oct 2026: tier prices are starting points ("from"), per company-facts.ts; Scale has no published ceiling. */}
-                        A Conversions API integration sits in our Scale tier, from $5,000; our Starter and Growth tiers, from $1,500 and $3,500, do not include one. What moves a quote within Scale is scope rather than the platform. We will not print a market range we cannot stand behind. What we can give you is the set of
-                        variables that decide whether a build sits at the bottom or the top of whatever quote you are
-                        given, so you can push a vendor on the ones that apply to you.
+                        Scope moves the price, not the platform. These are the drivers to push any vendor on.
                     </BlogText>
                     <div className="responsive-stack-wrap my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="responsive-stack-table w-full min-w-[560px] border-collapse text-sm">
@@ -498,81 +278,126 @@ export default function MetaCAPISetupCostPage() {
                         </table>
                     </div>
 
-                    <BlogHeader>Who needs this, and who does not</BlogHeader>
+                    <BlogHeader id="full-setup">What does a full tracking setup include?</BlogHeader>
                     <BlogText>
-                        Plenty of sites are sold a Conversions API build they have no use for yet. The honest line runs
-                        roughly here.
+                        A full setup covers seven steps, from catching the ad click to naming who owns the alert. Each
+                        one is a decision that has to be written down before it can be priced. A product catalog feed
+                        for catalog ads is a separate piece of work, so scope it as its own line if you need one.
                     </BlogText>
+                    <BlogList
+                        items={[
+                            "Capture ad click identifiers on landing. Meta's fbclid arrives on the URL and becomes the _fbc cookie; _fbp is the browser cookie Meta's own script sets. Keep both against the visitor so a purchase three days later can still carry them.",
+                            "Pick the system of record for each event. A paid order should be reported by whatever knows the payment succeeded, usually the order database or the payment webhook, not a thank-you page that may never load.",
+                            "Fire the server event from that system, with the event ID, event time, action source and the customer details the consent state allows.",
+                            "Normalize and hash the match keys before sending. Meta requires SHA-256 hashing for email, phone, name, city and similar fields, with trimming and lower-casing first. Get the normalization wrong and the hash never matches.",
+                            "Handle hosted checkouts deliberately. Stripe, Square, Calendly and CRM-hosted forms move the buyer off your domain, which is where a browser-only pixel loses sight of the conversion. A server event from the payment record covers that hop.",
+                            "Decide what happens to phone and manually created orders. They can be sent, but they arrive without _fbc, _fbp or UTM values, so expect weaker matching.",
+                            "Set up retries, logging of failed sends and an alert when accepted events drop, then name the person who owns that alert.",
+                        ]}
+                    />
+
+                    <BlogHeader>Deduplication must be tested, not promised</BlogHeader>
                     <BlogText>
-                        <strong>It is worth scoping if</strong> you spend meaningfully on Meta ads every month, you take
-                        leads or payments online, and your conversion completes somewhere a browser script cannot
-                        reliably reach: a hosted checkout, a booking tool, a CRM-hosted form, a phone call, or an order
-                        your staff key in later.
+                        Meta&apos;s deduplication guide says the pixel&apos;s event ID must match the server&apos;s
+                        event_id and the event names must match, and that matching events sent to the same pixel
+                        &ldquo;within 48 hours&rdquo; are discarded after the first (read December 13, 2026). So test
+                        it rather than trusting a promise that nothing double-counts.
                     </BlogText>
+                    <BlogList
+                        items={[
+                            "Create the event ID at the business action, not once in the browser and again on the server, so both channels carry the same value.",
+                            "Send the same event name on both channels. A browser Purchase and a server purchase_completed won't deduplicate.",
+                            "Store the event ID against the order or lead. A retry hours later must reuse the original ID, not make a new one.",
+                            "Test the awkward paths: a refund, a canceled order, a duplicate form submission, a delayed webhook and a manually created order.",
+                        ]}
+                    />
+
+                    <BlogHeader>Match keys are what move Event Match Quality</BlogHeader>
                     <BlogText>
-                        <strong>You do not need this yet if</strong> you are not running paid Meta ads, if your spend is
-                        small enough that better-delivered events will not change a single budget decision you make, or
-                        if you have not yet fixed the plainer problems first. A broken pixel, an event that fires on the
-                        wrong element, a missing consent banner or a checkout nobody has tested will each distort your
-                        numbers more than browser loss does, and all of them are cheaper to fix. Reconcile against your
-                        own records first. If the gap is small, spend the money on the offer instead.
+                        Event Match Quality reflects how much usable customer information travels with an event. One
+                        hashed email is thin. Email plus _fbp, IP and user agent is better. Email plus _fbc, _fbp, IP,
+                        user agent and campaign parameters is better again. A good score tells you only that you sent
+                        Meta enough detail to match. It doesn&apos;t prove consent, correct records, no double-counting
+                        or better campaigns.
                     </BlogText>
+
+                    <BlogHeader id="worth-it">Is it worth setting up? Reconcile first</BlogHeader>
+                    <BlogText>
+                        Run this check before you accept any quote. It usually takes an afternoon, and it either
+                        justifies the project or saves you the money.
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Count the real conversions in your own system of record for a fixed period. That number is the yardstick for everything else.",
+                            "Compare it with what Events Manager reports for the same period and event, with the same attribution window and filters.",
+                            "Open the Diagnostics tab and read the warnings. Missing parameters, unhashed data and invalid event times are usually setup faults, not a reason to buy anything.",
+                            "Split the gap by path: orders on your own domain, orders on a hosted checkout, and orders your staff create by phone or in person.",
+                            "Only then decide what to build, and write the numbers you saw into the scope so the work can be tested against them.",
+                        ]}
+                    />
+                    <BlogText>
+                        <strong>It&apos;s worth scoping if</strong> you spend on Meta ads every month, you take leads or
+                        payments online, and your conversion finishes somewhere a browser script can&apos;t reliably
+                        reach: a hosted checkout, a booking tool, a CRM form, a phone call or an order your staff key in
+                        later. <strong>You don&apos;t need it yet if</strong> you aren&apos;t running Meta ads, your spend
+                        is too small for better data to change a budget decision, or the plainer problems aren&apos;t
+                        fixed: a broken pixel, an event on the wrong button, a missing consent banner or an untested
+                        checkout. Each of those distorts your numbers more than browser loss and costs less to fix.
+                    </BlogText>
+
+                    <BlogHeader id="checklist">One checklist for scoping, hiring and sign-off</BlogHeader>
+                    <BlogText>
+                        Use the same list to brief a vendor, compare quotes and accept the work. A vendor who can&apos;t
+                        answer these in writing is quoting a guess.
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Which events will be sent, from which system, and what record proves each one? Include refunds, cancellations and test orders.",
+                            "Which route (one-click, partner, gateway, server-side tagging or direct), and which processors and recurring charges come with it?",
+                            "Who holds the access token and the pixel or dataset, and do they stay in your business account if you part ways?",
+                            "How is each customer field sourced, normalized, permitted and sent, and what happens when someone withholds consent?",
+                            "Which deduplication tests will be shown in Test Events: refunds, retries, delayed events and manual orders?",
+                            "How closely must live events match your own records, over what period, before the work is accepted?",
+                            "Who gets the alert when events stop arriving, what support is included, and how are later changes priced?",
+                        ]}
+                    />
+
+                    <BlogHeader>An example from the founders&apos; own store</BlogHeader>
+                    <BlogText>
+                        Panda Patches is owned by PandaCodeGen co-founder Imran Raza Ladhani, so this isn&apos;t
+                        independent client proof. In our own monitoring tool, 19 of 36 events sent to Meta in one
+                        window carried click identifiers and 17 didn&apos;t; the 17 were orders created without _fbc,
+                        _fbp or UTM values. In Meta&apos;s Events Manager the same account showed Event Match Quality of
+                        9.0 for Lead, 8.8 for Initiate checkout, 8.6 for Contact, 6.7 for Purchase and 6.2 for PageView.
+                        Purchase sits lower because the store sends manual orders without click identifiers. Neither
+                        screenshot shows its capture year, so read them as one account&apos;s pattern, not a benchmark.
+                    </BlogText>
+                    <figure className="my-8 overflow-hidden rounded-2xl border border-stone-200 bg-stone-50">
+                        <Image
+                            src="/blog-images/capi-tracked-vs-untracked.png"
+                            alt="Internal dashboard tiles showing tracked and untracked Conversions API events, with the untracked count annotated as missing fbc, fbp and UTM values"
+                            width={1589}
+                            height={583}
+                            className="h-auto w-full"
+                        />
+                        <figcaption className="p-4 text-sm leading-relaxed text-stone-600">
+                            Founder-affiliated: Panda Patches, in our own monitoring tool. Capture year not shown. The
+                            other tiles relate to that store&apos;s quote workflow, not Conversions API.
+                        </figcaption>
+                    </figure>
 
                     <BlogHeader>How PandaCodeGen scopes the work</BlogHeader>
                     <BlogText>
-                        Conversions API can be included in an accepted Scale project starting at $5,000 when the signed
-                        scope names the required events, systems and acceptance tests. It is not automatically included
-                        in every project, and complex commerce, CRM, offline-event or multi-market requirements can
-                        change the price. The public tier is a starting point, not a quote.
+                        {/* 13 Dec 2026: tothbot asked for one tier sentence, repeated nowhere else on the page (the cost FAQ is the only other mention). */}
+                        A Conversions API integration sits in our Scale tier, from $5,000; Starter and Growth don&apos;t
+                        include one. A cheap setup ends when events start arriving. Ours ends when deduplication has
+                        been tested on real traffic, match keys have been checked in Event Match Quality, consent
+                        behavior is proven and the live events reconcile with your records. If the free route covers
+                        you, we&apos;ll tell you so. Payment is 30% at the start and 70% on delivery; see the{" "}
+                        <Link href="/pricing" className="text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link>.
                     </BlogText>
-                    <BlogText>
-                        For clarity on where it sits in the tiers: Starter from $1,500 and Growth from $3,500 do not
-                        include a Conversions API integration. {/* 8 Oct 2026: this said "Scale runs $5,000" and offered extras "at the upper end of Scale". Both came from the retired Scale price range (see retired-claims.json). Scale now starts at $5,000 with no published ceiling. */}
-                        Scale starts at $5,000, and an accepted scope at
-                        that tier is where the integration belongs. On larger Scale projects we can add event-quality
-                        and reconciliation monitoring you can read yourself, and fold ongoing measurement work into a
-                        retainer. See the <Link href="/pricing" className="text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> for the full breakdown.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "30% is due at onboarding and 70% at delivery under the accepted project terms.",
-                            "The client controls its business accounts and credentials when the agreed account model provides that access.",
-                            "Reusable internal tools and pre-existing code remain PandaCodeGen property; project deliverables and third-party licenses follow the signed terms.",
-                            "Support scope and duration follow the selected package and accepted agreement.",
-                        ]}
-                    />
 
-                    <BlogHeader>Questions to put to any vendor</BlogHeader>
-                    <BlogText>
-                        Ask these before signing, whoever you hire. A vendor who cannot answer them in writing is
-                        quoting a guess.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Which exact events will you send, from which system, and what is the authoritative record for each one?",
-                            "Who holds the access token and the pixel or dataset, and does it stay in our business account if we part ways?",
-                            "Does any third party sit in the data path, and if so, under whose contract and at what recurring cost?",
-                            "How is deduplication implemented, and what test will you show us that proves it works for refunds, retries and delayed events?",
-                            "What happens to events when a user withholds or withdraws consent, and how is that tested per region?",
-                            "What is the written acceptance test, what is the cure period if it fails, and what is included in support afterwards?",
-                            "What are we expected to maintain after handover, and what will alert us when events stop arriving?",
-                        ]}
-                    />
-
-                    <BlogHeader>What to check before signing off the work</BlogHeader>
-                    <BlogText>
-                        Ask the developer to demonstrate how duplicates, refunds and failures are handled. Compare live tracking with your business records over an agreed period, and check that customer permission is respected. The evidence below should show what was built, whether it passed the agreed tests and who maintains it after handover.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "A signed event matrix and data-flow diagram match the deployed implementation.",
-                            "Consent and suppression states are tested for each applicable region or user state.",
-                            "Browser and server examples appear in Test Events with expected fields and shared identity where required.",
-                            "Accepted production events reconcile to the system of record within a written tolerance and period.",
-                            "Duplicate, retry, failure, refund and test-record behavior is demonstrated.",
-                            "Secrets, access, monitoring, runbooks and change ownership are handed over as agreed.",
-                        ]}
-                    />
+                    <BlogFaq faqs={postFAQs} heading="Frequently asked questions" />
 
                     <BlogHeader>Primary sources</BlogHeader>
                     <ul className="my-6 list-disc space-y-3 pl-6 text-stone-700">
@@ -589,16 +414,14 @@ export default function MetaCAPISetupCostPage() {
                         <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
                         <h2 className="mb-3 text-3xl font-bold">Scope your tracking setup</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Bring your event list, platform, CRM or order system and current Meta diagnostics. We will
-                            identify the smallest responsible implementation and put the data path, acceptance and
-                            operating responsibilities into the scope.
+                            Bring your event list, platform, CRM or order system and current Meta diagnostics. We&apos;ll
+                            find the smallest setup that works and write the data path, acceptance tests and who runs it
+                            into the scope.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-bold text-white transition hover:bg-cognac/90">
                             Book a 15-min call <ArrowRight className="h-5 w-5" />
                         </CalModalButton>
                     </section>
-
-                    <BlogFaq faqs={postFAQs} heading="Frequently asked questions" />
 
                     <section className="mt-12">
                         <h2 className="mb-3 text-xl font-bold text-charcoal">Related reading</h2>

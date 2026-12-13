@@ -654,3 +654,14 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Directory-ranking and red-flag sections cut to one paragraph each, red flags link to website-developer-agency.
 - "Where PandaCodeGen may fit" moved to the end, before the closing CTA. FAQ schema 8/8. About 2,500 words.
 - After push: request indexing; judge over 90 days against 144 impressions; rerun the AI alternatives test on a stated date and report it as one test.
+
+
+## 2026-12-13 meta-conversions-api-setup-cost (batch 2 #10, tothbot round 1)
+- Baseline (12 Sep to 10 Dec): 186 impressions, 2 clicks, position 16.4. Indexed, last crawled 22 Nov. Top query "meta conversions api consultant" 13 at 20.5.
+- Title and H1 lead with the hire question: "Meta Conversions API Setup: Consultant, DIY and Cost". Opening says what a consultant does, what you get, and that Meta's one-click setup has no setup fees.
+- Meta facts reread 13 Dec on developers.facebook.com: one-click wording ("no code, configuration, or setup fees"), Gateway ("only cost ... cloud resource or partner fees", AWS EKS/ECS Express or GCP), dedup 48-hour window. The April 15 announcement quote couldn't be found and was removed. Stape Meta CAPI Gateway from $8 per pixel per month billed annually, read 13 Dec.
+- Merged the two routes sections into one, added a short Gateway H2, kept one "no market range" line, collapsed worksheet + vendor questions + sign-off into one checklist, new H2 "What does a full tracking setup include?".
+- Panda Patches screenshots demoted: the undated seven-day lift screenshot removed, the 19-of-36 figure and EMQ numbers kept in one labelled section, capture year stated as not visible.
+- Tier sentence in one place (scoping section) plus the cost FAQ. Offer above the FAQs, CTA at the end. FAQs 6 to 6 rewritten: cost, consultant or DIY, is it free, is it worth it, consent, pixel alone. FAQ schema 6/6. About 2,470 words, from 4,066.
+- Not done, needs Imran's OK (live tracking test rule): the dedup test in a Meta test dataset and the reconciliation table from the Panda Patches account.
+- After push: request indexing; judge over 90 days against 186 impressions. Check back 27 Dec and 10 Jan.
