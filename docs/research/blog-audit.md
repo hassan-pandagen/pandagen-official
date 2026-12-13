@@ -47,7 +47,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 7. website-redesign-cost: done 11 Dec
 8. webflow-migration-cost: done 12 Dec (both directions; owns "webflow migration cost")
 9. top-custom-web-development-agencies-usa-2026: done 12 Dec (shortlist + alternatives, 8 entries rechecked)
-10. meta-conversions-api-setup-cost
+10. meta-conversions-api-setup-cost: done 13 Dec (consultant-first, Meta facts reread, 6 FAQs)
 11. shopify-headless
 12. elementor-kills-seo
 13. webflow-user-accounts-sunset-date-2026 (check dates aren't stale)
