@@ -34,10 +34,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/services/backend-development', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-10-11' },
 
     // 2. Service Pillars
-    { path: '/services/wordpress', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-10-11' },
+    { path: '/services/wordpress', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
     { path: '/services/small-business-website-design', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
     { path: '/services/medical-website-design', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-11-14' },
-    { path: '/services/training-business-websites', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-11-14' },
+    { path: '/services/training-business-websites', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
     { path: '/services/wordpress-migration', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-10-11' },
     { path: '/services/ecommerce', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-10-11' },
     { path: '/services/ai-seo', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-10-11' },

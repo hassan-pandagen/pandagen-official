@@ -16,11 +16,12 @@ import { clusters } from "@/data/topical-map";
 const MONEY_ANCHOR: Record<string, string> = {
     "/services/wordpress-migration": "how we scope a WordPress migration",
     "/services/ecommerce": "how we scope a commerce build",
-    "/services/webflow": "how we scope a Webflow migration",
-    "/services/squarespace": "how we scope a Squarespace migration",
+    "/services/wordpress": "WordPress speed repair, monthly care and redesign",
+    "/services/webflow": "Webflow development, redesign and migration",
+    "/services/squarespace": "Squarespace design, redesign and migration",
     "/services/custom-engineering": "custom website and software development",
-    "/services/wix": "how we scope a Wix migration",
-    "/services/woocommerce": "how we scope a WooCommerce migration",
+    "/services/wix": "Wix design, redesign and migration",
+    "/services/woocommerce": "WooCommerce development, speed and migration",
     "/services/gohighlevel": "GoHighLevel website design and CRM integration",
     "/services/ai-seo": "our AI SEO, AEO and GEO services",
     "/partners": "how agency partnerships work",
@@ -36,6 +37,25 @@ const TRAINING_SERVICE_POSTS = new Set([
     "wordpress-plugin-security-2026", "divi-theme-slow", "gohighlevel-website-speed",
 ]);
 
+// 14 Dec 2026, service-page audit: these posts are for readers who want to keep WordPress
+// and fix it, so their service link goes to the WordPress page (speed repair, care, redesign)
+// and not to the migration page the rest of the WordPress hub points at.
+const MONEY_OVERRIDE: Record<string, string> = {
+    "divi-theme-slow": "/services/wordpress",
+    "elementor-kills-seo": "/services/wordpress",
+    "how-to-fix-slow-wordpress": "/services/wordpress",
+    "wordpress-plugin-security-2026": "/services/wordpress",
+    "wordpress-ai-security-risk-2026": "/services/wordpress",
+    "wordpress-traffic-drop-speed": "/services/wordpress",
+};
+
+// 14 Dec 2026: budget and ownership guides a small business owner reads before hiring.
+// Only one post linked to the small business page before this.
+const SMALL_BUSINESS_POSTS = new Set([
+    "how-much-does-a-website-cost", "website-monthly-running-cost", "do-you-own-your-website",
+    "how-long-does-a-custom-website-take", "is-it-cheaper-to-build-your-own-website",
+]);
+
 export default function TopicUpLink({ postId }: { postId: string }) {
     const hub = hubForPost(postId);
 
@@ -45,7 +65,7 @@ export default function TopicUpLink({ postId }: { postId: string }) {
     const parentLabel = hub ? hub.h1 : owned?.label;
     if (!parentHref || !parentLabel) return null;
 
-    const money = hub ? moneyHref(hub) : owned!.pillarHref!;
+    const money = MONEY_OVERRIDE[postId] ?? (hub ? moneyHref(hub) : owned!.pillarHref!);
     const moneyAnchor = MONEY_ANCHOR[money] ?? "what the service covers";
 
     // Sibling links are RelatedPosts' job, not this component's. Rendering two
@@ -80,6 +100,19 @@ export default function TopicUpLink({ postId }: { postId: string }) {
                 </Link>
                 .
             </p>
+            {SMALL_BUSINESS_POSTS.has(postId) && (
+                <p className="mt-3 leading-relaxed text-stone-700">
+                    Related service:{" "}
+                    <Link
+                        href="/services/small-business-website-design"
+                        className="inline-flex items-center gap-1 font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac"
+                    >
+                        small business website design and redesign
+                        <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
+                    </Link>
+                    .
+                </p>
+            )}
             {TRAINING_SERVICE_POSTS.has(postId) && (
                 <p className="mt-3 leading-relaxed text-stone-700">
                     Related service:{" "}

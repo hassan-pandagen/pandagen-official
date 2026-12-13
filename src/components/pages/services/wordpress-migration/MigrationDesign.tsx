@@ -66,7 +66,7 @@ const ownerQuotes = [
 
 const paths = [
   { label: "Start", title: "Build the WordPress site you need.", body: "If straightforward pages, forms and editing cover the job, we can build a WordPress site around that scope. You do not need a migration or a custom stack to get a useful site.", note: "Explore WordPress website builds", href: "/services/wordpress" },
-  { label: "Improve", title: "Fix the part slowing you down.", body: "An oversized image, a slow integration or a few unnecessary plugins may call for targeted work. We look at the cause before recommending a rebuild.", note: "Keep WordPress when it still serves the business." },
+  { label: "Improve", title: "Fix the part slowing you down.", body: "An oversized image, a slow integration or a few unnecessary plugins may call for targeted work. We look at the cause before recommending a rebuild.", note: "See WordPress speed repair and monthly care", href: "/services/wordpress" },
   { label: "Migrate", title: "Move when the structure holds you back.", body: "If publishing, checkout or operations depend on fragile plugins and manual handoffs, we can plan a replacement around the workflow you need.", note: "See how the move works", href: "#process" },
 ] as const;
 
@@ -83,7 +83,7 @@ export function WordPressMigrationPreview() {
       <div className={v.pathHead} style={{ top: `${96 + index * 82}px`, zIndex: 6 - index }}>
         <span>0{index + 1}.</span><h3>{path.title}</h3><span className={v.pathArrow} aria-hidden="true">↙</span>
       </div>
-      <div className={v.pathBody}><div><p className={v.pathLabel}>Path {String.fromCharCode(65 + index)} / {path.label}</p><p>{path.body}</p>{"href" in path ? <Link href={path.href} className={v.pathLink}>{path.note} ↗</Link> : <p className={v.pathNote}>{path.note}</p>}</div></div>
+      <div className={v.pathBody}><div><p className={v.pathLabel}>Path {String.fromCharCode(65 + index)} / {path.label}</p><p>{path.body}</p><Link href={path.href} className={v.pathLink}>{path.note} ↗</Link></div></div>
       {renderPath(index + 1)}
       {index === paths.length - 1 && <div className={v.pathTail} aria-hidden="true" />}
     </div>;

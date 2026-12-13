@@ -674,3 +674,26 @@ billing, Team annual contract), from the owner's screenshot of webflow.com/prici
 - Next refresh: dedup test on a separate Meta test dataset (Imran OK'd 13 Dec), and Events Manager's count for 10 Nov to 9 Dec.
 - 13 Dec, tothbot on the table: added "about 19%", what "accepted" does and doesn't prove, all 10 website orders carried an identifier, a plain method note (no table or column names), and the 5 unpaid orders excluded. No date bump. Judge over 90 days.
 - 13 Dec, tothbot round 3: 19.5% stated exactly; last column "No _fbc, _fbp or UTM" with a caption (founder-affiliated, one account, UTC, paid orders only, not "no customer data"); coverage sentence says identifier coverage, not match quality (EMQ not checked for these orders). After push: request indexing, judge over 90 days against 186 impressions on the consultant, free and worth-it queries.
+
+## 14 Dec 2026: service pages, batch 1 (audit first, then changes)
+
+Why: US search, 14 Nov to 11 Dec: all service pages together got 83 impressions; one blog post got 1,812. Buyer terms with real volume (seodata.dev, US, 14 Dec) point at service pages, not posts.
+
+Audit findings:
+- Buyer searches ("best next.js development agency", "headless commerce development services", redesign scoping) land on blog posts. Rule from now: one main term per page; where a post holds a buyer term, the service page takes a different one and the two link to each other.
+- Cluster links already come from data (topical-map.ts, hubs.ts, service-guides.ts, TopicUpLink). The gaps were in the direction of the link, not the amount: WordPress "keep and fix" posts sent readers to the migration page, and anchors for Webflow, Wix, Squarespace and WooCommerce said "migration" for pages that also sell design and redesign.
+- /services/wordpress was missing from the main menu.
+- Canonicals, sitemap entries and redirects are clean. /services/sanity-development is a permanent redirect to CMS development.
+
+Changes:
+- Small business page (e64bb2ed): title "Small Business Website Design & Redesign | From $1,500", redesign row and FAQ, links from three posts. Baseline 13 Sep to 11 Dec: 58 impressions, 0 clicks, position 9.1.
+- WordPress page: title "WordPress Speed Repair, Maintenance & Redesign"; speed repair (free audit, quoted to scope) and monthly care (from $500, takes outside sites) rows and FAQs. Owner confirmed both facts 14 Dec. Baseline: 14 impressions, position 7.8.
+- WordPress migration page: the "Improve" route now links to the WordPress page. Baseline: 219 impressions, position 39.5.
+- Training page: title "Class Registration & Booking System for Schools | From $10,000". Baseline: 5 impressions, position 49.4.
+- TopicUpLink: six WordPress keep-and-fix posts now point at /services/wordpress; five budget and ownership posts get a "Related service" link to the small business page; anchors match what each page sells.
+- Menu: "WordPress websites & care" (new) and "WordPress migration".
+- Next.js shortlist (ac98f16f): Clutch column kept, wording only.
+
+Not done, waiting on the owner: Webflow "agency" wording (evidence question), titles for the services index, ecommerce and backend pages (need each page's query list first), new pages (maintenance, redesign, nonprofit, Next.js development).
+
+Check back: 12 Jan 2027, US clicks and impressions on /services/* and enquiries.

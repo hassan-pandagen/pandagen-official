@@ -15,8 +15,10 @@ const path = "/services/training-business-websites";
 // "class booking system" 90; "training business website" and "training school booking system" 0.
 // The guide targets "class registration software", so this page takes "class booking system".
 const name = "Class Booking System for Training Schools";
-const title = `${name} | From $10,000`;
-const description = "Class booking systems and websites for training schools: online registration, Stripe payments, rosters, attendance and certificates. From $10,000, fixed in writing. See A Step Above Medical.";
+// 14 Dec 2026: "class registration" in the title; it is searched more than "class booking"
+// (seodata.dev, US: class registration software about 390 a month, class booking system about 90).
+const title = "Class Registration & Booking System for Schools | From $10,000";
+const description = "Class registration and booking systems for training schools: online registration, Stripe payments, rosters, attendance and certificates. From $10,000, fixed in writing. See A Step Above Medical.";
 
 export const metadata: Metadata = {
   title,
