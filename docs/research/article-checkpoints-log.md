@@ -970,3 +970,17 @@ Later on 14 Dec:
 - 14 Dec, owner's browser review of /services/ai-automation: the section 02 heading ran to four lines beside a small paragraph. Heading shortened to "Still answering the same questions by hand?", and the paragraph beside section headings on service pages now scales from 17px to 20px on wide screens.
 - 14 Dec, owner: the italic PT Serif accent inside Anton headlines "isn't going with the flow". Under Anton (every page in the condensed shell: home, services, pricing, tools, blog) the emphasised words now take the headline face and keep their rust colour. One rule in HeadingEmphasis.module.css; pages set in Zodiak keep the italic. Not checked in a browser by me.
 - 14 Dec, owner's browser review: service page headlines wrapped to four lines on wide screens and left the right side empty. The hero headline's largest size drops from 6.6rem to 5rem so each of the two parts fits one line on most pages. Three long second lines shortened (redesign, nonprofit, training) and the CMS one. Seven pages had a highlight word that no longer appeared in the headline, so nothing was highlighted; each now names a phrase that is there. Not checked in a browser by me.
+
+## 14 Dec 2026: service page hero images no longer repeat the work image
+
+Seven service pages showed the same screenshot in the hero and in "See the work". Each hero now shows a different website, with a caption that says what it is. Work sections unchanged.
+
+- shopify: Saforne storefront preview (client, design preview)
+- ai-automation: Panda Patches CRM, orders by lead source (our own system; same system as the work image, different screen)
+- squarespace: NorthDeck Group homepage (independent client)
+- medical-website-design: medical practice concept, labelled as a concept and not a client project
+- website-maintenance: Ladies 4 Jesus (client, moved from WordPress)
+- landing-page-design: Emblematic Studio quote request page (client)
+- website-redesign: MyCustomPatches process section (independent client, moved from WordPress)
+
+Checks: tsc clean, unicode guard pass, all seven pages 200 with the new caption. Not checked: how the taller 1.6 ratio screenshots (NorthDeck, Emblematic) sit in the hero.

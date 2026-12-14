@@ -91,7 +91,7 @@ export const audienceServices: ServicePreview[] = [
     slug: "medical-website-design", name: "Medical websites", category: "Medical website design & development",
     title: "Medical website design.", accent: "For practices and clinics.",
     lead: `Help patients find the right treatment, meet your team and book or enquire. Your staff can update services, profiles and opening hours without waiting for a developer. Work directly with Hassan and Imran, with a fixed price in writing. Custom websites start at ${startingPrice("Starter")}.`,
-    image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, a live medical training client project", imageCaption: `Medical training client / A Step Above Medical / ${asam.status}`,
+    image: "/work/medical-template-hero.png", imageAlt: "Medical practice website demo homepage with treatment navigation", imageCaption: "Concept design / Medical practice website / Not a client project",
     problemTitle: "What should your website do for patients and staff?", problemIntro: "Start with the decisions a visitor makes: which treatment fits, how to book or enquire, and who they'll see. Then decide what your staff update themselves, and which tracking tags belong on which pages.",
     checks: [
       ["Services and treatments", "Plan a page for each treatment or service, with the questions patients ask before they book, plus provider bios and the insurance plans you accept."],
@@ -188,7 +188,7 @@ export const audienceServices: ServicePreview[] = [
     slug: "website-maintenance", name: "Website maintenance", category: "Website maintenance services",
     title: "Website maintenance services.", accent: "Updates, fixes and someone to ask.",
     lead: "Monthly website maintenance from $500, for sites we built and sites someone else built. The Website Care & SEO Plan covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. If you only want the upkeep, without the blog posts and SEO, we offer that for less. Every client gets a written report each month. You work directly with Hassan and Imran, and your domain, logins and code stay yours.",
-    image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, a client site on our maintenance plan", imageCaption: "Client website / A Step Above Medical / On our maintenance plan",
+    image: "/work/ladies-4-jesus-sections.png", imageAlt: "Ladies 4 Jesus community page with stories, devotionals and questions sections, a client website", imageCaption: "Client website / Ladies 4 Jesus / Moved from WordPress",
     problemTitle: "Who looks after your website right now?", problemIntro: "Many small business websites have nobody watching them after launch. These are the four things we check first on a site we're asked to take over. The first review is free and in writing.",
     checks: [
       ["Updates", "Which plugins, libraries or framework versions are behind, and which of them have published security fixes."],
@@ -244,7 +244,7 @@ export const audienceServices: ServicePreview[] = [
     slug: "landing-page-design", name: "Landing pages", category: "Landing page design services",
     title: "Landing page design services.", accent: "One page, built to get the enquiry.",
     lead: "Landing page design for ads, launches and single offers. We plan and build one page around one action: a call, a booking or a form. It's built mobile first and tested for speed, and the form is tested before your ads go live. The price is fixed in writing before work starts.",
-    image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, a client site built by PandaCodeGen", imageCaption: "Client website / A Step Above Medical / Rebuilt from WordPress",
+    image: "/work/emblematic-studio-quote-start.png", imageAlt: "Emblematic Studio start a project page asking for the product, a short note and contact details", imageCaption: "Client project / Emblematic Studio / Quote request page",
     problemTitle: "What should the page get a visitor to do?", problemIntro: "A landing page has one job. Before design starts we agree these four things, so the page isn't trying to do everything at once.",
     checks: [
       ["One offer", "What the page sells and who it's for, said in the first screen."],
@@ -290,7 +290,7 @@ export const audienceServices: ServicePreview[] = [
     slug: "website-redesign", name: "Website redesign", category: "Website redesign services",
     title: "Website redesign services.", accent: "A better site. Your search listings kept.",
     lead: `Website redesign services for businesses whose site looks dated, loads slowly or has stopped bringing enquiries. Before any design work, we list every page and address on the current site, so the pages Google already knows keep working. A redesign starts at ${startingPrice("Starter")}, whether we redesign the site where it is or rebuild it, with the price fixed in writing.`,
-    image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, rebuilt from WordPress", imageCaption: "Client website / A Step Above Medical / Rebuilt from WordPress",
+    image: "/work/mycustompatches-process.png", imageAlt: "MyCustomPatches process section with four production stages, a client site moved from WordPress", imageCaption: "Independent client / MyCustomPatches / Moved from WordPress",
     problemTitle: "What should the redesign fix?", problemIntro: "A redesign that only changes how the site looks can lose the traffic the old one earned. We check these four things first, and our free written check tells you what we found.",
     checks: [
       ["What already works", "The pages that bring calls and enquiries, and the addresses that rank. These are kept or redirected, never dropped."],
