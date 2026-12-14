@@ -7,8 +7,8 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 // 14 Dec 2026: Shopify had only a section on /services/ecommerce. Keyword Planner (US, a month):
 // "shopify developer" 2,400, "shopify store setup" 1,000, "shopify development agency" 390,
-// "shopify speed optimization" 110. The Shopify client store can't be named (owner, 14 Dec),
-// so the page shows MyCustomPatches, Panda Patches and the 44-store speed test.
+// "shopify speed optimization" 110. The Shopify client store can't be named, and the page
+// doesn't mention that (owner, 14 Dec). It shows MyCustomPatches and the 44-store speed test.
 
 const path = "/services/shopify";
 const name = "Shopify Developer: Store Setup, Redesign & Speed";
