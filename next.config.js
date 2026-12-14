@@ -166,6 +166,14 @@ const nextConfig = {
         destination: '/blog/shopify-slow-losing-sales',
         permanent: true,
       },
+      // Merged 15 Dec 2026: the SaaS pricing audit answered a finance question our buyers
+      // don't search (2 real impressions in 90 days, not indexed). Its collect-first, exit-check
+      // and realized-saving parts moved into the survivor, now aimed at custom CRM vs off-the-shelf.
+      {
+        source: '/blog/saas-software-pricing-audit-2026',
+        destination: '/blog/build-vs-buy-software-2026-cost-comparison',
+        permanent: true,
+      },
       // Panda CodeLab was taken off the portfolio on 30 Sep 2026 (owner's call).
       // Old links and search results land on the work index instead of a 404.
       {

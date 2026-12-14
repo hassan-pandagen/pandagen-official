@@ -61,9 +61,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "Sanity vs Supabase: CMS, backend or both?", href: "/blog/sanity-vs-supabase" },
     { title: "What a website and database cost each month", href: "/blog/website-monthly-running-cost" },
     { title: "Checks for an AI-built application", href: "/blog/ai-built-website-checklist" },
-    { title: "Build or buy software", href: "/blog/build-vs-buy-software-2026-cost-comparison" },
-    // 26 Oct 2026: contextual link for a buyer weighing a custom backend against SaaS seats.
-    { title: "Audit what your SaaS subscriptions cost", href: "/blog/saas-software-pricing-audit-2026" },
+    { title: "Custom CRM or off-the-shelf: a cost test", href: "/blog/build-vs-buy-software-2026-cost-comparison" },
   ],
   wordpress: [
     { title: "Why a Divi site is slow, and how to fix it", href: "/blog/divi-theme-slow" },
@@ -80,7 +78,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "What a $5,000 custom website includes", href: "/blog/custom-website-5000-whats-included" },
     { title: "Checks for a website built with AI tools", href: "/blog/ai-built-website-checklist" },
     { title: "Check that you own your website", href: "/blog/do-you-own-your-website" },
-    { title: "Compare building software with buying it", href: "/blog/build-vs-buy-software-2026-cost-comparison" },
+    { title: "Custom CRM or off-the-shelf: a cost test", href: "/blog/build-vs-buy-software-2026-cost-comparison" },
   ],
   ecommerce: [
     { title: "Shopify store speed optimization that works", href: "/blog/shopify-store-speed-optimization" },

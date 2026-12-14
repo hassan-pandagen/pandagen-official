@@ -274,9 +274,8 @@ export default function SaasPriceIncreases2026TrackerPage() {
                     <BlogText>
                         Do not apply one percentage to every Microsoft invoice. Export assigned licenses, identify the
                         exact SKU and Teams configuration, remove or reassign unused seats through the supported admin
-                        process, and compare the renewal quote with the official table and contract. The full method for
-                        that reconciliation is in our{" "}
-                        <Link href="/blog/saas-software-pricing-audit-2026" className="text-cognac hover:underline font-medium">software pricing audit walkthrough</Link>.
+                        process, and compare the renewal quote with the official table and contract. What to collect before you compare a renewal with a replacement is in our{" "}
+                        <Link href="/blog/build-vs-buy-software-2026-cost-comparison#collect-first" className="text-cognac hover:underline font-medium">custom CRM vs off-the-shelf cost test</Link>.
                     </BlogText>
 
                     <BlogQuote>
@@ -344,8 +343,8 @@ export default function SaasPriceIncreases2026TrackerPage() {
                         ]}
                     />
                     <BlogText>
-                        Once the tracker holds those fields, it feeds directly into the review steps in our{" "}
-                        <Link href="/blog/saas-software-pricing-audit-2026" className="text-cognac hover:underline font-medium">eight-step SaaS pricing audit</Link>.
+                        Once the tracker holds those fields, it feeds the worksheet in our{" "}
+                        <Link href="/blog/build-vs-buy-software-2026-cost-comparison#scenarios" className="text-cognac hover:underline font-medium">build-or-buy cost test</Link>.
                     </BlogText>
 
                     <BlogHeader>Match the response to the type of change</BlogHeader>

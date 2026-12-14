@@ -374,7 +374,7 @@ export const clusters: Cluster[] = [
     entityIds: ['saas-cost', 'custom-engineering'],
     relatedClusterIds: ['custom', 'migration', 'agency'],
     postIds: [
-      'saas-price-increases-2026-tracker', 'saas-software-pricing-audit-2026',
+      'saas-price-increases-2026-tracker',
       'how-much-does-a-website-cost', 'website-redesign-cost', 'website-rebuild-cost-2026',
       // 30 Nov 2026: moved from the agency hub; its readers are buyers choosing a developer.
       'cheap-web-developer',

@@ -1,0 +1,10 @@
+vendor,plan,published_price_usd,unit,billing_note,one_time_fee_on_page,source_url,read_date,note
+HubSpot,Sales Hub Starter,7,seat per month,"Page says ""Starts at $7/mo/seat""; a second figure of $20 is shown beside it and the page does not say which billing term each belongs to",none stated,https://www.hubspot.com/pricing/sales,2026-12-15,
+HubSpot,Sales Hub Professional,90,seat per month,annual commitment; $100 shown beside it,"$1,500 required one-time Professional Onboarding",https://www.hubspot.com/pricing/sales,2026-12-15,
+HubSpot,Sales Hub Enterprise,150,seat per month,term not stated,"$3,500 required one-time Enterprise Onboarding",https://www.hubspot.com/pricing/sales,2026-12-15,
+Salesforce,Starter Suite,25,user per month,billed monthly or annually,none stated,https://www.salesforce.com/sales/pricing/,2026-12-15,page text was cut off before the end
+Salesforce,Pro Suite,100,user per month,billed annually,none stated,https://www.salesforce.com/sales/pricing/,2026-12-15,page text was cut off before the end
+HighLevel,Starter,97,account per month,unlimited users,none stated,https://www.gohighlevel.com/pricing,2026-12-15,
+HighLevel,Unlimited,297,account per month,unlimited users,none stated,https://www.gohighlevel.com/pricing,2026-12-15,
+Pipedrive,,,,,,https://www.pipedrive.com/en/pricing,2026-12-15,page refused the request (403); not used
+Zoho CRM,,,,,,https://www.zoho.com/crm/zohocrm-pricing.html,2026-12-15,plan prices not in the page text; not used

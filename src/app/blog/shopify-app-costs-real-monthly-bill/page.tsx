@@ -331,10 +331,7 @@ export default function ShopifyAppCostsPage() {
                     <BlogText>
                         Start with twelve months of Shopify bills, card statements and vendor invoices. Record the app,
                         account owner, billing channel, currency, tax, interval, base fee, metered unit, overage and
-                        renewal date. A public App Store price isn&apos;t evidence of what your store paid. The same register
-                        method works across the rest of the stack, and{" "}
-                        <Link href="/blog/saas-software-pricing-audit-2026" className={sourceLinkClass}>our software pricing audit walkthrough</Link>{" "}
-                        sets out the columns in more detail.
+                        renewal date. A public App Store price isn&apos;t evidence of what your store paid.
                     </BlogText>
                     <BlogList
                         items={[
@@ -433,8 +430,8 @@ export default function ShopifyAppCostsPage() {
                         appear on the Shopify bill. Check card and bank records, team email, password management and
                         procurement systems. Confirm which workspace and subscription it is before anyone cancels it. Once you have the
                         full list,{" "}
-                        <Link href="/blog/saas-software-pricing-audit-2026" className={sourceLinkClass}>our method for auditing a software bill</Link>{" "}
-                        is the next step.
+                        <Link href="/blog/build-vs-buy-software-2026-cost-comparison" className={sourceLinkClass}>our build-or-buy cost test</Link>{" "}
+                        is the next step for any tool you are thinking of replacing.
                     </BlogText>
                     <InsightBox variant="info" label="What uninstalling does and doesn't cancel">
                         Shopify&apos;s own documentation states: &ldquo;Uninstalling a paid app cancels future recurring
