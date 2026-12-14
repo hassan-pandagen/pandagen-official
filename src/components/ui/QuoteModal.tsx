@@ -390,6 +390,11 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                           ? "Hassan or Imran usually replies within one business day."
                           : "A founder replies, usually within one business day. Every message gets an answer, whether or not it turns into a quote."}
                       </p>
+                      {!writtenCheck && (
+                        <p className="text-center text-sm leading-6 text-stone-700">
+                          Projects from $5,000 can be paid over up to six months. Same total, no interest. <a href="/pricing#questions" className="font-medium underline underline-offset-2 hover:text-cognac">How the payment plan works</a>
+                        </p>
+                      )}
                       <p className="text-center text-xs leading-5 text-stone-500">
                         We use your details to reply to your message. Read our <a href="/privacy" className="font-medium underline underline-offset-2 hover:text-cognac">privacy notice</a>. If you need to share files, we can arrange that by email.
                       </p>

@@ -254,6 +254,7 @@ export default function ContactPageClient() {
                       {isSubmitting ? "Sending…" : "Send your message"} <Send className="h-4 w-4" aria-hidden="true" />
                     </button>
                     <p className="mt-3 text-center text-xs leading-5 text-stone-500">A founder replies, usually within one business day. Every message gets an answer, whether or not it turns into a quote.</p>
+                    <p className="mt-3 text-center text-sm leading-6 text-stone-700">Projects from $5,000 can be paid over up to six months. Same total, no interest. <Link href="/pricing#questions" className="font-medium underline underline-offset-4 hover:text-cognac">How the payment plan works</Link></p>
                   </div>
                   <p className="text-center text-xs leading-5 text-stone-500">We use your details to reply to your message. <Link href="/privacy" className="underline underline-offset-4 hover:text-cognac">Privacy notice</Link></p>
                 </form>
