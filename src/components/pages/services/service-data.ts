@@ -105,7 +105,7 @@ export const servicePreviews: ServicePreview[] = [
   {
     slug: "custom-engineering", bookCall: true, name: "Custom software", category: "Custom CRM & software development",
     relatedService: { name: "Backend development for CRMs and portals", href: "/services/backend-development" },
-    title: "Custom software development.", accent: "Built around how you already work.",
+    title: "Custom CRM development.", accent: "Built around how you already work.",
     lead: "Custom software for small businesses that have outgrown spreadsheets and off-the-shelf tools. We build the custom CRM system, customer portal, logins and workflows your team needs, around how you already work, and connect them to your website. A Step Above Medical went from payment links sent by hand to online booking, automatic emails and a staff portal.",
     image: "/work/a-step-above-medical-portal-classes.png", imageAlt: "A Step Above Medical operations portal class schedule", imageCaption: "Live project / A Step Above Medical / Pre-launch capture",
     problemTitle: "Paying for tools that don't fit, and still retyping everything?", problemIntro: "Most small teams stitch together a CRM, a booking app, spreadsheets and an inbox, then copy the same record between them. We start with one real job: the records people retype, the approvals they wait on and what customers ask for. That job becomes the first release.",
@@ -129,7 +129,7 @@ export const servicePreviews: ServicePreview[] = [
   {
     slug: "ecommerce", name: "E-commerce", category: "Ecommerce website development",
     relatedService: { name: "WooCommerce development services", href: "/services/woocommerce" },
-    title: "Ecommerce website development.", accent: "Shopify, WooCommerce or custom.",
+    title: "Ecommerce website design and development.", accent: "Shopify, WooCommerce or custom.",
     lead: "Build a new online store, fix the one you run, or move it to Shopify or a custom storefront without losing the product pages Google already knows. We plan products, checkout and orders together, map every old product and collection URL to its new address, and test real orders before launch. Every build includes the AI-search setup: answer-first product and policy pages with structured data.",
     // Lead with the live founder-affiliated commerce build; the work section retains independent client evidence.
     image: "/work/panda-patches.png", imageAlt: "Panda Patches live custom storefront connected to checkout and order management", imageCaption: "Live storefront / Panda Patches / Founder-affiliated",

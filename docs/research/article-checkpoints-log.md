@@ -932,3 +932,9 @@ Later on 14 Dec:
 - New FAQs, all from facts already published: small business page (designers or developers, packages, average cost), redesign page (what to ask a redesign agency), AI SEO page (what AEO is, ChatGPT SEO, regular SEO plans), WordPress migration page (migration from other platforms). CRM page lead says "custom CRM system"; its eyebrow is now "Custom CRM & software development".
 - Blog link box (TopicUpLink): the link text to the migration, ecommerce, CRM and AI SEO pages now uses the searched phrase in place of "how we scope a ...". Six more posts point at a service page (four at Next.js development, including nextjs-hosting-zero-cost with 11,454 impressions; one at redesign; one at AI SEO). Two more posts point at the small business page.
 - Checked: tsc, unicode guard, link guard (96 posts), assistant and catalog tests, FAQ schema matches the page on all five service pages. Not checked: pages in a browser, a production build. Recheck Search Console around 11 Jan 2027.
+
+## 14 Dec 2026: H1s matched to page titles
+
+- Checked every service page's URL, title and H1 against its target phrase. Two H1s didn't match their titles: /services/custom-engineering said "Custom software development." under a title about custom CRM development, and /services/ecommerce left out "design". Now "Custom CRM development." and "Ecommerce website design and development."
+- Search Console, 14 Sep to 12 Dec: /services/ecommerce showed only for our own name, so no ranking depends on its current wording.
+- Open, owner's call: a separate /services/shopify page, and renaming /services/custom-engineering to a CRM address with a redirect.
