@@ -187,7 +187,7 @@ export const audienceServices: ServicePreview[] = [
     // plan takes sites built by someone else, and hosting is included only when we host.
     slug: "website-maintenance", name: "Website maintenance", category: "Website maintenance services",
     title: "Website maintenance services.", accent: "Updates, fixes and someone to ask.",
-    lead: "Monthly website maintenance from $500, for sites we built and sites someone else built. The Website Care & SEO Plan covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. It's care plus content in one plan. Every client gets a written report each month. You work directly with Hassan and Imran, and your domain, logins and code stay yours.",
+    lead: "Monthly website maintenance from $500, for sites we built and sites someone else built. The Website Care & SEO Plan covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. If you only want the upkeep, without the blog posts and SEO, we offer that for less. Every client gets a written report each month. You work directly with Hassan and Imran, and your domain, logins and code stay yours.",
     image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, a client site on our maintenance plan", imageCaption: "Client website / A Step Above Medical / On our maintenance plan",
     problemTitle: "Who looks after your website right now?", problemIntro: "Many small business websites have nobody watching them after launch. These are the four things we check first on a site we're asked to take over. The first review is free and in writing.",
     checks: [
@@ -199,12 +199,16 @@ export const audienceServices: ServicePreview[] = [
     detailsTitle: "What the Website Care & SEO Plan covers.", detailsIntro: "One plan, from $500 a month. Your written scope lists what's included for your site.",
     details: [
       ["Updates and security", "We watch for security advisories that affect your site, apply the relevant updates, test what the update touched and tell you what changed. We coordinate with your hosting provider when needed."],
-      ["Fixes and support", "Bugs and small problems are fixed as they come up, and you can ask the founders questions directly. The plan includes 2 developer hours a month. New pages and features are quoted separately."],
+      // 14 Dec 2026, owner: response times are our standard support terms; month to month with 30 days' notice;
+      // weekly backups, daily backups with automatic restore at extra charge; a broken update is rolled back and fixed free.
+      ["Fixes and support", "Bugs and small problems are fixed as they come up, and you can ask the founders questions directly. Support runs 9 to 5 US Eastern time. Urgent problems are acknowledged within 1 hour in those hours and within 4 hours outside them. The plan includes 2 developer hours a month for small changes. New pages and features are quoted separately."],
+      ["Backups", "We back the site up every week. Daily backups with automatic restore can be set up for an extra charge."],
+      ["Maintenance only", "If you only want updates, security patches, fixes and support, without the blog posts and SEO, we offer that for less. Ask us for the price for your site."],
       ["Content and on-page SEO", "4 blog posts a month, each approved by you before it goes live, plus on-page SEO and upkeep of the AI-search setup."],
       ["A report every month", "Every client gets a written report each month: what we updated and fixed, and how the site is doing in Google search. If you want something else tracked and it's simple to add, we add it."],
       ["Hosting", "Hosting is included when we host the site. If it stays on your own host, we agree in writing what takes hosting's place in the plan, or lower the price. Hosting moves to an account in your name on request or when the engagement ends."],
       ["Sites we didn't build", "We take them, on WordPress or another platform. We review the site first and list what we're taking on: the platform, theme or code, plugins, backups and logins. You see that list before you commit."],
-      ["No lock-in", "No build requires a plan, and your site keeps working without one. While you're on a plan you still have your own copy of the code, documentation and accounts."],
+      ["No lock-in", "Plans run month to month, and you can cancel with 30 days' notice. No build requires a plan, and your site keeps working without one. While you're on a plan you still have your own copy of the code, documentation and accounts."],
       ["Adding Google Ads", "The SEO + Google Ads Plan, from $1,300 a month, adds Google Ads management. Ad spend is paid to Google directly, and you approve every ad change."],
     ],
     workTitle: "One month of care for a training school.", workIntro: "On 30 November 2026 we sent A Step Above Medical a 10-page report under its maintenance plan. It covered four things: the 10 business listings we set up, how the site was doing in Google search, a review of the Google Business Profile with a fix for each problem, and that month's security work, which was a Next.js security patch on the website and the booking portal, library updates and 15 new automated tests. Their Search Console showed 153 unpaid Google clicks in September (30 days) and 685 in 1 to 28 November (28 days). The site was rebuilt and relaunched on 20 October, between the two, so the rise isn't the plan's doing alone.",
@@ -423,6 +427,9 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["Is hosting included in the maintenance plan?", "Yes, when we host the site. If it stays on your own host, we agree in writing what takes hosting's place in the plan, or we lower the monthly price."],
     ["Do I need a maintenance plan after you build my website?", "No. No build requires a plan, and the site keeps working without one. Bugs in the work we delivered stay covered. The plan is for owners who want updates, content and SEO handled every month."],
     ["Do you maintain WordPress websites?", "Yes. We update the core, theme and plugins, check backups and fix what breaks. If the site is slow, we audit it free and tell you what we'd change before you pay anything; that repair is quoted to scope."],
+    ["Is there a contract, and how do I cancel?", "Plans run month to month. You can cancel with 30 days' notice, and the site stays yours."],
+    ["What do the 2 developer hours cover?", "Small fixes and changes, such as a new section on a page or a change to a form. If a request needs more than 2 hours, we quote the extra before doing it. Upkeep of the AI-search setup doesn't use those hours."],
+    ["What happens if an update breaks my site?", "We roll the update back and fix the problem at no charge. We test what each update touches before and after applying it, and the monthly report lists every update we made."],
     ["What happens if I stop the plan?", "The site stays yours and keeps working. You already hold your own copy of the code, documentation and accounts. If we host the site, hosting moves to an account in your name."],
   ],
   "small-business-website-design": [
