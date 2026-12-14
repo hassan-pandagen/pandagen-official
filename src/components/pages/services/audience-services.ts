@@ -202,7 +202,10 @@ export const audienceServices: ServicePreview[] = [
       // 14 Dec 2026, owner: response times are our standard support terms; month to month with 30 days' notice;
       // weekly backups, daily backups with automatic restore at extra charge; a broken update is rolled back and fixed free.
       ["Fixes and support", "Bugs and small problems are fixed as they come up, and you can ask the founders questions directly. Support runs 9 to 5 US Eastern time. Urgent problems are acknowledged within 1 hour in those hours and within 4 hours outside them. The plan includes 2 developer hours a month for small changes. New pages and features are quoted separately."],
-      ["Backups", "We back the site up every week. Daily backups with automatic restore can be set up for an extra charge."],
+      // Sources read 14 Dec 2026: supabase.com/docs/guides/platform/backups ("Pro Plan projects can access the last 7 days of daily backups",
+      // "Database backups do not include objects you store via the Storage API"); developers.cloudflare.com/d1/reference/time-travel/
+      // ("up to 30 days in the past (Workers Paid plan)").
+      ["Backups", "We back the site up every week. Daily backups with automatic restore can be set up for an extra charge. The database services add their own: on Supabase's Pro plan, Supabase keeps daily database backups for 7 days (files in storage aren't part of them), and Cloudflare's D1 database can be restored to any minute in the last 30 days on the Workers Paid plan. We read both providers' documentation on 14 December 2026."],
       ["Maintenance only", "If you only want updates, security patches, fixes and support, without the blog posts and SEO, we offer that for less. Ask us for the price for your site."],
       ["Content and on-page SEO", "4 blog posts a month, each approved by you before it goes live, plus on-page SEO and upkeep of the AI-search setup."],
       ["A report every month", "Every client gets a written report each month: what we updated and fixed, and how the site is doing in Google search. If you want something else tracked and it's simple to add, we add it."],
