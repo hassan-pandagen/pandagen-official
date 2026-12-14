@@ -33,6 +33,7 @@ const serviceGroups = [
       ["wix", "Wix websites", "Fix layout issues, redesign the site or plan a migration."],
       ["squarespace", "Squarespace websites", "Improve the site and its forms, scheduling or content."],
       ["webflow", "Webflow websites", "Redesign your site, simplify editing or move platforms."],
+      ["shopify", "Shopify stores", "Set up a store, redesign the theme, speed it up or move in."],
       ["woocommerce", "WooCommerce stores", "Investigate checkout, improve the store or plan a move."],
       ["gohighlevel", "GoHighLevel websites", "Replace your website and keep the GoHighLevel CRM."],
     ],

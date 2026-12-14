@@ -31,6 +31,7 @@ const services = [
   { href: "/services/wix", text: "Wix Migration" },
   { href: "/services/squarespace", text: "Squarespace Migration" },
   { href: "/services/webflow", text: "Webflow Migration" },
+  { href: "/services/shopify", text: "Shopify Developer" },
   { href: "/services/woocommerce", text: "WooCommerce Migration" },
   { href: "/services/gohighlevel", text: "GoHighLevel" },
 ];

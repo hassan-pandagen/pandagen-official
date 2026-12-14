@@ -16,6 +16,7 @@ import { clusters } from "@/data/topical-map";
 const MONEY_ANCHOR: Record<string, string> = {
     "/services/wordpress-migration": "WordPress and website migration services",
     "/services/ecommerce": "ecommerce website design and development",
+    "/services/shopify": "Shopify developer services: store setup, redesign and speed",
     "/services/wordpress": "WordPress speed repair, monthly care and redesign",
     "/services/webflow": "Webflow development, redesign and migration",
     "/services/squarespace": "Squarespace design, redesign and migration",
@@ -47,6 +48,14 @@ const MONEY_OVERRIDE: Record<string, string> = {
     "wordpress-plugin-security-2026": "/services/wordpress",
     "wordpress-ai-security-risk-2026": "/services/wordpress",
     "wordpress-traffic-drop-speed": "/services/wordpress",
+    // 14 Dec 2026: Shopify posts point at the new Shopify page.
+    "shopify-store-speed-optimization": "/services/shopify",
+    "shopify-app-costs-real-monthly-bill": "/services/shopify",
+    "shopify-dawn-theme-slow": "/services/shopify",
+    "shopify-plus-still-slow": "/services/shopify",
+    "shopify-slow-losing-sales": "/services/shopify",
+    "shopify-headless": "/services/shopify",
+    "shopify-stocky-sunset-date-2026": "/services/shopify",
 };
 
 // 14 Dec 2026: budget and ownership guides a small business owner reads before hiring.

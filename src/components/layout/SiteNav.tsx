@@ -66,6 +66,7 @@ const buying = [
 ];
 
 const platformOptions = [
+  { name: "Shopify stores", href: "/services/shopify" },
   { name: "WooCommerce stores", href: "/services/woocommerce" },
   { name: "Wix websites & migration", href: "/services/wix" },
   { name: "Squarespace websites & migration", href: "/services/squarespace" },

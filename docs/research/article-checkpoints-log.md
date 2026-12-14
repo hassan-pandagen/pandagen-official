@@ -938,3 +938,10 @@ Later on 14 Dec:
 - Checked every service page's URL, title and H1 against its target phrase. Two H1s didn't match their titles: /services/custom-engineering said "Custom software development." under a title about custom CRM development, and /services/ecommerce left out "design". Now "Custom CRM development." and "Ecommerce website design and development."
 - Search Console, 14 Sep to 12 Dec: /services/ecommerce showed only for our own name, so no ranking depends on its current wording.
 - Open, owner's call: a separate /services/shopify page, and renaming /services/custom-engineering to a CRM address with a redirect.
+
+## 14 Dec 2026: /services/shopify
+
+- Keyword Planner (US, a month): shopify developer 2,400; shopify store setup 1,000; shopify development agency 390; shopify speed optimization 110. Shopify had only a section on /services/ecommerce, which showed in Search Console for our own name and nothing else. Owner chose a separate page over renaming the ecommerce page.
+- The Shopify store we built can't be named (owner, 14 Dec: the client didn't allow it). The page says so in the work section and in one FAQ, shows MyCustomPatches and Panda Patches, and states that neither runs on Shopify. Other claims restate the ecommerce page and the published prices.
+- Registered in the nav, footer, services index and groups, sitemap, OG cards, llms.txt and markdown paths. Seven Shopify posts now point their service link at the new page.
+- Checked: tsc, unicode guard, link guard, deadcode unchanged, assistant and catalog tests, page and markdown version 200, FAQ schema 10 of 10. Not checked: the page in a browser, a production build. Owner to request indexing after the push.

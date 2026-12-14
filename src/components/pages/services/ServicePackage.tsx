@@ -45,7 +45,7 @@ const PLATFORM_MOVE_PARTS: Readonly<Record<string, [string, string]>> = {
 };
 
 const SWAPS: Readonly<Record<string, Readonly<Record<string, [string, string]>>>> = {
-  ecommerce: STORE_PARTS, woocommerce: STORE_PARTS, "nonprofit-website-design": NONPROFIT_PARTS, wordpress: WORDPRESS_PARTS, "website-redesign": REDESIGN_PARTS,
+  ecommerce: STORE_PARTS, shopify: STORE_PARTS, woocommerce: STORE_PARTS, "nonprofit-website-design": NONPROFIT_PARTS, wordpress: WORDPRESS_PARTS, "website-redesign": REDESIGN_PARTS,
   wix: PLATFORM_MOVE_PARTS, squarespace: PLATFORM_MOVE_PARTS,
 };
 

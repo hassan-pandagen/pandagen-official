@@ -159,6 +159,11 @@ const staticPages: Record<string, StaticOgContent> = {
     label: "Wix service",
     description: "Improve your Wix site or move to a custom website with a Sanity editor your team can use. Plan content, forms, integrations and URL redirects.",
   },
+  "/services/shopify": {
+    title: "Shopify Developer: Setup, Redesign & Speed",
+    label: "Shopify service",
+    description: "Shopify store setup, theme redesign, speed optimization and migration, with every old URL redirected and real orders tested.",
+  },
   "/services/woocommerce": {
     title: "WooCommerce Development, Speed & Migration",
     label: "Woocommerce service",
