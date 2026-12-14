@@ -826,3 +826,10 @@ Later on 14 Dec:
 - Refund line now the standard wording. Vercel Pro price carries its read month.
 - Hero says what this service doesn't do: host-to-host moves and WordPress builds or fixes sit on /services/wordpress. Host FAQ fixed (stray colon) and says the same.
 - FAQs merged from 15 to 11 (dropped plugin security, old addresses, simple WordPress site, repair or migrate; each covered by another answer or section). Timing FAQ says "typically". New description. FAQ schema 13/13 with ownership answers.
+
+### 14 Dec 2026, /services/ecommerce (tothbot review)
+- $8,139/month AI-attributed revenue now says revenue, not profit, how a sale counts (referrer or the customer's "How did you find us" answer), and links the method post /blog/ai-referral-revenue-2026. Figure and window unchanged (ai-monthly-revenue.json, June to October 2026).
+- Design line added (category and product pages, variant selection, mobile path to checkout). Checkout FAQ no longer promises; it says the plan is built to keep orders working and is tested. Order-history FAQ names the route (Admin API or a migration app; admin CSV doesn't take orders). Timeline FAQ says "Typically".
+- Dropped two FAQs already covered in the details (payment providers, tracking emails). New description.
+- ServicePackage refund line now the standard wording on every page that shows it.
+- Not acted on: "$500 not on /pricing" (it is); export table length and "Quoted in" position (shared layout); 8 Oct export rows wait for the portability reread.
