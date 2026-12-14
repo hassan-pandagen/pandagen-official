@@ -847,3 +847,10 @@ Later on 14 Dec:
 - A Step Above Medical booking numbers (7 to 37) moved out of the editor proof; the case study carries them.
 - Sanity prices now come from spec-facts with each read month (Free December 2026, Growth October 2026), and the note says the Sanity project and billing are in the client's name. Links the Sanity versus WordPress post.
 - $10,000 line kept in the price copy only (removed from the portal FAQ). Dropped the "includes an editor" FAQ, covered by the Sanity FAQ. New title "CMS Website Development: Sanity & Next.js" and description. FAQ schema 12/12.
+
+### 14 Dec 2026, /services/custom-engineering (tothbot review)
+- Four automation FAQs with the same closing sentence merged into one ("Which workflows can you automate?") with the Panda Patches tracking example; unused businessFeatures list removed (deadcode output unchanged).
+- AI assistant FAQ now names our own proof: the site assistant runs on Claude and answers from our published service facts and FAQs. SaaS kept as offered, no "haven't built" line (owner rule, 14 Dec).
+- HubSpot $1,500 onboarding fee cut (no dated source). ASAM 7 to 37 FAQ says website bookings only and the rise isn't credited to the build alone.
+- Refund FAQ now standard wording; support stated once as 30 days on a business system. "Live booking test" now "live acceptance test" in price copy and CRM FAQ. Ownership FAQ is one plain sentence. Vercel Pro carries its read month.
+- Links /blog/how-to-document-business-workflows. New description with "systems from $10,000". 16/16 FAQ schema.

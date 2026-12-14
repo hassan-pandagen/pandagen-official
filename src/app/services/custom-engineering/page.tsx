@@ -11,7 +11,7 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 const path = "/services/custom-engineering";
 const name = "Custom Software & CRM Development";
-const description = "Custom CRM development, workflow automation and customer portals. Build around your team's work, with scoped screens, permissions, integrations and handover.";
+const description = "Custom CRM, customer portal and workflow automation for small teams, built around how you already work. Scoped screens, roles and integrations; systems from $10,000.";
 
 export const metadata: Metadata = {
   title: name,
