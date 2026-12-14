@@ -995,3 +995,4 @@ Owner: on projects from $5,000 we take a payment to start, a payment at launch a
 - Not stated on the page: who holds the code during the installment period. Owner has not decided; the homepage and pricing page still promise handover at launch.
 
 Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and catalog tests pass, /pricing, /ai-info and llms.txt show the text.
+- 14 Dec, owner decision: on a payment plan the code and hosting project are handed over when the final payment is made; the site is live from launch and the domain, content and business data stay with the client throughout. Added to the Installments fact and the pricing FAQ. The handover-at-launch promise elsewhere applies to projects paid in full.
