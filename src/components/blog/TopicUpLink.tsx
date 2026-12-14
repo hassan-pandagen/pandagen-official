@@ -82,6 +82,11 @@ const RELATED_SERVICE: Record<string, { href: string; anchor: string }> = {
     "supabase-vercel-cost": { href: "/services/nextjs-development", anchor: "Next.js development services" },
     "will-migrating-hurt-my-seo": { href: "/services/website-redesign", anchor: "website redesign services" },
     "how-website-speed-affects-seo": { href: "/services/ai-seo", anchor: "SEO and AI SEO services for small businesses" },
+    // 14 Dec 2026: WordPress posts that had no link to the WordPress page.
+    "wordpress-migration-cost": { href: "/services/wordpress", anchor: "WordPress developer services" },
+    "wordpress-vs-custom-code-real-cost-3-years": { href: "/services/wordpress", anchor: "WordPress website design and development" },
+    "wordpress-april-2026-evidence": { href: "/services/wordpress", anchor: "WordPress development services" },
+    "cloudflare-emdash-wordpress-replacement": { href: "/services/wordpress", anchor: "WordPress developer services" },
     // 14 Dec 2026: security posts sit beside the care plan (tothbot: link supporting posts back to the money page).
     "wordpress-plugin-security-2026": { href: "/services/website-maintenance", anchor: "website maintenance plans" },
     "wordpress-ai-security-risk-2026": { href: "/services/website-maintenance", anchor: "website maintenance plans" },
