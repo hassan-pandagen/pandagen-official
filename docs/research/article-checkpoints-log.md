@@ -862,3 +862,4 @@ Later on 14 Dec:
 - Says we build outside the GHL builder. Webhook FAQ drops the undated "premium trigger" claim and adds the retry finding (5 tries over about 50 minutes) and how failures are caught.
 - HighLevel prices now from spec-facts ($97 / $297 / $497), read date moved to 11 Dec 2026 to match the agencies post's reread (same values).
 - Google AI FAQ reworded. Dropped three overlapping FAQs. New title and description. FAQ schema 12/12.
+- Owner, 14 Dec: added 'We also work with GoHighLevel agencies on their clients' sites.'
