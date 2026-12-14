@@ -126,7 +126,7 @@ export default function BuildVsBuySoftware2026Page() {
                             <span className="font-serif italic text-cognac">A Full-Cost Test</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
-                            Buy an off-the-shelf CRM such as HubSpot, Salesforce or HighLevel when it fits how your team sells and lets you leave with your data. Build a custom CRM only when your process doesn&apos;t fit any of them and you&apos;re ready to own it for years. To decide, put a dated vendor quote next to a scoped build price, add migration, hosting, support and training to both, and run the numbers for a good year and a bad one. The same test works for any build-or-buy software decision.
+                            Buy an off-the-shelf CRM such as HubSpot, Salesforce or HighLevel when it fits how your team sells and lets you leave with your data. Build a custom CRM only when your process doesn&apos;t fit any of them and you&apos;re ready to own it for years. To decide, compare a dated vendor quote with a scoped build price over three years, in a good year and a bad one.
                         </p>
                         <BlogAuthor
                             postId="build-vs-buy-software-2026-cost-comparison" published="2026-05-31"
