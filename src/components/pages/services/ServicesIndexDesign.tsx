@@ -41,6 +41,7 @@ const serviceGroups = [
     title: "Connect your tools and improve search",
     services: [
       ["custom-engineering", "Custom software and CRM", "Build portals, dashboards and automations around your team."],
+      ["ai-automation", "AI automation and chatbots", "Add a chatbot, an assistant or workflows that run on their own."],
       ["backend-development", "Backend development", "Set up the database, sign-in and tools your staff use."],
       ["cms-development", "Content management systems", "Give your staff an editor built around what they publish."],
       ["ai-seo", "AI search visibility", "Help search engines and AI assistants find and understand your pages."],

@@ -21,6 +21,7 @@ const GROUPS: { title: string; icon: LucideIcon; featured?: boolean; body: strin
       ["Small business", "/services/small-business-website-design"],
       ["Portals and backends", "/services/backend-development"],
       ["Custom software and CRM", "/services/custom-engineering"],
+      ["AI automation and chatbots", "/services/ai-automation"],
       ["Content editor (CMS)", "/services/cms-development"],
     ],
     more: ["See the training system", "/work/a-step-above-medical"],

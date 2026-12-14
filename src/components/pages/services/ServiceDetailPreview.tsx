@@ -33,7 +33,7 @@ import v from "./ServicesPreview.module.css";
 
 // 4 Dec 2026 template pass (tothbot): section headings name the page topic, not "Questions people ask."
 const TOPIC: Record<string, string> = {
-  wordpress: "WordPress website", "custom-engineering": "Custom software", ecommerce: "Online store", woocommerce: "WooCommerce store",
+  wordpress: "WordPress website", "custom-engineering": "Custom software", "ai-automation": "AI automation", ecommerce: "Online store", woocommerce: "WooCommerce store",
   wix: "Wix website", squarespace: "Squarespace website", webflow: "Webflow website", gohighlevel: "GoHighLevel website",
   "ai-seo": "AI SEO", "cms-development": "CMS", "backend-development": "Backend", "small-business-website-design": "Small business website",
   "medical-website-design": "Medical website", "training-business-websites": "Class booking system", "website-maintenance": "Website maintenance", "website-redesign": "Website redesign", "nextjs-development": "Next.js", "nonprofit-website-design": "Nonprofit website",
@@ -58,7 +58,7 @@ const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: st
 };
 
 const heroFocus: Record<string, string> = {
-  wordpress: "Redesign", "custom-engineering": "team tools", ecommerce: "custom",
+  wordpress: "Redesign", "custom-engineering": "team tools", "ai-automation": "your own", ecommerce: "custom",
   woocommerce: "Keep", wix: "Redesign", squarespace: "redesigns", webflow: "migration",
   gohighlevel: "CRM", "ai-seo": "GEO", "cms-development": "business",
   "backend-development": "workflows", "small-business-website-design": "founders",
@@ -187,7 +187,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     {isMedical && <section aria-label="Website editing and technical setup" className={s.section}><div className={s.wrap}>{details}</div></section>}
     {isMedical && <ServiceSearchFoundations slug={service.slug} />}
 
-    {service.slug !== "training-business-websites" && service.slug !== "website-maintenance" && service.slug !== "ai-seo" && service.slug !== "backend-development" && !isMedical && <ServicePackage slug={service.slug} />}
+    {service.slug !== "training-business-websites" && service.slug !== "website-maintenance" && service.slug !== "ai-seo" && service.slug !== "ai-automation" && service.slug !== "backend-development" && !isMedical && <ServicePackage slug={service.slug} />}
 
     {keeps && <OwnershipCompare platforms={keeps} serviceSlug={service.slug} number="06" />}
 

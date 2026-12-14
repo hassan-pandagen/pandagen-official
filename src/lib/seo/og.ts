@@ -109,6 +109,11 @@ const staticPages: Record<string, StaticOgContent> = {
     label: "What We Build",
     description: "New website builds, redesigns and migrations, online stores and custom software, scoped in writing before work starts.",
   },
+  "/services/ai-automation": {
+    title: "AI Automation Agency for Small Business",
+    label: "AI automation service",
+    description: "AI chatbots, custom assistants and workflow automation built on your own information, by a team that runs its own.",
+  },
   "/services/custom-engineering": {
     title: "Custom Web Development Agency",
     label: "Custom Engineering service",

@@ -125,6 +125,7 @@ const PRIMARY_PAGES = `## Primary pages
 
 - [Websites and booking systems for training businesses](${BASE}/services/training-business-websites)
 - [Custom software and CRM development](${BASE}/services/custom-engineering)
+- [AI automation, chatbots and assistants](${BASE}/services/ai-automation)
 - [Backend development: logins, portals and databases](${BASE}/services/backend-development)
 - [Medical website design and development](${BASE}/services/medical-website-design)
 - [Small business website design](${BASE}/services/small-business-website-design)

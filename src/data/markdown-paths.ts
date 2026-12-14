@@ -3,7 +3,7 @@
 // imports it on every request. The markdown itself is built in src/lib/markdown-pages.ts.
 export const MARKDOWN_SERVICE_SLUGS = [
   "wordpress-migration", "wordpress", "woocommerce", "wix", "squarespace", "webflow", "gohighlevel",
-  "ecommerce", "ai-seo", "cms-development", "backend-development", "custom-engineering",
+  "ecommerce", "ai-seo", "cms-development", "backend-development", "custom-engineering", "ai-automation",
   "training-business-websites", "medical-website-design", "small-business-website-design", "website-maintenance", "website-redesign", "nextjs-development", "nonprofit-website-design",
 ] as const;
 

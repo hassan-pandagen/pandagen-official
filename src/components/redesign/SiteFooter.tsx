@@ -23,6 +23,7 @@ const services = [
   { href: "/services/wordpress", text: "WordPress Websites" },
   { href: "/services/wordpress-migration", text: "WordPress Migration" },
   { href: "/services/custom-engineering", text: "Custom software" },
+  { href: "/services/ai-automation", text: "AI Automation & Chatbots" },
   { href: "/services/cms-development", text: "CMS Development" },
   { href: "/services/backend-development", text: "Backend Development" },
   { href: "/services/ai-seo", text: "AI SEO & GEO" },

@@ -59,6 +59,7 @@ const buying = [
   { name: "Next.js development", href: "/services/nextjs-development" },
   { name: "Online stores", href: "/services/ecommerce" },
   { name: "Custom software", href: "/services/custom-engineering" },
+  { name: "AI automation & chatbots", href: "/services/ai-automation" },
   { name: "CMS development", href: "/services/cms-development" },
   { name: "Backend development", href: "/services/backend-development" },
   { name: "AI SEO & GEO", href: "/services/ai-seo" },
