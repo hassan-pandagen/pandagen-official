@@ -854,3 +854,4 @@ Later on 14 Dec:
 - HubSpot $1,500 onboarding fee cut (no dated source). ASAM 7 to 37 FAQ says website bookings only and the rise isn't credited to the build alone.
 - Refund FAQ now standard wording; support stated once as 30 days on a business system. "Live booking test" now "live acceptance test" in price copy and CRM FAQ. Ownership FAQ is one plain sentence. Vercel Pro carries its read month.
 - Links /blog/how-to-document-business-workflows. New description with "systems from $10,000". 16/16 FAQ schema.
+- Standalone CRM price (owner, 14 Dec): a CRM, portal or staff tool without a new website is quoted to scope after a free written check, usually less than the $10,000 package. Added to price copy.
