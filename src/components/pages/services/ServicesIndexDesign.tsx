@@ -22,6 +22,7 @@ const serviceGroups = [
       ["training-business-websites", "Training business websites", "Connect class bookings, payments, reminders and certificates."],
       ["medical-website-design", "Medical websites", "Help patients find services, locations and the right way to book."],
       ["nonprofit-website-design", "Nonprofit websites", "A clear site your staff and volunteers can update, at a reduced rate."],
+      ["landing-page-design", "Landing pages", "One page for an ad or an offer, built around one action."],
     ],
   },
   {

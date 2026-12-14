@@ -164,6 +164,11 @@ const staticPages: Record<string, StaticOgContent> = {
     label: "Shopify service",
     description: "Shopify store setup, theme redesign, speed optimization and migration, with every old URL redirected and real orders tested.",
   },
+  "/services/landing-page-design": {
+    title: "Landing Page Design Services",
+    label: "Landing page service",
+    description: "One page for an ad, a launch or a single offer, built around one action, with the form and tracking tested before launch.",
+  },
   "/services/woocommerce": {
     title: "WooCommerce Development, Speed & Migration",
     label: "Woocommerce service",

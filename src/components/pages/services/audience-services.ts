@@ -239,6 +239,50 @@ export const audienceServices: ServicePreview[] = [
     relatedService: { name: "WordPress speed repair, care and redesign", href: "/services/wordpress" },
   },
   {
+    // 14 Dec 2026: new page for "landing page design services" (Keyword Planner, US, 480 a month).
+    // The work shown is A Step Above Medical's course pages; no other business is named.
+    slug: "landing-page-design", name: "Landing pages", category: "Landing page design services",
+    title: "Landing page design services.", accent: "One page, built to get the enquiry.",
+    lead: "Landing page design for ads, launches and single offers. We plan and build one page around one action: a call, a booking or a form. It's built mobile first and tested for speed, and the form and tracking are tested before your ads go live. The price is fixed in writing before work starts.",
+    image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, a client site built by PandaCodeGen", imageCaption: "Client website / A Step Above Medical / Rebuilt from WordPress",
+    problemTitle: "What should the page get a visitor to do?", problemIntro: "A landing page has one job. Before design starts we agree these four things, so the page isn't trying to do everything at once.",
+    checks: [
+      ["One offer", "What the page sells and who it's for, said in the first screen."],
+      ["One action", "Call, book or fill in a form. Anything that pulls the visitor away comes off the page."],
+      ["Proof", "Reviews, results or credentials you can back up, placed beside the action."],
+      ["Tracking", "Which form fills, calls and bookings count as a lead, agreed before launch."],
+    ],
+    detailsTitle: "What landing page design includes.", detailsIntro: "The written quote lists the sections, form and tracking for your page.",
+    details: [
+      ["Words and layout", "We agree who writes the words. If we draft them, we work from your notes and you approve every line before launch."],
+      ["Forms and booking", "A short form, a click-to-call button or a booking step. We've built online booking with Stripe payments, and we link your existing scheduler if you have one."],
+      ["Speed and mobile", "The page is built mobile first and tested for speed on agreed devices before launch."],
+      ["Conversion tracking", "When it's in your scope, we set up the events your Google Ads or Meta account needs and send a test lead through the form to check it's counted once."],
+      ["On your site or on its own", "The page can sit on the website you already have, or we build it as a small site of its own. Your quote says which."],
+      ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
+    ],
+    workTitle: "Course pages that end in a paid booking.", workIntro: "A Step Above Medical teaches phlebotomy and IV therapy courses. We rebuilt its website so each course page leads to one action: students book and pay online with Stripe. A landing page works the same way, with one page doing one job.",
+    workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website", workHref: "/work/a-step-above-medical",
+    workDescription: "A course website rebuilt from WordPress, with online booking and Stripe payments behind each course page.", workCaveat: "Independent client. This is a full website, shown for the way each page leads to one action.",
+    pathTitle: "Fix the page you have, or build a new one.", pathIntro: "If your current page gets clicks but few enquiries, a fix can cost less than a new page. We say which one we'd do and why.",
+    paths: [
+      ["Improve", "Fix a page that isn't converting", "Review the offer, the form and the speed of the page you have before rebuilding it."],
+      ["Build", "A new landing page", "One page planned and designed around one action, with the form and tracking tested."],
+    ],
+    process: { label: "04 / From offer to live page", title: "A test lead goes through before launch.", intro: "Tell us the offer, agree the page and price in writing, review it on a private link, and launch once a test enquiry has come through." },
+    steps: [
+      ["Tell us the offer", "What you're selling, who it's for and where the visitors will come from."],
+      ["Agree the page and price", "Sections, form, tracking and the price, in a written quote."],
+      ["Review a private preview", "See the page on a private link, on your phone and on a desktop."],
+      ["Launch after a test lead", "We send a test enquiry through the form and check that it reaches you."],
+    ],
+    priceTitle: "How much does a landing page cost?", price: `From ${startingPrice("Starter")}`,
+    priceCopy: `A landing page built as its own small site falls under our Starter price, from ${startingPrice("Starter")} for up to 7 pages. A single page added to a website you already have is quoted to scope, because the work depends on your platform. The price is fixed in writing before work starts.`,
+    faqTitle: "Landing page questions: cost, tracking and timing.", faqIntro: "Your offer, form and tracking go in the written quote.",
+    scopeNotes: [["Included work", "Sections, form, tracking and handover listed in the quote."], ["Your accounts", "Domain, hosting and ad accounts stay in your name."], ["After launch", "Written instructions for changing the text and images."]],
+    relatedService: { name: "Small business website design", href: "/services/small-business-website-design" },
+  },
+  {
     // 14 Dec 2026: new page for "website redesign services" (seodata.dev, US, about 8,100 a month).
     // "Website redesign cost" stays with /blog/website-redesign-cost and "small business website
     // redesign" with the small business page; all three link to each other.
@@ -400,6 +444,15 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["Will the site be accessible?", "Every build targets WCAG 2.2 AA. We check with automated tools, a keyboard and a screen reader before launch."],
     ["Do you respond to RFPs?", "Yes. Send the RFP and we reply with a table that answers each requirement, a fixed price and the names of the people who'd do the work."],
     ["Which nonprofits have you worked with?", "Ladies 4 Jesus, a community publishing site we moved from WordPress to a custom website. It's the one nonprofit client we can name."],
+  ],
+  "landing-page-design": [
+    ["How much does a landing page cost?", `A landing page built as its own small site falls under our Starter price, from ${startingPrice("Starter")} for up to 7 pages. A single page added to a website you already have is quoted to scope, because the work depends on your platform. The price is fixed in writing before work starts.`],
+    ["What is the difference between a landing page and a website?", "A website has many pages and many jobs. A landing page has one: take a visitor from an ad, an email or a search to one action, such as a call, a booking or a form. It usually has no menu, so nothing pulls the visitor away."],
+    ["Can you build a landing page on my existing website?", "Yes. If your site runs on WordPress, Webflow, Wix, Squarespace or Shopify, we build the page there so it keeps your domain and design. If that doesn't suit, we build it as a small site of its own."],
+    ["Do you set up tracking for Google Ads and Meta?", "Yes, when it's in your scope. We set up the events your ad account needs and send a test lead through the form to check it's counted once."],
+    ["Who writes the words on the landing page?", "We agree that before work starts. If we draft them, we work from your notes and you approve every line before launch."],
+    ["How long does a landing page take?", `A Starter build typically takes ${delivery("Delivery, Starter").toLowerCase()}. The accepted written terms give the dates for your project.`],
+    ["What if you don't deliver?", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
   ],
   "website-redesign": [
     ["How much does a website redesign cost?", `A website redesign starts at ${startingPrice("Starter")} for a small site with a few page layouts, ${startingPrice("Growth")} for more layouts, more content and a full redirect map, and ${startingPrice("Scale")} for larger sites with integrations or a staged launch. The same starting prices apply whether we redesign the site where it is or rebuild it. The price is fixed in writing before work starts.`],

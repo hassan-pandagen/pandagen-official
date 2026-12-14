@@ -956,3 +956,10 @@ Later on 14 Dec:
 - Keyword Planner (US, a month), groups not checked before: technical seo services 1,900; church website design 480; web app development company 480; hire full stack developer 480; website copywriting services 390; saas development company 320; customer portal software 320; gohighlevel expert 210; squarespace expert 210; appointment booking website 210; api integration services 210; website audit services 210. Sanity, headless, Supabase, Meta CAPI and Stripe phrases are 20 a month or less.
 - Landing page design services (480): owner offered the MN Plastic Surgery landing page as proof. Held: the 20 Nov memo records that engagement as stopped and refunded, not a client or reference, and the page shows patient photos. Needs the practice's OK before it's named.
 - Checked: tsc, unicode and link guards, FAQ schema 13 of 13, 24 pages return 200 on the dev server.
+
+## 14 Dec 2026: /services/landing-page-design
+
+- Keyword Planner (US): "landing page design services" 480 a month. Owner confirmed the MN Plastic Surgery practice has not agreed to be shown, so it isn't named or pictured. The work shown is A Step Above Medical's course pages (book and pay online with Stripe), labelled as a full website.
+- Price: a standalone landing page sits under the published Starter price; a single page on an existing site is quoted to scope. No new price invented.
+- Registered in the nav, services index, sitemap, OG cards, llms.txt and markdown paths. Seven FAQs.
+- Checked: tsc, unicode and link guards, deadcode unchanged, catalog tests, page 200, FAQ schema 7 of 7. Not checked: the page in a browser, a production build since this commit.

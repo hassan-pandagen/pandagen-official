@@ -38,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/services/small-business-website-design', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
     { path: '/services/website-redesign', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
     { path: '/services/nextjs-development', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
+    { path: '/services/landing-page-design', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
     { path: '/services/nonprofit-website-design', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
     { path: '/services/website-maintenance', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
     { path: '/services/medical-website-design', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-11-14' },

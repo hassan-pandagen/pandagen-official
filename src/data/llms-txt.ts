@@ -133,6 +133,7 @@ const PRIMARY_PAGES = `## Primary pages
 - [Website redesign services](${BASE}/services/website-redesign)
 - [Next.js development](${BASE}/services/nextjs-development)
 - [Nonprofit website design](${BASE}/services/nonprofit-website-design)
+- [Landing page design services](${BASE}/services/landing-page-design)
 - [WordPress website design and development](${BASE}/services/wordpress)
 - [WordPress migration](${BASE}/services/wordpress-migration)
 - [Shopify development, store setup and speed](${BASE}/services/shopify)
