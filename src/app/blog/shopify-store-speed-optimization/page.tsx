@@ -272,6 +272,9 @@ export default function ShopifySpeedOptimizationPage() {
                             <BlogText>
                                 Run <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer" className={sourceLink}>PageSpeed Insights</a> on each representative URL. Read field data first when it&apos;s available. Use the Lighthouse section to form a diagnostic hypothesis about the LCP resource, unused JavaScript, main-thread work, layout shifts, or request chains. Record whether PSI is showing URL-level or origin-level field data. Our note on <Link href="/blog/how-to-achieve-100-pagespeed" className={sourceLink}>what a PageSpeed score does and doesn&apos;t represent</Link> explains why one run is a weak basis for a decision.
                             </BlogText>
+                            <BlogText>
+                                To see whether a score is slow or about normal, our free <Link href="/tools/shopify-speed-check" className={sourceLink}>Shopify speed test</Link> runs the same test and puts your page beside 44 live stores we measured in December 2026.
+                            </BlogText>
 
                             <h3 className="text-xl font-bold text-charcoal mt-6 mb-3">4. Repeat lab tests and preserve context</h3>
                             <BlogText>

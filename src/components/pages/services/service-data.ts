@@ -149,7 +149,7 @@ export const servicePreviews: ServicePreview[] = [
         ["Hosting, if you go headless", `Oxygen at no extra charge on paid Shopify plans, or Vercel Pro from ${spec("vercel-pro-price").value} for a Next.js storefront`],
         ["Upkeep", "On a headless store, at least one Shopify API upgrade a year, plus monitoring and fixes"],
       ],
-      links: [{ label: "Headless Shopify cost, line by line", href: "/blog/shopify-headless" }, { label: "Estimate your monthly Shopify app bill", href: "/blog/shopify-app-costs-real-monthly-bill#app-bill-calculator" }],
+      links: [{ label: "Test your Shopify store's speed against 44 live stores", href: "/tools/shopify-speed-check" }, { label: "Headless Shopify cost, line by line", href: "/blog/shopify-headless" }, { label: "Estimate your monthly Shopify app bill", href: "/blog/shopify-app-costs-real-monthly-bill#app-bill-calculator" }],
     },
   },
   {

@@ -16,13 +16,17 @@ import { trackGAEvent } from "@/components/GoogleAnalytics";
 
 import { safeAuditAnalyticsSummary } from "@/lib/audit/analyticsSummary";
 
+import type { StoreBenchmark } from "@/data/shopify-store-benchmark";
 
 
-export default function AuditWidget() {
+
+// 14 Dec 2026: `benchmark` adds the 44-store comparison when the page is a Shopify store;
+// `shopify` is the Shopify speed check page, where the comparison always shows.
+export default function AuditWidget({ benchmark, shopify = false }: { benchmark?: StoreBenchmark; shopify?: boolean } = {}) {
 
   const [url, setUrl] = useState("");
 
-  const [platform, setPlatform] = useState<string>("Not sure");
+  const [platform, setPlatform] = useState<string>(shopify ? "Shopify" : "Not sure");
 
   const [goal, setGoal] = useState<string>("General check");
 
@@ -86,15 +90,21 @@ export default function AuditWidget() {
 
   }
 
+  const isShopify = data?.platformDetected === "Shopify";
+
+  const compare = benchmark && data && data.performanceScore !== null && (shopify || isShopify) ? benchmark : null;
+
+  const pageType = /\/products\//i.test(url) ? "product" : "home";
+
   const checks = [...(data?.deepChecks?.checks ?? [])].sort((a, b) => Number(a.status === "pass") - Number(b.status === "pass"));
 
   return <div id="audit-widget" className="scroll-mt-28 rounded-2xl border border-stone-200 bg-white p-5 shadow-sm sm:p-8">
 
     <form onSubmit={scan} className="space-y-4">
 
-      <label htmlFor="audit-url" className="block text-lg font-bold">Start with your website</label>
+      <label htmlFor="audit-url" className="block text-lg font-bold">{shopify ? "Start with your store" : "Start with your website"}</label>
 
-      <input id="audit-url" autoComplete="url" required maxLength={2048} value={url} onChange={e => setUrl(e.target.value)} placeholder="example.com" className={field} disabled={loading || Boolean(data)} aria-describedby="audit-scope" />
+      <input id="audit-url" autoComplete="url" required maxLength={2048} value={url} onChange={e => setUrl(e.target.value)} placeholder={shopify ? "yourstore.com" : "example.com"} className={field} disabled={loading || Boolean(data)} aria-describedby="audit-scope" />
 
       <div className="grid gap-4 sm:grid-cols-2">
 
@@ -106,7 +116,7 @@ export default function AuditWidget() {
 
       <p id="audit-scope" className="text-sm leading-6 text-stone-600">One public page plus supporting site files. No login, purchases or form submissions. Results on screen without an email.</p>
 
-      {!data && <button disabled={loading} className="min-h-12 w-full rounded-full bg-charcoal px-5 py-3 font-bold text-white disabled:opacity-60">{loading ? "Checking your page..." : "Check my website"}</button>}
+      {!data && <button disabled={loading} className="min-h-12 w-full rounded-full bg-charcoal px-5 py-3 font-bold text-white disabled:opacity-60">{loading ? "Checking your page..." : shopify ? "Check my store" : "Check my website"}</button>}
 
       <p role="status" aria-live="polite" className="text-sm text-stone-600">{loading ? "Running the technical checks and mobile lab test. This can take a little while." : data ? "Your scan is complete." : ""}</p>
 
@@ -127,6 +137,20 @@ export default function AuditWidget() {
       </div>
 
       <p className="text-sm leading-6 text-stone-600">These are point-in-time lab measurements, not real-user Core Web Vitals or total load time. {data.pageSpeedAvailable === false && "The lab service did not return measurements; the available technical findings are shown below."}</p>
+
+      {compare && data && <aside className="rounded-xl border border-stone-200 p-4"><h3 className="font-bold">How your store compares</h3><p className="mt-2 text-sm leading-6">We ran {compare.theme.stores} Shopify theme stores and {compare.headless.stores} headless stores through this same mobile lab test on {compare.collectedLabel}. This looks like a {pageType} page, so it sits beside their {pageType} pages.</p>
+
+        <div className="mt-3 overflow-x-auto"><table className="w-full text-left text-sm"><thead><tr className="border-b border-stone-200"><th scope="col" className="py-2 pr-3 font-semibold">Page</th><th scope="col" className="py-2 pr-3 font-semibold">Performance</th><th scope="col" className="py-2 font-semibold">Main content appears (LCP)</th></tr></thead><tbody>
+
+          <tr className="border-b border-stone-200 font-bold"><th scope="row" className="py-2 pr-3">Your page</th><td className="py-2 pr-3">{data.performanceScore}/100</td><td className="py-2">{data.lcp === null ? "Unavailable" : `${(data.lcp / 1000).toFixed(1)}s`}</td></tr>
+
+          <tr className="border-b border-stone-200"><th scope="row" className="py-2 pr-3 font-normal">Theme stores, median</th><td className="py-2 pr-3">{compare.theme[pageType].score}/100</td><td className="py-2">{compare.theme[pageType].lcpSeconds.toFixed(1)}s</td></tr>
+
+          <tr><th scope="row" className="py-2 pr-3 font-normal">Headless stores, median</th><td className="py-2 pr-3">{compare.headless[pageType].score}/100</td><td className="py-2">{compare.headless[pageType].lcpSeconds.toFixed(1)}s</td></tr>
+
+        </tbody></table></div>
+
+        <p className="mt-3 text-xs leading-5 text-stone-600">Lab results change from run to run, so read a small gap as a tie. {!isShopify && "We couldn't confirm this page runs on Shopify, so the comparison may not apply. "}<Link href="/tools/shopify-speed-check#method" className="underline">How we measured the stores</Link></p></aside>}
 
       <aside className="rounded-xl border border-stone-200 p-4"><h3 className="font-bold">Where to make changes</h3><p className="mt-2 text-sm leading-6">{platformAdvice(platform)}</p><p className="mt-2 text-xs text-stone-600">Detected platform: {data.platformDetected || "Unknown"}. Your selection: {platform}. Detection is not a complete inventory.</p></aside>
 

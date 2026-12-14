@@ -3,6 +3,7 @@ import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import { ArrowRight, Gauge, ListChecks, ShieldCheck } from "lucide-react";
 import { ogImageForPath } from "@/lib/seo/og";
+import { shopifyStoreBenchmark } from "@/data/shopify-store-benchmark";
 
 const AuditWidget = dynamicImport(() => import("@/components/audit/AuditWidget"));
 
@@ -109,7 +110,7 @@ export default function FreeAuditPage() {
           </div>
 
           <div className="min-w-0">
-            <AuditWidget />
+            <AuditWidget benchmark={shopifyStoreBenchmark} />
           </div>
         </div>
       </section>

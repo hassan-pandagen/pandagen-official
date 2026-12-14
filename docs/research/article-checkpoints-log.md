@@ -884,3 +884,10 @@ Later on 14 Dec:
 - Work section now leads with our own Webflow research (5 Dec 2026 partner directory read, 2,104 of 2,105 listings with a starting price; plan prices; export limits), linked to /blog/webflow-true-cost. Negative "did not begin on Webflow" lines removed.
 - 16 November pricing transition now in the past tense (problem intro and cost note). Redesign quote: after a free written check, alongside the move price.
 - Orbit stat cut from the Webflow AI FAQ. Dropped three overlapping FAQs (collections twice, animations, cost). New description. FAQ schema 11/11.
+
+### 14 Dec 2026, new tool: /tools/shopify-speed-check
+- A Shopify framing of the free audit: same scan, limits and lead flow (no new API route). Adds a comparison of the visitor's mobile score and LCP with the medians of the 44 stores we measured on 8 Dec 2026 (24 theme, 20 headless), read from the dataset summary through src/data/shopify-store-benchmark.ts. A /products/ URL compares with product pages, anything else with home pages.
+- The same block shows on /free-audit when the scanned page is detected as Shopify.
+- Linked from /services/ecommerce (cost links), /blog/shopify-store-speed-optimization (step 3) and the sitemap. FAQ schema 4/4.
+- Checked: tsc, audit tests 62/62, unicode guard, link guard, page renders with the dataset medians. Not checked: a live scan in a browser (the API only accepts same-origin browser requests), so the comparison block itself has not been seen with real results.
+- Connector research (primary sources read 14 Dec 2026): Claude directory lets a listed server change tools by deploying, with Anthropic notified of material changes (mcp-review@anthropic.com); ChatGPT scans the server daily and holds new tools until approved while the listing stays live. Both want first-party or authorised data, so the speed check stays on the website and the connector gets only our own price data.
