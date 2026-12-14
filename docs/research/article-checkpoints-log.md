@@ -1014,3 +1014,20 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - **Not done:** our own CRM running costs (needs the Panda Patches bills); a check of who ranks for "custom crm vs off the shelf"; the Salesforce page text was cut off, so higher editions are not listed.
 - **After push:** request indexing for the survivor. Judge over 90 days from 15 Dec. Check back 29 Dec and 12 Jan.
 - 15 Dec, review round 2 on the merged post: a note that HubSpot's Starter shows $7 and $20 without labelling the billing term, and that every listed price excludes add-ons, contacts and usage; HighLevel's $3,564 marked as the plan alone, with a link to our per-sub-account add-on list; a line saying a ten-user custom CRM isn't in the sums because it's priced only to a written scope; one heading now uses "build your own CRM"; the custom CRM service page lists the post in its guides. Search results for "custom CRM vs off-the-shelf CRM" on 15 Dec are held by CRM vendors (Nutshell, SugarCRM), Lovable, Dotsquares, Capterra and a dev.to post. Keyword Planner, US monthly: custom crm software 170, build your own crm 140, custom crm development 140, custom crm development cost 70, custom built crm 50, off the shelf vs custom software 40; the exact phrase has no data. Vendor price searches are large (hubspot pricing 8,100; gohighlevel pricing 5,400; salesforce pricing 2,900) and not a target for this page.
+
+## 15 Dec 2026: shopify-slow-losing-sales (batch 3, post 2) retargeted to "Shopify sales declining"
+
+- Baseline (15 Sep to 13 Dec): 53 impressions, 0 clicks, position 19.5. Indexed, last crawl 10 Oct. Queries: "shopify sales declining" 7 at 24, "shopify product sales decline" 5 at 24.8, A/B-testing low conversion variants 6, "why shopify growth slows" 2. No speed query reaches it.
+- Volumes (seodata, project key, US): shopify conversion rate optimization 390 (not targeted, too broad), shopify conversion rate 260, average / improve shopify conversion rate 90 each, shopify no sales 70, shopify traffic but no sales 30. No data for the decline phrases.
+- Decision (owner's outside review): retarget, no merge with the speed post, cut instead.
+- Next question: added "why did my sales suddenly drop", "traffic but no sales", "A/B test a fix" as sections and FAQs. Left for other posts: speed fixes, headless.
+- Dealbreakers: one offer kept at the end; Lighthouse target stated as a delivery target on named pages, no ranking or revenue promise.
+- Entities: Conversion rate breakdown report and its four step names, Web Performance reports (LCP, INP, CLS, 75th percentile, page URL, page type, device filter), five attribution models with last non-direct click default. All reread on Shopify's help pages 15 Dec.
+- Fresh angle: check measurement first, with the founder-affiliated Panda Patches count (149 paid orders, 149 sent, 10 Nov to 9 Dec) linked to its source section and labelled.
+- Similarity: removed the headless, speed-mistakes, rebuild-signals and speed-quote sections that the speed and headless posts own; linked to them.
+- Snippet paragraphs: opening and the first paragraph under each H2 lead with the answer.
+- Fact check: payback sums recomputed (28 orders, $250, 9.6 months, -$131, $4,560). Example and worksheet moved from pounds to dollars (number formats and two labels only). No new third-party numbers. Uncited line about app uninstall leftovers went with its section.
+- Cut: about 3,875 words to about 1,800. FAQs 6 to 6 (two speed ones and ROI out; sudden drop, traffic but no sales, A/B test in). SalesImpactAnimation component deleted (only this post used it).
+- Checks: tsc clean, unicode guard 0, link guard OK, deadcode unchanged, FAQ schema 6/6, page 200, old merged URL 308 in one hop.
+- Not done: anchor text in shopify-store-speed-optimization still says "where a slow Shopify store loses orders" (file has another agent's uncommitted changes).
+- Check back: 29 Dec and 12 Jan. Request indexing after the push.

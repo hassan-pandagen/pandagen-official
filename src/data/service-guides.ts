@@ -87,7 +87,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "Shopify Stocky has shut down: what to move to", href: "/blog/shopify-stocky-sunset-date-2026" },
     { title: "Is the Dawn theme slowing your store?", href: "/blog/shopify-dawn-theme-slow" },
     { title: "Shopify or a custom website", href: "/blog/shopify-vs-custom-website" },
-    { title: "Is a slow Shopify store losing sales?", href: "/blog/shopify-slow-losing-sales" },
+    { title: "Shopify sales declining? Find where orders drop off", href: "/blog/shopify-slow-losing-sales" },
     { title: "Check ad tracking against actual orders", href: "/blog/fix-meta-ad-tracking-2026" },
     { title: "What Google's Universal Commerce Protocol means for your store", href: "/blog/google-universal-commerce-protocol-what-it-means-for-your-store" },
   ],
