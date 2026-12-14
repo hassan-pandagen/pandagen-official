@@ -871,3 +871,10 @@ Later on 14 Dec:
 - Dropped three overlapping FAQs (AEO vs GEO, setup included, $500 includes articles). New title and description. FAQ schema 14/14.
 - Kept: 6x quote (owner confirmed Dillon's permission), the two labelled daily AI-impression readings (no window total in the owner-supplied screenshots).
 - Owner, 14 Dec: tothbot / Steve Toth sentence cut. Terms: month to month, 30 days' notice, at least 3 months to judge results (scope FAQ and timing FAQ).
+
+### 14 Dec 2026, /services/backend-development (tothbot review)
+- Next.js FAQ now names our own proof: ASAM's staff portal runs on Next.js with Supabase (asam-portal package.json), Panda Patches CRM on React and Vite with Supabase. Negative "not a Next.js case" caveats removed.
+- Backups stated (Supabase Pro daily, kept 7 days; restore tested before launch; care plan or client checks after), plus one line that a review isn't a security certificate and health or payment data needs its own compliance review.
+- Price copy: live acceptance test; a portal or backend for an existing site is quoted to scope, usually less (owner rule, 14 Dec). Supabase Pro price from spec-facts with read month; links /blog/sanity-vs-supabase.
+- Ownership FAQ: hosting may sit on our account, the database stays in the client's name. ASAM FAQ keeps the process change only, no booking numbers. Plugin list matches the case study.
+- Dropped three FAQs (Supabase replaces backend, Supabase vs Sanity, backend in $1,500 site). Package section hidden here. New description. FAQ schema 10/10.
