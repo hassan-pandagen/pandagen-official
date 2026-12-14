@@ -1,6 +1,6 @@
 ---
 name: citability-audit
-description: Audit a page for whether AI answer engines can actually extract and cite it. Use this skill when reviewing or revising any blog post or landing page for AI search visibility, when the user asks to check "citability", "hedge density", "answer-first", "is this extractable", "why are we not getting cited", or when running the golden-standard pass over existing content. Scores hedge density, answer-first coverage, entity naming, chunk independence, fact density and structural extractability, then returns specific line-level fixes. Complements deslop (voice), google-content-audit (quality gate), semantic-triples (entity facts) and ai-overview-gap-fill (coverage gaps).
+description: Audit a page for whether AI answer engines can actually extract and cite it. Use this skill when reviewing or revising any blog post or landing page for AI search visibility, when the user asks to check "citability", "hedge density", "answer-first", "is this extractable", "why are we not getting cited", or when running the article checkpoints on existing content. Scores hedge density, answer-first coverage, entity naming, chunk independence, fact density and structural extractability, then returns specific line-level fixes. Complements deslop (voice), google-content-audit (quality gate), semantic-triples (entity facts) and ai-overview-gap-fill (coverage gaps).
 metadata:
   internal: true
 ---
@@ -12,11 +12,11 @@ This skill checks the second thing: can a retrieval system lift a passage from t
 attribute it, and trust it enough to cite?
 
 Written 1 Aug 2026 for pandacodegen.com after the July remediation made the corpus safe
-and uncitable simultaneously. Pairs with the `golden-standard-blog` memory.
+and uncitable simultaneously. Runs inside the `article-checkpoints` skill (the golden-standard pass it replaced was retired 3 Dec 2026).
 
 ## When to run it
 
-- On any page being revised under the golden-standard pass.
+- On any page going through the article checkpoints.
 - On any page with real impressions and near-zero clicks (the AI-citation-tax profile).
 - Before publishing anything new, after `deslop` and before `google-content-audit`.
 - NOT on legal pages, terms, or anything whose job is precision over extraction.
