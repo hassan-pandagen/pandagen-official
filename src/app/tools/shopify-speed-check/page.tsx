@@ -89,7 +89,7 @@ const pageSchema = {
 
 export default function ShopifySpeedCheckPage() {
   return (
-    <main className="min-h-screen bg-paper text-charcoal">
+    <main data-page="tool" className="min-h-screen bg-paper text-charcoal">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <section className="border-b border-stone-300 px-6 pb-16 pt-28 md:pb-24 md:pt-40">
@@ -124,6 +124,29 @@ export default function ShopifySpeedCheckPage() {
           <div className="min-w-0">
             <AuditWidget benchmark={benchmark} shopify />
           </div>
+        </div>
+      </section>
+
+      <section className="border-b border-stone-300 px-6 py-14" aria-labelledby="how-title">
+        <div className="mx-auto max-w-5xl">
+          <h2 id="how-title" className="text-3xl font-bold">How to use the speed test</h2>
+          <ol className="mt-8 grid gap-6 md:grid-cols-3">
+            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
+              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 1</p>
+              <h3 className="mt-2 text-lg font-bold">Paste a store page</h3>
+              <p className="mt-2 leading-7 text-stone-700">Use your home page, or a product page address with /products/ in it. Any public Shopify store works, including a competitor&apos;s.</p>
+            </li>
+            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
+              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 2</p>
+              <h3 className="mt-2 text-lg font-bold">Wait up to a minute</h3>
+              <p className="mt-2 leading-7 text-stone-700">We run Google&apos;s mobile speed test on that one page. Nothing is installed and you don&apos;t log in.</p>
+            </li>
+            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
+              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 3</p>
+              <h3 className="mt-2 text-lg font-bold">Read the comparison</h3>
+              <p className="mt-2 leading-7 text-stone-700">Your score and loading time appear beside the middle result of the stores we measured, with what to look at first.</p>
+            </li>
+          </ol>
         </div>
       </section>
 

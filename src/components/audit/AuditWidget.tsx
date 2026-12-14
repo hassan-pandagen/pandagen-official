@@ -106,13 +106,13 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
       <input id="audit-url" autoComplete="url" required maxLength={2048} value={url} onChange={e => setUrl(e.target.value)} placeholder={shopify ? "yourstore.com" : "example.com"} className={field} disabled={loading || Boolean(data)} aria-describedby="audit-scope" />
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      {!shopify && <div className="grid gap-4 sm:grid-cols-2">
 
         <label className="text-sm font-semibold">Your platform (optional)<select value={platform} disabled={loading || Boolean(data)} onChange={e => setPlatform(e.target.value)} className={`${field} mt-2`}>{auditPlatforms.map(p => <option key={p}>{p}</option>)}</select></label>
 
         <label className="text-sm font-semibold">Your main concern (optional)<select value={goal} disabled={loading || Boolean(data)} onChange={e => setGoal(e.target.value)} className={`${field} mt-2`}>{auditGoals.map(g => <option key={g}>{g}</option>)}</select></label>
 
-      </div>
+      </div>}
 
       <p id="audit-scope" className="text-sm leading-6 text-stone-600">One public page plus supporting site files. No login, purchases or form submissions. Results on screen without an email.</p>
 

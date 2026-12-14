@@ -137,7 +137,7 @@ const pageSchema = {
 
 export default function ToolsPage() {
   return (
-    <main className="min-h-screen bg-paper text-charcoal">
+    <main data-page="tool" className="min-h-screen bg-paper text-charcoal">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <section className="border-b border-stone-300 px-6 pb-14 pt-28 md:pb-20 md:pt-40">

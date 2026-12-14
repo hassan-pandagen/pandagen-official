@@ -15,31 +15,64 @@ const toNumber = (v: string) => {
   return v.trim() !== "" && Number.isFinite(n) && n > 0 ? n : undefined;
 };
 
+// Who gave the quote decides which listings are worth comparing with.
+const SOURCES = [
+  { label: "Not sure, show everything", ids: null },
+  { label: "A freelancer on Upwork or Fiverr", ids: ["upwork", "fiverr", "fiverrPro"] },
+  { label: "A Webflow agency or freelancer", ids: ["webflowPartner"] },
+  { label: "A Next.js or custom-code agency", ids: ["nextjsAgency"] },
+] as const;
+const AMOUNTS = [500, 1500, 3000, 5000, 10000, 25000];
+// Page ranges match the three plans on /pricing; the value is a page count inside each range.
+const SIZES = [["", "Not sure"], ["7", "1 to 7 pages"], ["20", "8 to 20 pages"], ["21", "More than 20 pages"]] as const;
+
 export default function QuoteCheck({ markets, ownPricing }: { markets: Market[]; ownPricing: OwnPrice[] }) {
   const uid = useId();
   const [quote, setQuote] = useState("");
   const [pages, setPages] = useState("");
+  const [source, setSource] = useState(0);
   const amount = toNumber(quote);
-  const pageCount = toNumber(pages);
-  const rows = checkQuote(markets, amount);
-  const own = pageCount ? ownStartingPrice(ownPricing, pageCount) : null;
+  const ids: readonly string[] | null = SOURCES[source].ids;
+  const rows = checkQuote(ids ? markets.filter((m) => ids.includes(m.id)) : markets, amount);
+  const own = pages ? ownStartingPrice(ownPricing, Number(pages)) : null;
+  const sizeLabel = SIZES.find(([v]) => v === pages)?.[1].toLowerCase();
   const input = "mt-2 w-full rounded-lg border border-stone-400 bg-white px-4 py-3 text-lg text-charcoal focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac";
 
   return (
     <div className="rounded-2xl border border-stone-300 bg-white/70 p-6 md:p-8">
-      <h2 className="text-2xl font-bold">Start with your numbers</h2>
-      <div className="mt-6 grid gap-5 sm:grid-cols-2">
-        <div>
-          <label htmlFor={`${uid}-quote`} className="font-semibold">Your quote in US dollars</label>
-          <input id={`${uid}-quote`} inputMode="decimal" placeholder="e.g. 4500" value={quote} onChange={(e) => setQuote(e.target.value)} className={input} />
-          <p className="mt-1 text-sm text-stone-600">Optional. Leave it empty to see the price ranges only.</p>
-        </div>
-        <div>
-          <label htmlFor={`${uid}-pages`} className="font-semibold">Pages on the site</label>
-          <input id={`${uid}-pages`} inputMode="numeric" placeholder="e.g. 12" value={pages} onChange={(e) => setPages(e.target.value)} className={input} />
-          <p className="mt-1 text-sm text-stone-600">Optional. Adds our own published starting price.</p>
+      <p className="text-lg font-bold">Start with your quote</p>
+      <div className="mt-5">
+        <label htmlFor={`${uid}-quote`} className="font-semibold">1. The price you were quoted, in US dollars</label>
+        <input id={`${uid}-quote`} inputMode="decimal" placeholder="Type an amount or pick one below" value={quote} onChange={(e) => setQuote(e.target.value)} className={input} />
+        <div className="mt-3 flex flex-wrap gap-2">
+          {AMOUNTS.map((n) => (
+            <button
+              key={n}
+              type="button"
+              aria-pressed={amount === n}
+              onClick={() => setQuote(String(n))}
+              className={`rounded-full border px-4 py-2 text-sm font-semibold transition-[transform,background-color,color] duration-150 ease-out active:scale-[.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac ${amount === n ? "border-charcoal bg-charcoal text-white" : "border-stone-400 bg-white text-charcoal hover:bg-stone-100"}`}
+            >
+              {usd(n)}
+            </button>
+          ))}
         </div>
       </div>
+      <div className="mt-6 grid gap-5 sm:grid-cols-2">
+        <div>
+          <label htmlFor={`${uid}-source`} className="font-semibold">2. Who quoted you</label>
+          <select id={`${uid}-source`} value={source} onChange={(e) => setSource(Number(e.target.value))} className={input}>
+            {SOURCES.map((s, i) => <option key={s.label} value={i}>{s.label}</option>)}
+          </select>
+        </div>
+        <div>
+          <label htmlFor={`${uid}-pages`} className="font-semibold">3. Size of the site</label>
+          <select id={`${uid}-pages`} value={pages} onChange={(e) => setPages(e.target.value)} className={input}>
+            {SIZES.map(([v, label]) => <option key={label} value={v}>{label}</option>)}
+          </select>
+        </div>
+      </div>
+      <p className="mt-3 text-sm text-stone-600">All three are optional. With nothing picked you see every price range.</p>
 
       <div className="mt-8 space-y-4" aria-live="polite">
         {rows.map((m) => (
@@ -71,7 +104,7 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
           <div className="rounded-xl border border-cognac/40 bg-cognac/5 p-5">
             <h3 className="font-bold">PandaCodeGen custom build, {own.plan}</h3>
             <p className="mt-2 leading-7">
-              Our published starting price for a {pageCount!.toLocaleString("en-US")}-page custom site is <strong>{usd(own.fromUsd)}</strong>. WordPress sites and larger projects are quoted to scope.{" "}
+              Our published starting price for a custom site of {sizeLabel} is <strong>{usd(own.fromUsd)}</strong>. WordPress sites and larger projects are quoted to scope.{" "}
               <Link href="/pricing" className="underline">See what each plan includes</Link>.
             </p>
           </div>

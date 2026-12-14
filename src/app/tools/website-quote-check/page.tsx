@@ -96,7 +96,7 @@ const pageSchema = {
 
 export default function WebsiteQuoteCheckPage() {
   return (
-    <main className="min-h-screen bg-paper text-charcoal">
+    <main data-page="tool" className="min-h-screen bg-paper text-charcoal">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <section className="border-b border-stone-300 px-6 pb-16 pt-28 md:pb-24 md:pt-40">
@@ -107,7 +107,7 @@ export default function WebsiteQuoteCheckPage() {
               Website cost calculator. <span className="font-serif font-normal italic text-cognac">See where a quote sits.</span>
             </h1>
             <p className="mt-8 text-lg leading-8 text-stone-700">
-              Enter the price you were quoted for a website. You&apos;ll see it beside {totalListings} prices that sellers list in public, from marketplace packages under $100 to agencies with a $50,000 minimum.
+              Enter or pick the price you were quoted for a website. You&apos;ll see it beside {totalListings} prices that sellers list in public, from marketplace packages under $100 to agencies with a $50,000 minimum.
             </p>
             <p className="mt-5 text-base leading-7 text-stone-600">
               It runs in your browser. No signup, and nothing you type is sent to us.
@@ -116,6 +116,29 @@ export default function WebsiteQuoteCheckPage() {
           <div className="min-w-0">
             <QuoteCheck markets={markets} ownPricing={ownPricing} />
           </div>
+        </div>
+      </section>
+
+      <section className="border-b border-stone-300 px-6 py-14" aria-labelledby="how-title">
+        <div className="mx-auto max-w-5xl">
+          <h2 id="how-title" className="text-3xl font-bold">How to use the calculator</h2>
+          <ol className="mt-8 grid gap-6 md:grid-cols-3">
+            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
+              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 1</p>
+              <h3 className="mt-2 text-lg font-bold">Enter your quote</h3>
+              <p className="mt-2 leading-7 text-stone-700">Type the price in US dollars or tap one of the amounts. If you were quoted in another currency, convert it first.</p>
+            </li>
+            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
+              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 2</p>
+              <h3 className="mt-2 text-lg font-bold">Pick who quoted you</h3>
+              <p className="mt-2 leading-7 text-stone-700">Choose a marketplace freelancer, a Webflow partner or a Next.js agency, and you only see the listings worth comparing with.</p>
+            </li>
+            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
+              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 3</p>
+              <h3 className="mt-2 text-lg font-bold">Read where it sits</h3>
+              <p className="mt-2 leading-7 text-stone-700">Each card shows the lowest, middle and highest listed price, and how many listings your amount would cover.</p>
+            </li>
+          </ol>
         </div>
       </section>
 
