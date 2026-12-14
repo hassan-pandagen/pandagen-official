@@ -870,3 +870,4 @@ Later on 14 Dec:
 - Refund FAQ now the standard line applied to the month's agreed scope. Package section hidden on this page (build template text and build support terms).
 - Dropped three overlapping FAQs (AEO vs GEO, setup included, $500 includes articles). New title and description. FAQ schema 14/14.
 - Kept: 6x quote (owner confirmed Dillon's permission), the two labelled daily AI-impression readings (no window total in the owner-supplied screenshots).
+- Owner, 14 Dec: tothbot / Steve Toth sentence cut. Terms: month to month, 30 days' notice, at least 3 months to judge results (scope FAQ and timing FAQ).
