@@ -63,3 +63,21 @@ test('our own starting prices are the ones the pricing FAQ publishes', () => {
     assert.match(faq, /\$5,000 for more than 20 pages/);
     assert.deepEqual([1, 7, 8, 20, 21, 400].map((n) => ownStartingPrice(DATA.ownPricing, n).fromUsd), [1500, 1500, 3500, 3500, 5000, 5000]);
 });
+
+test('a project lands on the plan our published terms describe', async () => {
+    const { estimateProject } = await import('../costCheck.ts');
+    // The plan lines as company-facts.ts publishes them, read from the source file.
+    const source = read('src/data/company-facts.ts');
+    const terms = [...source.matchAll(/\{ label: '([^']+)', value: '((?:[^'\\]|\\.)*)' \}/g)].map(([, label, value]) => ({ label, value }));
+    const plan = (input) => estimateProject(terms, input);
+    assert.deepEqual([1, 7, 8, 20, 21].map((pages) => plan({ pages }).startsAtUsd), [1500, 1500, 3500, 3500, 5000]);
+    assert.equal(plan({ pages: 5, moreThanOneLanguage: true }).plan, 'Scale');
+    assert.equal(plan({ pages: 5, largeStore: true }).startsAtUsd, 5000);
+    const system = plan({ pages: 5, needsSystem: true });
+    assert.equal(system.startsAtUsd, 10000);
+    assert.equal(system.delivery, null);
+    assert.match(plan({ pages: 12 }).delivery, /2 to 4 weeks/);
+    assert.equal(plan({ pages: 5, replacesExistingSite: true }).notes.length, 1);
+    assert.equal(plan({ pages: 12, replacesExistingSite: true }).notes.length, 0);
+    assert.match(plan({ pages: 3 }).notAQuote, /not a quote/);
+});

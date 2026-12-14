@@ -63,6 +63,12 @@ const tools = [
     gives: "See your amount beside listed prices from Upwork and Fiverr packages, Webflow partners and Next.js agencies, with what marketplace listings put in writing.",
   },
   {
+    icon: BadgeDollarSign,
+    name: "Our own services and prices",
+    ask: "What does PandaCodeGen charge for a 12-page website, and what's included?",
+    gives: "Our published plans, starting prices, delivery times, payment stages and refund terms, and which plan a project of your size starts on.",
+  },
+  {
     icon: Layers,
     name: "Platform prices and limits",
     ask: "What does Hostinger charge after the first term?",

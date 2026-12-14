@@ -20,7 +20,7 @@ const quotePrices = (partners + quoteData.markets.reduce((n, m) => n + m.listing
 const apps = appPricing.apps.length;
 
 const title = "Free Website Tools: Speed Test, Cost and Quote Checks";
-const description = `Free website tools built on data we collected ourselves: a Shopify speed test against ${stores} stores, a website cost calculator, a site audit and app bill calculators. No signup.`;
+const description = `Free website tools built on data we collected ourselves: a Shopify speed test against ${stores} stores, a website cost calculator, a migration calculator, a site audit and app bill calculators. No signup.`;
 
 export const metadata: Metadata = {
   title,
@@ -38,6 +38,14 @@ const tools = [
     enter: "The quoted price, and the number of pages if you know it.",
     get: `Your amount beside ${quotePrices} listed prices: Upwork and Fiverr packages, Webflow Certified Partner starting prices and Next.js agency minimums. Plus a count of what marketplace listings put in writing.`,
     data: "Listings we read by hand on 1 and 5 December 2026, and Webflow's partner directory.",
+  },
+  {
+    href: "/tools/website-migration-calculator",
+    name: "Website migration calculator",
+    forWho: "You're moving your site to a new platform and want to know what the move involves.",
+    enter: "What your site runs on now, and how many pages, blog posts and products it has.",
+    get: "A list of what has to move, the number of old links that need pointing to the new site, and our starting price for a site that size.",
+    data: "Your own numbers, and our published prices and delivery times.",
   },
   {
     href: "/tools/shopify-speed-check",

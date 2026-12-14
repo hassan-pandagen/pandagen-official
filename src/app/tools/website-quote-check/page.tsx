@@ -214,6 +214,7 @@ export default function WebsiteQuoteCheckPage() {
         <h2 id="next-title" className="text-2xl font-bold">After the check</h2>
         <ul className="mt-4 list-disc space-y-2 pl-5 leading-7">
           <li><Link href="/pricing" className="underline">Our published prices and what each plan includes</Link></li>
+          <li><Link href="/tools/website-migration-calculator" className="underline">Moving an old site? See what the move involves</Link></li>
           <li><Link href="/free-audit" className="underline">Run a free audit on the site you have now</Link></li>
           <li><Link href="/tools" className="underline">All our free website tools</Link></li>
         </ul>

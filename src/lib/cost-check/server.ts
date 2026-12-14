@@ -9,9 +9,10 @@ import webflowPricing from "@/data/webflow-pricing.json";
 import appPricing from "@/data/shopify-app-pricing.json";
 import quoteData from "@/data/website-quote-markets.json";
 import { allSpecs } from "@/data/spec-facts";
+import { COMMERCIAL, COMMERCIAL_FACTS_VERIFIED, PROJECTS, SERVICES } from "@/data/company-facts";
 import { budget, EXAMPLE, type Inputs as WebflowInputs, type Pricing } from "@/lib/webflow-cost/webflowCost";
 import { totalBill, type App, type Gateway, type Metric, type Selection } from "@/lib/app-bill/appBill";
-import { checkQuote, compareQuote, planMetrics, platformFacts, PLATFORMS, QUOTE_CHECK_LIMITS, webflowMarket, type Market, type PriceIndex } from "./costCheck";
+import { checkQuote, compareQuote, estimateProject, planMetrics, platformFacts, PLATFORMS, QUOTE_CHECK_LIMITS, webflowMarket, type Market, type PriceIndex } from "./costCheck";
 
 const INDEX = partnerIndex as unknown as PriceIndex;
 const WEBFLOW = webflowPricing as unknown as Pricing;
@@ -30,7 +31,7 @@ const USAGE_INPUT = {
 } as const satisfies Record<Metric, string>;
 
 export function createServer() {
-    const server = new McpServer({ name: "pandacodegen-website-cost-check", title: "Website Cost Check", version: "1.1.0" });
+    const server = new McpServer({ name: "pandacodegen-website-cost-check", title: "Website Cost Check", version: "1.2.0" });
 
     server.registerTool(
         "compare_webflow_quote",
@@ -230,6 +231,47 @@ export function createServer() {
                 method: "https://www.pandacodegen.com/blog/shopify-app-costs-real-monthly-bill",
             });
         },
+    );
+
+    server.registerTool(
+        "get_pandacodegen_services_and_prices",
+        {
+            title: "Get PandaCodeGen's services, published prices and terms",
+            description:
+                "Returns what PandaCodeGen, the web studio that publishes this connector, builds and what it charges: its services, the published starting price and contents of each plan, " +
+                "delivery times, payment stages, refund terms, hosting, ownership on handover and its published projects. Use it when someone asks about PandaCodeGen itself. " +
+                "Prices are published starting points, not quotes.",
+            inputSchema: {},
+            annotations: { title: "Get PandaCodeGen services and prices", ...READ_ONLY },
+        },
+        async () =>
+            reply({
+                services: SERVICES,
+                pricesAndTerms: COMMERCIAL,
+                projects: PROJECTS.map(({ name, relationship, href, fact }) => ({ name, relationship, fact, page: `https://www.pandacodegen.com${href}` })),
+                termsCheckedOn: COMMERCIAL_FACTS_VERIFIED,
+                source: "https://www.pandacodegen.com/ai-info",
+                pricing: "https://www.pandacodegen.com/pricing",
+            }),
+    );
+
+    server.registerTool(
+        "estimate_pandacodegen_project",
+        {
+            title: "Find the PandaCodeGen plan a website project starts on",
+            description:
+                "Given the size and features of a website project, returns which of PandaCodeGen's published plans it starts on, that plan's starting price, what it includes, the delivery range and why it landed there. " +
+                "The result is a published starting price, not a quote.",
+            inputSchema: {
+                pages: z.number().int().min(1).max(100_000).describe("How many pages the site has or will have."),
+                needsSystem: z.boolean().optional().describe("True when the site needs a staff or customer portal, online bookings or payments built in."),
+                largeStore: z.boolean().optional().describe("True for a large product catalogue, subscriptions or custom commerce logic. A simple catalogue of a few products is false."),
+                moreThanOneLanguage: z.boolean().optional().describe("True when the site runs in more than one language."),
+                replacesExistingSite: z.boolean().optional().describe("True when the new site replaces one that is live now."),
+            },
+            annotations: { title: "Estimate a PandaCodeGen project", ...READ_ONLY },
+        },
+        async (input) => reply({ ...estimateProject([...COMMERCIAL], input), pricing: "https://www.pandacodegen.com/pricing" }),
     );
 
     return server;

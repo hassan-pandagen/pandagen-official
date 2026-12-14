@@ -208,3 +208,57 @@ export function ownStartingPrice(prices: OwnPrice[], pages: number): OwnPrice {
 export const QUOTE_CHECK_LIMITS =
     "These are prices stated on public listings: small samples we read by hand, plus Webflow's partner directory. " +
     "They are not final project costs and cannot say whether a quote is fair: pages, content, integrations and migration work move the price.";
+
+// Project estimate (14 Dec 2026): which of our published plans a project starts on. The plan
+// text comes from COMMERCIAL in company-facts.ts, passed in so the tests can run on plain data.
+// Used by /tools/website-migration-calculator and the connector.
+export type Term = { label: string; value: string };
+export type ProjectInput = {
+    pages: number;
+    /** Staff or customer portal, online bookings or payments built into the site. */
+    needsSystem?: boolean;
+    /** A large catalogue, subscriptions or custom commerce logic. */
+    largeStore?: boolean;
+    moreThanOneLanguage?: boolean;
+    /** The new site replaces one that is live now. */
+    replacesExistingSite?: boolean;
+};
+
+export function estimateProject(terms: Term[], input: ProjectInput) {
+    const term = (label: string) => {
+        const found = terms.find((t) => t.label === label)?.value;
+        if (!found) throw new Error(`Missing "${label}" in the commercial terms`);
+        return found;
+    };
+    const why: string[] = [];
+    let plan: "Starter" | "Growth" | "Scale" | "Website + operations system";
+    if (input.needsSystem) {
+        plan = "Website + operations system";
+        why.push("It needs a portal, bookings or payments built into the site.");
+    } else if (input.pages > 20 || input.largeStore || input.moreThanOneLanguage) {
+        plan = "Scale";
+        if (input.pages > 20) why.push("It has more than 20 pages.");
+        if (input.largeStore) why.push("It has a large catalogue, subscriptions or custom commerce logic.");
+        if (input.moreThanOneLanguage) why.push("It runs in more than one language.");
+    } else if (input.pages > 7) {
+        plan = "Growth";
+        why.push("It has 8 to 20 pages.");
+    } else {
+        plan = "Starter";
+        why.push("It has up to 7 pages.");
+    }
+    const includes = term(plan);
+    const notes: string[] = [];
+    if (input.replacesExistingSite && plan === "Starter")
+        notes.push("Moving an existing site: the Growth plan includes a full migration with a redirect map. On a smaller site the move is scoped in the written quote.");
+    return {
+        plan,
+        startsAtUsd: Number(includes.match(/From \$([\d,]+)/)![1].replace(/,/g, "")),
+        includes,
+        delivery: plan === "Website + operations system" ? null : term(`Delivery, ${plan}`),
+        why,
+        notes,
+        priceTerms: term("Fixed scope and changes"),
+        notAQuote: "This is a published starting price, not a quote. The written proposal sets the final price before work starts.",
+    };
+}

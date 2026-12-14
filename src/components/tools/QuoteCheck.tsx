@@ -2,6 +2,7 @@
 
 import { useId, useState } from "react";
 import Link from "next/link";
+import { chip } from "./chip";
 import { checkQuote, ownStartingPrice, type Market, type OwnPrice } from "@/lib/cost-check/costCheck";
 
 // The website quote check on /tools/website-quote-check. Everything is worked out in the browser
@@ -32,9 +33,6 @@ const verdict = (amount: string, n: number, of: number) => {
   if (n === of) return `${amount} is enough to hire any of these ${all} sellers.`;
   return `${amount} is enough to hire ${n.toLocaleString("en-US")} of these ${all} sellers. The other ${(of - n).toLocaleString("en-US")} start at a higher price.`;
 };
-
-const chip = (on: boolean) =>
-  `rounded-full border px-4 py-2 text-sm font-semibold transition-[transform,background-color,color] duration-150 ease-out active:scale-[.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac ${on ? "border-charcoal bg-charcoal text-white" : "border-stone-400 bg-white text-charcoal hover:bg-stone-100"}`;
 
 export default function QuoteCheck({ markets, ownPricing }: { markets: Market[]; ownPricing: OwnPrice[] }) {
   const uid = useId();
