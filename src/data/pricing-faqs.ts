@@ -59,7 +59,7 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "Can I pay for my website in monthly installments?",
-    a: "Yes, on projects from $5,000. Our website payment plan is a payment to start, a payment at launch, and the remaining balance in two or three monthly payments after launch. The total is the same as paying in full: we don't add interest or a fee. If you take our maintenance or SEO plan, the installments can be billed with it. Your site is live and yours to use from launch, and your domain, content and business data stay yours throughout. We hand over the code and the hosting project when the final payment is made. Every amount and due date is written into your proposal before work starts.",
+    a: "Yes, on projects from $5,000. Our website payment plan is 30% to start, 20% before launch, and the remaining 50% in up to six monthly payments after launch. The total is the same as paying in full: we don't add interest or a fee. If you take our maintenance or SEO plan, the installments can be billed with it. Your site is live and yours to use from launch, and your domain, content and business data stay yours throughout. We hand over the code and the hosting project when the final payment is made. Every amount and due date is written into your proposal before work starts.",
   },
   {
     q: "What if my project is bigger than Scale?",
