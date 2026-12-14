@@ -3,10 +3,11 @@
   "markets": [
     {
       "id": "upwork",
-      "label": "Upwork Project Catalog website packages",
+      "label": "Upwork freelancers",
+      "about": "Ready-made website packages that freelancers sell on Upwork at a fixed price. You pick a package and pay up front.",
       "read": "2026-12-01",
-      "entryLabel": "Starter package",
-      "topLabel": "Top package",
+      "entryLabel": "Cheapest package",
+      "topLabel": "Most expensive package",
       "listings": 12,
       "entry": [
         90,
@@ -44,10 +45,11 @@
     },
     {
       "id": "fiverr",
-      "label": "Fiverr website gigs",
+      "label": "Fiverr freelancers",
+      "about": "Website jobs sold on Fiverr. Each seller offers a Basic, Standard and Premium package.",
       "read": "2026-12-01",
-      "entryLabel": "Basic package",
-      "topLabel": "Premium package",
+      "entryLabel": "Cheapest package",
+      "topLabel": "Most expensive package",
       "listings": 7,
       "entry": [
         70,
@@ -76,10 +78,11 @@
     },
     {
       "id": "fiverrPro",
-      "label": "Fiverr Pro website gigs",
+      "label": "Fiverr Pro freelancers",
+      "about": "Sellers that Fiverr has checked by hand and marked Pro. In the listings we read, they charged more than regular Fiverr sellers.",
       "read": "2026-12-01",
-      "entryLabel": "Basic package",
-      "topLabel": "Premium package",
+      "entryLabel": "Cheapest package",
+      "topLabel": "Most expensive package",
       "listings": 5,
       "entry": [
         100,
@@ -104,9 +107,10 @@
     },
     {
       "id": "nextjsAgency",
-      "label": "Next.js agencies with a Clutch profile",
+      "label": "Next.js agencies",
+      "about": "Agencies that build websites in custom code with Next.js. Each one says on Clutch, a review site for agencies, the smallest project it takes on.",
       "read": "2026-12-05",
-      "entryLabel": "Minimum project size",
+      "entryLabel": "Smallest project",
       "listings": 7,
       "entry": [
         10000,

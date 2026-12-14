@@ -28,8 +28,8 @@ const stated = (term: string) => marketplace.reduce((n, m) => n + (m.states?.[te
 const usd = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: 2 })}`;
 const span = (b: { low: number; high: number }) => `${usd(b.low)} to ${usd(b.high)}`;
 
-const title = "Website Cost Calculator: Compare a Quote With Listed Prices";
-const description = `Free website cost calculator. Enter a quote and see where it sits among ${totalListings} listed prices: Upwork and Fiverr packages, Webflow partners and Next.js agencies. No signup.`;
+const title = "Website Cost Calculator: Compare Your Quote With Real Prices";
+const description = `Free website cost calculator. Enter your quote and compare it with ${totalListings} real prices from Upwork and Fiverr freelancers, Webflow agencies and Next.js agencies. No signup.`;
 
 export const metadata: Metadata = {
   title,
@@ -40,28 +40,36 @@ export const metadata: Metadata = {
 };
 
 const terms = [
-  ["hosting", "Hosting included in the price"],
-  ["ownership", "Who owns the code"],
-  ["redirects", "Redirecting old links as a step"],
-  ["support", "A support period in at least one package"],
+  ["hosting", "Hosting is included in the price"],
+  ["ownership", "Says who owns the website code"],
+  ["redirects", "Old links are pointed to the new pages"],
+  ["support", "Help after launch, in at least one package"],
 ] as const;
 
 const faqs = [
   {
     q: "How much does a website cost?",
-    a: `It depends on who builds it and what's in scope. In the listings we read, Upwork starter packages were ${span(bands.upwork.entry)} and Fiverr Pro premium packages were ${span(bands.fiverrPro.top!)}. Webflow Certified Partners list a middle starting price of ${usd(bands.webflowPartner.entry.median)}, and the Next.js agencies we looked at set a minimum project size of ${span(bands.nextjsAgency.entry)} on Clutch.`,
+    a: `It depends on who builds it. In the listings we read, the cheapest Upwork packages were ${span(bands.upwork.entry)}. Webflow agencies and freelancers showed a typical lowest price of ${usd(bands.webflowPartner.entry.median)}. The Next.js agencies we looked at won't take a project under ${span(bands.nextjsAgency.entry)}.`,
+  },
+  {
+    q: "How much does a freelancer charge for a website on Upwork or Fiverr?",
+    a: `On Upwork, the cheapest packages we read were ${span(bands.upwork.entry)} and the most expensive were ${span(bands.upwork.top!)}. On Fiverr, the cheapest were ${span(bands.fiverr.entry)} and the most expensive ${span(bands.fiverr.top!)}. Fiverr Pro sellers charged up to ${usd(bands.fiverrPro.top!.high)}. The cheapest packages usually cover one page.`,
+  },
+  {
+    q: "How much does a Webflow agency charge?",
+    a: `Webflow keeps a public list of approved agencies and freelancers, and ${bands.webflowPartner.listings.toLocaleString("en-US")} of them show the lowest price they take a project for. The typical one is ${usd(bands.webflowPartner.entry.median)}. That's the price of their smallest job, so a bigger site costs more.`,
   },
   {
     q: "Can this tell me if my quote is fair?",
-    a: "No. It shows where your amount sits among prices that sellers list in public. A fair price depends on the pages, the content, the integrations and whether an old site is being moved, and a listing's starting price covers its smallest job.",
+    a: "No. It shows you how your price compares with prices that sellers show in public. Whether it's fair depends on how many pages you need, who writes the content, what the site has to connect to, and whether an old site is being moved.",
   },
   {
-    q: "Is a low quote a bad sign?",
-    a: `Not on its own. Read what the quote states. Of the ${marketplaceCount} Upwork and Fiverr listings we read, ${stated("ownership")} stated who owns the code, ${stated("redirects")} listed redirecting old links as a step and ${stated("hosting")} included hosting in the price. A listing that doesn't state something may still do it if you ask, so ask before you pay.`,
+    q: "Is a cheap quote a bad sign?",
+    a: `Not always. Look at what the seller promises in writing. Of the ${marketplaceCount} Upwork and Fiverr listings we read, ${stated("ownership")} said who owns the code, ${stated("redirects")} said old links would be pointed to the new pages, and ${stated("hosting")} included hosting in the price. A seller may still do these things if you ask, so ask before you pay.`,
   },
   {
     q: "What should a website quote include?",
-    a: "The pages and features being built, who owns the code, domain and accounts, how old links are redirected if the site replaces another one, what you pay each month after launch, how long support lasts, and when each payment is due.",
+    a: "The pages and features you're getting, who owns the code, the domain and the accounts, what happens to your old links if this site replaces another one, what you pay each month after launch, how long you get help for, and when each payment is due.",
   },
 ];
 
@@ -107,10 +115,10 @@ export default function WebsiteQuoteCheckPage() {
               Website cost calculator. <span className="font-serif font-normal italic text-cognac">See where a quote sits.</span>
             </h1>
             <p className="mt-8 text-lg leading-8 text-stone-700">
-              Enter or pick the price you were quoted for a website. You&apos;ll see it beside {totalListings} prices that sellers list in public, from marketplace packages under $100 to agencies with a $50,000 minimum.
+              Enter or pick the price you were quoted for a website. We&apos;ll show it next to {totalListings} real prices, from freelancer packages under $100 to agencies that won&apos;t start below $50,000.
             </p>
             <p className="mt-5 text-base leading-7 text-stone-600">
-              It runs in your browser. No signup, and nothing you type is sent to us.
+              It&apos;s free and there&apos;s no signup. What you type stays on your device.
             </p>
           </div>
           <div className="min-w-0">
@@ -126,17 +134,17 @@ export default function WebsiteQuoteCheckPage() {
             <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
               <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 1</p>
               <h3 className="mt-2 text-lg font-bold">Enter your quote</h3>
-              <p className="mt-2 leading-7 text-stone-700">Type the price in US dollars or tap one of the amounts. If you were quoted in another currency, convert it first.</p>
+              <p className="mt-2 leading-7 text-stone-700">Type the price in US dollars or tap one of the amounts. If your quote is in another currency, change it to dollars first.</p>
             </li>
             <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
               <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 2</p>
               <h3 className="mt-2 text-lg font-bold">Pick who quoted you</h3>
-              <p className="mt-2 leading-7 text-stone-700">Choose a marketplace freelancer, a Webflow partner or a Next.js agency, and you only see the listings worth comparing with.</p>
+              <p className="mt-2 leading-7 text-stone-700">Tap a freelancer, a Webflow agency or a Next.js agency. You&apos;ll only see prices from that kind of seller.</p>
             </li>
             <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
               <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 3</p>
-              <h3 className="mt-2 text-lg font-bold">Read where it sits</h3>
-              <p className="mt-2 leading-7 text-stone-700">Each card shows the lowest, middle and highest listed price, and how many listings your amount would cover.</p>
+              <h3 className="mt-2 text-lg font-bold">See how it compares</h3>
+              <p className="mt-2 leading-7 text-stone-700">Each card shows the lowest, the typical and the highest price, and how many sellers you could afford with your amount.</p>
             </li>
           </ol>
         </div>
@@ -144,15 +152,15 @@ export default function WebsiteQuoteCheckPage() {
 
       <section className="px-6 py-16 md:py-24" aria-labelledby="terms-title">
         <div className="mx-auto max-w-5xl">
-          <h2 id="terms-title" className="text-3xl font-bold md:text-5xl">What the marketplace listings state.</h2>
+          <h2 id="terms-title" className="text-3xl font-bold md:text-5xl">What Upwork and Fiverr sellers promise in writing.</h2>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-700">
-            Price is half of a quote. The other half is what the seller puts in writing. We read each Upwork and Fiverr listing and counted how many state these four things.
+            The price is only half of a quote. The other half is what the seller promises in writing. We read every listing and counted how many promise these four things.
           </p>
           <div className="mt-8 overflow-x-auto">
             <table className="w-full text-left">
               <thead>
                 <tr className="border-b border-stone-300 text-sm">
-                  <th scope="col" className="py-3 pr-4 font-semibold">The listing states</th>
+                  <th scope="col" className="py-3 pr-4 font-semibold">The listing says</th>
                   {marketplace.map((m) => (
                     <th key={m.id} scope="col" className="py-3 pr-4 font-semibold">{m.label}</th>
                   ))}
@@ -171,7 +179,7 @@ export default function WebsiteQuoteCheckPage() {
             </table>
           </div>
           <p className="mt-6 max-w-3xl leading-7 text-stone-700">
-            A count of 0 means the listing doesn&apos;t say it, not that the seller wouldn&apos;t do it if asked. The full reading is in{" "}
+            0 means the listing doesn&apos;t mention it. The seller may still do it if you ask. For more, read{" "}
             <Link href="/blog/cheap-web-developer" className="underline">our 11 questions to ask before you pay a cheap web developer</Link>.
           </p>
         </div>
@@ -182,18 +190,18 @@ export default function WebsiteQuoteCheckPage() {
           <h2 id="method-title" className="text-3xl font-bold">Where the prices come from</h2>
           <ul className="mt-6 max-w-3xl list-disc space-y-3 pl-5 leading-7 text-stone-700">
             <li>
-              <strong>Upwork and Fiverr.</strong> We read public listings by hand in a normal browser on 1 December 2026: {bands.upwork.listings} Upwork Project Catalog website packages, {bands.fiverr.listings} Fiverr gigs and {bands.fiverrPro.listings} Fiverr Pro gigs. Both sites block automated reading, so nothing was scraped. The data is public for{" "}
+              <strong>Upwork and Fiverr.</strong> We opened each listing ourselves and wrote down the prices on 1 December 2026: {bands.upwork.listings} website packages from Upwork&apos;s Project Catalog (its shop of fixed-price packages), {bands.fiverr.listings} Fiverr gigs and {bands.fiverrPro.listings} Fiverr Pro gigs. No robot or script was used. You can see the data for{" "}
               <a href={`${GITHUB}/upwork-projects-2026-12-01`} className="underline">Upwork</a> and <a href={`${GITHUB}/fiverr-gigs-2026-12-01`} className="underline">Fiverr</a>.
             </li>
             <li>
-              <strong>Webflow Certified Partners.</strong> The starting price each partner lists on Webflow&apos;s partner directory, {bands.webflowPartner.listings.toLocaleString("en-US")} listings. The method is in <Link href="/blog/webflow-true-cost#build-cost" className="underline">our Webflow cost guide</Link>.
+              <strong>Webflow agencies and freelancers.</strong> Webflow&apos;s official partner list, where {bands.webflowPartner.listings.toLocaleString("en-US")} sellers show the lowest price they take a project for. The method is in <Link href="/blog/webflow-true-cost#build-cost" className="underline">our Webflow cost guide</Link>.
             </li>
             <li>
-              <strong>Next.js agencies.</strong> The minimum project size on the public Clutch profiles of {bands.nextjsAgency.listings} agencies, read on 5 December 2026. See <Link href="/blog/top-nextjs-agencies-2026" className="underline">our Next.js agency comparison</Link>.
+              <strong>Next.js agencies.</strong> The smallest project that {bands.nextjsAgency.listings} agencies say they take, from their public pages on Clutch (a review site for agencies), read on 5 December 2026. See <Link href="/blog/top-nextjs-agencies-2026" className="underline">our Next.js agency comparison</Link>.
             </li>
           </ul>
           <p className="mt-6 max-w-3xl leading-7 text-stone-700">
-            The marketplace samples are small. They describe the listings we read, not Upwork or Fiverr as a whole.
+            We only read a small number of Upwork and Fiverr listings. They show what those sellers charge, not what everyone on Upwork or Fiverr charges.
           </p>
         </div>
       </section>

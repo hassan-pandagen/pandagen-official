@@ -18,10 +18,10 @@ mins = sorted(p["minimumProjectSizeUsd"] for p in cl["profiles"] if p["agency"] 
 out = {
  "_comment": "Built from docs/research/datasets (fiverr-gigs-2026-12-01, upwork-projects-2026-12-01, nextjs-agencies-2026-12-05). Pinned to those files by src/lib/cost-check/__tests__/quoteCheck.test.mjs. Webflow partner prices are added at run time from webflow-partner-price-index.json.",
  "markets": [
-  {"id": "upwork", "label": "Upwork Project Catalog website packages", "read": "2026-12-01", "entryLabel": "Starter package", "topLabel": "Top package", **upwork},
-  {"id": "fiverr", "label": "Fiverr website gigs", "read": "2026-12-01", "entryLabel": "Basic package", "topLabel": "Premium package", **fiverr("Fiverr")},
-  {"id": "fiverrPro", "label": "Fiverr Pro website gigs", "read": "2026-12-01", "entryLabel": "Basic package", "topLabel": "Premium package", **fiverr("Fiverr Pro")},
-  {"id": "nextjsAgency", "label": "Next.js agencies with a Clutch profile", "read": cl["retrievedOn"], "entryLabel": "Minimum project size", "listings": len(mins), "entry": mins},
+  {"id": "upwork", "label": "Upwork freelancers", "about": "Ready-made website packages that freelancers sell on Upwork at a fixed price. You pick a package and pay up front.", "read": "2026-12-01", "entryLabel": "Cheapest package", "topLabel": "Most expensive package", **upwork},
+  {"id": "fiverr", "label": "Fiverr freelancers", "about": "Website jobs sold on Fiverr. Each seller offers a Basic, Standard and Premium package.", "read": "2026-12-01", "entryLabel": "Cheapest package", "topLabel": "Most expensive package", **fiverr("Fiverr")},
+  {"id": "fiverrPro", "label": "Fiverr Pro freelancers", "about": "Sellers that Fiverr has checked by hand and marked Pro. In the listings we read, they charged more than regular Fiverr sellers.", "read": "2026-12-01", "entryLabel": "Cheapest package", "topLabel": "Most expensive package", **fiverr("Fiverr Pro")},
+  {"id": "nextjsAgency", "label": "Next.js agencies", "about": "Agencies that build websites in custom code with Next.js. Each one says on Clutch, a review site for agencies, the smallest project it takes on.", "read": cl["retrievedOn"], "entryLabel": "Smallest project", "listings": len(mins), "entry": mins},
  ],
  "ownPricing": [{"maxPages": 7, "fromUsd": 1500, "plan": "Starter"}, {"maxPages": 20, "fromUsd": 3500, "plan": "Growth"}, {"maxPages": None, "fromUsd": 5000, "plan": "Scale"}],
 }

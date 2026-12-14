@@ -150,6 +150,8 @@ export function platformFacts(facts: Record<string, Fact>, vendor: string, today
 export type Market = {
     id: string;
     label: string;
+    /** One plain sentence on who these sellers are. */
+    about: string;
     /** ISO date the listings were read. */
     read: string;
     listings: number;
@@ -168,7 +170,10 @@ export type OwnPrice = { maxPages: number | null; fromUsd: number; plan: string 
 /** The Webflow partner directory as one more market, so every row is worked out the same way. */
 export function webflowMarket(index: PriceIndex): Market {
     const entry = index.groups.all.flatMap(([price, n]) => Array<number>(n).fill(price));
-    return { id: "webflowPartner", label: "Webflow Certified Partners", read: index.collected, listings: entry.length, entryLabel: "Starting price", entry };
+    return {
+        id: "webflowPartner", label: "Webflow agencies and freelancers", read: index.collected, listings: entry.length, entryLabel: "Lowest project price", entry,
+        about: "Agencies and freelancers on Webflow's official partner list. Each one shows the lowest price it takes a project for.",
+    };
 }
 
 const band = (sorted: number[], amount?: number) => ({
@@ -184,6 +189,7 @@ export function checkQuote(markets: Market[], amountUsd?: number) {
     return markets.map((m) => ({
         id: m.id,
         label: m.label,
+        about: m.about,
         read: m.read,
         listings: m.listings,
         entryLabel: m.entryLabel,

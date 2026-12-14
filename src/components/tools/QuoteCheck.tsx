@@ -19,7 +19,7 @@ const toNumber = (v: string) => {
 const SOURCES = [
   { label: "A freelancer on Upwork or Fiverr", ids: ["upwork", "fiverr", "fiverrPro"] },
   { label: "A Webflow agency or freelancer", ids: ["webflowPartner"] },
-  { label: "A Next.js or custom-code agency", ids: ["nextjsAgency"] },
+  { label: "A custom-code (Next.js) agency", ids: ["nextjsAgency"] },
 ] as const;
 const AMOUNTS = [500, 1500, 3000, 5000, 10000, 25000];
 // Page ranges match the three plans on /pricing; the value is a page count inside each range.
@@ -81,24 +81,25 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
       <div className="mt-8 space-y-4" aria-live="polite">
         {rows.map((m) => (
           <div key={m.id} className="rounded-xl border border-stone-200 bg-white p-5">
-            <h3 className="font-bold">{m.label}</h3>
-            <p className="text-sm text-stone-600">{m.listings.toLocaleString("en-US")} listings, read {date(m.read)}</p>
+            <h3 className="text-lg font-bold">What {m.label} charge for a website</h3>
+            <p className="mt-1 leading-7 text-stone-700">{m.about}</p>
+            <p className="mt-1 text-sm text-stone-600">We read {m.listings.toLocaleString("en-US")} listings on {date(m.read)}.</p>
             <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
               <div>
                 <dt className="text-stone-600">{m.entryLabel}</dt>
-                <dd className="text-base font-semibold">{range(m.entry)} <span className="font-normal text-stone-600">(middle {usd(m.entry.median)})</span></dd>
+                <dd className="text-base font-semibold">{range(m.entry)} <span className="font-normal text-stone-600">(typical price {usd(m.entry.median)})</span></dd>
               </div>
               {m.top && (
                 <div>
                   <dt className="text-stone-600">{m.topLabel}</dt>
-                  <dd className="text-base font-semibold">{range(m.top)} <span className="font-normal text-stone-600">(middle {usd(m.top.median)})</span></dd>
+                  <dd className="text-base font-semibold">{range(m.top)} <span className="font-normal text-stone-600">(typical price {usd(m.top.median)})</span></dd>
                 </div>
               )}
             </dl>
             {amount !== undefined && (
               <p className="mt-3 border-t border-stone-200 pt-3 leading-7">
-                {usd(amount)} covers the {m.entryLabel.toLowerCase()} of <strong>{m.entry.atOrBelow!.toLocaleString("en-US")} of {m.entry.count.toLocaleString("en-US")}</strong> listings
-                {m.top ? <> and the {m.topLabel!.toLowerCase()} of <strong>{m.top.atOrBelow} of {m.top.count}</strong></> : null}.
+                With {usd(amount)} you could afford the {m.entryLabel.toLowerCase()} at <strong>{m.entry.atOrBelow!.toLocaleString("en-US")} of {m.entry.count.toLocaleString("en-US")}</strong> sellers
+                {m.top ? <>, and the {m.topLabel!.toLowerCase()} at <strong>{m.top.atOrBelow} of {m.top.count}</strong></> : null}.
               </p>
             )}
           </div>
@@ -116,7 +117,7 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
       </div>
 
       <p className="mt-6 text-sm leading-6 text-stone-600">
-        These are prices stated on public listings, not final project costs. They can&apos;t tell you whether a quote is fair: pages, content, integrations and migration work all move the price.
+        These are the prices sellers show in public. Your final price can be higher. It depends on how many pages you need, who writes the content, and whether an old site has to be moved.
       </p>
     </div>
   );
