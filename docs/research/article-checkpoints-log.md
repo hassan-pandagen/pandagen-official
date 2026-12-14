@@ -878,3 +878,9 @@ Later on 14 Dec:
 - Price copy: live acceptance test; a portal or backend for an existing site is quoted to scope, usually less (owner rule, 14 Dec). Supabase Pro price from spec-facts with read month; links /blog/sanity-vs-supabase.
 - Ownership FAQ: hosting may sit on our account, the database stays in the client's name. ASAM FAQ keeps the process change only, no booking numbers. Plugin list matches the case study.
 - Dropped three FAQs (Supabase replaces backend, Supabase vs Sanity, backend in $1,500 site). Package section hidden here. New description. FAQ schema 10/10.
+
+### 14 Dec 2026, /services/webflow (tothbot review)
+- Not acted on: partner disclosure and "we haven't published a Webflow build" (owner rules: don't question white-label delivery; never write "haven't built"). Lead and title kept.
+- Work section now leads with our own Webflow research (5 Dec 2026 partner directory read, 2,104 of 2,105 listings with a starting price; plan prices; export limits), linked to /blog/webflow-true-cost. Negative "did not begin on Webflow" lines removed.
+- 16 November pricing transition now in the past tense (problem intro and cost note). Redesign quote: after a free written check, alongside the move price.
+- Orbit stat cut from the Webflow AI FAQ. Dropped three overlapping FAQs (collections twice, animations, cost). New description. FAQ schema 11/11.

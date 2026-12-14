@@ -14,7 +14,7 @@ const path = "/services/webflow";
 // Webflow builds can be done by a specialist partner; the founders stay the client's contact.
 const name = "Webflow Development, Redesign & Migration";
 const title = "Webflow Agency: Development, Redesign & Migration";
-const description = "A Webflow agency for builds, redesigns and migrations. Improve CMS editing, mobile layouts and forms, or plan a custom site with content, integrations and redirects in scope.";
+const description = "Redesign your Webflow site, or move off Webflow with every URL redirected and your content kept. Both options priced side by side. Migration from $1,500.";
 
 export const metadata: Metadata = {
   title,
