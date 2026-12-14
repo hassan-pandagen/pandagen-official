@@ -26,6 +26,8 @@ const tiers = [
   { name: "Growth", number: "02", note: "More content or a full move", detail: fact("Growth"), timing: fact("Delivery, Growth") },
   { name: "Scale", number: "03", note: "A larger or connected build", detail: fact("Scale"), timing: fact("Delivery, Scale") },
 ];
+// 14 Dec 2026, owner: a landing page on a site the client already has, from $500.
+const landingOffer = fact("Landing page");
 const systemOffer = fact("Website + operations system");
 const systemPriceMatch = systemOffer.match(/^From (\$[\d,]+)\./)?.[1];
 if (!systemPriceMatch) throw new Error("Missing website and operations system starting price.");
@@ -75,7 +77,13 @@ export function PricingPreview() {
 
     <section id="scopes" className={s.section}><div className={s.wrap}>
       <div className={s.sectionHead}><div><p className={s.eyebrow}>01 / Starting points</p><h2 className={s.heading}>Find the shape{" "}<br /><HeadingEmphasis text="of your project." /></h2></div><p>These are custom-build starting prices, not instant quotes. Page count helps place a project; content, integrations, approvals and migration risk set its actual scope. WordPress work is quoted separately.</p></div>
-      <div className={s.tierList}>{tiers.map(tier => {
+      <div className={s.tierList}>
+        <FadeIn className={`${s.tier} ${v.tierAnchor}`} id="landing-page">
+          <div><span className={s.tag}>A smaller job / One page</span><h3 className={s.tierName}>Landing page</h3></div>
+          <div><p className={s.tierBody}>{landingOffer.replace("From $500. ", "")}</p><p className={s.tierMeta}><Link href="/services/landing-page-design" className={s.textLink}>What a landing page includes ↗</Link></p></div>
+          <div><p className={s.tierPrice}><PriceAmount value="$500" /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p></div>
+        </FadeIn>
+        {tiers.map(tier => {
         const price = tier.detail.match(/From \$[\d,]+/)?.[0];
         if (!price) throw new Error(`Missing price in ${tier.name} fact`);
         return <FadeIn className={`${s.tier} ${v.tierAnchor}`} id={tier.name.toLowerCase()} key={tier.name}>
@@ -107,7 +115,7 @@ export function PricingPreview() {
         <div className={s.numberItem}><span className={s.eyebrow}>After launch</span><strong>Control.</strong><p>{fact("Ownership on handover")} Support and hosting are agreed separately.</p></div>
       </div>
       <div className={v.costComparison} aria-label="Build costs, monthly plans and provider bills">
-        <div className={v.costRow}><div><span className={s.eyebrow}>One-time</span><h3>Your build</h3></div><p>Custom websites from <PriceAmount value="$1,500" />. Website and operations systems from <PriceAmount value="$10,000" />. Your written proposal sets the fixed price, inclusions and payment stages.</p></div>
+        <div className={v.costRow}><div><span className={s.eyebrow}>One-time</span><h3>Your build</h3></div><p>Landing pages from <PriceAmount value="$500" />. Custom websites from <PriceAmount value="$1,500" />. Website and operations systems from <PriceAmount value="$10,000" />. Your written proposal sets the fixed price, inclusions and payment stages.</p></div>
         <div className={v.costRow}><div><span className={s.eyebrow}>Optional monthly plan</span><h3>Care and growth</h3></div><div><p>Website Care &amp; SEO from <PriceAmount value="$500" /> a month. SEO + Google Ads from <PriceAmount value="$1,300" /> a month.</p><details className={v.measurement}><summary>What the plans include</summary><p>{fact("Ongoing services")}</p></details></div></div>
         <div className={v.costRow}><div><span className={s.eyebrow}>Provider bills</span><h3>Hosting and other services</h3></div><div><p>{fact("Hosting")}</p><p>Any database, email, paid software or other provider charges are itemised in your proposal. Google Ads spend is paid directly to Google, separately from our plan fee.</p></div></div>
       </div>
