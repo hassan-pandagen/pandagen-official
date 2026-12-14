@@ -863,3 +863,10 @@ Later on 14 Dec:
 - HighLevel prices now from spec-facts ($97 / $297 / $497), read date moved to 11 Dec 2026 to match the agencies post's reread (same values).
 - Google AI FAQ reworded. Dropped three overlapping FAQs. New title and description. FAQ schema 12/12.
 - Owner, 14 Dec: added 'We also work with GoHighLevel agencies on their clients' sites.'
+
+### 14 Dec 2026, /services/ai-seo (tothbot review)
+- Lead now opens with the AI SEO offer for small businesses with a working website; the "we built it" route comes second.
+- Orbit Media stat carries its read month (spec orbit-media-ai-lead-rate). Monitoring stated as two agreed AI-search surfaces. Edit-access FAQ covers WordPress, Wix and Squarespace logins.
+- Refund FAQ now the standard line applied to the month's agreed scope. Package section hidden on this page (build template text and build support terms).
+- Dropped three overlapping FAQs (AEO vs GEO, setup included, $500 includes articles). New title and description. FAQ schema 14/14.
+- Kept: 6x quote (owner confirmed Dillon's permission), the two labelled daily AI-impression readings (no window total in the owner-supplied screenshots).

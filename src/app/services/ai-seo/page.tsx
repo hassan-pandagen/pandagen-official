@@ -10,9 +10,9 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 
 const path = "/services/ai-seo";
-const name = "AI SEO & Generative Engine Optimization (GEO) Services";
+const name = "AI SEO & GEO Services for Small Business";
 const description =
-  "Every website we build includes the AI-search setup, and our Care & SEO Plan keeps it current. For other sites, AI SEO, AEO and GEO work from $500/month.";
+  "AI SEO, AEO and GEO for small business websites: ten buyer questions, one shipped improvement a month and an honest report, from $500 a month. No citation guarantees.";
 
 export const metadata: Metadata = {
   title: name,
