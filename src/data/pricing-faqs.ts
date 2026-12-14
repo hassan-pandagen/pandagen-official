@@ -58,6 +58,10 @@ export const pricingFaqs: PricingFaq[] = [
     a: "Usually 30% to start and 70% when the work is delivered. We can agree a different split in writing. Your quote also states the currency, any tax, when payments are due, and what happens if the project pauses or is cancelled.",
   },
   {
+    q: "Can I pay for my website in monthly installments?",
+    a: "Yes, on projects from $5,000. Our website payment plan is a payment to start, a payment at launch, and the remaining balance in two or three monthly payments after launch. The total is the same as paying in full: we don't add interest or a fee. If you take our maintenance or SEO plan, the installments can be billed with it. Every amount and due date is written into your proposal before work starts.",
+  },
+  {
     q: "What if my project is bigger than Scale?",
     a: "Bigger stores, apps, multiple regions or heavy integration work are priced on their own after one call. Your quote names the team, what gets built, what does not, and the dates.",
   },

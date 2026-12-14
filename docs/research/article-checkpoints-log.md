@@ -984,3 +984,14 @@ Seven service pages showed the same screenshot in the hero and in "See the work"
 - website-redesign: MyCustomPatches process section (independent client, moved from WordPress)
 
 Checks: tsc clean, unicode guard pass, all seven pages 200 with the new caption. Not checked: how the taller 1.6 ratio screenshots (NorthDeck, Emblematic) sit in the hero.
+
+## 14 Dec 2026: installments on the pricing page, AI info and llms.txt
+
+Owner: on projects from $5,000 we take a payment to start, a payment at launch and the rest in two or three monthly payments after launch. Same total, no interest, and it can be billed with the monthly plan. No client or client fee is named.
+
+- New company fact "Installments" (feeds /ai-info, llms.txt, the assistant and the connector).
+- New pricing FAQ "Can I pay for my website in monthly installments?", shown after "When do I pay?".
+- Keyword Planner, US monthly: website payment plans 140, website financing 70, pay as you go website 50, pay monthly websites 30, website design monthly payments 20. Nearby and larger: website design cost 1,000, affordable website design 720, website subscription 390, affordable web design for small business 260, website design packages 140. The word "financing" is left out on purpose.
+- Not stated on the page: who holds the code during the installment period. Owner has not decided; the homepage and pricing page still promise handover at launch.
+
+Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and catalog tests pass, /pricing, /ai-info and llms.txt show the text.
