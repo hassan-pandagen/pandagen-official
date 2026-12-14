@@ -856,3 +856,9 @@ Later on 14 Dec:
 - Links /blog/how-to-document-business-workflows. New description with "systems from $10,000". 16/16 FAQ schema.
 - Standalone CRM price (owner, 14 Dec): a CRM, portal or staff tool without a new website is quoted to scope after a free written check, usually less than the $10,000 package. Added to price copy.
 - Owner, 14 Dec: AI assistant and SaaS FAQs now name our own built work (site assistant on Claude, Website Cost Check app in Claude's and ChatGPT's directories, Panda Patches CRM). Work link now points to /tools/website-cost-check.
+
+### 14 Dec 2026, /services/gohighlevel (tothbot review)
+- Proof is now our own handoff test (8 Dec 2026, 60 runs per test: API median 0.73 s, tag 2.8 s, opportunity 6.8 s), linked to /blog/gohighlevel-keep-crm-replace-website#handoff-test. Northdeck kept as the custom-site example; negative caveat replaced with what every connection gets.
+- Says we build outside the GHL builder. Webhook FAQ drops the undated "premium trigger" claim and adds the retry finding (5 tries over about 50 minutes) and how failures are caught.
+- HighLevel prices now from spec-facts ($97 / $297 / $497), read date moved to 11 Dec 2026 to match the agencies post's reread (same values).
+- Google AI FAQ reworded. Dropped three overlapping FAQs. New title and description. FAQ schema 12/12.

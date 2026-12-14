@@ -10,8 +10,8 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 
 const path = "/services/gohighlevel";
-const name = "GoHighLevel Websites & CRM Integration";
-const description = "Slow GHL pages or outgrown the builder? Improve your site, or connect a custom website to GoHighLevel forms, calendars and pipelines.";
+const name = "GoHighLevel Website & CRM Integration";
+const description = "Keep GoHighLevel as your CRM and move a slow website to code you own. Forms, calendars and pipelines connected and tested; every old URL redirected. From $1,500.";
 
 export const metadata: Metadata = {
   title: name,
