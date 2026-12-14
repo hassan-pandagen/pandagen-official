@@ -115,7 +115,7 @@ qualifies, never says "this next bit contradicts what I just told you" may be ex
 the same shape.
 
 If a claim has a real boundary, state it once and leave it there. This is not a
-licence to hedge, which rule 5 and the citability-audit skill both forbid.
+licence to hedge, which rule 5 forbids.
 
 ## Checks
 

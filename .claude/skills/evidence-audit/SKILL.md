@@ -1,6 +1,6 @@
 ---
 name: evidence-audit
-description: Verify that every consequential claim on a page is supported, that every cited source exists and says what the page claims it says, and that no unsupported causation, inflated significance, manufactured authority or generation residue survives to publication. Use when fact-checking or reviewing any blog post, research report, comparison page or service page before publishing; when the user asks to "check the sources", "fact-check this", "verify the claims", "audit the citations", "does the source actually say that", "are we overclaiming", or wants a draft checked for made-up statistics. Always use on pages citing studies, vendor prices, competitor pricing, or any number. Complements deslop (voice), citability-audit (extractability) and google-content-audit (quality gate) — those judge how a page reads; this one judges whether it is true.
+description: Verify that every consequential claim on a page is supported, that every cited source exists and says what the page claims it says, and that no unsupported causation, inflated significance, manufactured authority or generation residue survives to publication. Use when fact-checking or reviewing any blog post, research report, comparison page or service page before publishing; when the user asks to "check the sources", "fact-check this", "verify the claims", "audit the citations", "does the source actually say that", "are we overclaiming", or wants a draft checked for made-up statistics. Always use on pages citing studies, vendor prices, competitor pricing, or any number. Complements deslop (voice), the article-checkpoints skill's SnippetBrain step (extractability) and google-content-audit (quality gate) — those judge how a page reads; this one judges whether it is true.
 metadata:
   internal: true
 ---
@@ -190,12 +190,12 @@ less than one that admits them.
 - **Unreachable is not fabricated.** A paywalled, offline or obscure source is *unverified*.
   Report it as unverified and say so on the page if it stays.
 - **Uncertainty gets one home.** If a claim needs a caveat, state it once in an evidence
-  boundary — do not sprinkle hedges through the prose. That is `citability-audit`'s job and
-  this skill must not fight it.
+  boundary — do not sprinkle hedges through the prose. The article-checkpoints
+  SnippetBrain step handles extractability, and this skill must not fight it.
 
 ## How it fits the other skills
 
-Run order for any page: **evidence-audit → deslop → citability-audit → google-content-audit.**
+Run order for any page: **evidence-audit → deslop → article-checkpoints (SnippetBrain) → google-content-audit.**
 
 Truth first. There is no point polishing the voice of a claim that is about to be cut,
 and no point optimising a page for citation when the thing being cited is wrong.
@@ -204,7 +204,7 @@ and no point optimising a page for citation when the thing being cited is wrong.
 |---|---|
 | `evidence-audit` | Is it true, and can we show it |
 | `deslop` | Does it read like a person wrote it |
-| `citability-audit` | Can an answer engine lift and trust it |
+| `article-checkpoints` (SnippetBrain) | Can an answer engine lift and trust it |
 | `google-content-audit` | Does it meet Google's helpful-content bar |
 | `semantic-triples` / `ai-overview-gap-fill` | Entity facts and coverage gaps |
 
