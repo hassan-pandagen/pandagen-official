@@ -218,12 +218,15 @@ export default function BuildVsBuySoftware2026Page() {
                         </table>
                     </div>
                     <BlogText>
-                        For a ten-person sales team, the list prices alone work out like this over the first year: HubSpot Sales Hub Professional is 10 seats at $90 for 12 months, $10,800, plus the $1,500 onboarding, so $12,300. Salesforce Pro Suite is 10 users at $100 for 12 months, $12,000. HighLevel Unlimited is $297 for 12 months, $3,564, whatever the headcount. That is arithmetic on published prices, not a quote, and it leaves out add-ons, contact limits and your own admin time. Two of the three bills grow with every hire, and one doesn&apos;t.
+                        Two notes on reading it. HubSpot&apos;s page shows two figures for Starter, $7 and $20 per seat a month, without saying which billing term each belongs to, so we list the lower one as published. And every price here is for the base plan: add-ons, extra contacts and usage are billed on top, and on a real invoice they are often the larger part.
+                    </BlogText>
+                    <BlogText>
+                        For a ten-person sales team, the list prices alone work out like this over the first year: HubSpot Sales Hub Professional is 10 seats at $90 for 12 months, $10,800, plus the $1,500 onboarding, so $12,300. Salesforce Pro Suite is 10 users at $100 for 12 months, $12,000. HighLevel Unlimited is $297 for 12 months, $3,564, whatever the headcount. HighLevel bills several add-ons per sub-account and charges for phone, text and email usage, so that figure is the plan alone; we list <Link href="/blog/best-website-builder-for-gohighlevel-agencies#ghl-per-subaccount" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the add-ons billed per sub-account</Link> separately. That is arithmetic on published prices, not a quote, and it leaves out add-ons, contact limits and your own admin time. Two of the three bills grow with every hire, and one doesn&apos;t.
                     </BlogText>
                     <BlogText>
                         A custom CRM has no per-seat fee, but it has a build price and a monthly cost to host and maintain. We scope{" "}
                         <Link href="/services/custom-engineering" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">custom CRM development</Link>{" "}
-                        from a written list of roles, pipelines and integrations, and the worksheet below is how to compare that quote with the vendor&apos;s.
+                        from a written list of roles, pipelines and integrations, and the worksheet below is how to compare that quote with the vendor&apos;s. A custom CRM for ten users isn&apos;t in the sums above because we price it only against a written scope, and a made-up figure would mislead you.
                     </BlogText>
                     <BlogText>
                         Put what your current system really costs you, and what it won&apos;t do, next to a scoped build:
@@ -427,7 +430,7 @@ export default function BuildVsBuySoftware2026Page() {
                         ]}
                     />
 
-                    <BlogHeader id="by-situation">Build, buy or both: by situation</BlogHeader>
+                    <BlogHeader id="by-situation">Build your own CRM, buy one, or both: by situation</BlogHeader>
                     <BlogText>
                         The right answer usually follows from what kind of job the software does. Use this table as a
                         starting point, then run the worksheet above on the case you&apos;re actually facing. The reasons
