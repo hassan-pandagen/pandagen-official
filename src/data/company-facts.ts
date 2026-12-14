@@ -99,6 +99,9 @@ export const SERVICES: readonly Fact[] = [
     { label: 'Build stack', value: 'WordPress for suitable website projects. Custom builds use Next.js, with Sanity as the CMS where a project needs editorial workflows. Every build that uses Sanity includes training on Sanity Studio for your team and written documentation for it. We also build the databases, logins and file storage a project needs, usually on Supabase, or on MongoDB or another database if you have a preference. The platform, licences and ongoing responsibilities are agreed in the proposal.' },
     // 14 Dec 2026, owner: AI automation is its own service page. Proof is work already published here.
     { label: 'AI automation, chatbots and assistants', value: 'We build AI chatbots for websites, custom AI assistants that answer from a business\'s own guides and records, workflow automation, and connectors (MCP servers) for Claude and ChatGPT. We run our own: the assistant on pandacodegen.com runs on Claude, and Website Cost Check is listed in Claude\'s and ChatGPT\'s app directories. Quoted to scope after a free written check. The service page is /services/ai-automation.' },
+    // 14 Dec 2026: two new service pages.
+    { label: 'Shopify', value: 'Shopify store setup, theme design and redesign, speed repair, and moves to Shopify from WooCommerce or WordPress. Service page: https://www.pandacodegen.com/services/shopify' },
+    { label: 'Landing pages', value: 'Landing page design for ads, launches and single offers: one page built around one action, with the form tested before launch. From $500 on a website you already have. Service page: https://www.pandacodegen.com/services/landing-page-design' },
     { label: 'Custom work', value: 'Next.js, commerce, integrations, and internal tools when the scope requires them' },
     { label: 'Interactive website tools', value: INTERACTIVE_TOOLS },
     { label: 'What "SEO-safe" means', value: 'A controlled process, not a ranking promise. It describes the migration controls used to reduce avoidable risk: URL inventory, redirect mapping, metadata and canonical parity, internal links, structured data, staging checks, cutover monitoring and rollback planning. Search engines control crawling, indexing, ranking and rich results.' },
@@ -121,7 +124,7 @@ export const COMMERCIAL: readonly Fact[] = [
     // deliberately NOT published, because top-nextjs-agencies-2026 decided in
     // July not to treat third-party Clutch numbers as fixed facts. The fact
     // about ourselves needs no such maintenance.
-    { label: 'Minimum project size', value: 'None. Custom website builds start at the published Starter price of $1,500. WordPress builds and focused improvements are quoted to their own scope; the written proposal sets the price before work starts.' },
+    { label: 'Minimum project size', value: 'None. A single landing page on a website you already have starts at $500. Custom website builds start at the published Starter price of $1,500. WordPress builds and focused improvements are quoted to their own scope; the written proposal sets the price before work starts.' },
     // 10 Sep 2026: Starter gained the content editor. It previously read "built
     // and updated by us, no CMS", which was honest but was the single most
     // common reason a small buyer hesitated: it reads as a dependency. Two buyer
@@ -130,6 +133,8 @@ export const COMMERCIAL: readonly Fact[] = [
     // cheapest tier. Growth keeps its distance through migration and a content
     // model built for the client's own collections, not through basic editing.
     { label: 'Starter', value: 'From $1,500. Up to 7 pages, with a content editor for your words, images and business details. Set up, documented, and we train you on it.' },
+    // 14 Dec 2026, owner: landing page price. Service page: /services/landing-page-design.
+    { label: 'Landing page', value: 'From $500. One landing page on a website you already have, in your existing design, with your words and one form or booking link, tested with a test enquiry before launch. Ad tracking for Google Ads or Meta and copywriting from scratch are quoted as add-ons. A landing page built as its own small site falls under Starter.' },
     { label: 'Growth', value: 'From $3,500. 8 to 20 pages, a content model built around your own collections, full migration with redirect map.' },
     { label: 'Scale', value: 'From $5,000. More than 20 pages, a large catalogue, subscriptions or custom commerce logic, or more than one language. A small store is not automatically this tier: a simple catalogue of a few products starts at Starter.' },
     // 8 Oct 2026: owner confirmed fixed pricing for agreed scope, with separately approved additions.

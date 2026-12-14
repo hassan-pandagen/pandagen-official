@@ -4,7 +4,6 @@ import ServicePageSchema from "@/components/services/ServicePageSchema";
 import ServiceDetailPreview from "@/components/pages/services/ServiceDetailPreview";
 import { servicePreview } from "@/components/pages/services/service-data";
 import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
-import { startingPrice } from "@/data/company-facts";
 
 // 14 Dec 2026: added for "landing page design services" (Keyword Planner, US, 480 a month).
 // Content lives in audience-services.ts. The work shown is A Step Above Medical; no other
@@ -12,8 +11,8 @@ import { startingPrice } from "@/data/company-facts";
 
 const path = "/services/landing-page-design";
 const name = "Landing Page Design Services";
-const title = `Landing Page Design Services | From ${startingPrice("Starter")}`;
-const description = `Landing page design services for ads, launches and single offers. One page built around one action, with the form and tracking tested before launch. From ${startingPrice("Starter")}.`;
+const title = "Landing Page Design Services | From $500";
+const description = `Landing page design services for ads, launches and single offers. One page built around one action, with the form tested before launch. From $500.`;
 
 export const metadata: Metadata = {
   title,
