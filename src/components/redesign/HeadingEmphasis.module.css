@@ -1,1 +1,4 @@
 .accent{display:inline!important;font-family:var(--font-body,"PT Serif"),Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.045em;line-height:1.08;white-space:nowrap!important}
+
+/* 14 Dec 2026, owner: under Anton headlines the italic serif accent broke the flow. The accent keeps its colour and takes the headline face. Zodiak pages keep the italic. */
+:global([data-font=anton]) .accent{font-family:inherit;font-style:normal;font-weight:inherit;text-transform:inherit;letter-spacing:inherit;line-height:inherit}
