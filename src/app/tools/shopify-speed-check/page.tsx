@@ -105,6 +105,23 @@ export default function ShopifySpeedCheckPage() {
             <p className="mt-5 text-base leading-7 text-stone-600">
               Results on screen, no signup. You can email yourself the findings or ask for a free founder review afterwards.
             </p>
+            <div className="mt-10">
+              <h2 className="text-xl font-bold">How to use it</h2>
+              <ol className="mt-4 space-y-4">
+                <li className="flex gap-4">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac text-sm font-bold text-white" aria-hidden="true">1</span>
+                  <p className="leading-7 text-stone-700"><strong className="text-charcoal">Paste a store page.</strong> Use your home page, or a product page address with /products/ in it. Any public Shopify store works, including a competitor&apos;s.</p>
+                </li>
+                <li className="flex gap-4">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac text-sm font-bold text-white" aria-hidden="true">2</span>
+                  <p className="leading-7 text-stone-700"><strong className="text-charcoal">Wait up to a minute.</strong> We run Google&apos;s mobile speed test on that one page. Nothing is installed and you don&apos;t log in.</p>
+                </li>
+                <li className="flex gap-4">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac text-sm font-bold text-white" aria-hidden="true">3</span>
+                  <p className="leading-7 text-stone-700"><strong className="text-charcoal">Read the comparison.</strong> Your score and loading time appear beside the middle result of the stores we measured, with what to look at first.</p>
+                </li>
+              </ol>
+            </div>
 
             <div className="mt-10 space-y-5">
               {checks.map(({ icon: Icon, title: checkTitle, body }) => (
@@ -124,29 +141,6 @@ export default function ShopifySpeedCheckPage() {
           <div className="min-w-0">
             <AuditWidget benchmark={benchmark} shopify />
           </div>
-        </div>
-      </section>
-
-      <section className="border-b border-stone-300 px-6 py-14" aria-labelledby="how-title">
-        <div className="mx-auto max-w-5xl">
-          <h2 id="how-title" className="text-3xl font-bold">How to use the speed test</h2>
-          <ol className="mt-8 grid gap-6 md:grid-cols-3">
-            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
-              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 1</p>
-              <h3 className="mt-2 text-lg font-bold">Paste a store page</h3>
-              <p className="mt-2 leading-7 text-stone-700">Use your home page, or a product page address with /products/ in it. Any public Shopify store works, including a competitor&apos;s.</p>
-            </li>
-            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
-              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 2</p>
-              <h3 className="mt-2 text-lg font-bold">Wait up to a minute</h3>
-              <p className="mt-2 leading-7 text-stone-700">We run Google&apos;s mobile speed test on that one page. Nothing is installed and you don&apos;t log in.</p>
-            </li>
-            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
-              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 3</p>
-              <h3 className="mt-2 text-lg font-bold">Read the comparison</h3>
-              <p className="mt-2 leading-7 text-stone-700">Your score and loading time appear beside the middle result of the stores we measured, with what to look at first.</p>
-            </li>
-          </ol>
         </div>
       </section>
 

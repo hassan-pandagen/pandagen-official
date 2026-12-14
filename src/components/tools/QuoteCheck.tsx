@@ -25,6 +25,14 @@ const AMOUNTS = [500, 1500, 3000, 5000, 10000, 25000];
 // Page ranges match the three plans on /pricing; the value is a page count inside each range.
 const SIZES = [["7", "1 to 7 pages"], ["20", "8 to 20 pages"], ["21", "More than 20 pages"]] as const;
 
+// One plain sentence: how many of these sellers the amount is enough to hire.
+const verdict = (amount: string, n: number, of: number) => {
+  const all = of.toLocaleString("en-US");
+  if (n === 0) return `${amount} is too low for these sellers. All ${all} start at a higher price.`;
+  if (n === of) return `${amount} is enough to hire any of these ${all} sellers.`;
+  return `${amount} is enough to hire ${n.toLocaleString("en-US")} of these ${all} sellers. The other ${(of - n).toLocaleString("en-US")} start at a higher price.`;
+};
+
 const chip = (on: boolean) =>
   `rounded-full border px-4 py-2 text-sm font-semibold transition-[transform,background-color,color] duration-150 ease-out active:scale-[.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac ${on ? "border-charcoal bg-charcoal text-white" : "border-stone-400 bg-white text-charcoal hover:bg-stone-100"}`;
 
@@ -98,8 +106,8 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
             </dl>
             {amount !== undefined && (
               <p className="mt-3 border-t border-stone-200 pt-3 leading-7">
-                With {usd(amount)} you could afford the {m.entryLabel.toLowerCase()} at <strong>{m.entry.atOrBelow!.toLocaleString("en-US")} of {m.entry.count.toLocaleString("en-US")}</strong> sellers
-                {m.top ? <>, and the {m.topLabel!.toLowerCase()} at <strong>{m.top.atOrBelow} of {m.top.count}</strong></> : null}.
+                <strong>{verdict(usd(amount), m.entry.atOrBelow!, m.entry.count)}</strong>
+                {m.top && m.top.atOrBelow! > 0 ? ` It also covers the most expensive package from ${m.top.atOrBelow === m.top.count ? "every seller" : `${m.top.atOrBelow} of ${m.top.count}`}.` : null}
               </p>
             )}
           </div>

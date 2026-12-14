@@ -120,33 +120,27 @@ export default function WebsiteQuoteCheckPage() {
             <p className="mt-5 text-base leading-7 text-stone-600">
               It&apos;s free and there&apos;s no signup. What you type stays on your device.
             </p>
+            <div className="mt-10">
+              <h2 className="text-xl font-bold">How to use it</h2>
+              <ol className="mt-4 space-y-4">
+                <li className="flex gap-4">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac text-sm font-bold text-white" aria-hidden="true">1</span>
+                  <p className="leading-7 text-stone-700"><strong className="text-charcoal">Enter your quote.</strong> Type the price in US dollars or tap one of the amounts. If your quote is in another currency, change it to dollars first.</p>
+                </li>
+                <li className="flex gap-4">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac text-sm font-bold text-white" aria-hidden="true">2</span>
+                  <p className="leading-7 text-stone-700"><strong className="text-charcoal">Pick who quoted you.</strong> Tap a freelancer, a Webflow agency or a Next.js agency. You&apos;ll only see prices from that kind of seller.</p>
+                </li>
+                <li className="flex gap-4">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac text-sm font-bold text-white" aria-hidden="true">3</span>
+                  <p className="leading-7 text-stone-700"><strong className="text-charcoal">See how it compares.</strong> Each card shows the lowest, the typical and the highest price, and how many sellers you could afford with your amount.</p>
+                </li>
+              </ol>
+            </div>
           </div>
           <div className="min-w-0">
             <QuoteCheck markets={markets} ownPricing={ownPricing} />
           </div>
-        </div>
-      </section>
-
-      <section className="border-b border-stone-300 px-6 py-14" aria-labelledby="how-title">
-        <div className="mx-auto max-w-5xl">
-          <h2 id="how-title" className="text-3xl font-bold">How to use the calculator</h2>
-          <ol className="mt-8 grid gap-6 md:grid-cols-3">
-            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
-              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 1</p>
-              <h3 className="mt-2 text-lg font-bold">Enter your quote</h3>
-              <p className="mt-2 leading-7 text-stone-700">Type the price in US dollars or tap one of the amounts. If your quote is in another currency, change it to dollars first.</p>
-            </li>
-            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
-              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 2</p>
-              <h3 className="mt-2 text-lg font-bold">Pick who quoted you</h3>
-              <p className="mt-2 leading-7 text-stone-700">Tap a freelancer, a Webflow agency or a Next.js agency. You&apos;ll only see prices from that kind of seller.</p>
-            </li>
-            <li className="rounded-xl border border-stone-300 bg-white/70 p-5">
-              <p className="text-sm font-bold uppercase tracking-wide text-cognac">Step 3</p>
-              <h3 className="mt-2 text-lg font-bold">See how it compares</h3>
-              <p className="mt-2 leading-7 text-stone-700">Each card shows the lowest, the typical and the highest price, and how many sellers you could afford with your amount.</p>
-            </li>
-          </ol>
         </div>
       </section>
 
