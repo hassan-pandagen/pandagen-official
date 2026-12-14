@@ -5,7 +5,7 @@ import { asOf, spec } from "@/data/spec-facts";
 export const stackServices: ServicePreview[] = [
   {
     slug: "cms-development", name: "CMS website development", category: "CMS website development & integration",
-    title: "CMS website development.", accent: "Edit your own site without waiting on a developer.",
+    title: "CMS website development.", accent: "Edit your site without a developer.",
     lead: "CMS development services for businesses that are tired of paying someone to change a price, a photo or a class date. We build your website with a Sanity editor shaped around your content, or move you off WordPress, Wix or Squarespace without dropping the pages that already bring you work. Every build includes the AI-search setup: answer-first pages, structured data and an llms.txt file for AI tools.",
     image: "/work/ladies-4-jesus-editor-devotional.png", imageAlt: "Ladies 4 Jesus Sanity Studio showing the devotional editor and publishing controls", imageCaption: "Real client editor / Ladies 4 Jesus",
     workTitle: "An editor built around your content.", workIntro: "Ladies 4 Jesus moved from WordPress to a custom website with Sanity Studio. The public pages and the owner's editing workflow were part of the same project.",

@@ -140,7 +140,7 @@ export const audienceServices: ServicePreview[] = [
   // here is described as scope we can agree, not as something ASAM has.
   {
     slug: "training-business-websites", bookCall: true, name: "Training business websites", category: "Training business websites & booking systems",
-    title: "Class booking systems and websites for training schools.", accent: "Students book online. Your team does less admin.",
+    title: "Class booking systems and websites for training schools.", accent: "Students book online. Less admin for you.",
     lead: "Connect bookings and payments with automatic reminders and certificates. Students choose a class and pay online; your team manages schedules, attendance and certificate approvals in one place.",
     image: "/work/a-step-above-medical-portal-classes.png", imageAlt: "A Step Above Medical staff portal showing the class schedule", imageCaption: "Client build / A Step Above Medical / Pre-launch capture",
     problemTitle: "Is your website costing you students?", problemIntro: "Count how many of these happen at your school. Two or more is time and students your website could be saving you. Our free written check goes through each one for your school and what it would cost to fix.",
@@ -288,7 +288,7 @@ export const audienceServices: ServicePreview[] = [
     // "Website redesign cost" stays with /blog/website-redesign-cost and "small business website
     // redesign" with the small business page; all three link to each other.
     slug: "website-redesign", name: "Website redesign", category: "Website redesign services",
-    title: "Website redesign services.", accent: "A better site, with your search listings kept.",
+    title: "Website redesign services.", accent: "A better site. Your search listings kept.",
     lead: `Website redesign services for businesses whose site looks dated, loads slowly or has stopped bringing enquiries. Before any design work, we list every page and address on the current site, so the pages Google already knows keep working. A redesign starts at ${startingPrice("Starter")}, whether we redesign the site where it is or rebuild it, with the price fixed in writing.`,
     image: "/work/a-step-above-medical-preview-homepage.png", imageAlt: "A Step Above Medical course website, rebuilt from WordPress", imageCaption: "Client website / A Step Above Medical / Rebuilt from WordPress",
     problemTitle: "What should the redesign fix?", problemIntro: "A redesign that only changes how the site looks can lose the traffic the old one earned. We check these four things first, and our free written check tells you what we found.",
@@ -391,7 +391,7 @@ export const audienceServices: ServicePreview[] = [
     // the reduced rate is given on the organization's word, no proof asked (owner, 14 Dec). No fee or
     // free-hosting detail about a named client goes on the page.
     slug: "nonprofit-website-design", name: "Nonprofit websites", category: "Nonprofit website design",
-    title: "Nonprofit website design.", accent: "A site your team can run without a developer.",
+    title: "Nonprofit website design.", accent: "A site your team runs without a developer.",
     lead: "Nonprofit website design for charities, ministries and community groups that need a clear site and an editor staff and volunteers can use. Nonprofits get a reduced rate on our published prices, shown as its own line in the written quote. If the site you have can be fixed for less than a rebuild, we'll say so. Every build targets WCAG 2.2 AA accessibility, and you work directly with Hassan and Imran.",
     image: "/work/ladies-4-jesus-hero.png", imageAlt: "Ladies 4 Jesus website homepage, a nonprofit client site built by PandaCodeGen", imageCaption: "Client website / Ladies 4 Jesus / Moved from WordPress",
     problemTitle: "What does your nonprofit's website need to do?", problemIntro: "Most nonprofit sites have a few jobs: say what you do, show the work, and make it easy to give, join or get help. We plan those first, then the pages.",

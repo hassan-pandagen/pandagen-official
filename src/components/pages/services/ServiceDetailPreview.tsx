@@ -58,10 +58,10 @@ const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: st
 };
 
 const heroFocus: Record<string, string> = {
-  wordpress: "Redesign", "custom-engineering": "team tools", "ai-automation": "your own", ecommerce: "custom",
-  shopify: "speed", woocommerce: "Keep", wix: "Redesign", squarespace: "redesigns", webflow: "migration",
-  gohighlevel: "CRM", "ai-seo": "GEO", "cms-development": "business",
-  "backend-development": "workflows", "small-business-website-design": "founders",
+  wordpress: "Redesign", "custom-engineering": "already work", "ai-automation": "your own", ecommerce: "custom",
+  shopify: "speed", woocommerce: "Keep", wix: "without losing", squarespace: "Redesign it", webflow: "safely",
+  gohighlevel: "CRM", "ai-seo": "AEO", "cms-development": "without a developer",
+  "backend-development": "portals", "small-business-website-design": "founders",
   "medical-website-design": "clinics", "training-business-websites": "less admin", "website-maintenance": "fixes", "website-redesign": "listings", "nextjs-development": "portals", "nonprofit-website-design": "without", "landing-page-design": "enquiry",
 };
 
