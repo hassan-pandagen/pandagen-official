@@ -833,3 +833,4 @@ Later on 14 Dec:
 - Dropped two FAQs already covered in the details (payment providers, tracking emails). New description.
 - ServicePackage refund line now the standard wording on every page that shows it.
 - Not acted on: "$500 not on /pricing" (it is); export table length and "Quoted in" position (shared layout); 8 Oct export rows wait for the portability reread.
+- Store price rule (owner, 14 Dec): a Shopify or WooCommerce store on the platform's own checkout follows the website tiers; a custom checkout, customer portal or order system is a business system from $10,000. Added to the ecommerce price copy.
