@@ -65,6 +65,9 @@ const RELATED_SERVICE: Record<string, { href: string; anchor: string }> = {
     "why-we-chose-nextjs-over-wordpress-2026": { href: "/services/nextjs-development", anchor: "Next.js development services" },
     "wordpress-to-nextjs-migration-agencies": { href: "/services/nextjs-development", anchor: "Next.js development services" },
     "top-nextjs-agencies-2026": { href: "/services/nextjs-development", anchor: "Next.js development services" },
+    // 14 Dec 2026: security posts sit beside the care plan (tothbot: link supporting posts back to the money page).
+    "wordpress-plugin-security-2026": { href: "/services/website-maintenance", anchor: "website maintenance plans" },
+    "wordpress-ai-security-risk-2026": { href: "/services/website-maintenance", anchor: "website maintenance plans" },
 };
 
 export default function TopicUpLink({ postId }: { postId: string }) {
