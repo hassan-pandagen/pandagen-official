@@ -917,3 +917,4 @@ Later on 14 Dec:
 - Not on the page: a Panda Patches AI chatbot. The owner mentioned one; the repo has no facts about it yet.
 - /services/custom-engineering title now "Custom CRM Development Services & Custom Software", description leads with custom CRM development.
 - Checked: tsc, unicode and link guards, assistant, catalog and cost-check tests, markdown version 200, deadcode unchanged. Not checked: the page in a browser, a production build. Recheck Search Console for these queries around 11 Jan 2027.
+- 14 Dec, later: owner said "we have our chatbot". Checked the Panda Patches store project: its Panda Assistant chatbot was taken off the live site on 19 Sep 2026 (docs/CHATBOT-PAUSED-2026-09-19.md there) and the store runs Tawk live chat, so it is not cited. Added the Panda Patches MCP server instead (public page pandapatches.com/mcp-server, 9 Dec 2026): live prices, design limits and delivery windows for AI assistants.
