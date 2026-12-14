@@ -14,16 +14,16 @@ import { clusters } from "@/data/topical-map";
 // build fails rather than the links quietly disappearing.
 
 const MONEY_ANCHOR: Record<string, string> = {
-    "/services/wordpress-migration": "how we scope a WordPress migration",
-    "/services/ecommerce": "how we scope a commerce build",
+    "/services/wordpress-migration": "WordPress and website migration services",
+    "/services/ecommerce": "ecommerce website design and development",
     "/services/wordpress": "WordPress speed repair, monthly care and redesign",
     "/services/webflow": "Webflow development, redesign and migration",
     "/services/squarespace": "Squarespace design, redesign and migration",
-    "/services/custom-engineering": "custom website and software development",
+    "/services/custom-engineering": "custom CRM and custom software development",
     "/services/wix": "Wix design, redesign and migration",
     "/services/woocommerce": "WooCommerce development, speed and migration",
     "/services/gohighlevel": "GoHighLevel website design and CRM integration",
-    "/services/ai-seo": "our AI SEO, AEO and GEO services",
+    "/services/ai-seo": "AI SEO, AEO and GEO services for small businesses",
     "/partners": "how agency partnerships work",
     "/pricing": "what each pricing tier includes",
     "/free-audit": "run a free technical audit of your own site",
@@ -54,6 +54,7 @@ const MONEY_OVERRIDE: Record<string, string> = {
 const SMALL_BUSINESS_POSTS = new Set([
     "how-much-does-a-website-cost", "do-you-own-your-website",
     "how-long-does-a-custom-website-take", "is-it-cheaper-to-build-your-own-website",
+    "cheap-web-developer", "online-booking-small-business-website",
 ]);
 
 // 14 Dec 2026: guides that sit beside one of the new service pages.
@@ -65,6 +66,13 @@ const RELATED_SERVICE: Record<string, { href: string; anchor: string }> = {
     "why-we-chose-nextjs-over-wordpress-2026": { href: "/services/nextjs-development", anchor: "Next.js development services" },
     "wordpress-to-nextjs-migration-agencies": { href: "/services/nextjs-development", anchor: "Next.js development services" },
     "top-nextjs-agencies-2026": { href: "/services/nextjs-development", anchor: "Next.js development services" },
+    // 14 Dec 2026, keyword gap pass: more posts point at the service page that owns their topic.
+    "nextjs-hosting-zero-cost": { href: "/services/nextjs-development", anchor: "Next.js development company" },
+    "wordpress-vs-nextjs": { href: "/services/nextjs-development", anchor: "Next.js development company" },
+    "how-to-migrate-wordpress-to-nextjs": { href: "/services/nextjs-development", anchor: "Next.js development services" },
+    "supabase-vercel-cost": { href: "/services/nextjs-development", anchor: "Next.js development services" },
+    "will-migrating-hurt-my-seo": { href: "/services/website-redesign", anchor: "website redesign services" },
+    "how-website-speed-affects-seo": { href: "/services/ai-seo", anchor: "SEO and AI SEO services for small businesses" },
     // 14 Dec 2026: security posts sit beside the care plan (tothbot: link supporting posts back to the money page).
     "wordpress-plugin-security-2026": { href: "/services/website-maintenance", anchor: "website maintenance plans" },
     "wordpress-ai-security-risk-2026": { href: "/services/website-maintenance", anchor: "website maintenance plans" },

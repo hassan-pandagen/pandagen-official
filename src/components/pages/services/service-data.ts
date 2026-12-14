@@ -103,10 +103,10 @@ export const servicePreviews: ServicePreview[] = [
     },
   },
   {
-    slug: "custom-engineering", bookCall: true, name: "Custom software", category: "Custom software development & internal tools",
+    slug: "custom-engineering", bookCall: true, name: "Custom software", category: "Custom CRM & software development",
     relatedService: { name: "Backend development for CRMs and portals", href: "/services/backend-development" },
     title: "Custom software development.", accent: "Built around how you already work.",
-    lead: "Custom software for small businesses that have outgrown spreadsheets and off-the-shelf tools. We build the custom CRM, customer portal, logins and workflows your team needs, around how you already work, and connect them to your website. A Step Above Medical went from payment links sent by hand to online booking, automatic emails and a staff portal.",
+    lead: "Custom software for small businesses that have outgrown spreadsheets and off-the-shelf tools. We build the custom CRM system, customer portal, logins and workflows your team needs, around how you already work, and connect them to your website. A Step Above Medical went from payment links sent by hand to online booking, automatic emails and a staff portal.",
     image: "/work/a-step-above-medical-portal-classes.png", imageAlt: "A Step Above Medical operations portal class schedule", imageCaption: "Live project / A Step Above Medical / Pre-launch capture",
     problemTitle: "Paying for tools that don't fit, and still retyping everything?", problemIntro: "Most small teams stitch together a CRM, a booking app, spreadsheets and an inbox, then copy the same record between them. We start with one real job: the records people retype, the approvals they wait on and what customers ask for. That job becomes the first release.",
     checks: [["Scattered information", "Which records are copied between spreadsheets, inboxes and tools, and who needs to see them?"], ["Permissions and decisions", "Who can view, change or approve each step? The answer shapes the data model before a screen is designed."], ["Running costs", "We list hosting, integrations, licences and support alongside the build price."], ["A smaller first release", "We separate what must work on day one from features that need actual usage to justify them."]],
