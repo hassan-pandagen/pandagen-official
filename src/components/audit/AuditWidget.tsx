@@ -22,6 +22,26 @@ import type { StoreBenchmark } from "@/data/shopify-store-benchmark";
 
 // 14 Dec 2026: `benchmark` adds the 44-store comparison when the page is a Shopify store;
 // `shopify` is the Shopify speed check page, where the comparison always shows.
+// 14 Dec 2026: results now say what to fix first. Google's own bands for the Lighthouse scores,
+
+// and our checks ranked by the status they already carry (fail, warn, pass).
+
+const band = (n: number) => n >= 90 ? { label: "Good", cls: "bg-green-50 text-green-800" } : n >= 50 ? { label: "Needs work", cls: "bg-amber-50 text-amber-900" } : { label: "Poor", cls: "bg-red-50 text-red-800" };
+
+const PRIORITY = {
+
+  fail: { rank: 0, label: "Fix first", cls: "bg-red-50 text-red-800" },
+
+  warn: { rank: 1, label: "Worth a look", cls: "bg-amber-50 text-amber-900" },
+
+  pass: { rank: 2, label: "Looks fine", cls: "bg-green-50 text-green-800" },
+
+} as const;
+
+const pill = "inline-block rounded-full px-2.5 py-0.5 text-xs font-semibold";
+
+const seconds = (ms: number | null) => (ms === null ? "unavailable" : `${(ms / 1000).toFixed(1)} s`);
+
 export default function AuditWidget({ benchmark, shopify = false }: { benchmark?: StoreBenchmark; shopify?: boolean } = {}) {
 
   const [url, setUrl] = useState("");
@@ -96,7 +116,13 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
   const pageType = /\/products\//i.test(url) ? "product" : "home";
 
-  const checks = [...(data?.deepChecks?.checks ?? [])].sort((a, b) => Number(a.status === "pass") - Number(b.status === "pass"));
+  const checks = [...(data?.deepChecks?.checks ?? [])].filter(c => c.applicable !== false).sort((a, b) => PRIORITY[a.status].rank - PRIORITY[b.status].rank);
+
+  const count = (s: keyof typeof PRIORITY) => checks.filter(c => c.status === s).length;
+
+  const scores: [string, number | null][] = data ? [["Speed", data.performanceScore], ["SEO basics", data.seoScore], ["Accessibility", data.accessibilityScore], ["Best practices", data.bestPracticesScore]] : [];
+
+  const speedIssues = [...(data?.topIssues ?? [])].sort((a, b) => Number(a.severity !== "error") - Number(b.severity !== "error"));
 
   return <div id="audit-widget" className="scroll-mt-28 rounded-2xl border border-stone-200 bg-white p-5 shadow-sm sm:p-8">
 
@@ -118,7 +144,7 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
       {!data && <button disabled={loading} className="min-h-12 w-full rounded-full bg-charcoal px-5 py-3 font-bold text-white disabled:opacity-60">{loading ? "Checking your page..." : shopify ? "Check my store" : "Check my website"}</button>}
 
-      <p role="status" aria-live="polite" className="text-sm text-stone-600">{loading ? "Running the technical checks and mobile lab test. This can take a little while." : data ? "Your scan is complete." : ""}</p>
+      <p role="status" aria-live="polite" className="text-sm text-stone-600">{loading ? "Running the technical checks and mobile lab test. This can take up to a minute." : data ? "Your scan is complete." : ""}</p>
 
       {error && <div role="alert" className="rounded-xl bg-orange-50 p-4 text-sm"><p>{error}</p><Link href="/contact#contact-quote-form" className="mt-2 inline-block underline">Ask a founder about your website</Link></div>}
 
@@ -130,11 +156,17 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
       <div className="grid grid-cols-2 gap-3">
 
-        <div className="rounded-xl bg-stone-50 p-4"><p className="text-sm">Mobile lab performance</p><p className="text-2xl font-bold">{data.performanceScore === null ? "Unavailable" : `${data.performanceScore}/100`}</p></div>
-
-        <div className="rounded-xl bg-stone-50 p-4"><p className="text-sm">First content appears (FCP)</p><p className="text-2xl font-bold">{data.fcp === null ? "Unavailable" : `${(data.fcp / 1000).toFixed(1)}s`}</p></div>
+        {scores.map(([label, n]) => <div key={label} className="rounded-xl bg-stone-50 p-4"><p className="text-sm">{label}</p>{n === null ? <p className="text-xl font-bold">Unavailable</p> : <><p className="text-3xl font-bold">{n}<span className="text-sm font-normal text-stone-600"> out of 100</span></p><span className={`mt-1 ${pill} ${band(n).cls}`}>{band(n).label}</span></>}</div>)}
 
       </div>
+
+      {data.pageSpeedAvailable !== false && <p className="text-sm leading-6">Main content appears after <strong>{seconds(data.lcp)}</strong> and first content after <strong>{seconds(data.fcp)}</strong>. Scores are from Google&apos;s Lighthouse test on a simulated phone: 90 and up is good, 50 to 89 needs work, under 50 is poor.</p>}
+
+      {speedIssues.length > 0 && <div className="rounded-xl border border-stone-200 p-4"><h3 className="font-bold">Fix these first for speed</h3><p className="mt-1 text-sm text-stone-600">The biggest speed problems Google&apos;s test found on this page, worst first.</p>
+
+        <ol className="mt-3 space-y-2 text-sm leading-6">{speedIssues.map((issue, i) => <li key={i} className="flex items-start gap-3"><span className={`${pill} shrink-0 ${issue.severity === "error" ? PRIORITY.fail.cls : PRIORITY.warn.cls}`}>{issue.severity === "error" ? "High" : "Medium"}</span><span>{issue.title}{issue.savings && <span className="text-stone-600"> ({issue.savings})</span>}</span></li>)}</ol>
+
+      </div>}
 
       <p className="text-sm leading-6 text-stone-600">These are point-in-time lab measurements, not real-user Core Web Vitals or total load time. {data.pageSpeedAvailable === false && "The lab service did not return measurements; the available technical findings are shown below."}</p>
 
@@ -154,11 +186,11 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
       <aside className="rounded-xl border border-stone-200 p-4"><h3 className="font-bold">Where to make changes</h3><p className="mt-2 text-sm leading-6">{platformAdvice(platform)}</p><p className="mt-2 text-xs text-stone-600">Detected platform: {data.platformDetected || "Unknown"}. Your selection: {platform}. Detection is not a complete inventory.</p></aside>
 
-      <div><h3 className="mb-3 font-bold">Review these checks</h3><p className="mb-3 text-sm text-stone-600">Flagged checks appear first. Open a finding for the evidence and next step. These heuristics need context, not automatic fixes.</p>
+      <div><h3 className="mb-2 font-bold">What we checked on the page</h3><p className="mb-3 text-sm text-stone-600"><strong className="text-charcoal">{count("fail")} to fix first, {count("warn")} worth a look, {count("pass")} fine.</strong> Open one to see what we found and the next step. These are automatic checks, so confirm a flagged item before you change it.</p>
 
-        {checks.map((check, i) => <details key={check.id} open={i < 3 && check.status !== "pass"} className="border-t border-stone-200 py-4">
+        {checks.map((check, i) => <details key={check.id} open={i === 0 && check.status !== "pass"} className="border-t border-stone-200 py-4">
 
-          <summary className="cursor-pointer font-semibold">{check.name} <span className="ml-2 text-xs font-normal text-stone-600">{check.applicable === false ? "Not applicable" : check.status === "pass" ? "No issue flagged" : "Review suggested"}</span></summary>
+          <summary className="cursor-pointer text-base"><span className={`mr-2 ${pill} ${PRIORITY[check.status].cls}`}>{PRIORITY[check.status].label}</span>{check.name}</summary>
 
           <ul className="my-3 list-disc space-y-2 pl-5 text-sm leading-6">{check.findings.map((finding, index) => <li key={index}>{finding}</li>)}</ul>
 

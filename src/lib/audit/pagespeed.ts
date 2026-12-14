@@ -80,7 +80,9 @@ interface LighthouseResult {
 // Kept below the serverless platform's own execution ceiling on purpose. Being
 // killed by the platform returns nothing we control; timing out here returns a
 // response we can shape, so the deep checks still reach the visitor.
-const PAGESPEED_TIMEOUT_MS = 20_000;
+// 14 Dec 2026: 20 s cut off large stores (a Shopify home page came back "Unavailable"), and the
+// route allows 60 s, so the test gets 45.
+const PAGESPEED_TIMEOUT_MS = 45_000;
 const PAGESPEED_MAX_RESPONSE_BYTES = 10 * 1024 * 1024;
 
 async function readBoundedJson(response: Response): Promise<unknown> {
