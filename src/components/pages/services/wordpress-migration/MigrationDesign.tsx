@@ -6,7 +6,6 @@ import PriceAmount from "@/components/redesign/PriceAmount";
 import Link from "next/link";
 import ServiceSearchFoundations from "../ServiceSearchFoundations";
 import AsamServiceEvidence from "../AsamServiceEvidence";
-import ServicePackage from "../ServicePackage";
 import ServiceHeroActions from "../ServiceHeroActions";
 import ServicePreviewEnlarge from "../ServicePreviewEnlarge";
 import type { ReactNode } from "react";
@@ -21,7 +20,7 @@ export { migrationFaqs } from "@/data/wordpress-migration-faqs";
 import { COMMERCIAL } from "@/data/company-facts";
 import { requiredMetric } from "@/data/case-study-facts";
 import { CLIENT_REVIEWS } from "@/data/reviews";
-import { spec } from "@/data/spec-facts";
+import { asOf, spec } from "@/data/spec-facts";
 import s from "@/components/redesign/CommercialPreview.module.css";
 import v from "./MigrationPreview.module.css";
 
@@ -60,8 +59,6 @@ const costLines = [
 const THREAD = "https://www.reddit.com/r/nextjs/comments/18pyr4p/would_love_to_upgrade_from_wordpress_but_need/";
 const ownerQuotes = [
   { text: "For almost a decade I have been \u201csuffering from WordPressitis\u201d, experimenting with various plugins, themes and suspicious developers.", who: "Original poster, r/nextjs" },
-  { text: "I either stumble on an agency charging me 100k for one site, or an UpWork specialist who swears that his templates are the right ones\u2026", who: "Original poster, r/nextjs" },
-  { text: "Next absolutely can do just about anything you want, but nearly everything you want will need to be custom coded.", who: "corey_brown, r/nextjs" },
 ] as const;
 
 const paths = [
@@ -98,7 +95,7 @@ export function WordPressMigrationPreview() {
           screenshot side by side below it; replaces the 8 Oct left-column heading. */}
       <p className={`${s.eyebrow} ${v.eyebrow}`}>WordPress to Next.js migration services</p><h1 className={`${v.heroTitle} ${v.heroTitleWide}`}><span className={v.heroTitleFirst}>Move from WordPress to Next.js.</span>{" "}<span style={{ color: "#1c1917" }}><HeadingEmphasis text="Keep your links, posts and leads." phrase="Keep" /></span></h1>
       <div className={v.heroGrid}>
-        <div><p className={v.heroLead}>Your website&apos;s job is to bring in enquiries and sales. If yours mostly brings in plugin updates, we move it to Next.js without throwing away what Google already knows: every old URL listed, a redirect for each one that changes, and the same titles, posts and internal links. Forms and bookings are rebuilt and tested before launch, and the new site gets the AI-search setup: answer-first pages, structured data and an llms.txt file for AI tools. Only need a WordPress site built or fixed? <Link href="/services/wordpress">See WordPress websites</Link>.</p><ServiceHeroActions
+        <div><p className={v.heroLead}>Your website&apos;s job is to bring in enquiries and sales. If yours mostly brings in plugin updates, we move it to Next.js without throwing away what Google already knows: every old URL listed, a redirect for each one that changes, and the same titles, posts and internal links. Forms and bookings are rebuilt and tested before launch, and the new site gets the AI-search setup: answer-first pages, structured data and an llms.txt file for AI tools. This service ends with a site off WordPress. A host-to-host move, or a WordPress site built or fixed, is on <Link href="/services/wordpress">WordPress websites</Link>.</p><ServiceHeroActions
           cta="wp_preview_hero"
           location="wordpress_migration"
           enquiryLabel="Talk to the founders"
@@ -121,7 +118,7 @@ export function WordPressMigrationPreview() {
     <QuotedIn />
 
     <section id="client-work" className={`${s.section} ${v.clientWork}`}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>01 / See the work</p><h2 className={v.narrativeTitle}>A new shop. A happy client.</h2></div><p>MyCustomPatches moved from an older WordPress store to a custom site. The owner, Matt Conner, put it this way on Clutch: &ldquo;I&apos;ve had issues with wordpress and now everything is fixed.&rdquo; The changeover had no recorded downtime.</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>01 / See the work</p><h2 className={v.narrativeTitle}>Off WordPress. Fixed in weeks.</h2></div><p>MyCustomPatches moved from an older WordPress site to a custom quote-request site (customers ask for a quote; there is no online checkout). The owner, Matt Conner, put it this way on Clutch: &ldquo;I&apos;ve had issues with wordpress and now everything is fixed.&rdquo; The changeover had no recorded downtime.</p></FadeIn>
       <div className={v.proofGrid}>
         <FadeIn><EditorScreenshot enlargeUnannotated src="/work/mycustompatches-product-template.png" alt="MyCustomPatches product template on the completed site" width={1912} height={914} sizes="(min-width: 900px) 54vw, 100vw" className={v.proofImage} /><div className={v.proofFacts}><div><strong>{requiredMetric("mycustompatches", "delivery-days")}</strong><span>Recorded delivery</span></div><div><strong>{requiredMetric("mycustompatches", "templates")}</strong><span>Distinct templates rebuilt</span></div><div><strong>{requiredMetric("mycustompatches", "downtime")}</strong><span>Recorded downtime at launch</span></div></div><Link href="/work/mycustompatches" className={v.imageLink}>Explore the complete project record ↗</Link></FadeIn>
         <FadeIn delay={2}><figure className={v.review}><p className={v.reviewLabel}>In the client&apos;s words</p><blockquote>“{review.snippet}”</blockquote><figcaption><p>{review.name}{" "}<br /><a href={review.href} target="_blank" rel="noopener noreferrer">Read the verified Clutch review ↗</a></p></figcaption></figure><p className={v.proofNote}>That delivery time and cutover result describe this project. Your site gets its own written scope and launch plan.</p></FadeIn>
@@ -140,7 +137,7 @@ export function WordPressMigrationPreview() {
     <AsamServiceEvidence />
 
     <section id="owner-voices" className={`${s.section} ${v.voices}`}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>From owners on Reddit</p><h2 className={v.narrativeTitle}>Plugins, quotes and code.</h2></div><p>Three lines from one r/nextjs thread, where a WordPress owner asked how to move on. They are Reddit users, not our clients, quoted word for word as checked on 3 October 2026.</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>From owners on Reddit</p><h2 className={v.narrativeTitle}>A decade of plugins.</h2></div><p>One line from an r/nextjs thread, where a WordPress owner asked how to move on. They are a Reddit user, not our client, quoted word for word as checked on 3 October 2026.</p></FadeIn>
       <div className={v.voiceGrid}>{ownerQuotes.map((quote) => <FadeIn key={quote.text}><figure className={v.voice}><blockquote>{quote.text}</blockquote><figcaption><span>{quote.who}</span><a href={THREAD} target="_blank" rel="noopener noreferrer">Read the thread ↗</a></figcaption></figure></FadeIn>)}</div>
     </div></section>
 
@@ -149,7 +146,7 @@ export function WordPressMigrationPreview() {
         <div><p className={`${s.eyebrow} ${v.eyebrow}`}>03 / What you pay today</p><h2 className={v.costTitle}>Add up what{" "}<br />the site costs.</h2><p className={v.processLead}>Hosting, plugin licences and maintenance usually arrive as separate bills, and few owners have added them up. That total is what any change has to beat, so it&apos;s the figure we quote against.</p></div>
         <div>
           <div className={v.costList}>{costLines.map(([label, source], index) => <div key={label}><b aria-hidden="true">0{index + 1}</b><p>{label}</p><span>{source}</span></div>)}</div>
-          <div className={v.costNote}><h3>What changes after a rebuild</h3><p>Keeping and improving WordPress keeps these lines. A move to a custom build removes the plugin licences and plugin updates, but not hosting: a commercial Next.js site on Vercel&apos;s Pro plan starts at {spec("vercel-pro-price").value} ({spec("vercel-pro-price").qualifier}), and dependency updates take the place of plugin updates.</p></div>
+          <div className={v.costNote}><h3>What changes after a rebuild</h3><p>Keeping and improving WordPress keeps these lines. A move to a custom build removes the plugin licences and plugin updates, but not hosting: a commercial Next.js site on Vercel&apos;s Pro plan starts at {spec("vercel-pro-price").value} ({spec("vercel-pro-price").qualifier}, as of {asOf("vercel-pro-price")}), and dependency updates take the place of plugin updates.</p></div>
           <div className={v.costAction}><QuoteModalButton cta="wp_preview_costs" location="wordpress_migration" className={s.textLink}>Send us your renewal list and we&apos;ll total it ↗</QuoteModalButton></div>
         </div>
       </div>
@@ -160,12 +157,9 @@ export function WordPressMigrationPreview() {
     </div></section>
 
     <section className={`${s.section} ${s.sectionDark}`}><div className={s.wrap}>
-      <div className={v.scopeGrid}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>05 / Starting price</p><p className={v.scopePrice}><PriceAmount value="$1,500" onDark /></p><p className={v.scopeQualifier}>Starter, up to 7 pages. Growth from $3,500 covers 8 to 20 pages with the full content move and redirect map; Scale starts at $5,000. Paid 30% to start and 70% at launch.</p></div><div><h2 className={v.scopeTitle}>Know the scope.{" "}<br /><span><HeadingEmphasis text="Own the result." phrase="Own" onDark /></span></h2><p className={v.scopeCopy}>Your fixed price names the pages, redirects, checks and third-party costs, in writing, before work begins. If we don&apos;t deliver the signed scope, you get a full refund. Accounts stay in your name.</p><div className={s.heroActions}><Link href="/pricing" className={s.buttonLight}>Explore all starting scopes ↗</Link><QuoteModalButton cta="wp_preview_scope" location="wordpress_migration" className={s.buttonLight}>Talk to the founders ↗</QuoteModalButton></div></div></div>
+      <div className={v.scopeGrid}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>05 / Starting price</p><p className={v.scopePrice}><PriceAmount value="$1,500" onDark /></p><p className={v.scopeQualifier}>Starter, up to 7 pages. Growth from $3,500 covers 8 to 20 pages with the full content move and redirect map; Scale starts at $5,000. Paid 30% to start and 70% at launch.</p></div><div><h2 className={v.scopeTitle}>Know the scope.{" "}<br /><span><HeadingEmphasis text="Own the result." phrase="Own" onDark /></span></h2><p className={v.scopeCopy}>Your fixed price names the pages, redirects, checks and third-party costs, in writing, before work begins. If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Accounts stay in your name.</p><div className={s.heroActions}><Link href="/pricing" className={s.buttonLight}>Explore all starting scopes ↗</Link><QuoteModalButton cta="wp_preview_scope" location="wordpress_migration" className={s.buttonLight}>Talk to the founders ↗</QuoteModalButton></div></div></div>
       <div className={v.scopeList}><div><b>01 / Written scope</b><p>The inventory, deliverables and exclusions are named.</p></div><div><b>02 / Handover check</b><p>{fact("Performance acceptance")}</p></div><div><b>03 / Your control</b><p>{fact("Ownership on handover")}</p></div></div>
     </div></section>
-
-    {/* 4 Oct 2026: what moves off WordPress and what you keep from our build. */}
-    <ServicePackage slug="wordpress-migration" />
 
     <OwnershipCompare platforms={SERVICE_PORTABILITY["wordpress-migration"]} serviceSlug="wordpress-migration" number="06" alt={false} />
 

@@ -818,3 +818,11 @@ Later on 14 Dec:
 - Owner's answers, same day, now on the page: maintenance only is offered for less (no figure); month to month with 30 days' notice; support 9 to 5 US Eastern, urgent issues acknowledged within 1 hour, 4 hours outside those hours; a broken update is rolled back and fixed free; weekly backups, daily with automatic restore at extra charge; 2 developer hours cover small changes, more is quoted first, AI-search upkeep doesn't use them. Three FAQs added (contract, developer hours, broken update). 10 FAQs.
 - Backups row now adds the providers' own backups, read 14 Dec 2026: Supabase Pro keeps 7 days of daily database backups (Storage objects not included; Free plan has none); Cloudflare D1 Time Travel restores up to 30 days on Workers Paid. Sources in the code comment.
 - Maintenance cluster (tothbot hub-and-spoke note): the two WordPress security posts now link to /services/website-maintenance as their related service, so three posts point to it instead of one.
+
+### 14 Dec 2026, /services/wordpress-migration (tothbot review)
+- Removed the "What your project can include" package block; the page sells one move, not the whole system.
+- Client heading now "Off WordPress. Fixed in weeks." and says MyCustomPatches is a quote-request site with no online checkout.
+- Reddit section cut to one quote (the decade of plugins line), copy says one line from one thread.
+- Refund line now the standard wording. Vercel Pro price carries its read month.
+- Hero says what this service doesn't do: host-to-host moves and WordPress builds or fixes sit on /services/wordpress. Host FAQ fixed (stray colon) and says the same.
+- FAQs merged from 15 to 11 (dropped plugin security, old addresses, simple WordPress site, repair or migrate; each covered by another answer or section). Timing FAQ says "typically". New description. FAQ schema 13/13 with ownership answers.
