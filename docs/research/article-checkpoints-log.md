@@ -840,3 +840,10 @@ Later on 14 Dec:
 - Stripe FAQ softened: cards stay in the same Stripe account and we check whether the new store can reuse them. "Late 2023" now "WooCommerce 8.2 (October 2023)", matching /blog/woocommerce-too-slow.
 - Says what we do inside WooCommerce (checkout settings, plugin conflicts, order storage, theme weight, stores we didn't build); repairs quoted to scope after a free written check. Work section links the checkout timing test (/blog/woocommerce-too-slow#test-store).
 - Store price rule applied to price copy and cost FAQ. Dropped three duplicate FAQs (rankings, subscriptions, do products move). New description. FAQ schema 13/13.
+
+### 14 Dec 2026, /services/cms-development (tothbot review)
+- Not acted on: tothbot's "say we haven't shipped Payload". Owner: Payload is one of our options and stays presented as one; the line came from our own brief.
+- "Which CMS" FAQ now gives plain rules: keep WordPress if it does the job, Sanity for a hosted editor, Payload for open source inside your own Next.js app and database.
+- A Step Above Medical booking numbers (7 to 37) moved out of the editor proof; the case study carries them.
+- Sanity prices now come from spec-facts with each read month (Free December 2026, Growth October 2026), and the note says the Sanity project and billing are in the client's name. Links the Sanity versus WordPress post.
+- $10,000 line kept in the price copy only (removed from the portal FAQ). Dropped the "includes an editor" FAQ, covered by the Sanity FAQ. New title "CMS Website Development: Sanity & Next.js" and description. FAQ schema 12/12.

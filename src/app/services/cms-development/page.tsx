@@ -6,8 +6,8 @@ import { servicePreview } from "@/components/pages/services/service-data";
 import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 const path = "/services/cms-development";
-const name = "CMS Website Development & Integration";
-const description = "CMS website development with an editor your team can use. Build with Sanity and Next.js, improve WordPress, or plan a content migration with the founders.";
+const name = "CMS Website Development: Sanity & Next.js";
+const description = "CMS website development with an editor your team can use: Sanity and Next.js builds, WordPress improvements and content migration, priced from $1,500 in writing.";
 
 export const metadata: Metadata = {
   title: name,
