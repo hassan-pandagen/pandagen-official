@@ -918,3 +918,10 @@ Later on 14 Dec:
 - /services/custom-engineering title now "Custom CRM Development Services & Custom Software", description leads with custom CRM development.
 - Checked: tsc, unicode and link guards, assistant, catalog and cost-check tests, markdown version 200, deadcode unchanged. Not checked: the page in a browser, a production build. Recheck Search Console for these queries around 11 Jan 2027.
 - 14 Dec, later: owner said "we have our chatbot". Checked the Panda Patches store project: its Panda Assistant chatbot was taken off the live site on 19 Sep 2026 (docs/CHATBOT-PAUSED-2026-09-19.md there) and the store runs Tawk live chat, so it is not cited. Added the Panda Patches MCP server instead (public page pandapatches.com/mcp-server, 9 Dec 2026): live prices, design limits and delivery windows for AI assistants.
+
+## 14 Dec 2026: WordPress developer phrases in blog links
+
+- Keyword Planner (US, a month): "wordpress developer" 1,900, "wordpress website design" 1,900, "wordpress development services" 590. The service page title was changed earlier today to speed repair, maintenance and redesign, so these phrases had no home. Owner asked to use them on the WordPress blog posts.
+- Link text to /services/wordpress changed in seven posts (no new claims, no lastModified bump): gohighlevel-vs-wordpress, wordpress-plugin-security-2026, how-to-fix-slow-wordpress (two links), wordpress-traffic-drop-speed, divi-theme-slow, elementor-kills-seo, wordpress-ai-security-risk-2026. The last one pointed its "repair" link at the migration page; it now points at /services/wordpress.
+- /services/wordpress: one FAQ added, "Can I hire you as a WordPress developer for a site I already have?", built from facts already on the page.
+- Checked: tsc, unicode guard, link guard. Not checked: pages in a browser. Recheck Search Console for these three phrases around 11 Jan 2027.

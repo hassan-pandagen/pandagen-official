@@ -669,9 +669,9 @@ export default function WordPressPluginSecurity2026Page() {
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             If you&apos;d like someone to check your plugins and take over updates, our{" "}
                             <Link href="/services/wordpress" className="font-semibold text-orange-300 underline underline-offset-4">
-                                WordPress website service
+                                WordPress development services
                             </Link>{" "}
-                            covers repairs and ongoing care, and the written quote names who handles updates, backups and
+                            cover repairs and ongoing care, and the written quote names who handles updates, backups and
                             security patches. Our{" "}
                             <Link href="/free-audit" className="font-semibold text-orange-300 underline underline-offset-4">
                                 free technical audit

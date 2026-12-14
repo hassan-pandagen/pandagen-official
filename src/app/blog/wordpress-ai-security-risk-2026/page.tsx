@@ -503,8 +503,8 @@ export default function WordPressAiSecurityRiskPage() {
                         and examine the wider replacement question in{" "}
                         <Link href="/blog/cloudflare-emdash-wordpress-replacement" className="text-cognac hover:underline">our review of EmDash and its sandboxed-plugin pitch</Link>. Where
                         repair is the better answer, our{" "}
-                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline">WordPress work</Link>{" "}
-                        covers that path.
+                        <Link href="/services/wordpress" className="text-cognac hover:underline">WordPress developers</Link>{" "}
+                        cover that path.
                     </BlogText>
 
                     <BlogHeader id="migrate">When migration belongs in the discussion</BlogHeader>

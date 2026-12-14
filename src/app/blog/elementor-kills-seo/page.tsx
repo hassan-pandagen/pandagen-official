@@ -467,8 +467,8 @@ export default function ElementorSeoPage() {
                             optimization, a WordPress rebuild, or a migration.
                         </p>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            If you want to keep WordPress, explore our{" "}
-                            <Link href="/services/wordpress" className="font-semibold text-orange-300 underline underline-offset-4">WordPress website development and repairs</Link>{" "}
+                            If you want to keep WordPress, hire our{" "}
+                            <Link href="/services/wordpress" className="font-semibold text-orange-300 underline underline-offset-4">WordPress developers</Link>{" "}
                             for a focused fix or redesign.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">

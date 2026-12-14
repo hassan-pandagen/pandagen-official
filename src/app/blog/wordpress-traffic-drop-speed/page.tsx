@@ -372,7 +372,7 @@ export default function WordPressTrafficDropPage() {
                         scope sits on our{" "}
                         <Link href="/services/wordpress-migration" className="text-cognac hover:underline">WordPress migration service page</Link>.
                         If you would rather keep WordPress and fix what is slowing it down, see our{" "}
-                        <Link href="/services/wordpress" className="text-cognac hover:underline">WordPress website service</Link>.
+                        <Link href="/services/wordpress" className="text-cognac hover:underline">WordPress development services</Link>.
                         Planning tiers are on the{" "}
                         <Link href="/pricing" className="text-cognac hover:underline">pricing page</Link>.
                     </BlogText>

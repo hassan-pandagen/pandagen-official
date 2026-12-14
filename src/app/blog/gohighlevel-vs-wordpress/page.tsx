@@ -537,7 +537,7 @@ export default function GoHighLevelVsWordPressPage() {
                         <Link href="/blog/gohighlevel-keep-crm-replace-website" className={sourceLinkClass}>keeping the HighLevel CRM while replacing the website</Link>.
                         For how we scope it, see our{" "}
                         <Link href="/services/gohighlevel" className={sourceLinkClass}>GoHighLevel website service</Link>, or our{" "}
-                        <Link href="/services/wordpress" className={sourceLinkClass}>WordPress websites service</Link>{" "}
+                        <Link href="/services/wordpress" className={sourceLinkClass}>WordPress development services</Link>{" "}
                         if WordPress is the answer.
                     </BlogText>
 

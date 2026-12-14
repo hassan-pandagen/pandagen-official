@@ -499,7 +499,7 @@ export default function SlowWordPressGuide() {
                         without a developer, and move the content and URLs across. See{" "}
                         <Link href="/services/wordpress-migration" className={inlineLinkClass}>WordPress migration</Link>{" "}
                         and{" "}
-                        <Link href="/services/wordpress" className={inlineLinkClass}>WordPress development</Link>, or the{" "}
+                        <Link href="/services/wordpress" className={inlineLinkClass}>WordPress development services</Link>, or the{" "}
                         <Link href="/work/a-step-above-medical" className={inlineLinkClass}>A Step Above Medical case study</Link>{" "}
                         for a WordPress site rebuilt with online booking behind it.
                     </BlogText>
@@ -518,8 +518,8 @@ export default function SlowWordPressGuide() {
                             WordPress rebuild with an SEO-controlled migration.
                         </p>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            If you want to keep WordPress, explore our{" "}
-                            <Link href="/services/wordpress" className="font-semibold text-orange-300 underline underline-offset-4">WordPress website development and repairs</Link>{" "}
+                            If you want to keep WordPress, hire our{" "}
+                            <Link href="/services/wordpress" className="font-semibold text-orange-300 underline underline-offset-4">WordPress developers</Link>{" "}
                             for a focused fix or redesign.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">
