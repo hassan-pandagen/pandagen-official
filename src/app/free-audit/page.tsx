@@ -57,6 +57,19 @@ const pageSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebApplication",
+      "@id": `${canonicalUrl}#app`,
+      name: "Free website audit",
+      url: canonicalUrl,
+      description,
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Any, runs in a web browser",
+      browserRequirements: "Requires JavaScript",
+      isAccessibleForFree: true,
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      publisher: { "@id": "https://www.pandacodegen.com/#organization" },
+    },
+    {
       "@type": "WebPage",
       "@id": `${canonicalUrl}#webpage`,
       url: canonicalUrl,

@@ -7,13 +7,15 @@ import { z } from "zod";
 import partnerIndex from "@/data/webflow-partner-price-index.json";
 import webflowPricing from "@/data/webflow-pricing.json";
 import appPricing from "@/data/shopify-app-pricing.json";
+import quoteData from "@/data/website-quote-markets.json";
 import { allSpecs } from "@/data/spec-facts";
 import { budget, EXAMPLE, type Inputs as WebflowInputs, type Pricing } from "@/lib/webflow-cost/webflowCost";
 import { totalBill, type App, type Gateway, type Metric, type Selection } from "@/lib/app-bill/appBill";
-import { compareQuote, planMetrics, platformFacts, PLATFORMS, type PriceIndex } from "./costCheck";
+import { checkQuote, compareQuote, planMetrics, platformFacts, PLATFORMS, QUOTE_CHECK_LIMITS, webflowMarket, type Market, type PriceIndex } from "./costCheck";
 
 const INDEX = partnerIndex as unknown as PriceIndex;
 const WEBFLOW = webflowPricing as unknown as Pricing;
+const QUOTE_MARKETS: Market[] = [...(quoteData.markets as Market[]), webflowMarket(INDEX)];
 const APPS = appPricing.apps as unknown as App[];
 const RATES = appPricing.gateway.rates as Record<string, number>;
 
@@ -28,7 +30,7 @@ const USAGE_INPUT = {
 } as const satisfies Record<Metric, string>;
 
 export function createServer() {
-    const server = new McpServer({ name: "pandacodegen-website-cost-check", title: "Website Cost Check", version: "1.0.0" });
+    const server = new McpServer({ name: "pandacodegen-website-cost-check", title: "Website Cost Check", version: "1.1.0" });
 
     server.registerTool(
         "compare_webflow_quote",
@@ -46,6 +48,30 @@ export function createServer() {
             annotations: { title: "Compare a Webflow quote", ...READ_ONLY },
         },
         async ({ amountUsd, country, partnerType }) => reply(compareQuote(INDEX, amountUsd, { country, partnerType })),
+    );
+
+    server.registerTool(
+        "compare_website_quote",
+        {
+            title: "Compare a website quote with listed prices",
+            description:
+                "Shows where an amount in US dollars sits among prices that website sellers list in public: Upwork Project Catalog and Fiverr website packages read by hand, " +
+                "Webflow Certified Partner starting prices and the Clutch minimum project size of Next.js agencies. For each group it returns the low, middle and high listed price, " +
+                "how many listings are at or below the amount, and how many marketplace listings state hosting, code ownership, redirects and a support period. " +
+                "The marketplace groups are small samples. Listed prices are not final project costs.",
+            inputSchema: {
+                amountUsd: usd.optional().describe("The quoted amount in US dollars. Convert other currencies first. Leave out to get the price bands only."),
+            },
+            annotations: { title: "Compare a website quote", ...READ_ONLY },
+        },
+        async ({ amountUsd }) =>
+            reply({
+                ...(amountUsd !== undefined && { amountUsd }),
+                groups: checkQuote(QUOTE_MARKETS, amountUsd),
+                statesKey: "states counts the listings in a group that state each term in writing. A listing that does not state a term may still provide it if asked.",
+                whatThisMeasures: QUOTE_CHECK_LIMITS,
+                method: "https://www.pandacodegen.com/tools/website-quote-check#method",
+            }),
     );
 
     server.registerTool(

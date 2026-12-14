@@ -141,3 +141,64 @@ export function platformFacts(facts: Record<string, Fact>, vendor: string, today
             };
         });
 }
+
+// Website quote check (14 Dec 2026): where an amount sits among the prices in the listings we
+// read ourselves (src/data/website-quote-markets.json, built by scripts/build_quote_markets.py)
+// and the Webflow partner starting prices. Used by /tools/website-quote-check and the connector.
+// Tested in __tests__/quoteCheck.test.mjs.
+
+export type Market = {
+    id: string;
+    label: string;
+    /** ISO date the listings were read. */
+    read: string;
+    listings: number;
+    entryLabel: string;
+    /** Each listing's lowest price in USD, sorted. */
+    entry: number[];
+    topLabel?: string;
+    /** Each listing's highest package price in USD, sorted. Missing when listings state one price. */
+    top?: number[];
+    /** How many listings state each term: hosting, ownership, redirects, support. */
+    states?: Record<string, number>;
+};
+
+export type OwnPrice = { maxPages: number | null; fromUsd: number; plan: string };
+
+/** The Webflow partner directory as one more market, so every row is worked out the same way. */
+export function webflowMarket(index: PriceIndex): Market {
+    const entry = index.groups.all.flatMap(([price, n]) => Array<number>(n).fill(price));
+    return { id: "webflowPartner", label: "Webflow Certified Partners", read: index.collected, listings: entry.length, entryLabel: "Starting price", entry };
+}
+
+const band = (sorted: number[], amount?: number) => ({
+    low: sorted[0],
+    median: quartiles(sorted)[1],
+    high: sorted[sorted.length - 1],
+    count: sorted.length,
+    ...(amount === undefined ? {} : { atOrBelow: sorted.filter((p) => p <= amount).length }),
+});
+
+/** Price bands for each market, and how many listings sit at or below the amount when one is given. */
+export function checkQuote(markets: Market[], amountUsd?: number) {
+    return markets.map((m) => ({
+        id: m.id,
+        label: m.label,
+        read: m.read,
+        listings: m.listings,
+        entryLabel: m.entryLabel,
+        entry: band(m.entry, amountUsd),
+        topLabel: m.topLabel ?? null,
+        top: m.top?.length ? band(m.top, amountUsd) : null,
+        states: m.states ?? null,
+    }));
+}
+
+/** Our own published starting price for a page count (the three plans on /pricing). */
+export function ownStartingPrice(prices: OwnPrice[], pages: number): OwnPrice {
+    return prices.find((p) => p.maxPages === null || pages <= p.maxPages) ?? prices[prices.length - 1];
+}
+
+export const QUOTE_CHECK_LIMITS =
+    "These are prices stated on public listings: small samples we read by hand, plus Webflow's partner directory. " +
+    "They are not final project costs and cannot say whether a quote is fair: pages, content, integrations and migration work move the price.";

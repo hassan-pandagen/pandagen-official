@@ -1,0 +1,139 @@
+{
+  "_comment": "Built from docs/research/datasets (fiverr-gigs-2026-12-01, upwork-projects-2026-12-01, nextjs-agencies-2026-12-05). Pinned to those files by src/lib/cost-check/__tests__/quoteCheck.test.mjs. Webflow partner prices are added at run time from webflow-partner-price-index.json.",
+  "markets": [
+    {
+      "id": "upwork",
+      "label": "Upwork Project Catalog website packages",
+      "read": "2026-12-01",
+      "entryLabel": "Starter package",
+      "topLabel": "Top package",
+      "listings": 12,
+      "entry": [
+        90,
+        90,
+        95,
+        95,
+        99,
+        99,
+        99,
+        99,
+        99.99,
+        100,
+        100,
+        100
+      ],
+      "top": [
+        200,
+        350,
+        400,
+        450,
+        500,
+        599.99,
+        600,
+        600,
+        600,
+        600,
+        899
+      ],
+      "states": {
+        "hosting": 0,
+        "ownership": 0,
+        "redirects": 0,
+        "support": 2
+      }
+    },
+    {
+      "id": "fiverr",
+      "label": "Fiverr website gigs",
+      "read": "2026-12-01",
+      "entryLabel": "Basic package",
+      "topLabel": "Premium package",
+      "listings": 7,
+      "entry": [
+        70,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "top": [
+        250,
+        350,
+        420,
+        450,
+        450,
+        480,
+        550
+      ],
+      "states": {
+        "hosting": 0,
+        "ownership": 0,
+        "redirects": 0,
+        "support": 4
+      }
+    },
+    {
+      "id": "fiverrPro",
+      "label": "Fiverr Pro website gigs",
+      "read": "2026-12-01",
+      "entryLabel": "Basic package",
+      "topLabel": "Premium package",
+      "listings": 5,
+      "entry": [
+        100,
+        285,
+        450,
+        500,
+        850
+      ],
+      "top": [
+        830,
+        1200,
+        1295,
+        1600,
+        1650
+      ],
+      "states": {
+        "hosting": 0,
+        "ownership": 1,
+        "redirects": 0,
+        "support": 3
+      }
+    },
+    {
+      "id": "nextjsAgency",
+      "label": "Next.js agencies with a Clutch profile",
+      "read": "2026-12-05",
+      "entryLabel": "Minimum project size",
+      "listings": 7,
+      "entry": [
+        10000,
+        10000,
+        10000,
+        25000,
+        25000,
+        50000,
+        50000
+      ]
+    }
+  ],
+  "ownPricing": [
+    {
+      "maxPages": 7,
+      "fromUsd": 1500,
+      "plan": "Starter"
+    },
+    {
+      "maxPages": 20,
+      "fromUsd": 3500,
+      "plan": "Growth"
+    },
+    {
+      "maxPages": null,
+      "fromUsd": 5000,
+      "plan": "Scale"
+    }
+  ]
+}

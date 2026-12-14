@@ -242,7 +242,8 @@ export default function CheapWebDeveloperPage() {
             Most cheap website gigs leave the important questions unanswered. We read 24 website listings by
             hand on 1 December 2026, 12 on Fiverr and 12 on Upwork: none included hosting in the price, none
             listed redirects for an existing site, and only one said who owns the code at the end. A support
-            period that applied to every package appeared in 4 of the 24.
+            period that applied to every package appeared in 4 of the 24. Already have a quote?{" "}
+            <Link href="/tools/website-quote-check" className="text-cognac hover:underline">Compare it with these listed prices</Link>.
           </BlogText>
           <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
             <table className="w-full min-w-[560px] border-collapse text-sm">

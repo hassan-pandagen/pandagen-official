@@ -48,6 +48,7 @@ const company = [
 const resources = [
   { href: "/pricing", title: "Example Scopes", desc: "Price drivers and proposal controls." },
   { href: "/services", title: "Services", desc: "WordPress, custom builds, migrations and engineering." },
+  { href: "/tools", title: "Free Tools", desc: "Speed test, cost calculator and site audit." },
   { href: "/ai-info", title: "Facts and Figures", desc: "Pricing, team, case studies and guarantees, stated plainly." },
   { href: "/security", title: "Security", desc: "Reporting and disclosure process." },
   { href: "/editorial-policy", title: "Editorial Policy", desc: "Sources, evidence, freshness, and corrections." },

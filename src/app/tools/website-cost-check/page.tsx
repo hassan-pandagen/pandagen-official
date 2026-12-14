@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BadgeDollarSign, Calculator, Layers, Receipt, ShoppingBag } from "lucide-react";
+import { ArrowRight, BadgeDollarSign, Calculator, Layers, Receipt, Scale, ShoppingBag } from "lucide-react";
 import { ogImageForPath } from "@/lib/seo/og";
 import CopyAddress from "@/components/pages/CopyAddress";
 import partnerIndex from "@/data/webflow-partner-price-index.json";
@@ -55,6 +55,12 @@ const tools = [
     name: "Compare a Webflow quote",
     ask: "I was quoted $8,500 by a UK agency for a Webflow site. How does that compare?",
     gives: `See the share listing less, the median and the middle half of starting prices. Compare by partner type or across ${COUNTRIES.length} country groups.`,
+  },
+  {
+    icon: Scale,
+    name: "Compare any website quote",
+    ask: "I was quoted $4,500 for a website. Where does that sit?",
+    gives: "See your amount beside listed prices from Upwork and Fiverr packages, Webflow partners and Next.js agencies, with what marketplace listings put in writing.",
   },
   {
     icon: Layers,
@@ -122,7 +128,8 @@ const pageSchema = {
       "@id": `${URL}#breadcrumb`,
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.pandacodegen.com" },
-        { "@type": "ListItem", position: 2, name: "Website Cost Check", item: URL },
+        { "@type": "ListItem", position: 2, name: "Free tools", item: "https://www.pandacodegen.com/tools" },
+        { "@type": "ListItem", position: 3, name: "Website Cost Check", item: URL },
       ],
     },
   ],

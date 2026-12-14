@@ -61,12 +61,26 @@ const faqs = [
 const pageSchema = {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${canonicalUrl}#app`,
+      name: "Shopify speed test",
+      url: canonicalUrl,
+      description,
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Any, runs in a web browser",
+      browserRequirements: "Requires JavaScript",
+      isAccessibleForFree: true,
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      publisher: { "@id": "https://www.pandacodegen.com/#organization" },
+    },
     { "@type": "WebPage", "@id": `${canonicalUrl}#webpage`, url: canonicalUrl, name: title, description, isPartOf: { "@id": "https://www.pandacodegen.com/#website" }, inLanguage: "en-US" },
     {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.pandacodegen.com" },
-        { "@type": "ListItem", position: 2, name: "Shopify speed test", item: canonicalUrl },
+        { "@type": "ListItem", position: 2, name: "Free tools", item: "https://www.pandacodegen.com/tools" },
+        { "@type": "ListItem", position: 3, name: "Shopify speed test", item: canonicalUrl },
       ],
     },
     { "@type": "FAQPage", mainEntity: faqs.map(({ q, a }) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
@@ -163,6 +177,7 @@ export default function ShopifySpeedCheckPage() {
           <li><Link href="/blog/shopify-store-speed-optimization" className="underline">How to speed up a Shopify store, step by step</Link></li>
           <li><Link href="/blog/shopify-app-costs-real-monthly-bill#app-bill-calculator" className="underline">Total your monthly Shopify app bill</Link></li>
           <li><Link href="/services/ecommerce" className="underline">Ecommerce website design and development</Link></li>
+          <li><Link href="/tools" className="underline">All our free website tools</Link></li>
         </ul>
       </section>
     </main>
