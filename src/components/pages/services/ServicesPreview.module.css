@@ -123,7 +123,7 @@
 @media(max-width:760px){
   .servicePage > section{padding-top:32px;padding-bottom:32px}
   .servicePage .sectionHead{gap:16px;margin-bottom:24px}
-  .servicePage .sectionHead > p:last-child{color:#3a3733}
+  .servicePage .sectionHead > p:last-child{color:#3a3733;font-size:clamp(17px,1.3vw,20px)}
   .servicePage h2{line-height:1.12;text-wrap:balance}
   .servicePage .sectionHead h2{margin-bottom:0}
   .servicePage .eyebrow{font-size:12px;font-weight:650;line-height:1.6;letter-spacing:.08em}

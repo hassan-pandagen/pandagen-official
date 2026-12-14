@@ -967,3 +967,4 @@ Later on 14 Dec:
 - Checked: tsc, unicode guard, cost-check, assistant and catalog tests, FAQ schema 7 of 7, /ai-info and llms.txt show the price, connector returns it.
 - 14 Dec, later: /pricing shows the landing page as the first row of the starting points (from $500, text from the "Landing page" fact, link to the service page), and the "Your build" line names it.
 - Checked after this change: tsc, unicode and link guards, deadcode unchanged, cost-check 13, audit-security 62, assistant 9, catalog 8, FAQ schema matches on /pricing and nine service pages, production build in the audit folder.
+- 14 Dec, owner's browser review of /services/ai-automation: the section 02 heading ran to four lines beside a small paragraph. Heading shortened to "Still answering the same questions by hand?", and the paragraph beside section headings on service pages now scales from 17px to 20px on wide screens.
