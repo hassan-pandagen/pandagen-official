@@ -834,3 +834,9 @@ Later on 14 Dec:
 - ServicePackage refund line now the standard wording on every page that shows it.
 - Not acted on: "$500 not on /pricing" (it is); export table length and "Quoted in" position (shared layout); 8 Oct export rows wait for the portability reread.
 - Store price rule (owner, 14 Dec): a Shopify or WooCommerce store on the platform's own checkout follows the website tiers; a custom checkout, customer portal or order system is a business system from $10,000. Added to the ecommerce price copy.
+
+### 14 Dec 2026, /services/woocommerce (tothbot review)
+- 973-store study now named (2025 University of Hamburg study; source in spec-facts hamburg-chatgpt-ecommerce). $8,139 line gets the same method and "not profit" wording as ecommerce.
+- Stripe FAQ softened: cards stay in the same Stripe account and we check whether the new store can reuse them. "Late 2023" now "WooCommerce 8.2 (October 2023)", matching /blog/woocommerce-too-slow.
+- Says what we do inside WooCommerce (checkout settings, plugin conflicts, order storage, theme weight, stores we didn't build); repairs quoted to scope after a free written check. Work section links the checkout timing test (/blog/woocommerce-too-slow#test-store).
+- Store price rule applied to price copy and cost FAQ. Dropped three duplicate FAQs (rankings, subscriptions, do products move). New description. FAQ schema 13/13.
