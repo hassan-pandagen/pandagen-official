@@ -17,22 +17,24 @@ const toNumber = (v: string) => {
 
 // Who gave the quote decides which listings are worth comparing with.
 const SOURCES = [
-  { label: "Not sure, show everything", ids: null },
   { label: "A freelancer on Upwork or Fiverr", ids: ["upwork", "fiverr", "fiverrPro"] },
   { label: "A Webflow agency or freelancer", ids: ["webflowPartner"] },
   { label: "A Next.js or custom-code agency", ids: ["nextjsAgency"] },
 ] as const;
 const AMOUNTS = [500, 1500, 3000, 5000, 10000, 25000];
 // Page ranges match the three plans on /pricing; the value is a page count inside each range.
-const SIZES = [["", "Not sure"], ["7", "1 to 7 pages"], ["20", "8 to 20 pages"], ["21", "More than 20 pages"]] as const;
+const SIZES = [["7", "1 to 7 pages"], ["20", "8 to 20 pages"], ["21", "More than 20 pages"]] as const;
+
+const chip = (on: boolean) =>
+  `rounded-full border px-4 py-2 text-sm font-semibold transition-[transform,background-color,color] duration-150 ease-out active:scale-[.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac ${on ? "border-charcoal bg-charcoal text-white" : "border-stone-400 bg-white text-charcoal hover:bg-stone-100"}`;
 
 export default function QuoteCheck({ markets, ownPricing }: { markets: Market[]; ownPricing: OwnPrice[] }) {
   const uid = useId();
   const [quote, setQuote] = useState("");
   const [pages, setPages] = useState("");
-  const [source, setSource] = useState(0);
+  const [source, setSource] = useState(-1);
   const amount = toNumber(quote);
-  const ids: readonly string[] | null = SOURCES[source].ids;
+  const ids: readonly string[] | null = SOURCES[source]?.ids ?? null;
   const rows = checkQuote(ids ? markets.filter((m) => ids.includes(m.id)) : markets, amount);
   const own = pages ? ownStartingPrice(ownPricing, Number(pages)) : null;
   const sizeLabel = SIZES.find(([v]) => v === pages)?.[1].toLowerCase();
@@ -51,28 +53,30 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
               type="button"
               aria-pressed={amount === n}
               onClick={() => setQuote(String(n))}
-              className={`rounded-full border px-4 py-2 text-sm font-semibold transition-[transform,background-color,color] duration-150 ease-out active:scale-[.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac ${amount === n ? "border-charcoal bg-charcoal text-white" : "border-stone-400 bg-white text-charcoal hover:bg-stone-100"}`}
+              className={chip(amount === n)}
             >
               {usd(n)}
             </button>
           ))}
         </div>
       </div>
-      <div className="mt-6 grid gap-5 sm:grid-cols-2">
-        <div>
-          <label htmlFor={`${uid}-source`} className="font-semibold">2. Who quoted you</label>
-          <select id={`${uid}-source`} value={source} onChange={(e) => setSource(Number(e.target.value))} className={input}>
-            {SOURCES.map((s, i) => <option key={s.label} value={i}>{s.label}</option>)}
-          </select>
+      <fieldset className="mt-6">
+        <legend className="font-semibold">2. Who quoted you</legend>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {SOURCES.map((s, i) => (
+            <button key={s.label} type="button" aria-pressed={source === i} onClick={() => setSource(source === i ? -1 : i)} className={chip(source === i)}>{s.label}</button>
+          ))}
         </div>
-        <div>
-          <label htmlFor={`${uid}-pages`} className="font-semibold">3. Size of the site</label>
-          <select id={`${uid}-pages`} value={pages} onChange={(e) => setPages(e.target.value)} className={input}>
-            {SIZES.map(([v, label]) => <option key={label} value={v}>{label}</option>)}
-          </select>
+      </fieldset>
+      <fieldset className="mt-6">
+        <legend className="font-semibold">3. Size of the site</legend>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {SIZES.map(([v, label]) => (
+            <button key={v} type="button" aria-pressed={pages === v} onClick={() => setPages(pages === v ? "" : v)} className={chip(pages === v)}>{label}</button>
+          ))}
         </div>
-      </div>
-      <p className="mt-3 text-sm text-stone-600">All three are optional. With nothing picked you see every price range.</p>
+      </fieldset>
+      <p className="mt-3 text-sm text-stone-600">All three are optional. With nothing picked you see every price range. Tap a choice again to clear it.</p>
 
       <div className="mt-8 space-y-4" aria-live="polite">
         {rows.map((m) => (
