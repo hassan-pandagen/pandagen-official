@@ -69,6 +69,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "WordPress plugin security in 2026", href: "/blog/wordpress-plugin-security-2026" },
     { title: "How to fix a slow WordPress site", href: "/blog/how-to-fix-slow-wordpress" },
     { title: "WordPress AI plugin security advisories", href: "/blog/wordpress-ai-security-risk-2026" },
+    { title: "How website speed affects SEO", href: "/blog/how-website-speed-affects-seo" },
   ],
   "custom-engineering": [
     { title: "Custom CRM or off-the-shelf: a cost test", href: "/blog/build-vs-buy-software-2026-cost-comparison" },
@@ -131,7 +132,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "AI-built site not showing on Google?", href: "/blog/lovable-site-not-showing-on-google" },
     { title: "Search and AI terms explained", href: "/blog/aeo-web-performance-glossary" },
     { title: "Why a competitor outranks you", href: "/blog/why-competitor-outranks-you" },
-    { title: "How website speed affects SEO", href: "/blog/how-website-speed-affects-seo" },
+    { title: "Lighthouse Agentic Browsing score: 0 of 3 explained", href: "/blog/agentic-browsing-pagespeed-score" },
     { title: "What tracking AI search visibility showed us", href: "/blog/ai-search-visibility-tracking" },
     { title: "What llms.txt is, and who reads it", href: "/blog/what-is-llms-txt" },
   ],
