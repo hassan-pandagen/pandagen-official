@@ -57,7 +57,7 @@
 .startingPrices a:hover span { text-decoration: underline; text-underline-offset: 4px; }
 .startingPrices a:focus-visible { outline: 2px solid #ffb889; outline-offset: 4px; }
 @media (max-width: 550px) {
-  .startingPrices a { min-height: 64px; }
+  .startingPrices a { min-height: 64px; padding-block: 9px; }
   .startingPrices strong { font-size: 13px; gap: 4px; }
   .startingPrices [data-price-amount] { font-size: 20px; }
 }

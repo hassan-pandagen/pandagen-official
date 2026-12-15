@@ -7,7 +7,7 @@ import QuoteModalButton from "@/components/ui/QuoteModalButton";
 import CalModalButton from "@/components/ui/CalModalButton";
 import { CAL_BOOKING_URL } from "@/lib/booking";
 import FaqRows from "@/components/ui/FaqRows";
-import { COMMERCIAL } from "@/data/company-facts";
+import { COMMERCIAL, startingPrice } from "@/data/company-facts";
 import { pricingFaqs } from "@/data/pricing-faqs";
 import { CLIENT_REVIEWS } from "@/data/reviews";
 import s from "@/components/redesign/CommercialPreview.module.css";
@@ -21,10 +21,10 @@ function fact(label: string) {
 }
 
 const tiers = [
-  { name: "Starter", note: "A focused first website", detail: fact("Starter"), timing: fact("Delivery, Starter") },
-  { name: "Growth", note: "More content or a full move", detail: fact("Growth"), timing: fact("Delivery, Growth") },
-  { name: "Scale", note: "A larger or connected build", detail: fact("Scale"), timing: fact("Delivery, Scale") },
-];
+  { name: "Starter", summary: "Custom website up to 7 pages", note: "A focused first website", detail: fact("Starter"), timing: fact("Delivery, Starter") },
+  { name: "Growth", summary: "8 to 20 pages or a site migration", note: "More content or a full move", detail: fact("Growth"), timing: fact("Delivery, Growth") },
+  { name: "Scale", summary: "21+ pages or a complex store", note: "A larger or connected build", detail: fact("Scale"), timing: fact("Delivery, Scale") },
+] as const;
 // 14 Dec 2026, owner: a landing page on a site the client already has, from $500.
 const landingOffer = fact("Landing page");
 const systemOffer = fact("Website + operations system");
@@ -69,7 +69,12 @@ export function PricingPreview() {
       </div>
       <nav className={v.startingPrices} aria-label="Starting prices">
         <a href="#landing-page"><span>Landing page on your site</span><strong>From <PriceAmount value="$500" onDark /></strong></a>
-        <a href="#starter"><span>Custom website</span><strong>From <PriceAmount value="$1,500" onDark /></strong></a>
+        {tiers.map(tier => (
+          <a key={tier.name} href={`#${tier.name.toLowerCase()}`}>
+            <span>{tier.summary}</span>
+            <strong>From <PriceAmount value={startingPrice(tier.name)} onDark /></strong>
+          </a>
+        ))}
         <a href="#systems"><span>Website + operations system</span><strong>From <PriceAmount value={systemPrice} onDark /></strong></a>
       </nav>
     </div></header>
@@ -92,12 +97,11 @@ export function PricingPreview() {
           <div><p className={s.tierPrice}><PriceAmount value="$500" /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p></div>
         </FadeIn>
         {tiers.map(tier => {
-        const price = tier.detail.match(/From \$[\d,]+/)?.[0];
-        if (!price) throw new Error(`Missing price in ${tier.name} fact`);
+        const price = startingPrice(tier.name);
         return <FadeIn className={`${s.tier} ${v.tierAnchor}`} id={tier.name.toLowerCase()} key={tier.name}>
           <div><span className={s.tag}>{tier.note}</span><h3 className={s.tierName}>{tier.name}</h3></div>
-          <div><p className={s.tierBody}>{tier.detail.replace(`${price}. `, "")}</p><p className={s.tierMeta}>Planning delivery range: {tier.timing}</p></div>
-          <div><p className={s.tierPrice}><PriceAmount value={price.replace("From ", "")} /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p></div>
+          <div><p className={s.tierBody}>{tier.detail.replace(`From ${price}. `, "")}</p><p className={s.tierMeta}>Planning delivery range: {tier.timing}</p></div>
+          <div><p className={s.tierPrice}><PriceAmount value={price} /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p></div>
         </FadeIn>;
       })}</div>
       {/* 14 Nov 2026, Imran's brief: a fourth option, set apart from the website tiers.
