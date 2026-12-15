@@ -1032,3 +1032,18 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Not done: anchor text in shopify-store-speed-optimization still says "where a slow Shopify store loses orders" (file has another agent's uncommitted changes).
 - Check back: 29 Dec and 12 Jan. Request indexing after the push.
 - Second review round (15 Dec): added a do-this-today test order line, "compare with the same weeks last year" and "if sales are declining slowly" subsections; Orders page named as the true count with the usual Shopify tracking causes; Panda Patches example reframed as the reconcile method, stated as not a Shopify store, window and counting rule added; attribution claim tied to Shopify's help page; payback cut to one paragraph; Lighthouse line removed from the offer. FAQs: slow decline and theme-or-app change in, slow-store cost out, A/B folded into the conversion rate answer. Checks rerun: tsc, unicode guard, link guard, FAQ schema 6/6.
+
+## 15 Dec 2026: divi-theme-slow (batch 3, post 3) retitled to "Divi Speed Optimization" and rebuilt
+
+- Baseline (15 Sep to 13 Dec): 1,608 impressions, 19 clicks, position 10.7. Last three weeks (23 Nov to 13 Dec): 189 impressions, 0 clicks, position 34.7. Week of 7 to 13 Dec: "divi speed optimization" 3 at 25, "divi performance" 3 at 19.7, "divi lento" 2 at 36. Indexed, last crawl 8 Dec.
+- Daily view: position 7 to 10 until 14 Nov, fell from 15 Nov (inside the core update window), worse from 26 Nov. The fall began before the 30 Nov title change. Cause not proven.
+- Queries (90 days): divi speed optimization 53, divi performance 22, divi cdn integration 16 (pos 9.1), divi 5 performance 13, divi speed 9. No "slow" query except "divi lento".
+- Volumes (seodata, project key): speed up divi 20, divi vs elementor speed 20; no data for the rest.
+- Search results for "divi speed optimization" (15 Dec): Elegant Themes' own guide, WP Rocket, WPMU DEV, FastPixel, Divi Life, DiviFlash, Divi Engine, DiviGear, WP Zone, one DEV post. Nearly all are settings walkthroughs.
+- Owner approved a rewrite (this post was the standing exception to the checkpoint rewrite until today).
+- Changes: new title and H1; opening answers "how to speed up Divi"; new settings table; new image, CDN and Safe Mode sections; Divi 5 section updated to 5.20.1 (update log read 15 Dec, release dated 5 Dec) and to the Migrator page's current wording on unsupported modules. Cut: how many sites use Divi, business cost, migration SEO list, fix-cost table (unsourced price ranges), the 14-toggle list and two quotes whose source page now redirects, the two-site and 30-site samples, the "Google's AI summary" line, the $1,500 line in the opening, the animation and quote. Agent-readability cut to two sentences and a link.
+- Sources reread 15 Dec: Elegant Themes Divi 5 Theme Options, update log, Migrator page, slow-loading article (dated 21 Aug 2025), Divi 5 launch guide (18 Sep 2026), display-issues article (8 Jul 2026). The old Divi 4 performance documentation URL now redirects to the help centre home.
+- FAQs 12 to 11: added speed up, CDN, images; removed how many sites, migration time, "Divi 5 by itself", rankings after migration.
+- Not done: the controlled per-setting test the outside review asked for. Divi is a paid download and the owner has no membership. Add it if a licence is bought.
+- Checks: tsc clean, unicode guard, link guard, FAQ schema, page 200 (see commit).
+- Check back: 12 Jan (28 days) and 15 Mar (90 days), against position 34.7. Request indexing after the push.

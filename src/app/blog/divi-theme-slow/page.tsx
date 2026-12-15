@@ -1,30 +1,29 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, CheckCircle2, Gauge, Search, Wrench } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import ArticleJumpLinks from "@/components/blog/ArticleJumpLinks";
 import MoveOffer from "@/components/blog/MoveOffer";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
-const PageSpeedAnimation = dynamicImport(() => import("@/components/blog/PageSpeedAnimation"));
 const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
 
 const postId = "divi-theme-slow";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = "https://www.pandacodegen.com/blog/divi-theme-slow";
-// 30 Nov 2026: title and opening refreshed for click-through (position ~8.6, under 1% CTR).
-// "Divi" and "slow" stay at the front and "Divi theme" stays in the H1 and opening; the URL stays.
-const title = "Why Is Divi Slow? What to Check in Divi 4 and 5";
+// 15 Dec 2026: retitled to the phrases the page is found for in Search Console
+// ("divi speed optimization", "divi performance"). "Why Divi is slow" stays as the second half. The URL stays.
+const title = "Divi Speed Optimization: Why Divi Is Slow and What to Fix";
 const description =
-    "Find why your Divi site is slow: what to check in Divi 4 and Divi 5, where Divi 5 moved the performance settings, and how to measure before you spend money.";
+    "Speed up Divi 4 or Divi 5: the Performance settings to check, image and CDN steps, how to find a slow plugin, and when a rebuild makes sense.";
 
 export const dynamic = "force-static";
 
@@ -34,20 +33,20 @@ export const metadata: Metadata = {
     alternates: { canonical: "/blog/divi-theme-slow" },
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     keywords: [
-        "Divi theme slow",
-        "Divi performance 2026",
-        "why is Divi slow",
-        "Divi Core Web Vitals",
-        "Divi 5 performance",
         "Divi speed optimization",
-        "migrate from Divi",
+        "Divi performance",
+        "Divi 5 performance",
+        "why is Divi slow",
+        "Divi CDN",
+        "Divi image optimization",
+        "speed up Divi",
     ],
     openGraph: {
         title,
         description,
         type: "article",
         publishedTime: "2026-04-08",
-        modifiedTime: "2026-11-30T00:00:00-05:00",
+        modifiedTime: "2026-12-15T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/divi-theme-slow")],
@@ -69,7 +68,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/divi-theme-slow"),
             datePublished: "2026-04-08",
-            dateModified: "2026-11-30T00:00:00-05:00",
+            dateModified: "2026-12-15T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -84,8 +83,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "WordPress",
             inLanguage: "en-US",
-            wordCount: 2755,
-            timeRequired: "PT14M",
+            wordCount: 1940,
+            timeRequired: "PT9M",
             about: [
                 { "@type": "Thing", name: "Divi", sameAs: ["https://www.elegantthemes.com/gallery/divi/"] },
                 { "@type": "Organization", name: "Elegant Themes", sameAs: ["https://www.elegantthemes.com"] },
@@ -117,6 +116,16 @@ const articleSchema = {
                 },
                 {
                     "@type": "CreativeWork",
+                    name: "Elegant Themes: How to Fix Slow Loading Websites",
+                    url: "https://help.elegantthemes.com/en/articles/2758142-how-to-fix-slow-loading-websites",
+                },
+                {
+                    "@type": "CreativeWork",
+                    name: "Elegant Themes: Auditing, Polishing, and Launching Your Divi 5 Website",
+                    url: "https://help.elegantthemes.com/en/articles/15704558-part-16-auditing-polishing-and-launching-your-divi-5-website",
+                },
+                {
+                    "@type": "CreativeWork",
                     name: "Google Search Central: Core Web Vitals",
                     url: "https://developers.google.com/search/docs/appearance/core-web-vitals",
                 },
@@ -131,7 +140,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath("/blog/divi-theme-slow") },
             datePublished: "2026-04-08",
-            dateModified: "2026-11-30T00:00:00-05:00",
+            dateModified: "2026-12-15T00:00:00-05:00",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -159,7 +168,7 @@ export default function DiviThemeSlowPage() {
                         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
                     />
 
-                    <Breadcrumb schemaId={`${canonicalUrl}#breadcrumb`} items={postCrumbs(postId, "Divi Theme Slow")} />
+                    <Breadcrumb schemaId={`${canonicalUrl}#breadcrumb`} items={postCrumbs(postId, "Divi speed optimization")} />
 
                     <Link
                         href="/blog"
@@ -172,18 +181,16 @@ export default function DiviThemeSlowPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">WordPress performance</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Divi Theme Slow? <span className="italic text-cognac">What to Check First</span>
+                            Divi Speed Optimization: <span className="italic text-cognac">Why Divi Is Slow and What to Fix</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            If your Divi theme feels slow, start by checking three common sources; more than one can affect the same page. Divi may be sending more
-                            styling and scripts than a page needs, often because its Performance options were switched off.
-                            The server may be building every uncached page from scratch. Or media, fonts, plugins and
-                            third-party tags are adding weight the page doesn&apos;t need. Elegant Themes ships a Performance tab
-                            for the first one. Check which of the three is hurting your site before you buy another plugin or
-                            pay for a rebuild. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with
-                            no minimum project size, and you own the code at the end.             </p>
+                            To speed up a Divi site, work in this order: switch on Divi&apos;s Performance settings,
+                            shrink the largest image on each page, add caching and a CDN, then find the plugin or
+                            tag that adds the most weight. On Divi 5, also check for pages that still load the Divi 4
+                            framework. Each step below names the setting, where it lives and what to test after.
+                        </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            First reviewed August 2, 2026 against Elegant Themes and Google primary documentation. Divi 5 release details rechecked October 8, 2026.
+                            Elegant Themes help pages reread December 15, 2026. Newest Divi 5 release in the update log that day: 5.20.1.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -199,184 +206,187 @@ export default function DiviThemeSlowPage() {
                         bio="Hassan works on measured WordPress migrations, performance diagnostics, and testable delivery criteria."
                     />
 
-                    <div className="my-10">
-                        <PageSpeedAnimation />
-                    </div>
-
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The answer in one minute</h2>
                         <BlogList
                             items={[
-                                "Divi's side contributor worth checking first is styling and scripts sent to pages that don't need them, which its Performance options exist to control. Check their state before anything else.",
-                                <>{"Don't diagnose Divi from one "}<Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link>{" score or a generic theme benchmark."}</>,
-                                "Check field Core Web Vitals where available, then repeat controlled lab tests on representative templates.",
-                                "Keep theme and compatibility-mode work separate from the hosting, plugins, media, fonts, tags, database, caching and the application itself.",
-                                "Divi 5 officially left beta on February 26, 2026, but legacy or unsupported modules can still load backward compatibility mode.",
-                                "Optimize first when measured bottlenecks are removable. Migrate when required outcomes remain blocked or the continuing workaround cost is no longer sensible.",
+                                "Open Divi > Theme Options > General > Performance and check every option is on. Elegant Themes suggests the defaults unless you see display problems.",
+                                "Resize the biggest image on each page to the size it shows at, and use WebP for large photos.",
+                                "Divi has no CDN setting of its own. A CDN is set up at your host, a service like Cloudflare, or a caching plugin.",
+                                "Use Safe Mode in the Divi Support Center to see whether a plugin is the cause.",
+                                "On Divi 5, a page with one unsupported module loads the Divi 4 framework for that page.",
+                                "Change one thing at a time and retest, so you know what helped.",
                             ]}
                         />
                     </section>
 
                     <ArticleJumpLinks
-                        label="Start with the speed checks"
+                        label="Jump to a step"
                         links={[
-                            { id: "how-to-measure-the-problem", text: "Measure a slow page" },
-                            { id: "read-your-pagespeed-report", text: "Read your PageSpeed report" },
-                            { id: "a-divi-optimization-order-that", text: "Choose what to fix first" },
-                            { id: "should-you-keep-divi-rebuild", text: "Decide whether to keep Divi" },
+                            { id: "divi-performance-settings", text: "Performance settings" },
+                            { id: "divi-image-optimization", text: "Images" },
+                            { id: "divi-cdn", text: "CDN and caching" },
+                            { id: "should-you-keep-divi-rebuild", text: "Keep Divi or rebuild" },
                         ]}
                     />
-                    <BlogHeader id="why-a-divi-site-can">Why a Divi site can be slow</BlogHeader>
-                    <BlogText>
-                        A Divi site is slow because of the whole WordPress system behind it, not the theme alone. PHP and
-                        database work, Divi assets, child-theme and plugin code, media, fonts, analytics, chat and ad tags
-                        all affect loading, responsiveness and layout shifts. Trace the work to one named component before
-                        you fix anything. Our{" "}
-                        <Link href="/blog/how-to-fix-slow-wordpress" className={sourceLinkClass}>WordPress plugin audit guide</Link>{" "}
-                        shows how.
-                    </BlogText>
-                    <BlogText>
-                        Divi&apos;s own contribution has a specific shape. Design choices are stored and turned into
-                        CSS at request time, so a site that has used many modules across many templates can send
-                        styling to pages where those modules never appear. Elegant Themes documents the controls for
-                        exactly this: its Dynamic Module Framework is described as loading &ldquo;only the modules that
-                        are used on the page,&rdquo; and Dynamic CSS as generating &ldquo;only the assets necessary for
-                        the features and modules you use.&rdquo; Both are settings, so check their state on your
-                        install; don&apos;t assume it. Animations, layered shadows and deeply nested
-                        rows add rendering and interaction work on top, independently of file size.
-                    </BlogText>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-2">
-                        {[
-                            {
-                                icon: Gauge,
-                                title: "Loading path",
-                                body: "Server response, cache misses, database work, render-blocking CSS, hero discovery, image size, fonts, and third-party connections can delay LCP.",
-                            },
-                            {
-                                icon: Wrench,
-                                title: "Interaction path",
-                                body: "INP suffers from long JavaScript tasks, heavy event handlers, animations, plugin behavior, a complicated DOM, and your own application logic.",
-                            },
-                            {
-                                icon: Search,
-                                title: "Visual stability",
-                                body: "CLS comes from images without dimensions, fonts arriving late, banners injected after load, embeds, ads and modules that appear as you scroll.",
-                            },
-                            {
-                                icon: CheckCircle2,
-                                title: "Operational state",
-                                body: "Divi version, compatibility mode, plugin versions, cache state, consent choice, logged-in state, and page template all change the result.",
-                            },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-700">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <BlogText>
-                        This is why claims such as &quot;Divi always scores 64,&quot; &quot;caching adds 15 points,&quot;
-                        or &quot;Divi cannot exceed 80&quot; aren&apos;t defensible without a named sample and method. A
-                        theme demo, a client route, and a plugin-heavy store are different test subjects.
-                    </BlogText>
-
-                    <BlogHeader id="how-many-divi-sites">How many websites use Divi?</BlogHeader>
+                    <BlogHeader id="divi-performance-settings">Divi performance settings: where they are and what to check</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Elegant Themes publishes a customer count, not a website count. On{" "}
-                            <a href="https://www.elegantthemes.com/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>elegantthemes.com</a>{" "}
-                            on August 2, 2026, that counter read 974,872 customers, and the same figure appears on its
-                            membership page. Because a Divi license covers unlimited installs, the customer figure
-                            isn&apos;t the number of live Divi websites. On its showcase page the company describes the site
-                            total only in words, saying that &ldquo;hundreds of thousands of Divi users have built
-                            millions of Divi websites,&rdquo; without giving a number.
+                            Divi&apos;s speed settings are at Divi &gt; Theme Options &gt; General &gt; Performance, in both
+                            Divi 4 and Divi 5. Elegant Themes&apos; advice is to keep them at their defaults unless
+                            the site shows display problems. Sites that have been through a few developers often have
+                            some switched off, so check each one before you buy a plugin.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th className="p-4">Setting</th>
+                                    <th className="p-4">What it does</th>
+                                    <th className="p-4">Test after switching it on</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Dynamic Module Framework</td><td className="p-4">Loads code only for the modules a page uses.</td><td className="p-4">Open a page from each template and check every module still shows.</td></tr>
+                                <tr><td className="p-4 font-bold">Dynamic CSS and Dynamic Icons</td><td className="p-4">Sends only the styles and icons the page needs.</td><td className="p-4">Look for missing icons and unstyled sections, on pages built with third-party modules first.</td></tr>
+                                <tr><td className="p-4 font-bold">Critical CSS and Critical Threshold Height</td><td className="p-4">Loads the styles for the top of the page first and the rest later. Elegant Themes suggests Medium as a starting threshold.</td><td className="p-4">Reload on a phone and watch for a flash of unstyled content below the first screen.</td></tr>
+                                <tr><td className="p-4 font-bold">Defer jQuery and jQuery Migrate</td><td className="p-4">Stops these scripts from holding up the first paint.</td><td className="p-4">Elegant Themes says to test forms, menus, sliders, pop-ups and third-party tools after any deferral.</td></tr>
+                                <tr><td className="p-4 font-bold">Defer Gutenberg Block CSS</td><td className="p-4">Delays the WordPress block styles a Divi page rarely needs at first.</td><td className="p-4">Check blog posts and any page that mixes blocks with Divi.</td></tr>
+                                <tr><td className="p-4 font-bold">Static CSS File Generation (Divi 4)</td><td className="p-4">Saves each page&apos;s styles as a file. In Divi 4 it sits at Theme Options &gt; Builder &gt; Advanced, not in the Performance tab.</td><td className="p-4">Clear it after design changes, or visitors see old styles.</td></tr>
+                                <tr><td className="p-4 font-bold">Clear CSS Cache (Divi 5)</td><td className="p-4">A button at the top right of Theme Options that makes Divi 5 rebuild its saved styles.</td><td className="p-4">Use it after updates and after changing any setting above.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        The setting names come from Elegant Themes&apos; <a href="https://help.elegantthemes.com/en/articles/15704558-part-16-auditing-polishing-and-launching-your-divi-5-website" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Divi 5 launch guide</a> (dated September 18, 2026), its <a href="https://help.elegantthemes.com/en/articles/2758142-how-to-fix-slow-loading-websites" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>slow-loading help article</a>{" "}
+                        and its <a href="https://help.elegantthemes.com/en/articles/13627727-how-to-fix-display-issues-after-updating-divi-5" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>display-issues help article</a>. Those pages don&apos;t publish how much each setting saves, and the saving
+                        depends on the page, so run PageSpeed Insights before and after each change and keep both reports.
+                    </BlogText>
+
+                    <BlogHeader id="what-changed-with-divi-5">Divi 5 performance: what changed</BlogHeader>
+                    <BlogText>
+                        Divi 5 loads only the modules a page uses, according to Elegant Themes. A Divi 5 site can
+                        still be slow after a partial migration. The vendor&apos;s <a href="https://help.elegantthemes.com/en/articles/9799364-what-is-the-divi-5-migrator-system" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Divi 5 Migrator page</a> says that if a page
+                        contains any module Divi 5 doesn&apos;t support, the Divi 4 framework is loaded for that
+                        page, which can affect performance. Pages that use only supported modules keep the Divi 5
+                        speed. So a site can be on Divi 5 and still behave like Divi 4 on its most complex pages.
+                    </BlogText>
+                    <BlogText>
+                        There&apos;s a trap in a lot of Divi speed advice: it tells you to enable{" "}
+                        <strong>Static CSS File Generation</strong>. That setting belongs to <strong>Divi 4</strong>,
+                        under Theme Options &gt; Builder &gt; Advanced. Elegant Themes&apos; <a href="https://help.elegantthemes.com/en/articles/12958885-divi-5-theme-options" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Divi 5 Theme Options page</a>{" "}
+                        describes the Performance tab as dynamic CSS, dynamic icons, critical CSS and deferring
+                        scripts, and doesn&apos;t mention Static CSS File Generation. If you&apos;re on Divi 5 and
+                        can&apos;t find that toggle, that&apos;s why, and nothing is broken.
+                    </BlogText>
+                    <BlogText>
+                        Elegant Themes ended the Divi 5 beta on February 26, 2026. On December 15, 2026 its{" "}
+                        <a href="https://help.elegantthemes.com/en/articles/9973580-divi-5-update-status" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>update log</a> listed Divi 5.20.1 as the newest release, dated December 5. Elegant Themes also
+                        said at release that it would keep supporting Divi 4 for at least twelve months, so an
+                        upgrade is something to schedule, not an emergency. Before you upgrade, back up the site,
+                        run the migrator on staging, and list every page that still has an unsupported module.
+                    </BlogText>
+
+                    <BlogHeader id="divi-image-optimization">Divi image optimization</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Images are the quickest Divi speed win to check, because the test is simple: compare the
+                            file size of the largest image on the page with the size it shows at. Elegant Themes&apos;
+                            Divi 5 launch guide says to resize images close to the largest size they display and to
+                            use a modern format such as WebP for large photos.
+                        </BlogText>
+                    </div>
+                    <BlogList
+                        items={[
+                            "Find the LCP image in PageSpeed Insights. On most Divi pages it's the hero, a slider's first slide or a full-width section background.",
+                            "Resize it before upload with a tool such as Squoosh or TinyPNG, both named in Elegant Themes' guide.",
+                            "In Divi 5, check Enable Responsive Images under Theme Options > General, so WordPress serves smaller versions to phones.",
+                            "Cut what loads at once. Elegant Themes' slow-loading article suggests 7 to 9 posts in a Blog module and fewer slides in a Slider.",
+                            "Elegant Themes' own guide figure is under 3 MB of images per page. Treat it as a ceiling to stay well below.",
+                            "If you'd rather use a plugin, Elegant Themes recommends Smush and says it's compatible with Divi.",
+                        ]}
+                    />
+
+                    <BlogHeader id="divi-cdn">Divi CDN integration: what it does and what it doesn&apos;t</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Divi has no CDN setting of its own: Elegant Themes&apos; Theme Options page lists none. You
+                            add a CDN outside Divi, through your host, a service such as Cloudflare or BunnyCDN, or a
+                            caching plugin. Elegant Themes recommends WP Rocket for caching and says its own Divi
+                            Hosting includes automatic caching and a free CDN.
                         </BlogText>
                     </div>
                     <BlogText>
-                        So the install counts that circulate for Divi, whether 1.58 million or 4 million, don&apos;t
-                        come from Elegant Themes. They come from third-party technology detectors that scan a sample of
-                        the web and extrapolate, and each one uses a different sample, a different detection method and
-                        a different refresh date. If you need a figure for a proposal or a slide, cite the detector by
-                        name and date, and don&apos;t present it as the vendor&apos;s own. The counter above is live
-                        and increases, so it&apos;s only accurate as of the date we checked it.
+                        After you add or change a CDN, clear every layer in the order Elegant Themes gives in its
+                        launch guide: the Divi static CSS cache, any optimization plugin cache, the server cache,
+                        the CDN cache, then your browser. Skip one and you&apos;ll see old styles and think the change broke the site.
+                    </BlogText>
+                    <BlogText>
+                        A CDN shortens the distance between the visitor and your files, and caching saves the
+                        server from rebuilding the same page. Neither makes a third-party script smaller, fixes
+                        a slow click handler, holds space for a late banner or removes an unsupported module. If
+                        the largest image is 2 MB, a CDN delivers 2 MB faster. Fix the image first.
                     </BlogText>
 
-                    <BlogHeader id="what-changed-with-divi-5">What changed with Divi 5</BlogHeader>
+                    <BlogHeader id="divi-safe-mode">Find the plugin slowing Divi down with Safe Mode</BlogHeader>
                     <BlogText>
-                        Divi 5 loads only the modules a page uses, according to Elegant Themes. A Divi 5 site still runs
-                        slow after a <em>partial</em> migration: the vendor states that pages left in backward compatibility
-                        mode don&apos;t receive all Divi 5 performance improvements. A site can be &quot;on Divi 5&quot; and
-                        still behave like Divi 4 on its most complex pages, which were usually the slowest ones already.
-                    </BlogText>
-                    <BlogText>
-                        There&apos;s also a trap in most Divi speed advice published elsewhere, including Google&apos;s
-                        own AI summary for this question: it tells you to enable{" "}
-                        <strong>Static CSS File Generation</strong>. That setting belongs to <strong>Divi 4</strong>,
-                        under Theme Options &gt; Builder &gt; Advanced. Elegant Themes&apos; Divi 5 Theme Options
-                        documentation puts the performance controls at <strong>Divi &gt; Theme Options &gt; General &gt;
-                        Performance</strong> and describes them as dynamic CSS, dynamic icons, critical CSS and deferring
-                        scripts. It doesn&apos;t mention Static CSS File Generation. If you&apos;re on Divi 5 and
-                        can&apos;t find the toggle every guide tells you to switch on, that&apos;s why, and nothing is
-                        broken.
-                    </BlogText>
-                    <BlogText>
-                        Elegant Themes officially ended the Divi 5 beta on February 26, 2026. As of October 8, 2026, its
-                        official update log lists Divi 5.14, released September 28, 2026. Divi 5 uses a
-                        newer framework and has continued to receive features, improvements, and bug fixes. Elegant
-                        Themes also stated at release that it would continue supporting Divi 4 for at least twelve
-                        months, so an upgrade is something to schedule, not an emergency.
-                    </BlogText>
-                    <BlogText>
-                        Existing sites still need a careful upgrade. Elegant Themes instructs owners to back up the
-                        site, test on staging, run the migrator, and inspect the result. Pages containing a legacy Divi
-                        4 module or an unsupported third-party module can run in backward compatibility mode. The vendor
-                        states that those pages don&apos;t receive all Divi 5 performance improvements.
-                    </BlogText>
-                    <BlogText>
-                        So the question isn&apos;t just &quot;Are we on Divi 5?&quot; Record which pages
-                        migrated, which modules remain in compatibility mode, which custom CSS changed, and which
-                        third-party products support the new architecture. Test business-critical page states before
-                        production.
+                        Divi&apos;s Support Center has a Safe Mode that, according to Elegant Themes, temporarily
+                        disables plugins and custom code only for your user. That makes it safe to try on a live
+                        site. Turn it on and load the slow page. If it&apos;s clearly faster, a plugin or custom
+                        code is the cause. Turn Safe Mode off, then deactivate plugins one at a time on a staging
+                        copy until you find it. Safe Mode only changes what you see while logged in, so confirm
+                        the result with a logged-out test. Our{" "}
+                        <Link href="/blog/how-to-fix-slow-wordpress" className={sourceLinkClass}>WordPress plugin audit guide</Link>{" "}
+                        has the full method.
                     </BlogText>
 
-                    <BlogQuote>
-                        A Divi page is usually slow for a reason you can name and locate, not a reason you have to guess at.
-                    </BlogQuote>
-
-                    <BlogHeader id="how-to-measure-the-problem">How to measure the problem correctly</BlogHeader>
+                    <BlogHeader id="why-a-divi-site-can">Why is Divi slow?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            A Divi site is usually slow for one or more of three reasons. Divi is sending more styles
+                            and scripts than the page needs, often because Performance settings were switched off.
+                            The server is building every page from scratch with no cache. Or images, fonts, plugins
+                            and third-party tags add weight the page doesn&apos;t need.
+                        </BlogText>
+                    </div>
                     <BlogText>
-                        Start with the routes that represent both traffic and architecture: homepage, main landing
-                        template, service or product template, article template, contact or lead form, and any
-                        transaction-critical flow. A homepage-only test can miss the template that needs the work.
+                        Divi&apos;s own part has a specific shape. Design choices are stored and turned into CSS, so
+                        a site that has used many modules across many templates can send styling to pages where
+                        those modules never appear. That&apos;s what the dynamic settings above control. Animations,
+                        layered shadows and deeply nested rows add work for the browser on top, whatever the file
+                        size. No typical Divi score exists: a theme demo, a client page and a plugin-heavy store
+                        are three different tests.
+                    </BlogText>
+
+                    <BlogHeader id="how-to-measure-the-problem">How to measure a slow Divi page</BlogHeader>
+                    <BlogText>
+                        Test the pages that matter, not only the homepage: the main landing page, a service or
+                        product page, a blog post and the contact form. A homepage-only test can miss the template
+                        that needs the work.
                     </BlogText>
                     <BlogList
                         items={[
-                            "Capture PageSpeed Insights field data when URL-level or origin-level CrUX data is available.",
-                            "Record whether the evidence is mobile or desktop and whether it describes a URL or the origin.",
-                            "Run repeated Lighthouse tests with the same browser, version, device, network, geography, consent, cache, and authentication state.",
-                            "Inspect the LCP element, long tasks and interaction traces, layout-shift sources, request waterfall, unused resources, and server timing.",
-                            "Measure a logged-out visitor path; logged-in WordPress administration can bypass caches and create a different result.",
-                            "Save the raw reports and a release timestamp so later tests are comparable.",
+                            "Run PageSpeed Insights and read the field data first, where the page has enough visitors to show it.",
+                            "Note whether a result is mobile or desktop.",
+                            "Run each lab test three times or more and keep the middle result.",
+                            "Test logged out. A logged-in WordPress session skips caches and gives a different result.",
+                            "Save the reports with the date, so later tests can be compared.",
                         ]}
                     />
                     <BlogText>
-                        Google&apos;s current good field thresholds are LCP within 2.5 seconds, INP under 200
-                        milliseconds, and CLS under 0.1 at the 75th percentile. These are experience targets.
-                        Passing them doesn&apos;t guarantee a ranking position, and failing them doesn&apos;t reveal a
-                        fixed revenue loss. Each metric is defined in our{" "}
+                        Google&apos;s good thresholds for real visitors are LCP within 2.5 seconds, INP under 200
+                        milliseconds and CLS under 0.1, at the 75th percentile. Passing them doesn&apos;t guarantee a
+                        ranking. Each metric is defined in our{" "}
                         <Link href="/blog/core-web-vitals-explained" className={sourceLinkClass}>Core Web Vitals explainer</Link>.
                     </BlogText>
 
-                    {/* 1 Dec 2026: added section (Divi experiment, additions only). Facts from this page's Divi 4/5 settings paths and measurement section. */}
                     <BlogHeader id="read-your-pagespeed-report">Read your PageSpeed report in this order</BlogHeader>
                     <BlogText>
                         Read the PageSpeed report from the server outward: server response first, then the largest
-                        image, then scripts, then layout shift. Each one needs a different fix, and on a Divi site
-                        most of them map to a specific setting or step. Fix the row that fails, retest, then move to the
-                        next one.
+                        image, then scripts, then layout shift. Each one needs a different fix. Fix the row that
+                        fails, retest, then move to the next one.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[700px] border-collapse text-left text-sm">
@@ -388,134 +398,57 @@ export default function DiviThemeSlowPage() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Slow server response</td><td className="p-4">Server and cache</td><td className="p-4">Measure server response, cache hit behavior and database queries on a logged-out page before changing anything in the theme.</td></tr>
-                                <tr><td className="p-4 font-bold">LCP element is an image</td><td className="p-4">Media</td><td className="p-4">Resize and encode the image for the size it shows at, give it dimensions, and don&apos;t let it load late.</td></tr>
-                                <tr><td className="p-4 font-bold">High Total Blocking Time, or slow INP in field data</td><td className="p-4">Scripts</td><td className="p-4">Check the script settings: in Divi 5, deferring scripts at Divi &gt; Theme Options &gt; General &gt; Performance; in Divi 4, Dynamic JavaScript Libraries under Theme Options &gt; Performance. Then delay or remove expensive third-party tags.</td></tr>
-                                <tr><td className="p-4 font-bold">Render-blocking or unused CSS</td><td className="p-4">Divi styling</td><td className="p-4">Turn on dynamic CSS and critical CSS in the same Performance settings, then retest the page.</td></tr>
-                                <tr><td className="p-4 font-bold">CLS above 0.1</td><td className="p-4">Dimensions</td><td className="p-4">Give images and embeds dimensions, reserve space for banners, and check fonts that arrive late. The report lists which elements shifted.</td></tr>
-                                <tr><td className="p-4 font-bold">Slow pages after a Divi 5 upgrade</td><td className="p-4">Compatibility mode</td><td className="p-4">List the pages still in backward compatibility mode and the legacy or unsupported modules on them. Elegant Themes says those pages don&apos;t get all Divi 5 improvements.</td></tr>
+                                <tr><td className="p-4 font-bold">Slow server response</td><td className="p-4">Server and cache</td><td className="p-4">Check caching and hosting on a logged-out page before changing anything in the theme. A faster host helps only when this row fails.</td></tr>
+                                <tr><td className="p-4 font-bold">LCP element is an image</td><td className="p-4">Images</td><td className="p-4">Resize it for the size it shows at, give it dimensions, and don&apos;t let it load late.</td></tr>
+                                <tr><td className="p-4 font-bold">High Total Blocking Time, or slow INP in field data</td><td className="p-4">Scripts</td><td className="p-4">Check the deferral settings in the Performance tab, then delay or remove heavy third-party tags.</td></tr>
+                                <tr><td className="p-4 font-bold">Render-blocking or unused CSS</td><td className="p-4">Divi styling</td><td className="p-4">Turn on Dynamic CSS and Critical CSS in the Performance tab, then retest.</td></tr>
+                                <tr><td className="p-4 font-bold">CLS above 0.1</td><td className="p-4">Dimensions</td><td className="p-4">Give images and embeds dimensions, hold space for banners, and check fonts that arrive late.</td></tr>
+                                <tr><td className="p-4 font-bold">Slow pages after a Divi 5 upgrade</td><td className="p-4">Unsupported modules</td><td className="p-4">List the pages with a module Divi 5 doesn&apos;t support. Those pages load the Divi 4 framework.</td></tr>
                             </tbody>
                         </table>
                     </div>
-
-                    <BlogHeader id="a-divi-optimization-order-that">A Divi optimization order that produces evidence</BlogHeader>
                     <BlogText>
-                        Change one group of related things at a time and re-test. If ten plugins and a CDN are added at
-                        once, the team can&apos;t tell which change helped, which did nothing, or which created a new
-                        defect.
+                        PageSpeed Insights also has an Agentic Browsing category, which checks whether AI agents
+                        and screen readers can read a page&apos;s buttons and headings. It&apos;s a separate check from
+                        speed, and our{" "}
+                        <Link href="/blog/agentic-browsing-pagespeed-score" className={sourceLinkClass}>Agentic Browsing guide</Link>{" "}
+                        covers it.
                     </BlogText>
-                    <BlogList
-                        items={[
-                            "Update WordPress, Divi, the child theme, and required extensions through a staged and recoverable process.",
-                            "If moving to Divi 5, run its compatibility scan and inventory every legacy or unsupported module before migration.",
-                            "Open Divi > Theme Options > Performance and record the state of every documented toggle: Dynamic Module Framework, Dynamic CSS, Dynamic Icons, Load Dynamic Stylesheet In-line, Critical CSS and its threshold height, Dynamic JavaScript Libraries, Disable WordPress Emojis, Defer Gutenberg Block CSS, the two Google Fonts options, Defer jQuery and Migrate with its compatibility script, and Defer Additional Third Party Scripts.",
-                            "Measure server response, cache hit behavior, database queries, background work, and PHP resource constraints before blaming frontend code.",
-                            "Resize and encode images for their rendered use, give media dimensions, and avoid loading the largest asset late.",
-                            "Remove unused plugins and tags only after confirming ownership, business purpose, data flow, and rollback.",
-                            "Delay or replace expensive embeds and third-party scripts when the business requirement allows it.",
-                            "Retest representative routes and forms after every group of changes, including consent and error states.",
-                        ]}
-                    />
-                    <BlogText>
-                        A cache or CDN can reduce repeated delivery work, but it doesn&apos;t fix every cause. It
-                        can&apos;t make a required third-party script smaller, correct a slow interaction handler,
-                        reserve missing layout space, or remove a legacy module. And a migration is overkill when an
-                        oversized hero image or one unnecessary tag is the measured problem. The same order applied to WordPress
-                        more broadly is set out in our{" "}
-                        <Link href="/blog/how-to-fix-slow-wordpress" className={sourceLinkClass}>evidence-led methods for fixing a slow WordPress site</Link>.
-                    </BlogText>
-
-                    <BlogHeader id="divi-agentic-browsing">Divi and the new agent-readability check</BlogHeader>
-                    <BlogText>
-                        Google added an <Link href="/blog/agentic-browsing-pagespeed-score" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Agentic Browsing</Link> category to PageSpeed Insights. Builder-heavy sites like Divi do
-                        badly in it, and the reason isn&apos;t speed. One of its three checks tests the accessibility tree:
-                        real buttons, headings in order, and controls with names a machine can read. Divi builds pages from
-                        nested module wrappers, and a Divi button is often a div with a click handler, not a button
-                        element. Screen readers and AI assistants both read the page through that structure.
-                    </BlogText>
-                    <BlogText>
-                        Two Divi sites we measured on 29 August 2026 scored 0 of 3 and 0 of 2. Both failed the
-                        accessibility-tree check and both failed on layout shift, one of them at 0.906 against a
-                        threshold of 0.1. That&apos;s the same instability this article is about, showing up in a
-                        second report under a different name. Run your own at pagespeed.web.dev and look at the Agentic
-                        Browsing figure next to Performance; if the tree check fails, the fix is semantic markup, not
-                        another caching plugin.
-                    </BlogText>
-                    <BlogText>
-                        A wider check on 30 November 2026 points the same way. In a small sample of 30 live sites tested
-                        through PageSpeed Insights on mobile (Lighthouse 13.6.0), 9 of the 10 WordPress sites failed the
-                        accessibility-tree check, against 4 of 10 builder sites and 4 of 10 framework sites. Ten sites per
-                        group is too few to generalise; the full table is in our{" "}
-                        <Link href="/blog/agentic-browsing-pagespeed-score" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Agentic Browsing guide</Link>.
-                    </BlogText>
-
-                    <BlogHeader id="what-each-fix-addresses">What each common fix addresses</BlogHeader>
-                    <BlogText>
-                        Each common Divi fix targets one bottleneck, so buy fixes in the order your measurements point to.
-                        A fix aimed at the wrong bottleneck returns close to nothing, which is why we don&apos;t publish a
-                        &ldquo;points gained&rdquo; column. The costs below are published vendor ranges at the time of
-                        writing; check current prices before buying.
-                    </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[700px] border-collapse text-left text-sm">
-                            <thead className="bg-stone-100 text-charcoal">
-                                <tr>
-                                    <th className="p-4">Fix</th>
-                                    <th className="p-4">Typical cost</th>
-                                    <th className="p-4">What it addresses</th>
-                                </tr>
-                            </thead>
-                            <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Caching plugin (WP Rocket, LiteSpeed)</td><td className="p-4">~$49 to $199/year</td><td className="p-4">Repeated server assembly on cacheable pages. Check how yours is configured for logged-in views, cart and checkout, because caching doesn&apos;t reduce the size of what you ship in the first place.</td></tr>
-                                <tr><td className="p-4 font-bold">CDN (Cloudflare, BunnyCDN)</td><td className="p-4">~$20 to $200/month</td><td className="p-4">Distance between user and server. Helps most for geographically distant traffic; doesn&apos;t reduce script execution on its own, and whether it changes transferred weight depends on which features you enable.</td></tr>
-                                <tr><td className="p-4 font-bold">Image optimization plugin</td><td className="p-4">~$50 to $150/year</td><td className="p-4">Oversized media and missing modern formats. Worth checking early because the measurement is unambiguous: compare the transferred bytes of the LCP image with its rendered size.</td></tr>
-                                <tr><td className="p-4 font-bold">Faster hosting plan</td><td className="p-4">~$50 to $300/month</td><td className="p-4">Server response time and database query speed. Only helps if your measurement shows a slow TTFB.</td></tr>
-                                <tr><td className="p-4 font-bold">Developer optimization work</td><td className="p-4">~$500 to $2,000</td><td className="p-4">Module bloat, nesting depth, render-blocking assets and third-party sequencing: the causes a plugin can&apos;t reach.</td></tr>
-                                <tr><td className="p-4 font-bold">Frontend rebuild</td><td className="p-4">Quoted per scope</td><td className="p-4">The rendering and delivery model itself. Justified only when the measurement shows the ceiling is architectural, not incidental.</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <InsightBox variant="warning" label="Buy in diagnosis order">
-                        Run the measurement section above first, then buy the row that matches what it found. Stacking a
-                        caching plugin, a CDN and a faster host against an image-weight problem is the most common way to
-                        spend several hundred dollars and move almost nothing.
-                    </InsightBox>
 
                     <BlogHeader id="should-you-keep-divi-rebuild">Should you keep Divi, rebuild in WordPress, or migrate?</BlogHeader>
                     <BlogText>
-                        Keep Divi when the measurement points at removable causes and your editors are productive in
-                        it. Upgrade to Divi 5 when you&apos;re still on Divi 4 and the compatibility scan comes back
-                        clean enough to schedule. Rebuild inside WordPress when the builder or template is the
-                        constraint but the plugins and workflows around it still pull their weight. Migrate only when a required
-                        outcome stays blocked after that work and the cost of continuing to work around it is no
-                        longer sensible. The table below is the evidence to demand for each.
+                        Keep Divi when the tests point at causes you can remove and your editors work well in it.
+                        Upgrade to Divi 5 when you&apos;re still on Divi 4 and the compatibility scan is clean
+                        enough to schedule. Rebuild inside WordPress when the builder is the limit but the plugins
+                        and workflows around it still earn their place. Migrate only when something the business
+                        needs stays blocked after that work.
                     </BlogText>
                     <div className="my-8 overflow-hidden rounded-xl border border-stone-200">
                         <div className="grid bg-stone-100 text-sm font-bold text-charcoal sm:grid-cols-3">
                             <div className="p-4">Option</div>
                             <div className="p-4">When it can fit</div>
-                            <div className="p-4">Evidence to require</div>
+                            <div className="p-4">Evidence to ask for</div>
                         </div>
                         {[
                             [
                                 "Optimize the existing site",
-                                "Editors are productive, required modules are supported, and measured issues are removable.",
-                                "Before-and-after route tests, regression checks, costs, and a maintenance owner.",
+                                "Editors are productive, the modules you need are supported, and the measured problems can be removed.",
+                                "Before-and-after tests on the same pages, and a check that forms and menus still work.",
                             ],
                             [
                                 "Move to Divi 5",
-                                "The current site is on Divi 4 and the compatibility report supports a controlled upgrade.",
-                                "Staging backup, migrator report, legacy-module list, visual QA, forms, and rollback test.",
+                                "The site is on Divi 4 and the compatibility report supports a controlled upgrade.",
+                                "A staging backup, the migrator report, the list of unsupported modules and a rollback test.",
                             ],
                             [
                                 "Rebuild within WordPress",
-                                "WordPress workflows or plugins remain valuable, but the current builder or template is the constraint.",
-                                "Feature parity, editor workflow, URL plan, measured performance, and extension governance.",
+                                "WordPress and its plugins are still useful, but the current builder or template is the limit.",
+                                "The same features, the same URLs, an editor your staff can use, and measured speed.",
                             ],
                             [
-                                "Migrate to another architecture",
-                                "Required performance, security, integration, ownership, or operating outcomes remain blocked at unacceptable cost.",
-                                "Total cost, dependency map, URL inventory, acceptance tests, cutover, rollback, and support plan.",
+                                "Migrate to another platform",
+                                "Speed, security or ownership needs stay blocked at a cost that no longer makes sense.",
+                                "Total cost, a list of every URL, acceptance tests, a launch plan and a way back.",
                             ],
                         ].map(([option, fit, evidence]) => (
                             <div key={option} className="grid border-t border-stone-200 text-sm sm:grid-cols-3">
@@ -525,66 +458,27 @@ export default function DiviThemeSlowPage() {
                             </div>
                         ))}
                     </div>
-
                     <BlogText>
-                        A custom Next.js build isn&apos;t faster, safer, or cheaper just because it&apos;s custom. You
-                        get a different control surface and dependency model. The implementation, data, third
-                        parties, hosting, and operating process still determine the outcome. Compare the two operating
-                        models in{" "}
-                        <Link href="/blog/wordpress-vs-nextjs" className={sourceLinkClass}>WordPress and Next.js compared</Link>, and
-                        the ownership side in our{" "}
+                        A custom build isn&apos;t faster or cheaper just because it&apos;s custom. Compare the two in{" "}
+                        <Link href="/blog/wordpress-vs-nextjs" className={sourceLinkClass}>WordPress and Next.js compared</Link>{" "}
+                        and the{" "}
                         <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className={sourceLinkClass}>three-year cost model for WordPress and custom code</Link>.
-                    </BlogText>
-
-                    <BlogHeader id="how-to-estimate-the-business">How to estimate the business cost</BlogHeader>
-                    <BlogText>
-                        Estimate it from your own analytics, not from a published average. A survey&apos;s mean annual
-                        loss and another brand&apos;s conversion lift were measured on other businesses, other traffic
-                        and other checkouts; neither tells you what a slow route is costing you.
-                    </BlogText>
-                    <BlogText>
-                        Use first-party evidence instead. Define the affected journey, baseline sessions, conversion
-                        event, value or margin, device mix, and current performance. Segment visitors exposed to the
-                        slow route. Annotate design, price, offer, campaign, and checkout changes. After an optimization
-                        or migration, compare the same definitions and report uncertainty. This can support a business
-                        decision without pretending speed was the only cause. The evidence and the limits of the
-                        speed-to-search relationship are covered in{" "}
-                        <Link href="/blog/how-website-speed-affects-seo" className={sourceLinkClass}>how website speed affects SEO</Link>, and
-                        a fall in traffic has its own{" "}
-                        <Link href="/blog/wordpress-traffic-drop-speed" className={sourceLinkClass}>WordPress traffic drop diagnostic</Link>.
-                    </BlogText>
-
-                    <BlogHeader id="seo-controls-for-a-divi">SEO controls for a Divi migration</BlogHeader>
-                    <BlogText>
-                        Protect rankings in a Divi migration by keeping useful content, URLs and signals intact. A careful
-                        migration reduces avoidable search risk, but no one can guarantee stable rankings or a recovery
-                        date, because Google controls crawling, indexing and ranking. We look at that question directly in{" "}
-                        <Link href="/blog/will-migrating-hurt-my-seo" className={sourceLinkClass}>will migrating my website hurt my SEO</Link>.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Export a dated inventory of indexable URLs, status codes, canonicals, titles, descriptions, headings, structured data, internal links, images, and sitemap membership.",
-                            "Keep valuable URLs stable where practical and map every changed URL to the most relevant replacement, not automatically to the homepage.",
-                            "Render and compare the new HTML, metadata, content, links, robots controls, and schema before cutover.",
-                            "Crawl the staging and production outputs, test redirect chains, and preserve access to the old system for rollback.",
-                            "Annotate launch, submit the correct sitemap, and monitor Search Console indexing, queries, pages, and crawl failures.",
-                        ]}
-                    />
-
-                    <BlogText>
-                        The full sequence for a controlled move is in our{" "}
-                        <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className={sourceLinkClass}>step-by-step WordPress to Next.js migration guide</Link>. What
-                        we deliver is described on the{" "}
-                        <Link href="/services/wordpress-migration" className={sourceLinkClass}>WordPress migration service page</Link>, with
-                        the{" "}
+                        If you do move, read{" "}
+                        <Link href="/blog/will-migrating-hurt-my-seo" className={sourceLinkClass}>will migrating my website hurt my SEO</Link>{" "}
+                        and the{" "}
+                        <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className={sourceLinkClass}>step-by-step WordPress to Next.js migration guide</Link>{" "}
+                        first. What we deliver is on the{" "}
+                        <Link href="/services/wordpress-migration" className={sourceLinkClass}>WordPress migration service page</Link>, with the{" "}
                         <Link href="/blog/wordpress-migration-cost" className={sourceLinkClass}>scope and tiers behind a migration quote</Link>{" "}
-                        and current planning tiers on the{" "}
+                        and prices on the{" "}
                         <Link href="/pricing" className={sourceLinkClass}>pricing page</Link>.
                     </BlogText>
 
                     <BlogHeader id="related-reading">Related reading</BlogHeader>
                     <ul className="my-6 list-disc space-y-3 pl-6 text-stone-700">
                         <li><Link href="/blog/elementor-kills-seo" className={sourceLinkClass}>Testing Elementor pages for search and speed problems</Link></li>
+                        <li><Link href="/blog/how-website-speed-affects-seo" className={sourceLinkClass}>How website speed affects SEO</Link></li>
+                        <li><Link href="/blog/wordpress-traffic-drop-speed" className={sourceLinkClass}>WordPress traffic drop diagnostic</Link></li>
                         <li><Link href="/work/mycustompatches" className={sourceLinkClass}>A dated WordPress migration we delivered</Link></li>
                     </ul>
 
@@ -594,6 +488,9 @@ export default function DiviThemeSlowPage() {
                         <li><a href="https://help.elegantthemes.com/en/articles/9973580-divi-5-update-status" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Elegant Themes: current Divi 5 update log</a></li>
                         <li><a href="https://help.elegantthemes.com/en/articles/9799364-what-is-the-divi-5-migrator-system" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Elegant Themes: Divi 5 Migrator and compatibility behavior</a></li>
                         <li><a href="https://help.elegantthemes.com/en/articles/12958885-divi-5-theme-options" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Elegant Themes: documented Divi performance settings</a></li>
+                        <li><a href="https://help.elegantthemes.com/en/articles/2758142-how-to-fix-slow-loading-websites" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Elegant Themes: How to Fix Slow Loading Websites (dated August 21, 2025)</a></li>
+                        <li><a href="https://help.elegantthemes.com/en/articles/15704558-part-16-auditing-polishing-and-launching-your-divi-5-website" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Elegant Themes: Auditing, Polishing, and Launching Your Divi 5 Website (dated September 18, 2026)</a></li>
+                        <li><a href="https://help.elegantthemes.com/en/articles/13627727-how-to-fix-display-issues-after-updating-divi-5" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Elegant Themes: How to Fix Display Issues After Updating Divi 5 (dated July 8, 2026)</a></li>
                         <li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Google Search Central: Core Web Vitals thresholds</a></li>
                         <li><a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Google Search Central: page experience and ranking limits</a></li>
                     </ul>
@@ -602,9 +499,9 @@ export default function DiviThemeSlowPage() {
                         <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Need help with your Divi website?</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            We&apos;ll test representative routes, inventory modules and integrations, preserve
-                            search-sensitive URLs, and compare in-place optimization with a lighter rebuild. You get
-                            the evidence and the scope before you choose a platform.
+                            We&apos;ll test your main pages, check the Performance settings, images, plugins and
+                            modules, and tell you whether a cleanup is enough or a lighter rebuild makes sense. You
+                            get the findings and the scope before you choose.
                         </p>
                         <p className="mb-6 leading-relaxed text-stone-300">
                             If you want to keep WordPress, explore our{" "}
@@ -621,7 +518,7 @@ export default function DiviThemeSlowPage() {
                 <BlogFaq
                     faqs={postFAQs}
                     heading="Divi questions, answered"
-                    guideLink={{ href: "#how-to-measure-the-problem", label: "See how to test a slow page" }}
+                    guideLink={{ href: "#divi-performance-settings", label: "See the Divi performance settings" }}
                     standalone
                 />
 

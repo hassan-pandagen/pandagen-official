@@ -64,7 +64,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "Custom CRM or off-the-shelf: a cost test", href: "/blog/build-vs-buy-software-2026-cost-comparison" },
   ],
   wordpress: [
-    { title: "Why a Divi site is slow, and how to fix it", href: "/blog/divi-theme-slow" },
+    { title: "Divi speed optimization: what to fix first", href: "/blog/divi-theme-slow" },
     { title: "Does Elementor hurt SEO?", href: "/blog/elementor-kills-seo" },
     { title: "WordPress plugin security in 2026", href: "/blog/wordpress-plugin-security-2026" },
     { title: "How to fix a slow WordPress site", href: "/blog/how-to-fix-slow-wordpress" },
