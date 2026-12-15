@@ -319,7 +319,8 @@ function platformsIn(query: string): string[] {
 
 // "packages" and "retainer" added 3 Oct 2026: "Do you have monthly packages?"
 // counted as not asking about cost, so the answer couldn't name the AI SEO price.
-const COST = /\b(costs?|prices?|pricing|how much|budget|afford|expensive|cheap|quotes?|rates?|fees?|packages?|retainers?)\b|\$/i;
+// 16 Dec 2026: "how do I pay you?" is a cost question too; without it the price guard stripped the $10,000 system price.
+const COST = /\b(costs?|prices?|pricing|how much|budget|afford|expensive|cheap|quotes?|rates?|fees?|packages?|retainers?|pay you|how (?:do|would|should|can) (?:i|we) pay|payment (?:plan|schedule|terms))\b|\$/i;
 const PRODUCT_COUNT = /\b\d{2,}\s*(products?|items?|skus?)\b/i;
 
 const TOPICS: Topic[] = [
