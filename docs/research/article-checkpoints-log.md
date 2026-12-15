@@ -1062,3 +1062,6 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Read time 13 min on the page and the card (they disagreed before: 9 and 18).
 - Checks: tsc clean, unicode guard, link guard, deadcode unchanged, FAQ schema 9/9, page 200, deslop scan.
 - Check back: 29 Dec and 12 Jan, against position 45.7 for the last three weeks. Request indexing after the push.
+- Second-look fixes (15 Dec): title and H1 shortened to "Lighthouse Agentic Browsing Score: 0 of 3 Explained" (51 characters); "scored for most sites" wording with the 15 December read named; the 30 November date now sits only by the table and the llms.txt check; the client rerun is labelled as our own API check with no screenshot; the second "book a call" line removed; WebMCP and llms.txt FAQ answers cut to two sentences.
+- OpenAI source removed (15 Dec): the help-centre URL we cited on 31 July now shows an article about ChatGPT Atlas being retired and says nothing about ARIA. The Atlas sentence, the reference and the schema citation came out; the paragraph now rests on the Lighthouse audit itself.
+- Link added from /blog/what-is-llms-txt (its "agentic browsing guide" mention was plain text). Not added to the AI SEO service page's guide list: that list is at its limit of 7, so one guide would have to be swapped out. Left for the owner.

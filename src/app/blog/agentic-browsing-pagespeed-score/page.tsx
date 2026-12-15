@@ -24,7 +24,8 @@ const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 // H1 and blog card use this title too.
 // 15 Dec 2026: "Lighthouse" moved to the front. The page's top Search Console queries all include it
 // ("lighthouse agentic browsing", "agentic browsing lighthouse"), and the H1 now matches the title.
-const pilotTitle = "Lighthouse Agentic Browsing Score: What 0 of 3 Means and How to Fix It";
+// Later on 15 Dec 2026: shortened to 51 characters so search results don't cut it.
+const pilotTitle = "Lighthouse Agentic Browsing Score: 0 of 3 Explained";
 
 export const metadata: Metadata = {
     title: pilotTitle,
@@ -102,7 +103,6 @@ const articleSchema = {
             "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", "[data-speakable='true']"] },
             "citation": [
                 { "@type": "CreativeWork", "name": "Lighthouse Agentic Browsing Scoring", "url": "https://developer.chrome.com/docs/lighthouse/agentic-browsing/scoring" },
-                { "@type": "CreativeWork", "name": "OpenAI Publishers and Developers FAQ", "url": "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" },
                 { "@type": "CreativeWork", "name": "WAI-ARIA Authoring Practices", "url": "https://www.w3.org/WAI/ARIA/apg/" },
                 { "@type": "CreativeWork", "name": "Lighthouse source: agent-accessibility-tree audit", "url": "https://github.com/GoogleChrome/lighthouse/blob/main/core/audits/agentic/agent-accessibility-tree.js" },
                 { "@type": "CreativeWork", "name": "Lighthouse source: ard-schema audit", "url": "https://github.com/GoogleChrome/lighthouse/blob/main/core/audits/agentic/ard-schema.js" }
@@ -147,7 +147,7 @@ export default function AgenticBrowsingPage() {
                         </div>
                         <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-4">
                             Lighthouse Agentic Browsing Score:{" "}
-                            <span className="font-serif italic text-cognac">What 0 of 3 Means and How to Fix It</span>
+                            <span className="font-serif italic text-cognac">0 of 3 Explained</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
                             Lighthouse&apos;s Agentic Browsing score counts how many of its checks a page passes. Most sites are scored on three: a well-formed accessibility tree, a layout that holds still and an llms.txt file. So 0 of 3 means all three failed on that page. It doesn&apos;t measure rankings, AI answers or sales. Here&apos;s what each check tests and how to fix it.
@@ -175,10 +175,10 @@ export default function AgenticBrowsingPage() {
                         <p className="font-bold text-charcoal mb-3 text-sm uppercase tracking-wide">The Short Answer</p>
                         <ul className="space-y-2 text-sm text-stone-700">
                             <li className="flex items-start gap-2"><Sparkles className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> Agentic Browsing is an experimental Lighthouse category. PageSpeed Insights shows it as a fraction, such as 2 of 3, not a 0-to-100 score.</li>
-                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Seven audits sit in the category. Three count for most sites: the accessibility tree, layout shift and llms.txt. The three WebMCP audits and the ARD audit show &ldquo;not applicable&rdquo; until you set them up.</li>
-                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> The accessibility tree is the common failure. In our 30 November 2026 test of 30 live sites, 17 failed it. The fix is in the markup: real buttons, labels and names.</li>
+                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Seven audits sit in the category, read on 15 December 2026. Three are scored for most sites: the accessibility tree, layout shift and llms.txt. The three WebMCP audits and the ARD audit show &ldquo;not applicable&rdquo; until you set them up.</li>
+                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> The accessibility tree is the common failure. Of the 30 live sites we tested, 17 failed it. The fix is in the markup: real buttons, labels and names.</li>
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> It&apos;s worth fixing a failed accessibility tree, because the same fix helps people who use screen readers. WebMCP and ARD can wait.</li>
-                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Rechecked on 15 December 2026: PageSpeed Insights runs Lighthouse 13.8.0, and the category holds the same seven audits.</li>
+                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> PageSpeed Insights ran Lighthouse 13.8.0 on that date. Note the version whenever you record a result.</li>
                         </ul>
                     </div>
 
@@ -225,7 +225,7 @@ export default function AgenticBrowsingPage() {
                             <thead>
                                 <tr className="border-b border-stone-300">
                                     <th scope="col" className="p-3 font-semibold text-charcoal">Audit</th>
-                                    <th scope="col" className="p-3 font-semibold text-charcoal">Counts for most sites</th>
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">Scored for most sites</th>
                                     <th scope="col" className="p-3 font-semibold text-charcoal">What it looks at</th>
                                 </tr>
                             </thead>
@@ -323,11 +323,10 @@ export default function AgenticBrowsingPage() {
 
                     <BlogHeader id="why-the-accessibility-tree-matters">Why does the accessibility tree matter to an agent?</BlogHeader>
                     <BlogText>
-                        An agent reads your page through much the same structure a screen reader uses: the headings,
-                        the roles, the names on your controls and the labels on your form fields. OpenAI says its
-                        Atlas agent uses ARIA labels and roles to work out structure and controls. Semantic markup
-                        used to be filed under accessibility. It&apos;s now also how a machine reads the page, which
-                        is why this check sits in the category.
+                        Lighthouse treats the accessibility tree as the structure an agent reads. The audit is
+                        called <code>agent-accessibility-tree</code>, and it checks the names on your controls, the
+                        labels on your form fields and whether your ARIA is valid. Semantic markup used to be filed
+                        under accessibility. It&apos;s now also how a machine reads the page.
                     </BlogText>
                     <BlogText>
                         The phrase &ldquo;well-formed accessibility tree&rdquo; is Lighthouse&apos;s own. WAI-ARIA 1.2,
@@ -435,8 +434,10 @@ export default function AgenticBrowsingPage() {
                         The PageSpeed Insights mobile report for astepabovemed.com from 19 November 2026 shows Agentic
                         Browsing at 3/3, with Performance 94, Accessibility 100, Best Practices 100 and SEO 100. Real-user
                         Core Web Vitals for the site passed: Largest Contentful Paint 1.7 s, Interaction to Next Paint
-                        70 ms and Cumulative Layout Shift 0. We ran the Agentic Browsing checks again on 15 December
-                        2026, on Lighthouse 13.8.0, and the home page still passed all three.
+                        70 ms and Cumulative Layout Shift 0. We ran the Agentic Browsing checks again ourselves on
+                        15 December 2026, through the PageSpeed Insights API on Lighthouse 13.8.0, and the home page
+                        passed all three. That rerun is our own check and has no screenshot. The screenshot below is
+                        the 19 November report.
                     </BlogText>
                     <BlogText>
                         A Step Above Medical is a school that teaches phlebotomy and IV therapy classes. It ran on
@@ -463,7 +464,7 @@ export default function AgenticBrowsingPage() {
                         </figcaption>
                     </figure>
                     <BlogText>
-                        Our own home page, pandacodegen.com, also passed 3 of 3 on 15 December 2026. The screenshot
+                        Our own home page, pandacodegen.com, also passed 3 of 3 in the same check on 15 December 2026, again with no screenshot. The screenshot
                         below is older and is kept as a record of that run only.
                     </BlogText>
                     <figure className="my-8">
@@ -535,7 +536,6 @@ export default function AgenticBrowsingPage() {
                     <BlogText>
                         We build sites that pass these checks as part of normal delivery, and ongoing work sits
                         under our <Link href="/services/ai-seo" className="text-cognac hover:underline font-medium">AI SEO services</Link>.
-                        If you&apos;d rather we fixed the failing checks, book a call.
                     </BlogText>
 
                     <div className="my-8 p-6 bg-stone-50 border border-stone-200 rounded-2xl text-center">
@@ -553,7 +553,6 @@ export default function AgenticBrowsingPage() {
                             <li><a className="text-cognac underline underline-offset-4" href="https://github.com/GoogleChrome/lighthouse/blob/main/core/audits/agentic/ard-schema.js" target="_blank" rel="noreferrer">Lighthouse source: ard-schema audit</a> (checked November 30, 2026)</li>
                             <li><a className="text-cognac underline underline-offset-4" href="https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0" target="_blank" rel="noreferrer">Lighthouse 13.6.0 release</a> (October 27, 2026)</li>
                             <li><a className="text-cognac underline underline-offset-4" href="https://www.w3.org/TR/wai-aria-1.2/" target="_blank" rel="noreferrer">W3C: WAI-ARIA 1.2</a> and <a className="text-cognac underline underline-offset-4" href="https://www.w3.org/WAI/ARIA/apg/" target="_blank" rel="noreferrer">WAI-ARIA Authoring Practices</a> (checked July 31, 2026)</li>
-                            <li><a className="text-cognac underline underline-offset-4" href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" target="_blank" rel="noreferrer">OpenAI: publishers and developers FAQ</a> (checked July 31, 2026)</li>
                         </ul>
                     </section>
 

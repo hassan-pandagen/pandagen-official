@@ -292,7 +292,7 @@ export default function WhatIsLlmsTxtPage() {
                     {/* 8 Oct 2026: was "one of the three scored checks". Lighthouse 13.5.0 has seven Agentic Browsing audits and only tests llms.txt when the file exists. */}
                     <BlogList items={[
                         "Fetch it yourself. yoursite.com/llms.txt in a browser. If it 404s, redirects, or serves HTML instead of plain text, fix that first. More common than you would think.",
-                        "Run PageSpeed Insights and scroll to Agentic Browsing. If you publish an llms.txt, one of its checks tests the file against the format. We break the whole category down in our agentic browsing guide.",
+                        <>{"Run PageSpeed Insights and scroll to Agentic Browsing. If you publish an llms.txt, one of its checks tests the file against the format. We break the whole category down in our "}<Link href="/blog/agentic-browsing-pagespeed-score" className="text-cognac hover:underline font-medium">Lighthouse agentic browsing score guide</Link>{"."}</>,
                         "Read your server logs for bot user agents. GPTBot, ClaudeBot and PerplexityBot hits on /llms.txt tell you which systems fetched the file. On Vercel, the request logs show this directly.",
                         "The blunt test that needs no logs: ask ChatGPT, Claude and Perplexity what your company does, and see whether the answer contains your file's facts, your numbers, your phrasing.",
                     ]} />
