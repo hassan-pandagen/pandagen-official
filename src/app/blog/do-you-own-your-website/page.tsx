@@ -430,10 +430,10 @@ export default function DoYouOwnYourWebsitePage() {
 
                     <BlogHeader>Refunds and incomplete work need separate language</BlogHeader>
                     <BlogText>
-                        If PandaCodeGen fails to deliver the work in your signed agreement, we refund 100% of the fees paid for that work. Your agreement explains how to check delivery, what we can put right and how cancellation works if you change your mind.
+                        If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Your bank or payment provider handles settlement, which can take up to 10 to 12 business days.
                     </BlogText>
                     <BlogText>
-                        You keep your content, data, brand assets and accounts. A full refund leaves the rights to unpaid or refunded custom work with PandaCodeGen. We normally aim to start an approved refund within 4 to 5 business days. Your bank or payment provider handles settlement, which can take up to 10 to 12 business days.
+                        Your agreement explains how we check delivery, what we can put right and how cancellation works if you change your mind. You keep your content, data, brand assets and accounts. After a full refund, PandaCodeGen retains the rights to unpaid or refunded custom work.
                     </BlogText>
 
                     <BlogHeader>One question to ask before you sign</BlogHeader>
