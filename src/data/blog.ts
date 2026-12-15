@@ -1,4 +1,3 @@
-import { POST_LAUNCH_SUPPORT } from "@/data/company-facts";
 // Centralized blog data - Add new posts here and they'll automatically appear in sitemap
 //
 // SERVER-ONLY: This module ships ~50KB of FAQ content per post when bundled to client.
@@ -7,7 +6,7 @@ import { POST_LAUNCH_SUPPORT } from "@/data/company-facts";
 import 'server-only';
 import { stackGuidePosts } from './stack-guides';
 import { UPDATE_STATS, REGISTER_START, inProgressUpdate, longDate } from './google-updates';
-import { COMMERCIAL } from './company-facts';
+import { COMMERCIAL, POST_LAUNCH_SUPPORT, SIGNED_SCOPE_REFUND } from './company-facts';
 import { asOf, spec } from './spec-facts';
 import { finding } from './research-facts';
 import { OWNERSHIP_ON_HANDOVER, PORTABILITY_CHECKED_LABEL, portabilityFact, type PlatformId, type PortabilityItem } from './platform-portability';
@@ -390,7 +389,7 @@ export const blogPosts: BlogPost[] = [
       { question: "How many pages do you get for $5,000?", answer: "Scale starts at $5,000 for more than 20 pages, but page count isn't what sets the price. Distinct templates do: a hundred pages built on six templates can cost less than twelve pages that are each designed from scratch. Count your templates before comparing quotes." },
       { question: "Is $5,000 enough for an online store?", answer: "Often, but not always. Scale covers a large catalogue, subscriptions or custom commerce logic. A simple catalogue of a few products starts at Starter, from $1,500. Bigger stores, multiple regions or heavy integrations are quoted separately after one call." },
       { question: "What isn't included in the $5,000 price?", answer: "Anything not listed in the signed scope. Items that usually need their own decision include original copywriting, brand identity, product photography, large data cleanup, paid third-party tools, multilingual content, ongoing SEO and ad management. Extra pages or features are priced in writing before work on them starts." },
-      { question: "How do payment and refunds work?", answer: "You pay 30% when we start and 70% on delivery, unless another schedule is agreed in writing. If we fail to deliver the signed scope, we refund 100 percent of the fees paid under it, and we aim to start the refund within 4 to 5 business days. It is not a change-of-mind refund." },
+      { question: "How do payment and refunds work?", answer: `You pay 30% when we start and 70% on delivery, unless another schedule is agreed in writing. ${SIGNED_SCOPE_REFUND} It is not a change-of-mind refund.` },
       { question: "What support is included?", answer: `${POST_LAUNCH_SUPPORT} The accepted terms define coverage, normally defects in signed deliverables and stated minor adjustments. New features, extra pages, client changes, and third-party changes are separately scoped unless the agreement says otherwise.` },
       { question: "Do I own the code, and can I change providers?", answer: "Yes. The code, design files, domain and hosting are yours at handover, along with your content and data, so another developer can take the site over. Third-party themes, plugins and services keep their own licences. We keep our reusable internal tools and code we wrote before your project." },
       { question: "What will a $5,000 website cost each month?", answer: "Hosting for this kind of site is usage-based, so it tracks your traffic. With our maintenance or SEO plan, hosting is included; the Website Care & SEO Plan starts at $500 a month. Without a plan, the site runs on hosting in your own name, paid to the provider. No build requires a plan." },

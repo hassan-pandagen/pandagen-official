@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { SIGNED_SCOPE_REFUND } from "@/data/company-facts";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, Blocks, Database, FileSearch, Gauge, Route } from "lucide-react";
 import Link from "next/link";
@@ -538,11 +539,9 @@ export default function WordPressMigrationCostPage() {
 
                     <BlogHeader id="payment">Payment, refund and support</BlogHeader>
                     <BlogText>
-                        A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone named in the accepted terms, and another written schedule may be agreed. Refund is tied to
-                        failure to deliver the signed scope, not a preference change after work starts; the contract
-                        defines any project-specific exception and work disposition. When a refund is due, PandaCodeGen
-                        aims to initiate it within 4 to 5 business days; the receiving bank or payment provider controls
-                        settlement, which can take up to 10 to 12 business days. Package discussions may start with 15
+                        A common payment schedule is 30% to start and 70% on delivery. We can agree on another schedule in writing.{" "}
+                        {SIGNED_SCOPE_REFUND} Your bank or payment provider handles settlement, which can take up to 10 to 12 business days.
+                        Your contract covers changes of mind, exceptions and work in progress. Package discussions may start with 15
                         calendar days of launch defect support on Starter and 30 on Growth and Scale, and support
                         applies only when the accepted project terms record it.
                     </BlogText>

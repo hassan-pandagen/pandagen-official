@@ -43,7 +43,7 @@ ${fact("Ongoing services")}
 ## Terms
 
 - ${fact("Payment structure")}
-- ${fact("Refunds")} If we don't deliver the signed scope, we refund 100% of the fees paid for it, starting within 4 to 5 business days.
+- ${fact("Refunds")}
 - ${fact("Ownership on handover")}
 - US Eastern business hours; your named lead answers the same day. Three past clients take reference calls before you sign.
 

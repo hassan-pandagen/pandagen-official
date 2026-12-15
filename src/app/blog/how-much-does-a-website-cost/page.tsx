@@ -1,4 +1,5 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
+import { SIGNED_SCOPE_REFUND } from "@/data/company-facts";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, CheckCircle2, CircleDollarSign, FileCheck2, ReceiptText } from "lucide-react";
 import Link from "next/link";
@@ -638,11 +639,7 @@ export default function WebsiteCostGuide() {
 
                     <BlogHeader>Refund, ownership and performance terms affect value</BlogHeader>
                     <BlogText>
-                        PandaCodeGen refunds 100 percent of the fees paid under the signed scope if it fails to deliver the
-                        promised deliverables under that scope.
-                        It is not a change-of-mind refund. Approved refunds are normally initiated in 4 to 5 business
-                        days; settlement after that is controlled by the receiving bank or payment provider and can take
-                        up to 10 to 12 business days.
+                        {SIGNED_SCOPE_REFUND} Your bank or payment provider handles settlement, which can take up to 10 to 12 business days. Changes of mind follow the cancellation terms in your agreement.
                     </BlogText>
                     <BlogText>
                         Client content, data and brand assets remain the client&apos;s. Rights in fully paid custom

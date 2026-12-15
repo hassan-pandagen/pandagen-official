@@ -113,6 +113,8 @@ export const POST_LAUNCH_SUPPORT = `Starter builds from $1,500 include ${SUPPORT
 /** Short presentation of the policy above for compact homepage rows. */
 export const POST_LAUNCH_SUPPORT_SUMMARY = `Starter: ${SUPPORT_CALENDAR_DAYS.starter} calendar days from launch; upgrades: ${SUPPORT_CALENDAR_DAYS.upgraded}. Bugs in delivered work stay covered afterward; new features quoted separately.`;
 
+export const SIGNED_SCOPE_REFUND = "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days.";
+
 export const COMMERCIAL: readonly Fact[] = [
     // Owner-confirmed 9 October 2026: calendar days, assigned by project tier.
     { label: 'Post-launch support', value: POST_LAUNCH_SUPPORT },
@@ -163,7 +165,7 @@ export const COMMERCIAL: readonly Fact[] = [
     { label: 'Payment structure', value: 'Business systems are paid in three stages: 30 percent to start, 40 percent when the working system is ready to review, and the last 30 percent after the booking system passes a live test and the site launches. Websites from $1,500 are paid 30 percent at onboarding and 70 percent at launch. The accepted project terms control each engagement.' },
     // 14 Dec 2026, owner: monthly installments after launch on projects from $5,000, same total, no interest.
     { label: 'Installments', value: 'Available on projects from $5,000: 30 percent to start, 20 percent before launch, and the remaining 50 percent in up to six monthly payments after launch. The total is the same as paying in full, with no interest and no extra fee. If you take our maintenance or SEO plan, the installments can be billed with it. The site is live and yours to use from launch, and your domain, content and business data stay yours throughout. We hand over the code and the hosting project when the final payment is made. Every amount and due date is written into the proposal before work starts.' },
-    { label: 'Refunds', value: 'If we fail to deliver the signed scope, we refund 100% of the fees paid under it, and we start the refund within 4 to 5 business days. It is not a change-of-mind refund. How delivery is checked is written into the project terms before work begins.' },
+    { label: 'Refunds', value: `${SIGNED_SCOPE_REFUND} It is not a change-of-mind refund. How delivery is checked is written into the project terms before work begins.` },
     { label: 'Performance acceptance', value: 'A 90+ Lighthouse handover target on mobile and desktop for the representative pages named in the written scope, verified across three recorded runs before handover. It is a lab acceptance target, not a ranking, traffic, or revenue promise. Field data in the Chrome User Experience Report is measured from real visitors over 28 days and depends on their devices, networks and anything added after handover, so it is measured with the client rather than promised.' },
     // Monthly-plan sentence added 3 Oct 2026 at the owner's direction: a care
     // plan must not read as a way of holding the client's site back.

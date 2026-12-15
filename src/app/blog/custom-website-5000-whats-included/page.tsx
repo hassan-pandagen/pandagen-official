@@ -1,4 +1,4 @@
-import { POST_LAUNCH_SUPPORT } from "@/data/company-facts";
+import { POST_LAUNCH_SUPPORT, SIGNED_SCOPE_REFUND } from "@/data/company-facts";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, CheckCircle2, ClipboardCheck, Package } from "lucide-react";
@@ -374,17 +374,10 @@ export default function CustomWebsite5000Page() {
                         conditions should be stated before work begins.
                     </BlogText>
                     <BlogText>
-                        If we fail to deliver the signed scope, we refund 100 percent of the fees paid under it. The
-                        signed terms say how delivery is checked and any steps to put a problem right first. It is not
-                        a change-of-mind refund. Cancellation after substantial or near-complete work, exceptional
-                        personal circumstances, and any partial refund are handled under the signed contract and the
-                        parties&apos; written decision.
+                        {SIGNED_SCOPE_REFUND} Your bank or payment provider handles settlement, which can take up to 10 to 12 business days.
                     </BlogText>
                     <BlogText>
-                        We aim to start an approved refund within 4 to 5 business days; the receiving bank or payment
-                        provider controls settlement, which can take up to 10 to 12 business days. The signed
-                        terms must say which clock controls, what happens to work in progress, and which amounts are
-                        refundable.
+                        Your signed agreement explains how we check delivery and what we can put right first. If you change your mind or cancel partway through, the agreement and any written exceptions determine what happens to work in progress and whether you receive a partial refund.
                     </BlogText>
 
                     <BlogHeader>Support after launch</BlogHeader>
