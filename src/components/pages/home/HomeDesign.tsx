@@ -127,35 +127,18 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
                   Book a 15-minute call
                 </a>
               </div>
-              <AsamCompactProof />
-              <p className="mt-4 hidden text-[15px] lg:block">
-                <Link href="/work/a-step-above-medical" className="font-medium underline underline-offset-4" style={{ color: INK }}>
-                  See the training system we built
-                </Link>
-              </p>
               <p className="mt-6 text-[14px]" style={{ color: QUIET }}>
                 Fixed price in writing · Pay 30 / 40 / 30 · US Eastern hours · No mandatory retainer
               </p>
               <p className="mt-3 text-[14px]" style={{ color: QUIET }}>
                 Website and business systems from <PriceAmount value="$10,000" />. Custom websites from <PriceAmount value="$1,500" />.
               </p>
-              {/* 13 Oct 2026, owner: the AI-referral figure as proof. The figure is read
-                  from the same data file as the measurement post, rounded to whole dollars,
-                  with its window. */}
-              <p className="mt-7 max-w-[34rem] text-[14px] leading-[1.6]" style={{ color: BODY }}>
-                {/* 27 Oct 2026: the monthly average replaces the March to August total here, as the
-                    current figure. Both are in ai-referral-facts.ts and the article shows both. */}
-                Our own store, Panda Patches, averaged {usdWhole(monthlyAiAverage)} a month in revenue attributed to
-                ChatGPT, Claude, Perplexity and other AI assistants from {monthly.averageLabel}, with no ad spend on
-                those referrals.{" "}
-                <Link href="/blog/ai-referral-revenue-2026" className="underline underline-offset-4" style={{ color: ACCENT }}>
-                  How we measured it
-                </Link>
-              </p>
+
             </div>
 
             <div className="min-w-0">
               <WorkCard />
+              <AsamCompactProof />
             </div>
           </div>
         </div>
@@ -177,6 +160,16 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
           block; reviews moved up to follow the checklist. */}
       <ServicesGroups />
       <SelectedWork />
+      <div className="mx-auto w-full max-w-[1440px] px-6 pb-8 md:px-10">
+              <p className="max-w-[48rem] text-[14px] leading-[1.6]" style={{ color: BODY }}>
+                Our own store, Panda Patches, averaged {usdWhole(monthlyAiAverage)} a month in revenue attributed to
+                ChatGPT, Claude, Perplexity and other AI assistants from {monthly.averageLabel}, with no ad spend on
+                those referrals.{" "}
+                <Link href="/blog/ai-referral-revenue-2026" className="underline underline-offset-4" style={{ color: ACCENT }}>
+                  How we measured it
+                </Link>
+              </p>
+      </div>
       {/* 26 Oct 2026, owner-approved wording. "Services you hire us to deliver" keeps the
           promise to the scope bought: it doesn't say every plan covers every service. */}
       <FeaturesTrio />

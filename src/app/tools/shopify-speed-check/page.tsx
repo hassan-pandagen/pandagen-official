@@ -92,20 +92,18 @@ export default function ShopifySpeedCheckPage() {
     <main data-page="tool" className="min-h-screen bg-paper text-charcoal">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
-      <section className="border-b border-stone-300 px-6 pb-16 pt-28 md:pb-24 md:pt-40">
-        <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+      <section className="border-b border-stone-300 px-6 pb-12 pt-24 md:pb-16 md:pt-32">
+        <div className="mx-auto grid max-w-6xl items-start gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:grid-rows-[auto_1fr] lg:gap-x-12 lg:gap-y-8">
           <div className="max-w-xl">
-            <p className="text-sm font-bold uppercase tracking-widest text-cognac">Free Shopify speed test</p>
-            <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">
-              Shopify speed test. <span className="font-serif font-normal italic text-cognac">See how your store compares.</span>
-            </h1>
-            <p className="mt-8 text-lg leading-8 text-stone-700">
-              Paste a store page. We run Google&apos;s mobile speed test on it and put your result beside {total} live stores we measured ourselves, so you know whether your store is slow or about normal.
-            </p>
-            <p className="mt-5 text-base leading-7 text-stone-600">
-              Results on screen, no signup. You can email yourself the findings or ask for a free founder review afterwards.
-            </p>
-            <div className="mt-10">
+            <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">Shopify speed test</h1>
+            <p className="mt-4 text-lg leading-7 text-stone-700">Test a store page on mobile and compare it with {total} Shopify stores we measured.</p>
+            <p className="mt-3 text-sm leading-6 text-stone-600">See your results without signing up.</p>
+          </div>
+          <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+            <AuditWidget benchmark={benchmark} shopify />
+          </div>
+          <div className="grid gap-8 border-t border-stone-300 pt-6 lg:col-start-1 lg:row-start-2">
+            <div className="max-w-xl">
               <h2 className="text-xl font-bold">How to use it</h2>
               <ol className="mt-4 space-y-4">
                 <li className="flex gap-4">
@@ -123,7 +121,7 @@ export default function ShopifySpeedCheckPage() {
               </ol>
             </div>
 
-            <div className="mt-10 space-y-5">
+            <div className="space-y-5">
               {checks.map(({ icon: Icon, title: checkTitle, body }) => (
                 <div key={checkTitle} className="flex gap-4">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-cognac/10 text-cognac">
@@ -136,10 +134,6 @@ export default function ShopifySpeedCheckPage() {
                 </div>
               ))}
             </div>
-          </div>
-
-          <div className="min-w-0">
-            <AuditWidget benchmark={benchmark} shopify />
           </div>
         </div>
       </section>

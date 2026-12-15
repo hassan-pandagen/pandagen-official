@@ -28,7 +28,7 @@ const stated = (term: string) => marketplace.reduce((n, m) => n + (m.states?.[te
 const usd = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits: 2 })}`;
 const span = (b: { low: number; high: number }) => `${usd(b.low)} to ${usd(b.high)}`;
 
-const title = "Website Cost Calculator: Compare Your Quote With Real Prices";
+const title = "Website Quote Checker: Compare Your Quote With Real Prices";
 const description = `Free website cost calculator. Enter your quote and compare it with ${totalListings} real prices from Upwork and Fiverr freelancers, Webflow agencies and Next.js agencies. No signup.`;
 
 export const metadata: Metadata = {
@@ -79,7 +79,7 @@ const pageSchema = {
     {
       "@type": "WebApplication",
       "@id": `${canonicalUrl}#app`,
-      name: "Website cost calculator and quote check",
+      name: "Website quote checker and quote check",
       url: canonicalUrl,
       description,
       applicationCategory: "BusinessApplication",
@@ -95,7 +95,7 @@ const pageSchema = {
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.pandacodegen.com" },
         { "@type": "ListItem", position: 2, name: "Free tools", item: "https://www.pandacodegen.com/tools" },
-        { "@type": "ListItem", position: 3, name: "Website cost calculator", item: canonicalUrl },
+        { "@type": "ListItem", position: 3, name: "Website quote checker", item: canonicalUrl },
       ],
     },
     { "@type": "FAQPage", mainEntity: faqs.map(({ q, a }) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
@@ -107,20 +107,18 @@ export default function WebsiteQuoteCheckPage() {
     <main data-page="tool" className="min-h-screen bg-paper text-charcoal">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
-      <section className="border-b border-stone-300 px-6 pb-16 pt-28 md:pb-24 md:pt-40">
-        <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+      <section className="border-b border-stone-300 px-6 pb-12 pt-24 md:pb-16 md:pt-32">
+        <div className="mx-auto grid max-w-6xl items-start gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:grid-rows-[auto_1fr] lg:gap-x-12 lg:gap-y-8">
           <div className="max-w-xl">
-            <p className="text-sm font-bold uppercase tracking-widest text-cognac">Free website cost calculator</p>
-            <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">
-              Website cost calculator. <span className="font-serif font-normal italic text-cognac">See where a quote sits.</span>
-            </h1>
-            <p className="mt-8 text-lg leading-8 text-stone-700">
-              Enter or pick the price you were quoted for a website. We&apos;ll show it next to {totalListings} real prices, from freelancer packages under $100 to agencies that won&apos;t start below $50,000.
-            </p>
-            <p className="mt-5 text-base leading-7 text-stone-600">
-              It&apos;s free and there&apos;s no signup. What you type stays on your device.
-            </p>
-            <div className="mt-10">
+            <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">Website quote checker</h1>
+            <p className="mt-4 text-lg leading-7 text-stone-700">Compare your quote in USD with {totalListings} published starting prices from freelancers and agencies.</p>
+            <p className="mt-3 text-sm leading-6 text-stone-600">Free to use. Your inputs stay on your device.</p>
+          </div>
+          <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+            <QuoteCheck markets={markets} ownPricing={ownPricing} />
+          </div>
+          <div className="grid gap-8 border-t border-stone-300 pt-6 lg:col-start-1 lg:row-start-2">
+            <div className="max-w-xl">
               <h2 className="text-xl font-bold">How to use it</h2>
               <ol className="mt-4 space-y-4">
                 <li className="flex gap-4">
@@ -133,13 +131,10 @@ export default function WebsiteQuoteCheckPage() {
                 </li>
                 <li className="flex gap-4">
                   <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac text-sm font-bold text-white" aria-hidden="true">3</span>
-                  <p className="leading-7 text-stone-700"><strong className="text-charcoal">See how it compares.</strong> Each card shows the lowest, the typical and the highest price, and how many sellers you could afford with your amount.</p>
+                  <p className="leading-7 text-stone-700"><strong className="text-charcoal">See how it compares.</strong> Each card shows the lowest, the typical and the highest price, and how many listings start within your budget.</p>
                 </li>
               </ol>
             </div>
-          </div>
-          <div className="min-w-0">
-            <QuoteCheck markets={markets} ownPricing={ownPricing} />
           </div>
         </div>
       </section>

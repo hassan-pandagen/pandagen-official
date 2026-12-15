@@ -240,9 +240,8 @@ export const audienceServices: ServicePreview[] = [
   },
   {
     // 14 Dec 2026: new page for "landing page design services" (Keyword Planner, US, 480 a month).
-    // The work shown is A Step Above Medical's course pages; no other business is named.
     slug: "landing-page-design", name: "Landing pages", category: "Landing page design services",
-    title: "Landing page design services.", accent: "One page, built to get the enquiry.",
+    title: "Landing page design services.", accent: "For ads, launches and single offers.",
     lead: "Landing page design for ads, launches and single offers. We plan and build one page around one action: a call, a booking or a form. It's built mobile first and tested for speed, and the form is tested before your ads go live. The price is fixed in writing before work starts.",
     image: "/work/emblematic-studio-quote-start.png", imageAlt: "Emblematic Studio start a project page asking for the product, a short note and contact details", imageCaption: "Client project / Emblematic Studio / Quote request page",
     problemTitle: "What should the page get a visitor to do?", problemIntro: "A landing page has one job. Before design starts we agree these four things, so the page isn't trying to do everything at once.",
@@ -261,9 +260,9 @@ export const audienceServices: ServicePreview[] = [
       ["On your site or on its own", "The page can sit on the website you already have, or we build it as a small site of its own. Your quote says which."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
     ],
-    workTitle: "Course pages that end in a paid booking.", workIntro: "A Step Above Medical teaches phlebotomy and IV therapy courses. We rebuilt its website so each course page leads to one action: students book and pay online with Stripe. A landing page works the same way, with one page doing one job.",
-    workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website", workHref: "/work/a-step-above-medical",
-    workDescription: "A course website rebuilt from WordPress, with online booking and Stripe payments behind each course page.", workCaveat: "Independent client. This is a full website, shown for the way each page leads to one action.",
+    workTitle: "From product choice to quote request.", workIntro: "On Emblematic Studio’s website, visitors choose a product and use one form to ask for a quote. The enquiry includes the product choices the visitor already made.",
+    workName: "Emblematic Studio", workImage: "/work/emblematic-studio-quote-form.png", workAlt: "Emblematic Studio quote request form with product choices and contact fields", workHref: "/work/emblematic-studio",
+    workDescription: "The quote form keeps the chosen product with the enquiry, so the team can respond with the details in hand.", workCaveat: "Independent client. The enquiry flow is part of the full product site.", reviewId: "emblematic-studio",
     pathTitle: "Fix the page you have, or build a new one.", pathIntro: "If your current page gets clicks but few enquiries, a fix can cost less than a new page. We say which one we'd do and why.",
     paths: [
       ["Improve", "Fix a page that isn't converting", "Review the offer, the form and the speed of the page you have before rebuilding it."],
@@ -288,7 +287,7 @@ export const audienceServices: ServicePreview[] = [
     // "Website redesign cost" stays with /blog/website-redesign-cost and "small business website
     // redesign" with the small business page; all three link to each other.
     slug: "website-redesign", name: "Website redesign", category: "Website redesign services",
-    title: "Website redesign services.", accent: "A better site. Your search listings kept.",
+    title: "Website redesign services.", accent: "With a redirect plan for old URLs.",
     lead: `Website redesign services for businesses whose site looks dated, loads slowly or has stopped bringing enquiries. Before any design work, we list every page and address on the current site, so the pages Google already knows keep working. A redesign starts at ${startingPrice("Starter")}, whether we redesign the site where it is or rebuild it, with the price fixed in writing.`,
     image: "/work/mycustompatches-process.png", imageAlt: "MyCustomPatches process section with four production stages, a client site moved from WordPress", imageCaption: "Independent client / MyCustomPatches / Moved from WordPress",
     problemTitle: "What should the redesign fix?", problemIntro: "A redesign that only changes how the site looks can lose the traffic the old one earned. We check these four things first, and our free written check tells you what we found.",

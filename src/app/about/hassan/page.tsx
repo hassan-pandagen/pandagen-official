@@ -154,9 +154,9 @@ export default function HassanProfilePage() {
         </div>
       </section>
 
-      <FounderRoleStack id="hassan-responsibilities" eyebrow="Work with the engineer" heading="Your vision. Hassan builds it." roles={responsibilities} />
+      <FounderRoleStack id="hassan-responsibilities" eyebrow="Work with the engineer" heading="What Hassan handles" roles={responsibilities} />
 
-      <section className="border-b border-stone-300 bg-paper px-6 py-16 text-charcoal md:py-24" aria-labelledby="hassan-standard">
+      <section className="border-b border-stone-300 bg-paper px-6 py-10 text-charcoal md:py-14" aria-labelledby="hassan-standard">
         <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-cognac">Before handover</p>
@@ -178,7 +178,7 @@ export default function HassanProfilePage() {
         </div>
       </section>
 
-      <section className="border-t border-stone-300 px-6 py-16 md:py-24" aria-labelledby="hassan-writing">
+      <section className="border-t border-stone-300 px-6 py-10 md:py-14" aria-labelledby="hassan-writing">
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-col gap-4 border-b border-stone-400 pb-8 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -190,10 +190,10 @@ export default function HassanProfilePage() {
             </Link>
           </div>
           {featuredPost && (
-            <article className="grid border-b border-stone-400 lg:grid-cols-[0.95fr_1.05fr]">
-              <div className="flex flex-col justify-between bg-charcoal px-6 py-8 text-white sm:px-9 sm:py-10 lg:min-h-[390px] lg:px-12 lg:py-12">
+            <article className="border-b border-stone-400">
+              <div className="flex flex-col justify-between bg-charcoal px-6 py-8 text-white sm:px-9 sm:py-10 lg:px-12">
                 <div>
-                  <p className="font-mono text-xs font-bold uppercase tracking-[0.17em] text-orange-300">01 / Latest article · {featuredPost.category} · {featuredPost.readTime} read</p>
+                  <p className="font-mono text-xs font-bold uppercase tracking-[0.17em] text-orange-300">Latest article · {featuredPost.category} · {featuredPost.readTime} read</p>
                   <h3 className="mt-8 max-w-xl font-serif text-3xl leading-tight sm:text-4xl lg:text-[2.7rem]">
                     <Link href={`/blog/${featuredPost.id}`} className="hover:text-orange-300">{featuredPost.title}</Link>
                   </h3>
@@ -203,15 +203,6 @@ export default function HassanProfilePage() {
                   Read the article <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
-              <Link href={`/blog/${featuredPost.id}`} aria-label={`Read ${featuredPost.title}`} className="relative block min-h-64 overflow-hidden bg-stone-300 sm:min-h-80 lg:min-h-full">
-                <Image
-                  src={`/blog-covers/${featuredPost.id}.webp`}
-                  alt=""
-                  fill
-                  sizes="(max-width: 1023px) 100vw, 55vw"
-                  className="object-cover transition-transform duration-500 hover:scale-[1.03] motion-reduce:transition-none"
-                />
-              </Link>
             </article>
           )}
           <ol className="border-b border-stone-400">

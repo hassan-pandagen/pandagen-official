@@ -59,11 +59,11 @@ export default function FounderRoleStack({ id, eyebrow, heading, roles }: { id: 
   }
 
   return (
-    <section ref={sectionRef} className={`bg-charcoal px-6 pb-16 pt-20 text-white md:pb-20 md:pt-28 ${isStacked ? "founder-role-stacked" : ""}`} aria-labelledby={id}>
+    <section ref={sectionRef} className={`bg-charcoal px-6 pb-12 pt-12 text-white md:pb-14 md:pt-16 ${isStacked ? "founder-role-stacked" : ""}`} aria-labelledby={id}>
       <div className="mx-auto max-w-6xl">
         <p className="font-sans text-sm font-bold uppercase tracking-[0.2em] text-orange-300">{eyebrow}</p>
         <h2 id={id} className={`${anton.className} mt-4 max-w-3xl text-4xl leading-none md:text-6xl`}>{heading}</h2>
-        <div ref={stackRef} className="founder-role-stack mt-12 md:mt-28">{renderItem(0)}</div>
+        <div ref={stackRef} className="founder-role-stack mt-8 md:mt-14">{renderItem(0)}</div>
         <div aria-hidden="true" className="founder-role-spacer" />
       </div>
       <style>{`

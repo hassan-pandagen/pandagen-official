@@ -80,7 +80,7 @@ export default function ProofSection() {
   const rest = GRID_ORDER.map((id) => CLIENT_REVIEWS.find((r) => r.id === id)!);
 
   return (
-    <section aria-labelledby="proof-title" className="px-6 py-10 md:px-10 md:py-20" style={{ backgroundColor: T.paperHi }}>
+    <section aria-labelledby="proof-title" className="px-6 pb-8 pt-10 md:px-10 md:pb-10 md:pt-16" style={{ backgroundColor: T.paperHi }}>
       <div className="mx-auto max-w-[1440px]">
         <div className="grid gap-6 lg:grid-cols-12 lg:gap-10">
           <h2

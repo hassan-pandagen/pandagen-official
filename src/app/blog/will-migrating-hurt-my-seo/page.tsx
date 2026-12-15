@@ -44,7 +44,7 @@ export const metadata: Metadata = {
         description: "How to reduce avoidable migration risk with URL mapping, redirects, metadata, crawl checks, rollback planning, and post-launch monitoring.",
         type: "article",
         publishedTime: "2026-06-03",
-        modifiedTime: "2026-11-10",
+        modifiedTime: "2026-12-10",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/will-migrating-hurt-my-seo",
         images: [ogImageForPath("/blog/will-migrating-hurt-my-seo")],

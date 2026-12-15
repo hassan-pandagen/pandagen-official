@@ -1,5 +1,5 @@
 .section {
-  padding: clamp(2.25rem, 5vw, 5rem) clamp(1.5rem, 4vw, 2.5rem);
+  padding: clamp(2rem, 3vw, 3rem) clamp(1.5rem, 4vw, 2.5rem);
   background: var(--paper);
   color: var(--ink);
 }
@@ -8,7 +8,7 @@
   max-width: 90rem;
   margin-inline: auto;
   border-top: 1px solid rgb(28 25 23 / 16%);
-  padding-top: clamp(1.5rem, 3.5vw, 3rem);
+  padding-top: 1rem;
 }
 
 .header {

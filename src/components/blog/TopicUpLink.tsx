@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { hubForPost, hubPostIds, moneyHref } from "@/data/hubs";
+import { hubForPost, moneyHref } from "@/data/hubs";
 import { clusters } from "@/data/topical-map";
 
 // The UP-link every post owes its cluster: one link to the topic hub (or, for a
@@ -108,25 +108,19 @@ export default function TopicUpLink({ postId }: { postId: string }) {
     // here as well produced up to five structural sibling links per post, which
     // pushed past the 2-4 the link guard enforces -- and the fix is to have one
     // component own the sibling contract rather than to widen the range.
-    const hubCount = hub ? hubPostIds(hub).length : (owned?.postIds.length ?? 0);
-
     return (
-        <aside data-topic-uplink className="mb-0 mt-8 rounded-2xl border border-stone-200 bg-stone-50/60 p-6 md:mt-12">
-            <p className="mb-3 text-xs font-bold uppercase tracking-widest text-stone-500">
-                Where this sits
-            </p>
+        <aside data-topic-uplink className="mb-0 mt-8 border-y border-stone-300 py-4">
             <p className="leading-relaxed text-stone-700">
-                This guide is one of {hubCount} in{" "}
+                {hub ? "Part of " : "Topic guide: "}
                 <Link
                     href={parentHref}
                     className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac"
                 >
                     {parentLabel}
                 </Link>
-                . That page collects the whole topic in one place, in reading order.
             </p>
-            <p className="mt-3 leading-relaxed text-stone-700">
-                If you have moved past the research stage, see{" "}
+            {money !== parentHref && <p className="mt-2 leading-relaxed text-stone-700">
+                Related resource:{" "}
                 <Link
                     href={money}
                     className="inline-flex items-center gap-1 font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac"
@@ -135,7 +129,7 @@ export default function TopicUpLink({ postId }: { postId: string }) {
                     <ArrowUpRight aria-hidden="true" className="h-3.5 w-3.5" />
                 </Link>
                 .
-            </p>
+            </p>}
             {SMALL_BUSINESS_POSTS.has(postId) && (
                 <p className="mt-3 leading-relaxed text-stone-700">
                     Related service:{" "}

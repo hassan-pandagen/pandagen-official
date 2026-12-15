@@ -1,4 +1,5 @@
 import { QuotedIn } from "@/components/redesign/QuotedIn";
+import AskAssistantButton from "@/components/assistant/AskAssistantButton";
 import Image from "next/image";
 import SearchConsoleChartPreview from "./SearchConsoleChartPreview";
 import GoogleAiVisibilityProof from "./GoogleAiVisibilityProof";
@@ -58,11 +59,11 @@ const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: st
 };
 
 const heroFocus: Record<string, string> = {
-  wordpress: "Redesign", "custom-engineering": "already work", "ai-automation": "your own", ecommerce: "custom",
+  wordpress: "Redesign", "custom-engineering": "follow-ups", "ai-automation": "your own", ecommerce: "custom",
   shopify: "speed", woocommerce: "Keep", wix: "without losing", squarespace: "Redesign it", webflow: "safely",
   gohighlevel: "CRM", "ai-seo": "AEO", "cms-development": "without a developer",
   "backend-development": "portals", "small-business-website-design": "founders",
-  "medical-website-design": "clinics", "training-business-websites": "less admin", "website-maintenance": "fixes", "website-redesign": "listings", "nextjs-development": "portals", "nonprofit-website-design": "without", "landing-page-design": "enquiry",
+  "medical-website-design": "clinics", "training-business-websites": "less admin", "website-maintenance": "fixes", "website-redesign": "redirect plan", "nextjs-development": "portals", "nonprofit-website-design": "without", "landing-page-design": "single offers",
 };
 
 export default function ServiceDetailPreview({ service }: { service: ServicePreview }) {
@@ -80,7 +81,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
   const details = (<>
       <div className={v.detail}>
         <FadeIn className={v.detailHead}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>What the proposal resolves</p><h3>{service.detailsTitle}</h3></div><p>{service.detailsIntro}</p></FadeIn>
-        <div className={v.detailRows}>{service.details.map(([title, body], index) => <FadeIn className={v.detailRow} key={title} delay={((index % 3) + 1) as 1 | 2 | 3}><span className={`${s.eyebrow} ${v.eyebrow}`}>{String(index + 1).padStart(2, "0")}</span><h4>{title}</h4><p>{body}</p></FadeIn>)}</div>
+        <div className={v.detailRows}>{service.details.map(([title, body]) => <div className={v.detailRow} key={title}><h4>{title}</h4><p>{body}</p></div>)}</div>
       </div>
   </>);
 
@@ -95,9 +96,10 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
           cta={`preview_${service.slug}_hero`}
           location={service.slug}
           workHref={service.slug === "ai-seo" ? "#visibility" : "#work"}
-          workLabel={service.slug === "ai-seo" ? "See the visibility report" : undefined}
+          workLabel={service.slug === "ai-seo" ? "See the visibility report" : service.slug === "shopify" ? "See a catalogue migration" : undefined}
           bookCall={service.bookCall}
         />
+          {service.slug === "shopify" && <Link href="/tools/shopify-speed-check" className={`mt-4 inline-block ${s.textLink}`}>Check your store speed</Link>}
           {heroProof && (
             <div className="mt-6 max-w-xl border-l-2 border-cognac pl-4">
               <p className="text-sm leading-relaxed text-charcoal">{heroProof.text}</p>
@@ -107,7 +109,17 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
             </div>
           )}
         </div>
-        <figure className={v.heroVisual}><div className={v.imageBar}><span className={v.dots} aria-hidden="true"><i/><i/><i/></span><span>{service.slug === "ai-seo" ? "Panda Patches / Search Console" : "From the work archive"}</span></div><div className={annotations.imageFrame}>{service.slug === "ai-seo" ? <SearchConsoleChartPreview priority summary /> : <Image src={service.image} alt={service.imageAlt} width={1912} height={914} sizes="(min-width: 1051px) 50vw, 100vw" priority />}{imageAnnotation && <CmsPreviewMarkers src={service.image} annotation={imageAnnotation} />}</div><figcaption>{service.imageCaption}{imageAnnotation && <CmsPreviewLegend src={service.image} annotation={imageAnnotation} />}</figcaption><ServicePreviewEnlarge src={service.image} alt={service.imageAlt} /></figure>
+        {service.slug === "ai-automation" ? (
+          <figure className={v.assistantPreview}>
+            <Image src={service.image} alt={service.imageAlt} width={840} height={882} sizes="(max-width: 480px) calc(100vw - 40px), 420px" priority />
+            <figcaption className={v.assistantPreviewCaption}>
+              <AskAssistantButton className={s.button} />
+              <p>{service.imageCaption}</p>
+            </figcaption>
+          </figure>
+        ) : (
+          <figure className={v.heroVisual}><div className={v.imageBar}><span className={v.dots} aria-hidden="true"><i/><i/><i/></span><span>{service.slug === "ai-seo" ? "Panda Patches / Search Console" : "From the work archive"}</span></div><div className={annotations.imageFrame}>{service.slug === "ai-seo" ? <SearchConsoleChartPreview priority summary /> : <Image src={service.image} alt={service.imageAlt} width={1912} height={914} sizes="(min-width: 1051px) 50vw, 100vw" priority />}{imageAnnotation && <CmsPreviewMarkers src={service.image} annotation={imageAnnotation} />}</div><figcaption>{service.imageCaption}{imageAnnotation && <CmsPreviewLegend src={service.image} annotation={imageAnnotation} />}</figcaption><ServicePreviewEnlarge src={service.image} alt={service.imageAlt} /></figure>
+        )}
       </div>
     </div></header>
 
@@ -138,9 +150,9 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     {service.slug === "ai-seo" && <GoogleAiVisibilityProof />}
 
     <section id="work" className={`${s.section} ${s.sectionAlt} ${v.workSection}`}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>01 / See the work</p><h2 className={v.storyTitle}><HeadingEmphasis text={service.workTitle} /></h2></div><p>{service.workIntro}</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.workTitle} /></h2></div><p>{service.workIntro}</p></FadeIn>
       <div className={`${v.workGrid} ${service.secondWork ? v.workPair : ""}`}>
-        <FadeIn><Link href={service.workHref} className={v.workImageLink}><EditorScreenshot notes={false} src={service.workImage} alt={service.workAlt} width={1912} height={914} sizes="(min-width: 900px) 56vw, 100vw" /></Link><div className={v.workCaption}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Project / {service.workName}</p><p>{service.workDescription}</p></div><Link href={service.workHref} className={s.textLink}>Explore {service.workName} ↗</Link>{service.workExtraLink && <a href={service.workExtraLink.href} className={s.textLink}>{service.workExtraLink.label} ↗</a>}</div><EditorPreviewNotes enlargeUnannotated src={service.workImage} alt={service.workAlt} /><p className={v.caveat}>{service.workCaveat}</p></FadeIn>
+        <FadeIn><Link href={service.workHref} className={v.workImageLink}><EditorScreenshot notes={false} src={service.workImage} alt={service.workAlt} width={1912} height={914} sizes="(min-width: 900px) 56vw, 100vw" /></Link><div className={v.workCaption}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{"Project"} / {service.workName}</p><p>{service.workDescription}</p></div><Link href={service.workHref} className={s.textLink}>Explore {service.workName} ↗</Link>{service.workExtraLink && <a href={service.workExtraLink.href} className={s.textLink}>{service.workExtraLink.label} ↗</a>}</div><EditorPreviewNotes enlargeUnannotated src={service.workImage} alt={service.workAlt} /><p className={v.caveat}>{service.workCaveat}</p></FadeIn>
         {service.secondWork ? <FadeIn delay={2}>
           <Link href={service.secondWork.href} className={v.workImageLink}><EditorScreenshot notes={false} src={service.secondWork.image} alt={service.secondWork.alt} width={1912} height={914} sizes="(min-width: 900px) 40vw, 100vw" /></Link>
           <div className={v.workCaption}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Project / {service.secondWork.name}</p><p>{service.secondWork.description}</p></div><Link href={service.secondWork.href} className={s.textLink}>Explore {service.secondWork.name} ↗</Link>{service.secondWork.related && <Link href={service.secondWork.related.href} className={s.textLink}>{service.secondWork.related.label} ↗</Link>}</div>
@@ -161,8 +173,8 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     </div></section>
 
     <section id="review" className={`${s.section} ${v.reviewSection}`}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>02 / Review your site</p><h2 className={v.storyTitle}><HeadingEmphasis text={service.problemTitle} /></h2></div><p>{service.problemIntro}</p></FadeIn>
-      <div className={`${v.checkGrid} ${isMedical ? v.medicalChecks : ""}`}>{service.checks.map(([title, body], index) => <FadeIn className={v.check} delay={((index % 3) + 1) as 1 | 2 | 3} key={title}><span className={`${s.eyebrow} ${v.eyebrow}`}>0{index + 1} / Review</span><h3>{title}</h3><p>{body}</p></FadeIn>)}</div>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.problemTitle} /></h2></div><p>{service.problemIntro}</p></FadeIn>
+      <div className={`${v.checkGrid} ${isMedical ? v.medicalChecks : ""}`}>{service.checks.map(([title, body]) => <div className={v.check} key={title}><h3>{title}</h3><p>{body}</p></div>)}</div>
       {!isMedical && details}
     </div></section>
 
@@ -170,16 +182,16 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
 
 
     <section id="approach" className={s.section}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.slug === "ai-seo" ? "03 / AI search services" : "03 / Make the right call"}</p><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.slug === "ai-seo" && !service.pathIntro ? "AEO and GEO are overlapping parts of one monthly service. The agreed buyer questions, pages and search surfaces decide the work." : `${service.pathIntro ?? "We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing."}${NO_STACK_LINE.has(service.slug) ? "" : ` ${STACK_LINE}`}`}</p></FadeIn>
-      <div className={v.pathGrid}>{service.paths.map(([label, title, body], index) => <FadeIn className={v.path} delay={(index + 1) as 1 | 2} key={title}><span className={`${s.eyebrow} ${v.eyebrow}`}>{service.slug === "ai-seo" ? "Service area" : `Path ${index + 1}`} / {label}</span><h3>{title}</h3><p>{body}</p><span className={v.pathRule} aria-hidden="true" /></FadeIn>)}</div>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.slug === "ai-seo" && !service.pathIntro ? "Answer engine optimization (AEO) helps search engines surface direct answers. Generative engine optimization (GEO) helps AI tools find and cite relevant pages. We plan both in one monthly service." : `${service.pathIntro ?? "We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing."}${NO_STACK_LINE.has(service.slug) ? "" : ` ${STACK_LINE}`}`}</p></FadeIn>
+      <div className={v.pathGrid}>{service.paths.map(([label, title, body]) => <div className={v.path} key={title}><span className={`${s.eyebrow} ${v.eyebrow}`}>{label}</span><h3>{title}</h3><p>{body}</p></div>)}</div>
     </div></section>
 
     <section className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
-      <div className={v.processGrid}><div className={v.processIntro}><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.process?.label ?? "04 / From call to handover"}</p><h2 className={s.heading}>{service.process?.title ?? <>{TOPIC[service.slug] ?? "Project"} steps,{" "}<br /><HeadingEmphasis text="from first call to handover." /></>}</h2><p>{service.process?.intro ?? "Each stage creates something you can review. Your proposal names the deliverables and the point where you accept them."}</p>{MIGRATION_SERVICES.has(service.slug) ? <p>Before launch, we check that Google can access the intended public pages, existing links still work, and important images and downloads remain available. <Link href="/blog/will-migrating-hurt-my-seo#migration-seo-checklist" className="underline">See the full migration checklist</Link>.</p> : null}</div><div className={v.processList}>{service.steps.map(([title, body], index) => <FadeIn className={v.processStep} delay={((index % 3) + 1) as 1 | 2 | 3} key={title}><b>0{index + 1}</b><div><h3>{title}</h3><p>{body}</p></div></FadeIn>)}</div></div>
+      <div className={v.processGrid}><div className={v.processIntro}><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.process?.label.replace(/^\d+ \/ /, "") ?? "The process"}</p><h2 className={s.heading}>{service.process?.title ?? <>{TOPIC[service.slug] ?? "Project"} steps,{" "}<br /><HeadingEmphasis text="from first call to handover." /></>}</h2><p>{service.process?.intro ?? "Each stage creates something you can review. Your proposal names the deliverables and the point where you accept them."}</p>{MIGRATION_SERVICES.has(service.slug) ? <p>Before launch, we check that Google can access the intended public pages, existing links still work, and important images and downloads remain available. <Link href="/blog/will-migrating-hurt-my-seo#migration-seo-checklist" className="underline">See the full migration checklist</Link>.</p> : null}</div><div className={v.processList}>{service.steps.map(([title, body], index) => <div className={v.processStep} key={title}><b>0{index + 1}</b><div><h3>{title}</h3><p>{body}</p></div></div>)}</div></div>
     </div></section>
 
     <section id="scope" className={`${s.section} ${s.sectionDark}`}><div className={s.wrap}>
-      <div className={v.scopeGrid}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{!service.price.startsWith("From") ? "05 / Your project price" : "05 / Published starting point"}</p><p className={v.price}><PriceAmount value={service.price} onDark /></p><p className={v.priceNote}>{!service.price.startsWith("From") ? "The price is agreed before work starts." : "Starting point, not an instant quote."}</p></div><div><h2 className={s.heading}><HeadingEmphasis text={service.priceTitle} onDark /></h2><p className={v.scopeCopy}>{service.priceCopy}</p><div className={s.heroActions}><QuoteModalButton cta={`preview_${service.slug}_scope`} location={service.slug} className={s.buttonLight}>Talk to the founders ↗</QuoteModalButton><Link href="/pricing" className={v.darkLink}>See pricing ↗</Link></div></div></div>
+      <div className={v.scopeGrid}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{!service.price.startsWith("From") ? "Project pricing" : "Starting price"}</p><p className={v.price}><PriceAmount value={service.price} onDark /></p><p className={v.priceNote}>{!service.price.startsWith("From") ? "The price is agreed before work starts." : "Starting point, not an instant quote."}</p></div><div><h2 className={s.heading}><HeadingEmphasis text={service.priceTitle} onDark /></h2><p className={v.scopeCopy}>{service.priceCopy}</p><div className={s.heroActions}><QuoteModalButton cta={`preview_${service.slug}_scope`} location={service.slug} className={s.buttonLight}>Talk to the founders ↗</QuoteModalButton><Link href="/pricing" className={v.darkLink}>See pricing ↗</Link></div></div></div>
       <div className={v.scopeNotes}>{service.scopeNotes.map(([title, body]) => <div key={title}><b>{title}</b><p>{body}</p></div>)}</div>
       {service.costs && <div className={v.runCosts}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>After launch</p><h3 className={v.runTitle}><HeadingEmphasis text={service.costs.title} onDark /></h3><p className={v.runIntro}>The build is a one-off. These are the bills that continue, so add them up before you compare quotes.</p></div><div><div className={v.runList}>{service.costs.lines.map(([label, detail]) => <div key={label}><p>{label}</p><span>{detail}</span></div>)}</div>{service.costs.note && <p className={v.runNote}>{service.costs.note}</p>}{service.costs.links && <div className={v.runLinks}>{service.costs.links.map((link) => <Link key={link.href} href={link.href} className={v.darkLink}>{link.label} ↗</Link>)}</div>}</div></div>}
     </div></section>
@@ -192,7 +204,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     {keeps && <OwnershipCompare platforms={keeps} serviceSlug={service.slug} number="06" />}
 
     <section id="questions" className={s.section}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{keeps ? "07" : "06"} / Before you decide</p><h2 className={v.storyTitle}>{service.faqTitle ?? `${TOPIC[service.slug] ?? "Project"} questions people ask before hiring us.`}</h2></div><p>{service.faqIntro ?? "These are starting answers. Project-specific details belong in the written proposal."}</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}>{service.faqTitle ?? `${TOPIC[service.slug] ?? "Project"} questions people ask before hiring us.`}</h2></div><p>{service.faqIntro ?? "These are starting answers. Project-specific details belong in the written proposal."}</p></FadeIn>
       <FaqRows faqs={questions.map(([question, answer]) => ({ question, answer }))} />
       {serviceGuides[service.slug]?.length > 0 && <nav className={v.guides} aria-label="Related service guides">{serviceGuides[service.slug].map(guide => <Link key={guide.href} href={guide.href} className={s.textLink}>{guide.title} ↗</Link>)}</nav>}
       <div className={v.next}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Keep exploring</p><Link href="/services" className={s.textLink}>All services ↗</Link></div><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Related service</p><Link href={related.href} className={s.textLink}>{related.name} ↗</Link></div></div>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Clock } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { blogPosts } from "@/data/blog";
 import { getRelatedPostIds } from "@/data/topical-map";
 import { hubForPost, hubPostIds } from "@/data/hubs";
@@ -52,35 +52,20 @@ export default function RelatedPosts({
     // cluster is doing internal linking well, not badly, and a guard that failed
     // it would be failing correct work.
     <aside data-related-posts aria-label="Related articles" className="max-w-6xl mx-auto px-6 mt-6 md:mt-10 pt-6 md:pt-10 border-t border-stone-200">
-      <h2 className="text-3xl md:text-4xl font-bold mb-6 md:mb-10 text-charcoal">Related Articles</h2>
-      <div className="grid gap-6 md:grid-cols-3">
+      <h2 className="mb-4 text-2xl font-bold text-charcoal md:text-3xl">Related articles</h2>
+      <ul className="divide-y divide-stone-300 border-y border-stone-300">
         {relatedPosts.map((post) => (
-          <Link
-            key={post.id}
-            href={`/blog/${post.id}`}
-            className="group bg-white border border-gray-200 rounded-2xl p-6 hover:border-cognac/40 hover:shadow-card-hover transition-all"
-          >
-            <div className="flex items-center gap-2 text-xs text-stone-600 mb-3">
-              <span className="px-2 py-1 bg-stone-50 border border-stone-200 rounded-sm text-cognac font-bold uppercase">{post.category}</span>
-              <Clock className="w-3 h-3" />
-              <span>{post.readTime}</span>
-            </div>
-
-            <h3 className="text-lg font-bold mb-2 text-charcoal group-hover:text-cognac transition-colors">
-              {post.title}
-            </h3>
-
-            <p className="text-sm text-stone-600 mb-4 line-clamp-2">
-              {post.excerpt}
-            </p>
-
-            <div className="flex items-center gap-2 text-cognac text-sm font-medium">
-              Read More
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </div>
-          </Link>
+          <li key={post.id}>
+            <Link
+              href={`/blog/${post.id}`}
+              className="group flex items-center justify-between gap-4 py-4 font-semibold text-charcoal hover:text-cognac focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cognac"
+            >
+              <span>{post.title}</span>
+              <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
+            </Link>
+          </li>
         ))}
-      </div>
+      </ul>
     </aside>
   );
 }

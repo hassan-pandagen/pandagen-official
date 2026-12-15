@@ -20,13 +20,13 @@ export default function SystemProof() {
       <div className="mx-auto max-w-[1440px]">
         <div className="mb-10 grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-12">
           <div className="lg:col-span-8">
-            <p className="mb-5 text-xs uppercase tracking-[0.16em]" style={{ fontFamily: UI, color: T.accentText }}>Built by us. Used by a real business.</p>
+            <p className="mb-3 text-sm font-semibold" style={{ color: T.accentText }}>A Step Above Medical</p>
             <h2 id="system-proof-title" style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: "clamp(2.6rem, 4.8vw, 5rem)", lineHeight: 1.06, letterSpacing: "-0.02em", textWrap: "balance" }}>
-              A website that takes bookings.<br /><span style={{ color: T.accentText }}>A system that handles the next steps.</span>
+              Online bookings and a staff portal
             </h2>
           </div>
           <p className="max-w-[28rem] text-[17px] leading-relaxed lg:col-span-4" style={{ color: T.body }}>
-            For A Step Above Medical, we connected the course website, payments, student emails and staff portal. Here is what changed for their team.
+            Students book and pay on the course website. The staff portal handles enrolment, student emails and certificates.
           </p>
         </div>
         <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">

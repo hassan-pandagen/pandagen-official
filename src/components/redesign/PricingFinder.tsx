@@ -89,6 +89,10 @@ export default function PricingFinder() {
           </ul>
         </div>
 
+        <p className="mt-5 max-w-3xl text-sm leading-6">
+          You own the project code and production accounts at handover. The written scope also covers training, payment stages and post-launch support.{" "}
+          <Link className="font-semibold underline underline-offset-4 hover:text-cognac" href="/pricing#quote">See what goes in the quote</Link>
+        </p>
         <div className={styles.monthly}>
           <div className={styles.monthlyHeader}>
             <h3>Optional monthly plans</h3>

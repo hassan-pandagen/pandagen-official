@@ -60,7 +60,7 @@ export default function MigrationCalculator({ terms }: { terms: Term[] }) {
   const number = (key: string, label: string, value: string, set: (v: string) => void, picks: number[]) => (
     <div className="mt-6">
       <label htmlFor={`${uid}-${key}`} className="font-semibold">{label}</label>
-      <input id={`${uid}-${key}`} inputMode="numeric" placeholder="Type a number or pick one below" value={value} onChange={(e) => set(e.target.value)} className={input} />
+      <input id={`${uid}-${key}`} inputMode="numeric" placeholder="Enter a number" value={value} onChange={(e) => set(e.target.value)} className={input} />
       <div className="mt-3 flex flex-wrap gap-2">
         {picks.map((p) => {
           const on = value.trim() !== "" && count(value) === p;
@@ -71,8 +71,8 @@ export default function MigrationCalculator({ terms }: { terms: Term[] }) {
   );
 
   return (
-    <div className="rounded-2xl border border-stone-300 bg-white/70 p-6 md:p-8">
-      <p className="text-lg font-bold">Start with the site you have now</p>
+    <div className="rounded-2xl border border-stone-300 bg-white/70 p-4 md:p-8">
+      <p className="text-lg font-bold">Your current website</p>
       <fieldset className="mt-5">
         <legend className="font-semibold">1. What is your site built on?</legend>
         <div className="mt-3 flex flex-wrap gap-2">

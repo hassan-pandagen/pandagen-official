@@ -129,10 +129,9 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
         </p>
         <p className="mt-6 max-w-[50rem] text-[17px] leading-[1.65]" style={{ color: T.body }}>{RESULT_LINE}</p>
         <nav className={styles.contents} aria-label="In this case study">
-          <span>Explore the project</span>
-          <a href="#asam-results">Results <ArrowDown size={14} aria-hidden="true" /></a>
+          <a href="#asam-results">Booking results <ArrowDown size={14} aria-hidden="true" /></a>
           <a href="#asam-before-after">Before and after <ArrowDown size={14} aria-hidden="true" /></a>
-          <a href="#a-step-above-medical-walkthrough">Inside the system <ArrowDown size={14} aria-hidden="true" /></a>
+          <a href="#a-step-above-medical-walkthrough">See the workflow <ArrowDown size={14} aria-hidden="true" /></a>
           <a href="#case-study-faq-title">Questions <ArrowDown size={14} aria-hidden="true" /></a>
         </nav>
         <div id="asam-results" className={styles.results}>
@@ -302,7 +301,6 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
         </div>
       </section>
       <div className={styles.walkthrough}>
-        <div className={`${styles.container} ${styles.walkthroughLabel}`}><p className={styles.eyebrow}>05 / Inside the build</p></div>
         <AStepAboveMedicalWalkthrough />
       </div>
       <section aria-labelledby="asam-built-with" className={`${styles.section} ${styles.technical}`}>

@@ -94,21 +94,19 @@ export default function WebsiteMigrationCalculatorPage() {
     <main data-page="tool" className="min-h-screen bg-paper text-charcoal">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
-      <section className="border-b border-stone-300 px-6 pb-16 pt-28 md:pb-24 md:pt-40">
-        <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+      <section className="border-b border-stone-300 px-6 pb-12 pt-24 md:pb-16 md:pt-32">
+        <div className="mx-auto grid max-w-6xl items-start gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:grid-rows-[auto_1fr] lg:gap-x-12 lg:gap-y-8">
           <div className="max-w-xl">
-            <p className="text-sm font-bold uppercase tracking-widest text-cognac">Free website migration calculator</p>
-            <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">
-              Website migration calculator. <span className="font-serif font-normal italic text-cognac">See what your move involves.</span>
-            </h1>
-            <p className="mt-8 text-lg leading-8 text-stone-700">
-              Moving your website to a new platform? Tell us what your site has now. You&apos;ll see what has to move, how many old links need pointing to the new site, and what we&apos;d charge to start.
-            </p>
-            <p className="mt-5 text-base leading-7 text-stone-600">
-              It&apos;s free and there&apos;s no signup. What you type stays on your device.
-            </p>
-            <div className="mt-10">
+            <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">Website migration calculator</h1>
+            <p className="mt-4 text-lg leading-7 text-stone-700">Get a migration checklist, redirect count and starting price.</p>
+          </div>
+          <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+            <MigrationCalculator terms={terms} />
+          </div>
+          <div className="grid gap-8 border-t border-stone-300 pt-6 lg:col-start-1 lg:row-start-2">
+            <div className="max-w-xl">
               <h2 className="text-xl font-bold">How to use it</h2>
+              <p className="mt-2 text-sm leading-6 text-stone-600">Free to use. Your inputs stay on your device.</p>
               <ol className="mt-4 space-y-4">
                 {steps.map(([head, body], i) => (
                   <li key={head} className="flex gap-4">
@@ -118,9 +116,6 @@ export default function WebsiteMigrationCalculatorPage() {
                 ))}
               </ol>
             </div>
-          </div>
-          <div className="min-w-0">
-            <MigrationCalculator terms={terms} />
           </div>
         </div>
       </section>

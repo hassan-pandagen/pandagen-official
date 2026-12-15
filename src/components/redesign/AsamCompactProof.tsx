@@ -2,7 +2,7 @@ import Link from "next/link";
 import { T, UI } from "./tokens";
 
 export default function AsamCompactProof() {
-  return <aside aria-label="A Step Above Medical results" className="mt-6 border-l-[3px] py-1 pl-4 lg:hidden" style={{ borderColor: T.accent, fontFamily: UI }}>
+  return <aside aria-label="A Step Above Medical results" className="mt-3 border-l-[3px] py-1 pl-4 lg:hidden" style={{ borderColor: T.accent, fontFamily: UI }}>
     <p className="text-base font-semibold leading-snug">“Because of them, our business has increased by six-fold.”</p>
     <p className="mt-1 text-xs">Jaime and Dillon Lynch, A Step Above Medical, video review</p>
     <p className="mt-3 text-2xl font-semibold">7 → 37 online bookings</p>

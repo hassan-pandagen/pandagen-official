@@ -23,7 +23,7 @@
 .sectionNav .wrap { display: flex; gap: 2.5rem; overflow-x: auto; scrollbar-width: none; }
 .sectionNav a { flex: none; padding: 1rem 0; color: #3a3733; font: 600 .75rem var(--font-sans),Arial,sans-serif; text-decoration: none; text-transform: uppercase; letter-spacing: .05em; border-bottom: 2px solid transparent; }
 .sectionNav a:hover, .sectionNav a:focus-visible { color: #7a2e0e; border-color: #7a2e0e; }
-.whySection, .foundersSection, .processSection, .closingSection { padding: clamp(3.5rem, 6vw, 6rem) 0; scroll-margin-top: 4rem; }
+.whySection, .foundersSection, .processSection, .closingSection { padding: clamp(2rem, 4vw, 3.5rem) 0; scroll-margin-top: 4rem; }
 .whyGrid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 9vw, 9rem); }
 .whyGrid h2, .sectionHead h2, .processIntro h2, .closingGrid h2 { max-width: 13ch; margin-top: 1.2rem; font: 400 clamp(3rem, 5.5vw, 6rem)/.98 var(--display, Georgia), serif; letter-spacing: -.02em; text-transform: uppercase; }
 .whyCopy { max-width: 41rem; padding-top: 2.5rem; font-size: 1.15rem; line-height: 1.65; color: #3a3733; }
@@ -79,7 +79,7 @@
 .page :is(a, button, summary):focus-visible { outline: 2px solid #7a2e0e; outline-offset: 4px; }
 @media (max-width: 1100px) { .founderGrid { grid-template-columns: 1fr; } .founderCard { grid-template-columns: minmax(14rem, 32%) minmax(0, 1fr); } }
 @media (max-width: 900px) { .heroGrid, .whyGrid, .processGrid, .closingGrid { grid-template-columns: 1fr; } .hero h1 { font-size: clamp(4rem, 12vw, 7rem); } .heroVisual { max-width: 38rem; } .processIntro { position: static; } .sectionHead { grid-template-columns: 1fr; } .sectionHead > p:last-child { margin-top: 1.5rem; } }
-@media (max-width: 700px) { .wrap { width: min(100% - 2rem, 1440px); } .hero { padding-top: 3rem; } .heroTop span:last-child { display: none; } .heroGrid { gap: 3.5rem; } .hero h1 { font-size: clamp(3.3rem, 14vw, 5.5rem); } .heroVisual { padding-right: 0; } .founderCard { grid-template-columns: 1fr; } .founderImage { min-height: 0; height: 20rem; } .founderInfo p { min-height: 0; } .sectionNav .wrap { gap: 1.5rem; } .step summary { grid-template-columns: 2rem 1fr 1.5rem; font-size: 1.15rem; } .step > p { padding-left: 3rem; } }
+@media (max-width: 700px) { .wrap { width: min(100% - 2rem, 1440px); } .hero { padding-top: 3rem; } .heroGrid { gap: 3.5rem; } .hero h1 { font-size: clamp(3.3rem, 14vw, 5.5rem); } .heroVisual { padding-right: 0; } .founderCard { grid-template-columns: 1fr; } .founderImage { min-height: 0; height: 20rem; } .founderInfo p { min-height: 0; } .sectionNav .wrap { gap: 1.5rem; } .step summary { grid-template-columns: 2rem 1fr 1.5rem; font-size: 1.15rem; } .step > p { padding-left: 3rem; } }
 @media (prefers-reduced-motion: reduce) { .page { scroll-behavior: auto; } .image, .primaryLink, .textLink, .inlineLink, .plus { transition: none; } }
 
 /* Mobile navigation occupies its own space in the document flow. */

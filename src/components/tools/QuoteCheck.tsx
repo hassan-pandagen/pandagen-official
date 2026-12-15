@@ -51,7 +51,7 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
       <p className="text-lg font-bold">Start with your quote</p>
       <div className="mt-5">
         <label htmlFor={`${uid}-quote`} className="font-semibold">1. The price you were quoted, in US dollars</label>
-        <input id={`${uid}-quote`} inputMode="decimal" placeholder="Type an amount or pick one below" value={quote} onChange={(e) => setQuote(e.target.value)} className={input} />
+        <input id={`${uid}-quote`} inputMode="decimal" placeholder="e.g. 3,000" value={quote} onChange={(e) => setQuote(e.target.value)} className={input} />
         <div className="mt-3 flex flex-wrap gap-2">
           {AMOUNTS.map((n) => (
             <button

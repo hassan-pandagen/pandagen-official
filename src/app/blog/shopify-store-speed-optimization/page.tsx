@@ -165,13 +165,18 @@ export default function ShopifySpeedOptimizationPage() {
                     <div className="max-w-3xl mx-auto bg-white rounded-2xl shadow-sm border border-stone-200 p-6 md:p-10">
                         {/* 6 Dec 2026 (tothbot): the answer first, summarising the seven steps below in their order. */}
                         <p className="text-stone-700 leading-relaxed mb-6 text-lg font-medium" data-speakable="true">
-                            To speed up your Shopify website, measure what real shoppers experience, then work through seven fixes:
-                            list every app and script and remove what has no owner, fix how the main product or banner image
-                            loads, lazy load what starts below the fold, cut JavaScript before rearranging it, reserve space so
-                            the layout doesn&apos;t jump, serve images through Shopify&apos;s CDN at the right width, and check
-                            speed after every release. The goal is passing Core Web Vitals for real shoppers: the main content
-                            visible within 2.5 seconds, taps answered within 200 milliseconds, and layout shift of 0.1 or less.
+                            Start with real shoppers’ mobile performance. Check your homepage, a collection page and a product page, then fix the biggest bottleneck first.
                         </p>
+                        <ol className="mb-5 list-decimal space-y-2 pl-6 leading-relaxed">
+                            <li>List every app and script and remove what has no owner.</li>
+                            <li>Prioritize the main product or banner image.</li>
+                            <li>Lazy load images below the fold.</li>
+                            <li>Remove unnecessary JavaScript before rearranging it.</li>
+                            <li>Reserve space so the layout stays in place.</li>
+                            <li>Serve correctly sized images through Shopify’s CDN.</li>
+                            <li>Recheck performance after every release.</li>
+                        </ol>
+                        <p className="mb-6 leading-relaxed">For real shoppers, aim for main content within 2.5 seconds, interaction response within 200 milliseconds, and layout shift of 0.1 or less.</p>
                         <p className="text-stone-700 leading-relaxed mb-6 text-lg" data-speakable="true">
                             A slow product page or cart loses orders from shoppers you already paid to bring in. Speeding up a Shopify store starts with measuring it, not with installing a booster app and not with someone promising you a perfect score. Your homepage, a collection page, a product page, the cart and a blog post will all score differently, because each one loads a different set of theme sections, images, app scripts, analytics and things customers can click. You&apos;ll find the real bottleneck, improve the current theme where that&apos;s sensible, and decide whether a theme refresh or <Link href="/services/ecommerce" className={sourceLink}>headless storefront</Link> is justified by business requirements. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
                         </p>

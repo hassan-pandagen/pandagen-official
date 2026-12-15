@@ -34,14 +34,14 @@ const WORDPRESS_PARTS: Readonly<Record<string, [string, string]>> = {
 
 // 14 Dec 2026 (tothbot review): the redesign page swaps them for what a redesign protects.
 const REDESIGN_PARTS: Readonly<Record<string, [string, string]>> = {
-  "Backend and client portal": ["Your search listings kept", "Every URL listed first, working addresses kept, and a tested redirect for each one that changes."],
+  "Backend and client portal": ["Redirects for changed URLs", "Every URL listed first, working addresses kept, and a tested redirect for each one that changes."],
   "Bookings and payments": ["A free written check first", "We review the current site and say whether to redesign it where it is or rebuild it, before you pay anything."],
 };
 
 // 14 Dec 2026 (tothbot review): pages about leaving a site builder swap them for what the move protects.
 const PLATFORM_MOVE_PARTS: Readonly<Record<string, [string, string]>> = {
   "Backend and client portal": ["Your pages, posts and images moved", "Everything on the current site listed first, then rebuilt or copied across and checked against that list."],
-  "Bookings and payments": ["Your search listings kept", "Working addresses kept where possible, and a tested redirect for each one that changes."],
+  "Bookings and payments": ["Redirects for changed URLs", "Working addresses kept where possible, and a tested redirect for each one that changes."],
 };
 
 const SWAPS: Readonly<Record<string, Readonly<Record<string, [string, string]>>>> = {
@@ -56,7 +56,7 @@ export default function ServicePackage({ slug }: { slug: string }) {
     <section aria-labelledby="package-title" className={`${s.section} ${s.sectionAlt}`}>
       <div className={s.wrap}>
         <p className={s.eyebrow}>What your project can include</p>
-        <h2 id="package-title" className={s.heading}>One package, not a pile of add-ons.</h2>
+        <h2 id="package-title" className={s.heading}>What’s included</h2>
         <ul style={{ display: "grid", gap: 24, gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", marginTop: 32, padding: 0, listStyle: "none" }}>
           {parts.map(([title, body]) => (
             <li key={title} style={{ borderTop: "1px solid rgba(28,25,23,.16)", paddingTop: 16 }}>

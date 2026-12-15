@@ -279,20 +279,11 @@
   text-wrap: balance;
   color: #1c1917 !important;
   border-top: 1px solid rgba(28, 25, 23, 0.22);
-  padding-top: 16px;
-  margin-top: 40px !important;
+  padding-top: 12px;
+  margin-top: 36px !important;
 }
 .surface :global(main .blog-section-heading) {
   margin-bottom: 16px;
-}
-.surface :global(main .blog-section-heading)::before,
-.surface :global(main article h2[id]:not([data-blog-faq] h2))::before {
-  content: "/";
-  display: block;
-  margin-bottom: 8px;
-  font: 500 12px var(--font-sans), Arial, sans-serif;
-  letter-spacing: 0;
-  color: #ad3d0b;
 }
 .surface :global(main .blog-copy) {
   font-size: clamp(17px, 1.3vw, 19px) !important;
@@ -377,7 +368,7 @@
   .surface :global(main .blog-section-heading),
   .surface :global(main article h2[id]:not([data-blog-faq] h2)) {
     font-size: clamp(1.8rem, 8vw, 2.4rem) !important;
-    margin-top: 32px !important;
+    margin-top: 28px !important;
   }
 }
 
@@ -454,7 +445,7 @@
 .surface :global(main :is([class~="border"], [data-topic-uplink], figure, ul:has(> li[class~="border"]), div:has(> [class~="border"]:last-child), ul.space-y-3) + :is(.blog-section-heading, article h2[id]:not([data-blog-faq] h2))) {
   border-top: 0;
   padding-top: 0;
-  margin-top: 32px !important;
+  margin-top: 28px !important;
 }
 .surface :global(main:has([data-topic-uplink]) [data-related-posts]) {
   border-top: 0;

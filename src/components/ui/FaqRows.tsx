@@ -13,7 +13,7 @@ export type FaqRow = { question: string; answer: string; link?: { href: string; 
 export default function FaqRows({
   faqs,
   className = "",
-  showNumbers = true,
+  showNumbers = false,
   openFirst = false,
 }: {
   faqs: FaqRow[];
@@ -22,7 +22,7 @@ export default function FaqRows({
   openFirst?: boolean;
 }) {
   return (
-    <div className={`${styles.list} ${className}`} data-faq-list>
+    <div className={`${styles.list} ${className}`} data-faq-list data-numbered={showNumbers || undefined}>
       {faqs.map((faq, index) => (
         <details key={faq.question} className={styles.row} open={openFirst && index === 0}>
           <summary className={styles.question}>
