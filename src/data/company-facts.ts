@@ -178,7 +178,7 @@ export const COMMERCIAL: readonly Fact[] = [
  * above; change the facts there, then here, never here alone.
  */
 export const OFFER_LINE =
-    'PandaCodeGen offers WordPress websites quoted to scope and custom website builds from $1,500. There is no minimum project size. The written proposal sets the price and handover before work starts.';
+    'PandaCodeGen builds WordPress and custom websites from $1,500. WordPress repairs and speed work are quoted to scope. There is no minimum project size. The written proposal sets the price and handover before work starts.';
 
 /**
  * The company description for the Organization entity, maintained in ONE place.

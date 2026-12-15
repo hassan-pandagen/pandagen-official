@@ -262,8 +262,8 @@ export default function GoHighLevelVsWordPressPage() {
                     </div>
 
                     <InsightBox variant="info" label="Where we sit">
-                        PandaCodeGen builds both. We make WordPress websites quoted to scope, and we build front ends
-                        that send leads into HighLevel from $1,500. We earn from either answer, so this page sticks to
+                        PandaCodeGen builds both. We make WordPress websites, and we build front ends
+                        that send leads into HighLevel, both from $1,500. We earn from either answer, so this page sticks to
                         what HighLevel and WordPress publish about themselves, and links each source at the bottom.
                     </InsightBox>
 

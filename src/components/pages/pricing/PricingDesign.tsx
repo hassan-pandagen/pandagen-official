@@ -83,7 +83,7 @@ export function PricingPreview() {
     </div></section>
 
     <section id="scopes" className={s.section}><div className={s.wrap}>
-      <div className={s.sectionHead}><div><h2 className={s.heading}>Starting prices and scope</h2></div><p>These are custom-build starting prices, not instant quotes. Page count helps place a project; content, integrations, approvals and migration risk set its actual scope. WordPress work is quoted separately.</p></div>
+      <div className={s.sectionHead}><div><h2 className={s.heading}>Starting prices and scope</h2></div><p>These are starting prices, not instant quotes. Page count helps place a project; content, integrations, approvals and migration risk set its actual scope. WordPress sites start from the same prices; repairs are quoted separately.</p></div>
       <div className={s.tierList}>
         <FadeIn className={`${s.tier} ${v.tierAnchor}`} id="landing-page">
           <div><span className={s.tag}>A smaller job / One page</span><h3 className={s.tierName}>Landing page</h3></div>

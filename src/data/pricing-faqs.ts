@@ -43,7 +43,7 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "Do you have a minimum project size?",
-    a: "No. A small project is welcome. Custom website builds start at $1,500 for up to 7 pages. WordPress builds and focused improvements are quoted to their own scope. We agree the included work, price and running costs with you before starting.",
+    a: "No. A small project is welcome. Website builds start at $1,500 for up to 7 pages, on WordPress or custom. Repairs and focused improvements are quoted to their own scope. We agree the included work, price and running costs with you before starting.",
   },
   {
     q: "Which package should I start with?",

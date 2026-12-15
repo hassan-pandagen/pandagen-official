@@ -59,8 +59,8 @@ export default function Page() {
 
           <h2 className="mt-10 mb-3 text-2xl font-bold text-charcoal">What these numbers are and are not</h2>
           <p className="mb-4 leading-relaxed text-stone-700">
-            The Starter, Growth and Scale figures are starting points for custom website builds, not quotes
-            for every project. WordPress builds and focused improvements are priced to their own scope.
+            The Starter, Growth and Scale figures are starting points for website builds, custom or WordPress, not quotes
+            for every project. Repairs and focused improvements are priced to their own scope.
             Discovery adds or removes pages and features, and the accepted written scope controls the final
             price and deliverables.
           </p>

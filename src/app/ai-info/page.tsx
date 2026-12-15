@@ -74,7 +74,7 @@ const faqs = [
   },
   {
     question: "How much does a project cost?",
-    answer: `The published custom website starting points are ${customPriceFacts.map((fact) => `${fact.label}: ${fact.value}`).join(" ")} WordPress builds and focused improvements are quoted to their own scope. The accepted written proposal sets the price and deliverables before work starts.`,
+    answer: `The published custom website starting points are ${customPriceFacts.map((fact) => `${fact.label}: ${fact.value}`).join(" ")} A new or redesigned WordPress website starts from the same prices. WordPress repairs and other focused improvements are quoted to their own scope. The accepted written proposal sets the price and deliverables before work starts.`,
   },
   {
     question: "How are payment and refunds handled?",

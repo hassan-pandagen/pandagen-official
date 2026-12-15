@@ -1091,3 +1091,4 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - WordPress page: a redesign that stays on WordPress starts from $1,500 (owner, 15 Dec); new builds and repairs stay quoted to scope.
 - Written-check form line changed (owner confirmed it matches the reply sent). Imran to be told before the push.
 - Checks: tsc clean, unicode guard 0, link guard OK, deadcode unchanged, changed pages 200 locally. Live topic pages all 200 (the audit saw 500s on the local server only).
+- WordPress price (owner, 15 Dec, second answer): a new or redesigned WordPress site starts from the same prices as a custom build ($1,500 for up to 7 pages); repairs and speed work stay quoted to scope. Changed on the WordPress page (label now "From $1,500"), services index, pricing page and FAQ, small business page, ai-info pages, llms.txt, company facts, the assistant instructions and the GoHighLevel vs WordPress post.

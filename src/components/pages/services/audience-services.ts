@@ -63,7 +63,7 @@ export const audienceServices: ServicePreview[] = [
       ["Website and business system, from $10,000", "Your website plus online booking, payments, automatic emails and a staff or customer portal. We include QuickBooks sync when needed and can include small features or automations in your written scope."],
       ["Moving from Wix, Squarespace or WordPress", "We list every URL, keep the addresses that already work, and redirect each one that changes to its new page, and carry over page titles, descriptions and canonical tags. Posts and internal links move with them. At launch we change only the records the website needs, so your domain and business email keep working, and we check the redirects in Search Console afterwards."],
       ["Redesigning the website you have", "If your current platform still fits, we redesign the site where it is: new layouts, clearer service pages and working forms on WordPress, Wix or Squarespace. That starts from the same prices as a new site. If the platform doesn't fit, we rebuild it as a custom site and redirect the addresses that change. The written quote says which one we recommend and why."],
-      ["WordPress", "WordPress builds are quoted to their own scope, with the theme, plugins, hosting and who handles updates named in the quote."],
+      ["WordPress", "A WordPress website starts from the same prices as a custom one, with the theme, plugins, hosting and who handles updates named in the quote. Repairs are quoted to scope."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
     ],
     workTitle: "Websites for real businesses.", workIntro: `Two client sites we built, each around the way the business actually works. For a training school we rebuilt, A Step Above Medical: ${asam.firstMonthResult} ${asam.adBudgetNote} The website wasn't the only thing that changed.`,
@@ -82,7 +82,7 @@ export const audienceServices: ServicePreview[] = [
       ["Launch with a walkthrough", "Check the agreed pages and forms, then get access, written instructions and a live demo of your editing tasks."],
     ],
     priceTitle: "Small business website cost.", price: `From ${startingPrice("Starter")}`,
-    priceCopy: `Websites start at ${startingPrice("Starter")} (up to 7 pages), ${startingPrice("Growth")} (8 to 20 pages, with a full move and redirects for your old addresses) and ${startingPrice("Scale")}. A website with a business system (booking, payments, automatic emails and a staff portal) starts at $10,000. WordPress builds are quoted to scope. The price is fixed in writing and paid 30 / 70. If we don't deliver the signed scope, you get 100% back.`,
+    priceCopy: `Websites start at ${startingPrice("Starter")} (up to 7 pages), ${startingPrice("Growth")} (8 to 20 pages, with a full move and redirects for your old addresses) and ${startingPrice("Scale")}. A website with a business system (booking, payments, automatic emails and a staff portal) starts at $10,000. WordPress sites start from the same prices; repairs are quoted to scope. The price is fixed in writing and paid 30 / 70. If we don't deliver the signed scope, you get 100% back.`,
     scopeNotes: [["Included work", "Pages, design, content responsibilities and forms listed in the quote."], ["Your accounts", "Domain in your name; hosting arranged as agreed."], ["Your confidence", "Written instructions and a live demo of the editing tasks agreed for your site."]],
     relatedService: { name: "WordPress websites", href: "/services/wordpress" },
     costs: stackCosts,
@@ -491,7 +491,7 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["What happens if I stop the plan?", "The site stays yours and keeps working. You already hold your own copy of the code, documentation and accounts. If we host the site, hosting moves to an account in your name."],
   ],
   "small-business-website-design": [
-    ["How much does a small business website cost?", `Our websites start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full move and redirects for your old addresses, and ${startingPrice("Scale")} for larger sites. A website with booking, payments and automatic emails starts at $10,000. WordPress builds are quoted to scope. The price is fixed in writing before work starts.`],
+    ["How much does a small business website cost?", `Our websites start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full move and redirects for your old addresses, and ${startingPrice("Scale")} for larger sites. A website with booking, payments and automatic emails starts at $10,000. WordPress sites start from the same prices; repairs are quoted to scope. The price is fixed in writing before work starts.`],
     // 14 Dec 2026, Keyword Planner (US): "website developers for small business" 1,900, "website designers
     // for small business" 1,000, "average cost of website design for small business" 390, packages about 230.
     ["Are you website designers or website developers for small businesses?", "Both. We do the web design and the development: page layouts, the build, the editor you'll use and the launch. You work directly with Hassan and Imran."],
