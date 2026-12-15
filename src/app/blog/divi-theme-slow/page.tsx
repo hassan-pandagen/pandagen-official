@@ -187,7 +187,8 @@ export default function DiviThemeSlowPage() {
                             To speed up a Divi site, work in this order: switch on Divi&apos;s Performance settings,
                             shrink the largest image on each page, add caching and a CDN, then find the plugin or
                             tag that adds the most weight. On Divi 5, also check for pages that still load the Divi 4
-                            framework. Each step below names the setting, where it lives and what to test after.
+                            framework. Each step below names the setting, where it lives and what to test after. We also
+                            tested 37 live Divi home pages on December 15, 2026, and the results are further down.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Elegant Themes help pages reread December 15, 2026. Newest Divi 5 release in the update log that day: 5.20.1.
@@ -226,6 +227,7 @@ export default function DiviThemeSlowPage() {
                             { id: "divi-performance-settings", text: "Performance settings" },
                             { id: "divi-image-optimization", text: "Images" },
                             { id: "divi-cdn", text: "CDN and caching" },
+                            { id: "divi-site-scan", text: "37 Divi sites tested" },
                             { id: "should-you-keep-divi-rebuild", text: "Keep Divi or rebuild" },
                         ]}
                     />
@@ -300,7 +302,7 @@ export default function DiviThemeSlowPage() {
                     </div>
                     <BlogList
                         items={[
-                            "Find the LCP image in PageSpeed Insights. On most Divi pages it's the hero, a slider's first slide or a full-width section background.",
+                            "Find the LCP element in PageSpeed Insights before you assume it's an image. In our scan of 37 Divi home pages it was an image on 13 and text on the other 24.",
                             "Resize it before upload with a tool such as Squoosh or TinyPNG, both named in Elegant Themes' guide.",
                             "In Divi 5, check Enable Responsive Images under Theme Options > General, so WordPress serves smaller versions to phones.",
                             "Cut what loads at once. Elegant Themes' slow-loading article suggests 7 to 9 posts in a Blog module and fewer slides in a Slider.",
@@ -340,6 +342,53 @@ export default function DiviThemeSlowPage() {
                         the result with a logged-out test. Our{" "}
                         <Link href="/blog/how-to-fix-slow-wordpress" className={sourceLinkClass}>WordPress plugin audit guide</Link>{" "}
                         has the full method.
+                    </BlogText>
+
+                    {/* 15 Dec 2026: first-party scan. Raw rows and script: docs/research/datasets/divi-live-sites-2026-12/. Sites by ID only. */}
+                    <BlogHeader id="divi-site-scan">What 37 live Divi sites showed</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            We ran PageSpeed Insights on 37 live Divi home pages on December 15, 2026. Thirty-two were
+                            still on Divi 4, five passed the lab LCP target of 2.5 seconds, and PageSpeed flagged
+                            image savings of 100 KiB or more on 22. Six scored 90 or higher, and five of those six
+                            were on Divi 4, so the version alone didn&apos;t decide the result.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+                            <caption className="sr-only">PageSpeed Insights results for 37 live Divi home pages, mobile lab test, December 15, 2026</caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th className="p-4">What we checked</th>
+                                    <th className="p-4">Result (37 home pages)</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Divi version</td><td className="p-4">32 on Divi 4, 4 on Divi 5, 1 not readable</td></tr>
+                                <tr><td className="p-4 font-bold">Lab LCP within 2.5 seconds</td><td className="p-4">5 of 37. The median was about 5.0 seconds.</td></tr>
+                                <tr><td className="p-4 font-bold">CLS at 0.1 or lower</td><td className="p-4">17 of 37. Eleven were above 0.25.</td></tr>
+                                <tr><td className="p-4 font-bold">Total Blocking Time at 200 ms or lower</td><td className="p-4">17 of 37</td></tr>
+                                <tr><td className="p-4 font-bold">Image savings flagged</td><td className="p-4">100 KiB or more on 22 of 37, and 500 KiB or more on 8</td></tr>
+                                <tr><td className="p-4 font-bold">LCP element</td><td className="p-4">An image on 13 (3 of them background images), text or another element on 24</td></tr>
+                                <tr><td className="p-4 font-bold">Page weight</td><td className="p-4">Median about 2.6 MB</td></tr>
+                                <tr><td className="p-4 font-bold">Performance score</td><td className="p-4">Median 55. Six scored 90 or higher and 13 scored under 50.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        How we did it: the sites came from Elegant Themes&apos; public Divi Design Showcase posts
+                        from 2019 to 2021, and we kept the ones whose home page still loads the Divi theme today.
+                        We tested the first 38 in alphabetical order and dropped one where the test returned no
+                        result. Each home page got one mobile run through PageSpeed Insights (Lighthouse 13.8.0),
+                        which simulates a mid-range phone on a slow connection. These are showcase sites, tested
+                        once, on the home page only, so read this as 37 examples and not as a Divi average. We
+                        don&apos;t name the sites.{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/divi-live-sites-2026-12" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>The rows and the script are public</a>.
+                    </BlogText>
+                    <BlogText>
+                        What it means for you: layout shift and images were the common failures, and both are
+                        fixable without leaving Divi. Start with the image section above, then give images and
+                        embeds dimensions.
                     </BlogText>
 
                     <BlogHeader id="why-a-divi-site-can">Why is Divi slow?</BlogHeader>
