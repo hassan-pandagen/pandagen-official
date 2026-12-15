@@ -115,8 +115,6 @@ export function WordPressMigrationPreview() {
       </div>
     </div></header>
 
-    <QuotedIn />
-
     <section id="client-work" className={`${s.section} ${v.clientWork}`}><div className={s.wrap}>
       <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>01 / See the work</p><h2 className={v.narrativeTitle}>Off WordPress. Fixed in weeks.</h2></div><p>MyCustomPatches moved from an older WordPress site to a custom quote-request site (customers ask for a quote; there is no online checkout). The owner, Matt Conner, put it this way on Clutch: &ldquo;I&apos;ve had issues with wordpress and now everything is fixed.&rdquo; The changeover had no recorded downtime.</p></FadeIn>
       <div className={v.proofGrid}>
@@ -126,6 +124,8 @@ export function WordPressMigrationPreview() {
       <FadeIn className={v.ladiesReview}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Ladies 4 Jesus / Client review excerpt</p><blockquote>“I am so glad I chose to work with them.”</blockquote></div><div className={v.ladiesAttribution}><Link href="/work/ladies-4-jesus" className={v.ladiesImage}><Image src="/work/ladies-4-jesus-devotionals.png" alt="Ladies 4 Jesus devotional publishing page" width={640} height={306} sizes="(min-width: 900px) 300px, 90vw" /></Link><strong>{ladiesReview.name}</strong><span>Trustpilot, {ladiesReview.date}</span><a href={ladiesReview.href} target="_blank" rel="noopener noreferrer">Read the full review ↗</a><Link href="/work/ladies-4-jesus">See the Ladies 4 Jesus project ↗</Link></div></FadeIn>
       <FadeIn className={v.related}><Image src="/work/panda-patches.png" alt="Panda Patches storefront" width={640} height={306} sizes="200px" /><div><span className={`${s.eyebrow} ${v.eyebrow}`}>Another WordPress rebuild / Founder-affiliated</span><h3>Panda Patches</h3><p>A storefront, content editor and operations system. Panda Patches shares an owner with PandaCodeGen, so this is first-party work rather than independent client proof.</p></div><Link href="/work/panda-patches" className={s.textLink}>See the build ↗</Link></FadeIn>
     </div></section>
+
+    <QuotedIn />
 
     <section id="decision" className={`${s.section} ${v.decision}`}><div className={s.wrap}>
       <div className={v.decisionIntro}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>02 / Decide what the site needs</p><h2>Start. Improve.{" "}<br /><span>Or migrate.</span></h2></div><p>Tell us what is working and what is getting in the way. We will explain the fit and cost of each relevant option before you choose a platform.</p></div>

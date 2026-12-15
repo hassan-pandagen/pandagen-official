@@ -1082,3 +1082,12 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Checks: tsc clean, unicode guard, link guard, deadcode unchanged, FAQ schema 6/6, page 200, 27 defined terms all with a card and a jump link (checked on the dev page; glossary_guard.py itself needs a production build and was not run).
 - Check back: 12 Jan (28 days) and 15 Mar (90 days). Request indexing after the push.
 - Second-look fixes (15 Dec): byline shortened; "other meanings" line cut to one plain sentence (the customs and clothing-company examples had no source); the llms.txt FAQ now quotes Google's own words; the CSR and SSR comparison boxes removed (they repeated the cards). Title, description and card all say 27.
+
+## 15 Dec 2026 - copy audit fixes (owner approved)
+
+- Tool links: webflow-true-cost now links the quote checker beside the partner price table; website-migration-cost-2026 links the migration calculator before "Go straight to your platform". No lastModified bump (one link each).
+- Homepage and pricing FAQ say which payment split goes with which price (websites 30 / 70, systems 30 / 40 / 30).
+- Service pages: "What the proposal resolves" and "From the work archive" labels removed; the press strip moved below the client project and review; Next.js and landing page openings reworded; "redirect map" in price lines became "redirects for your old addresses"; "acceptance checks" became "the tests you will use to approve the work".
+- WordPress page: a redesign that stays on WordPress starts from $1,500 (owner, 15 Dec); new builds and repairs stay quoted to scope.
+- Written-check form line changed (owner confirmed it matches the reply sent). Imran to be told before the push.
+- Checks: tsc clean, unicode guard 0, link guard OK, deadcode unchanged, changed pages 200 locally. Live topic pages all 200 (the audit saw 500s on the local server only).

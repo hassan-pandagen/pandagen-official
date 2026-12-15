@@ -287,6 +287,11 @@ export default function WebflowTrueCostPage() {
                     <p className="-mt-3 mb-6 text-sm text-stone-600">{PARTNERS.noCountry} priced listings show no country, so the two location rows add up to {(PARTNERS.summary.us.n + PARTNERS.summary.outsideUs.n).toLocaleString("en-US")}, not {PARTNERS.priced.toLocaleString("en-US")}.{" "}
                         <a href="/resources/webflow-partner-starting-prices.csv" download className={sourceLinkClass}>Download these totals (CSV)</a> to cite or reuse them.</p>
                     <BlogText>
+                        Already have a build quote?{" "}
+                        <Link href="/tools/website-quote-check" className={sourceLinkClass}>Compare it with published Webflow partner starting prices</Link>{" "}
+                        in our free quote checker.
+                    </BlogText>
+                    <BlogText>
                         Webflow agency pricing starts higher than freelancer pricing: a median of {money(PARTNERS.summary.agency.median)}{" "}
                         against {money(PARTNERS.summary.freelancer.median)}. Partners Webflow labels Enterprise start at a median of{" "}
                         {money(PARTNERS.summary.enterprise.median)}. Across the directory, {PARTNERS.percentUnder["5000"]}% of partners

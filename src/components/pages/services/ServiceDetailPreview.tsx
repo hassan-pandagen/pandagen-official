@@ -80,7 +80,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
 
   const details = (<>
       <div className={v.detail}>
-        <FadeIn className={v.detailHead}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>What the proposal resolves</p><h3>{service.detailsTitle}</h3></div><p>{service.detailsIntro}</p></FadeIn>
+        <FadeIn className={v.detailHead}><div><h3>{service.detailsTitle}</h3></div><p>{service.detailsIntro}</p></FadeIn>
         <div className={v.detailRows}>{service.details.map(([title, body]) => <div className={v.detailRow} key={title}><h4>{title}</h4><p>{body}</p></div>)}</div>
       </div>
   </>);
@@ -118,14 +118,12 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
             </figcaption>
           </figure>
         ) : (
-          <figure className={v.heroVisual}><div className={v.imageBar}><span className={v.dots} aria-hidden="true"><i/><i/><i/></span><span>{service.slug === "ai-seo" ? "Panda Patches / Search Console" : "From the work archive"}</span></div><div className={annotations.imageFrame}>{service.slug === "ai-seo" ? <SearchConsoleChartPreview priority summary /> : <Image src={service.image} alt={service.imageAlt} width={1912} height={914} sizes="(min-width: 1051px) 50vw, 100vw" priority />}{imageAnnotation && <CmsPreviewMarkers src={service.image} annotation={imageAnnotation} />}</div><figcaption>{service.imageCaption}{imageAnnotation && <CmsPreviewLegend src={service.image} annotation={imageAnnotation} />}</figcaption><ServicePreviewEnlarge src={service.image} alt={service.imageAlt} /></figure>
+          <figure className={v.heroVisual}><div className={v.imageBar}><span className={v.dots} aria-hidden="true"><i/><i/><i/></span>{service.slug === "ai-seo" && <span>Panda Patches / Search Console</span>}</div><div className={annotations.imageFrame}>{service.slug === "ai-seo" ? <SearchConsoleChartPreview priority summary /> : <Image src={service.image} alt={service.imageAlt} width={1912} height={914} sizes="(min-width: 1051px) 50vw, 100vw" priority />}{imageAnnotation && <CmsPreviewMarkers src={service.image} annotation={imageAnnotation} />}</div><figcaption>{service.imageCaption}{imageAnnotation && <CmsPreviewLegend src={service.image} annotation={imageAnnotation} />}</figcaption><ServicePreviewEnlarge src={service.image} alt={service.imageAlt} /></figure>
         )}
       </div>
     </div></header>
 
     {isMedical && <MedicalServiceProof />}
-
-    <QuotedIn />
 
     {service.slug === "ai-seo" && <AsamServiceEvidence />}
 
@@ -171,6 +169,9 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
         <p className={v.caveat}>{service.changes.note}</p>
       </FadeIn>}
     </div></section>
+
+    {/* 15 Dec 2026, owner: press mentions sit below the client project and review. */}
+    <QuotedIn />
 
     <section id="review" className={`${s.section} ${v.reviewSection}`}><div className={s.wrap}>
       <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.problemTitle} /></h2></div><p>{service.problemIntro}</p></FadeIn>

@@ -355,6 +355,12 @@ export default function WebsiteMigrationCostPage() {
                         </InsightBox>
                     </div>
 
+                    <BlogText>
+                        Know your page, post and product counts? Our free{" "}
+                        <Link href="/tools/website-migration-calculator" className="font-semibold text-cognac underline underline-offset-4 hover:text-charcoal">website migration calculator</Link>{" "}
+                        shows what has to move, how many old links need redirecting and a starting price.
+                    </BlogText>
+
                     <BlogHeader id="which-platform">Go straight to your platform</BlogHeader>
                     <BlogText>
                         The rest of this page is the shared method. If you already know which platform you are leaving,

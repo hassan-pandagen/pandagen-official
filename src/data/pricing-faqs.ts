@@ -55,7 +55,7 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "When do I pay?",
-    a: "Usually 30% to start and 70% when the work is delivered. We can agree a different split in writing. Your quote also states the currency, any tax, when payments are due, and what happens if the project pauses or is cancelled.",
+    a: "Websites are usually paid 30% to start and 70% when the work is delivered. Business systems are paid 30 / 40 / 30: 30% to start, 40% when you can review the working system, and the last 30% after a live test. We can agree a different split in writing. Your quote also states the currency, any tax, when payments are due, and what happens if the project pauses or is cancelled.",
   },
   {
     q: "Can I pay for my website in monthly installments?",

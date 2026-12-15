@@ -268,7 +268,7 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                       </h2>
                       <p id="quote-modal-description" className="mt-3 text-sm leading-6 text-stone-600">
                         {writtenCheck
-                          ? "We’ll take a look and get back to you to talk through what might help."
+                          ? "Send your website or tell us one job your team still does by hand. Hassan or Imran will email you with what we’d check first."
                           : "A new website, a change to an existing one, or a question. Your message goes directly to Hassan and Imran."}
                       </p>
                     </div>
