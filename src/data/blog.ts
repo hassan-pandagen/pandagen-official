@@ -1336,7 +1336,7 @@ export const blogPosts: BlogPost[] = [
     title: "Divi Speed Optimization: Why Divi Is Slow and What to Fix",
     excerpt: "Speed up Divi 4 or Divi 5: the Performance settings to check, image and CDN steps, how to find a slow plugin, and when a rebuild makes sense.",
     category: "WordPress",
-    readTime: "9 min",
+    readTime: "10 min",
     date: "Apr 8",
     author: "Hassan",
     role: "Lead Engineer",
