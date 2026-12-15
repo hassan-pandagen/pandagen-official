@@ -84,7 +84,7 @@ const articleSchema = {
             articleSection: "WordPress",
             inLanguage: "en-US",
             wordCount: 2330,
-            timeRequired: "PT10M",
+            timeRequired: "PT12M",
             about: [
                 { "@type": "Thing", name: "Divi", sameAs: ["https://www.elegantthemes.com/gallery/divi/"] },
                 { "@type": "Organization", name: "Elegant Themes", sameAs: ["https://www.elegantthemes.com"] },
@@ -203,7 +203,7 @@ export default function DiviThemeSlowPage() {
                         name="Hassan Jamal"
                         role="Co-founder and Lead Engineer"
                         postId="divi-theme-slow" published="2026-04-08"
-                        readTime="10 min read"
+                        readTime="12 min read"
                         bio="Hassan works on measured WordPress migrations, performance diagnostics, and testable delivery criteria."
                     />
 
