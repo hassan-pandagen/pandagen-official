@@ -1081,3 +1081,4 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Read time 12 min on the page and the card (was 24).
 - Checks: tsc clean, unicode guard, link guard, deadcode unchanged, FAQ schema 6/6, page 200, 27 defined terms all with a card and a jump link (checked on the dev page; glossary_guard.py itself needs a production build and was not run).
 - Check back: 12 Jan (28 days) and 15 Mar (90 days). Request indexing after the push.
+- Second-look fixes (15 Dec): byline shortened; "other meanings" line cut to one plain sentence (the customs and clothing-company examples had no source); the llms.txt FAQ now quotes Google's own words; the CSR and SSR comparison boxes removed (they repeated the cards). Title, description and card all say 27.

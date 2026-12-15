@@ -6,7 +6,7 @@ import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogHighlight, BlogAuthor, ComparisonGrid } from "@/components/ui/BlogStyles";
+import { BlogHighlight, BlogAuthor } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
@@ -311,12 +311,12 @@ export default function GlossaryPage() {
               AEO (answer engine optimization) is the work of making a page easy for AI answer engines such as ChatGPT, Perplexity and Google&apos;s AI Overviews to find, read and quote. This glossary defines {TERMS.length} AI search, rendering, structured data and web performance terms in plain English, with sources.
             </p>
             <p className="text-sm text-stone-500 leading-relaxed mb-6 max-w-2xl">
-              AEO has other meanings elsewhere, such as Authorised Economic Operator in customs and the clothing company American Eagle Outfitters. On this page it means answer engine optimization.
+              AEO has other meanings elsewhere. On this page it means answer engine optimization.
             </p>
             <BlogAuthor
               postId="aeo-web-performance-glossary" published="2026-07-16"
               readTime="12 min read"
-              bio="Hassan builds custom Next.js sites engineered to be fast for people and readable by AI search."
+              bio="Hassan builds Next.js sites and writes about page speed and AI search."
               linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
             />
               </div>
@@ -361,12 +361,6 @@ export default function GlossaryPage() {
                 {TERMS.filter(t => t.group === group).map(t => (
                   <Term key={t.id} id={t.id} question={t.q} />
                 ))}
-                {group === "Rendering & Crawlability" && (
-                  <ComparisonGrid
-                    left={{ label: "CSR: test this", items: ["Important content may need JavaScript", "Rendering support varies by crawler", "Errors can hide rendered content", "The first HTML may be incomplete"] }}
-                    right={{ label: "SSR: check this", items: ["Important content can arrive in the HTML", "Less dependence on crawler rendering", "Still needs correct status codes and markup", "Still no indexing guarantee"] }}
-                  />
-                )}
               </div>
             </div>
           ))}
