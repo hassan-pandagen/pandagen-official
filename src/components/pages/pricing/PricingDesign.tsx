@@ -101,7 +101,7 @@ export function PricingPreview() {
       })}</div>
       {/* 14 Nov 2026, Imran's brief: a fourth option, set apart from the website tiers.
           21 Nov 2026, Imran's decisions: from $10,000. */}
-      <FadeIn className={`${s.tier} ${v.tierAnchor}`} id="systems" style={{ marginTop: 28, border: "1px solid #1C1917", backgroundColor: "#F4F2EE", padding: "28px 24px" }}>
+      <FadeIn className={`${s.tier} ${v.tierAnchor} ${v.systemCard}`} id="systems" style={{ marginTop: 28, padding: "28px 24px" }}>
         <div><span className={s.tag}>Custom workflows and portals</span><h3 className={s.tierName}>Website + operations system</h3></div>
         <div><p className={s.tierBody}>{systemOffer.replace(`From ${systemPrice}. `, "")} Pay 30 / 40 / 30, with the last 30% after a live booking test.</p><p className={s.tierMeta}><Link href="/work/a-step-above-medical" className={s.textLink}>See the training system we built ↗</Link></p></div>
         <div><p className={s.tierPrice}><PriceAmount value={systemPrice} /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p><CalModalButton fallbackHref={CAL_BOOKING_URL} className={s.button}>Book a workflow call</CalModalButton></div>

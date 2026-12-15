@@ -38,3 +38,21 @@
 .startingPrices strong { color: #ffb889; white-space: nowrap; }
 .startingPrices a:hover span { text-decoration: underline; text-underline-offset: 4px; }
 .startingPrices a:focus-visible { outline: 2px solid #ffb889; outline-offset: 4px; }
+
+/* 15 Dec 2026: the system offer lifts on hover like the three path cards above.
+   `translate` is used so it doesn't fight the reveal animation's `transform`. */
+.systemCard.systemCard {
+  border: 1px solid #1c1917;
+  background: #f4f2ee;
+  transition: opacity .5s ease-out, transform .5s ease-out, translate .25s, box-shadow .25s, background-color .25s, border-color .25s;
+}
+.systemCard.systemCard:hover, .systemCard.systemCard:focus-within {
+  background: #fff;
+  border-color: #ad3d0b;
+  translate: 0 -7px;
+  box-shadow: inset 0 4px #ad3d0b, 0 18px 25px rgb(28 25 23 / .1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .systemCard { transition: none; }
+  .systemCard:hover, .systemCard:focus-within { translate: none; }
+}
