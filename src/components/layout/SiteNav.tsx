@@ -34,6 +34,7 @@ const ACCENT = T.accent; // logo dot and hover only; fills below use INK
 // together. Each group now starts with a rule and a bold heading in the text
 // accent, which keeps AA contrast on the paper background.
 const HEADING = T.accentText;
+const MENU_LINK = "text-[#1C1917] decoration-[max(1.5px,0.05em)] underline-offset-[0.14em] hover:text-[#87300A] hover:underline focus-visible:text-[#87300A] focus-visible:underline active:underline";
 const GROUP_HEADING = "mb-4 border-t border-[#1C1917]/25 pt-4 text-[13px] font-bold uppercase tracking-[0.14em]";
 const PAPER = T.paper;
 
@@ -322,7 +323,7 @@ export default function SiteNav() {
       >
         <div className="mx-auto grid w-full max-w-[1280px] gap-8 border border-[#1C1917] bg-[#EBE9E4] px-5 pb-7 pt-5 shadow-[0_26px_80px_rgba(0,0,0,.25)] transition-transform duration-300 motion-reduce:transition-none sm:px-8 lg:grid-cols-12 lg:gap-7" style={{ transform: open ? "scale(1)" : "scale(.97)" }}>
           <div className="flex items-center justify-between border-b border-[#1C1917]/25 pb-4 lg:col-span-12">
-            <Link prefetch={false} href="/" onClick={() => close(false)} className="text-[19px]" style={{ color: INK, fontFamily: "Zodiak, Georgia, serif", fontWeight: 700 }}>
+            <Link prefetch={false} href="/" onClick={() => close(false)} className={`${MENU_LINK} text-[19px]`} style={{ fontFamily: "Zodiak, Georgia, serif", fontWeight: 700 }}>
               PandaCodeGen<span style={{ color: ACCENT }}>.</span>
             </Link>
             <button
@@ -354,8 +355,8 @@ export default function SiteNav() {
                     prefetch={open ? null : false}
                     onClick={() => close(false)}
                     aria-current={pathname === l.href ? "page" : undefined}
-                    className="inline-block text-[44px] leading-[1.08] tracking-[-0.02em] no-underline transition-colors hover:text-[#AD3D0B] md:text-[64px]"
-                    style={{ color: INK, fontFamily: "Zodiak, Georgia, serif", fontWeight: 700, textDecoration: "none" }}
+                    className={`${MENU_LINK} inline-block text-[44px] leading-[1.08] tracking-[-0.02em] md:text-[64px]`}
+                    style={{ fontFamily: "Zodiak, Georgia, serif", fontWeight: 700 }}
                   >
                     {l.name}
                   </Link>
@@ -386,12 +387,12 @@ export default function SiteNav() {
               </p>
               <ul className="space-y-2">
                 <li>
-                  <a href="mailto:info@pandacodegen.com" style={{ color: INK }}>
+                  <a href="mailto:info@pandacodegen.com" className={MENU_LINK}>
                     info@pandacodegen.com
                   </a>
                 </li>
                 <li>
-                  <a href={`tel:${PHONE.e164}`} style={{ color: INK }}>
+                  <a href={`tel:${PHONE.e164}`} className={MENU_LINK}>
                     {PHONE.display}
                   </a>
                 </li>
@@ -428,7 +429,7 @@ export default function SiteNav() {
                     className="h-auto w-full motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-[1.03]"
                   />
                   <span
-                    className="absolute bottom-2 left-2 px-2 py-1 text-[12px]"
+                    className="absolute bottom-2 left-2 px-2 py-1 text-[12px] underline-offset-2 group-hover:underline group-focus-visible:underline group-active:underline"
                     style={{ backgroundColor: "rgba(235,233,228,0.92)", color: INK }}
                   >
                     {s.name}
@@ -474,7 +475,7 @@ function MenuGroup({
       <ul className="space-y-2">
         {links.map((l) => (
           <li key={l.href + l.name}>
-            <Link prefetch={active ? null : false} href={l.href} onClick={onPick} style={{ color: INK }} className="hover:text-[#AD3D0B]">
+            <Link prefetch={active ? null : false} href={l.href} onClick={onPick} className={MENU_LINK}>
               {l.name}{l.note && <span className="block text-[11px]" style={{ color: QUIET }}>{l.note}</span>}
             </Link>
           </li>
