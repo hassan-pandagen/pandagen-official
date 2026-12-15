@@ -90,7 +90,7 @@ const company = [
 const shots = [
   { src: "/work/ladies-4-jesus.png", name: "Ladies 4 Jesus", href: "/work/ladies-4-jesus" },
   { src: "/work/emblematic-studio.png", name: "Emblematic Studio", href: "/work/emblematic-studio" },
-  { src: "/work/mycustompatches.png", name: "MyCustomPatches", href: "/work/mycustompatches" },
+  { src: "/work/a-step-above-medical-preview-homepage.png", name: "A Step Above Medical", href: "/work/a-step-above-medical" },
 ];
 
 const workProjects = [
