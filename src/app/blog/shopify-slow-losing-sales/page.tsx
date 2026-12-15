@@ -172,9 +172,13 @@ export default function ShopifySlowLosingSalesPage() {
                             take minutes and need no developer. Go in this order. The early ones are the quickest to
                             confirm or rule out, and speed comes last because it&apos;s the slowest to prove.
                         </BlogText>
+                        <BlogText>
+                            Do one thing today before any of them: place a test order on a phone, and confirm
+                            that your payment and shipping settings still work.
+                        </BlogText>
                     </div>
                     <ol className="mb-8 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li><strong>Tracking and consent.</strong> Compare paid orders in Shopify admin with the purchases your ad platform and analytics report for the same dates. A new cookie banner, a removed pixel or a changed attribution setting can make sales look lower when the orders are still there.</li>
+                        <li><strong>Tracking and consent.</strong> Compare paid orders on the Orders page in Shopify admin with the purchases your analytics and ad platforms report for the same dates. A new cookie banner, a removed pixel or a changed attribution setting can make sales look lower when the orders are still there.</li>
                         <li><strong>Price, shipping and discounts.</strong> Look for a price rise, a new shipping rate, a free-shipping threshold that moved, a discount that ended, or a change to returns or payment methods.</li>
                         <li><strong>Traffic mix.</strong> Check sessions by source. A paused campaign, a new ad audience or less email traffic changes who arrives, and the store average moves even when every group buys at the same rate as before.</li>
                         <li><strong>Stock and products.</strong> A best seller that sold out, a variant that was hidden or a collection that was reordered can remove the orders on its own.</li>
@@ -182,29 +186,47 @@ export default function ShopifySlowLosingSalesPage() {
                         <li><strong>Speed.</strong> If the first five are clean, check whether the pages that sell got slower for real visitors. The section on speed below shows where to look.</li>
                     </ol>
                     <BlogText>
-                        Season, holidays and what competitors are doing move sales too, so compare with the same
-                        weeks last year where you can. The{" "}
+                        The{" "}
                         <Link href="/blog/shopify-store-speed-optimization#before-you-blame-speed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify conversion drop checklist</Link>{" "}
                         has the longer version of this list.
                     </BlogText>
 
+                    <h3 className="mb-4 mt-8 text-xl font-bold text-charcoal">Compare with the same weeks last year</h3>
+                    <BlogText>
+                        Sales move with the season on their own. Put this period next to the same weeks last
+                        year, and check whether a holiday, a sale or a big promotion fell on different dates. A
+                        month that looks bad against last month can be normal against last year.
+                    </BlogText>
+
+                    <h3 id="slow-decline" className="mb-4 mt-8 text-xl font-bold text-charcoal">If sales are declining slowly</h3>
+                    <BlogText>
+                        A slow decline or a plateau rarely has a single date to investigate, so look at trends
+                        over six to twelve months. Three are worth charting: the share of orders that come from
+                        returning customers, how long customers wait between orders, and how much of your traffic
+                        comes from one source. A store that leans on one ad channel or one best seller slows down
+                        when that one thing does.
+                    </BlogText>
+
                     <BlogHeader id="check-tracking-first">Check your measurement first: a drop can be a tracking change</BlogHeader>
                     <BlogText>
-                        Count orders where the money lands. Shopify admin records paid orders, and an ad platform
-                        records only the purchases it was told about. If admin orders held steady and reported
-                        purchases fell, you have a tracking problem to fix and no sales were lost.
+                        Treat the paid orders on the Orders page in Shopify admin as the true count. Analytics
+                        and ad platforms record only the visits and purchases they&apos;re allowed to track. If
+                        paid orders held steady and reported purchases fell, you have a tracking problem to fix
+                        and no sales were lost. On Shopify the usual causes are a new consent banner, a blocked
+                        or removed pixel, an uninstalled app that used to send the events, or a changed
+                        attribution setting.
                     </BlogText>
                     <BlogText>
-                        An example from the founders&apos; own store. Panda Patches is owned by PandaCodeGen
+                        Here&apos;s what that comparison looks like. Panda Patches is owned by PandaCodeGen
                         co-founder Imran Raza Ladhani, so this is founder-affiliated and isn&apos;t independent
-                        client proof. It&apos;s a custom store where every payment happens on a page hosted by
-                        Square or PayPal. From November 10 to December 9, 2026 it had 149 paid orders, and its
-                        server sent a Purchase event to Meta for all 149. A browser pixel can&apos;t see a payment
-                        made on another company&apos;s page, so a store that relied on one could report fewer
-                        purchases than it took. The counts and method are in{" "}
+                        client proof. It isn&apos;t a Shopify store either, but the method is the same: count
+                        paid orders in the store&apos;s own records, then count what the ad platform received.
+                        From November 10 to December 9, 2026 (UTC, paid orders only) the store had 149 paid
+                        orders, and its server sent a Purchase event to Meta for all 149. The counts and method
+                        are in{" "}
                         <Link href="/blog/meta-conversions-api-setup-cost#example" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the 149-order example</Link>,
                         and <Link href="/blog/fix-meta-ad-tracking-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">checking ad tracking against actual orders</Link>{" "}
-                        explains how to run the same comparison.
+                        explains how to run it on your store.
                     </BlogText>
 
                     <BlogHeader id="find-the-funnel-step">Find the funnel step that lost orders</BlogHeader>
@@ -229,8 +251,9 @@ export default function ShopifySlowLosingSalesPage() {
                     <BlogText>
                         A store average can fall while every group of shoppers buys at the same rate as before,
                         because the mix of groups changed. Cut the report these six ways and see whether the drop
-                        sits in one of them. Note which attribution model you&apos;re reading too. Shopify offers
-                        five and uses last non-direct click by default, and each gives credit to channels differently.
+                        sits in one of them. Note which attribution model you&apos;re reading too. Shopify&apos;s
+                        help page on measuring marketing performance lists five and names last non-direct click
+                        as the default, and each gives credit to channels differently.
                     </BlogText>
                     <BlogList
                         items={[
@@ -309,23 +332,13 @@ export default function ShopifySlowLosingSalesPage() {
 
                     <BlogHeader id="shopify-speed-payback">Will the fix pay for itself?</BlogHeader>
                     <BlogText>
-                        Before you pay for a fix, work out how much extra profit it has to earn. Count only the
-                        visits to the pages you plan to change, and use your own order rate and margin. Here&apos;s
-                        an example with made-up numbers.
-                    </BlogText>
-                    <BlogText>
-                        Suppose your store gets 18,400 visits a month from mobile shoppers who land on product
-                        pages from paid social. Say 1.42% of those visits lead to an order, the average order is $38
-                        and 41% of each sale is left after variable costs. The fix costs $2,400 upfront and $180 a
-                        month to run. If the order rate rises by 0.15 percentage points to 1.57%, the store gets
-                        about 28 extra orders and clears about $250 a month after running costs. Payback takes about
-                        9.6 months.
-                    </BlogText>
-                    <BlogText>
-                        Now the bad case. The lift is only 0.08 percentage points, the upfront cost runs 40% over
-                        and running costs reach $360 a month. The store loses about $131 a month and never earns
-                        back the spend. A fix with no lift at all costs $4,560 in year one. Run all three cases
-                        with your numbers, and you&apos;ll see which input decides the answer.
+                        Before you pay for a fix, work out how much extra profit it has to earn, and run a bad
+                        case next to the good one. A made-up example: 18,400 monthly visits to the pages you
+                        plan to change, a 1.42% order rate, a $38 average order, 41% left after variable costs,
+                        and a fix that costs $2,400 upfront and $180 a month. A lift of 0.15 percentage points
+                        clears about $250 a month and pays back in about 9.6 months. If the lift is 0.08 points,
+                        the upfront cost runs 40% over and running costs double, the store loses about $131 a
+                        month and never earns the spend back. The worksheet runs both cases with your numbers.
                     </BlogText>
                     <p className="mb-8">
                         <a
@@ -360,9 +373,7 @@ export default function ShopifySlowLosingSalesPage() {
                     <BlogText>
                         We look at a store the way this guide describes: orders against tracking, the funnel step
                         that dropped, and the apps and scripts on the pages that sell. Most stores need a cleanup,
-                        and we say so. When speed work is in scope, the proposal names the pages and the test
-                        profile, and a 90-plus Lighthouse score on those pages is a delivery target. It isn&apos;t a
-                        promise about rankings, traffic or revenue. See what a{" "}
+                        and we say so. See what a{" "}
                         <Link href="/services/shopify" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify developer</Link>{" "}
                         from our team covers, and the fixed prices on our{" "}
                         <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link>.
