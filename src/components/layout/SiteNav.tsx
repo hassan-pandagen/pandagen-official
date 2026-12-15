@@ -261,7 +261,7 @@ export default function SiteNav() {
                 {link.name}<span aria-hidden="true" className={`text-[10px] transition-transform duration-200 ${activeDropdown === link.name ? "rotate-180" : ""}`}>⌄</span>
               </button>
             ) : (
-              <Link key={link.href} href={link.href} aria-current={pathname === link.href ? "page" : undefined} className={`px-3 py-3 text-[14px] font-semibold transition-colors hover:text-[#AD3D0B] focus-visible:text-[#AD3D0B] ${pathname === link.href ? "text-[#AD3D0B]" : "text-[#1C1917]"}`}>{link.name}</Link>
+              <Link key={link.href} href={link.href} aria-current={pathname === link.href ? "page" : undefined} onMouseEnter={() => setActiveDropdown(null)} onFocus={() => setActiveDropdown(null)} className={`px-3 py-3 text-[14px] font-semibold transition-colors hover:text-[#AD3D0B] focus-visible:text-[#AD3D0B] ${pathname === link.href ? "text-[#AD3D0B]" : "text-[#1C1917]"}`}>{link.name}</Link>
             ))}
           </nav>
           <div className="flex shrink-0 items-center gap-1 min-[380px]:gap-2 xl:ml-auto">
