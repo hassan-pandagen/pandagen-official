@@ -5,11 +5,11 @@ import { alternatesFor } from "@/lib/i18n/config";
 
 export const metadata: Metadata = {
     title: { absolute: "Website & Online Store Pricing | PandaCodeGen" },
-    description: "Custom websites and online stores start at $1,500. WordPress sites are quoted to scope. The final work and price are agreed in writing before we start.",
+    description: "WordPress and custom websites start at $1,500 for up to 7 pages. Repairs are quoted separately. The final work and price are agreed in writing before we start.",
     alternates: alternatesFor("pricing", "en"),
     openGraph: {
         title: "Website & Online Store Pricing | PandaCodeGen",
-        description: "Custom builds have published starting prices from $1,500. WordPress websites are quoted to scope; the final price is agreed in writing.",
+        description: "WordPress and custom websites have published starting prices from $1,500. Repairs are quoted separately; the final price is agreed in writing.",
         url: "https://www.pandacodegen.com/pricing",
         type: "website",
         images: [ogImageForPath("/pricing")],
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Website & Online Store Pricing | PandaCodeGen",
-        description: "Custom builds have published starting prices from $1,500. WordPress websites are quoted to scope; the final price is agreed in writing.",
+        description: "WordPress and custom websites have published starting prices from $1,500. Repairs are quoted separately; the final price is agreed in writing.",
     },
 };
 
@@ -46,7 +46,7 @@ const pageSchema = {
             "@id": "https://www.pandacodegen.com/pricing#webpage",
             "url": "https://www.pandacodegen.com/pricing",
             "name": "Website & Online Store Pricing | PandaCodeGen",
-            "description": "Custom website and online store builds with published starting prices from $1,500. WordPress websites are quoted to scope; the written proposal sets the final price.",
+            "description": "WordPress and custom website and online store builds with published starting prices from $1,500. Repairs are quoted separately; the written proposal sets the final price.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "inLanguage": "en-US"
         },

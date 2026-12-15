@@ -84,7 +84,7 @@ export const homeFaqs = [
   },
   {
     q: "Do you have a minimum project size?",
-    a: "No. A small site or a focused improvement is welcome. Custom website builds start at $1,500 for up to 7 pages. If WordPress is the right fit, we can build on WordPress too, and quote that work to its own scope. We agree the price and what is included in writing before work starts.",
+    a: "No. A small site or a focused improvement is welcome. Website builds start at $1,500 for up to 7 pages. If WordPress is the right fit, we can build on WordPress too, from the same starting price. Repairs are quoted to their own scope. We agree the price and what is included in writing before work starts.",
   },
   {
     q: "How much does WordPress to Next.js migration cost?",

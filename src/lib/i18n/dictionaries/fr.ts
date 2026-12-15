@@ -46,7 +46,7 @@ const fr: Dictionary = {
       title: "Des sites web et des systèmes de gestion qui réduisent",
       titleAccent: "le travail manuel.",
       lead:
-        "Travaillez directement avec Hassan et Imran sur un site web, un portail client ou un flux de travail connecté, conçu autour de votre activité. Réunissez réservations, paiements et tâches administratives, avec un périmètre convenu, des coûts de fonctionnement clairs et un code sur mesure qui vous appartient. Sites sur mesure à partir de 1 500 $ ; WordPress chiffré selon le périmètre.",
+        "Travaillez directement avec Hassan et Imran sur un site web, un portail client ou un flux de travail connecté, conçu autour de votre activité. Réunissez réservations, paiements et tâches administratives, avec un périmètre convenu, des coûts de fonctionnement clairs et un code sur mesure qui vous appartient. Sites sur mesure et sites WordPress à partir de 1 500 $.",
     },
     heroActions: {
       system: "Voir le système de formation",
@@ -493,7 +493,7 @@ const fr: Dictionary = {
     meta: {
       title: "Tarifs et périmètre de création de sites | PandaCodeGen",
       description:
-        "Sites sur mesure dès 1 500 $. Sites WordPress et améliorations chiffrés selon le périmètre. Prix et prestations convenus par écrit avant les travaux.",
+        "Sites sur mesure et sites WordPress dès 1 500 $. Réparations et améliorations chiffrées selon le périmètre. Prix et prestations convenus par écrit avant les travaux.",
     },
     hero: {
       eyebrow: "Clarté contractuelle",
@@ -503,7 +503,7 @@ const fr: Dictionary = {
         "Choisissez le forfait de départ le plus proche, puis ajoutez ou retirez des pages et des fonctionnalités dans un devis écrit. Une structure de paiement courante est 30 % au démarrage et 70 % au jalon de livraison défini dans les conditions de projet acceptées ; un autre échéancier écrit peut être convenu pour un projet particulier.",
     },
     summary:
-      "Un site sur mesure démarre à 1 500 USD pour Starter, 3 500 USD pour Growth ou 5 000 USD pour Scale. Le contenu, les fonctions et les intégrations déterminent le devis ; une petite boutique peut relever de Starter. Les sites WordPress et les améliorations ciblées sont chiffrés séparément. Nous fixons le prix et les livrables avant de commencer. Tout ajout nécessite votre accord écrit sur le travail et son prix. La maintenance et le référencement mensuels restent facultatifs.",
+      "Un site sur mesure démarre à 1 500 USD pour Starter, 3 500 USD pour Growth ou 5 000 USD pour Scale. Le contenu, les fonctions et les intégrations déterminent le devis ; une petite boutique peut relever de Starter. Les mêmes tarifs de départ s’appliquent aux sites WordPress. Les réparations et les améliorations ciblées sont chiffrées séparément. Nous fixons le prix et les livrables avant de commencer. Tout ajout nécessite votre accord écrit sur le travail et son prix. La maintenance et le référencement mensuels restent facultatifs.",
     tiersHeading: "Exemples de forfaits de départ",
     currencyNote:
       "Montants indiqués en dollars américains (USD). La devise, les taxes et les échéances figurent dans les conditions de projet acceptées.",

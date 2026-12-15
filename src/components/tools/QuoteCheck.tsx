@@ -115,7 +115,7 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
           <div className="rounded-xl border border-cognac/40 bg-cognac/5 p-5">
             <h3 className="font-bold">PandaCodeGen custom build, {own.plan}</h3>
             <p className="mt-2 leading-7">
-              Our published starting price for a custom site of {sizeLabel} is <strong>{usd(own.fromUsd)}</strong>. WordPress sites and larger projects are quoted to scope.{" "}
+              Our published starting price for a WordPress or custom site of {sizeLabel} is <strong>{usd(own.fromUsd)}</strong>. Repairs and larger projects are quoted to scope.{" "}
               <Link href="/pricing" className="underline">See what each plan includes</Link>.
             </p>
           </div>

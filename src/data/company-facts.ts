@@ -124,7 +124,7 @@ export const COMMERCIAL: readonly Fact[] = [
     // deliberately NOT published, because top-nextjs-agencies-2026 decided in
     // July not to treat third-party Clutch numbers as fixed facts. The fact
     // about ourselves needs no such maintenance.
-    { label: 'Minimum project size', value: 'None. A single landing page on a website you already have starts at $500. Custom website builds start at the published Starter price of $1,500. WordPress builds and focused improvements are quoted to their own scope; the written proposal sets the price before work starts.' },
+    { label: 'Minimum project size', value: 'None. A single landing page on a website you already have starts at $500. WordPress and custom website builds start at the published Starter price of $1,500. Repairs and focused improvements are quoted to their own scope; the written proposal sets the price before work starts.' },
     // 10 Sep 2026: Starter gained the content editor. It previously read "built
     // and updated by us, no CMS", which was honest but was the single most
     // common reason a small buyer hesitated: it reads as a dependency. Two buyer

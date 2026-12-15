@@ -52,7 +52,7 @@ export default function Page() {
           />
           <ReferenceIntro
             title="PandaCodeGen Pricing and Guarantees"
-            purpose="Published custom-build starting prices, individually scoped WordPress work, payment structure, refund terms, the performance acceptance target and handover. Starting prices are not quotes."
+            purpose="Published starting prices for WordPress and custom websites, payment structure, refund terms, the performance acceptance target and handover. Starting prices are not quotes."
             verified={COMMERCIAL_FACTS_VERIFIED}
           />
           <FactTable facts={COMMERCIAL} caption="PandaCodeGen commercial terms: starting prices, payment structure, refunds, performance acceptance and ownership." />

@@ -46,7 +46,7 @@ const de: Dictionary = {
       title: "Websites und Business-Systeme, die",
       titleAccent: "manuelle Arbeit sparen.",
       lead:
-        "Arbeiten Sie direkt mit Hassan und Imran an einer Website, einem Kundenportal oder einem verbundenen Arbeitsablauf, der zu Ihrem Unternehmen passt. Bündeln Sie Buchungen, Zahlungen und die tägliche Verwaltung, mit vereinbartem Umfang, klaren laufenden Kosten und individuellem Code, der Ihnen gehört. Individuelle Websites ab 1.500 $; WordPress nach Umfang.",
+        "Arbeiten Sie direkt mit Hassan und Imran an einer Website, einem Kundenportal oder einem verbundenen Arbeitsablauf, der zu Ihrem Unternehmen passt. Bündeln Sie Buchungen, Zahlungen und die tägliche Verwaltung, mit vereinbartem Umfang, klaren laufenden Kosten und individuellem Code, der Ihnen gehört. Individuelle und WordPress-Websites ab 1.500 $.",
     },
     heroActions: {
       system: "Das Schulungssystem ansehen",
@@ -493,7 +493,7 @@ const de: Dictionary = {
     meta: {
       title: "Preise und Leistungsumfang für Websites | PandaCodeGen",
       description:
-        "Individuelle Websites ab 1.500 $. WordPress und Verbesserungen nach Umfang. Preis und Leistungen werden vor Arbeitsbeginn schriftlich vereinbart.",
+        "WordPress- und individuelle Websites ab 1.500 $. Reparaturen und Verbesserungen nach Umfang. Preis und Leistungen werden vor Arbeitsbeginn schriftlich vereinbart.",
     },
     hero: {
       eyebrow: "Vertragliche Klarheit",
@@ -503,7 +503,7 @@ const de: Dictionary = {
         "Wählen Sie das nächstgelegene Startpaket und ergänzen oder streichen Sie Seiten und Funktionen in einem schriftlichen Angebot. Eine übliche Zahlungsstruktur sind 30 % zum Projektstart und 70 % zum Liefermeilenstein, der in den angenommenen Projektbedingungen definiert ist; für ein bestimmtes Projekt kann ein anderer schriftlicher Zahlungsplan vereinbart werden.",
     },
     summary:
-      "Individuelle Websites und Onlineshops von PandaCodeGen beginnen bei 1.500 $ (Starter), 3.500 $ (Growth) und ab 5.000 $ (Scale). WordPress-Websites und gezielte Verbesserungen werden nach ihrem jeweiligen Umfang angeboten. Alles Größere wird nach einem Gespräch kalkuliert. Der Preis steht fest, sobald der schriftliche Umfang vereinbart ist. Änderungen des Umfangs und Preises benötigen vorab Ihre schriftliche Freigabe. Es gibt keine Mindestprojektgröße. Eine übliche Zahlungsstruktur ist 30 % zum Start und 70 % beim Liefermeilenstein; die angenommenen Bedingungen legen den Zahlungsplan fest. Code, Designdateien und Konten gehören am Ende Ihnen. Monatliche Leistungen wie KI-SEO oder laufender Support sind optional und werden separat kalkuliert. Der Preis hängt von der Menge an Inhalten, den Integrationen und dem ab, was ohne Bruch übernommen werden muss, nicht von der Seitenzahl allein. Ihr schriftliches Angebot nennt den genauen Betrag.",
+      "Individuelle Websites und Onlineshops von PandaCodeGen beginnen bei 1.500 $ (Starter), 3.500 $ (Growth) und ab 5.000 $ (Scale). Für WordPress-Websites gelten dieselben Einstiegspreise. Reparaturen und gezielte Verbesserungen werden nach ihrem jeweiligen Umfang angeboten. Alles Größere wird nach einem Gespräch kalkuliert. Der Preis steht fest, sobald der schriftliche Umfang vereinbart ist. Änderungen des Umfangs und Preises benötigen vorab Ihre schriftliche Freigabe. Es gibt keine Mindestprojektgröße. Eine übliche Zahlungsstruktur ist 30 % zum Start und 70 % beim Liefermeilenstein; die angenommenen Bedingungen legen den Zahlungsplan fest. Code, Designdateien und Konten gehören am Ende Ihnen. Monatliche Leistungen wie KI-SEO oder laufender Support sind optional und werden separat kalkuliert. Der Preis hängt von der Menge an Inhalten, den Integrationen und dem ab, was ohne Bruch übernommen werden muss, nicht von der Seitenzahl allein. Ihr schriftliches Angebot nennt den genauen Betrag.",
     tiersHeading: "Beispielhafte Startpakete",
     currencyNote:
       "Alle Beträge in US-Dollar (USD). Währung, Steuern und Fälligkeiten werden in den angenommenen Projektbedingungen festgehalten.",
