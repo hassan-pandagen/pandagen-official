@@ -1,6 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -14,7 +14,6 @@ import ArticleJumpLinks from "@/components/blog/ArticleJumpLinks";
 import MoveOffer from "@/components/blog/MoveOffer";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
-const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
 
 const postId = "divi-theme-slow";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
@@ -551,23 +550,11 @@ export default function DiviThemeSlowPage() {
                         <li><a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Google Search Central: page experience and ranking limits</a></li>
                     </ul>
 
-                    <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
-                        <h2 className="mb-3 font-serif text-3xl">Need help with your Divi website?</h2>
-                        <p className="mb-6 leading-relaxed text-stone-300">
-                            We&apos;ll test your main pages, check the Performance settings, images, plugins and
-                            modules, and tell you whether a cleanup is enough or a lighter rebuild makes sense. You
-                            get the findings and the scope before you choose.
-                        </p>
-                        <p className="mb-6 leading-relaxed text-stone-300">
-                            If you want to keep WordPress, explore our{" "}
-                            <Link href="/services/wordpress" className="font-semibold text-orange-300 underline underline-offset-4">WordPress website design and repairs</Link>{" "}
-                            for a focused fix or redesign.
-                        </p>
-                        <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white transition-colors hover:bg-cognac/90">
-                            Book a 15-min call <ArrowRight className="h-4 w-4" />
-                        </CalModalButton>
-                    </section>
+                    <BlogText>
+                        Want to keep WordPress? Our{" "}
+                        <Link href="/services/wordpress" className="font-semibold text-cognac underline underline-offset-4">WordPress website design and repairs</Link>{" "}
+                        service covers a focused fix or a redesign.
+                    </BlogText>
 
                 </article>
 
