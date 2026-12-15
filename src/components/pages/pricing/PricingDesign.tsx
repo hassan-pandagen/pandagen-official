@@ -111,7 +111,7 @@ export function PricingPreview() {
     </div></section>
 
     <section id="quote" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
-      <div className={s.sectionHead}><div><h2 className={s.heading}>What goes in your quote</h2></div><p>Your proposal lists the deliverables, exclusions, payment dates, third-party fees and acceptance checks. Comparing a cheaper quote? <Link href="/blog/cheap-web-developer" className="underline">Ask these 11 questions before you pay a deposit</Link>.</p></div>
+      <div className={s.sectionHead}><div><h2 className={s.heading}>What goes in your quote</h2></div><p>Your proposal lists the deliverables, exclusions, payment dates, third-party fees and the tests you'll use to sign off the work. Comparing a cheaper quote? <Link href="/blog/cheap-web-developer" className="underline">Ask these 11 questions before you pay a deposit</Link>.</p></div>
       <div className={s.numberGrid}>
         <div className={s.numberItem}><span className={s.eyebrow}>Before work</span><strong>Scope.</strong><p>We list pages, content, integrations, responsibilities and what is outside the build.</p></div>
         <div className={s.numberItem}><span className={s.eyebrow}>Before handover</span><strong>Checks.</strong><p>We test the agreed pages, forms and connections, and record the speed checks before handover.</p><details className={v.measurement}><summary>How we measure performance</summary><p>{fact("Performance acceptance")}</p></details></div>

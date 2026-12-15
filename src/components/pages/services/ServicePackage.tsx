@@ -66,8 +66,11 @@ export default function ServicePackage({ slug }: { slug: string }) {
           ))}
         </ul>
         <p style={{ marginTop: 28, maxWidth: 820, fontSize: 16, lineHeight: 1.65, color: "#44403c" }}>
-          {/* 14 Dec 2026 (owner): a website alone does not cost $10,000; the portal, bookings and payments are what make it a system. */}
-          A website starts at $1,500. Add a client portal, bookings or payments and it becomes a business system, from $10,000. Fixed
+          {/* 14 Dec 2026 (owner): a website alone does not cost $10,000; the portal, bookings and payments are what make it a system.
+              15 Dec 2026: reworded so one payment link or one change does not read as a $10,000 job. */}
+          Websites start at $1,500. A full system that connects bookings, payments and automatic emails with a staff or customer
+          portal starts at $10,000. If you only need one change to your current site, tell us what it is and we&apos;ll price that
+          work separately. Fixed
           price in writing before work starts. Websites are paid 30 / 70; business systems 30 / 40 / 30, with the last 30% after a live
           test. If we fail to deliver your signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Free support after launch: 15 days on the $1,500 website, 30 days on
           everything else. Your accounts are in your name.

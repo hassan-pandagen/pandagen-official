@@ -131,7 +131,8 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
                 Fixed price in writing · Pay in stages · US Eastern hours · No mandatory retainer
               </p>
               <p className="mt-3 text-[14px]" style={{ color: QUIET }}>
-                Website and business systems from <PriceAmount value="$10,000" />, paid 30 / 40 / 30. Custom websites from <PriceAmount value="$1,500" />, paid 30 / 70.
+                <span className="block">Website and business systems from <PriceAmount value="$10,000" />, paid 30 / 40 / 30.</span>
+                <span className="block">Custom websites from <PriceAmount value="$1,500" />, paid 30 / 70.</span>
               </p>
 
             </div>
