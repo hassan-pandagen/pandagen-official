@@ -37,7 +37,7 @@ export default function WebsiteChecklist({ children }: { children: ReactNode }) 
         {children}
         <div className="max-w-[34rem] self-end lg:col-span-5">
           <p className="text-[17px] leading-[1.6]" style={{ color: T.body }}>
-            Tick what happens in your business. Two or more is time and customers your website could be saving you.
+            Tick the tasks that take up your team’s time. Pick even one and you can ask us for a free written check.
           </p>
           <p className="mt-3 text-sm font-semibold tabular-nums" role="status" style={{ fontFamily: MONO, color: T.accentText }}>
             {selected.length} of {CHECKLIST.length} selected

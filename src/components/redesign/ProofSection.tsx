@@ -236,14 +236,13 @@ export default function ProofSection() {
             </div>
             <div>
             <p className="text-[20px] font-semibold" style={{ color: T.ink }}>
-              Panda Patches is owned by a PandaCodeGen co-founder.
+              Our co-founder Imran Raza Ladhani owns and runs Panda Patches.
             </p>
             <p className="mt-2 text-[15px] leading-[1.6]" style={{ color: T.body }}>
-              We built its platform but hold no ownership stake. It is presented as operating experience, not as an
-              independent client endorsement.
+              PandaCodeGen built and maintains the storefront and the system his team uses to manage quotes, payments and production. The two businesses share a founder. PandaCodeGen holds no stake in the store.
             </p>
             <Link href="/work" className="proof-records-link mt-4 inline-flex items-center gap-2 border-b border-transparent pb-1 text-[15px] font-medium" style={{ color: T.ink }}>
-              See the project records <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              Explore the projects <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             </div>
           </div>

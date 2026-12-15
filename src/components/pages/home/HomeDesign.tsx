@@ -163,7 +163,7 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
       <SelectedWork />
       <div className="mx-auto w-full max-w-[1440px] px-6 pb-8 md:px-10">
               <p className="max-w-[48rem] text-[14px] leading-[1.6]" style={{ color: BODY }}>
-                Our own store, Panda Patches, averaged {usdWhole(monthlyAiAverage)} a month in revenue attributed to
+                Panda Patches, our co-founder Imran’s store, averaged {usdWhole(monthlyAiAverage)} a month in revenue attributed to
                 ChatGPT, Claude, Perplexity and other AI assistants from {monthly.averageLabel}, with no ad spend on
                 those referrals.{" "}
                 <Link href="/blog/ai-referral-revenue-2026" className="underline underline-offset-4" style={{ color: ACCENT }}>

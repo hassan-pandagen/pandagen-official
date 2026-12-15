@@ -190,7 +190,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog/aeo-web-performance-glossary" },
   keywords: [
     "aeo glossary", "what is aeo", "aeo meaning", "geo vs aeo", "what is answer engine optimization", "csr vs ssr",
-    "core web vitals explained", "query fan out", "ai crawlers gptbot claudebot", "semantic triples seo",
+    "core web vitals explained",
+    "query fan out",
+    "ai crawlers gptbot claudebot",
+    "semantic triples seo",
     "web performance glossary", "ai search glossary",
   ],
   robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },

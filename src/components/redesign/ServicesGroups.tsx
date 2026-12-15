@@ -61,7 +61,7 @@ export default function ServicesGroups() {
           Find your kind of project.
         </h2>
         <p data-home-summary className="mt-5 max-w-[56rem] text-[18px] leading-relaxed" style={{ color: T.body }}>
-          PandaCodeGen builds websites, online stores and business systems that connect your customers to the people and processes behind your business. Start with what you want to improve.
+          Choose what you want customers to do on your website. We can improve a single step, like requesting a quote, or connect the whole process from booking to payment and follow-up.
         </p>
         <div className="mt-8 grid gap-4 lg:grid-cols-3">
           {GROUPS.map(({ title, icon: Icon, featured, body, links, more }) => (

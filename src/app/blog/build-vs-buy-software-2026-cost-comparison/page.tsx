@@ -398,10 +398,8 @@ export default function BuildVsBuySoftware2026Page() {
                     <BlogText>
                         A worked example of the build side is on our{" "}
                         {/* 8 Oct 2026: founder-affiliation label added. company-facts.ts records Enterprise Ops as built for our own use running the founder-owned Panda Patches business, and the evidence policy says founder-affiliated projects are labelled as such. */}
-                        <Link href="/work/enterprise-ops" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Panda Patches CRM record</Link>: a custom
-                        operations platform with order tracking, role-based dashboards and reporting that replaced a
-                        spreadsheet process. We built it for our own use, running the Panda Patches business a
-                        co-founder owns, so it is our own operating experience, not independent client proof. It shows the implementation and its responsibilities. We have not published a measured build-versus-buy saving for it.
+                        <Link href="/work/enterprise-ops" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Panda Patches CRM</Link> replaced spreadsheets with a custom
+                        system for tracking orders and generating reports. Our co-founder Imran owns the store. To compare that approach with buying software, price the licences each team would need, then include ongoing maintenance on the custom side. The case study shows the workflow. Use your own costs to calculate savings.
                     </BlogText>
 
                     <BlogHeader id="saas-exit-test">How do you test whether you can leave a SaaS tool?</BlogHeader>

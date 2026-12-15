@@ -30,23 +30,23 @@ export const metadata: Metadata = {
 const pageFaqs: { question: string; answer: string }[] = [
     {
         question: "How did you handle URLs and search visibility during the WordPress move?",
-        answer: "We inventoried the existing paths, mapped them to the rebuilt pages and added redirects where paths changed. The project record reports no ranking losses in the 30 days of post-launch Search Console monitoring. That observation has a defined window; it is not a guarantee about future rankings. An earlier URL-count claim has been withdrawn after an owner correction.",
+        answer: "We matched old addresses to the new pages, added redirects for changed links and monitored Google Search Console for 30 days after launch. We recorded no ranking losses during that window.",
     },
     {
-        question: "What made the rebuilt site faster than the WordPress original?",
-        answer: "The performance figures for this project are withdrawn pending reconciliation, so we do not claim a measured speed improvement. The rebuild removed WordPress plugin dependencies and uses Next.js image handling and page rendering, but those implementation choices alone do not establish a before-and-after result.",
+        question: "What changed in how the site loads?",
+        answer: "We replaced the WordPress plugins with Next.js page rendering and image handling. To measure the difference on your site, we can test the same pages on mobile and desktop before and after launch. The original test records here don’t support a reliable speed comparison.",
     },
     {
         question: "How does the hosting model differ from managed WordPress?",
-        answer: "The specific hosting figures for this project are retired: no invoices were kept and the client does not recall the amount. The original managed WordPress stack was replaced by a Next.js deployment on Vercel with Cloudflare. We do not have a verified traffic split or hosting-cost comparison for this project.",
+        answer: "We moved the site from managed WordPress hosting to Next.js on Vercel with Cloudflare. If you’re planning a similar move, send us your current hosting bill and traffic figures. We can compare the costs for your site, including any paid services you’ll still need.",
     },
     {
         question: "Was there any downtime during the migration?",
-        answer: "The project record reports zero downtime at cutover. The new site was prepared on staging while the WordPress site stayed live, then switched over after QA. We have no separate visitor-level timing measurement to quote.",
+        answer: "We recorded zero downtime at cutover. We kept the WordPress site live while we built and tested the new site on a separate address, then switched traffic over once the checks passed.",
     },
     {
         question: "What happens to the quote forms and file uploads after migration?",
-        answer: "Quote forms use React Hook Form and Zod validation with Web3Forms for delivery; customer design uploads use Cloudinary. We have not published a measured before-and-after form reliability result.",
+        answer: "Customers can request a quote and attach their artwork. The form checks the details they enter before sending the enquiry through Web3Forms. Cloudinary handles the design files.",
     },
 ];
 
@@ -57,7 +57,7 @@ const caseStudySchema = {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/work/mycustompatches#article",
             "headline": "MyCustomPatches: Off WordPress in About 22 Days",
-            "description": "A decade-old WordPress ecommerce site migrated to a custom Next.js build in about 22 days, with 13 distinct templates and zero downtime recorded at cutover. The earlier URL count was withdrawn after an owner correction.",
+            "description": "A decade-old WordPress ecommerce site migrated to a custom Next.js build in about 22 days, with 13 distinct templates and zero downtime recorded at cutover.",
             "image": ogImageUrlForPath("/work/mycustompatches"),
             "datePublished": "2026-03-04T00:00:00Z",
             "dateModified": "2026-09-28T00:00:00Z",

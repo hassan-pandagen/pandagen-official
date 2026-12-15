@@ -56,7 +56,7 @@ export default function Page() {
           />
           <ReferenceIntro
             title="PandaCodeGen Project Evidence"
-            purpose="Every published project, its relationship to PandaCodeGen, and what is and is not claimed about each. Founder-owned properties are labelled as such and are not presented as independent client proof."
+            purpose="Explore what we built, how each project works and which results we measured. We identify client projects, founder-owned businesses and demonstration sites separately."
             verified={FACTS_VERIFIED}
           />
           <OfferLine />

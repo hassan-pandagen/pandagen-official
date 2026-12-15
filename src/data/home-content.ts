@@ -3,7 +3,7 @@ import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 import { SITE_URL } from "@/lib/i18n/config";
 
 export const HOME_HEADLINE = ["The system behind", "your website."] as const;
-export const HOME_INTRO = "Bookings, payments, reminders, follow-ups and a client portal, built around how your business already works, on a website made to be found by Google and AI search. Work directly with Hassan and Imran, with a fixed price in writing and your accounts in your name.";
+export const HOME_INTRO = "We build websites people can find through Google and AI search. Customers can book, pay and check progress in a portal. Your team gets the details, and the system sends reminders and follow-ups. Work directly with Hassan and Imran, with a fixed price in writing and your accounts in your name.";
 
 const trainingProject = MIGRATION_PROJECT_DETAILS.aStepAboveMedical;
 const systemOffer = COMMERCIAL.find(({ label }) => label === "Website + operations system");
@@ -34,7 +34,7 @@ Custom websites start at ${startingPrice("Starter")}. [See pricing and what's in
 - [Online store development (Shopify and custom)](${SITE_URL}/services/ecommerce)
 - [AI SEO and generative engine optimization](${SITE_URL}/services/ai-seo)
 
-Every build includes the AI-search setup: answer-first pages, structured data and an llms.txt file.
+Every build includes the AI-search setup: clear answers to customer questions, structured data and an llms.txt file.
 
 ## Monthly plans (optional)
 
@@ -57,7 +57,7 @@ ${trainingProject.firstMonthResult} ${trainingProject.adBudgetNote}
 
 ## More about PandaCodeGen
 
-- [How we measured AI referral revenue for our own store, Panda Patches](${SITE_URL}/blog/ai-referral-revenue-2026)
+- [How we measured AI referral revenue for Panda Patches, our co-founder’s store](${SITE_URL}/blog/ai-referral-revenue-2026)
 - [Portfolio and client projects](${SITE_URL}/work)
 - [Company facts and sources](${SITE_URL}/ai-info)
 - [Talk to the founders](${SITE_URL}/contact): info@pandacodegen.com. The first step is a free written check or a 15-minute call.

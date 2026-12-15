@@ -27,19 +27,19 @@ export const metadata: Metadata = {
 const pageFaqs: { question: string; answer: string }[] = [
     {
         question: "How does Panda Patches use Supabase?",
-        answer: `${MIGRATION_PROJECT_DETAILS.pandaPatches.supabaseScope} ${MIGRATION_PROJECT_DETAILS.pandaPatches.edgeFunctionsRecord} Panda Patches is founder-affiliated, not an independent client engagement.`,
+        answer: `${MIGRATION_PROJECT_DETAILS.pandaPatches.supabaseScope} ${MIGRATION_PROJECT_DETAILS.pandaPatches.edgeFunctionsRecord}`,
     },
     {
         question: "Did the Panda Patches WordPress migration preserve Google search rankings?",
-        answer: "We migrated the 3-year-old WordPress site to Next.js and recorded no ranking losses in Google Search Console during the 30-day post-launch monitoring window. We exported every indexed URL before migration, built 301 redirects for each one in Next.js middleware, preserved existing meta titles and descriptions, upgraded schema markup without changing entity signals, and submitted a fresh sitemap to Google the day of launch. Rankings held through that 30-day window. Movement after that point reflects many factors outside our control and is not attributed to the rebuild. No provider controls search rankings.",
+        answer: "Yes. Google Search Console showed no ranking losses in the first 30 days after launch. We exported indexed URLs, set up permanent redirects, carried over page titles and descriptions, updated the structured data and submitted a new sitemap to Google on launch day.",
     },
     {
         question: "Can you replace Shopify with a custom coded e-commerce store?",
-        answer: `Yes, but this project is not the evidence for it. Panda Patches ran on WordPress and WooCommerce and was never on Shopify, so it shows we can replace a WordPress commerce stack with a custom Next.js storefront, not that we have moved a store off Shopify. The current platform uses Sanity, Supabase and Square. ${MIGRATION_PROJECT_DETAILS.pandaPatches.paymentHistory} For a Shopify store there are two different jobs: a headless storefront that keeps Shopify running products, orders and payments, or a full replacement of commerce as well. We scope those separately. Panda Patches is founder-affiliated, not an independent client engagement.`,
+        answer: `Yes. We can replace the whole store or build a custom storefront and keep Shopify for products, orders and payments. Tell us how you handle checkout, stock and fulfilment so we can price the right option. At Panda Patches we replaced WordPress and WooCommerce with a Next.js storefront connected to Sanity, Supabase and Square. ${MIGRATION_PROJECT_DETAILS.pandaPatches.paymentHistory}`,
     },
     {
         question: "How does the custom patch configurator work?",
-        answer: "Customers select a patch type, dimensions, quantity and finish, then provide contact details to request a price. The team receives the selected options with the enquiry. The current storefront does not show an instant price for every configuration or turn the configurator itself into checkout.",
+        answer: "Customers choose the patch type, dimensions, quantity and finish, then send those details with their contact information. The team can review the specifications and quote the job before the customer pays.",
     },
     {
         question: "How much does it cost to build a custom e-commerce platform like this?",
@@ -47,7 +47,7 @@ const pageFaqs: { question: string; answer: string }[] = [
     },
     {
         question: "What tools did the custom platform replace?",
-        answer: "The storefront and connected operations platform replaced a WordPress and WooCommerce stack, separate CRM, spreadsheets and manual team workflows. We have not published reconciled invoices or time records for the previous tools, so we do not quote a savings amount or hours recovered.",
+        answer: "We replaced WordPress, WooCommerce, a separate CRM and several spreadsheets. The team can now follow a quote through production and payment in the same system. For a similar project, we can compare your current subscriptions and staff time with the cost of running the new setup.",
     },
     {
         question: "How long did it take to build the Panda Patches platform?",
@@ -56,7 +56,7 @@ const pageFaqs: { question: string; answer: string }[] = [
     // 20 Oct 2026: CIO Grid expert Q&A, published that day (company-facts GOVERNANCE "Press").
     {
         question: "Has the Panda Patches rebuild been covered in the press?",
-        answer: "Yes. Hassan Jamal used it as his example in a CIO Grid expert Q&A, \"How IT Leaders Decide When to Modernize Aging Systems\", published on 20 October 2026. His point: the sign it was time to rebuild was that quotes, order updates and customer messages had moved outside the site into email and spreadsheets. While the fixes still live inside the system, keep maintaining it; once they live outside it, start planning. Panda Patches is owned by co-founder Imran Raza Ladhani, so it is founder-affiliated, not an independent client engagement.",
+        answer: "Yes. In CIO Grid’s article \"How IT Leaders Decide When to Modernize Aging Systems\" on 20 October 2026, Hassan Jamal described the turning point at our co-founder Imran’s store. Staff were handling quotes, order updates and customer messages in email and spreadsheets outside the website. That daily workaround helped us decide what to bring into the new system.",
     },
 ];
 

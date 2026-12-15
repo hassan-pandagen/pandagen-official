@@ -16,7 +16,7 @@ export const BUYER_QUESTIONS = [
     { id: 'ai-information', q: 'What information goes into your AI tools?', a: answer(PROJECT_PRACTICES, 'Information and AI tools') },
     { id: 'project-security', q: 'How will we agree access and security for our project?', a: answer(PROJECT_PRACTICES, 'Access and security requirements') },
     { id: 'review-evidence', q: 'Can I see a security review of your work?', a: answer(PROJECT_PRACTICES, 'Security review evidence') },
-    { id: 'handover', q: 'What if we change developers or someone on your team is unavailable?', a: answer(PROJECT_PRACTICES, 'Continuity and handover') },
+    { id: 'handover', q: 'Who finishes my project if one of the founders is unavailable?', a: answer(PROJECT_PRACTICES, 'Continuity and handover') },
     { id: 'hosting-transfer', q: 'Can the hosting move into my own account?', a: answer(PROJECT_PRACTICES, 'Hosting transfer') },
     { id: 'support', q: 'What support is included after launch?', a: answer(COMMERCIAL, 'Post-launch support') },
 ] as const;

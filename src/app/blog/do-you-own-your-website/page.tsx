@@ -430,16 +430,10 @@ export default function DoYouOwnYourWebsitePage() {
 
                     <BlogHeader>Refunds and incomplete work need separate language</BlogHeader>
                     <BlogText>
-                        The owner-approved refund intent permits repayment of the full amount when PandaCodeGen fails
-                        to deliver the signed contractual scope under the agreement&apos;s acceptance and remedy process. It is not an
-                        unconditional change-of-mind promise. The contract should state the refundable amount,
-                        cancellation treatment, approval process, timing, and what happens to work in progress.
+                        If PandaCodeGen fails to deliver the work in your signed agreement, we refund 100% of the fees paid for that work. Your agreement explains how to check delivery, what we can put right and how cancellation works if you change your mind.
                     </BlogText>
                     <BlogText>
-                        The client keeps its own content and materials. Unpaid or incomplete project code does not
-                        automatically transfer merely because a refund occurs; the accepted terms must say what is
-                        returned, deleted, retained, or licensed. An approved refund is subject to the public processing
-                        window of up to 10 to 12 business days.
+                        You keep your content, data, brand assets and accounts. A full refund leaves the rights to unpaid or refunded custom work with PandaCodeGen. We normally aim to start an approved refund within 4 to 5 business days. Your bank or payment provider handles settlement, which can take up to 10 to 12 business days.
                     </BlogText>
 
                     <BlogHeader>One question to ask before you sign</BlogHeader>

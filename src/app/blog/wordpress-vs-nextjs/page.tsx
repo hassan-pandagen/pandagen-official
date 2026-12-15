@@ -409,10 +409,9 @@ export default function WordPressVsNextJsPage() {
                         that genuinely need changing. Then we check the new pages and monitor Google Search Console.
                     </BlogText>
                     <BlogText>
-                        We cannot promise that rankings will never move. Google's
+                        Google’s
                         <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline"> migration guidance</a> explains
-                        that changes can cause temporary fluctuations while pages are processed. Our job is to protect
-                        what already works and fix the technical weaknesses that justified the rebuild.
+                        that rankings can fluctuate while Google processes the changes. We check that your old links reach the right pages and monitor Search Console after launch for pages Google can no longer find.
                     </BlogText>
                     <BlogList items={[
                         "Record existing pages, search settings, links and important customer journeys.",

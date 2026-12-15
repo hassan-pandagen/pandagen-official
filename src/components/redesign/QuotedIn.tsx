@@ -23,7 +23,7 @@ export function QuotedIn({ detailed = false }: { detailed?: boolean }) {
               </li>
             ))}
           </ul>
-          <p className="mt-4 text-sm leading-relaxed">Hassan answers expert-source questions from publications. Editors selected these answers. We paid for none of these mentions.</p>
+          <p className="mt-4 text-sm leading-relaxed">Editors at these publications chose to quote Hassan on software and business decisions. All mentions were unpaid.</p>
         </div>
       </aside>
     );

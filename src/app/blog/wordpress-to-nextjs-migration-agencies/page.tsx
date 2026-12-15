@@ -14,7 +14,7 @@ const link = (key: string, text: string) => <a href={spec(key).source} target="_
 export default function Page() {
   return <StackGuide id={id}>
     <p><strong>Few agencies publish a price for moving a WordPress site to Next.js. Of the five we checked on their own pages, three do: eSEOspace from $3,000, INSYNC from €8,000 net and Social Animal from $15,000. Webvello and Lucky Media publish none. PandaCodeGen publishes its prices too, from $1,500.</strong> The gaps between those numbers mostly come from scope, so compare what each one includes before you compare totals.</p>
-    <p>We are one of the agencies in this comparison, so we say where we fit and where we don&apos;t. Everything about the others comes from their own pages, read in {asOf("competitor-socialanimal-migration")}. Prices are starting prices, not quotes, and they change, so check the source before you rely on one.</p>
+    <p>We’ve included our own agency, PandaCodeGen. You can compare our prices, migration process and client work with the other providers below. Everything about the others comes from their own pages, read in {asOf("competitor-socialanimal-migration")}. Prices are starting prices, not quotes, and they change, so check the source before you rely on one.</p>
 
     <h2>Who migrates WordPress to Next.js, and what do they say it costs?</h2>
     <GuideTable caption={`WordPress to Next.js migration, as each agency describes it on its own page, ${asOf("competitor-socialanimal-migration")}`} headers={["Agency", "What its own page says", "Published starting price"]} rows={[
@@ -54,6 +54,6 @@ export default function Page() {
     </ul>
 
     <h2>Where we fit</h2>
-    <p>We publish our prices because most buyers can&apos;t get a number from anyone else until after a sales call. Starter from $1,500 covers up to 7 pages with a content editor, Growth from $3,500 covers 8 to 20 pages with a full migration and a redirect map, and Scale from $5,000 covers larger sites. The price is fixed once the written scope is agreed. Read what moves in <Link href="/services/wordpress-migration">our WordPress migration service</Link>, the <Link href="/blog/website-migration-cost-2026">migration cost guide</Link>, or compare the platforms in <Link href="/blog/wordpress-vs-nextjs">WordPress vs Next.js</Link>. If you want a price for your own site, <Link href="/contact">send us its address</Link>.</p>
+    <p>Here’s how we price a WordPress move. Starter from $1,500 covers up to 7 pages with a content editor, Growth from $3,500 covers 8 to 20 pages with a full migration and redirects for old links, and Scale from $5,000 covers larger sites. The price is fixed once the written scope is agreed. Read what moves in <Link href="/services/wordpress-migration">our WordPress migration service</Link>, the <Link href="/blog/website-migration-cost-2026">migration cost guide</Link>, or compare the platforms in <Link href="/blog/wordpress-vs-nextjs">WordPress vs Next.js</Link>. If you want a price for your own site, <Link href="/contact">send us its address</Link>.</p>
   </StackGuide>;
 }

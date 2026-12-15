@@ -11,7 +11,7 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
-import { NOT_A_FIT } from "@/data/company-facts";
+import { PROJECT_OPTIONS } from "@/data/company-facts";
 import { requiredMetric } from "@/data/case-study-facts";
 import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 
@@ -598,11 +598,10 @@ export default function TopNextjsAgenciesPage() {
                             "A 90-plus promise should name which pages, on phone and desktop, tested three times, and say what happens if it is missed.",
                         ]}
                     />
-                    {/* 4 Dec 2026 (tothbot listicle review): our own exclusions, from the owner-approved NOT_A_FIT list. No exclusions are written for other agencies. */}
                     <BlogText>
-                        <strong>Where PandaCodeGen is not the right fit:</strong>
+                        <strong>Planning a project with PandaCodeGen</strong>
                     </BlogText>
-                    <BlogList items={[...NOT_A_FIT]} />
+                    <BlogList items={[...PROJECT_OPTIONS]} />
                     <BlogText>
                         The people who would do the work are named on the{" "}
                         <Link href="/about" className={sourceLinkClass}>PandaCodeGen team page</Link>, and delivered

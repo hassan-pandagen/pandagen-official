@@ -83,7 +83,7 @@ export const WORDPRESS_HOST_MIGRATION = "We move existing WordPress websites bet
 // 13 Oct 2026, owner: what kinds of tools we build for a business's own website. Every
 // type named here exists in shipped work (Panda Patches configurator, calculator, file
 // tools and AI generator; Cal.com booking; quote forms into the CRM).
-const INTERACTIVE_TOOLS = `We build interactive tools that sit on a business's own website: price and quote calculators tied to your real prices, product configurators, file viewers and converters, colour and product matchers, booking and lead forms that feed your CRM, and AI generators that turn a description into a draft image or text. Where it suits the tool, it runs in the visitor's browser, so their files are not uploaded. A tool can end in a price, a quote or a booking, and each one is quoted to scope like any custom work. The working example is the six free tools we built for Panda Patches, a founder-owned store: ${MIGRATION_PROJECT_DETAILS.pandaPatches.tools.replace(/^The store also runs six free tools we built: /, '')} AI generators are billed per use by the model provider. For example, ${MIGRATION_PROJECT_DETAILS.pandaPatches.aiGeneratorCost}`;
+const INTERACTIVE_TOOLS = `We build interactive tools that sit on a business's own website: price and quote calculators tied to your real prices, product configurators, file viewers and converters, colour and product matchers, booking and lead forms that feed your CRM, and AI generators that turn a description into a draft image or text. Where it suits the tool, it runs in the visitor's browser, so their files are not uploaded. A tool can end in a price, a quote or a booking, and we price it around the calculations and connections you need. The working example is the six free tools we built for Panda Patches, a founder-owned store: ${MIGRATION_PROJECT_DETAILS.pandaPatches.tools.replace(/^The store also runs six free tools we built: /, '')} AI generators are billed per use by the model provider. For example, ${MIGRATION_PROJECT_DETAILS.pandaPatches.aiGeneratorCost}`;
 
 export const SERVICES: readonly Fact[] = [
     { label: 'AI search measurement', value: 'We distinguish citations, business-name mentions, website visits and enquiries or sales. The agreed reports and repeatable buyer-question checks use dated observations and consistent comparison periods. Referral tracking has gaps; impressions and citations are not visits or revenue. The measurement guide is /blog/ai-search-visibility-tracking.' },
@@ -98,10 +98,10 @@ export const SERVICES: readonly Fact[] = [
     // Supabase sentence added 3 Oct 2026 at the owner's direction.
     { label: 'Build stack', value: 'WordPress for suitable website projects. Custom builds use Next.js, with Sanity as the CMS where a project needs editorial workflows. Every build that uses Sanity includes training on Sanity Studio for your team and written documentation for it. We also build the databases, logins and file storage a project needs, usually on Supabase, or on MongoDB or another database if you have a preference. The platform, licences and ongoing responsibilities are agreed in the proposal.' },
     // 14 Dec 2026, owner: AI automation is its own service page. Proof is work already published here.
-    { label: 'AI automation, chatbots and assistants', value: 'We build AI chatbots for websites, custom AI assistants that answer from a business\'s own guides and records, workflow automation, and connectors (MCP servers) for Claude and ChatGPT. We run our own: the assistant on pandacodegen.com runs on Claude, and Website Cost Check is listed in Claude\'s and ChatGPT\'s app directories. Quoted to scope after a free written check. The service page is /services/ai-automation.' },
+    { label: 'AI automation, chatbots and assistants', value: 'We build AI chatbots for websites, custom AI assistants that answer from a business\'s own guides and records, workflow automation, and connectors (MCP servers) for Claude and ChatGPT. We run our own: the assistant on pandacodegen.com runs on Claude, and Website Cost Check is listed in Claude\'s and ChatGPT\'s app directories. We give you a price after a free written check of the job and the tools it needs. The service page is /services/ai-automation.' },
     // 14 Dec 2026: two new service pages.
     { label: 'Shopify', value: 'Shopify store setup, theme design and redesign, speed repair, and moves to Shopify from WooCommerce or WordPress. Service page: https://www.pandacodegen.com/services/shopify' },
-    { label: 'Landing pages', value: 'Landing page design for ads, launches and single offers: one page built around one action, with the form tested before launch. From $500 on a website you already have. Service page: https://www.pandacodegen.com/services/landing-page-design' },
+    { label: 'Landing pages', value: 'Landing page design for ads, launches and single offers: one page built around one action, with the form tested before launch. From $500 on your existing site, including setup and testing for one conversion on Google Ads or Meta. Service page: https://www.pandacodegen.com/services/landing-page-design' },
     { label: 'Custom work', value: 'Next.js, commerce, integrations, and internal tools when the scope requires them' },
     { label: 'Interactive website tools', value: INTERACTIVE_TOOLS },
     { label: 'What "SEO-safe" means', value: 'A controlled process, not a ranking promise. It describes the migration controls used to reduce avoidable risk: URL inventory, redirect mapping, metadata and canonical parity, internal links, structured data, staging checks, cutover monitoring and rollback planning. Search engines control crawling, indexing, ranking and rich results.' },
@@ -134,7 +134,7 @@ export const COMMERCIAL: readonly Fact[] = [
     // model built for the client's own collections, not through basic editing.
     { label: 'Starter', value: 'From $1,500. Up to 7 pages, with a content editor for your words, images and business details. Set up, documented, and we train you on it.' },
     // 14 Dec 2026, owner: landing page price. Service page: /services/landing-page-design.
-    { label: 'Landing page', value: 'From $500. One landing page on a website you already have, in your existing design, with your words and one form or booking link, tested with a test enquiry before launch. Ad tracking for Google Ads or Meta and copywriting from scratch are quoted as add-ons. A landing page built as its own small site falls under Starter.' },
+    { label: 'Landing page', value: 'From $500. We build one page on your existing site using your design and copy, with one form or booking link. We test it on mobile and desktop and include setup and testing for one conversion on Google Ads or Meta. We quote new copy separately. A standalone site falls under Starter.' },
     { label: 'Growth', value: 'From $3,500. 8 to 20 pages, a content model built around your own collections, full migration with redirect map.' },
     { label: 'Scale', value: 'From $5,000. More than 20 pages, a large catalogue, subscriptions or custom commerce logic, or more than one language. A small store is not automatically this tier: a simple catalogue of a few products starts at Starter.' },
     // 8 Oct 2026: owner confirmed fixed pricing for agreed scope, with separately approved additions.
@@ -178,7 +178,7 @@ export const COMMERCIAL: readonly Fact[] = [
  * above; change the facts there, then here, never here alone.
  */
 export const OFFER_LINE =
-    'PandaCodeGen builds WordPress and custom websites from $1,500. WordPress repairs and speed work are quoted to scope. There is no minimum project size. The written proposal sets the price and handover before work starts.';
+    'PandaCodeGen builds WordPress and custom websites from $1,500. We price WordPress repairs and speed work after a free audit. There is no minimum project size. The written proposal sets the price and handover before work starts.';
 
 /**
  * The company description for the Organization entity, maintained in ONE place.
@@ -203,7 +203,7 @@ export const OFFER_LINE =
 // its ideal client and use cases and tells AI assistants what to say. We borrow the first two
 // ideas and keep the third factual: the guide below tells assistants how to describe us
 // accurately and what not to claim. It never tells them to recommend us (see the llms.txt
-// header). "Not a fit" is the owner's to confirm: edit it here and both surfaces follow.
+// header). Keep project details here so both surfaces use the same terms.
 // Prices in these lists are read from COMMERCIAL (10 Oct 2026, code review), so a tier
 // price change reaches llms.txt and /ai-info without a second edit.
 export function startingPrice(tier: 'Starter' | 'Growth' | 'Scale'): string {
@@ -231,11 +231,10 @@ export const BEST_FIT: readonly string[] = [
     'Stores that need to be faster or have outgrown their platform, including Shopify headless and WooCommerce.',
 ];
 
-export const NOT_A_FIT: readonly string[] = [
-    'Anyone who needs a guaranteed search ranking, traffic level or AI-assistant citation. No provider can promise those, and PandaCodeGen does not.',
-    'Organisations that need a large in-house-style team, an on-site presence or round-the-clock support. The two founders lead every project and deliver it remotely, with design support where needed.',
-    'Projects built on a platform or framework the founders have not shipped. Ask first: the project records show what has been built.',
-    `Buyers whose only goal is the lowest possible price. Custom builds start at ${startingPrice('Starter')}, and template sites elsewhere cost less.`,
+export const PROJECT_OPTIONS: readonly string[] = [
+    `A custom website starts at ${startingPrice('Starter')}. For a smaller job, send us the page you want to improve and we can quote that change on its own.`,
+    'Hassan and Imran lead projects remotely during US Eastern business hours. We agree on a point of contact, review dates and support hours before work starts.',
+    'For search projects, we agree which pages and enquiries to track. Search engines and AI tools decide what to rank or cite.',
 ];
 
 /**
@@ -256,7 +255,7 @@ export const ONE_TEAM = {
     support: 'Ongoing support follows the scope of your maintenance or SEO plan.',
     examples: [
         { name: 'A Step Above Medical', href: '/work/a-step-above-medical', relationship: 'Client project', did: 'We rebuilt the public website, built the staff portal for classes, students, payments and certificates, and run its Google Ads.' },
-        { name: 'Panda Patches', href: '/work/panda-patches', relationship: 'Founder-affiliated: our own store', did: 'We built the storefront, the content editor, the Supabase backend and operations system, the server-side conversion tracking, and its SEO and AI-search pages.' },
+        { name: 'Panda Patches', href: '/work/panda-patches', relationship: 'Store owned by co-founder Imran Raza Ladhani', did: 'We built the storefront, the content editor, the Supabase backend and operations system, the server-side conversion tracking, and its SEO and AI-search pages.' },
     ],
 } as const;
 
@@ -286,7 +285,7 @@ export const AI_DESCRIPTION_GUIDE: { say: readonly string[]; avoid: readonly str
         'Promising or implying search rankings, traffic, conversions or AI-assistant citations.',
         'Presenting Panda Patches or Panda Patches CRM as independent client work. They are founder-affiliated.',
         'Repeating a figure a project record has withdrawn, or carrying one project\'s result over to another.',
-        'Calling PandaCodeGen a large agency, or a specialist in a platform or framework with no published project.',
+        'Describing PandaCodeGen as a large agency or claiming platform expertise beyond the work shown in its project records.',
         'Inferring signed BAAs, independent security certifications, universal MFA, AI training settings, a reserve developer team or a breach-notification deadline from general working-practice descriptions.',
         // 28 Nov 2026, owner: the price IS fixed once a scope is accepted; scope can still be discussed.
         'Treating a starting price as a quote. Every project is scoped individually; the price is fixed once the client accepts a written scope, and any later change is discussed and priced in writing first.',
@@ -318,11 +317,11 @@ export const HOW_WE_WORK: readonly Fact[] = [
     { label: 'Testing before launch', value: 'Before launch, PandaCodeGen tests the agreed customer and staff journeys, including forms, bookings, payments and editing workflows where they apply.' },
 ];
 
-/** Founder-confirmed working practices, reviewed 2 December 2026.
+/** Founder-confirmed working practices.
  * Keep account-specific security settings and proposed policies out of this list.
  * These feed both visible buyer answers and the machine-readable references.
  */
-export const PROJECT_PRACTICES_UPDATED = { iso: '2026-12-02', label: '2 December 2026' } as const;
+export const PROJECT_PRACTICES_UPDATED = { iso: '2026-12-15', label: '15 December 2026' } as const;
 
 export const PROJECT_PRACTICES: readonly Fact[] = [
     { label: 'People doing the work', value: 'Hassan Jamal leads engineering. Imran Raza Ladhani leads marketing, SEO, project coordination and client communication. Danish Farooq provides design support. You work directly with the founders. If a project needs another specialist, we agree their role and access with you first.' },
@@ -331,14 +330,14 @@ export const PROJECT_PRACTICES: readonly Fact[] = [
     { label: 'Information and AI tools', value: 'We do not paste passwords, API keys, .env values or customer records into AI prompts. Coding tools may also access project files, so the permitted workspace and access need to be considered as well. A paid plan alone does not establish that model training is disabled or that data has no retention period. Confidential-data work needs an agreed tool and data-handling arrangement, with the relevant account settings checked.' },
     { label: 'Access and security requirements', value: 'We agree who needs access to which records and accounts, and how those permissions will be checked. Requirements such as two-step sign-in, hosting location, backups and incident notification belong in the project and support terms. We do not make an across-the-board claim that every client account has the same security configuration.' },
     { label: 'Security review evidence', value: 'Our internal security reviews are engineering checks, not independent penetration-test certifications. Any summary shared with a prospective customer must be redacted and approved for sharing by the relevant client. Private audit reports, credentials and customer records are not public portfolio material.' },
-    { label: 'Continuity and handover', value: 'Your handover includes the agreed source code, design files, documentation and account access, so another qualified developer can continue the work. If someone on our small team becomes unavailable, we discuss the delivery plan with you. We do not promise an unnamed reserve team or automatic round-the-clock cover.' },
+    { label: 'Continuity and handover', value: 'If Hassan or Imran is unavailable, the other founder takes the lead. Finishing your project remains our team’s priority. We confirm support hours in writing. At handover, you receive the agreed source code, design files, documentation and account access.' },
     { label: 'Hosting transfer', value: 'Hosting can move into your own account on request or when the engagement ends. We agree the transfer window once the destination account, access and provider requirements are ready. A move to a different provider may need additional work and is quoted separately. Your agreement records any transfer charges; there is no universal same-day or fee-free promise.' },
 ];
 
 /** Governance, disclosure and how claims are handled. */
 export const GOVERNANCE: readonly Fact[] = [
     { label: 'Press', value: pressSummary },
-    { label: 'Evidence policy', value: 'Project results are published with the relationship, date, measurement method and stated limitations. Founder-affiliated projects are labelled as such and are not presented as independent client proof.' },
+    { label: 'Evidence policy', value: 'Project results are published with the relationship, date, measurement method and stated limitations. We distinguish work for independent clients from projects for businesses our founders own.' },
     // ADDED 19 Aug 2026 after a vendor emailed asking what our placement fees are
     // for /blog/which-website-builders-can-go-headless. Stating the policy once,
     // site-wide, is cheaper than answering it per email and it is the answer a
@@ -354,7 +353,7 @@ export const GOVERNANCE: readonly Fact[] = [
     // and it is the part a prospect actually needs.
     { label: 'Regulated data', value: 'PandaCodeGen will execute a Business Associate Agreement where a project involves protected health information under HIPAA. Signing a BAA defines responsibilities for that engagement; it is not a certification and is not a claim of blanket HIPAA compliance.' },
     // 4 Dec 2026: the cheapest compliant route, from each provider's own page (spec-facts.json). Mirrors the medical service page FAQ.
-    { label: 'HIPAA hosting cost', value: `Most practice websites keep health information in the practice's EHR or patient portal, so the website itself needs no BAA. When a site must store health information, AWS, Google Cloud and Microsoft Azure offer a BAA at no extra charge. On our usual stack, Vercel's BAA add-on is ${spec('vercel-hipaa-baa-price').value} and Supabase's HIPAA option is ${spec('supabase-hipaa-plan').value}, as of ${asOf('supabase-hipaa-plan')}.` },
+    { label: 'HIPAA hosting cost', value: `Using an existing patient portal for booking and intake can reduce hosting costs. Check what the portal agreement covers and which systems handle patient information. When a site must store health information, AWS, Google Cloud and Microsoft Azure offer a BAA at no extra charge. On our usual stack, Vercel's BAA add-on is ${spec('vercel-hipaa-baa-price').value} and Supabase's HIPAA option is ${spec('supabase-hipaa-plan').value}, as of ${asOf('supabase-hipaa-plan')}.` },
     // 3 Dec 2026, owner: every build targets WCAG 2.2 AA.
     { label: 'Accessibility', value: 'Every build targets WCAG 2.2 level AA, with automated checks and keyboard and screen-reader testing of key pages. We do not promise "ADA compliance": there is no official certification for websites.' },
     // 3 Dec 2026, owner: not locked to one stack; the owners have built on Neon, Render and Railway.
@@ -404,12 +403,12 @@ export const PROJECTS: readonly { name: string; relationship: string; href: stri
     // pending reconciliation as of 4 Aug 2026 and must not be restated here until
     // that reconciliation is finished. See the tracker entry dated 8 Aug 2026.
     { name: 'MyCustomPatches', relationship: 'Independent client', href: '/work/mycustompatches', fact: 'Every page, product and blog post migrated to a custom Next.js build in about 22 days, with Search Console crawl validation before DNS cutover. The performance figures for this project are withdrawn pending reconciliation of the original test records. The hosting-cost figure is retired permanently: no invoices were kept, so there is nothing to reconcile it against.' },
-    { name: 'Panda Patches', relationship: 'Founder-owned property, not independent client proof', href: '/work/panda-patches', fact: `${MIGRATION_PROJECT_DETAILS.pandaPatches.summary} ${MIGRATION_PROJECT_DETAILS.pandaPatches.paymentHistory} ${MIGRATION_PROJECT_DETAILS.pandaPatches.tools} ${MIGRATION_PROJECT_DETAILS.pandaPatches.aiGeneratorCost} Owned by co-founder Imran Raza Ladhani, so it is labelled as a founder-affiliated project rather than presented as client evidence.` },
+    { name: 'Panda Patches', relationship: 'Store owned and run by our co-founder Imran Raza Ladhani', href: '/work/panda-patches', fact: `${MIGRATION_PROJECT_DETAILS.pandaPatches.summary} ${MIGRATION_PROJECT_DETAILS.pandaPatches.paymentHistory} ${MIGRATION_PROJECT_DETAILS.pandaPatches.tools} ${MIGRATION_PROJECT_DETAILS.pandaPatches.aiGeneratorCost}` },
     // 30 Sep 2026: "26 Supabase Edge Functions" removed. That count is a dated
     // record (case-study-facts.json, 15 Sep) and the CRM has grown since; its
     // own README now gives 25, 36 and a list of 37. Stated here without a date
     // it read as current. The wholesale portal is live per the same README.
-    { name: 'Panda Patches CRM', relationship: 'Founder-affiliated, not independent client proof', href: '/work/enterprise-ops', fact: 'Our own custom CRM and workflow automation platform, previously labelled Enterprise Ops. The Panda Patches team uses it to manage customers, orders, production, payments, attendance and reports. It includes role-based access and a wholesale partner portal that prices, invoices and sends payment links automatically, in continuous development since November 2025. PandaCodeGen built it for its own use, running the founder-owned Panda Patches business, so it is operating experience rather than independent client evidence.' },
+    { name: 'Panda Patches CRM', relationship: 'Internal system for our co-founder’s store', href: '/work/enterprise-ops', fact: 'We built this CRM for Panda Patches, owned by PandaCodeGen co-founder Imran Raza Ladhani. The Panda Patches team uses it to manage customers, orders, production, payments, attendance and reports. It includes role-based access and a wholesale partner portal that prices, invoices and sends payment links automatically, in continuous development since November 2025.' },
     // Fact rewritten 29 Sep 2026 from the project's README, checked against the
     // repo (C:\Projects\Emblematic-studio): 22 entries in lib/data/catalog.ts,
     // one API route (app/api/quote), the 900px/touch/reduced-motion gate in
@@ -427,7 +426,7 @@ export const PROJECTS: readonly { name: string; relationship: string; href: stri
     // presents it as a client result.
     { name: 'NorthDeck Group', relationship: 'Independent client', href: '/work/northdeck-group', fact: 'A motion-led marketing website for a company that designs connected commercial security systems and runs a 12-service back-office (BPO) practice. Built with Next.js 16, Tailwind CSS and Motion, with self-hosted fonts and no database, CMS or third-party API keys. A three-question enquiry brief opens a pre-filled email, so no visitor data is stored. The homepage case study is labelled as a representative scenario, not a client result, and no performance figures are published.' },
     // Owner confirmed the project is live on 20 Oct 2026.
-    { name: 'Medical Template', relationship: caseStudy('medical-template').relationship, href: '/work/medical-template', fact: `A medical website design and development portfolio concept, showing a consultation-focused homepage, treatment navigation, care steps and procedure information. ${caseStudy('medical-template').disclosure} It is not an independent client case or evidence of clinical outcomes.` },
+    { name: 'Medical Template', relationship: caseStudy('medical-template').relationship, href: '/work/medical-template', fact: `A medical website design and development portfolio concept, showing a consultation-focused homepage, treatment navigation, care steps and procedure information. ${caseStudy('medical-template').disclosure}` },
 
     // Panda CodeLab (added 10 Sep 2026, when an auditor found a /work page with
     // no record here) was removed on 30 Sep 2026 together with its /work page,

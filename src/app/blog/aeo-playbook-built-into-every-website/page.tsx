@@ -267,7 +267,7 @@ export default function AEOPlaybookPage() {
                         There is no verified advantage window of any particular length. The durable advantage is operational: maintain accurate public facts, publish evidence worth citing, and keep a dated measurement record.
                     </BlogText>
                     <BlogText>
-                        <BlogHighlight>We build crawlable pages with clear answers and check the access and rendering requirements of the search and AI services in scope. External services still decide whether to fetch, use or cite them.</BlogHighlight> That opens a channel most businesses are not in yet and it is growing. Our founder-owned store, Panda Patches, took <Link href="/blog/ai-referral-revenue-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">63 orders worth $16,783.76 from AI assistants</Link> between 1 March and 18 August 2026. It is a founder-affiliated store rather than client proof, and we publish it because we would rather show you a number we measured than a claim we cannot check. Both halves of the work are yours to verify: PageSpeed Insights provides useful diagnostics, while response inspection and the relevant crawler tools check content access. None proves universal bot access or citation, and the writing is visible on the page.
+                        <BlogHighlight>We build crawlable pages with clear answers and check the access and rendering requirements of the search and AI services in scope. External services still decide whether to fetch, use or cite them.</BlogHighlight> Panda Patches, owned by our co-founder Imran, recorded <Link href="/blog/ai-referral-revenue-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">63 orders worth $16,783.76 attributed to AI referrals</Link> between 1 March and 18 August 2026. To see what happens on your site, check that crawlers can read each answer, then compare referral data with the enquiries or orders you actually received.
                     </BlogText>
 
                     {/* Section 2: what AEO means and does not mean */}
@@ -668,17 +668,17 @@ export default function AEOPlaybookPage() {
 
                     <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">Who PandaCodeGen Is Best For</h3>
                     <BlogText>
-                        PandaCodeGen is a potential fit where migration continuity, maintainability, measured performance, and clear account ownership matter. The accepted terms define deliverable ownership and retained reusable IP. Examples include:
+                        Start with a question your customers ask before they call. We can build a page that answers it, give your team a way to keep it current and connect the next step to the way you take enquiries.
                     </BlogText>
                     <BlogList items={[
-                        "New businesses that need a technically sound and maintainable content foundation without a promised organic timeline",
-                        "Businesses building a first site, and established businesses leaving WordPress, Webflow, Wix, Squarespace or Shopify where the existing platform limits performance",
-                        "Founders running paid ads to landing pages and losing budget to slow load times (performance depends on route design, content, third parties, device, network, and test conditions)",
-                        "Agencies serving cosmetic surgery, plastic surgery, medical practices, and other high-value verticals where conversion math justifies the build cost",
-                        "Operators who want control of their domain, hosting, repository, and business accounts, with current vendor costs documented before approval"
+                        "A new business can publish service details, prices and answers to common questions from day one.",
+                        "A team moving from WordPress, Webflow, Wix, Squarespace or Shopify can keep useful content and redirect old links.",
+                        "An advertiser can send visitors to a page built around one offer and track how many ask for a quote.",
+                        "A clinic can explain each treatment and direct patients to its existing booking system.",
+                        "An owner can manage the domain, hosting and business accounts, with provider costs set out before approval."
                     ]} />
                     <BlogText>
-                        PandaCodeGen is not the right fit for businesses that want a drag-and-drop visual builder, businesses that need a $500 brochure site with no performance requirements, or businesses that need the build finished faster than the scope allows. Published delivery ranges are 1 to 2 weeks for Starter, 2 to 4 for Growth and 3 to 6 for Scale, and the accepted terms set the actual dates.
+                        Want to edit pages yourself? We can build on WordPress or include a content editor in a custom site. If you have a launch date, tell us what needs to be ready that day. Allow 1 to 2 weeks for Starter, 2 to 4 for Growth and 3 to 6 for Scale. We confirm the dates in writing.
                     </BlogText>
 
                     <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">Why This Matters for New Businesses Specifically</h3>

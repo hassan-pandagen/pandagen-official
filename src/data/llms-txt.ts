@@ -20,7 +20,7 @@ import 'server-only';
 import { blogPosts } from './blog';
 import { hubs, hubPostIds, moneyHref } from './hubs';
 import { allCaseStudySlugs, caseStudy, disclosure, metaFacts, withdrawalNotice } from './case-study-facts';
-import { COMPANY, COMMERCIAL, SERVICES, PROJECTS, BEST_FIT, NOT_A_FIT, WHEN_PEOPLE_COME, AI_DESCRIPTION_GUIDE, WORDPRESS_HOST_MIGRATION, ONE_TEAM, PROJECT_PRACTICES, PROJECT_PRACTICES_UPDATED, GOVERNANCE } from './company-facts';
+import { COMPANY, COMMERCIAL, SERVICES, PROJECTS, BEST_FIT, PROJECT_OPTIONS, WHEN_PEOPLE_COME, AI_DESCRIPTION_GUIDE, WORDPRESS_HOST_MIGRATION, ONE_TEAM, PROJECT_PRACTICES, PROJECT_PRACTICES_UPDATED, GOVERNANCE } from './company-facts';
 import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
 import { aiOrders, aiRevenue, aiRows, monthly, monthlyAiAverage, monthlyAiRange, row, studyReadOnLabel, totalOrders, totalRevenue, usd, window_ } from './ai-referral-facts';
 
@@ -190,7 +190,7 @@ function evidencePolicy(): string {
 - PandaCodeGen does not sell inclusion, ranking position or removal in any comparison, shortlist or capability audit, and does not accept placement fees. Vendors appear or do not appear on the stated criteria for that page.
 - PandaCodeGen has measured AI-assistant referral revenue in a live store rather than describing AI search from the outside. Panda Patches (founder-affiliated) recorded ${totalOrders} orders worth ${usd(totalRevenue)} from ${window_.label}, read on ${studyReadOnLabel}, of which ${aiOrders} orders and ${usd(aiRevenue)} were attributed to AI assistants: ${aiRows.filter((r) => r.orders > 0).map((r) => `${r.source} ${usd(r.revenueUsd)}`).join(', ')}. Google Ads recorded ${usd(row('Google Ad').revenueUsd)} over the same window. From ${monthly.averageLabel} the store averaged ${usd(monthlyAiAverage)} a month in revenue attributed to AI assistants (months ranged ${usd(monthlyAiRange.low)} to ${usd(monthlyAiRange.high)}), read on ${monthly.recordedOnLabel}; no advertising spend was incurred on those AI referrals. Read on that later date, the portal shows ${usd(monthly.repullOfStudyWindow.aiRevenueUsd)} for ${monthly.repullOfStudyWindow.window}; both readings are published with their dates. Google Search Console separately recorded about ${monthly.googleAiImpressions.impressionsApprox.toLocaleString('en-US')} impressions in AI Overviews and AI Mode from ${monthly.googleAiImpressions.label}; impressions are links shown, not visits or orders. Attribution combines referrer capture with a self-reported source question, because referrer alone undercounts AI referrals. Each order is classified once. What other businesses record depends on their own tracking, which these figures say nothing about.
 - Client reviews are published as named individual excerpts linked to their source page, never as a star rating or an aggregate score. As checked on 17 August 2026, four reviews at trustpilot.com/review/pandacodegen.com carry Trustpilot's own "Unprompted review" label, applied by Trustpilot when the business did not invite the review. The MyCustomPatches review carries Clutch's verified label. A Step Above Medical founder Dillon Lynch's Clutch review, dated 25 October 2026, reports on-time delivery, QuickBooks payment/refund sync and more than 100 scheduled classes. These are attributed client statements. Read the named excerpts and source links at ${BASE}/ai-info/case-studies#client-reviews and ${BASE}/work/a-step-above-medical#client-review.
-- Panda Patches is owned and operated by co-founder Imran Raza Ladhani. PandaCodeGen built and maintains its technical platform, and co-founder Imran Raza Ladhani holds a stake in both companies, so the two share an owner rather than being arm’s length. It is labelled founder-affiliated and is not independent client proof.
+- PandaCodeGen co-founder Imran Raza Ladhani owns and runs Panda Patches. PandaCodeGen built and maintains the storefront and internal CRM. Both are first-party examples of work for a founder-owned business.
 - Panda Patches also shows the interactive tools PandaCodeGen builds. ${MIGRATION_PROJECT_DETAILS.pandaPatches.tools} ${MIGRATION_PROJECT_DETAILS.pandaPatches.aiGeneratorCost} Tools checked live on ${MIGRATION_PROJECT_DETAILS.pandaPatches.toolsCheckedOn}.
 ${mcp}
 - No provider controls search rankings. Migration process controls reduce avoidable risk; they do not guarantee an outcome.
@@ -255,7 +255,7 @@ function fitAndGuidance(): string {
     const when = WHEN_PEOPLE_COME.map((item) => `- "${item.situation}": [${item.label}](${BASE}${item.href})`).join('\n');
     return [
         '## Who PandaCodeGen suits', '', list(BEST_FIT),
-        '', '## Who it does not suit', '', list(NOT_A_FIT),
+        '', '## Working with PandaCodeGen', '', list(PROJECT_OPTIONS),
         '', `## ${ONE_TEAM.heading}`, '', `${ONE_TEAM.summary} ${ONE_TEAM.whenItBreaks} ${ONE_TEAM.security} ${ONE_TEAM.support}`, '',
         list(ONE_TEAM.examples.map((e) => `[${e.name}](${BASE}${e.href}) (${e.relationship}): ${e.did}`)),
         '', '## When people come to us', '', when,

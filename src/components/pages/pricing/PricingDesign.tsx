@@ -41,6 +41,7 @@ const questions = [
   "How is the 90+ performance target checked?",
   "What if the honest answer is that we should not migrate?",
   "Who will actually build my project?",
+  "Who finishes my project if one of the founders is unavailable?",
   "Can I ask you not to use AI tools on my project?",
   "Can the hosting move into my own account?",
 ];
@@ -64,7 +65,7 @@ export function PricingPreview() {
     <header className={v.hero}><div className={`${s.wrap} ${v.heroGrid}`}>
       <div>
         <h1 className={v.heroTitle}>Website and system pricing</h1>
-        <p className={v.heroCopy}>Starting prices for custom builds. Your written quote confirms the scope, acceptance checks and final price before work begins.</p>
+        <p className={v.heroCopy}>These are starting prices. Before work begins, you get a written quote listing what we’ll build, how you’ll test it and the final price.</p>
       </div>
       <nav className={v.startingPrices} aria-label="Starting prices">
         <a href="#landing-page"><span>Landing page on your site</span><strong>From <PriceAmount value="$500" onDark /></strong></a>

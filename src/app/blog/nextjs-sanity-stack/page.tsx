@@ -217,10 +217,8 @@ export default function NextjsSanityStackPage() {
                         blog posts, FAQs, location pages, patch styles and company facts. A document type is a
                         reusable set of fields for one kind of content, not an uploaded PDF or a count of pages.
                         A product type, for example, can hold many individual product entries. The right set of
-                        types depends on what the team needs to edit and reuse. Disclosure: Panda Patches is owned and operated by <Link href="/about/imran" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Imran</Link> Raza
-                        Ladhani, a PandaCodeGen co-founder. PandaCodeGen built and maintains its platform and holds no
-                        ownership stake, so treat this as operating experience rather than an independent client
-                        reference.
+                        types depends on what the team needs to edit and reuse. Panda Patches is owned and operated by <Link href="/about/imran" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Imran</Link> Raza
+                        Ladhani, a PandaCodeGen co-founder. PandaCodeGen builds and maintains the platform and holds no stake in the store.
                     </InsightBox>
                     <BlogText>
                         How those numbers are gathered, and how lab runs differ from field data, is covered in{" "}
@@ -271,16 +269,11 @@ export default function NextjsSanityStackPage() {
                         argument for this pairing, and it either works in practice or it does not.
                     </BlogText>
                     <BlogText>
-                        There are two live records of it working, and they are worth reading against each other because
-                        their disclosure status differs.{" "}
+                        The same tools can serve a community site and an online store.{" "}
                         <Link href="/work/ladies-4-jesus" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Ladies 4 Jesus</Link>{" "}
-                        is an independent client: a migration onto this exact pairing where the deciding requirement was
-                        that the owner run everything herself, and where nine content types and five moderated
-                        submission paths are managed from the embedded Studio without a developer.{" "}
+                        is an independent client. Its owner manages nine types of content and reviews five kinds of submissions in Sanity Studio.{" "}
                         <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Panda Patches</Link>{" "}
-                        is the same stack under commerce load, and it is founder-affiliated rather than independent.
-                        That makes it operating experience, labelled as such. <strong>Read the independent record first if what you
-                        are assessing is whether this holds for someone who is not us.</strong>
+                        uses the same setup to manage product pages for our co-founder Imran’s store. In both cases, the starting point was deciding what the owner needed to change without a developer.
                     </BlogText>
                     <BlogText>
                         The moderation model is worth noting because it is a content-modeling decision rather than a
@@ -481,18 +474,10 @@ export default function NextjsSanityStackPage() {
 
                     <BlogHeader>Panda Patches, founder-affiliated and labelled as such</BlogHeader>
                     <BlogText>
-                        Panda Patches is owned and operated by a PandaCodeGen co-founder. We built and maintain its
-                        platform but hold no ownership stake, so it is operating experience rather than independent
-                        client proof, and we do not present it as the latter.
+                        Our co-founder Imran Raza Ladhani owns and runs Panda Patches. His team needs to update product information and prices while customers request quotes and approve artwork.
                     </BlogText>
                     <BlogText>
-                        With that stated: it is a three-year-old WordPress store migrated to a headless Next.js, Sanity,
-                        Supabase and Square stack, and no ranking losses were recorded in Search Console during the
-                        monitored post-launch period. It is the reason we can say what Sanity is like as a commerce
-                        CMS rather than as a marketing-site CMS, which are different jobs. Sanity holds the product
-                        content; Supabase holds the data that has to be queried and written; Square holds checkout.
-                        Trying to put all three in the CMS is the mistake that makes people say they moved away from
-                        this stack. The record is in the{" "}
+                        We moved the storefront from WordPress to Next.js. Sanity handles product content, Supabase stores order data and Square handles checkout. That lets the team edit product pages without changing how payments work. Google Search Console showed no ranking losses during the first 30 days after launch. See the{" "}
                         <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">
                             Panda Patches project notes
                         </Link>

@@ -309,12 +309,7 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>What the MyCustomPatches example does and does not show</BlogHeader>
                     <BlogText>
-                        MyCustomPatches is an independent client, not a PandaCodeGen property, and its figures are owner-confirmed
-                        and published with permission. Its owner reports a delivery of about 22 days. Our central project record lists client-owner approval on July 21, 2026. Treat it as an owner statement for one accepted scope rather than an
-                        audited figure, and not as a market average or a promise for the next site.
-                        Without a public scope baseline, phase dates, paused-time policy and acceptance record, it
-                        should not be used to infer that every project of a similar-looking size takes 22 days. The
-                        scope behind it is written up on our{" "}
+                        The owner of MyCustomPatches, an independent client, confirmed a delivery time of about 22 days on July 21, 2026. That rebuild involved 13 templates. To estimate your own timeline, compare how many layouts you need, which content is ready and who can sign off on the work. See the{" "}
                         <Link href="/work/mycustompatches" className="text-cognac hover:underline font-medium">MyCustomPatches project page</Link>, and the
                         rest of our{" "}
                         <Link href="/work" className="text-cognac hover:underline font-medium">delivered projects</Link>{" "}
@@ -384,34 +379,29 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>Can a site launch in one week?</BlogHeader>
                     <BlogText>
-                        A narrowly scoped site can sometimes move that quickly when content, design direction, access,
-                        decisions and acceptance are ready, but PandaCodeGen does not publish a universal seven-day
-                        promise. A rush plan must identify what is included, what is deferred, the review cadence,
-                        quality gates and whether the compressed schedule changes price or risk. We do not refuse rush
-                        work. We price the additional hours it takes up front, because the alternative is pretending
-                        speed is free and then finding somewhere quieter to take it out of, which is usually testing.
+                        Sometimes. If you have a deadline next week, send us your content, the pages you need and the name of the person who can approve them. We’ll tell you what we can launch in time, what can follow later and what any extra hours cost. We include time to test forms, links and the mobile layout before launch.
                     </BlogText>
 
                     <BlogHeader>Quality gates that should not be removed to save time</BlogHeader>
                     <BlogText>
-                        We do not refuse rush work. We price the additional hours it takes up front, because the alternative is pretending speed is free and then finding somewhere quieter to take it out of, which is usually testing. Six gates are the ones that get quietly dropped, and the performance gate is the one buyers most often assume is free.
+                        We take on rush projects when the schedule leaves room for testing. For a campaign launch, for example, we can put the offer and booking form live first and add the resource library later. These six checks still belong in the launch plan.
                     </BlogText>
                     <BlogList
                         items={[
-                            "Functional and failure-state tests for forms, integrations, calendars, payments and notifications.",
-                            "Responsive, keyboard, focus, label, contrast and content-state checks.",
-                            "Security controls, dependency review, secret handling, abuse controls and production configuration.",
-                            "SEO output, URL, redirect, sitemap, canonical, robots and structured-data checks.",
-                            "Representative mobile and desktop performance tests under the accepted method.",
-                            "Backups, cutover, rollback, monitoring, documentation and account handoff.",
+                            "Try a booking, a failed payment and a form submission. Check which messages reach the customer and your team.",
+                            "Use the site on a phone and with a keyboard. Check labels, contrast and where the focus moves.",
+                            "Review account permissions, software updates and how the site protects private information.",
+                            "Follow old links, test redirects and check which pages search engines can find.",
+                            "Measure the agreed pages on mobile and desktop using the same test settings.",
+                            "Confirm backups, launch steps, monitoring, account access and how to restore the previous version."
                         ]}
                     />
                     <BlogText>
-                        The performance gate is the one buyers most often assume is free. Our guide to{" "}
+                        Allow time to fix a slow page and run the same test again. Our guide to{" "}
                         <Link href="/blog/how-to-speed-up-your-website" className="text-cognac hover:underline font-medium">speeding up a website</Link>{" "}
                         and our explainer on{" "}
                         <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline font-medium">Core Web Vitals</Link>{" "}
-                        describe the work that sits behind it.
+                        explain what to measure.
                     </BlogText>
 
                     <BlogHeader>What PandaCodeGen puts into the schedule</BlogHeader>

@@ -21,7 +21,7 @@ export default function BusinessSummary() {
             </h2>
           </div>
           <div className="lg:col-span-5 lg:pt-10">
-            <p className="max-w-[32rem] text-xl leading-[1.65] md:text-[22px]" style={{ fontFamily: BODY }}>PandaCodeGen builds websites, online stores and business systems that connect your customers to the people and processes behind your business.</p>
+            <p className="max-w-[32rem] text-xl leading-[1.65] md:text-[22px]" style={{ fontFamily: BODY }}>We build websites and online stores that put new enquiries, bookings and orders straight into the tools your team uses.</p>
             <p className="mt-5 max-w-[32rem] text-base leading-relaxed" style={{ color: T.onDarkQuiet }}>Starting fresh or replacing a site you&rsquo;ve outgrown? Work directly with Hassan and Imran to agree what you need, what it costs and how we&rsquo;ll deliver it.</p>
             <Link href="/contact" className={`${styles.button} ${styles.light} mt-7 inline-flex min-h-12 items-center justify-between gap-8 px-6 py-3 text-sm font-semibold`} style={{ fontFamily: UI }}>Plan it with the founders<ArrowRight size={18} aria-hidden="true" /></Link>
           </div>

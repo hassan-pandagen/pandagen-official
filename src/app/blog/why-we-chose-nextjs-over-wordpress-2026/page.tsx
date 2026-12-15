@@ -297,11 +297,7 @@ export default function WhyWeChooseNextJsPage() {
                     <BlogHeader id="first-party-example">What we can say about MyCustomPatches</BlogHeader>
                     <BlogText>
                         {/* 8 Oct 2026: "We do not hold a dated record of that confirmation" reversed. case-study-facts.json holds the delivery figure as an owner-approved project record dated 21 July 2026, the same underclaim fixed on /services on 15 Sep. */}
-                        MyCustomPatches is an independent client, not a PandaCodeGen property, and its figures are owner-confirmed and published with permission. The client's owner reports a delivery of about 22 days, recorded in a project record the owner approved on July 21, 2026. It is still an owner statement rather than an audited figure. That is a first-party
-                        timeline for one scope, not a market benchmark or promise. We do not attach performance, ranking,
-                        conversion, hosting or revenue figures to it. Numbers like those mean something only with the
-                        measurement period, method and comparable baseline stated beside them, and one site&apos;s
-                        results would not predict yours in any case. The scope of that project is written up on the{" "}
+                        The owner of MyCustomPatches, an independent client, confirmed on July 21, 2026 that the move took about 22 days. The project included 13 templates, quote forms and artwork uploads. You can see how we kept the old site running while we tested its replacement on the{" "}
                         <Link href="/work/mycustompatches" className="text-cognac hover:underline">MyCustomPatches project page</Link>.
                     </BlogText>
 

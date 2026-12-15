@@ -288,9 +288,7 @@ export default function WordPressAprilEvidencePage() {
                         </table>
                     </div>
                     <BlogText>
-                        We don&apos;t offer incident response or malware cleanup. If you find signs of a compromise, go to a
-                        specialist security firm or your host&apos;s security team. Some security vendors sell cleanup
-                        themselves: Wordfence, for example, says{" "}
+                        If you suspect a compromise, start with your host’s security team or an incident response specialist. Once they’ve confirmed the site is clean, we can help you plan repairs or a rebuild. Wordfence, for example, says{" "}
                         <a href="https://www.wordfence.com/blog/2026/06/psa-supply-chain-compromise-targets-shapedplugin-backdoored-pro-plugins-distributed-via-official-channels/" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">it offers malware removal to its Care and Response customers</a>.
                         We don&apos;t endorse any provider.
                     </BlogText>
@@ -422,9 +420,7 @@ export default function WordPressAprilEvidencePage() {
                             If any of those turn up something, <strong>treat it as a security incident, not a plugin problem.</strong> Confirmed persistence is not reliably
                             fixed by deleting what you found, because you are working from the indicators you happened
                             to notice. Restoring from a backup taken before the affected window, or going to a specialist
-                            security firm or your host&apos;s security team, is the appropriate response. We don&apos;t offer
-                            incident response, and a rebuild is not a substitute for it: <strong>migrating a compromised site
-                            can carry the compromise across.</strong>
+                            security firm or your host’s security team, is the appropriate response. Before starting a rebuild, confirm the source is clean. <strong>Migrating a compromised site can carry the compromise across.</strong>
                         </InsightBox>
                     </div>
 

@@ -32,11 +32,11 @@ export const metadata: Metadata = {
 const pageFaqs: { question: string; answer: string }[] = [
     {
         question: "What can a custom CRM help our team manage?",
-        answer: "A custom CRM brings customer records and the team's agreed workflows into one application. We built the Panda Patches CRM for our own business to manage customers, quotes, orders, production, payments, attendance and reports. The build includes workflow automation for wholesale pricing, invoicing and delivery follow-up. A CRM for another business would be scoped around that team's work and access needs.",
+        answer: "Your team can follow one job from enquiry to payment. For Panda Patches, we connected quotes, orders, production, attendance and reporting. The system also calculates wholesale prices, sends invoices and follows up on deliveries.",
     },
     {
         question: "Can you build a CRM around our existing workflow?",
-        answer: "Yes. We first map how an enquiry becomes a quote, an order and a completed job, including who can see or change each record. We then agree a first release, integrations, data import and acceptance checks in the written proposal. This case study shows our own working system; it is not a fixed package of features every client must buy.",
+        answer: "Yes. Show us one recent order, who handled it and where someone had to copy details between tools. We’ll map the steps and agree which ones to automate first. Your proposal covers access permissions, existing records, connections to other tools and how you’ll test the system.",
     },
     {
         question: "Should we build a custom CRM or customise the one we already use?",
@@ -44,7 +44,7 @@ const pageFaqs: { question: string; answer: string }[] = [
     },
     {
         question: "How much does it cost to replace Google Sheets with a custom business dashboard?",
-        answer: "A custom business dashboard replacing spreadsheets, a CRM, and manual reporting is quoted against the number of roles, data tables, and automation requirements. This platform replaced a spreadsheet estate, a disconnected CRM and manual attendance tracking. We have not published what those cost or how many hours they took, because no record of either was kept.",
+        answer: "We price the dashboard around who needs access, how much data needs moving and which jobs you want to automate. Send us the column headings from a typical sheet and a report you prepare by hand, with private details removed. We can use those to quote a first version.",
     },
     {
         question: "What is role-based access control (RBAC) and why does a small business need it?",
@@ -52,7 +52,7 @@ const pageFaqs: { question: string; answer: string }[] = [
     },
     {
         question: "How long did it take to build the Panda Patches CRM?",
-        answer: "The platform has been in continuous development since November 2025 and is still being added to. It includes a Supabase schema with Row-Level Security, an order pipeline, reporting, role-based access, Square payments, attendance and automated profit calculations. " + MIGRATION_PROJECT_DETAILS.pandaPatches.edgeFunctionsRecord + " A code review was commissioned by us in 2026, but its scores are withdrawn from this site: the review document, its rubric and the reviewer could not be located during a source audit on 15 September 2026.",
+        answer: "We started building the CRM in November 2025 and continue to add features as the store grows. The team now manages orders, Square payments, attendance and profit reports in one place, with different access for sales, production and management. " + MIGRATION_PROJECT_DETAILS.pandaPatches.edgeFunctionsRecord,
     },
 ];
 

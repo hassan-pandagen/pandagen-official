@@ -10,7 +10,7 @@ const PARTS: readonly [string, string][] = [
   ["Backend and client portal", "Customer logins, staff roles and records, built around how your business already works."],
   ["Bookings and payments", "Live times, online payment, confirmations and reminders, where your business needs them."],
   // Google's guide to its AI features (May 2026) says no special schema or AI files are needed; clear, crawlable answers are what count.
-  ["AI-search setup", "Clear answers to the questions your customers ask, on fast pages search engines and AI tools can crawl, so ChatGPT and Google's AI answers can find and quote them. We can't promise any AI tool will quote you."],
+  ["AI-search setup", "We put the answers your customers need on pages Google and ChatGPT can read. Each service decides which sources to show."],
   ["Care & SEO, if you want it", "Hosting, fixes, support, 4 blog posts a month and on-page SEO, from $500 a month. Optional; the site keeps working without it."],
 ];
 
@@ -28,7 +28,7 @@ const NONPROFIT_PARTS: Readonly<Record<string, [string, string]>> = {
 
 // 14 Dec 2026 (tothbot review): the WordPress page swaps them for the work it sells.
 const WORDPRESS_PARTS: Readonly<Record<string, [string, string]>> = {
-  "Backend and client portal": ["Speed repair", "A free audit of your WordPress site first, then the repair quoted to scope and tested against your own starting numbers."],
+  "Backend and client portal": ["Speed repair", "We test your WordPress site for free, quote the repairs and repeat the same tests after the fixes."],
   "Bookings and payments": ["Safe host moves and redesigns", "Every URL, title and SEO-plugin setting saved before the change, and a redirect for each address that moves."],
 };
 

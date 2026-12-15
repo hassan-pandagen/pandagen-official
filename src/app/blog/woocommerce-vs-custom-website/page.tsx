@@ -362,10 +362,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                     />
                     <InsightBox variant="info" label="What our own store demonstrates">
                         On <Link href="/work/panda-patches" className="text-cognac hover:underline">Panda Patches</Link>,
-                        custom work connects orders, mockup approvals, payments and production tasks. That is the kind
-                        of operational requirement worth comparing with an extension-based solution. Panda Patches is
-                        owned by a PandaCodeGen co-founder, so this is our operating experience, not an independent
-                        client reference. The application still needs updates, testing and support after the build.
+                        the store our co-founder Imran owns, we connected orders, mockup approvals, payments and production tasks. Try following one order through your WooCommerce extensions. Where does someone have to check an inbox or copy a detail by hand? Include that time alongside extension fees when you compare the options, and budget for testing, updates and support on either route.
                     </InsightBox>
                     <BlogText>
                         Use the same period, capabilities, traffic assumptions, service levels and internal labor rates.

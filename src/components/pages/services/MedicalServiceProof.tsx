@@ -12,8 +12,8 @@ export default function MedicalServiceProof() {
       <div className={v.medicalProof}>
         <div>
           <h2 id="medical-client-proof" className={v.storyTitle}>Our medical client: a training school&apos;s website and staff portal.</h2>
-          <p>A Step Above Medical needed students to book and pay online, and staff to manage classes, messages and certificates in one place. We rebuilt its WordPress site and connected the staff portal.</p>
-          <p className={v.caveat}>This is medical training work. It is not a patient-record system or a clinical compliance case study.</p>
+          <p>A Step Above Medical used to confirm places and send payment links by hand. We rebuilt the site so students can pick a class and pay when they book.</p>
+          <p>Staff can check the class list, message students and approve certificates in one place.</p>
           <Link href="/work/a-step-above-medical" className={s.textLink}>See the system and results</Link>
         </div>
         <div>

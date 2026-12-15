@@ -601,7 +601,7 @@ export default function WhyCompetitorOutranksYouPage() {
                         <Link href="/services/training-business-websites" className="text-cognac hover:underline">
                             a website and booking system in one project
                         </Link>
-                        . We don&apos;t promise rankings, traffic, revenue or AI citations. Ongoing search work sits under{" "}
+                        . We can track which pages bring in enquiries and use that evidence to plan what to improve next. For ongoing support, see our{" "}
                         <Link href="/services/ai-seo" className="text-cognac hover:underline">
                             AI SEO services
                         </Link>

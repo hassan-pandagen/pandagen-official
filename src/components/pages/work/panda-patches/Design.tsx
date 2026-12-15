@@ -182,9 +182,7 @@ export function PandaPatchesCaseStudyPreview({ faqs = [] }: { faqs?: CaseStudyFa
               The business behind the build.
             </h2>
             <p className="mt-4 max-w-[42rem] text-[15px] leading-[1.6]" style={{ color: T.quiet }}>
-              Panda Patches is founder-affiliated: owned and operated by co-founder Imran Raza Ladhani, who holds a
-              stake in both companies. These are first-party, owner-reported figures about the business, not
-              independent client proof, and revenue is business context here, not a result attributed to the rebuild.
+              Our co-founder Imran Raza Ladhani owns and runs Panda Patches. The figures he reported show the size of the business the platform supports. They don’t measure the effect of the rebuild on sales.
             </p>
 
             <dl className="mt-6 border-t" style={{ borderColor: T.rule }}>
@@ -192,7 +190,7 @@ export function PandaPatchesCaseStudyPreview({ faqs = [] }: { faqs?: CaseStudyFa
                 { term: "Revenue", detail: `${REVENUE}. Owner-reported, 20 September 2026.` },
                 { term: "Search rankings", detail: "No ranking losses recorded in Google Search Console during the 30 days after launch. Full URL export, 301 redirects and a fresh sitemap preceded the cutover." },
                 { term: "Wise / Nasdaq activation", detail: "9,600 woven patches across 16 designs, delivered in two shipments (4 and 7 May 2026) for Wise's Nasdaq listing activation in Times Square, ordered, produced and tracked through this platform." },
-                { term: "Independent reputation", detail: "Customer reviews are available on Trustpilot. Panda Patches reports more than one million patches delivered historically; that is a business figure, not an independent platform measurement." },
+                { term: "Independent reputation", detail: "Customer reviews are available on Trustpilot. Panda Patches reports delivering more than one million patches over the life of the business." },
               ].map((r) => (
                 <div key={r.term} className="grid gap-2 border-b py-4 md:grid-cols-12 md:gap-8" style={{ borderColor: T.rule }}>
                   <dt className="font-semibold md:col-span-3" style={{ color: T.ink }}>{r.term}</dt>

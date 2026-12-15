@@ -289,9 +289,9 @@ export default function AiBuiltWebsiteChecklistPage() {
                     <BlogText>Use the help already available. Keep a record of the complete business result, including any stage the builder&apos;s own report cannot establish.</BlogText>
 
                     <BlogHeader id="why">{sections.why}</BlogHeader>
-                    <BlogText>PandaCodeGen&apos;s own quote-form code contains an anti-spam path that deliberately returns a success response without sending an email. An automated test can trigger that path. That demonstrates why the browser response alone is insufficient evidence of delivery; it does not establish that a real customer&apos;s enquiry was lost.</BlogText>
-                    <BlogText>We also have a dated internal source-audit record from 15 September 2026: two newly added email templates in our own operations platform could not send until a syntax error was found and fixed that day. The record does not establish how many messages, if any, staff or customers missed.</BlogText>
-                    <BlogText>That operations platform runs Panda Patches, the business owned by PandaCodeGen co-founder Imran Raza Ladhani. It is our own operating experience. The <Link href="/work/enterprise-ops" className={linkClass}>case study</Link> describes the platform; the incident account above comes from our internal audit, not an independent assessment or a published production-delivery dataset.</BlogText>
+                    <BlogText>Our quote form can return a success message to a suspected spam bot without sending an email. An automated test can trigger that response too. Test with a real submission and check that the message reaches the right inbox.</BlogText>
+                    <BlogText>On 15 September 2026, our internal review caught a syntax error that stopped two new email templates from sending. We fixed it that day. The review couldn’t tell us whether anyone missed a message.</BlogText>
+                    <BlogText>Those templates were part of the <Link href="/work/enterprise-ops" className={linkClass}>CRM we built for Panda Patches</Link>, the store our co-founder Imran Raza Ladhani runs. For a flow like this, send a test order through each template and check what both the customer and the team receive.</BlogText>
                     <BlogText>The same questions apply to custom code, an AI-built site or a hosted template: what did you test, what happened downstream, and what evidence did you keep?</BlogText>
 
                     <BlogHeader id="repeat">{sections.repeat}</BlogHeader>

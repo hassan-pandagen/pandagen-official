@@ -150,9 +150,9 @@ export default function ImranProfilePage() {
       <section className="px-6 py-16 md:py-24" aria-labelledby="owner-operator-evidence">
         <div className="mx-auto max-w-5xl border-t border-stone-400 pt-10">
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-cognac">Owner-operated reference</p>
-          <h2 id="owner-operator-evidence" className="mt-3 text-3xl font-bold md:text-5xl">Imran owns Panda Patches. It is not a client testimonial.</h2>
+          <h2 id="owner-operator-evidence" className="mt-3 text-3xl font-bold md:text-5xl">Imran owns Panda Patches.</h2>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-700">
-            <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Panda Patches</Link> is owned and operated by Imran Raza Ladhani. PandaCodeGen built and maintains its technical platform, and Imran holds a stake in both companies, so this is not an arm’s-length client relationship. It provides an owner-operated example of catalogue, checkout, customer journey, and technical decisions. Any public performance, cost, or revenue figure still needs its date, source, definition, and measurement conditions; a founder-affiliated project is not independent client proof.
+            <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Panda Patches</Link> is where Imran makes the same decisions a store owner brings to us. How much information does a customer need to give before getting a quote? When does the team need artwork approval? We built and maintain the storefront and the system his staff use to take each order through production and payment.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link href="/work" className="inline-flex min-h-12 items-center justify-center bg-charcoal px-6 font-bold text-white hover:bg-cognac">See the project records</Link>

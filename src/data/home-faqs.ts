@@ -39,7 +39,7 @@ export const homeFaqs = [
   },
   {
     q: "Is my website set up for ChatGPT and Google's AI answers?",
-    a: "Yes. Every build includes the AI-search setup: clear answers to the questions your customers ask, on fast pages that search engines and AI tools can crawl. Google says its AI answers use the same signals as normal search, with no special files or markup required, so that's where we put the work. We can't promise any AI tool will quote you.",
+    a: "Yes. We build fast pages that search engines and AI tools can read. We put answers to questions about your prices, services and process where customers can find them. Each search engine or AI tool decides which pages to show or cite.",
   },
   {
     q: "What do your monthly plans include?",
@@ -60,7 +60,7 @@ export const homeFaqs = [
     // templates or new features, and pretending otherwise recreates the whole
     // dependency argument on the first invoice.
     q: "If the site is custom code, do I need a developer every time I want to change something?",
-    a: "No, and this is the part most people get wrong about custom code in 2026. Every package includes an editor built into your own site. You sign in, change the words, swap a photo, update your opening hours or add a staff member, and the live site updates in about a minute. There is no deploy, no ticket and no developer. Ladies 4 Jesus runs that way today: nine content types and five moderated submission paths, run by the owner, not by us. What still needs us is a new page template, a new feature or a change to how something works, and that is quoted like any other work. So the honest line is that you change what the site says, you operate whatever it was built to do, and we build the things it cannot do yet."
+    a: "No. Every package includes an editor. You can change prices, swap photos, update opening hours or add a staff member yourself. Changes usually appear in about a minute. The owner of Ladies 4 Jesus uses her editor to publish content and review submissions. If you want a new page layout or feature, we’ll agree a price with you first."
   },
   {
     // Added 11 Sep 2026 alongside the CustomFeatures section above. That section
@@ -70,11 +70,11 @@ export const homeFaqs = [
     // Both were unanswered anywhere on the site. A claim whose obvious follow-up
     // is unanswered reads as a catch.
     q: "If the features are built in, is every future feature included too?",
-    a: "No, and it would not be honest to imply it. Your quote lists the features being built, and those are fixed in price before work starts. Something new later is scoped and priced the same way, before anyone begins. What you do not pay for again is the thing you already bought: a calculator we built you keeps working, keeps being editable, and never arrives with a renewal notice or a price rise. The distinction that matters is between changing what an existing feature does, which is usually a setting you control, and adding a feature the site has never had, which is new work."
+    a: "Your fixed price covers the features in your quote. For example, if we build a calculator with editable rates, you can update those rates yourself without paying us again. If you later want the calculator to send quotes to your sales team, we’ll price that addition before we start."
   },
   {
     q: "Do I need your monthly plan to keep a custom feature working?",
-    a: `No. There is no compulsory PandaCodeGen retainer. You receive the project files we create, written instructions and control of the production accounts. Your feature still needs the services it uses, such as email delivery, the content editor or a payment provider. Your quote names those services, their costs and who manages the accounts. Ending our optional support does not disable the feature, but hosting and other provider services still need to be maintained. ${hosting}`,
+    a: `No. You get the project files, written instructions and control of your accounts. Your features keep working if you end our support plan. Keep the services they rely on active, such as hosting, email delivery and payments. We list the providers, costs and account owners in your quote. ${hosting}`,
   },
   {
     // 26 Oct 2026, owner-approved. Pairs with the "One team. One place to turn." section;
@@ -84,7 +84,7 @@ export const homeFaqs = [
   },
   {
     q: "Do you have a minimum project size?",
-    a: "No. A small site or a focused improvement is welcome. Website builds start at $1,500 for up to 7 pages. If WordPress is the right fit, we can build on WordPress too, from the same starting price. Repairs are quoted to their own scope. We agree the price and what is included in writing before work starts.",
+    a: "No. You can start with one repair or a single landing page. A landing page on your existing site starts at $500 with your design and copy, including setup and testing for one conversion on Google Ads or Meta. New WordPress and custom websites start at $1,500 for up to 7 pages. Send us the page or describe the job and we’ll confirm the work and price in writing.",
   },
   {
     q: "How much does WordPress to Next.js migration cost?",
@@ -92,7 +92,7 @@ export const homeFaqs = [
   },
   {
     q: "How does the free AI website audit work?",
-    a: "Type in your web address and you get your load time, your Google speed scores, your technical SEO and any obvious security problems, with specific things to fix. It takes under a minute. No email, no signup, no sales call. It is a snapshot of your site today, not a claim about money you are losing.",
+    a: "Enter your web address to see how fast your pages load, your Google speed scores and which search or security issues to fix first. The check takes under a minute, and you can read the results without signing up or sharing your email.",
   },
   {
     q: "How much faster will my site be after migrating from WordPress or Shopify?",
@@ -100,11 +100,11 @@ export const homeFaqs = [
   },
   {
     q: "Do you work with Shopify stores?",
-    a: "Yes. We build custom Shopify storefronts using headless architecture: your customers see a fast custom front end while you keep managing products and orders in Shopify as usual. If your store is slow because of app bloat, a heavy theme or unoptimised code, we replace the storefront layer with custom code while your entire Shopify backend stays in place for products, orders and payments. Speed improvement varies by store, so we measure your baseline before quoting.",
+    a: "Yes. We can improve your existing Shopify theme or build a custom storefront while you keep managing products, orders and payments in Shopify. If speed is the issue, we test your pages and check which apps, images or theme changes would make the biggest difference before we quote.",
   },
   {
     q: "Will I lose SEO rankings when migrating from WordPress?",
-    a: `Nobody can guarantee Google rankings. We inventory important page addresses, map changes and test redirects, content and metadata before launch. Google can still reprocess the site and rankings may fluctuate. The owner-approved MyCustomPatches record reports a delivery time of ${requiredMetric("mycustompatches", "delivery-days")}, ${requiredMetric("mycustompatches", "templates")} rebuilt templates and ${requiredMetric("mycustompatches", "downtime")} recorded downtime. Ranking losses in its monitoring window: ${requiredMetric("mycustompatches", "rankings")}. That window is not a guarantee for another project. Your written scope sets the migration checks and fallback plan.`,
+    a: `Rankings can shift as Google reads the new site. Before launch, we match old addresses to new pages, test the redirects and check that important content, titles and descriptions carry over. Your quote includes the checks and a fallback plan. On the MyCustomPatches rebuild, we replaced ${requiredMetric("mycustompatches", "templates")} templates with ${requiredMetric("mycustompatches", "downtime")} recorded downtime. Ranking losses on that project: ${requiredMetric("mycustompatches", "rankings")}.`,
   },
   {
     q: "Why not just use a faster WordPress host or a caching plugin?",

@@ -559,12 +559,7 @@ export default function WebsiteRebuildCostPage() {
                         our <Link href="/services/custom-engineering" className={linkClass}>custom engineering service</Link>.
                     </BlogText>
                     <InsightBox variant="info" label="What to ask for before you trust an outcome claim">
-                        Any result a provider shows you should carry four things: the date it was measured, the site it
-                        came from, the method used to measure it, and the client&apos;s permission to publish it. Ask for
-                        all four, from us and from anyone else you are comparing. Where we cannot show all four, we
-                        describe the work and the checks before you approve it instead, and you hold us to the signed scope,
-                        not to a headline. Our <Link href="/work" className={linkClass}>published project work</Link>{" "}
-                        is where we apply that same standard to ourselves.
+                        When comparing quotes, ask which site each result came from, when the team measured it, how they ran the test and whether the client agreed to share it. Browse our <Link href="/work" className={linkClass}>project examples</Link> and tell us which result matters to you. We’ll set out how to check it on your site before you sign.
                     </InsightBox>
 
                     <section className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">

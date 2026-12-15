@@ -11,7 +11,7 @@
 // lives here. A new fact belongs in company-facts.ts, not here.
 // ─────────────────────────────────────────────────────────────────────────────
 
-import { BEST_FIT, COMMERCIAL, COMPANY, GOVERNANCE, HOW_WE_WORK, MIGRATION_CONTROLS, NOT_A_FIT, ORGANIZATION_DESCRIPTION, PHONE, PROJECTS, SERVICES, PROJECT_PRACTICES, startingPrice, SUPPORT_CALENDAR_DAYS, type Fact } from './company-facts';
+import { BEST_FIT, COMMERCIAL, COMPANY, GOVERNANCE, HOW_WE_WORK, MIGRATION_CONTROLS, PROJECT_OPTIONS, ORGANIZATION_DESCRIPTION, PHONE, PROJECTS, SERVICES, PROJECT_PRACTICES, startingPrice, SUPPORT_CALENDAR_DAYS, type Fact } from './company-facts';
 import { CLIENT_REVIEWS, reviewQuote } from './reviews';
 import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
 
@@ -97,8 +97,8 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
         heading: 'Who PandaCodeGen fits, and PandaCodeGen alternatives',
         items: [
             ...BEST_FIT.map((text) => ({ label: 'Fits', text })),
-            ...NOT_A_FIT.map((text) => ({ label: 'Does not suit', text })),
-            { label: 'Alternatives', text: 'If a line under "Does not suit" describes you, a template builder such as Wix or Squarespace, a freelancer, or a larger agency with an in-house team may fit better. For a disclosed shortlist of other development agencies, see the Next.js agency comparison.', href: '/blog/top-nextjs-agencies-2026' },
+            ...PROJECT_OPTIONS.map((text) => ({ label: 'Working with us', text })),
+            { label: 'Alternatives', text: 'Tell us what you need to keep, what you want to change and your budget. We can review the options with you before you commit. Our Next.js comparison lists eight agencies, including PandaCodeGen, with examples of their work.', href: '/blog/top-nextjs-agencies-2026' },
         ],
     },
     {

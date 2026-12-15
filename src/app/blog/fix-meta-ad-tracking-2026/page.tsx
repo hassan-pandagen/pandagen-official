@@ -593,9 +593,7 @@ export default function MetaAdTrackingGuide() {
                         <Link href="/services/training-business-websites" className="text-cognac hover:underline font-medium">websites and booking systems for training providers</Link>{" "}
                         and{" "}
                         <Link href="/services/ecommerce" className="text-cognac hover:underline font-medium">online stores</Link>{" "}
-                        that work this way. Server-side events are included when the agreed scope names the events,
-                        the systems and how consent is handled. We don&apos;t promise a cost per sale or a revenue
-                        result. Project tiers are on the{" "}
+                        that work this way. We can include server-side tracking in your build. Your quote lists the events to send, which systems they come from, how consent works and how we’ll test them against your actual bookings or orders. See the{" "}
                         <Link href="/pricing" className="text-cognac hover:underline font-medium">pricing page</Link>.
                     </BlogText>
 

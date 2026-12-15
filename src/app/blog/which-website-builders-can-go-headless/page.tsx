@@ -456,13 +456,8 @@ export default function WhichBuildersHeadlessPage() {
                         comparison pages score it.
                     </BlogText>
                     <BlogText>
-                        <BlogHighlight>Panda Patches is the headless build we know best, and it is founder-affiliated.</BlogHighlight>{" "}
-                        It is owned and operated by a PandaCodeGen co-founder, we built and maintain it, and we hold no
-                        ownership stake, so it is operating experience rather than independent client proof. It is a
-                        three-year-old WordPress store now running headless on Next.js with Sanity, Supabase and
-                        Square. The lesson that transfers to this comparison is the split: Sanity holds product
-                        content, Supabase holds data that gets queried and written, Square holds checkout. Trying to
-                        put all three in one system is what makes people say headless was a mistake. The record is in
+                        <BlogHighlight>On Panda Patches, the team can change product content without touching checkout.</BlogHighlight>{" "}
+                        Our co-founder Imran owns the store. We moved its WordPress storefront to Next.js and maintain it today. Sanity holds product content, Supabase manages order data and Square handles checkout. You can see how those parts work together in
                         the{" "}
                         <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">
                             Panda Patches project notes
@@ -477,9 +472,9 @@ export default function WhichBuildersHeadlessPage() {
                         properties, and this comparison measures only the first.
                     </BlogText>
                     <BlogText>
-                        We have not shipped a production build on Wix Headless, Webflow Cloud or a Squarespace
-                        workaround. Those rows are documentation research and nothing more, and we would rather say so
-                        than let the ones we have built lend authority to the ones we have not.
+                        The Wix Headless, Webflow Cloud and Squarespace entries come from provider documentation.
+                        Before committing to one of them, test a real task on your plan, such as publishing a new
+                        product and checking that the price updates on your storefront.
                     </BlogText>
 
                     <BlogHeader>What this comparison does not establish</BlogHeader>
@@ -490,11 +485,11 @@ export default function WhichBuildersHeadlessPage() {
                         decide a project, and none of them can be answered by reading documentation.
                     </BlogText>
                     <BlogText>
-                        Three specific limits are worth stating. Plan requirements were not confirmed for Shopify or
-                        Squarespace, because neither states them on the pages checked, so assume your tier may matter.
-                        GoHighLevel&apos;s blog endpoints are documented, but we have not tested a complete content-delivery integration here. And all of this
-                        is dated: these are other companies&apos; APIs, they change without telling us, and the check
-                        date against each claim is there so you can judge how much to trust it.
+                        Check your plan before you budget for development. The Shopify and
+                        Squarespace pages we reviewed leave the required subscription tier unclear.
+                        The GoHighLevel entry covers its documented blog endpoints. A full publishing workflow still needs a live test. Each entry
+                        includes the date we checked it, so you can confirm whether the provider has changed
+                        its API since then.
                     </BlogText>
 
                     <BlogHeader>How to use this if you are choosing now</BlogHeader>

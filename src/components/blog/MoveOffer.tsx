@@ -9,11 +9,10 @@ import WrittenCheckButton from "@/components/ui/WrittenCheckButton";
 export default function MoveOffer({ platform }: { platform: string }) {
   return (
     <aside className="my-10 rounded-xl border border-stone-300 bg-stone-50 p-6 md:p-8">
-      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cognac">If you&apos;d rather move than keep fixing</p>
+      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cognac">Planning a move</p>
       <h2 className="mt-2 text-2xl font-bold text-charcoal">Moving off {platform}? Every page is listed and every old URL redirected.</h2>
       <p className="mt-3 text-stone-700 leading-relaxed">
-        You see the full page list and redirect map, and a fixed price in writing, before we start. Moving a small site starts
-        at $1,500. If we don&apos;t deliver your signed scope, you get 100% back. We can&apos;t promise rankings; we can show you the plan.
+        Send us your site address. We’ll show you which pages to keep, where old links should go and how we’ll test them. A small site move starts at $1,500. You get a fixed price in writing before we start and a full refund if we don’t deliver the agreed work.
       </p>
       <div className="mt-5 flex flex-wrap items-center gap-5">
         <WrittenCheckButton location="blog_move_offer" className="inline-flex min-h-12 items-center bg-[#1C1917] px-6 py-3 text-[15px] font-medium text-white">

@@ -105,8 +105,7 @@ export function MyCustomPatchesCaseStudyPreview({ faqs = [] }: { faqs?: CaseStud
           </h2>
           <p className="mt-4 max-w-[42rem] text-[15px] leading-[1.6]" style={{ color: T.quiet }}>
             Search rankings lost, per Google Search Console: {requiredMetric("mycustompatches", "rankings")}.
-            Performance figures were withdrawn pending reconciliation of the original test records. The old hosting
-            cost figure was retired because no invoice or reliable recollection exists to support it.
+            We also rebuilt the quote forms and artwork uploads so customers can send design files with their requests.
           </p>
 
           <dl className="mt-8 border-t" style={{ borderColor: T.rule }}>

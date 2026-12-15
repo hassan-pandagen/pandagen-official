@@ -263,10 +263,7 @@ export default function HighLevelSpeedGuide() {
                         optimizing images won&apos;t make your contact list load faster.
                     </BlogText>
                     <BlogText>
-                        We don&apos;t publish a diagnosis for the second one. We haven&apos;t measured it under
-                        conditions we could stand behind, and it lives inside HighLevel, not in anything we build.
-                        Take it to HighLevel support with the sub-account, the record counts and what you were doing
-                        when it lagged. That&apos;s a better answer than pointing you at a fix for a different problem.
+                        If the delay happens inside the HighLevel dashboard, note which account you used, how many records it holds and which action slowed down. Those details help HighLevel support reproduce the problem. If visitors are waiting for a page, form or calendar to load, we can test that part of your website directly.
                     </BlogText>
 
                     <BlogHeader id="what-pagespeed-insights-actually-tells">What PageSpeed Insights does and doesn&apos;t tell you</BlogHeader>

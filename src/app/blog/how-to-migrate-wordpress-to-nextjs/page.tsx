@@ -215,11 +215,7 @@ export default function MigrateWordPressToNextJSPage() {
                         <div className="my-6 p-5 bg-cognac/5 border border-cognac/20 rounded-xl">
                             <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-2">Owner-confirmed project: MyCustomPatches</p>
                             <p className="text-sm text-stone-700 leading-relaxed mb-2">
-                                MyCustomPatches is an independent client, not a PandaCodeGen property, and its figures are owner-confirmed and published with permission. The client&apos;s owner reports a delivery of about 22 days. Our central project record lists client-owner approval on July 21, 2026. Treat it as an owner statement rather than an audited figure. This article does not treat that number as a
-                                market average or as proof of the project&apos;s exact migration inventory. We publish performance
-                                figures only with the test profile, date and conditions attached, so none are quoted
-                                here. Commercial hosting is budgeted under the destination provider&apos;s
-                                business plan rather than presented as free.
+                                For MyCustomPatches, we rebuilt 13 templates and tested the new site while WordPress stayed live. The owner confirmed a delivery time of about 22 days on July 21, 2026. When planning your own move, allow time for each template, form and file upload you need to test. Include the new provider’s commercial hosting plan in your budget.
                             </p>
                             <p className="text-xs text-stone-500">Site live at <a href="https://www.mycustompatches.net" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">mycustompatches.net</a>. See the <Link href="/work" className="text-cognac hover:underline font-medium">project evidence standard</Link>.</p>
                         </div>

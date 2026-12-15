@@ -20,7 +20,7 @@ export default function GoogleAiVisibilityProof() {
       <figure className={chart.figure}>
         <SearchConsoleChartPreview />
         <div className={chart.controls}><ServicePreviewEnlarge src={proof.src} alt={proof.alt} /></div>
-        <figcaption className={v.caveat} style={{ padding: "0 16px 16px", maxWidth: "none" }}>The total is rounded as displayed by Search Console. Panda Patches is founder-affiliated, not independent client proof. Impressions are not visits, enquiries, revenue or ChatGPT citations; this screenshot does not establish what caused the change. Enlarge preview opens the unmodified screenshot.</figcaption>
+        <figcaption className={v.caveat} style={{ padding: "0 16px 16px", maxWidth: "none" }}>Our co-founder Imran owns Panda Patches. Search Console rounds the total and counts appearances in Google’s AI results. Visits, enquiries and sales are separate measures. Enlarge the original screenshot to see the trend.</figcaption>
       </figure>
       <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-[14px]">
         <a className={s.textLink} href={proof.src} target="_blank" rel="noopener noreferrer">View the original screenshot ↗</a>

@@ -434,11 +434,7 @@ export default function WordPressMigrationCostPage() {
 
                     <BlogHeader id="performance">Performance scope and the 90-plus target</BlogHeader>
                     <BlogText>
-                        The owner-approved target is a Lighthouse performance score above 90 on mobile and desktop when
-                        the signed scope identifies the representative pages, profiles, exact environment, three
-                        passing runs per page and profile, exclusions and remedy. It is not a promise for every URL
-                        under every network, browser, data, consent or third-party state, and it is not a ranking or
-                        conversion guarantee. For what the score is made of, see{" "}
+                        We aim for a Lighthouse performance score above 90 on the agreed mobile and desktop pages. Your quote specifies the pages, test conditions, three passing runs for each page and device profile, exclusions and what we’ll do if a page misses the target. The score measures performance under those conditions. For what goes into it, see{" "}
                         <Link href="/blog/core-web-vitals-explained" className={inlineLinkClass}>Core Web Vitals explained</Link>{" "}
                         and{" "}
                         <Link href="/blog/how-to-achieve-100-pagespeed" className={inlineLinkClass}>the engineering behind a top PageSpeed result</Link>.
@@ -492,10 +488,7 @@ export default function WordPressMigrationCostPage() {
                         ]}
                     />
                     <BlogText>
-                        MyCustomPatches is an independent client, not a PandaCodeGen property, and its figures are
-                        owner-confirmed and published with permission. That project was completed in about 22 days. Our central project record lists client-owner approval on July 21, 2026. Treat it as a first-party duration for that
-                        accepted scope rather than as an audited figure, and not as a universal WordPress migration
-                        schedule. The{" "}
+                        The owner of MyCustomPatches, an independent client, confirmed on July 21, 2026 that the rebuild took about 22 days. If you’re budgeting for a move, compare the templates, forms and file uploads you need with the work we did there. The{" "}
                         <Link href="/work/mycustompatches" className={inlineLinkClass}>MyCustomPatches case study</Link>{" "}
                         sets out what was in that scope, and{" "}
                         <Link href="/blog/how-long-does-a-custom-website-take" className={inlineLinkClass}>how long a custom website takes to build</Link>{" "}

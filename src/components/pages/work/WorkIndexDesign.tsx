@@ -72,7 +72,7 @@ export function WorkPreview() {
         id="portfolio-concepts"
         number="03"
         title="Portfolio concepts."
-        description="Self-initiated design and build examples that show the kind of work we can make. These are not client commissions."
+        description="Explore our in-house demos to see how a customer could book a consultation, browse a catalogue or request a quote."
         projects={conceptBuilds}
       />
 

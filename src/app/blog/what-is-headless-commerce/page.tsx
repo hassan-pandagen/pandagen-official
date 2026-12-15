@@ -600,11 +600,7 @@ export default function WhatIsHeadlessCommercePage() {
 
                     <h3 id="our-tiers" className="mb-3 mt-8 text-xl font-bold text-charcoal">What we charge for this work</h3>
                                         <BlogText>
-                        A headless commerce build is normally custom scope rather than a standard tier. Our published
-                        tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale, and a storefront with
-                        its own commerce integration, content system, search, accounts and migration usually sits beyond
-                        Scale. Those are our prices, not a market average, and we would rather say so than anchor you on
-                        an entry figure that does not apply to this job. The full tier detail sits on the{" "}
+                        We quote headless stores individually. Tell us which parts of your store you want to keep and how customers search, sign in and pay. A build that includes custom search, accounts, checkout connections and a migration usually costs more than our standard website packages. For comparison, Starter begins at $1,500, Growth at $3,500 and Scale at $5,000. See the{" "}
                         <Link href="/pricing" className={linkClass}>pricing page</Link>, and the line items that push a
                         project past a standard tier are set out in the{" "}
                         <Link href="/blog/website-rebuild-cost-2026" className={linkClass}>rebuild scoping guide</Link>.

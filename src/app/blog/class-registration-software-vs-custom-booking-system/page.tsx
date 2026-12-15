@@ -158,7 +158,7 @@ export default function Page() {
     <p>&ldquo;Not listed&rdquo; means the feature doesn&apos;t appear on the vendor pages we read. Ask the vendor before you rule a tool out.</p>
 
     <h2 id="reviews">The reviews</h2>
-    <p>Each review follows the same format: what the tool is, its main features, its published price, who it suits and how it compares. Descriptions come from the vendors&apos; own pages. We haven&apos;t run classes on these tools ourselves.</p>
+    <p>We compared each vendor’s published features and prices. To see how a tool would work at your school, try registering a student, moving them to a different class and issuing their certificate during a demo.</p>
 
     <h3 id="cprenroll">CPR Enroll</h3>
     <p>CPR Enroll is a low-cost, all-features CPR and first aid class management system built for independent instructors, training centers and multi-location organizations. Its pages list BLS Provider, Heartsaver CPR AED, ACLS, PALS and First Aid among the courses it runs.</p>

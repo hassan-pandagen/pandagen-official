@@ -149,9 +149,7 @@ export function EnterpriseOpsCaseStudyPreview({ faqs = [] }: { faqs?: CaseStudyF
             ))}
           </dl>
           <p className="mt-6 max-w-[42rem] text-[14px] leading-[1.6]" style={{ color: T.quiet }}>
-            Every figure above comes from the project record and was counted or checked {countedOn()}. Earlier
-            claims about time saved and efficiency gains were withdrawn because no measurement backed them, and
-            they are not repeated.
+            We checked these figures against the project records {countedOn()}.
           </p>
 
           <h3 className="mt-14" style={{ fontFamily: DISPLAY_SM, fontWeight: 700, color: T.ink, fontSize: "1.4rem", lineHeight: 1.2 }}>

@@ -123,7 +123,7 @@
       "name": "Panda Patches",
       "relationship": "Founder-affiliated",
       "href": "/work/panda-patches",
-      "disclosure": "Founder-affiliated, not independent client proof. Owned and operated by co-founder Imran Raza Ladhani. PandaCodeGen built and maintains the platform, and co-founder Imran Raza Ladhani holds a stake in both companies, so the two share an owner.",
+      "disclosure": "Founder-affiliated project. PandaCodeGen co-founder Imran Raza Ladhani owns and runs Panda Patches. PandaCodeGen built and maintains its storefront and operations platform.",
       "metrics": [
         {
           "id": "monthly-revenue",
@@ -166,7 +166,7 @@
       "name": "Panda Patches CRM",
       "relationship": "Founder-affiliated",
       "href": "/work/enterprise-ops",
-      "disclosure": "Founder-affiliated, not independent client proof. This is the internal operations and CRM platform that runs Panda Patches, the business owned and operated by co-founder Imran Raza Ladhani. It is our own system, built for our own use, not work delivered to an outside client.",
+      "disclosure": "Founder-affiliated project. We built this internal CRM for the Panda Patches team. Our co-founder Imran Raza Ladhani owns and runs the store.",
       "metrics": [
         {
           "id": "staff-routes",

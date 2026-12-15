@@ -150,7 +150,7 @@ export default function HassanProfilePage() {
         <div className="mx-auto max-w-6xl">
           <h2 id="hassan-press" className="scroll-mt-28 text-3xl font-bold md:text-4xl">Quoted in</h2>
           <EditorialCoverageList />
-          <p className="mt-6 max-w-3xl text-sm leading-relaxed">Hassan answers expert-source questions from publications. Editors selected these answers. We paid for none of these mentions.</p>
+          <p className="mt-6 max-w-3xl text-sm leading-relaxed">Editors at these publications chose to quote Hassan on software and business decisions. All mentions were unpaid.</p>
         </div>
       </section>
 

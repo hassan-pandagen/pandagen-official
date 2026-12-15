@@ -19,6 +19,7 @@ export interface PricingFaq {
 
 export const pricingFaqs: PricingFaq[] = [
   buyerQuestion('project-team'),
+  buyerQuestion('handover'),
   buyerQuestion('ai-choice'),
   buyerQuestion('hosting-transfer'),
   {
