@@ -54,6 +54,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
   ],
   "cms-development": [
     { title: "Sanity or WordPress: test the editing tasks", href: "/blog/sanity-vs-wordpress" },
+    { title: "Sanity pricing: Free, Growth and limits", href: "/blog/sanity-pricing" },
     { title: "What Payload CMS costs to run", href: "/blog/payload-cms-pricing" },
     { title: "Next.js and Sanity: fit, cost and tradeoffs", href: "/blog/nextjs-sanity-stack" },
     { title: "Sanity vs Supabase: CMS, backend or both?", href: "/blog/sanity-vs-supabase" },

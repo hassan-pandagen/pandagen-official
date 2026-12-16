@@ -322,7 +322,9 @@ export default function PayloadCmsPricingPage() {
                         Payload suits a site with a developer behind it. It&apos;s a framework, so new features are
                         written in code, not installed from a plugin store. If you want to add features yourself without
                         a developer, WordPress fits better. If you want a hosted editor with no servers to run, look at
-                        Sanity; our{" "}
+                        Sanity: our{" "}
+                        <Link href="/blog/sanity-pricing" className={sourceLinkClass}>Sanity pricing guide</Link>{" "}
+                        covers its plans and limits, and the{" "}
                         <Link href="/blog/sanity-vs-wordpress" className={sourceLinkClass}>Sanity vs WordPress comparison</Link>{" "}
                         tests both on real editing tasks.
                     </BlogText>

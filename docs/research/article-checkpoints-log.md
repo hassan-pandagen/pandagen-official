@@ -1178,3 +1178,12 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Not done: related cards still come from the shared topical-map algorithm (tothbot wanted sanity-vs-wordpress and the monthly running-cost post; both are linked in the body instead). link_guard needs a full build to check this post. Neon terms don't say whether Free allows production; the page says what Neon's plans page says instead.
 - Owner follow-up: the demo runs Payload 3.94.2; 3.97.0 carries critical security fixes.
 - Check back 31 Dec and 14 Jan 2027. Request indexing after deploy.
+
+## 2026-12-17 sanity-pricing (new post)
+
+- Why: "sanity pricing" 480/mo US, "sanity cms pricing" 390, "sanity io pricing" 70, "sanity.io pricing" 70 (seodata, 17 Dec). GSC: 0 impressions for Sanity pricing queries in 90 days. SERP: Sanity's pages, Reddit (Free plan storage), agency blogs (Robotostudio, Lucky Media, Pagepro, Cosmic), SpendHound. PAA: cost, is it free, is it good, completely free.
+- Facts read 17 Dec, added to spec-facts: sanity-free-quotas, sanity-free-limit-behavior, sanity-seat-counting, sanity-growth-overage, sanity-addons, sanity-enterprise, sanity-billing-terms, sanity-apicdn-counting; sanity-growth-price gets amounts.seat. Growth datasets, Contributor role, Increased quota contents and Enterprise features are quoted from sanity.io/pricing.
+- First-hand: owner read three Sanity dashboards on 17 Dec, month to date, all Free: A Step Above Medical (CDN 165.7k, 17%; webhooks 2 of 2), Panda Patches founder-owned (CDN 86.3k, 9%), Ladies 4 Jesus (CDN 3.9k). Dataset note docs/research/datasets/sanity-free-usage/README.md.
+- tothbot review applied: SnippetBrain opening; cached-requests wording; blocking line says which pages stop; projection ~300,000 (about 30%); "how we build" claim removed; webhook cap dated to the dashboards; Studio requests not billed; 5-editor example; sanity.io and headless CMS named; add-on prices dated in the sentence; "need none of them" cut; build section cut to one sentence; Payload section answers first; FAQs shortened, "Is Sanity a good CMS?" answered from our three sites. Links in from payload-cms-pricing and sanity-vs-wordpress (cost paragraph). Contentful comparison skipped (not sourced).
+- Open: owner to confirm A Step Above Medical and Ladies 4 Jesus are OK with their usage numbers on the page.
+- Check back 31 Dec and 14 Jan 2027; watch "sanity pricing" and "sanity cms pricing" in GSC and Bing.

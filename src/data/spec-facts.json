@@ -888,6 +888,7 @@
       "plan": "Growth",
       "label": "Growth plan price",
       "value": "$15 per seat a month",
+      "amounts": { "seat": 15 },
       "qualifier": "up to 50 user seats, 25,000 documents, private datasets and 90 days of draft change history and 5 permission roles",
       "verifiedAt": "2026-12-16",
       "reviewDays": 60,
@@ -1949,6 +1950,78 @@
       "verifiedAt": "2026-12-17",
       "reviewDays": 365,
       "source": "https://payloadcms.com/posts/blog"
+    },
+    "sanity-free-quotas": {
+      "vendor": "Sanity",
+      "plan": "Free",
+      "label": "Free plan monthly quotas",
+      "value": "10,000 documents, 1 million API CDN requests, 250,000 API requests, 100 GB of assets and 100 GB of bandwidth",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 60,
+      "source": "https://www.sanity.io/pricing"
+    },
+    "sanity-free-limit-behavior": {
+      "vendor": "Sanity",
+      "plan": "Free",
+      "label": "What happens at a Free quota",
+      "value": "Free projects can't run up overage: at a quota, Sanity blocks the affected feature until the month resets or you upgrade, and public API requests get an HTTP 402 plan_limit_reached error",
+      "qualifier": "admins get emails at 80% and 100% of the API, API CDN and bandwidth quotas; the Studio keeps working, existing assets keep being served, and at the document quota you can't create new documents or drafts",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 60,
+      "source": "https://www.sanity.io/docs/platform-management/plans-and-payments"
+    },
+    "sanity-seat-counting": {
+      "vendor": "Sanity",
+      "label": "Who counts as a seat",
+      "value": "every user with a role other than Viewer at the end of the month; Viewers are free and service tokens don't count",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 60,
+      "source": "https://www.sanity.io/docs/platform-management/plans-and-payments"
+    },
+    "sanity-growth-overage": {
+      "vendor": "Sanity",
+      "plan": "Growth",
+      "label": "Growth overage rates",
+      "value": "$1 per 250,000 API CDN requests, $1 per 25,000 API requests, $0.30 per GB of bandwidth and $0.50 per GB of assets",
+      "qualifier": "Growth includes the same 1 million API CDN requests, 250,000 API requests, 100 GB bandwidth and 100 GB assets as Free, plus 25,000 documents",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 60,
+      "source": "https://www.sanity.io/pricing"
+    },
+    "sanity-addons": {
+      "vendor": "Sanity",
+      "label": "Add-ons",
+      "value": "Increased quota $299 a month (50,000 documents, 5 million API CDN requests, 1 million API requests, 500 GB bandwidth and 500 GB assets), extra datasets $999 a month each, Dedicated Support $799 a month",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 60,
+      "source": "https://www.sanity.io/pricing"
+    },
+    "sanity-enterprise": {
+      "vendor": "Sanity",
+      "plan": "Enterprise",
+      "label": "Enterprise plan",
+      "value": "custom pricing, with SAML single sign-on, custom roles, a full audit trail, dedicated support and an uptime SLA",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 60,
+      "source": "https://www.sanity.io/pricing"
+    },
+    "sanity-billing-terms": {
+      "vendor": "Sanity",
+      "label": "Billing terms",
+      "value": "self-serve plans are billed monthly in advance with no minimum term, and overage is charged the next month; annual billing is Enterprise only",
+      "qualifier": "quotas reset each calendar month in UTC; plan changes are prorated",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 60,
+      "source": "https://www.sanity.io/docs/platform-management/plans-and-payments"
+    },
+    "sanity-apicdn-counting": {
+      "vendor": "Sanity",
+      "label": "What counts as an API CDN request",
+      "value": "every request to the API CDN that returns a status below 400, whether it's served from the cache or not and whoever sends it; requests from Sanity Studio and failed requests aren't billed",
+      "qualifier": "a private dataset still counts; the uncached api.sanity.io endpoint is billed separately as API requests",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 60,
+      "source": "https://www.sanity.io/docs/content-lake/api-cdn"
     },
     "appwrite-pro": {
       "vendor": "Appwrite",

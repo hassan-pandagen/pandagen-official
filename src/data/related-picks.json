@@ -193,6 +193,7 @@
   ],
   "payload-cms-pricing": [
     "website-monthly-running-cost",
+    "sanity-pricing",
     "sanity-vs-wordpress"
   ],
   "saas-price-increases-2026-tracker": [
@@ -200,14 +201,19 @@
     "webflow-true-cost",
     "leaving-webflow-2026"
   ],
+  "sanity-pricing": [
+    "payload-cms-pricing",
+    "sanity-vs-wordpress",
+    "website-monthly-running-cost"
+  ],
   "sanity-vs-supabase": [
     "website-monthly-running-cost",
     "sanity-vs-wordpress"
   ],
   "sanity-vs-wordpress": [
     "nextjs-sanity-stack",
-    "website-monthly-running-cost",
-    "how-to-migrate-wordpress-to-nextjs"
+    "sanity-pricing",
+    "website-monthly-running-cost"
   ],
   "shopify-app-costs-real-monthly-bill": [
     "build-vs-buy-software-2026-cost-comparison",

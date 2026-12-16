@@ -1,5 +1,14 @@
 [
   {
+    "id": "sanity-pricing",
+    "title": "Sanity Pricing: Free vs Growth and What You'll Pay (2026)",
+    "scenario": "cost",
+    "photo": "unique/sanity-pricing.webp",
+    "subject": "generated editorial photograph",
+    "file": "sanity-pricing.webp",
+    "ogFile": "og/sanity-pricing.webp"
+  },
+  {
     "id": "payload-cms-pricing",
     "title": "Payload CMS Pricing: What It Costs to Run (2026)",
     "scenario": "cost",

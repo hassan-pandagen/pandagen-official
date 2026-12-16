@@ -117,6 +117,7 @@ const coverByArticle = {
   "gohighlevel-vs-wordpress": "wordpress-screen",
   // 17 Dec 2026: Payload pricing shares the code-notes photograph (cropped per article by the generator).
   "payload-cms-pricing": "code-notes",
+  "sanity-pricing": "invoice-detail",
 };
 
 export function photoFor(post) {
