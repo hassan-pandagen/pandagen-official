@@ -2203,8 +2203,8 @@ export const blogPosts: BlogPost[] = [
     id: "how-to-achieve-100-pagespeed",
     cardStat: "8 steps",
     cardStatLabel: "Baseline, diagnose, repeat and release",
-    title: "How to Reach 90+ PageSpeed: A Repeatable 2026 Process",
-    excerpt: "An eight-step Lighthouse and Core Web Vitals process for improving representative pages without false 100-score promises.",
+    title: "Google PageSpeed Score: How to Check It and Reach 90+",
+    excerpt: "How to check your score in PageSpeed Insights, what 90 to 100 means, how to read the report, and eight steps to reach 90+.",
     category: "Performance",
     readTime: "11 min",
     date: "Feb 17",
@@ -2212,15 +2212,15 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'speed',
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-16",
     faqs: [
       {
         question: "What is a good PageSpeed score?",
-        answer: "Lighthouse currently labels 90 to 100 as good, but the lab score varies with test and page conditions and is not the same as field Core Web Vitals. Define representative pages and preserve at least three runs for each agreed mobile or desktop profile."
+        answer: "A good PageSpeed score is 90 to 100. Lighthouse labels 50 to 89 as needs improvement and 0 to 49 as poor. The score is one lab test, so also check the field data at the top of the report: that shows how real visitors loaded the page over the last 28 days."
       },
       {
         question: "How do I check my PageSpeed score?",
-        answer: "Run PageSpeed Insights for the exact public URL, then distinguish eligible Chrome field data from the Lighthouse lab result. Record date, URL, device, network, cache, consent and page state and retain multiple comparable reports."
+        answer: "Go to pagespeed.web.dev, enter the page's full URL and press Analyze. Read the Mobile tab first. The 0 to 100 number is the Lighthouse lab score; the field data above it, when Chrome has enough visits, shows real visitors. Run it three times and note the date."
       },
       {
         question: "Can WordPress get a 90+ PageSpeed score?",
@@ -2232,7 +2232,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Does PageSpeed score affect SEO?",
-        answer: "Google uses Core Web Vitals in its broader ranking systems but says good scores do not guarantee top rankings and relevance remains fundamental. A Lighthouse score is a lab diagnostic, not a direct ranking cutoff."
+        answer: "Google says Core Web Vitals are used by its ranking systems, but good results don't guarantee top rankings and it still shows the most relevant content when page experience is weaker. Speed matters most when many pages are equally helpful. The Lighthouse score itself is a lab test, not a ranking cutoff."
       },
       {
         question: "Can PandaCodeGen guarantee a 100 PageSpeed score?",

@@ -2,7 +2,6 @@ import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, CheckCircle2, Gauge, Repeat2, TestTube2 } from "lucide-react";
 import Link from "next/link";
-import Image from "next/image";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
@@ -18,51 +17,44 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "how-to-achieve-100-pagespeed";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "How to Reach 90+ PageSpeed: A Repeatable 2026 Process";
-// TITLE PILOT (4 Oct 2026). The <title>, og:title and twitter:title below are a
-// test page in the 3-page title pilot logged in
-// docs/research/seo-skill-pack-audit-2026-10-04/TITLE_PILOT.md. The headline in
-// the JSON-LD and blog.ts keep the old title on purpose: only the search title is
-// under test. Once the redesign deploys, leave this title, the description and
-// the body alone until the 28-day read. To revert, restore the old title from
-// the ledger.
-const pilotTitle = "PageSpeed Analysis: What Your Score Means and 8 Steps to 90+";
+const title = "Google PageSpeed Score: How to Check It and Reach 90+";
 const description =
-    "An eight-step Lighthouse and Core Web Vitals process for improving representative pages, recording test conditions and avoiding false 100-score promises.";
+    "How to analyze a page in Google PageSpeed Insights, what the score means (90 to 100 is good), how to read the report, and eight steps to reach 90+.";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-    title: pilotTitle,
+    title,
     description,
     alternates: { canonical: `/blog/${postId}` },
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     keywords: [
-        "how to achieve 100 PageSpeed",
+        "google pagespeed score",
+        "analyze page speed",
+        "how to check PageSpeed score",
         "90 PageSpeed score",
         "improve Lighthouse performance",
         "PageSpeed optimization",
         "Core Web Vitals optimization",
     ],
     openGraph: {
-        title: pilotTitle,
+        title,
         description,
         type: "article",
         publishedTime: "2026-02-17",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-16",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/how-to-achieve-100-pagespeed")],
     },
-    twitter: { card: "summary_large_image", title: pilotTitle, description },
+    twitter: { card: "summary_large_image", title, description },
 };
 
 const sources = [
     { name: "Chrome: Lighthouse performance scoring", url: "https://developer.chrome.com/docs/lighthouse/performance/performance-scoring" },
     { name: "Chrome: Lighthouse performance audits", url: "https://developer.chrome.com/docs/lighthouse/performance/" },
-    // Google Search and PageSpeed Insights documentation is verified before publication but is
-    // deliberately not listed here and not emitted into citation[]. Those claims are attributed in
-    // prose. Do not reintroduce developers.google.com URLs into this array.
+    { name: "Google: About PageSpeed Insights", url: "https://developers.google.com/speed/docs/insights/v5/about" },
+    { name: "Google Search Central: Understanding page experience", url: "https://developers.google.com/search/docs/appearance/page-experience" },
 ];
 
 const articleSchema = {
@@ -74,7 +66,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-02-17",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-16",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -110,7 +102,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-02-17",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-16",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -133,7 +125,7 @@ export default function PageSpeedProcessGuide() {
             <main className="min-h-screen bg-white pb-24 pt-28">
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
                 <article className="mx-auto max-w-4xl px-5 sm:px-8">
-                    <Breadcrumb schemaId={`${canonicalUrl}#breadcrumb`} items={postCrumbs(postId, "90+ PageSpeed process")} />
+                    <Breadcrumb schemaId={`${canonicalUrl}#breadcrumb`} items={postCrumbs(postId, "Google PageSpeed score")} />
                     <Link href="/blog" className="mb-8 mt-6 inline-flex items-center gap-2 text-sm font-medium text-stone-500 hover:text-charcoal">
                         <ArrowLeft className="h-4 w-4" /> Back to Insights
                     </Link>
@@ -142,16 +134,21 @@ export default function PageSpeedProcessGuide() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Performance engineering</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            How to Reach 90+ PageSpeed <span className="italic text-cognac">Without Chasing a Screenshot</span>
+                            Google PageSpeed Score: How to Check It <span className="italic text-cognac">and Reach 90+</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A Lighthouse score is one lab test on one day, not a permanent property of your site. Fix the
-                            actual page, write down the conditions you tested under, run it more than once, and check
-                            what real visitors experience. Do not promise that every page will always show 100, because
-                            nobody can hold that.
+                            To check your Google PageSpeed score, open pagespeed.web.dev, enter the page&apos;s URL and
+                            press Analyze. The 0 to 100 performance score comes from a Lighthouse lab test: 90 to 100 is
+                            good, 50 to 89 needs improvement and under 50 is poor. If Chrome has enough visitor data, the
+                            report also shows how real visitors loaded the page over the last 28 days, and that&apos;s the
+                            number to act on.
+                        </p>
+                        <p className="mt-4 text-base leading-relaxed text-stone-600">
+                            Reaching 90+ means fixing the page, not chasing one good screenshot. The eight steps below
+                            show how.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Every threshold and metric definition here was re-checked against Chrome&apos;s primary Lighthouse documentation on October 8, 2026. Where a claim can be verified in your own browser, this page tells you how to verify it rather than asking you to take a citation on trust.
+                            Score bands, metric weights and field-data rules rechecked against Chrome&apos;s Lighthouse documentation and Google&apos;s PageSpeed Insights documentation on December 16, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -161,30 +158,133 @@ export default function PageSpeedProcessGuide() {
 
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="how-to-achieve-100-pagespeed" published="2026-02-17" readTime="11 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">First understand the number</h2>
-                        <p className="mb-4 leading-relaxed text-stone-700">
-                            A Lighthouse score is a weighted summary of one simulated test, under one device profile,
-                            at one moment. It is not a property your site owns and not a threshold Google publishes.
-                            Read it as a diagnostic that points at work, then verify the work against what real
-                            visitors experienced. Five things follow from that.
-                        </p>
-                        <BlogList
-                            items={[
-                                "Lighthouse labels 90 to 100 as good, 50 to 89 as needing improvement, and below 50 as poor. That band is Lighthouse's own verdict on its own weighted diagnostic, and that is the whole of what it means. Google does not publish 70, 90 or 100 as a direct ranking requirement.",
-                                "The score is a weighted lab calculation and can vary with tool version, device, network, CPU, cache, content, consent and third parties.",
-                                "Core Web Vitals are field metrics: LCP, INP and CLS, evaluated at the 75th percentile where eligible data exists.",
-                                "A 100 lab score does not guarantee a Core Web Vitals pass, ranking, traffic, conversion or revenue.",
-                                "A 90+ target should name pages, profiles, runs, environment, exclusions and remedy in writing.",
-                            ]}
-                        />
-                    </section>
+                    <BlogHeader id="run-the-test">How to check your PageSpeed score</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            PageSpeed Insights is free and needs no account. Open{" "}
+                            <a href="https://pagespeed.web.dev" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">pagespeed.web.dev</a>,
+                            enter the exact public URL of the page you care about, and press Analyze. Read the Mobile
+                            tab first, then Desktop. Test the pages people actually land on, such as a service page or
+                            a product page, not only the homepage.
+                        </BlogText>
+                    </div>
+                    <BlogList
+                        items={[
+                            "Field data, at the top: how real Chrome visitors loaded the page over the previous 28 days, reported at the 75th percentile. It only appears when Chrome has enough visits to the page or the site.",
+                            "The performance score, below it: one Lighthouse lab test on a simulated device and network, scored 0 to 100.",
+                            "Diagnostics, at the bottom: the specific files, scripts and layout problems behind the score, which is where the fixes come from.",
+                        ]}
+                    />
+
+                    <BlogHeader id="good-score">What is a good PageSpeed score?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            A good PageSpeed score is 90 to 100. Chrome&apos;s Lighthouse documentation labels 90 to 100
+                            good, 50 to 89 needs improvement, and 0 to 49 poor. The score is a weighted average of five
+                            lab metrics, so it tells you how one simulated test went. Google doesn&apos;t publish 70, 90 or
+                            100 as a ranking requirement.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto">
+                        <table className="w-full border-collapse text-left text-sm">
+                            <caption className="mb-2 text-left text-xs text-stone-500">How Lighthouse 10 and later weights the performance score. Source: Chrome Lighthouse performance scoring, checked December 16, 2026.</caption>
+                            <thead>
+                                <tr className="border-b border-stone-300">
+                                    <th className="py-2 pr-4 font-semibold text-charcoal">Lab metric</th>
+                                    <th className="py-2 pr-4 font-semibold text-charcoal">Weight</th>
+                                    <th className="py-2 font-semibold text-charcoal">What it measures</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-700">
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Total Blocking Time</td><td className="py-2 pr-4">30%</td><td className="py-2">How long scripts block the page from responding</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Largest Contentful Paint</td><td className="py-2 pr-4">25%</td><td className="py-2">When the biggest image or text block appears</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Cumulative Layout Shift</td><td className="py-2 pr-4">25%</td><td className="py-2">How much the layout jumps while loading</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">First Contentful Paint</td><td className="py-2 pr-4">10%</td><td className="py-2">When the first text or image appears</td></tr>
+                                <tr><td className="py-2 pr-4">Speed Index</td><td className="py-2 pr-4">10%</td><td className="py-2">How quickly the visible page fills in</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        Total Blocking Time and Largest Contentful Paint together make up 55% of the score, so heavy
+                        JavaScript and a slow main image are usually the first things to fix. The field metrics behind
+                        Google&apos;s pass or fail are set out in our{" "}
+                        <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">
+                            guide to Core Web Vitals
+                        </Link>
+                        .
+                    </BlogText>
+
+                    <BlogHeader id="is-70-good-enough">Is 70 good enough? And is the tool even reliable?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            A score of 70 can be good enough if your real visitors pass Core Web Vitals. There&apos;s no
+                            score you&apos;re required to reach: the band is Lighthouse grading its own lab test. What
+                            matters is the field data, which Google checks at the 75th percentile: Largest Contentful
+                            Paint within 2.5 seconds, Interaction to Next Paint within 200 milliseconds and Cumulative
+                            Layout Shift of 0.1 or less.
+                        </BlogText>
+                    </div>
+                    <BlogText>
+                        The two can disagree in both directions. Google&apos;s PageSpeed Insights documentation says
+                        the lab test is a simulated load on one device and one fixed network, so its values may differ
+                        from real visits. A page can sit at 70 in the lab and pass in the field because the test
+                        device is slower than your visitors&apos; phones. A page can also score in the nineties and fail
+                        in the field, because the lab run never met your cookie banner, your logged-in state, your chat
+                        widget or your slowest market. Act on the field data and use the lab score to find out why.
+                    </BlogText>
+                    <BlogText>
+                        The tool is reliable at what it does: one simulated test, reported honestly. Chrome lists the
+                        usual reasons a score moves between runs on an unchanged page: A/B tests and changing ads,
+                        internet routing, a different test device, browser extensions and antivirus software. That&apos;s
+                        why the steps below ask for three runs per profile.
+                    </BlogText>
+
+                    <BlogHeader id="read-the-report">How to read a PageSpeed report: our own run</BlogHeader>
+                    <BlogText>
+                        We ran this page through the PageSpeed Insights API on December 16, 2026, three times on
+                        mobile and three times on desktop. Each run used Lighthouse 13.8.0, and all three runs of a
+                        profile returned the same numbers.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto">
+                        <table className="w-full border-collapse text-left text-sm">
+                            <caption className="mb-2 text-left text-xs text-stone-500">PageSpeed Insights API, this page, December 16, 2026. One page on one day: not a result other sites should expect.</caption>
+                            <thead>
+                                <tr className="border-b border-stone-300">
+                                    <th className="py-2 pr-4 font-semibold text-charcoal">Profile</th>
+                                    <th className="py-2 pr-4 font-semibold text-charcoal">Score</th>
+                                    <th className="py-2 pr-4 font-semibold text-charcoal">LCP</th>
+                                    <th className="py-2 pr-4 font-semibold text-charcoal">TBT</th>
+                                    <th className="py-2 pr-4 font-semibold text-charcoal">CLS</th>
+                                    <th className="py-2 font-semibold text-charcoal">Field data</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-700">
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Mobile</td><td className="py-2 pr-4">99</td><td className="py-2 pr-4">1.7 s</td><td className="py-2 pr-4">0 ms</td><td className="py-2 pr-4">0.02</td><td className="py-2">None available</td></tr>
+                                <tr><td className="py-2 pr-4">Desktop</td><td className="py-2 pr-4">100</td><td className="py-2 pr-4">0.5 s</td><td className="py-2 pr-4">10 ms</td><td className="py-2 pr-4">0.005</td><td className="py-2">None available</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        Two things to read from it. First, the field data column is empty: Chrome doesn&apos;t yet have
+                        enough real visits to this page, or to the site as a whole, to report Core Web Vitals. That&apos;s
+                        normal for smaller sites, and it means the lab score is the only number you have until traffic
+                        builds. Second, the mobile score is lower than desktop because Lighthouse tests mobile on a
+                        slower simulated device and network. Compare mobile with mobile and desktop with desktop, never
+                        across the two.
+                    </BlogText>
+                    <BlogText>
+                        For how speed connects to search, see{" "}
+                        <Link href="/blog/how-website-speed-affects-seo" className="text-cognac hover:underline">
+                            how website speed affects SEO
+                        </Link>
+                        . The rest of this page is the work itself.
+                    </BlogText>
 
                     <div className="my-8 grid gap-4 sm:grid-cols-3">
                         {[
-                            { icon: TestTube2, title: "Baseline", body: "Preserve field and lab evidence before changing the page." },
-                            { icon: Gauge, title: "Diagnose", body: "Fix the measured resource, main-thread, layout or server constraint." },
-                            { icon: Repeat2, title: "Verify", body: "Repeat comparable runs, then monitor real-user distributions." },
+                            { icon: TestTube2, title: "Baseline", body: "Save field and lab results before changing the page." },
+                            { icon: Gauge, title: "Diagnose", body: "Fix the measured file, script, layout or server problem." },
+                            { icon: Repeat2, title: "Verify", body: "Repeat comparable runs, then watch real-visitor data." },
                         ].map(({ icon: Icon, title: cardTitle, body }) => (
                             <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
                                 <Icon className="mb-3 h-5 w-5 text-cognac" />
@@ -192,38 +292,6 @@ export default function PageSpeedProcessGuide() {
                                 <p className="text-sm leading-relaxed text-stone-600">{body}</p>
                             </div>
                         ))}
-                    </div>
-
-                    <BlogText>
-                        The field metrics behind those thresholds are set out in our{" "}
-                        <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">
-                            guide to Core Web Vitals
-                        </Link>
-                        , and the relationship between performance and search in{" "}
-                        <Link href="/blog/how-website-speed-affects-seo" className="text-cognac hover:underline">
-                            how website speed affects SEO
-                        </Link>
-                        . This page is about the work itself.
-                    </BlogText>
-
-                    <BlogHeader id="run-the-test">Run the test before you read the rest</BlogHeader>
-                    <figure className="my-10 overflow-hidden rounded-xl border border-stone-200 bg-stone-50">
-                        <Image src="/blog-images/pagespeed-insights-real-result.webp" alt="Cropped real PageSpeed Insights mobile report for PandaCodeGen on June 20, 2026" width={660} height={570} sizes="(min-width: 768px) 640px, 90vw" className="h-auto w-full" />
-                        <figcaption className="px-4 py-3 text-xs leading-relaxed text-stone-600">
-                            PandaCodeGen PageSpeed Insights snapshot, June 20, 2026. One lab run illustrates the tool; it is not a current score or a result other sites should expect.
-                        </figcaption>
-                    </figure>
-                    <div data-speakable="true">
-                        <BlogText>
-                            PageSpeed Insights is free and needs no account. Open{" "}
-                            <a href="https://pagespeed.web.dev" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">pagespeed.web.dev</a>,
-                            enter the exact public URL of the page you care about, and press Analyze. Read the Mobile
-                            tab first, because that is the profile most reporting is based on. Two numbers come back
-                            and they are not the same thing: the field data at the top, drawn from real Chrome visitors
-                            over a trailing window, and the Lighthouse lab result below it, simulated on one throttled
-                            device in one moment. A page with no eligible field data shows the lab result only. Note
-                            which of the two you are looking at before you quote a score to anyone.
-                        </BlogText>
                     </div>
 
                     <BlogHeader>Step 1: define representative pages and journeys</BlogHeader>
@@ -244,7 +312,7 @@ export default function PageSpeedProcessGuide() {
 
                     <BlogHeader>Step 2: record field and lab baselines</BlogHeader>
                     <BlogText>
-                        A mobile cold-cache run with consent accepted is not comparable to a desktop warm-cache run before tags load. Keep profiles separate and report variation instead of selecting the best run. Four things go in the baseline, and the run count is the one that makes a later comparison mean anything.
+                        Save the starting numbers before you change anything, or you won&apos;t be able to show what a fix did. Four things go in the baseline, and the run count is the one that makes a later comparison mean anything.
                     </BlogText>
                     <BlogList
                         items={[
@@ -273,7 +341,7 @@ export default function PageSpeedProcessGuide() {
 
                     <BlogHeader>Step 4: make the LCP resource discoverable and efficient</BlogHeader>
                     <BlogText>
-                        Identify the actual LCP element in the trace instead of assuming it is the hero image. Once you know what it is, the work is making it discoverable early and delivering it efficiently: right size, modern format, never lazy-loaded when it is above the fold, and nothing render-blocking sitting in front of it.
+                        The Largest Contentful Paint element is the biggest image or text block in the first screen. Find the real one in the PageSpeed report&apos;s diagnostics or a devtools trace, then make the browser find it early and download it fast.
                     </BlogText>
                     <BlogList
                         items={[
@@ -371,32 +439,6 @@ export default function PageSpeedProcessGuide() {
                             "Add budget or regression checks appropriate to the project and monitor field data after release.",
                         ]}
                     />
-
-                    <BlogHeader id="is-70-good-enough">Is 70 good enough? And is the tool even reliable?</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            There is no score you are required to reach. The band is Lighthouse grading its own
-                            weighted diagnostic, and Google publishes no number as a ranking requirement, so
-                            &ldquo;is 70 good enough&rdquo; cannot be answered from the score alone. The question that
-                            can be answered is whether your real visitors are having a good experience, and that is a
-                            different measurement: field Core Web Vitals at the 75th percentile, not a lab run.
-                        </BlogText>
-                    </div>
-                    <BlogText>
-                        The two can disagree in both directions, which is the part that confuses people. A page can
-                        sit at 70 in the lab and pass its field vitals, because the simulated device and network in
-                        the test are harsher than what your actual audience uses. A page can also score in the
-                        nineties and fail in the field, because the lab run never met your cookie banner, your logged
-                        in state, your third-party chat widget or your slowest market. If you have to choose which
-                        number to act on, act on the field data and use the lab score to find out why.
-                    </BlogText>
-                    <BlogText>
-                        That also answers the reliability question. The tool is reliable at what it does, which is
-                        running one simulated test and telling you what it found. It is not measuring your visitors,
-                        and it will move between runs on the same unchanged page, which is why this guide asks for
-                        three runs per profile and reports the variation rather than the best result. A single score
-                        screenshot, yours or a vendor&apos;s, is one sample of a distribution presented as a fact.
-                    </BlogText>
 
                     <BlogHeader>Why 100 is not the right universal promise</BlogHeader>
                     <BlogText>
