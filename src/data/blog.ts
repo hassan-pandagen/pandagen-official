@@ -2244,8 +2244,8 @@ export const blogPosts: BlogPost[] = [
     id: "how-to-fix-slow-wordpress",
     cardStat: "8 methods",
     cardStatLabel: "Measure, isolate, optimize and decide",
-    title: "How to Fix a Slow WordPress Site: 8 Evidence-Led Methods",
-    excerpt: "Profile slow routes, isolate server, cache, database, theme, plugin, media and third-party work, then decide whether migration is justified.",
+    title: "Fix a Slow WordPress Website: Find the Cause, Then Fix It",
+    excerpt: "Why WordPress sites get slow, six fixes to try today, and how to find the server, cache or plugin problem behind a slow site or a slow admin.",
     category: "Performance",
     readTime: "11 min",
     date: "Feb 17",
@@ -2253,11 +2253,11 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'performance',
-    lastModified: "2026-11-20",
+    lastModified: "2026-12-16",
     faqs: [
       {
         question: "Why is my WordPress site so slow?",
-        answer: "Hosting, server load, software versions, cache, theme, plugins, queries, media, fonts, third parties and configuration can contribute. Measure the affected template with field data where available and repeated lab and server profiles before naming the cause."
+        answer: "Start with the server response time in PageSpeed Insights. Over 600ms points to hosting or caching. Under that, the cause is usually plugins, a page builder, large images or third-party scripts, and Query Monitor shows which component is doing the work."
       },
       {
         question: "How many plugins are too many?",
@@ -2269,12 +2269,13 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "What's the fastest way to speed up WordPress?",
-        answer: "Profile the slow representative route, then prioritize the measured contributor: server time, queries, cache behavior, theme code, extension work, media, fonts, or third parties. Re-test one controlled change at a time. WordPress has no universal two-to-three-second ceiling."
+        answer: "Turn on page caching (your host's cache or one caching plugin), fix anything Site Health marks critical, resize the largest images, and delete plugins you don't use. Then measure the slow page again and change one thing at a time."
       },
       {
         question: "Should I migrate from WordPress to something else?",
         answer: "Migrate only when measured performance, security, ownership, integration or operating requirements remain blocked after realistic fixes and a comparable total-cost case supports replacement. Preserve URLs, search output, data, workflows and rollback through a written scope."
       },
+      { question: "Why is my WordPress admin so slow?", answer: "Page caching doesn't help logged-in users, so every admin screen runs PHP and database queries from scratch. The usual causes are large autoloaded options, plugins that load on every admin screen, dashboard widgets that fetch remote feeds, Heartbeat requests from open editor tabs, and no persistent object cache. Query Monitor shows which component is slow." },
       { question: "Can I speed up WordPress without removing plugins?", answer: "Often. Update supported software, disable unused modules, load assets only where needed, optimize queries and remote calls, configure caching and schedule background work. Use controlled isolation tests and verify functional acceptance after changes." },
     ]
   },
