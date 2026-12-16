@@ -25,6 +25,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "A disclosed shortlist of Next.js agencies", href: "/blog/top-nextjs-agencies-2026" },
     { title: "Why we choose Next.js for some WordPress migrations", href: "/blog/why-we-chose-nextjs-over-wordpress-2026" },
     { title: "The Next.js and Sanity stack", href: "/blog/nextjs-sanity-stack" },
+    { title: "What Payload CMS costs to run", href: "/blog/payload-cms-pricing" },
     { title: "The WordPress to Next.js migration steps", href: "/blog/how-to-migrate-wordpress-to-nextjs" },
   ],
   "website-maintenance": [
@@ -53,6 +54,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
   ],
   "cms-development": [
     { title: "Sanity or WordPress: test the editing tasks", href: "/blog/sanity-vs-wordpress" },
+    { title: "What Payload CMS costs to run", href: "/blog/payload-cms-pricing" },
     { title: "Next.js and Sanity: fit, cost and tradeoffs", href: "/blog/nextjs-sanity-stack" },
     { title: "Sanity vs Supabase: CMS, backend or both?", href: "/blog/sanity-vs-supabase" },
     { title: "What a website costs to run each month", href: "/blog/website-monthly-running-cost" },

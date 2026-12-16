@@ -1,7 +1,16 @@
 [
   {
+    "id": "payload-cms-pricing",
+    "title": "Payload CMS Pricing: What It Costs to Run (2026)",
+    "scenario": "cost",
+    "photo": "unique/payload-cms-pricing.webp",
+    "subject": "generated editorial photograph",
+    "file": "payload-cms-pricing.webp",
+    "ogFile": "og/payload-cms-pricing.webp"
+  },
+  {
     "id": "is-wix-bad-for-seo",
-    "title": "Is Wix Bad for SEO? What Wix Controls in 2026",
+    "title": "Is Wix Good for SEO? Real Problems and Limits (2026)",
     "scenario": "search",
     "photo": "unique/is-wix-bad-for-seo.webp",
     "subject": "generated editorial photograph",
@@ -55,7 +64,7 @@
   },
   {
     "id": "aeo-web-performance-glossary",
-    "title": "AEO & Web Performance Glossary: 26 Terms Defined (2026)",
+    "title": "AEO Glossary: 27 AI Search & Web Performance Terms",
     "scenario": "performance",
     "photo": "unique/aeo-web-performance-glossary.webp",
     "subject": "generated editorial photograph",
@@ -73,7 +82,7 @@
   },
   {
     "id": "fix-meta-ad-tracking-2026",
-    "title": "Meta Ad Tracking Not Working? A 2026 Diagnostic Guide",
+    "title": "Meta Ad Tracking Not Working? Stop Paying for Sales You Can't See",
     "scenario": "analytics",
     "photo": "unique/fix-meta-ad-tracking-2026.webp",
     "subject": "generated editorial photograph",
@@ -82,7 +91,7 @@
   },
   {
     "id": "wix-migration-cost",
-    "title": "Wix Migration Cost in 2026: Scope, Tiers and Export Guide",
+    "title": "Wix Migration Cost: What It Really Costs to Move Off Wix",
     "scenario": "migration",
     "photo": "unique/wix-migration-cost.webp",
     "subject": "generated editorial photograph",
@@ -109,7 +118,7 @@
   },
   {
     "id": "agentic-browsing-pagespeed-score",
-    "title": "Lighthouse Agentic Browsing Checks Explained (2026)",
+    "title": "Lighthouse Agentic Browsing Score: 0 of 3 Explained",
     "scenario": "performance",
     "photo": "unique/agentic-browsing-pagespeed-score.webp",
     "subject": "generated editorial photograph",
@@ -118,7 +127,7 @@
   },
   {
     "id": "custom-website-5000-whats-included",
-    "title": "Custom Website Starting at $5,000: Scope Guide (2026)",
+    "title": "What a $5,000 Custom Website Includes, and What Costs More",
     "scenario": "cost",
     "photo": "unique/custom-website-5000-whats-included.webp",
     "subject": "generated editorial photograph",
@@ -127,7 +136,7 @@
   },
   {
     "id": "meta-conversions-api-setup-cost",
-    "title": "Meta Conversions API Setup Cost: A Scope-Based Guide",
+    "title": "Meta Conversions API Setup: Consultant, DIY and Cost",
     "scenario": "cost",
     "photo": "unique/meta-conversions-api-setup-cost.webp",
     "subject": "generated editorial photograph",
@@ -135,17 +144,8 @@
     "ogFile": "og/meta-conversions-api-setup-cost.webp"
   },
   {
-    "id": "spending-more-on-ads-fewer-orders-tracking",
-    "title": "Spending More on Ads but Getting Fewer Orders? Audit Tracking",
-    "scenario": "analytics",
-    "photo": "analytics",
-    "subject": "editorial photograph",
-    "file": "spending-more-on-ads-fewer-orders-tracking.webp",
-    "ogFile": "og/spending-more-on-ads-fewer-orders-tracking.webp"
-  },
-  {
     "id": "will-migrating-hurt-my-seo",
-    "title": "Will Migrating My Website Hurt SEO? A 2026 Risk Guide",
+    "title": "Will Migrating Hurt My SEO? Website Migration Checklist",
     "scenario": "migration",
     "photo": "unique/will-migrating-hurt-my-seo.webp",
     "subject": "generated editorial photograph",
@@ -172,7 +172,7 @@
   },
   {
     "id": "saas-price-increases-2026-tracker",
-    "title": "SaaS Price Changes in 2026: A Verified Watchlist",
+    "title": "Software Price Increases 2026: Microsoft 365, Webflow, Klaviyo",
     "scenario": "architecture",
     "photo": "subscription-papers",
     "subject": "editorial photograph",
@@ -181,7 +181,7 @@
   },
   {
     "id": "build-vs-buy-software-2026-cost-comparison",
-    "title": "Should You Build or Buy Software in 2026? A Cost Framework",
+    "title": "Custom CRM vs Off-the-Shelf: A Full-Cost Test",
     "scenario": "cost",
     "photo": "unique/build-vs-buy-software-2026-cost-comparison.webp",
     "subject": "generated editorial photograph",
@@ -189,26 +189,8 @@
     "ogFile": "og/build-vs-buy-software-2026-cost-comparison.webp"
   },
   {
-    "id": "how-to-cut-saas-bill-2026",
-    "title": "How to Cut a SaaS Bill in 2026: An Evidence-First Audit",
-    "scenario": "cost",
-    "photo": "unique/how-to-cut-saas-bill-2026.webp",
-    "subject": "generated editorial photograph",
-    "file": "how-to-cut-saas-bill-2026.webp",
-    "ogFile": "og/how-to-cut-saas-bill-2026.webp"
-  },
-  {
-    "id": "saas-software-pricing-audit-2026",
-    "title": "2026 SaaS Pricing Audit: An Evidence-First Method",
-    "scenario": "cost",
-    "photo": "unique/saas-software-pricing-audit-2026.webp",
-    "subject": "generated editorial photograph",
-    "file": "saas-software-pricing-audit-2026.webp",
-    "ogFile": "og/saas-software-pricing-audit-2026.webp"
-  },
-  {
     "id": "top-nextjs-agencies-2026",
-    "title": "Next.js Development Agencies in 2026: A Disclosed Shortlist",
+    "title": "Top Next.js Development Agencies in 2026: 8 Compared",
     "scenario": "agency",
     "photo": "unique/top-nextjs-agencies-2026.webp",
     "subject": "generated editorial photograph",
@@ -217,7 +199,7 @@
   },
   {
     "id": "wordpress-april-2026-evidence",
-    "title": "WordPress in April 2026: Three Security and Product Records",
+    "title": "WordPress Plugin Supply-Chain Attacks: How to Check Your Site",
     "scenario": "editor",
     "photo": "wordpress-screen",
     "subject": "editorial photograph",
@@ -252,15 +234,6 @@
     "ogFile": "og/how-much-does-a-website-cost.webp"
   },
   {
-    "id": "why-is-my-website-loading-so-slow",
-    "title": "Why Is My Website Loading So Slow? 12 Causes + Fixes",
-    "scenario": "performance",
-    "photo": "server-cables",
-    "subject": "editorial photograph",
-    "file": "why-is-my-website-loading-so-slow.webp",
-    "ogFile": "og/why-is-my-website-loading-so-slow.webp"
-  },
-  {
     "id": "shopify-store-speed-optimization",
     "title": "Shopify Store Speed Optimization: What Actually Works (2026)",
     "scenario": "performance",
@@ -271,7 +244,7 @@
   },
   {
     "id": "is-squarespace-bad-for-seo",
-    "title": "Is Squarespace Bad for SEO? A 2026 Diagnostic",
+    "title": "Squarespace SEO: Is Squarespace Bad for SEO? (2026)",
     "scenario": "search",
     "photo": "unique/is-squarespace-bad-for-seo.webp",
     "subject": "generated editorial photograph",
@@ -280,7 +253,7 @@
   },
   {
     "id": "gohighlevel-keep-crm-replace-website",
-    "title": "Keep Your GoHighLevel CRM. Replace Just the Website.",
+    "title": "Keep GoHighLevel as Your CRM and Replace Only the Website",
     "scenario": "migration",
     "photo": "unique/gohighlevel-keep-crm-replace-website.webp",
     "subject": "generated editorial photograph",
@@ -298,7 +271,7 @@
   },
   {
     "id": "website-redesign-cost",
-    "title": "Website Redesign Cost in 2026: Scope, Tiers and Buyer Guide",
+    "title": "Website Redesign Cost in 2026: Our Prices and What Moves Them",
     "scenario": "migration",
     "photo": "unique/website-redesign-cost.webp",
     "subject": "generated editorial photograph",
@@ -307,7 +280,7 @@
   },
   {
     "id": "cheap-web-developer",
-    "title": "Cheap Web Developer: How to Hire Without Getting Burned (2026)",
+    "title": "Cheap Web Developer: How to Hire One Without Getting Burned",
     "scenario": "cost",
     "photo": "unique/cheap-web-developer.webp",
     "subject": "generated editorial photograph",
@@ -325,7 +298,7 @@
   },
   {
     "id": "website-migration-cost-2026",
-    "title": "Website Migration Cost in 2026: Seven-Platform Scope Guide",
+    "title": "Website Migration Cost in 2026: Prices, Scope and Timeline",
     "scenario": "migration",
     "photo": "migration-alt",
     "subject": "editorial photograph",
@@ -334,7 +307,7 @@
   },
   {
     "id": "shopify-stocky-sunset-date-2026",
-    "title": "Shopify Stocky Sunset: August 31, 2026 Migration Guide",
+    "title": "Shopify Stocky Sunset: What to Do Now It Has Shut Down",
     "scenario": "migration",
     "photo": "parcel-bench",
     "subject": "editorial photograph",
@@ -352,7 +325,7 @@
   },
   {
     "id": "website-rebuild-cost-2026",
-    "title": "Website Rebuild Cost in 2026: Scope, Tiers and Decision Guide",
+    "title": "Website Rebuild Cost: What It Costs and When It's Worth It",
     "scenario": "migration",
     "photo": "unique/website-rebuild-cost-2026.webp",
     "subject": "generated editorial photograph",
@@ -388,7 +361,7 @@
   },
   {
     "id": "ai-referral-revenue-2026",
-    "title": "ChatGPT Out-Earned Our Google Ads by 6.7x: Six Months of AI Referral Revenue",
+    "title": "ChatGPT Out-Earned Our Google Ads by 6.7x, March to August 2026",
     "scenario": "analytics",
     "photo": "analytics-print",
     "subject": "editorial photograph",
@@ -442,7 +415,7 @@
   },
   {
     "id": "wix-vs-custom-website",
-    "title": "Wix vs Custom Website in 2026: A Requirements-Led Comparison",
+    "title": "Wix vs Custom Website: When to Stay on Wix and When to Leave",
     "scenario": "editor",
     "photo": "webflow-alt",
     "subject": "editorial photograph",
@@ -460,7 +433,7 @@
   },
   {
     "id": "top-custom-web-development-agencies-usa-2026",
-    "title": "Top Custom Web Development Agencies USA (2026): A Disclosed Shortlist",
+    "title": "Top Custom Web Development Agencies USA (2026): Shortlist and Alternatives",
     "scenario": "agency",
     "photo": "agency-alt",
     "subject": "editorial photograph",
@@ -469,7 +442,7 @@
   },
   {
     "id": "divi-theme-slow",
-    "title": "Divi Theme Slow? A 2026 Diagnostic and Fix Guide",
+    "title": "Divi Speed Optimization: Why Divi Is Slow and What to Fix",
     "scenario": "performance",
     "photo": "unique/divi-theme-slow.webp",
     "subject": "generated editorial photograph",
@@ -478,7 +451,7 @@
   },
   {
     "id": "wix-too-slow",
-    "title": "Wix Website Too Slow? A 2026 Diagnostic and Fix Guide",
+    "title": "Why Is Wix So Slow? Causes and Fixes (2026)",
     "scenario": "performance",
     "photo": "performance",
     "subject": "editorial photograph",
@@ -496,7 +469,7 @@
   },
   {
     "id": "cloudflare-emdash-wordpress-replacement",
-    "title": "Cloudflare EmDash vs WordPress: 2026 Readiness Guide",
+    "title": "Is Cloudflare EmDash a WordPress Replacement?",
     "scenario": "migration",
     "photo": "unique/cloudflare-emdash-wordpress-replacement.webp",
     "subject": "generated editorial photograph",
@@ -514,7 +487,7 @@
   },
   {
     "id": "webflow-vs-custom-website",
-    "title": "Webflow vs Custom Website in 2026: A Four-Factor Decision",
+    "title": "Webflow vs Custom Website: Which Fits Your Team and Budget",
     "scenario": "editor",
     "photo": "unique/webflow-vs-custom-website.webp",
     "subject": "generated editorial photograph",
@@ -532,7 +505,7 @@
   },
   {
     "id": "squarespace-too-slow",
-    "title": "Squarespace Too Slow in 2026? Diagnose Before Migrating",
+    "title": "Why Is Squarespace So Slow? 4 Causes and Fixes",
     "scenario": "performance",
     "photo": "unique/squarespace-too-slow.webp",
     "subject": "generated editorial photograph",
@@ -541,7 +514,7 @@
   },
   {
     "id": "woocommerce-too-slow",
-    "title": "WooCommerce Too Slow? A 2026 Diagnosis and Fix Guide",
+    "title": "WooCommerce Checkout Slow? Causes and Fixes (2026)",
     "scenario": "performance",
     "photo": "unique/woocommerce-too-slow.webp",
     "subject": "generated editorial photograph",
@@ -550,7 +523,7 @@
   },
   {
     "id": "webflow-migration-cost",
-    "title": "Webflow Migration Cost in 2026: Scope, Tiers and Evidence",
+    "title": "Webflow Migration Cost in 2026: Moving to Webflow or Leaving It",
     "scenario": "migration",
     "photo": "unique/webflow-migration-cost.webp",
     "subject": "generated editorial photograph",
@@ -568,7 +541,7 @@
   },
   {
     "id": "gohighlevel-website-speed",
-    "title": "GoHighLevel Site Slow? Diagnose and Fix It in 2026",
+    "title": "HighLevel Site Slow? How to Speed Up GoHighLevel (2026)",
     "scenario": "performance",
     "photo": "unique/gohighlevel-website-speed.webp",
     "subject": "generated editorial photograph",
@@ -595,7 +568,7 @@
   },
   {
     "id": "webflow-true-cost",
-    "title": "Webflow Pricing 2026: Monthly Costs and an Annual Budget",
+    "title": "Webflow Pricing 2026: Plans, Build Costs and a Calculator",
     "scenario": "cost",
     "photo": "pricing",
     "subject": "editorial photograph",
@@ -604,7 +577,7 @@
   },
   {
     "id": "nextjs-hosting-zero-cost",
-    "title": "Is Vercel Free? 2026 Hobby Limits and Business Pricing",
+    "title": "Is Vercel Free? 2026 Hobby Limits and Pro Pricing",
     "scenario": "cost",
     "photo": "unique/nextjs-hosting-zero-cost.webp",
     "subject": "generated editorial photograph",
@@ -613,7 +586,7 @@
   },
   {
     "id": "how-to-migrate-wordpress-to-nextjs",
-    "title": "WordPress to Next.js Migration: Step-by-Step Without Losing SEO (2026)",
+    "title": "WordPress to Next.js Migration: 8-Step SEO Plan",
     "scenario": "migration",
     "photo": "unique/how-to-migrate-wordpress-to-nextjs.webp",
     "subject": "generated editorial photograph",
@@ -622,7 +595,7 @@
   },
   {
     "id": "wordpress-vs-nextjs",
-    "title": "WordPress vs Next.js in 2026: Requirements, Cost and Migration",
+    "title": "WordPress vs Next.js: Speed, Costs and Running Your Business",
     "scenario": "editor",
     "photo": "unique/wordpress-vs-nextjs.webp",
     "subject": "generated editorial photograph",
@@ -640,7 +613,7 @@
   },
   {
     "id": "shopify-dawn-theme-slow",
-    "title": "Shopify Dawn Theme Slow? Diagnose the Store, Not the Name",
+    "title": "Shopify Dawn Theme Slow? Find the Cause",
     "scenario": "performance",
     "photo": "unique/shopify-dawn-theme-slow.webp",
     "subject": "generated editorial photograph",
@@ -685,7 +658,7 @@
   },
   {
     "id": "wordpress-plugin-security-2026",
-    "title": "WordPress Plugin Security in 2026: Speed Is the Only Real Defence",
+    "title": "WordPress Plugin Security in 2026: Checks and Fixes",
     "scenario": "security",
     "photo": "plugin-papers",
     "subject": "editorial photograph",
@@ -702,17 +675,8 @@
     "ogFile": "og/wordpress-ai-security-risk-2026.webp"
   },
   {
-    "id": "wordpress-killer",
-    "title": "WordPress 3-Year Cost in 2026: An Invoice-Led TCO Guide",
-    "scenario": "editor",
-    "photo": "unique/wordpress-killer.webp",
-    "subject": "generated editorial photograph",
-    "file": "wordpress-killer.webp",
-    "ogFile": "og/wordpress-killer.webp"
-  },
-  {
     "id": "shopify-headless",
-    "title": "Headless Shopify in 2026: Architecture and Migration Guide",
+    "title": "Headless Shopify Cost in 2026: Plans, Hosting and Build",
     "scenario": "commerce",
     "photo": "unique/shopify-headless.webp",
     "subject": "generated editorial photograph",
@@ -727,15 +691,6 @@
     "subject": "editorial photograph",
     "file": "elementor-kills-seo.webp",
     "ogFile": "og/elementor-kills-seo.webp"
-  },
-  {
-    "id": "wordpress-plugins-destroy-speed",
-    "title": "Do WordPress Plugins Slow Your Site? A 2026 Audit Guide",
-    "scenario": "security",
-    "photo": "unique/wordpress-plugins-destroy-speed.webp",
-    "subject": "generated editorial photograph",
-    "file": "wordpress-plugins-destroy-speed.webp",
-    "ogFile": "og/wordpress-plugins-destroy-speed.webp"
   },
   {
     "id": "shopify-plus-still-slow",
@@ -757,7 +712,7 @@
   },
   {
     "id": "shopify-slow-losing-sales",
-    "title": "Slow Shopify Store Losing Sales? Build an Evidence Model",
+    "title": "Shopify Sales Declining? Find Where Orders Drop Off",
     "scenario": "analytics",
     "photo": "commerce-alt",
     "subject": "editorial photograph",
@@ -765,17 +720,8 @@
     "ogFile": "og/shopify-slow-losing-sales.webp"
   },
   {
-    "id": "shopify-conversion-rate-speed-fix",
-    "title": "Low Shopify Conversion Rate? Measure Speed in the Funnel",
-    "scenario": "analytics",
-    "photo": "unique/shopify-conversion-rate-speed-fix.webp",
-    "subject": "generated editorial photograph",
-    "file": "shopify-conversion-rate-speed-fix.webp",
-    "ogFile": "og/shopify-conversion-rate-speed-fix.webp"
-  },
-  {
     "id": "why-competitor-outranks-you",
-    "title": "Why Does My Competitor Outrank Me? An Evidence-Led SEO Gap Analysis",
+    "title": "Why Does My Competitor Outrank Me? Find the Gap and Fix It",
     "scenario": "search",
     "photo": "unique/why-competitor-outranks-you.webp",
     "subject": "generated editorial photograph",
@@ -784,7 +730,7 @@
   },
   {
     "id": "how-to-achieve-100-pagespeed",
-    "title": "How to Reach 90+ PageSpeed: A Repeatable 2026 Process",
+    "title": "Google PageSpeed Score: How to Check It and Reach 90+",
     "scenario": "performance",
     "photo": "performance-alt",
     "subject": "editorial photograph",
@@ -793,7 +739,7 @@
   },
   {
     "id": "how-to-fix-slow-wordpress",
-    "title": "How to Fix a Slow WordPress Site: 8 Evidence-Led Methods",
+    "title": "Fix a Slow WordPress Website: Find the Cause, Then Fix It",
     "scenario": "performance",
     "photo": "unique/how-to-fix-slow-wordpress.webp",
     "subject": "generated editorial photograph",

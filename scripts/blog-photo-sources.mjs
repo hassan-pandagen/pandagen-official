@@ -115,6 +115,8 @@ const coverByArticle = {
   // locally). Replace them with generated editorial photographs when one is.
   "is-wix-bad-for-seo": "search-closeup",
   "gohighlevel-vs-wordpress": "wordpress-screen",
+  // 17 Dec 2026: Payload pricing shares the code-notes photograph (cropped per article by the generator).
+  "payload-cms-pricing": "code-notes",
 };
 
 export function photoFor(post) {

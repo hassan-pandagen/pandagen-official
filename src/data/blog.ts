@@ -48,6 +48,29 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   ...stackGuidePosts,
+  {
+    id: "payload-cms-pricing",
+    cardStat: "$0",
+    cardStatLabel: "Payload's licence fee; hosting is the real bill",
+    title: "Payload CMS Pricing: What It Costs to Run (2026)",
+    excerpt: "Payload CMS is free and MIT licensed, including in production. What you pay for is hosting, a database and updates. Dated prices for Vercel, Neon and Cloudflare, and our own setup.",
+    category: "Development",
+    readTime: "9 min",
+    date: "Dec 17",
+    author: "Hassan",
+    role: "Co-founder, Lead Engineer",
+    featured: false,
+    illustrationType: 'cost',
+    lastModified: "2026-12-17",
+    faqs: [
+      { question: "Is Payload CMS free?", answer: `Yes. Payload is ${spec("payload-license").value}. Payload's get-started page says you can deploy it anywhere you can run a Node.js app, for free, forever. What you pay for is the hosting, the database and file storage it runs on, and the developer time to build and update it.` },
+      { question: "Does Payload Cloud still exist?", answer: `Unknown. As of ${asOf("payload-cloud-status")}, Payload Cloud isn't named on Payload's home, get-started or enterprise pages, and payloadcms.com/pricing returns a 404. Payload hasn't said what changed, so ask its sales team before you plan around Cloud.` },
+      { question: "How much does Payload Enterprise cost?", answer: `Payload doesn't publish a price. You get one after a call with Payload's sales team. Most small business sites don't need Enterprise.` },
+      { question: "How much does it cost to host Payload CMS?", answer: `For a small business site, usually the cost of your host's plan plus a database. On Vercel, the Pro plan is ${spec("vercel-pro-price").value} and Neon's Free plan is ${spec("neon-free-plan").value.replace(/; the database.*$/, "")}. On Cloudflare, the Workers Paid plan has ${spec("cloudflare-workers-paid").value}. Prices as of ${asOf("neon-free-plan")}.` },
+      { question: "Can I run Payload on Vercel's free Hobby plan?", answer: `For a personal or test project, yes. Vercel's terms limit the Hobby plan to ${spec("vercel-hobby-commercial-use").value.toLowerCase()}, so a business site needs Vercel Pro at ${spec("vercel-pro-price").value}.` },
+      { question: "Is Payload still open source after Figma bought it?", answer: `Yes. ${spec("payload-figma").value.replace(/^Payload joined/, "Payload joined")}. The code is still MIT licensed on GitHub, and Payload keeps shipping releases: ${spec("payload-security-release").value.replace(/;.*$/, "")}.` },
+    ],
+  },
     {
       id: "is-wix-bad-for-seo",
       cardStat: "10 controls",

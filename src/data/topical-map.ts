@@ -323,7 +323,7 @@ export const clusters: Cluster[] = [
     caseStudyHrefs: ['/work/emblematic-studio', '/work/ladies-4-jesus', '/work/panda-patches'],
     postIds: [
       'when-to-rebuild-an-aging-system',
-      'sanity-vs-wordpress', 'sanity-vs-supabase', 'product-catalog-website-without-cart',
+      'sanity-vs-wordpress', 'sanity-vs-supabase', 'payload-cms-pricing', 'product-catalog-website-without-cart',
       'woocommerce-vs-custom-website',
       'custom-website-5000-whats-included', 'how-long-does-a-custom-website-take', 'do-you-own-your-website',
       'ai-built-website-checklist',
@@ -537,7 +537,7 @@ const TITLE_PILOT_PAGES = new Set([
  * never show a pilot page. Add any post published before the 28-day read here;
  * remove this set with TITLE_PILOT_PAGES.
  */
-const POSTS_ADDED_DURING_PILOT = new Set(['is-wix-bad-for-seo', 'gohighlevel-vs-wordpress', 'sanity-vs-wordpress', 'sanity-vs-supabase', 'product-catalog-website-without-cart', 'website-monthly-running-cost']);
+const POSTS_ADDED_DURING_PILOT = new Set(['payload-cms-pricing', 'is-wix-bad-for-seo', 'gohighlevel-vs-wordpress', 'sanity-vs-wordpress', 'sanity-vs-supabase', 'product-catalog-website-without-cart', 'website-monthly-running-cost']);
 
 /** Cards RelatedPosts shows by default (its maxPosts). Used only by the pilot guard. */
 const RELATED_CARDS_SHOWN = 3;

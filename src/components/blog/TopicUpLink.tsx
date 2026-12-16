@@ -23,6 +23,7 @@ const MONEY_ANCHOR: Record<string, string> = {
     "/services/custom-engineering": "custom CRM and custom software development",
     "/services/wix": "Wix design, redesign and migration",
     "/services/cms-development": "Sanity CMS website development",
+    "/services/nextjs-development": "Next.js and Payload CMS development",
     "/services/woocommerce": "WooCommerce development, speed and migration",
     "/services/gohighlevel": "GoHighLevel website design and CRM integration",
     "/services/ai-seo": "AI SEO, AEO and GEO services for small businesses",
@@ -59,6 +60,8 @@ const MONEY_OVERRIDE: Record<string, string> = {
     "shopify-stocky-sunset-date-2026": "/services/shopify",
     // 16 Dec 2026: the CMS comparison points at the Sanity service, not custom CRM.
     "sanity-vs-wordpress": "/services/cms-development",
+    // 17 Dec 2026: Payload runs inside Next.js, so its pricing post points at the Next.js service.
+    "payload-cms-pricing": "/services/nextjs-development",
 };
 
 // 14 Dec 2026: budget and ownership guides a small business owner reads before hiring.
