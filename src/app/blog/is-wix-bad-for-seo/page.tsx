@@ -195,10 +195,9 @@ export default function IsWixBadForSEOPage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">Is Wix SEO friendly? The short answer</h2>
                         <BlogList
                             items={[
-                                "Yes, for most small sites. In our December 2026 test of 58 live Wix sites, every homepage had its title and canonical tag in the HTML before any JavaScript ran.",
+                                "Wix serves crawlable HTML. In our December 2026 sample of 58 live Wix homepages, all had their title and canonical tag (Wix adds both by default), and 52 had at least 100 words of text before any JavaScript ran.",
                                 "You can edit robots.txt, canonical tags, 301 redirects (with CSV import) and per-page JSON-LD structured data.",
                                 `On measured speed, ${almanac.statement}.`,
-                                "The common problems are settings, not the platform: 10 of those 58 homepages had no H1 heading at all.",
                             ]}
                         />
                     </section>
@@ -265,13 +264,26 @@ export default function IsWixBadForSEOPage() {
                         </BlogText>
                     </div>
                     <BlogText>
-                        We checked it ourselves on 58 live Wix business sites. On December 16, 2026 we fetched each
-                        homepage once as plain HTML, running no JavaScript, the way a crawler that doesn&apos;t render
-                        pages sees it. All 58 had their title and a canonical tag in that HTML, and 52 had at least
-                        100 words of readable text (the median was 435 words). The content is there, inside a lot of
-                        code: the median HTML file was 872 KB with 56 script tags. The surprise was the headings. 10 of
-                        the 58 homepages had no H1 at all, and that&apos;s a choice in the Wix editor, not a platform
-                        limit.
+                        We checked what a crawler that doesn&apos;t run JavaScript receives from live Wix sites. In our
+                        sample (December 2026), all 58 homepages that loaded had a title and a canonical tag in the
+                        plain HTML. That&apos;s a platform result, because Wix adds both by default, and it says nothing
+                        about whether the titles were good. 52 had at least 100 words of readable text, with a median of
+                        435 words. The other 6 were image-led pages: four carried 11 to 18 images each, and two had about 50 words and no H1. The median HTML
+                        file was 872 KB with 56 script tags, counting inline and data blocks as well as script files.
+                    </BlogText>
+                    <BlogText>
+                        The headings were the weak spot. 10 of the 58 homepages had no H1. Eight of those used H2 to H6
+                        headings but none at H1, which likely means the main title was set to a smaller heading level in
+                        the editor. The other two had no headings at all, only images and about 50 words. Both are things
+                        a site owner can fix inside Wix.
+                    </BlogText>
+                    <BlogText>
+                        Source and method: on December 16, 2026 we took the 59 live Wix business sites from our
+                        earlier Wix dataset, found through search results for small-business Wix sites, and fetched each
+                        homepage once as plain HTML with an honest research user agent, not as Googlebot. One site
+                        returned an HTTP error, so 58 loaded. We counted a non-empty title tag, an H1 tag, a canonical link, words of visible
+                        text after removing scripts and styles, the HTML size and the script tags. These are sites
+                        search engines already list, so the sample shows what Wix serves, not how Wix sites rank.
                     </BlogText>
                     <BlogText>
                         The exception is custom code. If you build with Velo, Wix&apos;s developer docs say content loaded

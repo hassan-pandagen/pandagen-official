@@ -293,14 +293,14 @@ export default function ShopifyDawnThemeSlowPage() {
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Median across stores, mobile</th><th className="p-4">Dawn (29 stores)</th><th className="p-4">Horizon (13 stores)</th></tr>
+                                <tr><th className="p-4">Our sample, December 2026: median across stores, mobile</th><th className="p-4">Dawn (29 stores)</th><th className="p-4">Horizon (13 stores)</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-4 font-bold">Lighthouse score, home (middle half of stores)</td><td className="p-4">67 (60 to 88)</td><td className="p-4">72 (61 to 85)</td></tr>
                                 <tr><td className="p-4 font-bold">Lighthouse score, product (middle half of stores)</td><td className="p-4">73 (60 to 82)</td><td className="p-4">64 (56 to 91)</td></tr>
                                 <tr><td className="p-4 font-bold">Lab LCP, home / product</td><td className="p-4">5.2 s / 4.3 s</td><td className="p-4">3.3 s / 3.2 s</td></tr>
                                 <tr><td className="p-4 font-bold">Page weight, home / product</td><td className="p-4">3.6 MB / 3.1 MB</td><td className="p-4">4.5 MB / 3.9 MB</td></tr>
-                                <tr><td className="p-4 font-bold">Own JavaScript, home</td><td className="p-4">480 KB</td><td className="p-4">527 KB</td></tr>
+                                <tr><td className="p-4 font-bold">Own JavaScript, home / product</td><td className="p-4">480 KB / 559 KB</td><td className="p-4">527 KB / 610 KB</td></tr>
                                 <tr><td className="p-4 font-bold">Third-party JavaScript, home / product</td><td className="p-4">435 KB / 677 KB</td><td className="p-4">1,061 KB / 1,079 KB</td></tr>
                                 <tr><td className="p-4 font-bold">Real-user LCP, home</td><td className="p-4">1.3 s (14 stores with data)</td><td className="p-4">1.6 s (12 stores with data)</td></tr>
                             </tbody>
@@ -311,7 +311,8 @@ export default function ShopifyDawnThemeSlowPage() {
                         element sooner (3.3 s against 5.2 s on the homepage). Real visitors, measured by Chrome, saw the
                         opposite: 1.6 s on Horizon homepages against 1.3 s on Dawn. Lab tests use one slow simulated
                         phone; real visitors bring their own devices and often have parts of the store cached already.
-                        Both real-user figures are well inside Google&apos;s 2.5 second &ldquo;good&rdquo; line, and they
+                        Lighter didn&apos;t mean faster either: Horizon pages were heavier (4.5 MB against 3.6 MB on the
+                        homepage) yet painted sooner in the lab. Both real-user figures are well inside Google&apos;s 2.5 second &ldquo;good&rdquo; line, and they
                         cover only stores busy enough to have page-level Chrome data, so they lean toward larger stores.
                         Horizon stores also carried more third-party JavaScript: 2.4 times as much on the homepage and
                         1.6 times on product pages. That could be the theme, or the kind of store that picks a new
