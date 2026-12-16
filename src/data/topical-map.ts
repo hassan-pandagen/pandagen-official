@@ -523,7 +523,7 @@ function getClustersForPost(postId: string): Cluster[] {
  * clicks could come from links rather than titles. Empty this set (or delete it
  * and the check in getRelatedPostIds) once the 28-day read is recorded.
  */
-const TITLE_PILOT_PAGES = new Set([
+export const TITLE_PILOT_PAGES = new Set([
   'agentic-browsing-pagespeed-score', 'how-to-achieve-100-pagespeed', 'squarespace-migration-cost',
   'fix-meta-ad-tracking-2026', 'meta-conversions-api-setup-cost', 'wix-migration-cost',
 ]);

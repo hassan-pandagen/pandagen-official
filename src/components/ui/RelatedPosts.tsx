@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { blogPosts } from "@/data/blog";
-import { getRelatedPostIds } from "@/data/topical-map";
+import { getRelatedPostIds, TITLE_PILOT_PAGES } from "@/data/topical-map";
+import relatedPicks from "@/data/related-picks.json";
 import { hubForPost, hubPostIds } from "@/data/hubs";
 
 interface RelatedPostsProps {
@@ -29,15 +30,28 @@ export default function RelatedPosts({
   const hub = hubForPost(currentPostId);
   const hubMates = new Set(hub ? hubPostIds(hub) : []);
 
-  const picked = getRelatedPostIds(currentPostId, orderedIds, Math.max(maxPosts * 3, 9))
-    .sort((a, b) => Number(hubMates.has(b)) - Number(hubMates.has(a)))
-    .slice(0, maxPosts);
+  const ranked = getRelatedPostIds(currentPostId, orderedIds, Math.max(maxPosts * 3, 9))
+    .sort((a, b) => Number(hubMates.has(b)) - Number(hubMates.has(a)));
+  // 17 Dec 2026, owner: cards show the posts this article itself links to first
+  // (scripts/related-picks.mjs), then the ranking above fills any gap. Title-pilot
+  // pages keep their ranked cards and are never picked, so the pilot stays clean.
+  const editorial = TITLE_PILOT_PAGES.has(currentPostId)
+    ? []
+    : ((relatedPicks as Record<string, string[]>)[currentPostId] ?? []).filter(
+        (id) => byId.has(id) && !TITLE_PILOT_PAGES.has(id)
+      );
+  const picked = [...editorial, ...ranked.filter((id) => !editorial.includes(id))].slice(0, maxPosts);
   // 22 Nov 2026: merging a duplicate post can leave a post with one same-hub card, which
   // fails link_guard's 2-sibling minimum. Top up from the hub, replacing the last card.
   // Posts that already show 2 hub mates are untouched.
-  for (const mate of hubMates) {
+  // 17 Dec 2026: swap the last card that isn't a hub mate, best-ranked mates first, so an
+  // editorial pick with no hub mates still ends with 2 (the old loop overwrote its own swap).
+  for (const mate of [...ranked, ...hubMates]) {
     if (picked.filter(id => hubMates.has(id)).length >= 2 || picked.length < maxPosts) break;
-    if (mate !== currentPostId && !picked.includes(mate) && byId.has(mate)) picked[picked.length - 1] = mate;
+    if (!hubMates.has(mate) || mate === currentPostId || picked.includes(mate) || !byId.has(mate)) continue;
+    const slot = picked.findLastIndex(id => !hubMates.has(id));
+    if (slot < 0) break;
+    picked[slot] = mate;
   }
   const relatedPosts = picked
     .map(id => byId.get(id))
