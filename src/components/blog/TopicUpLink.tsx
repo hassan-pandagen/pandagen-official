@@ -22,6 +22,7 @@ const MONEY_ANCHOR: Record<string, string> = {
     "/services/squarespace": "Squarespace design, redesign and migration",
     "/services/custom-engineering": "custom CRM and custom software development",
     "/services/wix": "Wix design, redesign and migration",
+    "/services/cms-development": "Sanity CMS website development",
     "/services/woocommerce": "WooCommerce development, speed and migration",
     "/services/gohighlevel": "GoHighLevel website design and CRM integration",
     "/services/ai-seo": "AI SEO, AEO and GEO services for small businesses",
@@ -56,6 +57,8 @@ const MONEY_OVERRIDE: Record<string, string> = {
     "shopify-slow-losing-sales": "/services/shopify",
     "shopify-headless": "/services/shopify",
     "shopify-stocky-sunset-date-2026": "/services/shopify",
+    // 16 Dec 2026: the CMS comparison points at the Sanity service, not custom CRM.
+    "sanity-vs-wordpress": "/services/cms-development",
 };
 
 // 14 Dec 2026: budget and ownership guides a small business owner reads before hiring.

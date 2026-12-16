@@ -90,12 +90,13 @@ export const stackGuidePosts: StackGuidePost[] = [
   },
   {
     ...byline, id: "sanity-vs-wordpress", title: "Sanity vs WordPress: Which Editor Fits Your Website?",
-    date: "Oct 7", published: "2026-10-07", lastModified: "2026-10-29", eyebrow: "CMS / Sanity vs WordPress",
+    metaTitle: "Sanity vs WordPress (2026): Which Editor Fits Your Site?",
+    date: "Oct 7", published: "2026-10-07", lastModified: "2026-12-16", eyebrow: "CMS / Sanity vs WordPress",
     excerpt: "WordPress is free software you host and update. Sanity combines a content editor with hosted storage. How to choose, with a real client editor and five tasks.",
     category: "CMS", readTime: "7 min", illustrationType: "code", cardStat: "5 tasks", cardStatLabel: "Try the editor before choosing the CMS",
     faqs: [
       { question: "Is Sanity better than WordPress?", answer: "Neither is better for every site. WordPress suits a team whose current theme, blocks and plugins already do the job. Sanity suits a rebuild where you want an editor with exactly your content's fields, paired with a custom website. Test the same five editing tasks in both before you decide." },
-      { question: "Is Sanity free in 2026?", answer: `Yes. As of ${asOf("sanity-free-plan")}, Sanity's pricing page lists the Free plan at ${sanityFree.value}, marked "forever", not a trial. It includes ${sanityFree.qualifier}. Your site may fit on the Free plan, depending on its usage and how many permission roles your team needs. Teams that need more editors, private datasets, more roles or longer change history move to Growth at ${sanityGrowth.value}.` },
+      { question: "Is Sanity free in 2026?", answer: `Yes. As of ${asOf("sanity-free-plan")}, Sanity's pricing page lists the Free plan at ${sanityFree.value}, marked "forever", not a trial. Teams that need more editors, private datasets, more roles or longer change history move to Growth at ${sanityGrowth.value}. The cost section above lists what each plan includes.` },
       // 20 Oct 2026: answers for conversational queries seen in Search Console ("is it free",
       // "how do they make money", "can you get this for me"). Which page they reached is unconfirmed.
       { question: "How does Sanity make money if the Free plan costs nothing?", answer: `From paid plans and add-ons. As of ${asOf("sanity-growth-price")}, Growth is ${sanityGrowth.value}, Enterprise is priced on request, and extra usage, datasets and support are sold as monthly add-ons.` },

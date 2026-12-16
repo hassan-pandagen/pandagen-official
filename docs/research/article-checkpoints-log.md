@@ -1128,3 +1128,16 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Corrected: robots.txt "not editable" reworded to "only two documented checkboxes" (no doc says not editable); Business Information single-location claim removed (not found); Wix "SEO & GEO" dashboard name; Wix group redirects removed (not found), CSV import up to 500 at a time; Wix presets limited to store, booking, blog, event and portfolio pages.
 - Check back 30 Dec, 13 Jan, then 60 and 90 days (14 Feb, 16 Mar 2027). Request indexing after deploy.
 
+## 2026-12-16 sanity-vs-wordpress (batch 4, post 4)
+
+- Baseline (GSC 16 Sep to 14 Dec 2026): 204 impressions, 0 clicks, position 19.7. Indexed, last crawl 11 Dec 2026. Judge on "sanity vs wordpress" (54 impressions, pos 25.3) and its variants; the 50 "pandacodegen.com alternatives" impressions (pos 6.7) distort the average.
+- Volumes (seodata, US): sanity cms 2,400; sanity pricing 480; sanity cms pricing 390; sanity vs wordpress 40; sanity cms vs wordpress 0; wordpress vs sanity 0.
+- Cannibalization ("sanity" queries by page): this post 99, nextjs-sanity-stack 28, sanity-vs-supabase 5. Separate jobs: this post is the choice, the stack guide is the build.
+- Search results for "sanity vs wordpress" (US web search, 16 Dec): vendor and agency comparison articles (Sanity's own page, Pagepro x3, G2, Multidots, Seahawk and others). Format fits; no service pages near the top.
+- Changes: title tag "Sanity vs WordPress (2026): Which Editor Fits Your Site?" (H1 kept); "main difference" opening with "Sanity CMS vs WordPress"; new at-a-glance table (hosting, upkeep, content structure, developer, cost); H2 "Sanity vs WordPress comparison: five editing tasks"; new "When is Sanity the better fit?" list; one link to /services/cms-development for agency searchers; Related resource line now points at /services/cms-development (was custom CRM); "Is Sanity free" FAQ no longer repeats the plan limits; all dates now December 2026.
+- Facts rechecked 16 Dec: Sanity pricing (Free $0 forever, 20 seats, 2 public datasets, 10k documents, 1M API CDN requests, 100 GB, 3 days drafts, 2 roles; Growth $15/seat, 50 seats, 25k documents, private datasets, 90 days, 5 roles; Enterprise custom; add-ons monthly), Studio hosted or self-hosted, WordPress synced patterns, revisions, GPLv2. spec-facts sanity-free-plan and sanity-growth-price verifiedAt set to 2026-12-16.
+- Corrected: "WordPress is free, open-source software" now "open-source software (GPLv2 or later)"; wordpress.org/about doesn't say free. Cost line now "no licence fee".
+- Own claims kept: 63 Panda Patches posts and L4J nine content types / about sixty seconds / /studio match the case studies; three training sessions and "most clients come to move off WordPress" are from the owner's answers (note in stack-guides.ts, 8 Oct).
+- Not done: related cards are chosen by the shared topical-map algorithm, left alone. Sanity pricing page and pandacodegen alternatives page are open decisions for the owner.
+- Check back 30 Dec, 13 Jan, then 60 and 90 days (14 Feb, 16 Mar 2027). Request indexing after deploy.
+
