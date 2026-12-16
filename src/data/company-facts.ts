@@ -153,7 +153,7 @@ export const COMMERCIAL: readonly Fact[] = [
     // 8 Oct 2026, owner: on a maintenance or SEO package, hosting on our Vercel account is
     // included if the client wants it. Outside a package the client runs it on their own hosting
     // (owner, 12 Oct 2026; replaced "agreed per client").
-    { label: 'Hosting', value: 'Without a plan, a typical small business site costs about $20 a month to run: Vercel Pro hosting at $20 a month and the Sanity editor on its free plan, plus your yearly domain renewal. A site with logins or bookings adds a Supabase database from $25 a month. These accounts are in your own name and you pay the providers directly. Email stays with your current provider. On a maintenance or SEO package, hosting on our Vercel account is included if you want it, and it moves to an account in your name on request or when the engagement ends.' },
+    { label: 'Hosting', value: 'Without a plan, a typical small business site costs about $20 a month to run: Vercel Pro hosting at $20 a month and the Sanity editor on its free plan, plus your yearly domain renewal. A site with logins or bookings adds a Supabase database from $25 a month. These accounts are in your own name and you pay the providers directly. Email stays with your current provider. On a maintenance or SEO package, hosting on our Vercel account is included if you want it. Hosting moves to an account in your name on request or when an engagement ends.' },
     // Added 3 Oct 2026 at the owner's direction, so the assistant can answer
     // "can I talk to you before I commit?" and "will you bill me extra?".
     // 8 Oct 2026, owner: the first call is 15 minutes (the only public Cal.com event,
