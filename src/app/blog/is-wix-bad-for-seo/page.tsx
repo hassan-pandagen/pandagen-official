@@ -19,9 +19,9 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "is-wix-bad-for-seo";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Is Wix Bad for SEO? What Wix Controls in 2026";
+const title = "Is Wix Good for SEO? Real Problems and Limits (2026)";
 const description =
-    "Wix renders pages on the server and lets you edit titles, slugs, canonicals, robots.txt, redirects and JSON-LD. Its real SEO limits, from Wix's own docs.";
+    "No, Wix isn't bad for SEO, and it's SEO friendly for most small sites. Its real problems: a fixed blog prefix, a 5,000-redirect cap and heavy JavaScript.";
 
 const almanac = finding("almanac-2025-cms-cwv");
 const techReport = finding("cwv-tech-report-2026-08-wix");
@@ -41,6 +41,9 @@ export const metadata: Metadata = {
         "Wix redirects",
         "Wix structured data",
         "Wix Core Web Vitals",
+        "Wix SEO problems",
+        "is Wix SEO friendly",
+        "Wix robots.txt",
     ],
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     openGraph: {
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-10-04",
-        modifiedTime: "2026-10-29",
+        modifiedTime: "2026-12-16",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath(`/blog/${postId}`)],
@@ -69,15 +72,12 @@ const sources = [
     { name: "Wix: editing your site's robots.txt file", url: "https://support.wix.com/en/article/editing-your-sites-robotstxt-file" },
     { name: "Wix: understanding your site's sitemap file", url: "https://support.wix.com/en/article/understanding-your-sites-sitemap-file" },
     { name: "Wix: customizing your page's SEO settings in the SEO panel", url: "https://support.wix.com/en/article/customizing-your-pages-seo-settings-in-the-seo-panel" },
-    { name: "Wix Multilingual: editing your site's URL structure", url: "https://support.wix.com/en/article/wix-multilingual-editing-your-multilingual-sites-url-structure" },
-    { name: "Wix Multilingual: optimizing SEO settings", url: "https://support.wix.com/en/article/wix-multilingual-optimizing-seo-settings-for-multilingual-sites" },
     { name: "Wix: understanding your site's llms.txt file", url: "https://support.wix.com/en/article/understanding-your-sites-llms-txt-file" },
     { name: "Wix: understanding your Site Speed dashboard", url: "https://support.wix.com/en/article/understanding-your-site-speed-dashboard" },
     { name: "Google Search Central: JavaScript SEO basics", url: "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" },
     { name: "Google Search Central: SEO Starter Guide", url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" },
     { name: "Google Search Central (YouTube): Does a CMS matter for ranking in Google Search?", url: "https://www.youtube.com/watch?v=DbgHkxqdu4c" },
     { name: "Squarespace: what Squarespace does for SEO", url: "https://support.squarespace.com/hc/en-us/articles/206744067-How-does-Squarespace-optimize-my-site-for-search-results" },
-    { name: "Screaming Frog SEO Spider", url: "https://www.screamingfrog.co.uk/seo-spider/" },
     { name: "HTTP Archive: Web Almanac 2025, CMS chapter", url: almanac.source },
     { name: "HTTP Archive: Core Web Vitals Technology Report", url: techReport.source },
 ];
@@ -91,7 +91,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-10-04",
-            dateModified: "2026-10-29",
+            dateModified: "2026-12-16",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -126,7 +126,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-10-04",
-            dateModified: "2026-10-29",
+            dateModified: "2026-12-16",
             inLanguage: "en-US",
         },
         {
@@ -150,9 +150,8 @@ const controlRows: [string, string, string][] = [
     ["Canonical tags", "Self-referencing by default, editable per page", "A changed canonical can drop the page from the sitemap"],
     ["robots.txt", "Fully editable in the Robots.txt Editor", "Wix Customer Care won't help with your edits"],
     ["Sitemap", "Generated and updated automatically, with a sitemap index", "No direct editing. Pages leave it through noindex or a changed canonical"],
-    ["Structured data", "Presets on store, booking, blog and event pages, plus your own JSON-LD", "5 markups per page, under 7,000 characters each, 8,000 per page"],
+    ["Structured data", "Presets on store, booking, blog and event pages, plus your own JSON-LD", "5 markups per page, each under 7,000 characters"],
     ["Rendering", "Server-side rendering for Wix pages", "Velo code that loads content outside onReady() may miss the server HTML"],
-    ["Multilingual", "Subdirectories by default, hreflang and x-default added automatically", "Subdomains need a Premium or Studio plan"],
     ["AI crawlers", "robots.txt rules per bot, and an llms.txt file Wix writes and you can edit", "llms.txt needs a custom domain and indexing switched on"],
 ];
 
@@ -171,19 +170,18 @@ export default function IsWixBadForSEOPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Wix SEO</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Is Wix Bad for SEO? <span className="italic text-cognac">What Wix Controls in 2026</span>
+                            Is Wix Bad for SEO? <span className="italic text-cognac">The Real Problems and Limits</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            No. Wix serves its pages as server-rendered HTML, and it lets you edit titles, meta
-                            descriptions, slugs, canonical tags, robots.txt, 301 redirects and JSON-LD structured data.
-                            Its real SEO limits are narrower than its reputation: a blog prefix you can rename but not
-                            remove, caps on redirects and structured data, and a heavy JavaScript payload you can&apos;t
-                            change. If one of those blocks something your business needs, that&apos;s a reason to move.
-                            If not, look at your content, links and settings first.
+                            No, Wix isn&apos;t bad for SEO. It&apos;s SEO friendly for most small sites: pages arrive as
+                            server-rendered HTML, and you can edit titles, canonicals, robots.txt, redirects and
+                            structured data. Its real problems are a fixed blog prefix, a 5,000-redirect cap, five
+                            structured data markups per page and heavy JavaScript. If one of those blocks something your
+                            business needs, that&apos;s a reason to move. If not, look at your content, links and settings first.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Checked October 4, 2026 against Wix&apos;s Help Center, Google Search Central and HTTP
-                            Archive data.
+                            Checked December 16, 2026 against Wix&apos;s Help Center, Google Search Central, HTTP
+                            Archive data and our own test of 58 live Wix sites.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -194,13 +192,13 @@ export default function IsWixBadForSEOPage() {
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="is-wix-bad-for-seo" published="2026-10-04" readTime="13 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
+                        <h2 className="mb-4 text-2xl font-bold text-charcoal">Is Wix SEO friendly? The short answer</h2>
                         <BlogList
                             items={[
-                                "Wix documents server-side rendering, and a page we fetched with no JavaScript had its title, H1, canonical and body text in the HTML.",
+                                "Yes, for most small sites. In our December 2026 test of 58 live Wix sites, every homepage had its title and canonical tag in the HTML before any JavaScript ran.",
                                 "You can edit robots.txt, canonical tags, 301 redirects (with CSV import) and per-page JSON-LD structured data.",
                                 `On measured speed, ${almanac.statement}.`,
-                                "The limits are real but specific: a fixed blog prefix, 5,000 redirects per site, five structured data markups per page, and no direct sitemap editing.",
+                                "The common problems are settings, not the platform: 10 of those 58 homepages had no H1 heading at all.",
                             ]}
                         />
                     </section>
@@ -227,7 +225,8 @@ export default function IsWixBadForSEOPage() {
                             Almost everything a small business site needs. Wix lets you set titles and meta descriptions
                             per page or by page type, edit slugs, override canonical tags, edit robots.txt, manage 301
                             redirects in bulk and add your own JSON-LD. The table lists each control with the limit
-                            Wix&apos;s own Help Center documents for it, read on October 4, 2026.
+                            Wix&apos;s own Help Center documents for it, read on December 16, 2026. It&apos;s also the full
+                            list of Wix SEO problems worth knowing about.
                         </BlogText>
                     </div>
                     <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -266,12 +265,13 @@ export default function IsWixBadForSEOPage() {
                         </BlogText>
                     </div>
                     <BlogText>
-                        We checked it ourselves. On October 4, 2026 we fetched two Wix-hosted pages
-                        with curl, identifying as Googlebot and running no JavaScript: a stock store template from
-                        Wix&apos;s template gallery and an article on Wix&apos;s SEO Learning Hub. Both returned their title,
-                        H1, a self-referencing canonical tag and their body text in the raw HTML. The template&apos;s HTML
-                        document was 429 KB with 57 script tags, and the article&apos;s was 765 KB with 72, so the content
-                        is there, inside a lot of code.
+                        We checked it ourselves on 58 live Wix business sites. On December 16, 2026 we fetched each
+                        homepage once as plain HTML, running no JavaScript, the way a crawler that doesn&apos;t render
+                        pages sees it. All 58 had their title and a canonical tag in that HTML, and 52 had at least
+                        100 words of readable text (the median was 435 words). The content is there, inside a lot of
+                        code: the median HTML file was 872 KB with 56 script tags. The surprise was the headings. 10 of
+                        the 58 homepages had no H1 at all, and that&apos;s a choice in the Wix editor, not a platform
+                        limit.
                     </BlogText>
                     <BlogText>
                         The exception is custom code. If you build with Velo, Wix&apos;s developer docs say content loaded
@@ -285,7 +285,28 @@ export default function IsWixBadForSEOPage() {
                         can run JavaScript.&rdquo;
                     </BlogText>
 
-                    <BlogHeader id="urls">Where do Wix&apos;s URL rules limit you?</BlogHeader>
+                    <BlogHeader id="robots-txt">How to edit robots.txt on Wix</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Wix lets you edit robots.txt from the dashboard. Change it only to block something specific,
+                            because Wix Customer Care won&apos;t help with your edits. These are the steps from Wix&apos;s{" "}
+                            <a href="https://support.wix.com/en/article/editing-your-sites-robotstxt-file" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>robots.txt guide</a>,
+                            read December 16, 2026:
+                        </BlogText>
+                    </div>
+                    <ol className="my-6 list-decimal space-y-2 pl-6 text-lg leading-relaxed text-stone-700">
+                        <li>Go to SEO &amp; GEO in your site&apos;s dashboard.</li>
+                        <li>Scroll down to Tools and settings and click Robots.txt Editor.</li>
+                        <li>Click View File.</li>
+                        <li>Add your rules under &ldquo;This is your current file&rdquo;.</li>
+                        <li>Click Save Changes, then Save.</li>
+                    </ol>
+                    <BlogText>
+                        To undo your edits, open the same editor, click View File, then Reset to Default. Check the live
+                        file at yourdomain.com/robots.txt afterwards, and make sure nothing you want indexed is blocked.
+                    </BlogText>
+
+                    <BlogHeader id="urls">Wix SEO problems: where the URL rules limit you</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             In the blog, mainly. Wix blog posts live under a prefix, &ldquo;post&rdquo; by default. Wix says
@@ -304,15 +325,8 @@ export default function IsWixBadForSEOPage() {
                         site holds up to 5,000, and group redirects move pages that share a path. Three rules to know
                         before you start: 301 redirects only work on a custom domain, the URL Redirect Manager cannot
                         redirect the homepage (Wix documents domain-to-domain redirection for that), and changing a blog post&apos;s slug doesn&apos;t create a redirect automatically the
-                        way it does for ordinary pages.
+                        way it does for ordinary pages. Those rules are why Wix sites can feel hard to do SEO on during a redesign or a move: the work is in the redirects.
                     </BlogText>
-                    <BlogText>
-                        Multilingual sites get a sensible default. Wix uses subdirectories such as /fr, adds hreflang and
-                        x-default tags automatically, and lets you translate each page&apos;s slug. Wix also offers
-                        language parameters (?lang=fr) and says itself that search engines don&apos;t recommend them, so
-                        check which structure your site is on.
-                    </BlogText>
-
                     <BlogQuote>
                         Wix&apos;s SEO limits are specific enough to list in one table. Check them against your own site
                         before you blame the platform.
@@ -335,9 +349,9 @@ export default function IsWixBadForSEOPage() {
                     </BlogText>
                     <BlogText>
                         To see your own numbers, open the Site Speed dashboard. Wix says it shows real-visitor Core Web
-                        Vitals from Wix Analytics for all browsers alongside a Lighthouse simulation, once a site has had
+                        Vitals from Wix&apos;s own visitor data alongside a Google PageSpeed simulation, once a site has had
                         10 or more sessions in the past 7 days. Google&apos;s figures come from Chrome users only, so the two
-                        won&apos;t match exactly. If the pages are slow, our{" "}
+                        won&apos;t match exactly. If the pages are slow or laggy, our{" "}
                         <Link href="/blog/wix-too-slow" className={sourceLinkClass}>guide to diagnosing a slow Wix site</Link>{" "}
                         works through the causes you can fix inside Wix, and{" "}
                         <Link href="/blog/how-website-speed-affects-seo" className={sourceLinkClass}>how site speed affects SEO</Link>{" "}
@@ -379,15 +393,42 @@ export default function IsWixBadForSEOPage() {
                         <BlogText>
                             On technical controls, yes. Wix lets you edit robots.txt, write your own structured data and
                             import redirects from a CSV file. Squarespace&apos;s help center says the schemas it generates
-                            automatically are ones &ldquo;you can&apos;t edit or remove.&rdquo; Whether the difference
-                            matters depends on whether you&apos;d ever use those controls.
+                            automatically are ones &ldquo;you can&apos;t edit or remove.&rdquo;
                         </BlogText>
                     </div>
                     <BlogText>
-                        On a 20-page local business site that isn&apos;t migrating, you may never open them. On a site
-                        moving hundreds of URLs, a redirect file you can import replaces a lot of manual entry. The
-                        Squarespace side, including its robots.txt and redirect settings with their own sources, is in{" "}
+                        The Squarespace side is in{" "}
                         <Link href="/blog/is-squarespace-bad-for-seo" className={sourceLinkClass}>is Squarespace bad for SEO</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="leaving-wix">Why are people leaving Wix?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Mostly for reasons the table above already names, not because Google penalises Wix. The ones
+                            that come up in Wix migrations: the blog prefix that can&apos;t be removed, the 5,000-redirect
+                            cap on a growing site, the five-markup limit on structured data, the weight of Wix&apos;s own
+                            JavaScript, and custom features that Velo can&apos;t deliver. If none of those affect you,
+                            moving won&apos;t fix rankings on its own.
+                        </BlogText>
+                    </div>
+
+                    <BlogHeader id="still-good">Is Wix still good in 2026?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            For SEO, yes, for most small business sites. Wix renders pages on the server, offers a
+                            Robots.txt Editor and editable structured data, and writes an llms.txt file for AI tools. On
+                            HTTP Archive&apos;s August 2026 counts its sites passed Core Web Vitals more often than WordPress
+                            sites. The limits in the table still apply, so the question is whether one of them blocks you.
+                        </BlogText>
+                    </div>
+
+                    <BlogHeader id="most-seo-friendly">What is the most SEO friendly website builder?</BlogHeader>
+                    <BlogText>
+                        No builder ranks a site on its own. Compare them on the controls you&apos;d actually use. Wix
+                        gives you more technical control than Squarespace on robots.txt, structured data and redirect
+                        imports. WordPress gives you more again through plugins, and a custom build gives you full
+                        control of the code and URLs, with the upkeep that comes with it. Pick the one whose limits you
+                        won&apos;t hit, then spend the effort on content and links.
                     </BlogText>
 
                     <BlogHeader id="check">How to check your own Wix site&apos;s SEO</BlogHeader>
@@ -400,7 +441,7 @@ export default function IsWixBadForSEOPage() {
                     </div>
                     <ol className="my-6 list-decimal space-y-3 pl-6 text-lg leading-relaxed text-stone-700">
                         <li>Open Google Search Console&apos;s Page indexing report and list every important page marked &ldquo;Excluded&rdquo; or &ldquo;Crawled, currently not indexed,&rdquo; with the reason Google gives.</li>
-                        <li>Crawl the site with Screaming Frog (free up to 500 URLs) and export each URL&apos;s title, meta description, H1, canonical and status code, so you can spot duplicates and blanks.</li>
+                        <li>Crawl the site with a crawler such as Screaming Frog and export each URL&apos;s title, meta description, H1, canonical and status code, so you can spot duplicates and blanks.</li>
                         <li>Open your SEO Settings in the Wix dashboard and check the title and description patterns for each page type, since one bad pattern repeats across every product or post.</li>
                         <li>View the page source of your three most important pages with the browser set to Googlebot, as Wix&apos;s Help Center describes, and confirm the main text is there.</li>
                         <li>Open /robots.txt and /sitemap.xml on your live domain, and confirm nothing you want indexed is blocked or missing.</li>
@@ -452,7 +493,7 @@ export default function IsWixBadForSEOPage() {
                         <Link href="/blog/wix-vs-custom-website" className={sourceLinkClass}>Wix vs custom website comparison</Link>.
                         If the answer is to move, see{" "}
                         <Link href="/services/wix" className={sourceLinkClass}>how we scope a Wix migration</Link>.
-                        Our custom builds start at $1,500 with no minimum project size, and the{" "}
+                        The{" "}
                         <Link href="/pricing" className={sourceLinkClass}>pricing page</Link>{" "}
                         lists what each tier includes.
                     </BlogText>

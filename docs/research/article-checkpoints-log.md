@@ -1153,3 +1153,16 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Not done: "Is Horizon faster than Dawn?" H2 with our own test (needs a real run on a dev store). Bing Webmaster keyword export for this URL may show the hidden queries.
 - Check back 30 Dec, 13 Jan, then 60 and 90 days (14 Feb, 16 Mar 2027). Request indexing after deploy.
 
+## 2026-12-16 is-wix-bad-for-seo (batch 4, post 6)
+
+- Baseline (GSC 16 Sep to 14 Dec 2026): 163 impressions, 0 clicks, position 40.1. Indexed, last crawl 11 Dec 2026. Queries spread over problems / good / friendly / bad / robots.txt / hard / review at positions 25 to 71.
+- Volumes (seodata, US): wix seo 2,400; is wix good for seo 320; why is wix so slow 140; is wix bad for seo 90; is wix seo friendly 20; wix seo problems 0; wix robots.txt 0.
+- Google results (Serper, 16 Dec): Reddit r/SEO at 1 and 2, Quora 3-4, Tooltester, Seobility, YouTube, Website Builder Expert, Wix help. PAA: Are Wix sites bad for SEO, Why are people leaving Wix, Is Wix still good in 2026, most SEO friendly website builder.
+- Bing: this post 1 impression; wix-too-slow 251 (pos 7.3). Speed stays on wix-too-slow.
+- Changes: title tag "Is Wix Good for SEO? Real Problems and Limits (2026)"; H1 "Is Wix Bad for SEO? The Real Problems and Limits"; answer-first opening with good/friendly/problems; short answer box now "Is Wix SEO friendly?"; new first-party test of 58 live Wix sites replaces the two-page curl test; new "How to edit robots.txt on Wix" steps; URL section renamed "Wix SEO problems"; new PAA sections (Why are people leaving Wix, Is Wix still good in 2026, most SEO friendly website builder); multilingual paragraph and row cut; Squarespace section cut to two sentences; $1,500 line removed; sources trimmed (multilingual x2, Screaming Frog); FAQ "Is Wix bad" replaced by "Is Wix good" and new robots.txt FAQ.
+- New dataset docs/research/datasets/wix-server-html (16 Dec): 58 of 59 live Wix homepages loaded without JavaScript; 58 title, 58 canonical, 48 H1, 52 with 100+ words; medians 435 words, 872 KB HTML, 56 scripts. Honest user agent, not Googlebot.
+- Facts rechecked 16 Dec: blog prefix rules, 5,000 redirects, 500 per CSV, custom domain, homepage rule, group redirects, auto 301 on page slugs but not blog posts, 5 markups under 7,000 characters, 10 extra tags, robots.txt editor steps under SEO & GEO, llms.txt conditions, SSR and AI-crawler quotes, Velo quote, canonical/sitemap note, Site Speed 10 sessions. HTTP Archive Aug 2026 arithmetic rechecked (81.2%, 48.7%); Web Almanac 2025: Wix 74%, WordPress 45%.
+- Corrected: "8,000 characters per page" removed (not on Wix's page); Site Speed "Wix Analytics for all browsers" now "Wix's own visitor data"; Screaming Frog "free up to 500 URLs" removed (site returned 403).
+- Not rechecked: Mueller 2022 video quotes (YouTube transcript not readable); Web Almanac 1,634 KB / 1,615 KB quote read from a summary only.
+- Check back 30 Dec, 13 Jan, then 60 and 90 days (14 Feb, 16 Mar 2027). Request indexing after deploy.
+

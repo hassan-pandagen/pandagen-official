@@ -1,0 +1,604 @@
+{
+ "summary": {
+  "collected": "2026-12-16",
+  "sites": 59,
+  "loaded": 58,
+  "with_title": 58,
+  "with_h1": 48,
+  "with_canonical": 58,
+  "with_100_plus_words": 52,
+  "median_words": 435.0,
+  "median_html_kb": 872.0,
+  "median_scripts": 56.0,
+  "html_kb_range": [
+   171,
+   4103
+  ]
+ },
+ "sites": [
+  {
+   "id": "W02",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 54,
+   "html_kb": 632,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W03",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 285,
+   "html_kb": 477,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W04",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 156,
+   "html_kb": 878,
+   "scripts": 56,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W05",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 82,
+   "html_kb": 1463,
+   "scripts": 67,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W06",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 952,
+   "html_kb": 2273,
+   "scripts": 93,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W07",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 258,
+   "html_kb": 775,
+   "scripts": 59,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W08",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 641,
+   "html_kb": 951,
+   "scripts": 58,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W09",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 466,
+   "html_kb": 1533,
+   "scripts": 66,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W10",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 113,
+   "html_kb": 866,
+   "scripts": 57,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W11",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 877,
+   "html_kb": 2710,
+   "scripts": 62,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W12",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 2060,
+   "html_kb": 718,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W13",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 143,
+   "html_kb": 404,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W14",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 497,
+   "html_kb": 503,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W15",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 595,
+   "html_kb": 587,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W16",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 883,
+   "html_kb": 889,
+   "scripts": 56,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W17",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 135,
+   "html_kb": 483,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W18",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 51,
+   "html_kb": 403,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W19",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 188,
+   "html_kb": 666,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W20",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 201,
+   "html_kb": 389,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W21",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 52,
+   "html_kb": 357,
+   "scripts": 53,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W22",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 163,
+   "html_kb": 817,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W23",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 268,
+   "html_kb": 568,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W24",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 145,
+   "html_kb": 755,
+   "scripts": 56,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W25",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 296,
+   "html_kb": 879,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W26",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 441,
+   "html_kb": 684,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W27",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 456,
+   "html_kb": 1302,
+   "scripts": 68,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W28",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 835,
+   "html_kb": 1633,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W29",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 2058,
+   "html_kb": 2586,
+   "scripts": 64,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W30",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 511,
+   "html_kb": 2522,
+   "scripts": 59,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W31",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 2243,
+   "html_kb": 4103,
+   "scripts": 88,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W32",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 2439,
+   "html_kb": 2730,
+   "scripts": 77,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W33",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 1625,
+   "html_kb": 2980,
+   "scripts": 78,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W34",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 896,
+   "html_kb": 1782,
+   "scripts": 62,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W35",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 1113,
+   "html_kb": 1970,
+   "scripts": 53,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W36",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 3378,
+   "html_kb": 171,
+   "scripts": 29,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W37",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 483,
+   "html_kb": 768,
+   "scripts": 56,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W38",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 332,
+   "html_kb": 551,
+   "scripts": 57,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W39",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 211,
+   "html_kb": 507,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W40",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 298,
+   "html_kb": 317,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W41",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 842,
+   "html_kb": 2141,
+   "scripts": 57,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W42",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 70,
+   "html_kb": 667,
+   "scripts": 57,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W43",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 637,
+   "html_kb": 1000,
+   "scripts": 60,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W44",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 693,
+   "html_kb": 1016,
+   "scripts": 58,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W45",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 268,
+   "html_kb": 936,
+   "scripts": 64,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W46",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 254,
+   "html_kb": 1007,
+   "scripts": 57,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W47",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 740,
+   "html_kb": 3481,
+   "scripts": 72,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W48",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 255,
+   "html_kb": 419,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W49",
+   "error": "HTTPError"
+  },
+  {
+   "id": "W50",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 330,
+   "html_kb": 593,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W51",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 145,
+   "html_kb": 457,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W52",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 281,
+   "html_kb": 1167,
+   "scripts": 60,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W53",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 164,
+   "html_kb": 421,
+   "scripts": 54,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W54",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 1377,
+   "html_kb": 1561,
+   "scripts": 60,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W55",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 838,
+   "html_kb": 2293,
+   "scripts": 69,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W56",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 429,
+   "html_kb": 1086,
+   "scripts": 56,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W57",
+   "title": true,
+   "h1": false,
+   "canonical": true,
+   "words": 602,
+   "html_kb": 1037,
+   "scripts": 56,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W58",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 73,
+   "html_kb": 468,
+   "scripts": 55,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W59",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 692,
+   "html_kb": 857,
+   "scripts": 58,
+   "fetched": "2026-12-16"
+  },
+  {
+   "id": "W60",
+   "title": true,
+   "h1": true,
+   "canonical": true,
+   "words": 1224,
+   "html_kb": 1858,
+   "scripts": 60,
+   "fetched": "2026-12-16"
+  }
+ ]
+}
