@@ -1141,3 +1141,15 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Not done: related cards are chosen by the shared topical-map algorithm, left alone. Sanity pricing page and pandacodegen alternatives page are open decisions for the owner.
 - Check back 30 Dec, 13 Jan, then 60 and 90 days (14 Feb, 16 Mar 2027). Request indexing after deploy.
 
+## 2026-12-16 shopify-dawn-theme-slow (batch 4, post 5)
+
+- Baseline (GSC 16 Sep to 14 Dec 2026): 171 impressions, 0 clicks, position 14.7. Indexed, last crawl 18 Nov 2026. Only one visible query ("dawn performance", 1 impression); about 170 impressions are hidden rare queries. Judge by impressions and position.
+- Volumes (seodata, US): dawn theme 260; fastest shopify theme 70; shopify dawn theme slow, is dawn theme fast, dawn theme speed, shopify theme speed all 0 listed.
+- Search results for "shopify dawn theme slow" (US web search, 16 Dec): mostly Shopify Community threads, shopify.dev performance docs, fastest-theme lists, and this post. Kept as a diagnosis post; not widened to "fastest Shopify theme".
+- Changes: title tag "Shopify Dawn Theme Slow? Find the Cause"; answer-first opening naming the four causes plus Horizon; new "Why is my Dawn theme slow? Common symptoms" section in forum wording; new "Is Dawn fast?" section; Horizon paragraph rewritten; four evidence cards removed (kept the list); $1,500 line removed from the evidence section (pricing kept once, near the end); step 5 folded into step 3; "speed quote" checklist removed; duplicate shopify-slow-losing-sales link removed; new FAQ "Is Horizon faster than Dawn?" (test method, no numbers); links to shopify-store-speed-optimization and the PageSpeed guide.
+- Facts rechecked 16 Dec: Dawn latest release 16.2.0 (16 Nov), repo active, README "HTML-first, JavaScript-only-as-needed", "first source available theme"; Horizon README "the flagship of a new generation of first party Shopify themes", theme blocks; Shopify CDN backed by Cloudflare, Brotli and gzip, HTTP/3, Early Hints; Web Performance report up to 36 hours delay, 90 days, new or private-mode stores may lack data; Theme Check AssetSizeJavaScript; prices match company-facts (1,500 / 3,500 / 5,000).
+- Corrected: "16.0.0, August 10" now 16.2.0, November 16; "many new stores now start there" and "free theme family" removed (no Shopify page says so; tothbot's "Shopify now starts new stores on Horizon" not used for the same reason); "supported, not deprecated" now "still maintained" (no Shopify support statement found, releases show maintenance).
+- Not sourced from Shopify docs: "uninstalling an app doesn't always remove its code" (kept as is, hedged). Owner to confirm: "In the production Dawn stores we have traced".
+- Not done: "Is Horizon faster than Dawn?" H2 with our own test (needs a real run on a dev store). Bing Webmaster keyword export for this URL may show the hidden queries.
+- Check back 30 Dec, 13 Jan, then 60 and 90 days (14 Feb, 16 Mar 2027). Request indexing after deploy.
+

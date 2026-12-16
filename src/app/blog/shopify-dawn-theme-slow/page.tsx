@@ -1,6 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Blocks, Code2, Gauge, Image as ImageIcon } from "lucide-react";
+import { ArrowLeft, ArrowRight, Gauge } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -19,9 +19,9 @@ const PageSpeedAnimation = dynamicImport(() => import("@/components/blog/PageSpe
 const postId = "shopify-dawn-theme-slow";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Shopify Dawn Theme Slow? Diagnose the Store, Not the Name";
+const title = "Shopify Dawn Theme Slow? Find the Cause";
 const description =
-    "Use field data, theme previews and page traces to find whether media, apps, third-party code, customization or theme code is slowing your Dawn store.";
+    "A slow Dawn store is usually slowed by what was added to it: images, apps, sections and custom code. How to find the cause, and where Horizon fits.";
 
 export const dynamic = "force-static";
 
@@ -36,13 +36,16 @@ export const metadata: Metadata = {
         "speed up Dawn theme",
         "Shopify Core Web Vitals",
         "Shopify theme performance",
+        "why is my Dawn theme slow",
+        "is Dawn fast",
+        "Dawn vs Horizon",
     ],
     openGraph: {
         title,
         description,
         type: "article",
         publishedTime: "2026-03-07",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-16",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/shopify-dawn-theme-slow")],
@@ -52,6 +55,10 @@ export const metadata: Metadata = {
 
 const sources = [
     { name: "Shopify Dawn source repository", url: "https://github.com/Shopify/dawn" },
+    { name: "Shopify Dawn releases", url: "https://github.com/Shopify/dawn/releases" },
+    { name: "Shopify Horizon source repository", url: "https://github.com/Shopify/horizon" },
+    { name: "Shopify platform performance (CDN, compression, HTTP/3, Early Hints)", url: "https://shopify.dev/docs/storefronts/themes/best-practices/performance/platform" },
+    { name: "Shopify Theme Check checks", url: "https://shopify.dev/docs/storefronts/themes/tools/theme-check/checks" },
     {
         name: "Shopify theme performance best practices",
         url: "https://shopify.dev/docs/storefronts/themes/best-practices/performance",
@@ -79,7 +86,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-07",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-16",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -115,7 +122,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-03-07",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-16",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -152,12 +159,14 @@ export default function ShopifyDawnThemeSlowPage() {
                             Shopify Dawn Theme Slow? <span className="italic text-cognac">Diagnose the Store</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Dawn is Shopify&apos;s source-available reference theme and was built with performance in
-                            mind. A slow Dawn store needs route-level diagnosis. The theme name alone does not identify
-                            the cause, impose a <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> ceiling or prove that headless is required.
+                            A slow Dawn store is usually slowed by what was added to it: oversized images and video,
+                            installed apps and third-party scripts, too many sections, and custom theme code. Check your
+                            Shopify Web Performance report first to see which pages and devices are slow. Shopify now
+                            calls Horizon the flagship of its newer themes, but Dawn is still maintained, and the
+                            diagnosis below applies to either theme.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 8, 2026 against current Shopify documentation and the Dawn repository.
+                            Reviewed December 16, 2026 against current Shopify documentation and the Dawn and Horizon repositories.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -177,7 +186,7 @@ export default function ShopifyDawnThemeSlowPage() {
                             <a href="https://shopify.dev/docs/storefronts/themes/best-practices/performance" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>theme performance best practices</a>{" "}
                             cover the same ground under images, Liquid, JavaScript and apps, and CSS and fonts. They
                             separately list what the platform already handles for you, including a Cloudflare-backed
-                            CDN, Brotli and gzip compression, HTTP/3 and Early Hints. Read October 8, 2026. None of
+                            CDN, Brotli and gzip compression, HTTP/3 and Early Hints. Read December 16, 2026. None of
                             those is the thing you are about to fix.
                         </BlogText>
                         <BlogText>
@@ -197,7 +206,7 @@ export default function ShopifyDawnThemeSlowPage() {
                             cannot. Field data says which real visitors are affected but not why. A lab trace says why
                             but not how common it is. The per-route inventory names the specific asset or script. And a
                             clean Dawn preview is the only thing that separates what the theme does from what your
-                            configuration does to it. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
+                            configuration does to it.
                         </p>
                         <BlogList
                             items={[
@@ -209,26 +218,44 @@ export default function ShopifyDawnThemeSlowPage() {
                         />
                     </section>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: Gauge, title: "Field data", body: "Find the users and routes with a real problem." },
-                            { icon: Blocks, title: "Apps", body: "Trace embeds, scripts, pixels and dependencies." },
-                            { icon: ImageIcon, title: "Media", body: "Inspect dimensions, formats and loading priority." },
-                            { icon: Code2, title: "Theme", body: "Compare custom code with a controlled preview." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
                     <div className="my-10">
                         <PageSpeedAnimation />
                     </div>
 
-                    <BlogHeader>What Dawn is in 2026</BlogHeader>
+                    <BlogHeader id="symptoms">Why is my Dawn theme slow? Common symptoms</BlogHeader>
+                    <BlogText>
+                        These are the complaints Dawn store owners post most often in the Shopify Community, and where
+                        each one usually leads.
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "A mobile PageSpeed score around 50 to 55. Usually the hero image, app scripts and fonts loading before the first paint. Read our guide to the Google PageSpeed score before you chase the number.",
+                            "The store got slower after a Dawn update or a new app. Compare the update or install date with your Web Performance report, then test the old theme copy against the new one.",
+                            "Product or collection pages are slow while the homepage is fine. Look at image counts, variant and product loops, and apps that only load on those pages, like reviews or upsells.",
+                            "Mobile is much slower than desktop. Phones have slower processors, so heavy JavaScript hurts most there. Start with the scripts list in step 3.",
+                        ]}
+                    />
+                    <BlogText>
+                        For speed work across any Shopify theme, not only Dawn, use our{" "}
+                        <Link href="/blog/shopify-store-speed-optimization" className="text-cognac hover:underline">
+                            Shopify speed optimization guide
+                        </Link>{" "}
+                        and our{" "}
+                        <Link href="/blog/how-to-achieve-100-pagespeed" className="text-cognac hover:underline">
+                            PageSpeed score guide
+                        </Link>
+                        .
+                    </BlogText>
+
+                    <BlogHeader id="is-dawn-fast">Is Dawn fast?</BlogHeader>
+                    <BlogText>
+                        Out of the box, yes. Shopify describes Dawn as HTML-first, with JavaScript only as needed, and
+                        serves it through its Cloudflare-backed CDN. Speed problems on a Dawn store almost always come
+                        from what was added to it, which is why the steps below start with your apps and images, not
+                        the theme.
+                    </BlogText>
+
+                    <BlogHeader>What Dawn is in 2026, and where Horizon fits</BlogHeader>
                     <BlogText>
                         Shopify describes Dawn as an HTML-first, JavaScript-only-as-needed reference theme with
                         performance and Online Store 2.0 features built in. It uses server-rendered Liquid HTML,
@@ -237,14 +264,14 @@ export default function ShopifyDawnThemeSlowPage() {
                         are added.
                     </BlogText>
                     <BlogText>
-                        Dawn shipped in 2021 as the reference theme for Online Store 2.0 and became the theme most new
-                        stores started from. Shopify has since released{" "}
-                        <a href="https://themes.shopify.com/themes/horizon" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Horizon</a>,
-                        a newer free theme family built on theme blocks, and many new stores now start there. Dawn remains free and source-available, and the{" "}
-                        <a href="https://github.com/Shopify/dawn" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>public repository</a>{" "}
-                        was still active when read on October 8, 2026 (latest release 16.0.0, August 10, 2026). If you are on Dawn today, you are not on a
-                        deprecated theme. You are on a supported one that has been customized for several years, and
-                        the customization history is where the evidence usually is.
+                        Dawn shipped in 2021 as the reference theme for Online Store 2.0. Shopify has since released{" "}
+                        <a href="https://github.com/Shopify/horizon" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Horizon</a>,
+                        which its repository calls &ldquo;the flagship of a new generation of first party Shopify
+                        themes&rdquo;, built on theme blocks. Dawn is still source-available and still updated: the{" "}
+                        <a href="https://github.com/Shopify/dawn/releases" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>public repository</a>{" "}
+                        shipped version 16.2.0 on November 16, 2026, read December 16, 2026. If you are on Dawn today,
+                        you are on a maintained theme that has probably been customized for several years, and the
+                        customization history is where the evidence usually is.
                     </BlogText>
                     <InsightBox variant="info" label="Why there is no Dawn score ceiling here">
                         You will not find a PageSpeed figure that Dawn supposedly cannot pass. Shopify publishes no such
@@ -380,6 +407,7 @@ export default function ShopifyDawnThemeSlowPage() {
                             "Run Theme Check to flag oversized bundles, then list what else loads on top of your theme's own JavaScript.",
                             "Check your fonts. Shopify notes that a system font avoids the client downloading another resource before text can render.",
                             "Find long tasks, duplicate libraries, synchronous work and global listeners.",
+                            "Review layout-level includes, product and collection loops and repeated snippets, using the real product data that triggers the slowdown, because layout code runs on every page.",
                             "Check whether an app embed loads on routes where its interface is absent.",
                             "Remove abandoned tags and residual theme code only after dependency review.",
                             "Preserve accessibility, analytics and purchase behavior when deferring work.",
@@ -388,8 +416,8 @@ export default function ShopifyDawnThemeSlowPage() {
 
                     <BlogHeader>4. Fix media and loading priority</BlogHeader>
                     <BlogText>
-                        Media is where most Dawn stores lose their largest paint, and the fix is two rules rather than
-                        a compression setting. Size every image to the slot it actually renders into, and never
+                        Media is where most Dawn stores lose their largest paint, and the fix comes down to two rules,
+                        not a compression setting. Size every image to the slot it actually renders into, and never
                         lazy-load the one image that is the largest element on screen, because deferring it defers the
                         metric you are trying to improve. Everything below follows from those two.
                     </BlogText>
@@ -400,21 +428,13 @@ export default function ShopifyDawnThemeSlowPage() {
                             "Lazy-load below-the-fold media and reserve dimensions to prevent layout shift.",
                             "Question the hero itself, not just its priority. A banner repeated across every template is a cost paid on every route.",
                             "Embed video from an external host rather than uploading large video files into the theme.",
-                            "Replace animated GIFs with a static image, or with video if the motion earns its place.",
+                            "Replace animated GIFs with a static image, or with video if the motion helps sell the product.",
                             "Avoid large autoplay video or carousel work unless measured business value justifies it.",
                             "Host theme assets through Shopify's supported delivery path where applicable.",
                         ]}
                     />
 
-                    <BlogHeader>5. Review Liquid, sections and custom code</BlogHeader>
-                    <BlogText>
-                        Use Shopify Theme Check and browser traces to find large assets, blocking resources and expensive
-                        custom work. Review layout-level inclusions because they affect every route. Inspect product and
-                        collection loops, section settings and repeated snippets using the actual production data that
-                        triggers the problem.
-                    </BlogText>
-
-                    <BlogHeader>6. Validate the fix</BlogHeader>
+                    <BlogHeader>5. Validate the fix</BlogHeader>
                     <BlogText>
                         A change is validated across four layers, and each carries a guardrail that has to survive it.
                         Lab evidence shows the mechanism moved, field evidence shows real visitors felt it, functional
@@ -467,7 +487,7 @@ export default function ShopifyDawnThemeSlowPage() {
                     <BlogText>
                         Keep Dawn when the measurement points at your own media, sections and apps, because those
                         travel with the store and a new theme inherits them. Change theme when the customization
-                        history has made the current one unmaintainable, which is a code-quality reason rather than a
+                        history has made the current one unmaintainable, which is a code-quality reason, not a
                         speed one. Go headless only when you have done the first two and the remaining constraint is
                         how Shopify renders and delivers the page, and only if you are prepared to own a codebase.
                     </BlogText>
@@ -512,23 +532,6 @@ export default function ShopifyDawnThemeSlowPage() {
                         you came in asking to go headless.
                     </InsightBox>
 
-                    <BlogHeader>What to check before you accept a Shopify speed quote</BlogHeader>
-                    <BlogText>
-                        Speed engagements disappoint more often at the scoping stage than at the engineering stage. A cheap quote is usually cheap because it leaves some of these out, and you find out at handover.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Which routes are in scope. Home, collection, product, search, cart and account behave differently.",
-                            "Which devices and profiles the acceptance test uses, and how many runs are recorded.",
-                            "What happens to the apps: which are kept, which are replaced, which functionality disappears.",
-                            "Who owns analytics, consent, pixels and conversion tracking continuity through the change.",
-                            "URL, redirect, structured data and Merchant Center continuity if the storefront layer changes.",
-                            "Who owns the code, the repository and the deployment account after handover.",
-                            "Third-party running costs after launch: hosting, image delivery, search, reviews and monitoring.",
-                            "What the rollback plan is on a revenue-generating route, and who executes it.",
-                        ]}
-                    />
-
                     <BlogHeader>What our engagements cost</BlogHeader>
                     <BlogText>
                         Engagements start at $1,500, and integration-heavy commerce work starts at $5,000, in the three tiers below. Those are planning anchors, not a quote. The accepted written terms control the final
@@ -567,7 +570,7 @@ export default function ShopifyDawnThemeSlowPage() {
 
                     <BlogHeader>Key takeaways</BlogHeader>
                     <ol className="mb-10 list-inside list-decimal space-y-3 leading-relaxed text-stone-700">
-                        <li><strong className="text-charcoal">The theme name is not a diagnosis.</strong> Dawn is a performance-oriented reference theme, and a slow Dawn store is a store-level question about apps, media, custom code and content.</li>
+                        <li><strong className="text-charcoal">The theme name is not a diagnosis.</strong> Dawn is a performance-oriented theme that Shopify still maintains, and a slow Dawn store is a store-level question about apps, media, custom code and content.</li>
                         <li><strong className="text-charcoal">Start with field data.</strong> Shopify&apos;s Web Performance reports tell you which real users and which routes have a problem. One homepage Lighthouse run does not.</li>
                         <li><strong className="text-charcoal">Most of the payload is not the theme&apos;s.</strong> App scripts and platform scripts travel with the store, which is why re-theming for speed disappoints so often.</li>
                         <li><strong className="text-charcoal">Prove every change on your own store.</strong> Same route, same profile, same page state, repeated runs, median rather than best run.</li>
@@ -610,8 +613,6 @@ export default function ShopifyDawnThemeSlowPage() {
                         For the same question on the enterprise plan, see{" "}
                         <Link href="/blog/shopify-plus-still-slow" className="font-medium text-cognac hover:underline">why Shopify Plus can still be slow</Link>.
                         To reason about conversion impact with your own data rather than borrowed statistics, see{" "}
-                        <Link href="/blog/shopify-slow-losing-sales" className="font-medium text-cognac hover:underline">Shopify conversion rate and speed</Link>{" "}
-                        and{" "}
                         <Link href="/blog/shopify-slow-losing-sales" className="font-medium text-cognac hover:underline">is a slow Shopify store losing sales</Link>.
                         For the cost comparison over a multi-year horizon, see{" "}
                         <Link href="/blog/shopify-vs-custom-website" className="font-medium text-cognac hover:underline">Shopify versus a custom website</Link>{" "}
