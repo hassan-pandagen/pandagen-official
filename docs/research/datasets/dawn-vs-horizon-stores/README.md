@@ -19,6 +19,10 @@ Used on /blog/shopify-dawn-theme-slow, section "Is Horizon faster than Dawn?".
 | Third-party JavaScript, home / product | 435 KB / 677 KB | 1,061 KB / 1,079 KB |
 | Real-user LCP p75, home, page-level data only | 1.3 s (14 stores) | 1.6 s (12 stores) |
 
+Spread of Lighthouse scores across stores (median, with the middle half in brackets): Dawn home 67 (60 to 88), product 73 (60 to 82); Horizon home 72 (61 to 85), product 64 (56 to 91). The middle halves overlap almost completely, so the score gaps don't separate the themes. "Median" in the table is the median across stores of each store's three-run median. Own JavaScript is anything from the store's domain or a host containing "shopify"; everything else is third-party.
+
+The 6 stores dropped (4 Dawn, 2 Horizon) all failed on PageSpeed Insights timeouts. Lighthouse 13.8.0, mobile, run from Google's servers.
+
 ## Limits
 
 - Different stores, not the same store on both themes. Store content and apps differ.

@@ -1165,4 +1165,4 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Corrected: "8,000 characters per page" removed (not on Wix's page); Site Speed "Wix Analytics for all browsers" now "Wix's own visitor data"; Screaming Frog "free up to 500 URLs" removed (site returned 403).
 - Not rechecked: Mueller 2022 video quotes (YouTube transcript not readable); Web Almanac 1,634 KB / 1,615 KB quote read from a summary only.
 - Check back 30 Dec, 13 Jan, then 60 and 90 days (14 Feb, 16 Mar 2027). Request indexing after deploy.
-
+- 17 Dec, tothbot follow-up on the Horizon section: added score spread (middle half of stores), lab vs field contrast with the 2.5 s line, 2.4x / 1.6x third-party ratios, denominators and timeout reason, own vs third-party definition, PSI settings, "largest element", "directional" wording; "three of the four layers travel with the store" softened to apps, media and content staying with the store.
