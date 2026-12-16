@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { finding } from "@/data/research-facts";
@@ -18,9 +18,9 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "is-squarespace-bad-for-seo";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Is Squarespace Bad for SEO? A 2026 Diagnostic";
+const title = "Squarespace SEO: Is Squarespace Bad for SEO? (2026)";
 const description =
-    "Squarespace covers many SEO basics. Audit crawlability, page controls, content, structured data and measured speed before you optimize or migrate.";
+    "No. Squarespace isn't bad for SEO: it handles titles, slugs, SSL and sitemaps. Here are its four real limits and when they justify a migration.";
 
 export const dynamic = "force-static";
 
@@ -37,6 +37,8 @@ export const metadata: Metadata = {
         "does Squarespace rank on Google",
         "Squarespace SEO problems",
         "is Squarespace good for SEO",
+        "Squarespace SEO audit",
+        "Squarespace migration SEO",
     ],
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     openGraph: {
@@ -44,7 +46,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-12",
-        modifiedTime: "2026-11-09",
+        modifiedTime: "2026-12-16",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/is-squarespace-bad-for-seo")],
@@ -60,6 +62,8 @@ const sources = [
     { name: "Squarespace: hiding your site from search results", url: "https://support.squarespace.com/hc/en-us/articles/21829426828045-Hiding-your-site-from-search-results" },
     { name: "Squarespace Extensions", url: "https://support.squarespace.com/hc/en-us/articles/360000975547-Squarespace-Extensions" },
     { name: "Squarespace: URL mappings", url: "https://support.squarespace.com/hc/en-us/articles/205815308-URL-mappings" },
+    { name: "Squarespace: changing page URLs (URL slugs)", url: "https://support.squarespace.com/hc/en-us/articles/205814578" },
+    { name: "Squarespace: creating a contact page (Map block)", url: "https://support.squarespace.com/hc/en-us/articles/206543887" },
     {
         name: "Squarespace: SEO checklist",
         url: "https://support.squarespace.com/hc/en-us/articles/360002090267-SEO-checklist",
@@ -86,7 +90,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-05-12",
-            dateModified: "2026-11-09",
+            dateModified: "2026-12-16",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -121,7 +125,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-05-12",
-            dateModified: "2026-11-09",
+            dateModified: "2026-12-16",
             inLanguage: "en-US",
         },
         {
@@ -157,12 +161,13 @@ export default function IsSquarespaceBadForSEOPage() {
                             Is Squarespace Bad for SEO? <span className="italic text-cognac">Run This Diagnostic</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Squarespace provides the basic controls a business site needs for SEO. Our recommendation:
-                            fix indexability, useful page content and the settings you already have before paying to
-                            migrate. Move when you can name a technical or publishing requirement the platform cannot meet.
+                            No. Squarespace isn&apos;t bad for SEO. It handles titles, descriptions, slugs, SSL, sitemaps
+                            and alt text. It has four structural limits: robots.txt you can only switch with two
+                            checkboxes, a collection prefix on blog posts, redirects pasted line by line, and one pin per
+                            Map block. Fix your settings first, and migrate only if one of those four blocks something you need.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed November 9, 2026 against current Squarespace and Google documentation.
+                            Reviewed December 16, 2026 against current Squarespace, Wix and Google documentation.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -173,13 +178,13 @@ export default function IsSquarespaceBadForSEOPage() {
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="is-squarespace-bad-for-seo" published="2026-05-12" readTime="16 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">Our recommendation</h2>
+                        <h2 className="mb-4 text-2xl font-bold text-charcoal">Quick answer</h2>
                         <BlogList
                             items={[
-                                "Squarespace documents SEO descriptions, page titles, custom slugs, SSL, alt text, sitemaps and search-console connections.",
-                                "No platform-wide mobile score, load-time range or ranking ceiling can be inferred without a dated sample and method.",
-                                "Core Web Vitals matter within Google's broader systems, but a Lighthouse score is not a ranking guarantee.",
-                                "Move because something you need is genuinely impossible here, not because someone said the platform is bad.",
+                                "Is Squarespace good for SEO? For most small business sites, yes. The basics are built in and set from the editor.",
+                                "Squarespace SEO problems come down to four structural limits, listed below. Settings can't change them.",
+                                "Run the seven-check Squarespace SEO audit before you blame the platform for a ranking problem.",
+                                "Migrate only when one of the four limits blocks something your business needs, and plan the redirects first.",
                             ]}
                         />
                     </section>
@@ -198,9 +203,9 @@ export default function IsSquarespaceBadForSEOPage() {
                         ))}
                     </div>
 
-                    <BlogHeader>What Squarespace currently supports</BlogHeader>
+                    <BlogHeader id="good-for-seo">Is Squarespace good for SEO? What it handles for you</BlogHeader>
                     <BlogText>
-                        Squarespace&apos;s current SEO checklist covers site and page SEO descriptions, page-title
+                        Yes, for most small business sites. Squarespace&apos;s current SEO checklist covers site and page SEO descriptions, page-title
                         formats, readable slugs, SSL, a custom 404 page, heading structure, image alt text, Google Search
                         Console and Bing Webmaster Tools. Squarespace also documents a set of things it does without being asked: it creates and updates the sitemap, serves pages at static URLs, redirects all connected domains to the primary domain, ships free SSL on connected domains, formats markup so search engines can read and index it, and makes every site mobile-optimized by default. These features do not
                         guarantee discovery or ranking, but they contradict the claim that Squarespace lacks basic SEO
@@ -240,32 +245,24 @@ export default function IsSquarespaceBadForSEOPage() {
                             "Custom 404: configured, and returning a real 404 status rather than a soft 200.",
                         ]}
                     />
-                    <InsightBox variant="info" label="Where the real ceiling starts">
-                        None of the above requires leaving Squarespace, and none of it is where Squarespace genuinely
-                        constrains you. The limits worth migrating over are different: control over structured data beyond
-                        what Squarespace emits, server-level caching and redirect handling at scale, and how much of the
-                        page is rendered markup an answer engine can read. Fix the checklist first, then judge the ceiling
-                        on what is left.
-                    </InsightBox>
-
                     <BlogQuote>
                         Fix the page before replacing the platform. A migration should solve a named limitation, not an unexplained ranking problem.
                     </BlogQuote>
 
-                    <BlogHeader id="real-limits">The four limits that are actually structural</BlogHeader>
+                    <BlogHeader id="real-limits">Squarespace SEO problems: the four structural limits</BlogHeader>
                     <BlogText>
-                        Once the checklist above is clean, four limits remain that no amount of settings will
-                        move. These are the ones worth weighing a migration against, and they are worth knowing before
-                        you start rather than after you have built a hundred pages.
+                        None of the checklist above needs you to leave Squarespace. Once it&apos;s clean, four limits
+                        remain that no setting will move. These are the ones to weigh a migration against, and they&apos;re
+                        worth knowing before you build a hundred pages, not after.
                     </BlogText>
                     <BlogList
                         items={[
-                            "You cannot edit robots.txt. Squarespace generates it and gives you two checkboxes under Settings, Crawlers: block search engine crawlers, and block AI crawlers. The generated file carries its own internal disallow rules. If you need per-bot rules or disallow patterns for parameterized URLs, Squarespace has no way to express them.",
-                            "Blog posts sit under a collection prefix. Check yours in Pages: you can rename it, so /blog/ can become /news/ or /journal/, but confirm in your own site whether a post can live at the root before you plan a URL structure around it. Anyone migrating from WordPress with root-level post URLs needs a redirect for every one of them.",
+                            "Squarespace writes robots.txt for you. The only controls its help center documents are two checkboxes under Settings, Crawlers: block search engine crawlers, and block known AI crawlers. If you need per-bot rules or disallow patterns for parameterized URLs, there's no documented way to add them.",
+                            "Blog posts sit under a collection prefix. Squarespace says blog post URLs always begin with the blog page's slug. You can rename it, so /blog/ can become /news/ or /journal/, but a post can't sit at the site root. Anyone migrating from WordPress with root-level post URLs needs a redirect for every one of them.",
                             // 8 Oct 2026: the location used to read "Settings, Advanced, URL Redirects". Squarespace's
                             // URL mappings guide (updated 8 Sep 2026) puts the panel under Developer tools.
-                            "Redirects use a text field rather than a native CSV import. In Developer tools, open URL mappings and use /old-url -> /new-url 301. Prepare the mapping lines in a spreadsheet and paste them in bulk. Squarespace documents a 400 KB field limit, approximately 2,500 redirect lines. Specific rules take priority when placed above broader rules; test the destinations and rule order before launch.",
-                            "Multi-location businesses should test this before committing. Squarespace's Business Information settings take a single primary location and a Map block renders one pin per block, so check what genuinely separate location sites would require on your own plan, including how each would be billed. Location pages can still be built by hand; what you do not get is a location entity the platform understands.",
+                            "Redirects use a text field rather than a native CSV import. In Developer tools, open URL mappings and use /old-url -> /new-url 301. Prepare the mapping lines in a spreadsheet and paste them in bulk. Squarespace documents a 400 KB field limit, usually around 2,500 redirect lines; long URLs mean fewer. Redirects run top to bottom, so put specific rules above broader ones and test the destinations before launch.",
+                            "Multi-location businesses should test this before committing. Squarespace says a Map block can only show one location pin, and more locations need more map blocks. Location pages can still be built by hand, but check how each location's details and structured data come out on the published pages.",
                         ]}
                     />
                     <BlogText>
@@ -299,23 +296,23 @@ export default function IsSquarespaceBadForSEOPage() {
                                 <tr>
                                     <td className="p-4 font-semibold">robots.txt</td>
                                     <td className="p-4">Generated, not editable. Two checkboxes under Settings, Crawlers</td>
-                                    <td className="p-4">Editable through a Robots.txt Editor in the SEO and GEO dashboard</td>
+                                    <td className="p-4">Editable through the Robots.txt Editor in the SEO &amp; GEO dashboard</td>
                                 </tr>
                                 <tr>
                                     <td className="p-4 font-semibold">Structured data</td>
                                     <td className="p-4">Six schema types emitted automatically, which you cannot edit or remove</td>
-                                    <td className="p-4">Preset markups you can view and manage per page type, plus your own markup</td>
+                                    <td className="p-4">Preset markups on store, booking, blog, event and portfolio pages that you can view and edit, plus your own JSON-LD</td>
                                 </tr>
                                 <tr>
                                     <td className="p-4 font-semibold">Redirects</td>
                                     <td className="p-4">Pasted line by line. No file import, no programmatic management</td>
-                                    <td className="p-4">CSV import and export, plus a redirect manager and group redirects</td>
+                                    <td className="p-4">CSV import (up to 500 at a time) and export in the URL Redirect Manager</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        For a large migration, prepare the old-to-new URL map in a spreadsheet, generate the mapping lines and paste them together into Squarespace's URL mappings panel. The work is choosing correct destinations and testing them, not typing every line separately. Check current mapping limits before committing. Wix's CSV import is a different workflow, not evidence that bulk preparation is impossible on Squarespace.
+                        For a large migration, prepare the old-to-new URL map in a spreadsheet, generate the mapping lines and paste them together into Squarespace's URL mappings panel. The work is choosing correct destinations and testing them, not typing each line by hand. Check current mapping limits before committing. Wix's CSV import is a different workflow, not evidence that bulk preparation is impossible on Squarespace.
                     </BlogText>
                     <BlogText>
                         Read the rows against your own plan and most readers find that none of them apply. If you are running
@@ -332,35 +329,31 @@ export default function IsSquarespaceBadForSEOPage() {
                         .
                     </BlogText>
 
-                    <BlogHeader>Why you will not find a Squarespace speed score here</BlogHeader>
+                    <BlogHeader id="performance">Squarespace SEO performance: speed and page weight</BlogHeader>
                     <BlogText>
-                        A platform-wide speed score cannot diagnose your site. Templates, media, fonts, embeds, commerce features, consent tools and custom code all affect the result. Test the pages customers actually use, then change the component responsible for the delay.
-                    </BlogText>
-                    <InsightBox variant="info" label="Measure your own routes instead">
-                        We do not publish a load-time range or a mobile score ceiling for Squarespace as a platform.
-                        Any such number depends on which sites were sampled, what templates, media, embeds and third
-                        parties those sites carried, and on the device profile and tool version used to test them. A
-                        figure stated without that sample and method is not something you can plan against. Measure your
-                        own routes and judge Squarespace on what those runs show.
-                    </InsightBox>
-                    <BlogText>
-                        Measure representative URLs with PageSpeed Insights. Label field data and Lighthouse lab data
-                        separately. Keep the test date, device profile, location, consent state and page state. Google
-                        publishes good field thresholds for{" "}
+                        We don&apos;t publish a speed score for Squarespace as a platform, because templates, images,
+                        fonts, embeds and consent tools decide the result for each site. Test the pages your customers
+                        actually use in PageSpeed Insights, keep field data and lab data apart, and compare them with
+                        Google&apos;s thresholds for{" "}
                         <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">
                             LCP, INP and CLS
                         </Link>
-                        , while also saying that good page experience does not guarantee top rankings. Our{" "}
-                        <Link href="/blog/how-to-achieve-100-pagespeed" className="text-cognac hover:underline">
-                            repeatable PageSpeed process
+                        . Squarespace&apos;s own checklist recommends images under 500 KB and pages under 5 MB; those are
+                        its loading tips, not Google ranking rules. If the problem is load time, start with{" "}
+                        <Link href="/blog/squarespace-too-slow" className="text-cognac hover:underline">
+                            testing a slow Squarespace site
                         </Link>{" "}
-                        covers how to record those runs so they can be compared later.
+                        and our{" "}
+                        <Link href="/blog/how-to-achieve-100-pagespeed" className="text-cognac hover:underline">
+                            PageSpeed score guide
+                        </Link>
+                        .
                     </BlogText>
 
-                    <BlogHeader>A route-level Squarespace SEO audit</BlogHeader>
+                    <BlogHeader id="seo-audit">Squarespace SEO audit: seven checks in order</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Run this before deciding anything, because it is the evidence that separates a platform limit from a setting nobody switched on. Seven checks, in order, and the order matters: indexability first, because everything below it is irrelevant if the page cannot be crawled. What you end up with is a list of pages and causes rather than a verdict about Squarespace.
+                            A Squarespace SEO audit tells you whether a problem is a platform limit or a setting nobody switched on. Run these seven checks in order, starting with indexability, because nothing else counts if Google can&apos;t crawl the page. You end up with a list of pages and causes, not a verdict on Squarespace.
                         </BlogText>
                     </div>
                     <BlogList
@@ -383,7 +376,11 @@ export default function IsSquarespaceBadForSEOPage() {
                         <Link href="/blog/how-website-speed-affects-seo" className="text-cognac hover:underline">
                             how website speed affects SEO
                         </Link>
-                        .
+                        . If traffic flattened around a rollout date, check the{" "}
+                        <Link href="/blog/google-algorithm-updates" className="text-cognac hover:underline">
+                            record of Google&apos;s core updates
+                        </Link>{" "}
+                        before changing anything.
                     </BlogText>
 
                     <BlogHeader>Image and page-weight guidance needs context</BlogHeader>
@@ -415,30 +412,24 @@ export default function IsSquarespaceBadForSEOPage() {
                         company that sells migrations off Squarespace, which is exactly why it is
                         here and stated plainly rather than omitted. A site that only publishes
                         third-party data when the data flatters it is not publishing evidence. */}
-                    <BlogHeader id="accessibility">Where Squarespace measurably beats WordPress</BlogHeader>
+                    <BlogHeader id="accessibility">Accessibility: where Squarespace beats WordPress</BlogHeader>
                     <BlogText>
-                        {/* 8 Oct 2026: this said Squarespace "sat near the bottom of that table". In WebAIM's
-                            table it has the second-fewest errors of the nine systems listed, so it is near the top. */}
-                        {finding("cms-errors-2026").statement}. Squarespace had the second-lowest error average
-                        of the nine systems in WebAIM&apos;s table, well below WordPress, and Wix was barely behind it.
-                    </BlogText>
-                    <BlogText>
-                        These results do not show that a hosted builder prevents accessibility errors. Authors can still choose poor contrast, omit useful image descriptions or create confusing links. Test the finished site with a keyboard and screen reader as well as an automated checker; the platform average is context, not your acceptance test.
-                    </BlogText>
-                    <BlogText>
-                        Read it carefully though: {finding("cms-errors-2026").limitation}{" "}
-                        {finding("cms-errors-2026").method} Source:{" "}
+                        In WebAIM&apos;s February 2026 scan of the top million home pages, Squarespace sites averaged 33.0
+                        detected accessibility errors against 52.8 for WordPress, the second-lowest of the nine systems
+                        in its table. That&apos;s an average across sites, not a test of yours, so still check your own
+                        pages with a keyboard and a screen reader (source:{" "}
                         <a
                             href={finding("cms-errors-2026").source}
                             target="_blank"
                             rel="nofollow noopener noreferrer"
-                            className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac"
+                            className={sourceLinkClass}
                         >
                             The WebAIM Million 2026
-                        </a>.
+                        </a>
+                        ).
                     </BlogText>
 
-                    <BlogHeader id="when-squarespace-is-fine">When Squarespace is genuinely good enough</BlogHeader>
+                    <BlogHeader id="when-squarespace-is-fine">When Squarespace is good enough</BlogHeader>
                     <BlogText>
                         Our view: keep Squarespace when staff can publish useful pages, customers can complete their tasks and the audit finds repairable issues. A redesign or migration needs a stronger business case than a disappointing ranking on its own.
                     </BlogText>
@@ -447,13 +438,13 @@ export default function IsSquarespaceBadForSEOPage() {
                             "A local business in a market where the competing sites are also templates. A plumber or a yoga studio is usually competing on proximity, reviews and a Google Business Profile far more than on Core Web Vitals.",
                             "A portfolio that does not depend on organic traffic. Photographers, illustrators and designers whose work arrives through referral, Instagram or word of mouth are running a showcase, not an acquisition channel.",
                             "An established site with real authority behind it. Years of content, links and brand mentions can outweigh a technical gap, and a new custom build starts from nothing on that front.",
-                            "A genuinely narrow niche. If you are one of the few people covering a subject properly, almost any functioning platform will rank you.",
+                            "A narrow niche. If you are one of the few people covering a subject properly, almost any functioning platform will rank you.",
                         ]}
                     />
                     <BlogText>
-                        The question worth asking is not whether Squarespace can rank. It plainly can. It is whether it
-                        can keep pace with the specific competitors you are up against, which is a question about them
-                        rather than about the platform. Squarespace is straightforward about the boundary too: its own
+                        Squarespace sites can rank. The real question is whether yours can keep pace with the
+                        competitors you&apos;re up against, and that&apos;s a question about them, not the platform.
+                        Squarespace states the boundary too: its own
                         documentation says support cannot assist with SEO strategy and cannot guarantee ranking changes
                         or how a site appears in search results.
                     </BlogText>
@@ -504,19 +495,11 @@ export default function IsSquarespaceBadForSEOPage() {
                         </table>
                     </div>
                     <BlogText>
-                        A sound migration scope inventories every indexable URL, preserves valuable URLs where
-                        practical, maps approved changes, validates metadata and canonicals, crawls rendered output,
-                        tests redirects, submits sitemaps and keeps rollback instructions. This reduces avoidable
-                        technical risk. It does not guarantee ranking retention, traffic growth or a recovery date. The
-                        search side of that work is covered in{" "}
+                        Before you decide, read how{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline">
-                            what a migration does to search visibility
+                            a migration affects search visibility
                         </Link>
-                        , the build side under{" "}
-                        <Link href="/services/custom-engineering" className="text-cognac hover:underline">
-                            custom engineering
-                        </Link>
-                        , with scope tiers on the{" "}
+                        . Scope tiers are on the{" "}
                         <Link href="/pricing" className="text-cognac hover:underline">
                             pricing page
                         </Link>{" "}
@@ -527,17 +510,28 @@ export default function IsSquarespaceBadForSEOPage() {
                         .
                     </BlogText>
 
-                    <BlogHeader>How to investigate a traffic plateau</BlogHeader>
+                    <BlogHeader id="migration-seo">Migration SEO for Squarespace: a checklist</BlogHeader>
                     <BlogText>
-                        A plateau is not proof that Squarespace caused it. Compare pages and queries in Search Console,
-                        then check demand, competitors, SERP changes, content freshness, links, indexing, seasonality,
-                        tracking changes and site releases. Google&apos;s <a href="https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>traffic-drop guidance</a> recommends examining the
-                        shape, timing and affected segments before deciding on a cause. Where the timing overlaps a
-                        rollout, compare it against the{" "}
-                        <Link href="/blog/google-algorithm-updates" className="text-cognac hover:underline">
-                            record of the March 2026 core update
-                        </Link>{" "}
-                        before changing anything.
+                        Most of the search risk in leaving Squarespace sits in the URLs. Keep every address that
+                        doesn&apos;t need to change, and redirect the rest one to one. This checklist cuts avoidable
+                        losses; it can&apos;t guarantee rankings hold or say when traffic recovers.
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Export every indexable URL: pages, blog posts with their collection prefix, products and events. Add the pages that get clicks in Search Console.",
+                            "Keep URLs where you can. If the new site can serve /blog/post-slug, don't change it just because you can.",
+                            "Map every changed URL to its closest new page, one to one. Don't send them all to the homepage.",
+                            "Carry over titles, descriptions, headings, image alt text and internal links before launch.",
+                            "Test every redirect and check canonicals and the new sitemap on the staging site.",
+                            "After launch, submit the sitemap in Search Console and watch indexing and the pages that had clicks for the next few weeks.",
+                        ]}
+                    />
+                    <BlogText>
+                        The build side of that work is under{" "}
+                        <Link href="/services/custom-engineering" className="text-cognac hover:underline">
+                            custom engineering
+                        </Link>
+                        .
                     </BlogText>
 
                     <BlogHeader>Primary sources</BlogHeader>

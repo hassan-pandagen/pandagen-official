@@ -762,8 +762,8 @@ export const blogPosts: BlogPost[] = [
     id: "is-squarespace-bad-for-seo",
     cardStat: "3 paths",
     cardStatLabel: "Stay, optimize or migrate",
-    title: "Is Squarespace Bad for SEO? A 2026 Diagnostic",
-    excerpt: "A source-led audit of Squarespace crawlability, page controls, content, structured data and route-level performance before deciding to optimize or migrate.",
+    title: "Squarespace SEO: Is Squarespace Bad for SEO? (2026)",
+    excerpt: "No. Squarespace handles the SEO basics. Its four real limits, a seven-check Squarespace SEO audit, and a migration SEO checklist for when you do need to move.",
     category: "SEO",
     readTime: "16 min",
     date: "May 12",
@@ -771,13 +771,14 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "ranking",
-    lastModified: "2026-11-09",
+    lastModified: "2026-12-16",
     faqs: [
+      { question: "Is Squarespace good for SEO?", answer: "For most small business sites, yes. Squarespace builds in page titles, SEO descriptions, custom URL slugs, free SSL, an automatic sitemap and image alt text. Its limits are narrower: robots.txt controls are two checkboxes, blog posts always sit under the blog page's URL prefix, redirects are pasted line by line, and a Map block shows one location pin." },
       { question: "Why do some people say Squarespace is bad for SEO?", answer: "Some properties have performance, scale, integration, editing or technical-control constraints, but a platform label does not diagnose an individual site. Audit crawlability, rendered output, content, search data and representative route performance before assigning a cause." },
-      { question: "What are the main SEO limitations of Squarespace?", answer: "Squarespace does not expose a robots.txt editor, and blog posts use a collection prefix. Its help center lists six automatically generated schema types that you cannot edit or remove: Blog post, Event, Local business, Organization, Product and Website. Redirects use the URL mappings text field rather than a native CSV import; you can prepare the mapping lines in a spreadsheet and paste them in bulk. The documented field limit is 400 KB, approximately 2,500 redirect lines. These are specific control limits to compare with your requirements before migrating." },
+      { question: "What are the main SEO limitations of Squarespace?", answer: "Squarespace's documented robots.txt controls are two checkboxes, one to block search engine crawlers and one to block known AI crawlers, and blog post URLs always begin with the blog page's slug. Its help center lists six automatically generated schema types that you cannot edit or remove: Blog post, Event, Local business, Organization, Product and Website. Redirects use the URL mappings text field rather than a native CSV import; you can prepare the mapping lines in a spreadsheet and paste them in bulk. The documented field limit is 400 KB, usually around 2,500 redirect lines. These are specific control limits to compare with your requirements before migrating." },
       { question: "Will I lose Google rankings if I migrate off Squarespace?", answer: "Preserve existing URLs where possible, including collection prefixes on the replacement site. For addresses that must change, map each old URL to the relevant new page and test the redirect. Carry over useful content, titles, descriptions and internal links, then check canonicals, indexing and search performance after launch. A migration needs a tested plan, not a promise that rankings cannot move." },
       { question: "Does Squarespace 7.1 Fluid Engine solve every SEO issue?", answer: "No platform or editor version guarantees correct SEO. Inspect the published page, current product controls and route-level performance. Content, configuration, media, third parties and competition remain property-specific." },
-      { question: "Is Squarespace better than Wix for SEO?", answer: "Wix exposes more technical SEO control on three specific things, according to both vendors' own documentation: Wix lets you edit robots.txt through a Robots.txt Editor, view and manage the preset structured data it generates per page type, and import redirects from a CSV file. Squarespace does none of the three. Whether that makes Wix better for you depends on whether you would ever use those controls, because on a small site that is not migrating, they are a specification difference rather than a search difference." },
+      { question: "Is Squarespace better than Wix for SEO?", answer: "Wix exposes more technical SEO control on three specific things, according to both vendors' own documentation: Wix lets you edit robots.txt through its Robots.txt Editor, view and edit the preset structured data it adds to store, booking, blog, event and portfolio pages, and import redirects from a CSV file, up to 500 at a time. Squarespace does none of the three. Whether that makes Wix better for you depends on whether you would ever use those controls, because on a small site that is not migrating, they are a specification difference rather than a search difference." },
       { question: "Can Squarespace sites pass Google Core Web Vitals?", answer: "Squarespace sites can pass Core Web Vitals. Check LCP, INP and CLS for your own pages using field data where available, then use lab tests to diagnose slow images, scripts and rendering. A sitemap or SSL certificate does not establish that a page passes these performance measures." }
     ]
   },

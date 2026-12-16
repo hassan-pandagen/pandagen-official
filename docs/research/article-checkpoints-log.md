@@ -1115,3 +1115,16 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Verified 16 Dec: Lighthouse bands and v10 weights; score fluctuation causes; PSI 75th percentile over 28 days; good thresholds LCP 2.5 s, INP 200 ms, CLS 0.1; lab vs field may differ; Search Central "Core Web Vitals are used by our ranking systems" and "doesn't guarantee ... rank at the top".
 - Cannibalization: "page speed" queries go mostly to this post (76 impr, pos 21.5) and shopify-store-speed-optimization (555 impr, pos 40.7, Shopify-specific queries, a different intent); how-website-speed-affects-seo 27. No action. Internal links: 20+ posts already link in, including the three tothbot named. Font advice left as check-it-yourself steps.
 - Check back: 30 Dec, 13 Jan.
+
+## 2026-12-16 is-squarespace-bad-for-seo (batch 4, post 3)
+
+- Baseline (GSC 16 Sep to 14 Dec 2026): 228 impressions, 0 clicks, position 15.2. Indexed, last crawl 9 Nov 2026.
+- Top queries: "is squarespace bad for seo" 34 (pos 20.5) and with "?" 34 (pos 9.0); "migration seo squarespace" 15 (32.1); "is squarespace good for seo" 13 (15.8); "squarespace seo problems" 9 (26.6); "squarespace seo audit" 7 (24.7); "squarespace seo performance 2026" 6 (14.8).
+- Volumes (seodata, US): squarespace seo 2,400; is squarespace good for seo 90; is squarespace bad for seo 50; squarespace seo problems 10; squarespace seo audit 10.
+- Cannibalization: no overlap (squarespace-too-slow 16 impressions, squarespace-migration-cost 1). Missing-words script: no gaps.
+- Kept the question target; added "Squarespace SEO" to the front of the title. SERP for the head term not checked (no search API key in .env.local).
+- Changes: answer-first "No." opening and meta description; Quick answer box; H2s renamed to match queries (Is Squarespace good for SEO, Squarespace SEO problems, Squarespace SEO audit, Squarespace SEO performance); new Migration SEO checklist section; merged the "real ceiling" box into the four limits; speed and page-weight sections compressed into one; accessibility cut to two sentences; traffic-plateau section removed (one link kept); new FAQ "Is Squarespace good for SEO?".
+- Facts rechecked 16 Dec against vendor pages: URL mappings (400 KB, "around 2500" lines, top-to-bottom priority), SEO checklist 500 KB / 5 MB, six fixed schema types, Extensions on all plans, Map block one pin, blog URLs "always begin with the blog page URL slug", WebAIM 2026 table (Squarespace 33.0, Wix 33.3, WordPress 52.8, 2nd lowest of 9).
+- Corrected: robots.txt "not editable" reworded to "only two documented checkboxes" (no doc says not editable); Business Information single-location claim removed (not found); Wix "SEO & GEO" dashboard name; Wix group redirects removed (not found), CSV import up to 500 at a time; Wix presets limited to store, booking, blog, event and portfolio pages.
+- Check back 30 Dec, 13 Jan, then 60 and 90 days (14 Feb, 16 Mar 2027). Request indexing after deploy.
+
