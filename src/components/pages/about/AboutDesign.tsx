@@ -38,7 +38,7 @@ export default function AboutPreview() {
             <a className={styles.textLink} href="#how-we-work">See how we work</a>
           </div>
         </div>
-        <div className={styles.heroVisual}><div className={styles.heroImage}><Image src="/team/imran-editorial.png" alt="Imran Raza Ladhani, PandaCodeGen co-founder" fill priority sizes="(max-width: 900px) 100vw, 48vw" className={styles.image} /></div><div className={styles.imageCaption}><span>Imran Raza Ladhani</span><span>Head of Marketing</span></div></div>
+        <div className={styles.heroVisual}><div className={styles.heroImage}><Image src="/team/imran.png" alt="Imran Raza Ladhani, PandaCodeGen co-founder" fill priority sizes="(max-width: 900px) 100vw, 48vw" className={styles.image} /></div><div className={styles.imageCaption}><span>Imran Raza Ladhani</span><span>Head of Marketing</span></div></div>
       </div>
     </div></header>
 

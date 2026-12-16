@@ -24,7 +24,7 @@ const founders = [
     first: "Imran Raza",
     last: "Ladhani",
     title: "Co-founder & Head of Marketing",
-    image: "/team/imran-editorial.png",
+    image: "/team/imran.png",
     bio: "Your point of contact for positioning, messaging and the journey from a first visit to an enquiry or booking.",
     tags: ["Positioning", "Customer Journeys", "Ecommerce", "Marketing Strategy"],
     about: "/about/imran",

@@ -88,7 +88,7 @@ export default function SiteFooter({ compactTop = false, linksOnly = false }: { 
             >
               <span className="flex -space-x-2" aria-hidden="true">
                 <Image src="/team/hassan.png" alt="" width={28} height={28} className="h-7 w-7 shrink-0 rounded-full object-cover ring-2 ring-[#1C1917]" />
-                <Image src="/team/imran-editorial.png" alt="" width={28} height={28} className="h-7 w-7 shrink-0 rounded-full object-cover ring-2 ring-[#1C1917]" />
+                <Image src="/team/imran.png" alt="" width={28} height={28} className="h-7 w-7 shrink-0 rounded-full object-cover ring-2 ring-[#1C1917]" />
               </span>
               Talk to the founders
             </QuoteModalButton>

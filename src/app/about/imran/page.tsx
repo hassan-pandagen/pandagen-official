@@ -34,7 +34,7 @@ const profileSchema = {
       "@type": "Person",
       "@id": "https://www.pandacodegen.com/#/schema/person/imran",
       name: "Imran Raza Ladhani",
-      image: "https://www.pandacodegen.com/team/imran-editorial.png",
+      image: "https://www.pandacodegen.com/team/imran.png",
       jobTitle: "Co-founder and Head of Marketing",
       url: "https://www.pandacodegen.com/about/imran",
       worksFor: { "@id": "https://www.pandacodegen.com/#organization" },
@@ -111,7 +111,7 @@ export default function ImranProfilePage() {
             </div>
             <div className="relative aspect-square lg:col-start-1 lg:row-start-1 w-full max-w-sm overflow-hidden border border-stone-300 bg-charcoal">
               <Image
-                src="/team/imran-editorial.png"
+                src="/team/imran.png"
                 alt="Imran Raza Ladhani, co-founder of PandaCodeGen"
                 fill
                 sizes="(max-width: 431px) calc(100vw - 48px), 384px"

@@ -122,7 +122,7 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
                 >
                   <span className="flex -space-x-2" aria-hidden="true">
                     <Image src="/team/hassan.png" alt="" width={28} height={28} className="h-7 w-7 shrink-0 rounded-full object-cover ring-2 ring-[#EBE9E4]" />
-                    <Image src="/team/imran-editorial.png" alt="" width={28} height={28} className="h-7 w-7 shrink-0 rounded-full object-cover ring-2 ring-[#EBE9E4]" />
+                    <Image src="/team/imran.png" alt="" width={28} height={28} className="h-7 w-7 shrink-0 rounded-full object-cover ring-2 ring-[#EBE9E4]" />
                   </span>
                   Book a 15-minute call
                 </a>

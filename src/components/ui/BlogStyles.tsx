@@ -198,7 +198,7 @@ export function BlogAuthor({
 
   const authorInitial = name.trim().charAt(0).toUpperCase() || "P";
   // 5 Dec 2026: a real photo in the byline (author signal), resized by next/image from the team portraits.
-  const authorPhoto = authorHref === "/about/imran" ? "/team/imran-editorial.png" : name.trim().toLowerCase().startsWith("hassan") ? "/team/hassan.png" : null;
+  const authorPhoto = authorHref === "/about/imran" ? "/team/imran.png" : name.trim().toLowerCase().startsWith("hassan") ? "/team/hassan.png" : null;
   const dateline = postId && published ? <PostDateline postId={postId} published={published} /> : date;
 
   return (
