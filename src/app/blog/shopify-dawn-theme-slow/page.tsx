@@ -281,12 +281,49 @@ export default function ShopifyDawnThemeSlowPage() {
                         runs, work out which layer owns the time, and decide from that.
                     </InsightBox>
 
+                    <BlogHeader id="horizon-vs-dawn">Is Horizon faster than Dawn? What we measured on 42 live stores</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Not in a way that settles it. On December 16, 2026 we ran 29 live Dawn stores and 13 live
+                            Horizon stores through PageSpeed Insights on mobile, three runs per page, and kept the
+                            median. Horizon stores scored higher on the homepage and lower on product pages, and loaded
+                            their largest image faster in the lab, while carrying about twice as much third-party
+                            JavaScript. Real visitors on both themes got a good LCP.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Median, mobile</th><th className="p-4">Dawn (29 stores)</th><th className="p-4">Horizon (13 stores)</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Lighthouse score, home / product</td><td className="p-4">67 / 73</td><td className="p-4">72 / 64</td></tr>
+                                <tr><td className="p-4 font-bold">Lab LCP, home / product</td><td className="p-4">5.2 s / 4.3 s</td><td className="p-4">3.3 s / 3.2 s</td></tr>
+                                <tr><td className="p-4 font-bold">Page weight, home / product</td><td className="p-4">3.6 MB / 3.1 MB</td><td className="p-4">4.5 MB / 3.9 MB</td></tr>
+                                <tr><td className="p-4 font-bold">Own JavaScript (store and Shopify), home</td><td className="p-4">480 KB</td><td className="p-4">527 KB</td></tr>
+                                <tr><td className="p-4 font-bold">Third-party JavaScript, home / product</td><td className="p-4">435 KB / 677 KB</td><td className="p-4">1,061 KB / 1,079 KB</td></tr>
+                                <tr><td className="p-4 font-bold">Real-user LCP, home (Chrome data)</td><td className="p-4">1.3 s (14 stores)</td><td className="p-4">1.6 s (12 stores)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        How we found them: we searched for Shopify store showcases and niche store examples, opened
+                        every store they linked to, and read the theme each one was built from in its own page code
+                        (Shopify writes it into every page). These are different stores, not one store on both themes,
+                        and 13 Horizon stores is a small sample because the theme is newer. What the numbers do show is
+                        the point of this guide: the apps and media a store adds move the result at least as much as
+                        the theme. Test Horizon on a duplicate of your own store before you switch for speed.
+                    </BlogText>
+
                     <BlogHeader>What is actually in the page, and who owns it</BlogHeader>
                     <BlogText>
-                        Before you change anything, split the payload by owner. In the production Dawn stores we have traced, the
-                        bytes and the main-thread time belong to four different parties, and only one of them is the
-                        theme. This is the reason switching to another Shopify theme can change less than expected: three
-                        of the four layers travel with the store, not with the theme.
+                        Before you change anything, split the payload by owner. The bytes and the main-thread time
+                        belong to four different parties, and only one of them is the theme. In the 29 live Dawn stores
+                        we measured in December 2026, third-party JavaScript was about as heavy as the store&apos;s own
+                        JavaScript on the homepage (median 435 KB against 480 KB, and &ldquo;own&rdquo; includes
+                        Shopify&apos;s scripts) and heavier on product pages (677 KB against 559 KB). This is the reason
+                        switching to another Shopify theme can change less than expected: three of the four layers
+                        travel with the store, not with the theme.
                     </BlogText>
 
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
