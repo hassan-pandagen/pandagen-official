@@ -18,11 +18,11 @@ const postId = "saas-price-increases-2026-tracker";
 const post = blogPosts.find((post) => post.id === postId);
 const postFAQs = post?.faqs ?? [];
 const lastModified = post?.lastModified;
-const reviewDate = "November 27, 2026";
+const reviewDate = "December 16, 2026";
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "SaaS Price Changes in 2026: A Verified Watchlist";
+const title = "Software Price Increases 2026: Microsoft 365, Webflow, Klaviyo";
 const description =
-    "See old and new Microsoft 365 and Webflow prices, dollar and percentage changes by plan, and how Klaviyo's billing rules can affect your invoice.";
+    "Microsoft 365 rose up to 16.7% on July 1, 2026 and Webflow merged plans in May. Before and after prices by plan, plus Klaviyo's profile billing rule.";
 
 export const dynamic = "force-static";
 
@@ -32,6 +32,8 @@ export const metadata: Metadata = {
     alternates: { canonical: `/blog/${postId}` },
     keywords: [
         "SaaS price increases 2026",
+        "software price increases 2026",
+        "SaaS price increase",
         "software price changes 2026",
         "Microsoft 365 price increase 2026",
         "Webflow pricing 2026",
@@ -64,7 +66,7 @@ const sources = {
         name: "Webflow May 2026 plan update",
         url: "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026",
     },
-    webflowPrior: { name: "Webflow prior Site plan list prices", url: "https://webflow.com/blog/updates-to-webflows-pricing-and-plans" },
+    webflowPrior: { name: "Webflow Site plan prices set in September 2022", url: "https://webflow.com/blog/updates-to-webflows-pricing-and-plans" },
     klaviyoBilling: {
         name: "Klaviyo February 18 billing-change FAQ",
         url: "https://help.klaviyo.com/hc/en-us/articles/33136281415451",
@@ -156,7 +158,7 @@ export default function SaasPriceIncreases2026TrackerPage() {
             <main className="min-h-screen bg-white pb-24 pt-28">
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
                 <article className="mx-auto max-w-4xl px-5 sm:px-8">
-                    <Breadcrumb schemaId={`${canonicalUrl}#breadcrumb`} items={postCrumbs(postId, "2026 SaaS price changes")} />
+                    <Breadcrumb schemaId={`${canonicalUrl}#breadcrumb`} items={postCrumbs(postId, "Software price increases 2026")} />
                     <Link href="/blog" className="mb-8 mt-6 inline-flex items-center gap-2 text-sm font-medium text-stone-500 hover:text-charcoal">
                         <ArrowLeft className="h-4 w-4" /> Back to Insights
                     </Link>
@@ -165,14 +167,17 @@ export default function SaasPriceIncreases2026TrackerPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Software procurement</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            SaaS Price Changes in 2026: <span className="italic text-cognac">Verified Watchlist</span>
+                            Software Price Increases in 2026: <span className="italic text-cognac">Microsoft 365, Webflow and Klaviyo</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            See what Microsoft 365 and Webflow plans cost before and after their 2026 pricing updates,
-                            when the changes reach existing customers, and how Klaviyo&apos;s billing rules can affect your bill.
+                            On July 1, 2026, Microsoft raised Microsoft 365 Business Basic from $6 to $7 per user a month
+                            (+16.7%) and Business Standard from $12.50 to $14 (+12%). In May, Webflow merged its CMS and
+                            Business Site plans into Premium, which costs CMS sites more and Business sites less before
+                            bandwidth add-ons. Klaviyo&apos;s 2025 active-profile rule still raises some 2026 email bills.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Vendor sources checked {reviewDate}. For your own bill, check your renewal quote, contract and usage.
+                            Microsoft and Klaviyo sources checked {reviewDate}. Webflow prices checked December 5, 2026, and its
+                            rollout article November 27, 2026. For your own bill, check your renewal quote, contract and usage.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -183,7 +188,13 @@ export default function SaasPriceIncreases2026TrackerPage() {
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="saas-price-increases-2026-tracker" published="2026-05-31" readTime="11 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
                     <section id="price-change-table" aria-labelledby="price-change-heading" className="my-10 scroll-mt-28">
-                        <h2 id="price-change-heading" className="mb-3 text-2xl font-bold text-charcoal">How much did the published prices change?</h2>
+                        <h2 id="price-change-heading" className="mb-3 text-2xl font-bold text-charcoal">How much did SaaS prices increase in 2026?</h2>
+                        <p className="mb-4 leading-relaxed text-stone-700" data-speakable="true">
+                            Across the three vendors here, published list prices moved from a 35.9% cut (Webflow Business
+                            moving to Premium, billed yearly) to a 38.9% rise (Webflow Basic, billed monthly). Microsoft&apos;s
+                            increases were 12% and 16.7%. None of these vendors publishes an industry-wide average, so check
+                            each tool on your own invoice.
+                        </p>
                         <p className="mb-5 text-sm leading-relaxed text-stone-700">
                             Prices are in US dollars per month, before taxes, discounts and add-ons. Webflow prices are per site.
                             A yearly Webflow price shows the monthly equivalent of the annual bill.
@@ -222,9 +233,9 @@ export default function SaasPriceIncreases2026TrackerPage() {
                         </div>
                         <p className="mt-4 text-sm leading-relaxed text-stone-700">
                             We calculate each percentage from the old list price and round to one decimal place where needed.
-                            The Webflow comparison uses the standard prior prices. Legacy and discounted accounts may have a different starting point.{" "}
+                            The Webflow &quot;before&quot; column uses the standard Site plan prices Webflow set in September 2022. Legacy and discounted accounts may have a different starting point.{" "}
                             <a href={sources.microsoft.url} className={sourceLinkClass}>Microsoft price notice</a>{" · "}
-                            <a href={sources.webflowPrior.url} className={sourceLinkClass}>Prior Webflow prices</a>{" · "}
+                            <a href={sources.webflowPrior.url} className={sourceLinkClass}>Webflow&apos;s 2022 prices</a>{" · "}
                             <a href={sources.webflowUpdate.url} className={sourceLinkClass}>Webflow 2026 update</a>
                         </p>
                         <p className="mt-3 text-sm leading-relaxed text-stone-700">
@@ -285,8 +296,11 @@ export default function SaasPriceIncreases2026TrackerPage() {
                     <BlogHeader id="webflow-prices">Webflow Site plan changes from May 13, 2026</BlogHeader>
                     <BlogText>
                         Webflow combined the CMS and Business Site plans into Premium. New purchases changed on May 13, 2026.
-                        Existing sites move at their next renewal or billable change on or after June 29, or on or after
-                        November 16 for sites in Freelancer or Agency Workspaces and sites on qualifying legacy prices.{" "}
+                        Existing sites moved at their next renewal or billable change on or after June 29, or on or after
+                        November 16 for sites in Freelancer or Agency Workspaces and sites on qualifying legacy prices. Both
+                        dates have now passed, so a CMS or Business site switches to Premium at its first renewal or billable
+                        change after the date that applies to it. Your latest invoice or the site&apos;s billing screen shows
+                        which plan you&apos;re on now.{" "}
                         <a href={sources.webflowUpdate.url} className={sourceLinkClass}>Webflow&apos;s rollout schedule</a>
                     </BlogText>
                     <BlogText>
@@ -304,7 +318,9 @@ export default function SaasPriceIncreases2026TrackerPage() {
                         <Link href="/blog/webflow-migration-cost" className="text-cognac hover:underline font-medium">what a Webflow migration involves</Link>{" "}
                         and{" "}
                         <Link href="/blog/webflow-vs-custom-website" className="text-cognac hover:underline font-medium">Webflow compared with a custom build</Link>{" "}
-                        cover the work that follows.
+                        cover the work that follows. Moving a Webflow site to a custom build with us starts at $1,500 for up to
+                        7 pages; see our{" "}
+                        <Link href="/services/webflow" className="text-cognac hover:underline font-medium">Webflow service</Link>.
                     </BlogText>
 
                     <BlogHeader id="klaviyo-billing">How Klaviyo&apos;s active-profile rule affects email bills</BlogHeader>
@@ -317,7 +333,7 @@ export default function SaasPriceIncreases2026TrackerPage() {
                     <BlogText>
                         In Klaviyo&apos;s example for an eligible legacy customer, a $100 monthly email plan moved to a tier
                         listed at $200. A $75 discount brought the initial bill to $125 per month, an increase of $25
-                        (+25%) for that example. Compare your active-profile count and any discount shown on your invoice
+                        (+25%) for that example. Klaviyo notes the $75 isn&apos;t a 25% discount: it caps the first increase at 25%. Compare your active-profile count and any discount shown on your invoice
                         with the current email plan tiers.{" "}
                         <a href={sources.klaviyoExample.url} className={sourceLinkClass}>Klaviyo&apos;s discount example</a>{" · "}
                         <a href={sources.klaviyoPricing.url} className={sourceLinkClass}>Klaviyo&apos;s current pricing</a>
@@ -330,7 +346,7 @@ export default function SaasPriceIncreases2026TrackerPage() {
 
                     <BlogHeader>How to maintain a defensible internal tracker</BlogHeader>
                     <BlogText>
-                        A tracker survives scrutiny at renewal only if each row carries its own evidence. Six field groups do that: the contract identity, the money as actually billed, the four dates each with its primary-source URL, the definition of the billed unit, the termination and notice obligations, and the invoice that proves what you paid rather than what you were quoted.
+                        To track your own tools, keep one row per subscription with these six groups of fields.
                     </BlogText>
                     <BlogList
                         items={[
@@ -363,17 +379,8 @@ export default function SaasPriceIncreases2026TrackerPage() {
 
                     <BlogHeader>Respond with usage evidence, not a migration reflex</BlogHeader>
                     <BlogText>
-                        A price rise is not by itself a reason to leave. Strip duplicate and inactive seats through the supported process, right-size only after confirming which features and permissions you actually need, and check what your negotiated terms and notice periods already oblige. Alternatives get compared on migration, integration, security, support, training and exit cost, not on sticker price.
+                        A price rise alone isn&apos;t a reason to leave. Remove unused seats, right-size the plan, and check your notice and exit terms first. If a replacement still looks worth it, compare it on migration, support and exit cost as well as price.
                     </BlogText>
-                    <BlogList
-                        items={[
-                            "Remove duplicate, inactive or incorrectly assigned seats using the vendor's supported process.",
-                            "Right-size the plan only after confirming the features, permissions and data needed.",
-                            "Check negotiated discounts, committed usage, renewal notice and termination obligations.",
-                            "Compare alternatives on migration, integration, security, support, training and exit costs.",
-                            "Consider custom software only when requirements and total cost support it; custom code still needs hosting, maintenance and ownership.",
-                        ]}
-                    />
                     <BlogText>
                         Work the last point through properly rather than by instinct. Our{" "}
                         <Link href="/blog/build-vs-buy-software-2026-cost-comparison" className="text-cognac hover:underline font-medium">build versus buy comparison</Link>{" "}
@@ -399,7 +406,11 @@ export default function SaasPriceIncreases2026TrackerPage() {
 
                     <BlogHeader id="watchlist-updates">Watchlist updates</BlogHeader>
                     <BlogText>
-                        <strong>{reviewDate}.</strong> Added before-and-after plan prices, Webflow&apos;s bandwidth example
+                        <strong>{reviewDate}.</strong> Rechecked the Microsoft and Klaviyo sources, wrote the Webflow rollout
+                        dates in the past tense now that both have passed, and added the range of changes across all three vendors.
+                    </BlogText>
+                    <BlogText>
+                        <strong>November 27, 2026.</strong> Added before-and-after plan prices, Webflow&apos;s bandwidth example
                         and Klaviyo&apos;s legacy discount example. The dates in each section show when the vendor changes took effect.
                     </BlogText>
 
