@@ -1262,6 +1262,24 @@
         "registration": 25
       }
     },
+    "shopify-variant-limits": {
+      "vendor": "Shopify",
+      "label": "Variant and option limit per product",
+      "value": "up to 2,048 variants and 3 options per product",
+      "qualifier": "More needs a third-party app or line item properties; Plus stores can also use the Combined Listings app. No plan qualifier on the help page",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 90,
+      "source": "https://help.shopify.com/en/manual/products/variants/add-variants"
+    },
+    "shopify-checkout-customization-plans": {
+      "vendor": "Shopify",
+      "label": "Checkout customization by plan",
+      "value": "apps that customize the information, shipping and payment pages need Shopify Plus; apps that customize the Thank you and Order status pages work on Basic and higher",
+      "qualifier": "Checkout Branding API is Plus only. Standard checkout customizations are on all pages from Basic up",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 90,
+      "source": "https://help.shopify.com/en/manual/checkout-settings/customize-checkout-configurations/checkout-extensibility"
+    },
     "shopify-third-party-payment-fee": {
       "vendor": "Shopify",
       "label": "Third-party payment provider fee (not using Shopify Payments)",

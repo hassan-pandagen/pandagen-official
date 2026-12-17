@@ -364,7 +364,7 @@ export default function ShopifyHeadlessPage() {
                         lightweight JavaScript client for custom storefronts outside Hydrogen. The API is versioned, which means quarterly releases, upgrades and
                         things being removed. Put that in your maintenance plan, not in a footnote. If the choice is
                         still open between staying native, going headless or leaving the platform, work through our{" "}
-                        <Link href="/blog/shopify-vs-custom-website" className={inlineLinkClass}>Shopify and custom website decision framework</Link>.
+                        <Link href="/blog/shopify-vs-custom-website" className={inlineLinkClass}>Shopify vs custom website comparison</Link>.
                     </BlogText>
 
                     <BlogHeader>Which Shopify apps break when you go headless?</BlogHeader>
