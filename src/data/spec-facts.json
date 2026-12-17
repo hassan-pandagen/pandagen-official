@@ -162,7 +162,7 @@
       "label": "Basic site plan price",
       "value": "$15 a month",
       "qualifier": "USD; billed yearly, per site, plus tax; custom-domain Site plan without CMS. Monthly billing is recorded separately.",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-17",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -172,7 +172,7 @@
       "label": "Premium site plan price",
       "value": "$25 a month",
       "qualifier": "USD; base rate billed yearly, per site, plus tax; includes CMS. Usage tiers and extras can change the total.",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-17",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -182,7 +182,7 @@
       "label": "Team platform plan price",
       "value": "$2,500 a month",
       "qualifier": "USD; annual contract required. Includes a site and Workspace. Additional sites and extras must be agreed with Webflow sales; the included site does not require a separate Site plan charge",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-17",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -192,7 +192,7 @@
       "label": "Optimize add-on price",
       "value": "$299 a month",
       "qualifier": "billed yearly ($379 billed monthly) for 25,000 page views, rising with page views, and charged separately from the site plan",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-17",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -202,7 +202,7 @@
       "label": "Localize Essential price",
       "value": "$9 a month",
       "qualifier": "per added locale, billed yearly ($12 billed monthly), up to 3 added locales not counting the primary one. Localize Advanced is $29 a month per locale, up to 10",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-17",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -212,7 +212,7 @@
       "label": "Analyze add-on price",
       "value": "$9 a month",
       "qualifier": "priced by sessions, and charged separately from the site plan",
-      "verifiedAt": "2026-12-05",
+      "verifiedAt": "2026-12-17",
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
@@ -663,6 +663,34 @@
       "reviewDays": 60,
       "source": "https://webflow.com/pricing"
     },
+    "webflow-localize-advanced": {
+      "vendor": "Webflow",
+      "label": "Localize Advanced add-on price",
+      "value": "$29 a month",
+      "qualifier": "USD; priced by number of locales (1 to 10 locales added), 50,000 words a month. Localize Essential is $9 for 1 to 3 locales and 10,000 words",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 90,
+      "source": "https://webflow.com/pricing"
+    },
+    "webflow-basic-limits": {
+      "vendor": "Webflow",
+      "plan": "Basic",
+      "label": "Basic site plan limits",
+      "value": "300 static pages, 10 GB bandwidth and unlimited form submissions, with no CMS",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 90,
+      "source": "https://webflow.com/pricing"
+    },
+    "webflow-team-inclusions": {
+      "vendor": "Webflow",
+      "plan": "Team",
+      "label": "What the Team plan adds",
+      "value": "everything in Premium plus Webflow Localize with 2 locales included and AEO agents",
+      "qualifier": "Team is a Platform plan with an annual contract; more locales cost extra",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 90,
+      "source": "https://webflow.com/pricing"
+    },
     "webflow-partner-starting-prices": {
       "vendor": "Webflow",
       "plan": "Certified Partner directory",
@@ -896,7 +924,7 @@
       "vendor": "Sanity",
       "plan": "Growth",
       "label": "Growth plan price",
-      "value": "$15 per seat a month",
+      "value": "{seat:$} per seat a month",
       "amounts": { "seat": 15 },
       "qualifier": "up to 50 user seats, 25,000 documents, private datasets and 90 days of draft change history and 5 permission roles",
       "verifiedAt": "2026-12-16",
@@ -945,10 +973,10 @@
       "label": "StartUp first-term price",
       "value": "$2.99/mo",
       "qualifier": "prepaid for 12 months",
-      "verifiedAt": "2026-10-11",
+      "verifiedAt": "2026-12-15",
       "reviewDays": 30,
       "source": "https://www.siteground.com/web-hosting.htm",
-      "note": "US price shown on the vendor's own pricing page, read with a live fetch on 11 October 2026. Promotional prices change often."
+      "note": "US price checked on the vendor's StartUp plan. Promotional prices change often."
     },
     "siteground-startup-renewal": {
       "vendor": "SiteGround",
@@ -956,10 +984,10 @@
       "label": "StartUp renewal price",
       "value": "$17.99/mo",
       "qualifier": "the page says the plan renews at this rate",
-      "verifiedAt": "2026-10-11",
+      "verifiedAt": "2026-12-15",
       "reviewDays": 30,
       "source": "https://www.siteground.com/web-hosting.htm",
-      "note": "US price shown on the vendor's own pricing page, read with a live fetch on 11 October 2026. Promotional prices change often."
+      "note": "US price checked on the vendor's StartUp plan. Promotional prices change often."
     },
     "bluehost-starter-intro": {
       "vendor": "Bluehost",

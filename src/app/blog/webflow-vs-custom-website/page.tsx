@@ -1,6 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Code2, FileArchive, LayoutTemplate, Users } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -10,6 +10,7 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
+import { spec, asOf } from "@/data/spec-facts";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
@@ -20,10 +21,12 @@ const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 // 30 Nov 2026: checkpoint pass (crawled, not indexed since 29 Aug). This page is about the
 // team and the budget shape (editor seats, the Premium-to-Team plan jump); exports and the
 // exit steps live on the Webflow migration posts and are linked. Answer-first openers; refund
-// line per /terms. Webflow prices stay as dated in the table, not re-checked today.
-const title = "Webflow vs Custom Website: Which Fits Your Team and Budget";
+// line per /terms.
+// 17 Dec 2026: tothbot review. Prices re-read on webflow.com/pricing today (spec facts re-dated);
+// export wording now the register's (help.webflow.com blocks automated reads, so not re-read).
+const title = "Webflow vs Custom Website (2026): When to Stay, When to Build";
 const description =
-    "Keep Webflow while your designers like its editor and its features cover your customers. Go custom when customers need to book, pay or log in, or plan costs jump.";
+    "When should you move from Webflow to a custom website? Compare editing, plan costs and what it takes to add bookings, payments or customer logins.";
 
 export const dynamic = "force-static";
 
@@ -44,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-27",
-        modifiedTime: "2026-11-30",
+        modifiedTime: "2026-12-17",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/webflow-vs-custom-website")],
@@ -71,7 +74,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/webflow-vs-custom-website"),
             description,
             datePublished: "2026-03-27",
-            dateModified: "2026-11-30",
+            dateModified: "2026-12-17",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -92,7 +95,7 @@ const articleSchema = {
                 { "@type": "Thing", name: "Website migration", sameAs: ["https://en.wikipedia.org/wiki/Data_migration"] },
             ],
             wordCount: 2374,
-            timeRequired: "PT12M",
+            timeRequired: "PT10M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
         },
@@ -135,14 +138,16 @@ export default function WebflowVsCustomWebsitePage() {
                             Webflow vs Custom Website: <span className="italic text-cognac">Which Fits Your Team and Budget</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Keep Webflow while your designers like its visual editor and its features cover what customers
-                            need to do. Choose a custom website when customers need to book, pay or log in in ways Webflow
-                            makes hard, or when governance or localization would push you from Webflow&apos;s Premium plan
-                            to its Team plan. Decide on four things: who edits, what customers need, what you own, and who
-                            maintains it.
+                            The main difference is who runs and limits the system: Webflow runs the editor, hosting and
+                            updates and caps what you can change; a custom build has no cap, and you or your developer
+                            maintain it. Keep Webflow while your designers like its visual editor and its features cover
+                            what customers need to do. Choose a custom website when customers need to book, pay or log in
+                            in ways Webflow makes hard, or when governance or localization would push you from Premium to
+                            Team.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Page reviewed November 30, 2026. Webflow prices and limits are dated where they appear.
+                            Webflow plan and add-on prices checked on webflow.com/pricing December 17, 2026; code export
+                            and Starter limits from Webflow&apos;s docs, October 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -150,102 +155,98 @@ export default function WebflowVsCustomWebsitePage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="webflow-vs-custom-website" published="2026-03-27" readTime="7 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="webflow-vs-custom-website" published="2026-03-27" readTime="10 min read" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "Choose Webflow when visual production and a managed platform fit the required workflows.",
                                 "Optimize Webflow when the platform fits but the implementation is slow or difficult.",
-                                "Choose custom when required behavior, data, portability or release control justifies engineering ownership.",
+                                "Go custom when bookings, payments, logins, data or release control need more than Webflow allows.",
                                 "Price both options with the same scope and operating period.",
                             ]}
                         />
                     </section>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: Users, title: "People", body: "Who designs, edits, approves and operates the site?" },
-                            { icon: LayoutTemplate, title: "Workflow", body: "How do pages, CMS and campaigns ship?" },
-                            { icon: Code2, title: "Control", body: "Which experiences and integrations are required?" },
-                            { icon: FileArchive, title: "Exit", body: "What data, code, accounts and licenses move?" },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <BlogHeader>Four things that decide Webflow or custom</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Start with four practical questions. Can your staff update the site? Can customers complete the tasks you need? Who owns the code and accounts? What will hosting, support and future changes cost? Then compare the design and speed of the finished websites.
-                        </BlogText>
-                    </div>
+                    <BlogHeader id="dealbreakers">Webflow vs a custom website: the dealbreakers</BlogHeader>
+                    <BlogText>
+                        Each Webflow row comes from Webflow&apos;s own pages, with the date we checked it.
+                    </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[900px] border-collapse text-left text-sm">
+                        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Factor</th><th className="p-4">Webflow question</th><th className="p-4">Custom question</th></tr>
+                                <tr><th className="p-4">What to check</th><th className="p-4">Webflow</th><th className="p-4">Custom website</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Editing</td><td className="p-4">Do visual design and current editor roles fit the team?</td><td className="p-4">Which CMS and preview workflow will replace them?</td></tr>
-                                <tr><td className="p-4 font-bold">Requirements</td><td className="p-4">Can native features, code components or supported apps deliver the need?</td><td className="p-4">Does the requirement justify custom product work?</td></tr>
-                                <tr><td className="p-4 font-bold">Control</td><td className="p-4">Are platform access, export and provider boundaries acceptable?</td><td className="p-4">Who owns code, data, accounts, security and release?</td></tr>
-                                <tr><td className="p-4 font-bold">Running costs and support</td><td className="p-4">Do the plan, extra services and included support meet your needs?</td><td className="p-4">Who pays for hosting and services, and who keeps the code updated?</td></tr>
+                                <tr><td className="p-4 font-bold">Plan jump</td><td className="p-4">Premium {spec("webflow-premium-price").value}, then Team {spec("webflow-team-price").value} on an annual contract, with nothing in between (checked {asOf("webflow-team-price")})</td><td className="p-4">No plan tiers; more features are scoped work</td></tr>
+                                <tr><td className="p-4 font-bold">Code export</td><td className="p-4">{spec("webflow-code-export-scope").value} (checked {asOf("webflow-code-export-scope")})</td><td className="p-4">Your repository, CMS data and accounts</td></tr>
+                                <tr><td className="p-4 font-bold">Free Starter plan</td><td className="p-4">{spec("webflow-starter-limits").value} (lifetime form cap; checked {asOf("webflow-starter-limits")})</td><td className="p-4">No free tier; hosting is a running cost</td></tr>
+                                <tr><td className="p-4 font-bold">Ecommerce fee</td><td className="p-4">{spec("webflow-ecommerce-plan-prices").value} (checked {asOf("webflow-ecommerce-plan-prices")})</td><td className="p-4">Your payment provider&apos;s fees only</td></tr>
+                                <tr><td className="p-4 font-bold">Legacy Editor</td><td className="p-4">Removed August 4, 2026, per Webflow&apos;s deprecation FAQ; editors moved to client or limited seats</td><td className="p-4">The editor roles you specify</td></tr>
+                                <tr><td className="p-4 font-bold">App hosting</td><td className="p-4">Webflow Cloud runs {spec("webflow-cloud-frameworks").value}; DevLink: {spec("webflow-devlink-direction").value} (checked {asOf("webflow-cloud-frameworks")})</td><td className="p-4">Any framework on hosting you choose</td></tr>
+                                <tr><td className="p-4 font-bold">Hosting, security and code</td><td className="p-4">Webflow hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
                             </tbody>
                         </table>
                     </div>
 
-                    <InsightBox variant="info" label="How to read the four factors">
-                        Take them one at a time and note which way each one points. When three or four point the same
-                        way, that is the answer, and switching against it adds cost without solving anything. When they
-                        split evenly, look at which factor is moving fastest: a team about to grow, a content operation
-                        about to get busier or a set of requirements about to expand tells you where you will be in a
-                        year, which is the horizon the decision actually has to survive.
-                    </InsightBox>
+                    <BlogHeader id="cost-and-speed">How does Webflow compare to custom development on cost and speed?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            On cost, Webflow is {spec("webflow-premium-price").value} on Premium and{" "}
+                            {spec("webflow-team-price").value} on Team, billed yearly, while a custom website with us
+                            starts at a one-off $1,500, $3,500 or $5,000 depending on size, plus hosting and upkeep. On speed, neither has a
+                            fixed score: it depends on how each site is built. The cost and speed sections below give the
+                            detail.
+                        </BlogText>
+                    </div>
+
+                    <BlogHeader id="is-webflow-good">Is Webflow good?</BlogHeader>
+                    <BlogText>
+                        Yes, Webflow is good for design-led teams who want to change layouts themselves in the Webflow
+                        Designer and whose features fit its CMS, forms and supported apps. It gets expensive when you
+                        need Team-level governance or localization, and hard when customers need bookings, accounts or
+                        payments beyond what it supports.
+                    </BlogText>
 
                     <BlogHeader>Who can edit a Webflow site versus a custom one?</BlogHeader>
                     <BlogText>
-                        Webflow suits teams where designers want to change layouts themselves: its visual environment
+                        Webflow suits teams where designers want to change layouts themselves: the Webflow Designer
                         lets them build without handing every layout change to an engineer. Its current content-editor role can update copy, assets, CMS content and selected
                         page settings while protecting the site structure. A custom site can offer a structured CMS,
                         preview and reusable components, but layout changes may require development. Test the real
                         publishing workflow with the people who will use it.
                     </BlogText>
-
                     <BlogText>
-                        One dated change belongs in this factor rather than in a footnote. Webflow&apos;s{" "}
-                        <a href="https://help.webflow.com/hc/en-us/articles/48412420902675-Legacy-Editor-deprecation-FAQ" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">legacy Editor deprecation FAQ</a>
-                        confirms the legacy Editor and legacy Editor whitelabeling were removed on August 4, 2026, with
-                        existing legacy Editor users moved to a free client seat or a limited seat. If the people who publish your content have
-                        been using the legacy Editor, the workflow you are comparing against a custom CMS is the seat
-                        and role model rather than the one they used last year. Test the comparison against what they
-                        will actually be using. The wider sequence is in{" "}
+                        Webflow&apos;s{" "}
+                        <a href="https://help.webflow.com/hc/en-us/articles/48412420902675-Legacy-Editor-deprecation-FAQ" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">legacy Editor deprecation FAQ</a>{" "}
+                        says the legacy Editor and legacy Editor whitelabeling were removed on August 4, 2026, with
+                        existing legacy Editor users moved to a free client seat or a limited seat. If the people who
+                        publish your content used the legacy Editor, compare a custom CMS against the seat and role
+                        model they&apos;ll use now. The wider sequence is in{" "}
                         <Link href="/blog/webflow-user-accounts-sunset-date-2026" className="text-cognac hover:underline">our guide to the Webflow sunset dates</Link>.
                     </BlogText>
 
                     <BlogHeader>What can Webflow not integrate with?</BlogHeader>
                     <BlogText>
-                        Webflow connects to most marketing tools, but complex bookings, member areas, custom
-                        applications and deep CRM links are where it gets hard. List what you need first: forms, search,
-                        localization, ecommerce, membership, analytics, consent and CRM.
+                        Complex bookings, member areas, custom applications and deep CRM links are where Webflow gets
+                        hard. List what you need first: forms, search, localization, ecommerce, membership, analytics,
+                        consent and CRM.
                     </BlogText>
                     <BlogText>
-                        Webflow has native features,
-                        apps, custom code and React code components, but support and plan requirements differ. Custom code can implement more
-                        specific behavior, while transferring testing, security and maintenance responsibility. Where a
-                        requirement turns into application work instead of a page, it belongs under{" "}
+                        Webflow has native features, apps, custom code and React code components, but support and plan
+                        requirements differ. Custom code can implement more specific behavior, while transferring
+                        testing, security and maintenance responsibility. Where a requirement turns into application
+                        work instead of a page, it belongs under{" "}
                         <Link href="/services/custom-engineering" className="text-cognac hover:underline">custom engineering</Link>.
                     </BlogText>
 
-                    <BlogHeader>What Webflow&apos;s AI and app hosting change</BlogHeader>
+                    <BlogHeader id="webflow-cloud">Webflow Cloud vs traditional Webflow hosting</BlogHeader>
                     <BlogText>
-                        Webflow&apos;s plans now cover more than pages. As of 30 November 2026, its pricing page lists
-                        Webflow AI, an MCP server and Webflow Cloud app hosting on every site plan from the free
-                        Starter up, and AEO agents on the $2,500 Team plan. That narrows the gap with a custom build for
+                        Traditional Webflow hosting serves the pages you build in the Designer. Webflow Cloud hosts apps
+                        built in {spec("webflow-cloud-frameworks").value} (checked {asOf("webflow-cloud-frameworks")}).
+                        As of 30 November 2026, Webflow&apos;s pricing page listed Webflow AI, an MCP server and Webflow
+                        Cloud on every site plan from the free Starter up, and AEO agents on the{" "}
+                        {spec("webflow-team-price").value} Team plan (Team checked {asOf("webflow-team-inclusions")}). That narrows the gap with a custom build for
                         small app features and AI-assisted editing.
                     </BlogText>
                     <BlogText>
@@ -256,15 +257,14 @@ export default function WebflowVsCustomWebsitePage() {
 
                     <BlogHeader>Do you own your Webflow site, and can you export it?</BlogHeader>
                     <BlogText>
-                        You own your Webflow content, but you can&apos;t export a working site: paid Workspaces can
-                        export HTML, CSS, JavaScript and assets, and sites can move between Workspaces.
+                        You own your Webflow content, and Webflow&apos;s code export gives you{" "}
+                        {spec("webflow-code-export-scope").value} (checked {asOf("webflow-code-export-scope")}). So
+                        you can take the design and static pages, but CMS-driven pages, accounts and a store have to be
+                        rebuilt.
                     </BlogText>
                     <BlogText>
-                        The export is not a full portable application: current documentation
-                        excludes working CMS, ecommerce, User Accounts, localized content beyond the primary locale,
-                        forms, search, password protection and code components. A custom target should still define
-                        repository, accounts, data export, pre-existing code and third-party licenses in writing. We
-                        take the wider question apart in{" "}
+                        A custom target should still define repository, accounts, data export, pre-existing code and
+                        third-party licenses in writing. We take the wider question apart in{" "}
                         <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline">do you own your website</Link>, and
                         one dependency worth checking early is covered in our guide to the{" "}
                         <Link href="/blog/webflow-user-accounts-sunset-date-2026" className="text-cognac hover:underline">Webflow User Accounts timeline</Link>.
@@ -279,24 +279,13 @@ export default function WebflowVsCustomWebsitePage() {
 
                     <BlogHeader>What does Webflow cost over three years?</BlogHeader>
                     <BlogText>
-                        Webflow&apos;s three-year cost is its plan and add-ons plus the jump you hit when you need
-                        governance or localization, which is where the table below matters.
+                        Webflow costs {spec("webflow-premium-price").value} on Premium and{" "}
+                        {spec("webflow-team-price").value} on Team, billed yearly, with no plan in between. Over three
+                        years that&apos;s $900 on Premium or $90,000 on Team, before add-ons, seats and commerce fees.
                     </BlogText>
                     <BlogText>
-                        Reconcile the Website and
-                        Workspace plans, add-ons, external tools, commerce fees and internal time. Then calculate the custom alternative&apos;s design, migration, hosting,
-                        CMS, forms, email, database, search, monitoring, security, support and engineering. Free
-                        allowances are not a permanent commercial-cost promise. Our method for reconciling the platform
-                        side is in{" "}
-                        <Link href="/blog/webflow-true-cost" className="text-cognac hover:underline">building Webflow cost from the invoice</Link>, and
-                        the transition side is in{" "}
-                        <Link href="/blog/webflow-migration-cost" className="text-cognac hover:underline">what a Webflow migration involves</Link>.
-                    </BlogText>
-
-                    <BlogText>
-                        Most comparisons of this pair describe Webflow&apos;s cost as &quot;monthly subscription fees&quot;
-                        and stop there, which is not a number you can put in a budget. These are Webflow&apos;s published
-                        list prices, <strong>read from webflow.com/pricing on 5 August 2026</strong>, annual billing. The Starter, Basic, Premium and Team prices were rechecked on 30 November 2026:
+                        These are Webflow&apos;s published list prices in US dollars, per site, plus tax, read from
+                        webflow.com/pricing on December 17, 2026:
                     </BlogText>
                     <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border-collapse text-left text-sm">
@@ -308,76 +297,50 @@ export default function WebflowVsCustomWebsitePage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-600">
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Starter</td><td className="py-2 pr-4">Free</td><td className="py-2">webflow.io subdomain, 2 static pages, 1 GB bandwidth, 50 form submissions</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Basic</td><td className="py-2 pr-4">$15/mo</td><td className="py-2">Custom domain, 300 static pages, 10 GB bandwidth, no CMS</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Premium</td><td className="py-2 pr-4">$25/mo</td><td className="py-2">Adds Webflow CMS, selectable bandwidth, site search, code components</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4"><strong>Team</strong> (Platform plan)</td><td className="py-2 pr-4"><strong>$2,500/mo</strong></td><td className="py-2">Annual contract required. Includes a site and Workspace, Localize, AEO agents, publishing workflows and governance; additional sites and extras are quoted by Webflow</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Optimize add-on</td><td className="py-2 pr-4">$299/mo</td><td className="py-2">Scales on page views</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Analyze add-on</td><td className="py-2 pr-4">$9/mo</td><td className="py-2">Scales on sessions</td></tr>
-                                <tr><td className="py-2 pr-4">Localize</td><td className="py-2 pr-4">$9 or $29/mo</td><td className="py-2">$9 covers 1-3 locales, $29 covers 1-10</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Starter</td><td className="py-2 pr-4">Free</td><td className="py-2">{spec("webflow-starter-limits").value}</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Basic</td><td className="py-2 pr-4">{spec("webflow-basic-price").value}</td><td className="py-2">Custom domain, {spec("webflow-basic-limits").value}</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Premium</td><td className="py-2 pr-4">{spec("webflow-premium-price").value}</td><td className="py-2">Adds Webflow CMS, selectable bandwidth, site search, code components</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4"><strong>Team</strong> (Platform plan)</td><td className="py-2 pr-4"><strong>{spec("webflow-team-price").value}</strong></td><td className="py-2">Annual contract required. {spec("webflow-team-inclusions").value}; additional sites and extras are quoted by Webflow</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Optimize add-on</td><td className="py-2 pr-4">{spec("webflow-optimize-addon").value}</td><td className="py-2">Scales on page views</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Analyze add-on</td><td className="py-2 pr-4">{spec("webflow-analyze-addon").value}</td><td className="py-2">Scales on sessions</td></tr>
+                                <tr><td className="py-2 pr-4">Localize</td><td className="py-2 pr-4">{spec("webflow-localize-essential").value} or {spec("webflow-localize-advanced").value}</td><td className="py-2">Essential covers 1 to 3 locales, Advanced 1 to 10</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Team&apos;s price, annual contract and included site and Workspace were rechecked on November 30, 2026.
-                        Do not add a separate Site plan charge for the site included in that bundle.
+                        Don&apos;t add a separate Site plan charge for the site included in Team. The add-ons are priced
+                        on usage (page views for Optimize, sessions for Analyze, locale count for Localize), so a
+                        growing site&apos;s Webflow bill grows with it.
                     </BlogText>
                     <BlogText>
-                        Two things to take from that table rather than from the headline number. The jump that decides
-                        most comparisons is <strong>$25 to $2,500</strong>: there is no tier between Premium and Team, so
-                        the moment you need governance, publishing workflows or localization at scale, the platform line
-                        is no longer a rounding error in the comparison. And the add-ons are priced on usage (page views
-                        for Optimize, sessions for Analyze, locale count for Localize), so a growing site&apos;s Webflow
-                        bill grows with it, which is the opposite of how the fixed custom-build cost behaves after
-                        launch. Prices are per site and exclude tax. <strong>Re-check them before quoting: this table is
-                        dated on purpose.</strong>
+                        A custom build doesn&apos;t become free once it ships: hosting still meters bandwidth,
+                        functions and database rows, and someone has to keep the code updated. So the comparison is a
+                        predictable subscription with a ceiling on what you can change, against a variable engineering
+                        cost with no ceiling. Which is better depends on whether you have someone to do the changing.
+                        Our method for the platform side is in{" "}
+                        <Link href="/blog/webflow-true-cost" className="text-cognac hover:underline">building Webflow cost from the invoice</Link>, and
+                        the transition side is in{" "}
+                        <Link href="/blog/webflow-migration-cost" className="text-cognac hover:underline">what a Webflow migration involves</Link>.
+                        On the custom side, we cover{" "}
+                        <Link href="/blog/how-much-does-a-website-cost#is-1500-good" className="text-cognac hover:underline">whether $1,500 is a good price for a website</Link>.
                     </BlogText>
+
+                    <BlogHeader id="agency-prices">What Webflow agencies charge</BlogHeader>
                     <BlogText>
-                        The custom side behaves differently after launch, and it is worth stating precisely rather than
-                        as a win. <strong>A custom build does not become free once it ships.</strong> Hosting still
-                        meters bandwidth, function invocations and database rows, and the bill still moves with
-                        traffic. What changes is <em>what</em> you are metered on and who you pay: infrastructure you
-                        can price, move or re-architect, rather than a plan tier whose feature set and price are both
-                        set by one vendor. The Team-tier jump above has no equivalent on the custom side, because there
-                        is no tier to jump to; adding governance or another locale is engineering work you scope and
-                        schedule.
-                    </BlogText>
-                    <BlogText>
-                        That cuts both ways, which is the part most comparisons skip. Engineering work has to be
-                        bought, from staff or an agency, and if nobody owns the site after launch a custom build decays
-                        in ways a managed platform does not: dependencies age, security patches stop, and the cost
-                        arrives later as a rebuild, not monthly as a subscription. <strong>So the comparison isn&apos;t
-                        cheaper versus more expensive. It is a predictable subscription with a ceiling on what you
-                        can change, against a variable engineering cost with no ceiling on what you can change.</strong>{" "}
-                        Which is better depends on whether you have someone to do the changing.
-                    </BlogText>
-                    <BlogText>
-                        The custom side starts at a build price rather than a subscription, and the question people
-                        actually ask is whether the entry number is real. We answer that directly in{" "}
-                        <Link href="/blog/how-much-does-a-website-cost#is-1500-good" className="text-cognac hover:underline">whether $1,500 is a good price for a website</Link>,
-                        including what has to be true of the scope for it to be honest at that number.
-                    </BlogText>
-                    <BlogText>
-                        Check two ongoing costs before choosing. First, editor seats: count the people who
-                        need to log in and check how each option bills them, because a platform that charges per seat
-                        and an editor your developer hosts and maintains that does not will diverge as the team grows. Second, plan ceilings:
-                        managed plans commonly cap CMS items, form submissions and bandwidth, and a custom build moves
-                        those limits to the hosting and service contracts you choose.
-                        Neither option is unlimited. Know which ceiling you are buying and what happens when you reach
-                        it.
-                    </BlogText>
-                    <BlogText>
-                        Budget shape counts as much as budget size. A managed platform trades a low entry cost for a
-                        bill that never stops; a custom build trades a larger one-off cost for a smaller recurring one.
-                        If cash flow is tight this quarter, preferring the smaller monthly commitment is a legitimate
-                        business decision rather than a failure of nerve, and it is worth saying out loud in the
-                        comparison instead of being argued away by a spreadsheet.
+                        Webflow Certified Partners list a starting price on Webflow&apos;s partner directory. We read
+                        every listing in {asOf("webflow-partner-starting-prices")}:{" "}
+                        {spec("webflow-partner-starting-prices").value}. These are the minimum project prices partners
+                        report for themselves, not final quotes. To see where a quote you&apos;ve received sits among
+                        them, or to build a first- and second-year Webflow budget, use our free{" "}
+                        <Link href="/tools/website-cost-check" className="text-cognac hover:underline">Website Cost Check</Link>.
                     </BlogText>
 
                     <BlogHeader>What a custom build gives you that Webflow cannot</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Five controls, and every one of them is a control rather than an outcome. Custom code buys you the ability to decide the architecture, the providers and the release process. It does not buy speed, accessibility or maintainability, all of which still have to be designed, tested and paid for.
+                            Custom development gives you control over the architecture, the providers and the release
+                            process. It doesn&apos;t give you speed, accessibility or maintainability for free: those
+                            still have to be designed, tested and paid for.
                         </BlogText>
                     </div>
                     <BlogList
@@ -390,16 +353,11 @@ export default function WebflowVsCustomWebsitePage() {
                         ]}
                     />
                     <BlogText>
-                        Those are potential controls, not automatic outcomes. A custom site can still be slow,
-                        inaccessible, insecure, expensive or difficult to edit. Acceptance and operation must be
-                        designed and tested.
-                    </BlogText>
-                    <BlogText>
                         For a concrete example of a website connected to business operations, see our{" "}
                         <Link href="/work/a-step-above-medical" className="text-cognac hover:underline">A Step Above Medical training platform case study</Link>.
-                        We rebuilt its WordPress website with Next.js and Sanity and built a separate Supabase
-                        portal for classes, students, payments and certificates. If those operational workflows
-                        are what your business needs, our{" "}
+                        It isn&apos;t a Webflow move: we rebuilt its WordPress website with Next.js and Sanity and built
+                        a separate Supabase portal for classes, students, payments and certificates. If those
+                        operational workflows are what your business needs, our{" "}
                         <Link href="/services/backend-development" className="text-cognac hover:underline">backend development service</Link>{" "}
                         covers the database, access rules, integrations and admin screens to scope alongside the website.
                     </BlogText>
@@ -409,35 +367,29 @@ export default function WebflowVsCustomWebsitePage() {
                         Webflow isn&apos;t automatically slower than a custom site: it has no universal PageSpeed
                         ceiling, and custom code doesn&apos;t guarantee any score. Measure representative routes with field{" "}
                         <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">Core Web Vitals</Link>{" "}
-                        where available and repeated
-                        mobile and desktop lab tests. Google says Core Web Vitals support page experience, while
-                        relevance and other signals still matter. A faster implementation does not guarantee rankings.
+                        where available and repeated mobile and desktop lab tests.
                     </BlogText>
+
+                    <BlogHeader id="seo">Do Webflow sites rank better for SEO than custom builds?</BlogHeader>
                     <BlogText>
-                        If the move changes URLs, follow Google&apos;s site-move guidance: inventory URLs, keep them
-                        stable where practical, map relevant redirects, update internal links and canonicals, publish
-                        sitemaps and monitor Search Console. Rankings, indexing and timing remain controlled by search
-                        engines. We answer the underlying worry directly in{" "}
+                        No. Neither platform ranks better by itself: Google ranks pages on relevance and other signals,
+                        and Core Web Vitals are one part of page experience. What matters is how each site is built, and
+                        in a move, whether old URLs are kept or redirected. If the move changes URLs, follow Google&apos;s
+                        site-move guidance: inventory URLs, keep them stable where practical, map redirects, update
+                        internal links and canonicals, publish sitemaps and monitor Search Console. We answer the
+                        underlying worry in{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline">will migrating hurt my SEO</Link>.
                     </BlogText>
 
-                    <BlogHeader>Which businesses should stay on Webflow?</BlogHeader>
+                    <BlogHeader id="stay">Who should stay on Webflow</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Solo consultants and design-led agencies usually do well staying on Webflow; businesses that
-                            need product data, structured content at volume or a large catalogue usually need custom. The
-                            table below maps common business shapes to where they usually land. These are patterns, not
-                            rules.
+                            Solo consultants and design-led agencies usually do well staying on Webflow, when designers
+                            need direct visual control, the CMS fits, the features they need are supported and the
+                            current cost is acceptable. Choosing custom only because it sounds more modern isn&apos;t a
+                            business case.
                         </BlogText>
                     </div>
-                    <BlogList
-                        items={[
-                            "Webflow: visual marketing production is the main job and supported platform features cover the requirements.",
-                            "Webflow optimization: the platform fits, while the current implementation has measured problems.",
-                            "Hybrid: Webflow remains the marketing surface and custom systems handle bounded application workflows.",
-                            "Migrate to custom when what you need on portability, data, experience, integrations or release process has outgrown what the platform allows.",
-                        ]}
-                    />
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[900px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
@@ -453,19 +405,26 @@ export default function WebflowVsCustomWebsitePage() {
                         </table>
                     </div>
                     <BlogText>
-                        Those are patterns, not rules. A solo consultant with a technical background and serious search
-                        ambitions can reasonably choose custom, and an agency that values design velocity can reasonably
-                        stay on Webflow past the row that describes it. Decide from the four factors, not from the label
-                        on the business.
+                        These are patterns, not rules. A solo consultant with a technical background and serious search
+                        ambitions can reasonably choose custom, and an agency that values design speed can reasonably
+                        stay on Webflow past the row that describes it.
                     </BlogText>
 
-                    <BlogHeader>When Webflow is still the right choice</BlogHeader>
+                    <BlogHeader id="go-custom">Who should go custom</BlogHeader>
                     <BlogText>
-                        Webflow can be the better choice when designers need direct visual control, the CMS model fits,
-                        the required features are supported, current cost is acceptable, and the organization prefers
-                        managed hosting and platform operation. Choosing custom solely because it sounds more modern is
-                        not a business case.
+                        Go custom when the business runs on what happens after the page: bookings, payments, customer
+                        accounts and staff approvals. When those live in separate tools joined together, staff spend
+                        time keeping them in step.
                     </BlogText>
+                    <BlogList
+                        items={[
+                            "Customers need to book, pay or log in in ways Webflow makes hard.",
+                            "Governance or localization would move you from Premium to Team.",
+                            "The site must read product or app data, or hold a large structured catalogue.",
+                            "Someone will own the code after launch, in-house or through a care plan.",
+                            "Hybrid works too: Webflow stays the marketing site and custom systems handle bounded workflows.",
+                        ]}
+                    />
 
                     <BlogHeader>If you leave Webflow, what happens next?</BlogHeader>
                     <div data-speakable="true">
@@ -488,28 +447,28 @@ export default function WebflowVsCustomWebsitePage() {
                         <Link href="/services/webflow" className="text-cognac hover:underline">Webflow migration service</Link>{" "}
                         is built around that sequence, and the steps of the exit itself are covered in{" "}
                         <Link href="/blog/leaving-webflow-2026" className="text-cognac hover:underline">what leaving Webflow involves</Link>.
+                        The same questions apply to the other managed platforms in our{" "}
+                        <Link href="/blog/squarespace-vs-custom-website" className="text-cognac hover:underline">Squarespace vs custom website</Link>,{" "}
+                        <Link href="/blog/shopify-vs-custom-website" className="text-cognac hover:underline">Shopify vs custom website</Link> and{" "}
+                        <Link href="/blog/woocommerce-vs-custom-website" className="text-cognac hover:underline">WooCommerce vs custom website</Link> comparisons.
                     </BlogText>
 
-                    <BlogHeader>PandaCodeGen commercial and acceptance terms</BlogHeader>
+                    <BlogHeader>What a move to custom costs with us</BlogHeader>
                     <BlogText>
-                        Our custom builds start at $1,500 (Starter, up to 7 pages), $3,500 (Growth, 8 to 20 pages) and
-                        $5,000 (Scale). The price is fixed in writing, paid 30 percent when we start and 70 percent on
-                        delivery. If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
-                        it. Starter includes 15 days of free support after launch; Growth and Scale include 30.
+                        Our website tiers are Starter from $1,500 (up to 7 pages), Growth from $3,500 (8 to 20 pages)
+                        and Scale from $5,000 (more than 20 pages or a complex store), paid 30 percent when we start and
+                        70 percent at launch. Builds with bookings, payments and a portal start at $10,000 and are paid
+                        30/40/30, with the last 30 percent after a live booking test. Starter includes 15 days of free
+                        support after launch; Growth and Scale include 30. If we fail to deliver the signed scope, we
+                        refund 100% of the fees paid for it and start the refund within 4 to 5 business days.
                     </BlogText>
                     <BlogText>
-                        A 90-plus performance target must
-                        name representative pages, mobile and desktop profiles, three consecutive tests and a written
-                        remedy in the accepted project terms. The tiers and what sits inside each one are set out on
+                        A 90-plus performance target must name representative pages, mobile and desktop profiles, three
+                        consecutive tests and a written remedy in the accepted project terms. The tiers are set out on
                         our{" "}
                         <Link href="/pricing" className="text-cognac hover:underline">pricing page</Link>, and the wider
                         set of transition inputs is in{" "}
                         <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline">what drives migration cost</Link>.
-                    </BlogText>
-
-                    <BlogHeader>Webflow or custom: the deciding question</BlogHeader>
-                    <BlogText>
-                        Keep Webflow if your staff like the editor and it handles the work. Choose a custom build when you need features or connections that are difficult to deliver there, and the benefits justify the build and support costs. Agree those features and costs before starting.
                     </BlogText>
 
                     {postFAQs.length > 0 && (
@@ -518,13 +477,15 @@ export default function WebflowVsCustomWebsitePage() {
                         </>
                     )}
 
-                    <BlogHeader>When Webflow stops fitting the business</BlogHeader>
+                    <BlogHeader id="agent-readability">Where Webflow does well: agent readability</BlogHeader>
                     <BlogText>
-                        Webflow fits less well when the business runs on what happens after the page: bookings, payments, customer accounts and staff approvals. When those live in separate tools joined together, staff spend time keeping them in step, and customers notice when they drift apart.
+                        PageSpeed Insights reports an Agentic Browsing score for whether an assistant can read a page.
+                        On 29 August 2026 we ran it across nine sites on different platforms. Eight failed the
+                        accessibility-tree check; the webflow.com page we tested passed all three. That&apos;s one page,
+                        tested on one date, and a marketing site rather than a customer&apos;s build, so it says machine
+                        readability isn&apos;t a reason to leave Webflow, and nothing more.
                     </BlogText>
-                    <BlogText>
-                        A custom build puts the website and that system in one place. The <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">A Step Above Medical case study</Link> shows one: course pages, booking, payments and a staff portal. If you are moving off Webflow, see <Link href="/services/webflow" className="text-cognac hover:underline font-medium">Webflow migration</Link>.
-                    </BlogText>
+
                     <BlogHeader>Primary sources</BlogHeader>
                     <ul className="mb-12 space-y-3 text-sm text-stone-600">
                         {sources.map((source) => (
@@ -537,24 +498,7 @@ export default function WebflowVsCustomWebsitePage() {
                     </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <h2 className="mb-4 text-2xl font-bold text-white">Where Webflow does well: agent readability</h2>
-                <p className="mb-6 text-lg leading-relaxed text-stone-700">
-                    One place the comparison goes in Webflow&apos;s favour, and it is worth saying because most
-                    comparison articles never concede anything. PageSpeed Insights now reports an Agentic Browsing
-                    score covering whether an assistant can read a page: accessibility-tree structure, layout
-                    stability and an llms.txt file. On 29 August 2026 we ran it across nine sites on different
-                    platforms. Eight failed the accessibility-tree check. The one that passed everything, scoring
-                    3 of 3, was webflow.com.
-                </p>
-                <p className="mb-6 text-lg leading-relaxed text-stone-700">
-                    That is one page, not a survey, and a marketing site, not a customer&apos;s build.
-                    But it is a fair indication that Webflow&apos;s output is semantically respectable, and that
-                    machine readability is not the reason to leave it. The reasons to consider leaving are the ones
-                    covered above: cost at scale, what you own, and what happens when a feature you depend on is
-                    retired. Choose on those, not on a score Webflow does well at.
-                </p>
-
-                <h2 className="mb-3 font-serif text-3xl">Get a Webflow fit and migration plan</h2>
+                        <h2 className="mb-3 font-serif text-3xl">Get a Webflow fit and migration plan</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             We will compare staying, optimizing, using a hybrid and migrating against one requirement
                             set. Extra features and pages can be discussed after the inventory.

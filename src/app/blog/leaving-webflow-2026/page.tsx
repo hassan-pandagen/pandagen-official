@@ -704,7 +704,7 @@ export default function LeavingWebflow2026Page() {
                     <section className="mb-10 mt-10">
                         <h2 className="text-xl font-bold text-stone-900 mb-3">Related Reading</h2>
                         <p className="text-stone-700 leading-relaxed">
-                            Compare current recurring inputs in the <Link href="/blog/webflow-true-cost" className="text-cognac hover:underline font-medium">Webflow true-cost guide</Link>, review scope drivers in the <Link href="/blog/webflow-migration-cost" className="text-cognac hover:underline font-medium">Webflow migration cost guide</Link>, or see the <Link href="/services/webflow" className="text-cognac hover:underline font-medium">Webflow migration service</Link> for the delivery framework.
+                            Compare current recurring inputs in the <Link href="/blog/webflow-true-cost" className="text-cognac hover:underline font-medium">Webflow true-cost guide</Link>, review scope drivers in the <Link href="/blog/webflow-migration-cost" className="text-cognac hover:underline font-medium">Webflow migration cost guide</Link>, decide whether to stay at all with our <Link href="/blog/webflow-vs-custom-website" className="text-cognac hover:underline font-medium">Webflow vs custom website comparison</Link>, or see the <Link href="/services/webflow" className="text-cognac hover:underline font-medium">Webflow migration service</Link> for the delivery framework.
                         </p>
                     </section>
 
