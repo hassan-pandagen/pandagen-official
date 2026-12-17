@@ -274,7 +274,7 @@ export default function IsSquarespaceBadForSEOPage() {
                         <BlogText>
                             <Link href="/services/wix" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wix</Link> exposes more technical SEO control than Squarespace on three specific things: editing
                             robots.txt, editing the structured data the platform generates, and importing redirects from a
-                            file. Squarespace exposes none of the three. That answers the capability question, and it does
+                            file. Squarespace documents none of the three. That answers the capability question, and it does
                             not answer the platform question, because a control you will never open is worth nothing.
                         </BlogText>
                     </div>
@@ -295,7 +295,7 @@ export default function IsSquarespaceBadForSEOPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
                                     <td className="p-4 font-semibold">robots.txt</td>
-                                    <td className="p-4">Generated, not editable. Two checkboxes under Settings, Crawlers</td>
+                                    <td className="p-4">Generated. The only documented controls are two checkboxes under Settings, Crawlers</td>
                                     <td className="p-4">Editable through the Robots.txt Editor in the SEO &amp; GEO dashboard</td>
                                 </tr>
                                 <tr>

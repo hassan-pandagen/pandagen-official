@@ -218,14 +218,14 @@ export default function SquarespaceVsCustomWebsitePage() {
                     </BlogText>
                     <BlogList
                         items={[
-                            "Crawler rules change through Squarespace's settings, such as the checkbox that blocks known AI crawlers.",
+                            "Crawler rules: changes go through Squarespace's settings, such as the checkbox that blocks known AI crawlers.",
                             `Structured data: Squarespace outputs ${spec("squarespace-structured-data").value}. You can add markup through code injection, but you can't stop Squarespace's own from being output.`,
                             "URL mappings can be pasted in bulk and collection patterns can reduce repetition. Budget for creating and testing the redirect map; the effort depends on URL patterns and exceptions.",
                             `The export is ${spec("squarespace-export-scope").value}. Style settings and custom CSS don't export either.`,
                         ]}
                     />
                     <BlogText>
-                        Read that list against what you need. A 40-page marketing site that isn&apos;t moving and
+                        Read that list against what you need. In our judgment, a 40-page marketing site that isn&apos;t moving and
                         doesn&apos;t need schema beyond what the platform outputs isn&apos;t held back by any of the four.
                         A site with a large URL history, a requirement for specific structured data, or a plan to leave
                         later is held back by all of them.
@@ -237,16 +237,33 @@ export default function SquarespaceVsCustomWebsitePage() {
                         storefront API, a partial export, structured data you can&apos;t remove, and a redesign that
                         means restyling pages on version 7.1 instead of switching templates. Add-ons such as scheduling,
                         email campaigns and member areas also come with their own bills. If you&apos;re thinking of
-                        leaving Squarespace, check which of these blocks something you actually need.
+                        leaving Squarespace, check which of these blocks something you actually need. (Squarespace
+                        docs checked October and December 2026.)
                     </BlogText>
 
                     <BlogHeader id="is-squarespace-good">Is Squarespace good? The pros and cons</BlogHeader>
                     <BlogText>
                         Yes, Squarespace is good for a business whose pages, blog and supported commerce fit its editor,
-                        and that wants one company to run hosting and updates. The pros are one editor for pages and
-                        content, managed hosting and platform updates you don&apos;t have to schedule. The cons are the
-                        limits in the section above and the add-on bills.
+                        and that wants one company to run hosting and updates.
                     </BlogText>
+                    <BlogText><strong>Pros</strong></BlogText>
+                    <BlogList
+                        items={[
+                            "One editor for pages, blog and content.",
+                            "Hosting included in the plan.",
+                            "Platform updates you don't have to schedule.",
+                        ]}
+                    />
+                    <BlogText><strong>Cons</strong></BlogText>
+                    <BlogList
+                        items={[
+                            "No content, page or storefront API.",
+                            "A partial site export.",
+                            "Structured data you can't edit or remove.",
+                            "Redesigns on version 7.1 mean restyling pages, not switching templates.",
+                            "Add-ons such as scheduling and email campaigns billed separately.",
+                        ]}
+                    />
 
                     <BlogHeader>Compare the actual editing workflow</BlogHeader>
                     <BlogText>
