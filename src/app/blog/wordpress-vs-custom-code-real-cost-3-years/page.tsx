@@ -1,6 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Braces, Calculator, FileSpreadsheet, Scale, Workflow } from "lucide-react";
+import { ArrowLeft, ArrowRight, Scale } from "lucide-react";
+import { asOf } from "@/data/spec-facts";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -17,7 +18,7 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "wordpress-vs-custom-code-real-cost-3-years";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "WordPress vs Custom Code: A 3-Year Cost Model for 2026";
+const title = "WordPress vs Custom Website Cost (2026): A 3-Year Model";
 const description =
     "Compare WordPress and custom code over three years with editable inputs for build, migration, hosting, software, labor, maintenance and exit.";
 
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-02-20",
-        modifiedTime: "2026-11-09",
+        modifiedTime: "2026-12-18",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wordpress-vs-custom-code-real-cost-3-years")],
@@ -54,6 +55,7 @@ const sources = [
     { name: "WordPress export documentation", url: "https://wordpress.org/documentation/article/tools-export-screen/" },
     { name: "Next.js deployment documentation", url: "https://nextjs.org/docs/app/getting-started/deploying" },
     { name: "Vercel current pricing", url: "https://vercel.com/pricing" },
+    { name: "Vercel Pro plan", url: "https://vercel.com/docs/plans/pro-plan" },
 ];
 
 const articleSchema = {
@@ -66,7 +68,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/wordpress-vs-custom-code-real-cost-3-years"),
             description,
             datePublished: "2026-02-20",
-            dateModified: "2026-11-09",
+            dateModified: "2026-12-18",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -130,23 +132,28 @@ export default function WordPressVsCustomCostPage() {
                             WordPress vs Custom Code: <span className="italic text-cognac">Model Both Honestly</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Compare what you actually pay and the time your staff spend running the site. Include hosting, subscriptions, support and repeated manual work, then compare a custom build that covers the same jobs. The worksheet below helps you calculate both options over three years.
+                            The main difference between WordPress and a custom website over three years is who does the upkeep, not the build price. In our worked example for a 15-page site, WordPress totals $4,550 to $12,600 and a custom build $7,820 to $13,100, so the ranges overlap. Your own invoices and hours decide which is cheaper.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Platform and commercial references checked October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Worked example and our prices updated December 18, 2026; Vercel prices from our register, checked {asOf("vercel-pro-price")}.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="wordpress-vs-custom-code-real-cost-3-years" />
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="wordpress-vs-custom-code-real-cost-3-years" published="2026-02-20" readTime="15 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="wordpress-vs-custom-code-real-cost-3-years" published="2026-02-20" readTime="13 min read" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <p className="mb-4 leading-relaxed text-stone-700">
-                            Compare keeping and repairing WordPress with a complete custom replacement over the same
-                            three years. Include the build, provider bills and the hours somebody spends running each.
-                            The worked example below shows where the totals overlap; your own quotes decide which wins.
+                            Compare keeping and repairing WordPress with a custom website that does the same jobs, over the
+                            same three years. Include the build, provider bills and the hours somebody spends running each.
+                            Choosing a platform rather than pricing one? See our comparisons of{" "}
+                            <Link href="/blog/shopify-vs-custom-website" className="text-cognac hover:underline">Shopify vs a custom website</Link>,{" "}
+                            <Link href="/blog/woocommerce-vs-custom-website" className="text-cognac hover:underline">WooCommerce vs custom</Link>,{" "}
+                            <Link href="/blog/squarespace-vs-custom-website" className="text-cognac hover:underline">Squarespace vs custom</Link>,{" "}
+                            <Link href="/blog/webflow-vs-custom-website" className="text-cognac hover:underline">Webflow vs custom</Link> and{" "}
+                            <Link href="/blog/wix-vs-custom-website" className="text-cognac hover:underline">Wix vs custom</Link>.
                         </p>
                         <BlogList
                             items={[
@@ -165,21 +172,6 @@ export default function WordPressVsCustomCostPage() {
                         and internal time on both sides. If the case is new capability, budget for that capability openly.
                     </InsightBox>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: FileSpreadsheet, title: "Inputs", body: "Invoices, quotes, labor, demand and roadmap." },
-                            { icon: Workflow, title: "Capability", body: "Same journeys, data and operational outcomes." },
-                            { icon: Braces, title: "Ongoing care", body: "Software updates, service bills, support and ownership." },
-                            { icon: Calculator, title: "Scenarios", body: "Low, expected and high with visible formulas." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
                     <BlogHeader id="define">Define both options</BlogHeader>
                     <BlogText>
                         WordPress may mean shared or managed hosting, a custom theme or builder, a set of plugins and
@@ -189,13 +181,13 @@ export default function WordPressVsCustomCostPage() {
                         architectural version of this comparison, see{" "}
                         <Link href="/blog/wordpress-vs-nextjs" className="text-cognac hover:underline">WordPress compared with Next.js</Link>{" "}
                         and{" "}
-                        <Link href="/blog/cloudflare-emdash-wordpress-replacement" className="text-cognac hover:underline">what Cloudflare built as a WordPress replacement</Link>.
+                        <Link href="/blog/cloudflare-emdash-wordpress-replacement" className="text-cognac hover:underline">whether Cloudflare EmDash replaces WordPress</Link>.
                     </BlogText>
 
                     <BlogHeader id="requirements">Freeze a shared capability baseline</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Fix what both options have to deliver before you price either one, because the misleading comparisons we get asked to referee are nearly always two quotes that were never for the same thing. Six areas make up the baseline. If a custom scope quietly drops a capability a WordPress plugin currently supplies, the lower number is not a saving, it is a smaller project.
+                            Fix what both options have to deliver before you price either one, so the two quotes are for the same thing. Six areas make up the baseline. If a custom scope drops a capability a WordPress plugin supplies today, the lower number is a smaller project, not a saving. If WordPress includes features the business no longer needs, remove them from both.
                         </BlogText>
                     </div>
                     <BlogList
@@ -208,11 +200,6 @@ export default function WordPressVsCustomCostPage() {
                             "Repository, data, domain, provider and documentation handoff",
                         ]}
                     />
-                    <BlogText>
-                        If custom scope omits a capability currently supplied by a WordPress plugin, the lower price is
-                        not the same thing compared fairly. If WordPress includes features the business no longer needs, remove
-                        them from both scenarios.
-                    </BlogText>
 
                     <BlogQuote>
                         There is no single three-year total for either option. There is only your invoices, your internal hours, and the service level you actually need.
@@ -279,16 +266,14 @@ export default function WordPressVsCustomCostPage() {
                     />
                     <BlogText>
                         Two of those lines are easy to underestimate. Our notes on{" "}
-                        <Link href="/blog/how-to-fix-slow-wordpress" className="text-cognac hover:underline">how plugins affect front-end performance</Link>{" "}
-                        and on{" "}
                         <Link href="/blog/how-to-fix-slow-wordpress" className="text-cognac hover:underline">diagnosing a slow WordPress site</Link>{" "}
                         show where the hours usually go.
                     </BlogText>
 
-                    <BlogHeader id="invoices">Collect the recurring invoices first</BlogHeader>
+                    <BlogHeader id="invoices">How much does WordPress maintenance cost?</BlogHeader>
                     <BlogText>
-                        Start the WordPress column with what you already pay, because the real number is rarely the one
-                        people quote from memory. Pull the last twelve months of invoices and renewal notices and sort
+                        Your WordPress maintenance cost is what the last twelve months of invoices add up to, plus the
+                        hours someone spends on updates and fixes; the number people quote from memory is usually lower. Pull the last twelve months of invoices and renewal notices and sort
                         them into six groups. Work from what was billed, not from the list of installed plugins: the
                         lines that get forgotten are the annual renewals and the support retainer that has been
                         running since launch.
@@ -308,6 +293,23 @@ export default function WordPressVsCustomCostPage() {
                         usage-based plan, so the invoice wins. For every line, note who is billed, when it renews, how
                         much of it you actually use, what depends on it, and what breaks if you cancel it.
                     </BlogText>
+
+                    <p className="mb-2 mt-6 font-bold text-charcoal">Cost lines people forget</p>
+                    <div className="my-4 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Line</th><th className="p-4">Who pays</th><th className="p-4">What to check</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Annual theme and plugin renewals</td><td className="p-4">Whoever bought the licence, often on a personal card</td><td className="p-4">The licence is in the business&apos;s name</td></tr>
+                                <tr><td className="p-4 font-bold">Support retainer running since launch</td><td className="p-4">Monthly, to an agency or freelancer</td><td className="p-4">What it still covers</td></tr>
+                                <tr><td className="p-4 font-bold">Staging site and backups</td><td className="p-4">Bundled with hosting, or a plugin</td><td className="p-4">Someone has tested a restore</td></tr>
+                                <tr><td className="p-4 font-bold">Domain and email</td><td className="p-4">The registrar and the email provider</td><td className="p-4">The domain is registered to the business</td></tr>
+                                <tr><td className="p-4 font-bold">Custom side: framework and package upgrades</td><td className="p-4">Developer hours or a care plan</td><td className="p-4">Who runs them, and how often</td></tr>
+                                <tr><td className="p-4 font-bold">Custom side: email sending, search, monitoring</td><td className="p-4">Each provider</td><td className="p-4">The accounts are in your name</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
 
                     <BlogHeader id="custom-inputs">Custom-code inputs</BlogHeader>
                     <div data-speakable="true">
@@ -354,9 +356,15 @@ export default function WordPressVsCustomCostPage() {
                             in-house spending a couple of hours a month on the site either way.
                         </BlogText>
                         <BlogText>
-                        This scenario uses Vercel Pro for the custom site, starting at $20 a month: $720 over 36 months before overages, additional paid seats or taxes. Vercel Hobby is restricted to personal, non-commercial use. That is a Vercel plan rule, not a minimum price for every custom website or hosting provider. See <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Vercel pricing</a> and its <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Hobby terms</a>.
+                        This scenario uses Vercel Pro for the custom site, $20 a month (checked {asOf("vercel-pro-price")}): $720 over 36 months before overages, additional paid seats or taxes. Vercel Hobby is restricted to personal, non-commercial use. That is a Vercel plan rule, not a minimum price for every custom website or hosting provider. See <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Vercel pricing</a> and its <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Hobby terms</a>.
                     </BlogText>
 
+                        <BlogText>
+                            The WordPress build, hosting and plugin ranges are our constructed inputs, not market data.
+                            The custom column assumes $0 for plugins and licences, a CMS on a free allowance and no paid
+                            email, search or monitoring services; add those if your build uses them. A 15-page site sits
+                            inside our Growth tier (8 to 20 pages).
+                        </BlogText>
                         <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                             <table className="w-full min-w-[34rem] border-collapse text-sm">
                                 <caption className="sr-only">
@@ -397,7 +405,7 @@ export default function WordPressVsCustomCostPage() {
                         </BlogText>
 
                         <BlogText>
-                        Internal time alone totals <strong>$3,600</strong>: 2 hours each month, at $50 an hour, for 36 months. That is more than the illustrative custom build fee. The upper external-maintenance allowance is $4,500 for either platform; replace it with actual quotes for the same tasks. Track the actual hours before comparing totals, and separate content work from technical maintenance so the same work appears once in each column.
+                        Internal time alone totals <strong>$3,600</strong>: 2 hours each month, at $50 an hour, for 36 months. That is more than the illustrative custom build fee. Each hour a month adds $1,800 over three years. At 1 hour a month the totals are $2,750 to $10,800 for WordPress and $6,020 to $11,300 for custom; at 4 hours they are $8,150 to $16,200 and $11,420 to $16,700. The upper external-maintenance allowance is $4,500 for either platform; replace it with actual quotes for the same tasks. Track the actual hours before comparing totals, and separate content work from technical maintenance so the same work appears once in each column.
                     </BlogText>
 
                         <InsightBox variant="info" label="What this example assumes">
@@ -410,6 +418,12 @@ export default function WordPressVsCustomCostPage() {
                         </InsightBox>
 
                         <BlogText>
+                            Why does outsourced maintenance show $1,500 to $4,500 when our Website Care &amp; SEO Plan
+                            starts at $500 a month ($18,000 over 36 months)? They aren&apos;t the same purchase. The table
+                            line is updates and fixes only; the plan also includes hosting, support, 2 developer hours, 4
+                            blog posts a month and on-page SEO. Compare it with what you pay separately for those today.
+                        </BlogText>
+                        <BlogText>
                             Run it with your own numbers before deciding. The inputs that move the answer most are the
                             build price, the internal hourly rate and how many hours the site really takes each month.
                             If you have never measured that last one, it is the first thing to go and measure, because
@@ -419,27 +433,17 @@ export default function WordPressVsCustomCostPage() {
 
                     <BlogHeader id="incidents">Security and incident scenarios</BlogHeader>
                     <BlogText>
-                        Do not claim custom code has no database, plugins or attack surface. Compare actual components,
-                        privileges, patch ownership, secret management, logging, backups and response. Base incident
-                        costs on the organization&apos;s history or an approved risk method, not a generic hack-cost
-                        average.
-                    </BlogText>
-                    <BlogText>
-                        For incidents you&apos;ve already had, write down the hours spent responding, what outside help
-                        invoiced, how long the site was down, the transactions that failed, what recovering the data
-                        took, the extra support load, any legal review and who you had to notify. Keep possible future
-                        incidents in a separately labelled contingency line. For the exposure behind that line on a
-                        WordPress site, read our review of{" "}
+                        Custom code still has dependencies, data and an attack surface, so compare actual components and
+                        who patches them, and base incident costs on your own history. For the WordPress side, read our
+                        review of{" "}
                         <Link href="/blog/wordpress-ai-security-risk-2026" className="text-cognac hover:underline">WordPress security risk in 2026</Link>.
                     </BlogText>
 
                     <BlogHeader id="performance">Performance and business effect</BlogHeader>
                     <BlogText>
-                        Measure representative routes under comparable conditions and use field{" "}
+                        Test the same pages on both options under the same conditions, using field{" "}
                         <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">Core Web Vitals</Link>{" "}
-                        where available. If performance work is released, join the affected cohorts with business events and
-                        control for other changes where possible. Do not count a public conversion statistic as the
-                        site&apos;s lost revenue or assume a framework creates the gain.
+                        where available. Don&apos;t count a public conversion statistic as your site&apos;s lost revenue.
                     </BlogText>
 
                     <BlogHeader id="payback">Payback and break-even</BlogHeader>
@@ -512,10 +516,11 @@ export default function WordPressVsCustomCostPage() {
                         <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline">do you own your website</Link>.
                     </BlogText>
 
-                    <BlogHeader id="three-options">Price three options, not two</BlogHeader>
+                    <BlogHeader id="three-options">WordPress vs custom code: which should you pay for?</BlogHeader>
                     <BlogText>
-                        &ldquo;WordPress or custom&rdquo; hides a third choice: fixing the site you
-                        have without leaving WordPress. Put all three through the same model, with the same inputs.
+                        Pay for the option that fixes the measured problem. Maintain WordPress properly if the site
+                        works, rebuild within WordPress if the theme or plugins are the problem, and move to custom code
+                        when WordPress can&apos;t do what the business needs. Put all three through the same model.
                     </BlogText>
                     <BlogList
                         items={[
@@ -533,16 +538,16 @@ export default function WordPressVsCustomCostPage() {
                         before you price a rebuild.
                     </BlogText>
 
-                    <BlogHeader id="choose-wordpress">When WordPress may win</BlogHeader>
+                    <BlogHeader id="choose-wordpress">Is WordPress good?</BlogHeader>
                     <BlogText>
-                        WordPress may be the lower-risk and lower-cost choice when the current workflows fit, maintained
+                        Yes, for many sites. WordPress is the lower-risk and lower-cost choice when the current workflows fit, maintained
                         extensions cover required capability, the team is effective with the editor and measured
                         problems can be repaired. Mature niche features may be expensive to reproduce responsibly.
                     </BlogText>
 
-                    <BlogHeader id="choose-custom">When custom may win</BlogHeader>
+                    <BlogHeader id="choose-custom">What are the disadvantages of WordPress?</BlogHeader>
                     <BlogText>
-                        A custom build can make sense when staff keep copying information between systems, plugins cannot follow your business rules, or recurring workarounds cost more than fixing the underlying problem. Include moving your content, training, hosting and ongoing maintenance in the comparison. The transition line item is broken down in{" "}
+                        The main disadvantages of WordPress show up as upkeep: plugin updates and renewals, compatibility checks after each update, and plugins that can&apos;t follow your business rules. A custom build can make sense when staff keep copying information between systems, plugins cannot follow your business rules, or recurring workarounds cost more than fixing the underlying problem. Include moving your content, training, hosting and ongoing maintenance in the comparison. The transition line item is broken down in{" "}
                         <Link href="/blog/wordpress-migration-cost" className="text-cognac hover:underline">WordPress migration cost</Link>{" "}
                         and{" "}
                         <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline">what drives migration cost</Link>, and
@@ -550,13 +555,15 @@ export default function WordPressVsCustomCostPage() {
                         <Link href="/services/wordpress-migration" className="text-cognac hover:underline">WordPress migration service</Link>.
                     </BlogText>
 
-                    <BlogHeader id="terms">PandaCodeGen as one quote input</BlogHeader>
+                    <BlogHeader id="terms">What a custom website costs with us</BlogHeader>
                     <BlogText>
-                        PandaCodeGen planning tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale,
-                        with custom work scoped separately. A common payment option is 30 percent at onboarding and 70 percent
-                        on delivery. Use your written quote as the input and compare it with an equivalent
-                        WordPress option covering the same work. These starting tiers do not prove three-year savings. The tier
-                        detail sits on our{" "}
+                        PandaCodeGen&apos;s website tiers are Starter from $1,500 (up to 7 pages), Growth from $3,500 (8
+                        to 20 pages) and Scale from $5,000 (more than 20 pages or a complex store), paid 30 percent at
+                        onboarding and 70 percent at launch. Builds with bookings, payments and a portal start at
+                        $10,000 and are paid 30/40/30, with the last 30 percent after a live booking test. If we fail to
+                        deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to
+                        5 business days. Use your written quote as the input, compared with a WordPress option covering
+                        the same work. The tier detail is on our{" "}
                         <Link href="/pricing" className="text-cognac hover:underline">pricing page</Link>, and{" "}
                         <Link href="/work" className="text-cognac hover:underline">our project work</Link>{" "}
                         shows the kind of scope those tiers describe.

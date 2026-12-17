@@ -1932,16 +1932,16 @@ export const blogPosts: BlogPost[] = [
     id: "wordpress-vs-custom-code-real-cost-3-years",
     cardStat: "3 years",
     cardStatLabel: "Editable inputs and like-for-like scope",
-    title: "WordPress vs Custom Code: A 3-Year Cost Model for 2026",
+    title: "WordPress vs Custom Website Cost (2026): A 3-Year Model",
     excerpt: "Compare WordPress and custom code with editable inputs for build, migration, providers, software, labor, maintenance, incidents, roadmap and exit.",
     category: "Pricing",
-    readTime: "15 min",
+    readTime: "13 min",
     date: "Feb 20",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'cost',
-    lastModified: "2026-11-09",
+    lastModified: "2026-12-18",
     faqs: [
       { question: "What is the total cost of WordPress over three years?", answer: "Calculate it from actual hosting, software, support and incident invoices plus internal operating labor, planned roadmap work and any exit work inside the period. There is no representative total for every WordPress business site." },
       { question: "Is a custom website cheaper than WordPress long term?", answer: "Sometimes, but not automatically. Compare the same capabilities, demand, service level and period. Include custom build and migration, providers, dependencies, releases, support, internal labor and exit. Publish payback only when the inputs are visible and verified." },
@@ -1949,7 +1949,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Does WordPress cost more than Wix or Squarespace?", answer: "There is no universal ordering. Compare current plans, add-ons, software, services, internal work, required features, change cost, portability and support under the same three-year assumptions." },
       { question: "How should security incidents be modeled?", answer: "Use the organization's incident history or an approved risk method for each architecture. Include response labor, external invoices, downtime, recovery, support and legal or notification work where relevant. Custom code also has dependencies, data, providers and an attack surface." },
       { question: "Is WordPress still worth it in 2026?", answer: "Yes when its editorial workflow and maintained capabilities fit, measured quality is acceptable or repairable, and the team can own updates, security and operations. Migration is worth pricing when verified constraints and a complete target plan justify its added cost and risk." },
-      { question: "What is the best alternative to WordPress?", answer: "There is no universal best alternative. Compare optimizing in place, a WordPress rebuild, headless WordPress and a different custom or managed platform against the same content, features, data, quality, ownership and operating requirements." },
+      { question: "What is the best alternative to WordPress?", answer: "It depends on what is wrong with WordPress. A slow or messy site is often fixed by a better WordPress build; a content site may suit a headless CMS with Next.js; a store may suit Shopify or a custom store. Compare each against the same content, features, ownership and running costs." },
     ]
   },
   {
