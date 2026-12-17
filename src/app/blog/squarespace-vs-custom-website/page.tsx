@@ -476,7 +476,7 @@ export default function SquarespaceVsCustomWebsitePage() {
                     <BlogQuote>
                         Honestly, it&apos;s kind of baffling that there&apos;s still no option to have separate versions for desktop and mobile. Every time I finish something on desktop and then switch to mobile to tweak it for a better experience, everything shifts—settings change, the layout breaks. It&apos;s really frustrating. I&apos;ve seen platforms with way fewer resources handle this better and actually offer that flexibility.
                     </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/Gabsnmaia</strong> · r/squarespace · Apr 30, 2026 · 17 upvotes · <a href="https://www.reddit.com/r/squarespace/comments/1szxt8p/why_cant_we_customize_desktop_and_mobile/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/Gabsnmaia</strong> · r/squarespace · Apr 30, 2026 · 18 upvotes · <a href="https://www.reddit.com/r/squarespace/comments/1szxt8p/why_cant_we_customize_desktop_and_mobile/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
 
                     <BlogHeader id="cost-with-us">What a move to custom costs with us</BlogHeader>
                     <BlogText>
