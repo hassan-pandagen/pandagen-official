@@ -346,7 +346,8 @@
     "core-web-vitals-explained",
     "google-algorithm-updates",
     "will-migrating-hurt-my-seo",
-    "webflow-true-cost"
+    "webflow-true-cost",
+    "webflow-vs-custom-website"
   ],
   "lovable-site-not-showing-on-google": [
     "why-competitor-outranks-you",
@@ -561,6 +562,7 @@
     "wix-vs-custom-website",
     "webflow-vs-custom-website",
     "shopify-vs-custom-website",
+    "woocommerce-vs-custom-website",
     "core-web-vitals-explained",
     "squarespace-too-slow",
     "how-much-does-a-website-cost",
@@ -631,7 +633,7 @@
     "webflow-migration-cost"
   ],
   "webflow-vs-custom-website": [
-    "webflow-user-accounts-sunset-date-2026",
+    "squarespace-vs-custom-website",
     "website-portability",
     "webflow-true-cost",
     "do-you-own-your-website",
@@ -640,6 +642,8 @@
     "core-web-vitals-explained",
     "will-migrating-hurt-my-seo",
     "leaving-webflow-2026",
+    "shopify-vs-custom-website",
+    "woocommerce-vs-custom-website",
     "website-migration-cost-2026"
   ],
   "website-developer-agency": [

@@ -62,6 +62,7 @@ const sources = [
     { name: "Webflow content editor", url: "https://help.webflow.com/hc/en-us/articles/33961251014931-Edit-site-content-as-a-content-editor" },
     { name: "Webflow code export", url: "https://help.webflow.com/hc/en-us/articles/33961386739347-How-do-I-export-my-Webflow-site-code" },
     { name: "Webflow CMS", url: "https://help.webflow.com/hc/en-us/articles/33961307099027-Intro-to-the-Webflow-CMS" },
+    { name: "Webflow legacy Editor deprecation FAQ", url: "https://help.webflow.com/hc/en-us/articles/48412420902675-Legacy-Editor-deprecation-FAQ" },
 ];
 
 const articleSchema = {
@@ -135,12 +136,12 @@ export default function WebflowVsCustomWebsitePage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Website platforms</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Webflow vs Custom Website: <span className="italic text-cognac">Which Fits Your Team and Budget</span>
+                            Webflow vs Custom Website: <span className="italic text-cognac">When to Stay, When to Build</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             The main difference is who runs and limits the system: Webflow runs the editor, hosting and
-                            updates and caps what you can change; a custom build has no cap, and you or your developer
-                            maintain it. Keep Webflow while your designers like its visual editor and its features cover
+                            updates and caps what you can change; a custom build has far fewer built-in caps, and you or your
+                            developer maintain it. Keep Webflow while your designers like its visual editor and its features cover
                             what customers need to do. Choose a custom website when customers need to book, pay or log in
                             in ways Webflow makes hard, or when governance or localization would push you from Premium to
                             Team.
@@ -170,7 +171,9 @@ export default function WebflowVsCustomWebsitePage() {
 
                     <BlogHeader id="dealbreakers">Webflow vs a custom website: the dealbreakers</BlogHeader>
                     <BlogText>
-                        Each Webflow row comes from Webflow&apos;s own pages, with the date we checked it.
+                        Each Webflow row comes from Webflow&apos;s own pages, with the date we checked it. Our{" "}
+                        <Link href="/blog/squarespace-vs-custom-website" className="text-cognac hover:underline">Squarespace vs custom website comparison</Link>{" "}
+                        uses the same table for Squarespace.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[760px] border-collapse text-left text-sm">
@@ -181,8 +184,8 @@ export default function WebflowVsCustomWebsitePage() {
                                 <tr><td className="p-4 font-bold">Plan jump</td><td className="p-4">Premium {spec("webflow-premium-price").value}, then Team {spec("webflow-team-price").value} on an annual contract, with nothing in between (checked {asOf("webflow-team-price")})</td><td className="p-4">No plan tiers; more features are scoped work</td></tr>
                                 <tr><td className="p-4 font-bold">Code export</td><td className="p-4">{spec("webflow-code-export-scope").value} (checked {asOf("webflow-code-export-scope")})</td><td className="p-4">Your repository, CMS data and accounts</td></tr>
                                 <tr><td className="p-4 font-bold">Free Starter plan</td><td className="p-4">{spec("webflow-starter-limits").value} (lifetime form cap; checked {asOf("webflow-starter-limits")})</td><td className="p-4">No free tier; hosting is a running cost</td></tr>
-                                <tr><td className="p-4 font-bold">Ecommerce fee</td><td className="p-4">{spec("webflow-ecommerce-plan-prices").value} (checked {asOf("webflow-ecommerce-plan-prices")})</td><td className="p-4">Your payment provider&apos;s fees only</td></tr>
-                                <tr><td className="p-4 font-bold">Legacy Editor</td><td className="p-4">Removed August 4, 2026, per Webflow&apos;s deprecation FAQ; editors moved to client or limited seats</td><td className="p-4">The editor roles you specify</td></tr>
+                                <tr><td className="p-4 font-bold">Ecommerce fee</td><td className="p-4">Ecommerce Standard $29 a month billed yearly, with a 2% transaction fee (checked {asOf("webflow-ecommerce-plan-prices")})</td><td className="p-4">Your payment provider&apos;s fees only</td></tr>
+                                <tr><td className="p-4 font-bold">Legacy Editor</td><td className="p-4">Removed August 4, 2026, per Webflow&apos;s deprecation FAQ (not rechecked December 17); editors moved to client or limited seats</td><td className="p-4">The editor roles you specify</td></tr>
                                 <tr><td className="p-4 font-bold">App hosting</td><td className="p-4">Webflow Cloud runs {spec("webflow-cloud-frameworks").value}; DevLink: {spec("webflow-devlink-direction").value} (checked {asOf("webflow-cloud-frameworks")})</td><td className="p-4">Any framework on hosting you choose</td></tr>
                                 <tr><td className="p-4 font-bold">Hosting, security and code</td><td className="p-4">Webflow hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
                             </tbody>
@@ -192,11 +195,11 @@ export default function WebflowVsCustomWebsitePage() {
                     <BlogHeader id="cost-and-speed">How does Webflow compare to custom development on cost and speed?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            On cost, Webflow is {spec("webflow-premium-price").value} on Premium and{" "}
-                            {spec("webflow-team-price").value} on Team, billed yearly, while a custom website with us
-                            starts at a one-off $1,500, $3,500 or $5,000 depending on size, plus hosting and upkeep. On speed, neither has a
-                            fixed score: it depends on how each site is built. The cost and speed sections below give the
-                            detail.
+                            Webflow costs {spec("webflow-premium-price").value} on Premium or{" "}
+                            {spec("webflow-team-price").value} on Team, billed yearly, while a custom website is a
+                            one-off build plus hosting and upkeep; Webflow agencies list a median starting price of
+                            $5,000 (self-reported starting prices, with a different scope from our tiers). On speed,
+                            neither has a fixed score, and the details are in the cost and speed sections below.
                         </BlogText>
                     </div>
 
@@ -222,8 +225,7 @@ export default function WebflowVsCustomWebsitePage() {
                         says the legacy Editor and legacy Editor whitelabeling were removed on August 4, 2026, with
                         existing legacy Editor users moved to a free client seat or a limited seat. If the people who
                         publish your content used the legacy Editor, compare a custom CMS against the seat and role
-                        model they&apos;ll use now. The wider sequence is in{" "}
-                        <Link href="/blog/webflow-user-accounts-sunset-date-2026" className="text-cognac hover:underline">our guide to the Webflow sunset dates</Link>.
+                        model they&apos;ll use now.
                     </BlogText>
 
                     <BlogHeader>What can Webflow not integrate with?</BlogHeader>
@@ -246,7 +248,7 @@ export default function WebflowVsCustomWebsitePage() {
                         built in {spec("webflow-cloud-frameworks").value} (checked {asOf("webflow-cloud-frameworks")}).
                         As of 30 November 2026, Webflow&apos;s pricing page listed Webflow AI, an MCP server and Webflow
                         Cloud on every site plan from the free Starter up, and AEO agents on the{" "}
-                        {spec("webflow-team-price").value} Team plan (Team checked {asOf("webflow-team-inclusions")}). That narrows the gap with a custom build for
+                        {spec("webflow-team-price").value} Team plan. That narrows the gap with a custom build for
                         small app features and AI-assisted editing.
                     </BlogText>
                     <BlogText>
@@ -265,9 +267,7 @@ export default function WebflowVsCustomWebsitePage() {
                     <BlogText>
                         A custom target should still define repository, accounts, data export, pre-existing code and
                         third-party licenses in writing. We take the wider question apart in{" "}
-                        <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline">do you own your website</Link>, and
-                        one dependency worth checking early is covered in our guide to the{" "}
-                        <Link href="/blog/webflow-user-accounts-sunset-date-2026" className="text-cognac hover:underline">Webflow User Accounts timeline</Link>.
+                        <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline">do you own your website</Link>.
                         To see how Webflow&apos;s export compares with Wix, Squarespace, Shopify and WordPress, read our{" "}
                         <Link href="/blog/website-portability" className="text-cognac hover:underline">website export comparison across eight platforms</Link>.
                     </BlogText>
@@ -300,7 +300,7 @@ export default function WebflowVsCustomWebsitePage() {
                                 <tr className="border-b border-stone-200"><td className="py-2 pr-4">Starter</td><td className="py-2 pr-4">Free</td><td className="py-2">{spec("webflow-starter-limits").value}</td></tr>
                                 <tr className="border-b border-stone-200"><td className="py-2 pr-4">Basic</td><td className="py-2 pr-4">{spec("webflow-basic-price").value}</td><td className="py-2">Custom domain, {spec("webflow-basic-limits").value}</td></tr>
                                 <tr className="border-b border-stone-200"><td className="py-2 pr-4">Premium</td><td className="py-2 pr-4">{spec("webflow-premium-price").value}</td><td className="py-2">Adds Webflow CMS, selectable bandwidth, site search, code components</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4"><strong>Team</strong> (Platform plan)</td><td className="py-2 pr-4"><strong>{spec("webflow-team-price").value}</strong></td><td className="py-2">Annual contract required. {spec("webflow-team-inclusions").value}; additional sites and extras are quoted by Webflow</td></tr>
+                                <tr className="border-b border-stone-200"><td className="py-2 pr-4"><strong>Team</strong> (Platform plan)</td><td className="py-2 pr-4"><strong>{spec("webflow-team-price").value}</strong></td><td className="py-2">Annual contract required. Includes {spec("webflow-team-inclusions").value}; additional sites and extras are quoted by Webflow</td></tr>
                                 <tr className="border-b border-stone-200"><td className="py-2 pr-4">Optimize add-on</td><td className="py-2 pr-4">{spec("webflow-optimize-addon").value}</td><td className="py-2">Scales on page views</td></tr>
                                 <tr className="border-b border-stone-200"><td className="py-2 pr-4">Analyze add-on</td><td className="py-2 pr-4">{spec("webflow-analyze-addon").value}</td><td className="py-2">Scales on sessions</td></tr>
                                 <tr><td className="py-2 pr-4">Localize</td><td className="py-2 pr-4">{spec("webflow-localize-essential").value} or {spec("webflow-localize-advanced").value}</td><td className="py-2">Essential covers 1 to 3 locales, Advanced 1 to 10</td></tr>
@@ -316,7 +316,7 @@ export default function WebflowVsCustomWebsitePage() {
                         A custom build doesn&apos;t become free once it ships: hosting still meters bandwidth,
                         functions and database rows, and someone has to keep the code updated. So the comparison is a
                         predictable subscription with a ceiling on what you can change, against a variable engineering
-                        cost with no ceiling. Which is better depends on whether you have someone to do the changing.
+                        cost with far fewer built-in caps. Which is better depends on whether you have someone to do the changing.
                         Our method for the platform side is in{" "}
                         <Link href="/blog/webflow-true-cost" className="text-cognac hover:underline">building Webflow cost from the invoice</Link>, and
                         the transition side is in{" "}
@@ -328,9 +328,9 @@ export default function WebflowVsCustomWebsitePage() {
                     <BlogHeader id="agency-prices">What Webflow agencies charge</BlogHeader>
                     <BlogText>
                         Webflow Certified Partners list a starting price on Webflow&apos;s partner directory. We read
-                        every listing in {asOf("webflow-partner-starting-prices")}:{" "}
-                        {spec("webflow-partner-starting-prices").value}. These are the minimum project prices partners
-                        report for themselves, not final quotes. To see where a quote you&apos;ve received sits among
+                        every listing on December 5, 2026:{" "}
+                        {spec("webflow-partner-starting-prices").value}. These are self-reported starting prices, not
+                        final quotes, and each partner&apos;s scope differs from our tiers. To see where a quote you&apos;ve received sits among
                         them, or to build a first- and second-year Webflow budget, use our free{" "}
                         <Link href="/tools/website-cost-check" className="text-cognac hover:underline">Website Cost Check</Link>.
                     </BlogText>
