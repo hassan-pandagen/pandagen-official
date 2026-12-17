@@ -10,6 +10,7 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
+import { startingPrice } from "@/data/company-facts";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
@@ -17,9 +18,9 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "how-long-does-a-custom-website-take";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "How Long Does a Custom Website Take? A 2026 Schedule Guide";
+const title = "How Long Does It Take to Build a Website? Custom Timeline (2026)";
 const description =
-    "Plan a realistic website schedule from inventory, content, design, integrations, review, QA and cutover, not a one-size-fits-all timeline.";
+    "A custom website takes 1 to 2 weeks for up to 7 pages, 2 to 4 weeks for 8 to 20 pages and 3 to 6 weeks for larger sites, once content is ready. What changes the date.";
 
 export const dynamic = "force-static";
 
@@ -28,12 +29,14 @@ export const metadata: Metadata = {
     description,
     alternates: { canonical: `/blog/${postId}` },
     keywords: [
+        "how long does it take to build a website",
         "how long does a custom website take",
+        "website development timeline",
+        "website design timeline",
         "website build timeline",
         "website development schedule",
         "website migration timeline",
         "how fast can a website be built",
-        "how long does it take to build a website",
         "custom website timeline",
         "can a website be built in a week",
         "website redesign timeline",
@@ -44,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-06-03",
-        modifiedTime: "2026-10-09",
+        modifiedTime: "2026-12-17",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/how-long-does-a-custom-website-take")],
@@ -62,7 +65,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/how-long-does-a-custom-website-take"),
             description,
             datePublished: "2026-06-03",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-17",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -95,7 +98,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-06-03",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-17",
             inLanguage: "en-US",
         },
         {
@@ -125,14 +128,15 @@ export default function WebsiteTimelineGuide() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Project planning</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            How Long Does a Custom Website Take? <span className="italic text-cognac">Build the Schedule From Scope</span>
+                            How Long Does a Custom Website Take? <span className="italic text-cognac">1 to 6 Weeks, Depending on Scope</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A content-ready brochure, an SEO-sensitive migration, a commerce rebuild and a custom
-                            application do not share one honest duration. The reliable answer is a dependency-based
-                            schedule attached to the signed scope.
+                            A custom website takes about 1 to 2 weeks for up to 7 pages, 2 to 4 weeks for 8 to 20
+                            pages, and 3 to 6 weeks for larger sites or stores, counted from signed scope to launch
+                            with the content ready. Migrations and sites with bookings, payments or a portal take
+                            longer and are scoped individually. The signed scope sets the actual date.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Schedule and offer reviewed October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Schedule and offer reviewed December 17, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="how-long-does-a-custom-website-take" />
@@ -152,7 +156,7 @@ export default function WebsiteTimelineGuide() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The useful short answer</h2>
                         <BlogList
                             items={[
-                                "A small, content-ready site can be planned in focused weeks, not automatically in a fixed number of days.",
+                                "Content readiness and review speed move the date more often than the coding does.",
                                 "A migration adds work: listing every URL, mapping redirects, checking the new pages match the old, fixing analytics, the switchover itself, and watching it afterwards.",
                                 "Selling online or building an application adds more: the data, payments, who is allowed to do what, integrations, security, and every state the thing can be in.",
                                 "The contract should state dependencies, review windows, change control, acceptance and what moves the date.",
@@ -175,27 +179,15 @@ export default function WebsiteTimelineGuide() {
                         ))}
                     </div>
 
-                    <BlogHeader>Why the quoted number is usually bigger than the work</BlogHeader>
-                    <BlogText>
-                        It helps to understand what a long quote is actually made of. A twelve-week project is rarely
-                        twelve weeks of building. It can be a smaller amount of building spread across a calendar, and
-                        the gaps are where the time goes: a queue in front of you, a review that takes four days to come
-                        back, an export nobody has requested from the old platform yet, a decision waiting on somebody
-                        who is in meetings all week. The design and the code are not usually what make a project slow.
-                        Waiting is.
-                    </BlogText>
-                    <BlogText>
-                        That is worth knowing for two reasons. It tells you which questions actually shorten your
-                        timeline, and none of them are about how fast anyone types. It also tells you what to look for
-                        in a schedule: one that names its dependencies and who owns each of them is describing real
-                        work, while one that offers a single headline duration is describing a hope.
-                    </BlogText>
-
                     <BlogHeader>The schedule formula</BlogHeader>
                     <BlogText>
-                        Calendar duration is not developer hours divided by eight. It includes active work, dependency
-                        lead time, review and approval windows, vendor response, rework, release constraints and agreed
-                        contingency. Some work can overlap; dependencies on the critical path cannot.
+                        Calendar duration is not developer hours divided by eight. A project quoted at several months
+                        is rarely that many months of building. The gaps are where the time goes: a queue in front of
+                        you, a review that takes four days to come back, an export nobody has requested from the old
+                        platform, a decision waiting on someone who is in meetings all week. The schedule has to
+                        include active work, dependency lead time, review windows, vendor response, rework, release
+                        constraints and agreed contingency. Some work can overlap; dependencies on the critical path
+                        cannot.
                     </BlogText>
                     <BlogList
                         items={[
@@ -213,7 +205,7 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>Typical timelines by project size</BlogHeader>
                     <BlogText>
-                        These are the ranges we plan around, not commitments. The dates that bind either side are the ones
+                        These are the website development timelines we plan around, not commitments. The dates that bind either side are the ones
                         written into the accepted project terms after scoping, because the drivers in the right-hand column
                         vary enormously between projects. The same tier names appear on our{" "}
                         <Link href="/pricing" className="text-cognac hover:underline font-medium">pricing page</Link>, with the
@@ -235,17 +227,17 @@ export default function WebsiteTimelineGuide() {
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Starter, up to 7 pages</td>
+                                    <td className="border border-stone-300 px-4 py-3 font-medium">Starter, up to 7 pages (from {startingPrice('Starter')})</td>
                                     <td className="border border-stone-300 px-4 py-3">1 to 2 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Design back and forth</td>
                                 </tr>
                                 <tr className="bg-stone-50">
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Growth, 8 to 20 pages</td>
+                                    <td className="border border-stone-300 px-4 py-3 font-medium">Growth, 8 to 20 pages (from {startingPrice('Growth')})</td>
                                     <td className="border border-stone-300 px-4 py-3">2 to 4 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Content readiness</td>
                                 </tr>
                                 <tr>
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Scale, more than 20 pages or a large store</td>
+                                    <td className="border border-stone-300 px-4 py-3 font-medium">Scale, more than 20 pages or a large store (from {startingPrice('Scale')})</td>
                                     <td className="border border-stone-300 px-4 py-3">3 to 6 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Catalog, integrations, content</td>
                                 </tr>
@@ -254,11 +246,32 @@ export default function WebsiteTimelineGuide() {
                                     <td className="border border-stone-300 px-4 py-3">Scoped individually; may exceed 6 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Content volume, redirects</td>
                                 </tr>
+                                <tr>
+                                    <td className="border border-stone-300 px-4 py-3 font-medium">Website with bookings, payments and a portal (from $10,000)</td>
+                                    <td className="border border-stone-300 px-4 py-3">Scoped individually</td>
+                                    <td className="border border-stone-300 px-4 py-3">Integrations, payment tests, a live booking test</td>
+                                </tr>
                             </tbody>
                         </table>
                     </div>
 
-                    <BlogHeader>Scope signals that change the clock</BlogHeader>
+                    <BlogHeader>How long does a small business website take?</BlogHeader>
+                    <BlogText>
+                        A small business website with up to 7 pages and ready content usually takes 1 to 2 weeks with
+                        us. Most of that time goes to design back and forth and your review. With 8 to 20 pages it&apos;s
+                        2 to 4 weeks, and the date depends mostly on how fast the copy and images arrive and how quickly
+                        someone can approve them.
+                    </BlogText>
+
+                    <BlogHeader>How long does a redesign or migration take?</BlogHeader>
+                    <BlogText>
+                        A redesign that keeps your URLs and content fits the same ranges as a new site. A migration adds
+                        a URL inventory, redirect mapping, content moves, analytics checks and monitoring after the
+                        switch, so we scope it individually, and a large one can run past 6 weeks. The MyCustomPatches
+                        rebuild below, a decade-old WordPress store moved to Next.js, is one example.
+                    </BlogText>
+
+                    <BlogHeader>What makes a website take longer?</BlogHeader>
                     <BlogText>
                         What moves the date is unique templates and states, not raw page count, and after that it is content readiness rather than engineering. Seven signals are worth pricing separately. The two most often left out of a first estimate are redirect mapping and search continuity, and both get discovered late enough to hurt.
                     </BlogText>
@@ -286,7 +299,7 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>A phase-based estimate is safer than one headline number</BlogHeader>
                     <BlogText>
-                        Calendar duration is not developer hours divided by eight. A schedule that names its dependencies and its owners is describing real work; one that offers a single headline duration is describing a hope. Five phases, each with the evidence that closes it and the dependency that usually blocks it. Read the third column first, because that is where your own schedule will slip.
+                        Five phases, each with the evidence that closes it and the dependency that usually blocks it. A schedule that names its dependencies and their owners describes real work. Read the third column first, because that is where your own schedule will slip.
                     </BlogText>
                     <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[680px] border-collapse text-left text-sm">
@@ -309,7 +322,7 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>What the MyCustomPatches example does and does not show</BlogHeader>
                     <BlogText>
-                        The owner of MyCustomPatches, an independent client, confirmed a delivery time of about 22 days on July 21, 2026. That rebuild involved 13 templates. To estimate your own timeline, compare how many layouts you need, which content is ready and who can sign off on the work. See the{" "}
+                        The owner of MyCustomPatches, an independent client, confirmed a delivery time of about 22 days on July 21, 2026. That rebuild moved a decade-old WordPress store to Next.js and involved 13 templates, with zero downtime recorded at cutover. To estimate your own timeline, compare how many layouts you need, which content is ready and who can sign off on the work. See the{" "}
                         <Link href="/work/mycustompatches" className="text-cognac hover:underline font-medium">MyCustomPatches project page</Link>, and the
                         rest of our{" "}
                         <Link href="/work" className="text-cognac hover:underline font-medium">delivered projects</Link>{" "}
@@ -349,7 +362,7 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>What “content ready” means</BlogHeader>
                     <BlogText>
-                        Content readiness is the single input that moves a Growth-tier date more than anything on the engineering side. Ready means an approved page inventory, copy that is final or clearly staged with a named approver, licensed media, structured business data, decided SEO choices, and an agreed plan for what is still missing. The named approver is the part that is usually skipped and always needed.
+                        Content readiness is a common reason a Growth-tier date moves, more often than anything on the engineering side. Ready means an approved page inventory, copy that is final or clearly staged with a named approver, licensed media, structured business data, decided SEO choices, and an agreed plan for what is still missing. The named approver is the part that is usually skipped and always needed.
                     </BlogText>
                     <BlogList
                         items={[
@@ -364,22 +377,24 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>You do not need a finished design to start</BlogHeader>
                     <BlogText>
-                        A common reason projects sit unstarted for months is the belief that you need a polished design
-                        before anyone can begin. You do not. You need your content and a direction, and the direction is
-                        allowed to be loose. Some clients arrive with a clear vision and we build to it. Some send a
-                        handful of references and say roughly this, and we design from there. Some say surprise us,
-                        which is also a workable brief. None of those change the price, and the last two are more common
-                        than people expect.
+                        You need your content and a direction, and the direction can be loose: a clear vision, a few
+                        reference sites or &quot;surprise us&quot; all work, and none of them change the price. A finished
+                        design isn&apos;t what sets your website design timeline; whether the words and images exist and
+                        someone can approve them is. Waiting until the design is settled in your head just moves the
+                        waiting earlier, where nobody tracks it.
                     </BlogText>
+
+                    <BlogHeader>Can I speed up my website project?</BlogHeader>
                     <BlogText>
-                        What genuinely moves your date is whether the words and the images exist and whether someone can
-                        approve them. Waiting until the design is settled in your head before you start is usually just
-                        the waiting moved earlier, where it is less visible and nobody is tracking it.
+                        Yes. Send final copy and images before design starts, name one person who approves each page,
+                        put each round of feedback in one reply, and decide on integrations early. Those four steps
+                        save more time than anything on our side. Don&apos;t shrink testing: the quality checks below
+                        stay in every rush plan.
                     </BlogText>
 
                     <BlogHeader>Can a site launch in one week?</BlogHeader>
                     <BlogText>
-                        Sometimes. If you have a deadline next week, send us your content, the pages you need and the name of the person who can approve them. We’ll tell you what we can launch in time, what can follow later and what any extra hours cost. We include time to test forms, links and the mobile layout before launch.
+                        Yes, for a Starter site with ready content. If you have a deadline next week, send us your content, the pages you need and the name of the person who can approve them. We’ll tell you what we can launch in time, what can follow later and what any extra hours cost. We include time to test forms, links and the mobile layout before launch.
                     </BlogText>
 
                     <BlogHeader>Quality gates that should not be removed to save time</BlogHeader>
@@ -408,8 +423,10 @@ export default function WebsiteTimelineGuide() {
                     <BlogText>
                         The signed scope should state the project start condition, milestones, deliverables,
                         dependencies, business-day definition, review windows, change control, acceptance, launch,
-                        support start, pause conditions and remedies. The normal payment split is 30 percent at
-                        onboarding and 70 percent on delivery, subject to the accepted contract.
+                        support start, pause conditions and remedies. Websites are paid 30 percent at onboarding and 70
+                        percent at launch. Websites with bookings, payments and a portal are paid 30 percent to start,
+                        40 percent when the working system is ready to review, and 30 percent after a live booking test
+                        and launch. The accepted contract controls each project.
                     </BlogText>
                     <BlogText>
                         Starter support is 15 calendar days and Growth or Scale support is 30 calendar days under the
@@ -423,7 +440,7 @@ export default function WebsiteTimelineGuide() {
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
-                        <h2 className="mb-3 font-serif text-3xl">Get your migration schedule</h2>
+                        <h2 className="mb-3 font-serif text-3xl">Get a schedule for your project</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
                             We will agree the work, what we need from you, review dates, testing, launch and handover, then give you a schedule for your project.
                         </p>

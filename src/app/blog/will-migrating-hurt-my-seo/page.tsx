@@ -371,7 +371,9 @@ export default function WillMigratingHurtSeoPage() {
                         import validation, launch checklist, tracking checks, rollback procedure and a defined
                         monitoring period. Ask who handles each item and whether document migration, content cleanup,
                         third-party integrations and post-launch corrections are included in the price.
-                        Compare those commitments before comparing headline fees.
+                        Compare those commitments before comparing headline fees. Our guide to{" "}
+                        <Link href="/blog/how-long-does-a-custom-website-take" className="text-cognac underline">how long a custom website takes</Link> shows
+                        where each item sits in the schedule.
                     </BlogText>
                     <BlogText>
                         If your migration includes community submissions, look at our <Link href="/work/ladies-4-jesus" className="text-cognac underline">Ladies 4 Jesus migration case study</Link>.

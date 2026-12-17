@@ -515,8 +515,8 @@ export const blogPosts: BlogPost[] = [
     id: "how-long-does-a-custom-website-take",
     cardStat: "5 phases",
     cardStatLabel: "Discovery through tested cutover and handoff",
-    title: "How Long Does a Custom Website Take? A 2026 Schedule Guide",
-    excerpt: "Build a defensible schedule from inventory, content, design, integrations, review, QA and cutover instead of a universal timeline.",
+    title: "How Long Does It Take to Build a Website? Custom Timeline (2026)",
+    excerpt: "A custom website takes 1 to 6 weeks depending on scope. Typical timelines by size, what makes a project take longer, and how to speed it up.",
     category: "Guide",
     readTime: "11 min",
     date: "Jun 3",
@@ -524,15 +524,15 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "performance",
-    lastModified: "2026-10-09",
+    lastModified: "2026-12-17",
     faqs: [
       {
         question: "How long does it take to build a custom website in 2026?",
-        answer: "A twelve-week project is rarely twelve weeks of work. Planning takes days, design and build take weeks, testing takes days, and the rest is waiting: for content, for approvals, for a decision that needs three people in a room. Content is the single most common delay on every project we run, which is why we start it before design rather than after."
+        answer: "About 1 to 2 weeks for a site of up to 7 pages, 2 to 4 weeks for 8 to 20 pages, and 3 to 6 weeks for larger sites or stores, counted from signed scope to launch with the content ready. Migrations and sites with bookings, payments or a portal are scoped individually. Content is a common delay, so we start it before design."
       },
       {
-        question: "Why do other agencies say a website takes 8 to 16 weeks?",
-        answer: "Ask what the range includes and which assumptions it uses. Inventory, content, design, integrations, review windows, vendor lead time, QA, cutover and support can differ materially. A range without a comparable scope and schedule method is not a reliable benchmark."
+        question: "Why do some agencies quote months for a website?",
+        answer: "Ask what the quote includes. Discovery workshops, content writing, a queue before work starts, long review windows, vendor lead time and integrations all add calendar time. A range without a comparable scope and schedule method isn't a reliable benchmark."
       },
       {
         question: "What is the single biggest thing that slows a website project down?",
@@ -544,7 +544,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Can you build a website in a week?",
-        answer: "Sometimes. Send us your deadline, the pages you need, the content you have ready and who can approve it. We’ll confirm what we can build and test in a week, what can follow later and any extra cost before you decide."
+        answer: "Yes, for a Starter site with ready content. Send us your deadline, the pages you need, the content you have ready and who can approve it. We’ll confirm what we can build and test in a week, what can follow later and any extra cost before you decide."
       },
       {
         question: "How do you make builds faster than a typical agency?",
@@ -552,7 +552,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Did PandaCodeGen deliver MyCustomPatches in 22 days?",
-        answer: "MyCustomPatches' owner reports a delivery of about 22 days. It is a project example, not a market average or promise. A comparison still needs the project's inventory, scope, phase dates, paused-time policy, review rounds and definition of delivery."
+        answer: "About 22 days, by the owner's account, for a WordPress to Next.js rebuild with 13 templates. It's one project example, not a promise. Your date depends on your own pages, content and review speed."
       }
     ]
   },

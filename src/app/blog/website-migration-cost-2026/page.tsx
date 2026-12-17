@@ -384,7 +384,9 @@ export default function WebsiteMigrationCostPage() {
                         <BlogText>
                             A host-to-host move is often done the same day. A platform migration with us takes 1 to 2
                             weeks for up to 7 pages, 2 to 4 weeks for 8 to 20 pages and 3 to 6 weeks for larger sites.
-                            Approvals and content, not build time, decide where in that range you land. The
+                            Approvals and content, not build time, decide where in that range you land. Our guide
+                            to <Link href="/blog/how-long-does-a-custom-website-take" className="text-cognac hover:underline font-medium">how long a custom website takes</Link> breaks
+                            down each phase. The
                             technical work on a bounded brochure migration is the smaller half of the calendar; the
                             larger half is inventorying what exists, deciding what does not come across, getting content
                             reviewed and signed off, and testing every journey before the switch. A store adds

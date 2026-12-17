@@ -1192,3 +1192,12 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 
 - Pushed by the owner on 17 Dec 2026 (origin/main at d13f25f1, 19 commits): sanity-pricing, payload-cms-pricing, is-wix-bad-for-seo, shopify-dawn-theme-slow, sanity-vs-wordpress, is-squarespace-bad-for-seo, how-to-achieve-100-pagespeed, saas-price-increases-2026-tracker, how-to-fix-slow-wordpress; related cards from each post's own links; Hassan and Imran photos.
 - Indexing: owner to request in GSC and submit in Bing URL Submission for those 9 URLs after the Vercel deploy (Brave has no known submission console).
+
+## 2026-12-17 how-long-does-a-custom-website-take (tothbot review applied)
+
+- Baseline (GSC 16 Sep to 15 Dec): 23 impressions, 0 clicks, position 11.5; indexed, last crawl 15 Dec. Only internal referrer found by GSC: do-you-own-your-website.
+- Target: "how long does it take to build a website" (seodata US 720/mo, CPC $19.27); "timeline for website design" 170; "website development timeline" 70. "how long does it take to build a custom website" 0.
+- Changes: title "How Long Does It Take to Build a Website? Custom Timeline (2026)"; H1 subtitle "1 to 6 Weeks, Depending on Scope"; answer-first opening with the published tier ranges; "Why the quoted number" folded into the formula section; duplicate "developer hours divided by eight" and "describes a hope" removed; new H2s for small business, redesign or migration, and speeding it up; "Scope signals" renamed "What makes a website take longer?"; tier prices via startingPrice() and a $10,000 bookings/payments/portal row; payment split per tier (30/70 and 30/40/30); "single" content claims softened to "common"; MyCustomPatches line now names the WordPress to Next.js move and zero downtime (calendar vs business days not stated: not on record); design section cut to 3 sentences; one-week answer starts "Yes, for a Starter site with ready content"; CTA "Get a schedule for your project"; FAQs reworded (no twelve-week example, no 8 to 16 week range). Dates moved to 17 Dec.
+- Inbound links added from website-migration-cost-2026, will-migrating-hurt-my-seo and /pricing (the cost guide already linked). related-picks re-run.
+- Not done: delivered-projects table (needs owner OK for rows beyond MyCustomPatches).
+- Check back: 31 Dec and 14 Jan.
