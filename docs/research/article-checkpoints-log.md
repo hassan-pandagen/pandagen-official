@@ -1187,3 +1187,8 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - tothbot review applied: SnippetBrain opening; cached-requests wording; blocking line says which pages stop; projection ~300,000 (about 30%); "how we build" claim removed; webhook cap dated to the dashboards; Studio requests not billed; 5-editor example; sanity.io and headless CMS named; add-on prices dated in the sentence; "need none of them" cut; build section cut to one sentence; Payload section answers first; FAQs shortened, "Is Sanity a good CMS?" answered from our three sites. Links in from payload-cms-pricing and sanity-vs-wordpress (cost paragraph). Contentful comparison skipped (not sourced).
 - 17 Dec: owner confirmed A Step Above Medical and Ladies 4 Jesus are OK with their usage numbers on the page.
 - Check back 31 Dec and 14 Jan 2027; watch "sanity pricing" and "sanity cms pricing" in GSC and Bing.
+
+## 2026-12-17 push
+
+- Pushed by the owner on 17 Dec 2026 (origin/main at d13f25f1, 19 commits): sanity-pricing, payload-cms-pricing, is-wix-bad-for-seo, shopify-dawn-theme-slow, sanity-vs-wordpress, is-squarespace-bad-for-seo, how-to-achieve-100-pagespeed, saas-price-increases-2026-tracker, how-to-fix-slow-wordpress; related cards from each post's own links; Hassan and Imran photos.
+- Indexing: owner to request in GSC and submit in Bing URL Submission for those 9 URLs after the Vercel deploy (Brave has no known submission console).
