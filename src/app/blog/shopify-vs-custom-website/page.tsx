@@ -68,6 +68,7 @@ const sources = [
     { name: "Shopify Storefront API", url: "https://shopify.dev/docs/api/storefront/latest" },
     { name: "Shopify URL redirects (fixed /products and /collections paths)", url: "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect" },
     { name: "Shopify product variants (2,048 variants, 3 options)", url: "https://help.shopify.com/en/manual/products/variants/add-variants" },
+    { name: "Shopify Q3 2026 results (November 3, 2026)", url: "https://www.shopify.com/investors/press-releases/shopify-sustains-rapid-growth-revenue-32-and-free-cash-flow" },
     { name: "Shopify checkout extensibility by plan", url: "https://help.shopify.com/en/manual/checkout-settings/customize-checkout-configurations/checkout-extensibility" },
 ];
 
@@ -156,7 +157,7 @@ export default function ShopifyVsCustomWebsitePage() {
                             documented requirement it can&apos;t meet is blocking you.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed December 17, 2026 against Shopify&apos;s pricing, checkout and product help pages.
+                            Shopify plan prices, checkout and variant limits checked December 17, 2026; payment provider fee read October 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -209,14 +210,6 @@ export default function ShopifyVsCustomWebsitePage() {
                         of the processor&apos;s: $2 of a $100 sale on Basic, $1 on Grow, 60 cents on Advanced and 20 cents
                         on Plus, as of {asOf("shopify-third-party-payment-fee")}. Your processor&apos;s card rate is
                         separate. On Shopify Payments this extra fee doesn&apos;t apply, and the card rate depends on your plan.
-                    </BlogText>
-
-                    <BlogHeader>Is Shopify still relevant in 2026?</BlogHeader>
-                    <BlogText>
-                        Yes. In the quarter that ended September 30, 2026, Shopify reported{" "}
-                        {spec("shopify-q3-2026-results").value}, in its{" "}
-                        <a href={spec("shopify-q3-2026-results").source} target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>November 3, 2026 results</a>.
-                        Leaving Shopify is a decision about what your store needs, not about the platform fading.
                     </BlogText>
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-stone-200 bg-stone-50 p-7">
@@ -352,6 +345,14 @@ export default function ShopifyVsCustomWebsitePage() {
                             "Each installed app can add its own scripts to the pages it touches, so the app list is a performance decision and a cost decision at the same time.",
                         ]}
                     />
+
+                    <BlogHeader>Is Shopify still relevant in 2026?</BlogHeader>
+                    <BlogText>
+                        Yes. Shopify&apos;s{" "}
+                        <a href={spec("shopify-q3-2026-results").source} target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>November 3, 2026 results</a>{" "}
+                        report {spec("shopify-q3-2026-results").value}, for the quarter that ended September 30, 2026.
+                        Shopify is growing, so the question is fit, not survival.
+                    </BlogText>
 
                     <BlogHeader>Use current commercial terms</BlogHeader>
                     <BlogText>
@@ -518,8 +519,8 @@ export default function ShopifyVsCustomWebsitePage() {
 
                     <BlogHeader>Can Shopify handle high traffic and complex back-end integrations?</BlogHeader>
                     <BlogText>
-                        Every Shopify plan includes hosting (Shopify&apos;s pricing page lists unlimited web hosting on
-                        all four plans), and back-end integrations run through apps or Shopify&apos;s APIs. In a headless or custom build, the
+                        Shopify hosts the store on every plan (its pricing page lists web hosting as included on all
+                        four plans), and back-end integrations run through apps or Shopify&apos;s APIs. In a headless or custom build, the
                         storefront hosting, caching, monitoring and each integration move to your side, so ask who load
                         tests them and who fixes them at 2 AM. We don&apos;t quote capacity figures we haven&apos;t measured.
                     </BlogText>
