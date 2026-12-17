@@ -1,13 +1,14 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Calculator, FileArchive, LayoutTemplate, Wrench } from "lucide-react";
+import { ArrowLeft, ArrowRight, Calculator } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { spec, asOf } from "@/data/spec-facts";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -17,7 +18,7 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "squarespace-vs-custom-website";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Squarespace vs Custom Website in 2026: How to Choose";
+const title = "Squarespace vs Custom Website (2026): When to Stay, When to Build";
 const description =
     "Compare Squarespace with a custom website across editing, features, performance, export, SEO, commerce fees, ownership, running costs and moving your site.";
 
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-14",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-17",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/squarespace-vs-custom-website")],
@@ -66,6 +67,12 @@ const sources = [
         name: "Squarespace performance guidance",
         url: "https://support.squarespace.com/hc/en-us/articles/360022529371-Reducing-your-page-size-for-faster-loading",
     },
+    { name: "Squarespace structured data (How Squarespace optimizes your site for search)", url: spec("squarespace-structured-data").source },
+    { name: "Squarespace code injection", url: spec("squarespace-code-injection-plans").source },
+    { name: "Squarespace templates in versions 7.0 and 7.1", url: spec("squarespace-template-switching").source },
+    { name: "Squarespace: request that AI models exclude your site (robots.txt setting)", url: "https://support.squarespace.com/hc/en-us/articles/360022347072" },
+    { name: "Squarespace developer APIs", url: spec("squarespace-api-scope").source },
+    { name: "Squarespace product export", url: spec("squarespace-product-csv-export").source },
 ];
 
 const articleSchema = {
@@ -78,7 +85,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/squarespace-vs-custom-website"),
             description,
             datePublished: "2026-04-14",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-17",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -148,10 +155,15 @@ export default function SquarespaceVsCustomWebsitePage() {
                             Squarespace vs Custom Website: <span className="italic text-cognac">How to Choose in 2026</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Squarespace brings the editor, website and hosting together. A custom build gives you more freedom to shape the design, connect business tools and automate staff tasks. The right choice depends on what you need the website to do, how your team will edit it and what it will cost to maintain.
+                            The main difference between Squarespace and a custom website is how much of the system you
+                            control, and how much you maintain. Squarespace runs the editor, hosting and updates for a
+                            plan, and limits what sits under the design. A custom build lets you shape the data,
+                            integrations and code, and you or your developer look after it. Stay on Squarespace unless a
+                            requirement it can&apos;t meet is blocking you.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 8, 2026 against current Squarespace and Google documentation.
+                            Squarespace export, structured data, code injection and template docs checked December 17,
+                            2026; API facts checked {asOf("squarespace-api-scope")}.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -161,50 +173,82 @@ export default function SquarespaceVsCustomWebsitePage() {
 
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="squarespace-vs-custom-website" published="2026-04-14" readTime="10 min read" />
 
-                    <BlogText>
-                        Squarespace users wrote the following themselves, on r/squarespace, about the editor, mobile layouts and an outage. Each quote links to the post it came from.
-                    </BlogText>
-                    <BlogQuote>
-                        Honestly pretty basic stuff. Having multiple sized fonts and varied text formatting in one text box, changing line height on one section of one page rather than across the entire website, making sure photos stay in place and the correct size rather than getting all wonky when you change the screen size. I could go on.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/WholeHuckleberry7081</strong> · r/squarespace · Apr 7, 2026 · replying in their own thread about what they wanted to change · <a href="https://www.reddit.com/r/squarespace/comments/1sec045/hate_ss_but_unsure_what_platform_to_move_to/oepxfgt/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-                    <BlogQuote>
-                        Honestly, it&apos;s kind of baffling that there&apos;s still no option to have separate versions for desktop and mobile. Every time I finish something on desktop and then switch to mobile to tweak it for a better experience, everything shifts—settings change, the layout breaks. It&apos;s really frustrating. I&apos;ve seen platforms with way fewer resources handle this better and actually offer that flexibility.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/Gabsnmaia</strong> · r/squarespace · Apr 30, 2026 · 17 upvotes · <a href="https://www.reddit.com/r/squarespace/comments/1szxt8p/why_cant_we_customize_desktop_and_mobile/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-                    <BlogQuote>
-                        Same, all my ads push customers to book thru the site. When I told them i expected some compensation for loss of business they responded with: We don&apos;t offer refunds for site errors or other issues.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/sandywilli</strong> · r/squarespace · Apr 27, 2026 · on 41-upvote 503 outage thread · <a href="https://www.reddit.com/r/squarespace/comments/1sx6skq/503_service_unavailable/oiksgiq/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "Choose Squarespace when its managed editor and supported features meet the requirements.",
-                                "Optimize or redesign inside Squarespace when the platform fits but the implementation does not.",
-                                "Choose custom when required experience, data, integration or delivery control justifies engineering ownership.",
-                                "Price the transition and ongoing operation on comparable scope.",
+                                "Optimize or redesign inside Squarespace when the platform fits but the implementation doesn't.",
+                                "Go custom when the data, integrations or interface you need sit below what Squarespace lets you change.",
+                                "Before choosing, price today's Squarespace bills against the build and running cost of the replacement, on the same scope.",
                             ]}
                         />
                     </section>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: LayoutTemplate, title: "Managed", body: "Editor, hosting, templates and platform support." },
-                            { icon: Wrench, title: "Custom", body: "Designed architecture, code and release system." },
-                            { icon: FileArchive, title: "Portable", body: "Content, data, assets, accounts and exit path." },
-                            { icon: Calculator, title: "Comparable", body: "Today's bills, plus the cost to build, run and maintain the replacement." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
+                    <BlogHeader id="dealbreakers">Squarespace vs a custom website: the dealbreakers</BlogHeader>
+                    <BlogText>
+                        Each Squarespace row comes from Squarespace&apos;s own docs, with the date we checked it.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">What to check</th><th className="p-4">Squarespace</th><th className="p-4">Custom website</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">APIs</td><td className="p-4">{spec("squarespace-api-scope").value} (checked {asOf("squarespace-api-scope")})</td><td className="p-4">Whatever APIs your build exposes</td></tr>
+                                <tr><td className="p-4 font-bold">Site export</td><td className="p-4">{spec("squarespace-export-scope").value} (checked {asOf("squarespace-export-scope")})</td><td className="p-4">Content sits in a CMS and database you can export</td></tr>
+                                <tr><td className="p-4 font-bold">Product export</td><td className="p-4">{spec("squarespace-product-csv-export").value} (checked {asOf("squarespace-product-csv-export")})</td><td className="p-4">Your own product data and images</td></tr>
+                                <tr><td className="p-4 font-bold">Structured data</td><td className="p-4">{spec("squarespace-structured-data").value} (checked {asOf("squarespace-structured-data")})</td><td className="p-4">You decide which schema each page outputs</td></tr>
+                                <tr><td className="p-4 font-bold">Custom code</td><td className="p-4">Code injection {spec("squarespace-code-injection-plans").value} (checked {asOf("squarespace-code-injection-plans")})</td><td className="p-4">Code anywhere in the build, within your payment provider&apos;s rules at checkout</td></tr>
+                                <tr><td className="p-4 font-bold">Redesign</td><td className="p-4">Template switching is {spec("squarespace-template-switching").value} (checked {asOf("squarespace-template-switching")})</td><td className="p-4">Design layer separate from content, so templates can change while content stays</td></tr>
+                                <tr><td className="p-4 font-bold">Hosting, security and code</td><td className="p-4">Squarespace hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
+                            </tbody>
+                        </table>
                     </div>
 
-                    <BlogHeader>1. Compare the actual editing workflow</BlogHeader>
+                    <BlogHeader id="how-customizable">How customizable is Squarespace?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Can you make a completely custom website on Squarespace? Visually, close to it. Structurally,
+                            no. Custom CSS and code injection can make a custom Squarespace website look like no template,
+                            but the layer under the design stays as Squarespace sets it.
+                        </BlogText>
+                    </div>
+                    <BlogText>
+                        Four limits decide whether &quot;completely custom&quot; is true for your project:
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Crawler rules change through Squarespace's settings, such as the checkbox that blocks known AI crawlers.",
+                            `Structured data: Squarespace outputs ${spec("squarespace-structured-data").value}. You can add markup through code injection, but you can't stop Squarespace's own from being output.`,
+                            "URL mappings can be pasted in bulk and collection patterns can reduce repetition. Budget for creating and testing the redirect map; the effort depends on URL patterns and exceptions.",
+                            `The export is ${spec("squarespace-export-scope").value}. Style settings and custom CSS don't export either.`,
+                        ]}
+                    />
+                    <BlogText>
+                        Read that list against what you need. A 40-page marketing site that isn&apos;t moving and
+                        doesn&apos;t need schema beyond what the platform outputs isn&apos;t held back by any of the four.
+                        A site with a large URL history, a requirement for specific structured data, or a plan to leave
+                        later is held back by all of them.
+                    </BlogText>
+
+                    <BlogHeader id="disadvantages">What are the disadvantages of Squarespace?</BlogHeader>
+                    <BlogText>
+                        The main disadvantages of Squarespace are the limits under the design: no content, page or
+                        storefront API, a partial export, structured data you can&apos;t remove, and a redesign that
+                        means restyling pages on version 7.1 instead of switching templates. Add-ons such as scheduling,
+                        email campaigns and member areas also come with their own bills. If you&apos;re thinking of
+                        leaving Squarespace, check which of these blocks something you actually need.
+                    </BlogText>
+
+                    <BlogHeader id="is-squarespace-good">Is Squarespace good? The pros and cons</BlogHeader>
+                    <BlogText>
+                        Yes, Squarespace is good for a business whose pages, blog and supported commerce fit its editor,
+                        and that wants one company to run hosting and updates. The pros are one editor for pages and
+                        content, managed hosting and platform updates you don&apos;t have to schedule. The cons are the
+                        limits in the section above and the add-on bills.
+                    </BlogText>
+
+                    <BlogHeader>Compare the actual editing workflow</BlogHeader>
                     <BlogText>
                         Squarespace&apos;s visual system can be a strong fit when nontechnical staff need to manage pages,
                         content and supported commerce in one interface. A custom website can give editors a structured
@@ -212,21 +256,21 @@ export default function SquarespaceVsCustomWebsitePage() {
                         with the roles and content types the team uses.
                     </BlogText>
                     <BlogText>
-                        {/* 8 Oct 2026: was "may offer no template-swap action ... confirm the current behavior". Squarespace's help article "What's my site's version and template?" says "It's not possible to switch templates on version 7.1", so the hedge is gone. */}
-                        One workflow question deserves a separate answer: what the next redesign costs. Squarespace&apos;s
-                        help center says it isn&apos;t possible to switch templates on version 7.1, so a change of layout
-                        direction is rebuilt page by page in the editor and the cost scales with the number of pages. On a
-                        custom build the design layer is separate from the content store, so templates and components can
-                        change while the content stays where it is.
+                        {/* 17 Dec 2026: the 8 Oct help article ("It's not possible to switch templates on version 7.1") now reads "you don't need to switch templates to get new features or styles" on 7.1; spec fact squarespace-template-switching. */}
+                        One workflow question deserves its own answer: what the next redesign costs. On version 7.1,
+                        Squarespace says you don&apos;t need to switch templates and you restyle the site instead, so a
+                        change of layout direction is rebuilt page by page in the editor and the cost grows with the
+                        number of pages. On a custom build the design layer is separate from the content store, so
+                        templates and components can change while the content stays where it is.
                     </BlogText>
 
                     <BlogQuote>
                         Squarespace offers a managed platform. A custom website offers control, and the responsibility that comes with it.
                     </BlogQuote>
 
-                    <BlogHeader>2. Compare features and boundaries</BlogHeader>
+                    <BlogHeader>Compare features and boundaries</BlogHeader>
                     <BlogText>
-                        The answer to “can the platform do it” is usually yes, so the useful question is what it costs to run. Read the add-on model as part of the feature set: scheduling, email campaigns, member areas, review displays and chat are separate products with their own billing, and each one that renders on a page typically loads its own script there. The table below asks the question from both sides rather than declaring a winner.
+                        The answer to &ldquo;can the platform do it&rdquo; is usually yes, so the useful question is what it costs to run. Read the add-on model as part of the feature set: scheduling, email campaigns, member areas, review displays and chat are separate products with their own billing, and each one that renders on a page typically loads its own script there. Booking emails and marketing emails are separate products too, so don&apos;t count a marketing-email plan as a booking cost.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[820px] border-collapse text-left text-sm">
@@ -243,62 +287,15 @@ export default function SquarespaceVsCustomWebsitePage() {
                         </table>
                     </div>
                     <BlogText>
-                        Read the add-on model as part of the feature set. Scheduling, email campaigns, member areas,
-                        review displays and chat are separate products with their own billing, and each one that renders on a
-                        page typically loads its own script there. A feature added this way changes the recurring
-                        bill and the page weight at the same time, which is why the answer to &ldquo;can the platform do
-                        it&rdquo; is usually yes and the useful question is what it costs to run.
-                    </BlogText>
-                    <BlogText>
-                        One distinction inside that list is worth getting right, because it is the one most cost
-                        comparisons get wrong in our favour. <BlogHighlight>Booking emails and marketing emails are
-                        different products with different bills.</BlogHighlight> Acuity sends its own confirmations,
-                        reminders and follow-ups as part of scheduling, so a business running classes or appointments
-                        does not need Squarespace Email Campaigns to notify a customer that they are booked. Campaigns
-                        is marketing sending, with its own quota, and its free access is a small number of trial blasts
-                        rather than a recurring monthly allowance. Counting Campaigns into the cost of operational
-                        booking mail inflates the Squarespace total against a custom build, and we are not going to do
-                        that. Checked 8 October 2026.
-                    </BlogText>
-                    <BlogText>
                         The same questions apply to the other managed builders. We run them for{" "}
                         <Link href="/blog/wix-vs-custom-website" className={inlineLinkClass}>Wix and a custom website</Link>,{" "}
-                        <Link href="/blog/webflow-vs-custom-website" className={inlineLinkClass}>Webflow and a custom website</Link>{" "}
+                        <Link href="/blog/webflow-vs-custom-website" className={inlineLinkClass}>Webflow and a custom website</Link>,{" "}
+                        <Link href="/blog/shopify-vs-custom-website" className={inlineLinkClass}>Shopify and a custom website</Link>{" "}
                         and{" "}
-                        <Link href="/blog/shopify-vs-custom-website" className={inlineLinkClass}>Shopify and a custom website</Link>.
+                        <Link href="/blog/woocommerce-vs-custom-website" className={inlineLinkClass}>WooCommerce and a custom website</Link>.
                     </BlogText>
 
-                    <BlogHeader id="completely-custom">Can you make a completely custom website on Squarespace?</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Visually, close to it. Structurally, no, and the boundary is specific enough to check
-                            against your own requirements rather than argue about. Custom CSS and code injection let you
-                            change how a Squarespace site looks and behaves to a degree most visitors would never
-                            identify as a template. What you cannot change is the layer underneath the design.
-                        </BlogText>
-                    </div>
-                    <BlogText>
-                        Four limits decide whether &quot;completely custom&quot; is true for your project. Each is a
-                        published platform behaviour, not an opinion about the builder:
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "robots.txt is generated and not editable. You get two checkboxes, not a file. If your crawl strategy needs directives beyond those, it cannot be expressed.",
-                            "Squarespace emits six schema types automatically and they cannot be edited or removed. You can add markup through code injection, but you cannot stop the platform's own from being emitted, so a conflict is resolved in the platform's favour.",
-                            "URL mappings can be pasted in bulk and collection patterns can reduce repetition. Budget for creating and testing the redirect map; effort depends on URL patterns and exceptions, not a claim that each line must be typed manually.",
-                            "The export is partial. Layout pages, one blog and selected blocks come out; store pages, portfolio and other page types, product and video blocks, drafts, style settings and your custom CSS do not.",
-                        ]}
-                    />
-                    <BlogText>
-                        Read that list against what you actually need rather than as a verdict. A 40-page marketing site
-                        that is not migrating and does not need schema beyond what the platform emits is genuinely
-                        unconstrained by any of the four. A site with a large URL history, a compliance requirement for
-                        specific structured data, or a plan to leave later is constrained by all of them.{" "}
-                        <strong>&quot;Completely custom&quot; is a question about the last 10% of control, and the
-                        honest answer is that Squarespace gives you the first 90% and keeps the rest.</strong>
-                    </BlogText>
-
-                    <BlogHeader>3. Compare performance by implementation</BlogHeader>
+                    <BlogHeader>Compare performance by implementation</BlogHeader>
                     <BlogText>
                         Squarespace publishes current guidance on page size, fonts, custom code and redirects. Its
                         platform does not have one permanent PageSpeed ceiling. A custom website also has no automatic
@@ -319,7 +316,7 @@ export default function SquarespaceVsCustomWebsitePage() {
                         shows how to separate an implementation problem from a platform one.
                     </BlogText>
 
-                    <BlogHeader>4. Compare current cost from invoices</BlogHeader>
+                    <BlogHeader>Compare current cost from invoices</BlogHeader>
                     <BlogText>
                         Squarespace plan families and features can differ by account and region, so read your own account rather than a published summary. Commerce, digital
                         product and payment-processing fees depend on plan, product type, processor and country. Record
@@ -335,7 +332,7 @@ export default function SquarespaceVsCustomWebsitePage() {
                         ]}
                     />
 
-                    <BlogHeader>5. Price custom ownership honestly</BlogHeader>
+                    <BlogHeader>Price custom ownership honestly</BlogHeader>
                     <BlogText>
                         Custom does not mean zero recurring cost. It means the organization chooses and owns more of the system, under whatever account, code and licensing terms it accepts. Six categories make up that ownership, and the build is only the first of them.
                     </BlogText>
@@ -350,10 +347,6 @@ export default function SquarespaceVsCustomWebsitePage() {
                         ]}
                     />
                     <BlogText>
-                        Custom does not mean zero recurring cost. It means the organization chooses and owns more of the
-                        system under the accepted account, code and licensing terms.
-                    </BlogText>
-                    <BlogText>
                         For the build side of that arithmetic, see{" "}
                         <Link href="/blog/how-much-does-a-website-cost" className={inlineLinkClass}>what a website costs to build</Link>{" "}
                         and our published{" "}
@@ -361,14 +354,25 @@ export default function SquarespaceVsCustomWebsitePage() {
                         <Link href="/blog/website-migration-cost-2026" className={inlineLinkClass}>the website migration cost guide</Link>.
                     </BlogText>
 
-                    <BlogHeader>6. Understand export and exit</BlogHeader>
+                    <BlogHeader id="exports">What Squarespace&apos;s APIs and exports cover</BlogHeader>
                     <BlogText>
-                        Squarespace&apos;s XML export includes selected content but excludes several page types, store
-                        pages, product and video blocks, drafts, style settings and custom CSS. A custom migration must
-                        independently inventory and transform those excluded systems. For the target, require content
-                        and data export, account control, repository access and documented handoff. Our{" "}
+                        Squarespace&apos;s API and export docs set what a move can carry. Its developer APIs are{" "}
+                        {spec("squarespace-api-scope").value} (checked {asOf("squarespace-api-scope")}). The site export
+                        is {spec("squarespace-export-scope").value}, and drafts, style settings, custom CSS, and
+                        product and video blocks stay behind too (checked {asOf("squarespace-export-scope")}). The
+                        product export covers {spec("squarespace-product-csv-export").value} (checked{" "}
+                        {asOf("squarespace-product-csv-export")}). A custom migration has to inventory and rebuild
+                        whatever is left out. For the new site, require content and data export, account control,
+                        repository access and documented handover. Our{" "}
                         <Link href="/blog/website-portability" className="text-cognac hover:underline">platform export comparison</Link>{" "}
                         lists what Squarespace&apos;s export covers row by row, next to seven other platforms.
+                    </BlogText>
+                    <BlogText>
+                        Our nearest example is not a Squarespace move.{" "}
+                        <Link href="/work/mycustompatches" className={inlineLinkClass}>MyCustomPatches</Link>, an
+                        independent client, was a decade-old WordPress site. We rebuilt it in custom Next.js in about 22
+                        days, with 13 templates and zero downtime at cutover. It&apos;s a quote-request site with no
+                        checkout, and our record doesn&apos;t say whether the 22 days were calendar or business days.
                     </BlogText>
                     <BlogText>
                         Treat the domain and mailboxes as a separate work item from the site. Confirm who holds the
@@ -383,9 +387,9 @@ export default function SquarespaceVsCustomWebsitePage() {
                         covers what account and repository control means in practice.
                     </BlogText>
 
-                    <BlogHeader>7. Compare SEO controls</BlogHeader>
+                    <BlogHeader>Compare SEO controls</BlogHeader>
                     <BlogText>
-                        Check who controls each of these on the platform you are on. Those answers decide whether an SEO problem is an implementation task or a platform boundary, which is the only version of the question worth arguing about. Five control areas settle it.
+                        Check who controls each of these on the platform you are on. Those answers decide whether an SEO problem is an implementation task or a platform boundary. Five control areas settle it.
                     </BlogText>
                     <BlogList
                         items={[
@@ -397,11 +401,8 @@ export default function SquarespaceVsCustomWebsitePage() {
                         ]}
                     />
                     <BlogText>
-                        Check who controls each of those on the platform you are on. Ask which structured data
-                        Squarespace generates for your page types, whether you can change or remove it, how much of the
-                        sitemap you can influence, and what has to be injected as custom code to close a gap. Those
-                        answers decide whether an SEO problem is an implementation task or a platform boundary, which
-                        is the only version of the question worth arguing about.
+                        On Squarespace, ask which structured data it generates for your page types, how much of the
+                        sitemap you can influence, and what has to be injected as custom code to close a gap.
                     </BlogText>
                     <BlogText>
                         Neither platform guarantees rankings. A migration can reduce avoidable technical risk, while
@@ -412,9 +413,9 @@ export default function SquarespaceVsCustomWebsitePage() {
                         <Link href="/blog/will-migrating-hurt-my-seo" className={inlineLinkClass}>what a migration does to search visibility</Link>.
                     </BlogText>
 
-                    <BlogHeader>8. Choose Squarespace when</BlogHeader>
+                    <BlogHeader id="stay">Who should stay on Squarespace</BlogHeader>
                     <BlogText>
-                        Stay when the supported editor and feature set meet the requirements you have accepted, and when the team genuinely values managed hosting and a single vendor. The condition that decides it most often is the last one: an organization that does not want ongoing engineering ownership should not buy ongoing engineering ownership.
+                        Stay when the supported editor and feature set meet the requirements you have accepted, and when the team values managed hosting and a single vendor. The condition that decides it most often is the last one: an organization that does not want ongoing engineering ownership should not buy ongoing engineering ownership.
                     </BlogText>
                     <BlogList
                         items={[
@@ -426,7 +427,7 @@ export default function SquarespaceVsCustomWebsitePage() {
                         ]}
                     />
 
-                    <BlogHeader>9. Evaluate custom when</BlogHeader>
+                    <BlogHeader id="go-custom">Who should go custom</BlogHeader>
                     <BlogText>
                         Ask for a custom-build quote when Squarespace makes an important customer task difficult, cannot connect the tools you need, or still loads too slowly after practical fixes. Compare the build and ongoing support costs with the work it would save your team. Use cautious estimates of future sales.
                     </BlogText>
@@ -447,12 +448,28 @@ export default function SquarespaceVsCustomWebsitePage() {
                         shows the kind of scope that comes out the other side.
                     </BlogText>
 
-                    <BlogHeader>10. Use contract-specific migration terms</BlogHeader>
+                    <BlogHeader id="users-say">What Squarespace users say</BlogHeader>
                     <BlogText>
-                        PandaCodeGen publishes $1,500, $3,500 and $5,000 planning tiers. The accepted
-                        scope controls final price, support, refund, ownership, performance and change terms. Payment is
-                        normally 30 percent at onboarding and 70 percent on delivery. There is no universal second-year
-                        payback or outcome guarantee. How we run the move itself is described on our{" "}
+                        Squarespace users&apos; opinions, not verified. Each quote links to the post it came from.
+                    </BlogText>
+                    <BlogQuote>
+                        Honestly pretty basic stuff. Having multiple sized fonts and varied text formatting in one text box, changing line height on one section of one page rather than across the entire website, making sure photos stay in place and the correct size rather than getting all wonky when you change the screen size. I could go on.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/WholeHuckleberry7081</strong> · r/squarespace · Apr 7, 2026 · replying in their own thread about what they wanted to change · <a href="https://www.reddit.com/r/squarespace/comments/1sec045/hate_ss_but_unsure_what_platform_to_move_to/oepxfgt/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <BlogQuote>
+                        Honestly, it&apos;s kind of baffling that there&apos;s still no option to have separate versions for desktop and mobile. Every time I finish something on desktop and then switch to mobile to tweak it for a better experience, everything shifts—settings change, the layout breaks. It&apos;s really frustrating. I&apos;ve seen platforms with way fewer resources handle this better and actually offer that flexibility.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/Gabsnmaia</strong> · r/squarespace · Apr 30, 2026 · 17 upvotes · <a href="https://www.reddit.com/r/squarespace/comments/1szxt8p/why_cant_we_customize_desktop_and_mobile/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+
+                    <BlogHeader id="cost-with-us">What a move to custom costs with us</BlogHeader>
+                    <BlogText>
+                        PandaCodeGen&apos;s website tiers are Starter from $1,500 (up to 7 pages), Growth from $3,500 (8
+                        to 20 pages) and Scale from $5,000 (more than 20 pages or a complex store), paid 30 percent at
+                        onboarding and 70 percent at launch. Builds with bookings, payments and a portal start at
+                        $10,000 and are paid 30/40/30, with the last 30 percent after a live booking test. The accepted
+                        scope controls final price, support, ownership and change terms. If we fail to deliver the
+                        signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business
+                        days. How we run the move itself is described on our{" "}
                         <Link href="/services/squarespace" className={inlineLinkClass}>Squarespace migration service page</Link>.
                     </BlogText>
 
