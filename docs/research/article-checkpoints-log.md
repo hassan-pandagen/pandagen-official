@@ -26,6 +26,52 @@ almost no clicks and low positions.
 shared FAQ card layout; that commit builds on its own, checked 30 Nov), check the live site,
 then the rest. Request indexing for every URL below once the deploy is live.
 
+## Progress tracker (updated 18 Dec 2026)
+
+88 posts in src/data/blog.ts. **55 reviewed** (a section below), **33 to go.** At 2-3 posts a day the
+last one lands around mid-January 2027.
+
+Order: most Search Console impressions first (90 days to 16 Dec 2026). Impressions / clicks.
+
+1. [ ] pagepro-alternatives (471 / 0)
+2. [ ] nextjs-sanity-stack (260 / 3)
+3. [ ] webflow-user-accounts-sunset-date-2026 (213 / 0)
+4. [ ] elementor-kills-seo (193 / 3)
+5. [ ] wordpress-vs-nextjs (193 / 1)
+6. [ ] how-website-speed-affects-seo (162 / 0)
+7. [ ] wordpress-traffic-drop-speed (162 / 0)
+8. [ ] ai-built-website-checklist (108 / 7)
+9. [ ] for-agencies-offer-custom-web-development (98 / 0)
+10. [ ] website-portability (93 / 1)
+11. [ ] gohighlevel-vs-wordpress (88 / 0)
+12. [ ] lovable-site-not-showing-on-google (76 / 0)
+13. [ ] wordpress-migration-cost (58 / 0)
+14. [ ] woocommerce-low-conversion-rate (54 / 0)
+15. [ ] how-to-speed-up-your-website (51 / 0)
+16. [ ] what-is-llms-txt (41 / 0)
+17. [ ] google-universal-commerce-protocol-what-it-means-for-your-store (38 / 0)
+18. [ ] which-website-builders-can-go-headless (38 / 0)
+19. [ ] shopify-plus-still-slow (37 / 0)
+20. [ ] website-developer-agency (27 / 0)
+21. [ ] aeo-playbook-built-into-every-website (27 / 0)
+22. [ ] google-algorithm-updates (23 / 0)
+23. [ ] ai-referral-revenue-2026 (17 / 0)
+24. [ ] woocommerce-migration-cost (16 / 0)
+25. [ ] web-accessibility-glossary (14 / 0)
+26. [ ] how-much-does-a-website-cost (13 / 0)
+27. [ ] do-you-own-your-website (12 / 0)
+28. [ ] web-accessibility-statistics-2026 (8 / 0)
+29. [ ] why-we-chose-nextjs-over-wordpress-2026 (7 / 0)
+30. [ ] is-it-cheaper-to-build-your-own-website (5 / 0)
+31. [ ] core-web-vitals-explained (4 / 0)
+32. [ ] cms-market-share-2026 (4 / 0)
+33. [ ] ai-search-visibility-tracking (3 / 0)
+
+After the last post:
+- Wait for recrawl through late December and January. Request indexing for every pushed post; don't judge a post before its 28-day check.
+- Then a full Screaming Frog crawl (the sitemap lists 180 URLs, under the free version's 500-URL limit): broken links, redirect chains, missing or duplicate titles and descriptions, canonicals, orphan pages, image sizes. Fix, push, resubmit the sitemap in Search Console.
+- Measure in February and March: indexing, impressions, clicks and position per post against the baselines below.
+
 ## The posts
 
 **1. divi-theme-slow** (the experiment, a ranking page)
