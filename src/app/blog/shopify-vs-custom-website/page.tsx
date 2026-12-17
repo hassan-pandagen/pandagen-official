@@ -211,6 +211,14 @@ export default function ShopifyVsCustomWebsitePage() {
                         separate. On Shopify Payments this extra fee doesn&apos;t apply, and the card rate depends on your plan.
                     </BlogText>
 
+                    <BlogHeader>Is Shopify still relevant in 2026?</BlogHeader>
+                    <BlogText>
+                        Yes. In the quarter that ended September 30, 2026, Shopify reported{" "}
+                        {spec("shopify-q3-2026-results").value}, in its{" "}
+                        <a href={spec("shopify-q3-2026-results").source} target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>November 3, 2026 results</a>.
+                        Leaving Shopify is a decision about what your store needs, not about the platform fading.
+                    </BlogText>
+
                     <section data-speakable="true" className="my-10 rounded-2xl border border-stone-200 bg-stone-50 p-7">
                         <h2 className="mb-3 text-xl font-bold text-charcoal">First: which &ldquo;custom website&rdquo; do you mean?</h2>
                         <p className="mb-4 leading-relaxed text-stone-700">
