@@ -246,7 +246,7 @@ export default function WordPressVsCustomCostPage() {
                         ]}
                     />
                     <BlogText>
-                        Two of those lines are easy to underestimate. Our notes on{" "}
+                        In our experience, update testing and plugin replacement are the two lines people underestimate. Our notes on{" "}
                         <Link href="/blog/how-to-fix-slow-wordpress" className="text-cognac hover:underline">diagnosing a slow WordPress site</Link>{" "}
                         show where the hours usually go.
                     </BlogText>
@@ -254,25 +254,12 @@ export default function WordPressVsCustomCostPage() {
                     <BlogHeader id="invoices">How much does WordPress maintenance cost?</BlogHeader>
                     <BlogText>
                         Your WordPress maintenance cost is what the last twelve months of invoices add up to, plus the
-                        hours someone spends on updates and fixes; the number people quote from memory is usually lower. Pull the last twelve months of invoices and renewal notices and sort
-                        them into six groups. Work from what was billed, not from the list of installed plugins: the
-                        lines that get forgotten are the annual renewals and the support retainer that has been
-                        running since launch.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Hosting, the CDN, storage, backups, a staging site and your domain",
-                            "Your theme, the page builder, and the plugins doing forms, SEO, security, caching and media",
-                            "Commerce, subscriptions, bookings, memberships and payment-related extensions",
-                            "Search, email sending, analytics, the consent banner, chat, monitoring, and anything wiring them together",
-                            "Agency, freelancer, care-plan and emergency-support retainers",
-                            "Taxes, currency, overages, seats and annual renewal changes",
-                        ]}
-                    />
-                    <BlogText>
-                        Public list prices can differ from what you pay on a contracted, grandfathered, promotional or
-                        usage-based plan, so the invoice wins. For every line, note who is billed, when it renews, how
-                        much of it you actually use, what depends on it, and what breaks if you cancel it.
+                        hours someone spends on updates and fixes; the number people quote from memory is usually lower.
+                        Pull those invoices and renewal notices and sort them: hosting, theme and plugins,
+                        commerce extensions, outside services, support retainers, and taxes or overages. Work from what
+                        was billed, not from the list of installed plugins. The table below lists the lines people most
+                        often miss. Public list prices can differ from what you pay on a contracted, grandfathered,
+                        promotional or usage-based plan, so the invoice wins.
                     </BlogText>
 
                     <p className="mb-2 mt-6 font-bold text-charcoal">Cost lines people forget</p>
