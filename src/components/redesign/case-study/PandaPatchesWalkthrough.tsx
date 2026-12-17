@@ -69,7 +69,7 @@ export default function PandaPatchesWalkthrough() {
       lead={<>The <strong>storefront</strong> customers see, the <strong>content editor</strong> your team controls, and the <strong>operations system</strong> behind each order.</>}
       navAriaLabel="Explore the Panda Patches build"
       chapters={chapters}
-      handoff="An enquiry becomes a quote. A confirmed order moves through payment, production and delivery—with the team working from the same record."
+      handoff="An enquiry becomes a quote. A confirmed order moves through payment, production and delivery. The team works from the same record throughout."
     />
   );
 }

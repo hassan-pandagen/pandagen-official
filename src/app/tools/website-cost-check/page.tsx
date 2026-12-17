@@ -102,7 +102,7 @@ const upkeep = [
 
 export const metadata: Metadata = {
   title: { absolute: "Website Cost Check: Free Connector for Claude and ChatGPT | PandaCodeGen" },
-  description: `A free, read-only connector that lets AI assistants compare a Webflow quote with ${PRICED} partner starting prices, look up dated platform prices and total a Shopify app bill. No login.`,
+  description: `Use AI to compare a Webflow quote with ${PRICED} partner starting prices, check platform prices and total Shopify app fees. Free, with no login.`,
   alternates: { canonical: "/tools/website-cost-check" },
   openGraph: {
     title: "Website Cost Check: a free connector for Claude and ChatGPT",
@@ -184,7 +184,7 @@ export default function WebsiteCostCheckPage() {
                   </div>
                   <div>
                     <dt>Middle half of UK prices</dt>
-                    <dd>{usd(uk.middleHalf[0])}–{usd(uk.middleHalf[1])}</dd>
+                    <dd>{usd(uk.middleHalf[0])} to {usd(uk.middleHalf[1])}</dd>
                   </div>
                 </dl>
                 <p className={styles.reportContext}>

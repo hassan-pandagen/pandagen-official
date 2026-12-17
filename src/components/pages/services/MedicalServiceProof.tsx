@@ -13,7 +13,7 @@ export default function MedicalServiceProof() {
         <div>
           <h2 id="medical-client-proof" className={v.storyTitle}>Our medical client: a training school&apos;s website and staff portal.</h2>
           <p>A Step Above Medical used to confirm places and send payment links by hand. We rebuilt the site so students can pick a class and pay when they book.</p>
-          <p>Staff can check the class list, message students and approve certificates in one place.</p>
+          <p>When a student calls about a certificate, staff can open their record to check attendance, payment, signed paperwork and whether the email reached them.</p>
           <Link href="/work/a-step-above-medical" className={s.textLink}>See the system and results</Link>
         </div>
         <div>

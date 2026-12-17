@@ -21,7 +21,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "Payload CMS Pricing: What It Costs to Run (2026)";
 const description =
-    "Payload CMS pricing: $0 for the MIT-licensed software. You pay for hosting, a database and updates. Dated Vercel, Neon and Cloudflare prices, and our demo setup.";
+    "Payload CMS is free under the MIT license. Compare hosting and database costs on Vercel, Neon and Cloudflare and see how we set up our demo.";
 
 const license = spec("payload-license");
 const figma = spec("payload-figma");
@@ -179,7 +179,7 @@ export default function PayloadCmsPricingPage() {
                             production anywhere Node.js runs. Payload Enterprise has no published price.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Checked December 17, 2026 against Payload&apos;s website and GitHub releases, and the
+                            Checked {asOf("payload-cloud-status")} against Payload&apos;s website and GitHub releases, and the
                             pricing pages of Vercel, Neon and Cloudflare.
                         </p>
                       </div>
@@ -188,7 +188,7 @@ export default function PayloadCmsPricingPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId={postId} published="2026-12-17" readTime="9 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="payload-cms-pricing" published="2026-12-17" readTime="9 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">Payload pricing: the short answer</h2>
@@ -196,7 +196,7 @@ export default function PayloadCmsPricingPage() {
                             items={[
                                 `The software: $0. Payload is ${license.value}, including in production.`,
                                 `Cheapest setup: from ${workersFrom} a month on Cloudflare Workers Paid, or ${vercelPro.value} on Vercel Pro with Neon's Free database, before usage.`,
-                                "Payload Cloud: is it shut down? Unknown. It isn't named on the Payload pages we checked on December 17, 2026, and payloadcms.com/pricing returns a 404.",
+                                "Payload Cloud: is it shut down? Unknown. It isn't named on the Payload pages listed below, and payloadcms.com/pricing returns a 404.",
                                 "Payload Enterprise: no published price. You get one after a sales call.",
                                 "Payload is a framework for developers. Plan on a developer to build it and keep it updated.",
                             ]}
@@ -218,8 +218,7 @@ export default function PayloadCmsPricingPage() {
 
                     <BlogHeader>What happened to Payload Cloud?</BlogHeader>
                     <BlogText>
-                        Payload Cloud isn&apos;t named on Payload&apos;s home, get-started or enterprise pages as of
-                        December 17, 2026, and payloadcms.com/pricing returns a 404. Payload Cloud was Payload&apos;s own
+                        Payload Cloud isn&apos;t named on Payload&apos;s home, get-started or enterprise pages as of {asOf("payload-cloud-status")}, and payloadcms.com/pricing returns a 404. Payload Cloud was Payload&apos;s own
                         hosting, {cloudLaunch.value}. Payload hasn&apos;t published a post saying what changed, so
                         whether Cloud still takes new sign-ups is unknown. Payload&apos;s get-started page now points to
                         two hosts instead: {deploys.value}.

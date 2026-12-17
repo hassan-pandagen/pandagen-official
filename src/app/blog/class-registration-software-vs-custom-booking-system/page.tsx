@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import StackGuide, { GuideTable, stackGuideMetadata } from "@/components/blog/StackGuide";
 import { asOf, spec } from "@/data/spec-facts";
@@ -20,7 +21,7 @@ import { CAL_BOOKING_URL } from "@/lib/booking";
 // 2 Dec 2026: rebuilt as a buyer's guide (listicle formula: education first, then reviews in one
 // template, then choosing). The owner approved showing vendor prices with a checked date, which
 // replaces the 18 Nov "no prices" line; nothing is ranked. Every vendor fact is read from
-// spec-facts.json and was checked against the vendor's own page on 2 Dec 2026. Competitors get
+// spec-facts.json. Competitors get
 // no criticism in our voice: "not ideal for" lines restate what the vendor's own pages say or omit.
 // 3 Dec 2026: CPR Enroll added (all three ChatGPT Deep Research reports named it; its own pricing
 // page checked). MyTASystem dropped: no official page could be read. Size table, workflow, data and
@@ -97,7 +98,7 @@ export default function Page() {
 
     <h2 id="pricing-models">How class registration software is priced</h2>
     <p>Vendors charge in six main ways, and the same school can pay very different amounts depending on how many students it registers. Stripe, Square or PayPal charge card processing on top in every model we checked.</p>
-    <GuideTable caption="How class registration tools charge, from vendor pricing pages checked 2 December 2026" headers={["Pricing model", "How it works", "Watch for"]} rows={[
+    <GuideTable caption={`How class registration tools charge, from vendor pricing pages checked ${checked}`} headers={["Pricing model", "How it works", "Watch for"]} rows={[
       ["Flat monthly fee", "One price, unlimited students and classes", "Features left out of the single plan"],
       ["Tiers by registrations", "The fee rises with student registrations each month", "A busy month pushing you into the next tier"],
       ["Per-registration fee", "A monthly plan plus a fixed fee for each registration", "Large classes costing more than the plan itself"],
@@ -245,17 +246,27 @@ export default function Page() {
       ["Certificates", "Made by hand", "Issued from the portal, using a PDF template"],
       ["Student contact details", "Email addresses only", "Registration collects a phone number"],
     ]} />
-    <p><strong>Top features:</strong></p>
+    <figure>
+      <Image
+        src="/work/a-step-above-medical-portal-classes.png"
+        alt="A Step Above Medical class schedule showing enrolment, instructor assignments and classes that need attention"
+        width={1912}
+        height={914}
+        sizes="(min-width: 1000px) 960px, 100vw"
+        className="h-auto w-full"
+      />
+      <figcaption>The school&apos;s class schedule before launch. The numbers illustrate the screen layout.</figcaption>
+    </figure>
+    <p><strong>Four situations to try in a registration software demo</strong></p>
+    <p>Ask the vendor to walk through these with you. Here&apos;s how they work at A Step Above Medical.</p>
     <BlogList items={[
-      "Booking and Stripe payment on the school's own website",
-      "A paid booking takes a seat within the class capacity, and an unpaid checkout's seat is released after 30 minutes",
-      "One person can book seats for others, and each attendee gets a link to complete their own registration",
-      "Staff record attendance, and the portal emails each certificate once an administrator approves the student's completion",
-      "Payments and refunds sync to QuickBooks every 30 minutes",
-      "Paid bookings are reported to Google Ads, and refunds adjust them",
-      "Staff can download their records as spreadsheets, and the database is in the school's own account",
+      "Someone leaves checkout with the last seat. The system holds it for 30 minutes, then gives the next person on the waitlist a limited time to claim it.",
+      "An employer pays for a group. Each attendee gets a link to enter their details and sign the terms. Staff can see who still needs to finish.",
+      "A class moves to a new date. Staff record each student's choice. The portal checks transfer deadlines, past transfers and any difference in tuition.",
+      "A student calls about a missing certificate. Staff can see the signed paperwork, payment history and emails on that student's page. They can check whether the certificate still needs approval or the email failed.",
     ]} />
-    <p>In his Clutch review, founder Dillon Lynch reported more than 100 scheduled classes managed in one system, and wrote: &ldquo;They delivered on time everything that was requested.&rdquo; <Link href="/work/a-step-above-medical">Read the full case study</Link>.</p>
+    <p>Ask to see the records too. The school can export spreadsheets from its own database. Payments and refunds sync to QuickBooks every 30 minutes, and a refund also adjusts the sale reported to Google Ads.</p>
+    <p>In his Clutch review, founder Dillon Lynch reported more than 100 scheduled classes managed in one system, and wrote: &ldquo;They delivered on time everything that was requested.&rdquo; <Link href="/work/a-step-above-medical#medical-daily-workflow">See how staff handle registrations</Link>.</p>
     <p><strong>Pricing:</strong> a course website and staff portal with bookings, payments, automated emails, attendance and certificates starts at {systemPrice}. We include QuickBooks sync when you need it and can include small automations in the written scope. <Link href="/pricing#systems">See the package and how we quote it</Link>. Hosting is included with our maintenance or SEO plan.</p>
     <p><strong>Best for:</strong> schools that teach in several cities, issue their own certificates, take employer group bookings or need payments in their accounts.</p>
     <p><strong>Not ideal for:</strong> a school with one course type, one location and standard AHA or Red Cross cards. A monthly tool from the list above costs less and starts sooner.</p>

@@ -142,7 +142,7 @@ export default function SlowWordPressGuide() {
                             plugins that cost the most time, and retest the same pages.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Updated December 16, 2026. WordPress and Google guidance checked December 16, 2026.
+                            WordPress and Google guidance checked December 16, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -345,7 +345,7 @@ export default function SlowWordPressGuide() {
                     />
                     <BlogText>
                         <a href="https://wordpress.org/plugins/query-monitor/" target="_blank" rel="nofollow noopener noreferrer" className={inlineLinkClass}>Query Monitor</a>{" "}
-                        is the tool for the server side of this (version 4.2.0, checked December 16, 2026). It reports the database
+                        helps diagnose slow requests on the server. It reports the database
                         queries fired during a single request with the component responsible for each, the hooks that
                         ran, HTTP API calls made during the request, and the scripts and styles enqueued.{" "}
                         <strong>The view that answers the question directly groups the database queries by component:</strong>{" "}

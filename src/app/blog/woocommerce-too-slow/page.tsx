@@ -160,7 +160,7 @@ export default function WooCommerceTooSlowPage() {
                             before buying another plugin or committing to a new architecture.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed against current Google and WooCommerce documentation on August 2, 2026. The add to cart and checkout sections were rechecked against WooCommerce&apos;s docs and source code on October 4, 2026. On December 7, 2026 we timed cart and checkout requests on a test store: <a href="#test-store" className={inlineLinkClass}>see what we measured</a>.
+                            The original August 2, 2026 analysis draws on Google and WooCommerce documentation. The add to cart and checkout sections were rechecked against WooCommerce&apos;s docs and source code on October 4, 2026. On December 7, 2026 we timed cart and checkout requests on a test store: <a href="#test-store" className={inlineLinkClass}>see what we measured</a>.
                         </p>
                       </div>
                       <div data-article-hero-screen>

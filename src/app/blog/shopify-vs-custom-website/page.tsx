@@ -170,7 +170,7 @@ export default function ShopifyVsCustomWebsitePage() {
                     <BlogHeader>Shopify vs a custom website: the dealbreakers</BlogHeader>
                     <BlogText>
                         These six points decide most switches. Shopify facts come from Shopify&apos;s own pages: plan
-                        prices, the payment provider fee, and checkout and variant limits, all checked December 17, 2026. The custom column describes a store we build for you.
+                        prices, the payment provider fee, and checkout and variant limits. The custom column describes a store we build for you.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
@@ -403,7 +403,7 @@ export default function ShopifyVsCustomWebsitePage() {
                         belongs in this table rather than a build price alone.
                     </BlogText>
 
-                    {/* 17 Dec 2026: cut to one paragraph and renamed after the tothbot review (heading overclaimed). Numbers from research-facts.json, verified 8 Oct 2026. */}
+                    {/* 17 Dec 2026: cut to one paragraph and renamed after the tothbot review (heading overclaimed). Numbers from research-facts.json. */}
                     <BlogHeader>Accessibility on Shopify: what the data shows</BlogHeader>
                     <BlogText>
                         {finding("ecommerce-errors-2026").statement}. Prestashop averaged 143.2, so Shopify had the lowest

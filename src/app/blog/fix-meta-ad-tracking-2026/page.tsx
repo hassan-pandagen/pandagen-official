@@ -9,6 +9,7 @@ import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, ComparisonGrid, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
+import { asOf, spec } from "@/data/spec-facts";
 import { blogPosts } from "@/data/blog";
 import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 
@@ -194,8 +195,8 @@ export default function MetaAdTrackingGuide() {
                             do, Meta spends your budget on the wrong people.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Updated November 30, 2026. Shopify, Meta, Google and WebKit details checked November 30, 2026;
-                            Apple&apos;s App Tracking Transparency details reviewed October 8, 2026.
+                            Shopify, Meta, Google and WebKit details checked November 30, 2026;
+                            Apple&apos;s App Tracking Transparency guidance checked {asOf("apple-app-tracking-transparency")}.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -261,7 +262,7 @@ export default function MetaAdTrackingGuide() {
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>
                             <strong>App Tracking Transparency.</strong> Since iOS 14.5,{" "}
-                            <a href="https://developer.apple.com/app-store/user-privacy-and-data-use/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Apple asks users whether an app may track them</a>{" "}
+                            <a href="https://developer.apple.com/app-store/user-privacy-and-data-use/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>{spec("apple-app-tracking-transparency").value}</a>{" "}
                             across other companies&apos; apps and websites. When someone declines, the tracking you&apos;re
                             allowed to do is restricted. That&apos;s a consent outcome, not a bug.
                         </li>
@@ -564,8 +565,9 @@ export default function MetaAdTrackingGuide() {
                     </BlogText>
                     <BlogText data-speakable="true">{MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adsFix}</BlogText>
                     <BlogText>
-                        We are not claiming the new campaigns produced the school&apos;s bookings. What changed is that
-                        every paid registration is now counted, so the ad budget is judged on real sales. The full
+                        The school also sends adjustments to Google Ads when a booking is refunded or cancelled.
+                        To check your own setup, pick a refunded order and see whether the amount in your ad reports changed too.
+                        These records show which sales were reported. They can&apos;t tell us how many bookings the ads caused. The full
                         project is in the{" "}
                         <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">A Step Above Medical case study</Link>.
                     </BlogText>

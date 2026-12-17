@@ -223,7 +223,7 @@ export default function WebsiteRebuildCostPage() {
                         Price a rebuild against what the current site costs you: enquiries lost on slow pages, staff
                         hours spent on work the site should do, and tools you pay for separately. One training school,{" "}
                         <Link href="/work/a-step-above-medical" className={linkClass}>A Step Above Medical</Link>, had its
-                        WordPress site rebuilt with online booking, payments, student emails and a staff portal. The
+                        WordPress site rebuilt with more than 180 pages at launch. The project also covered online booking, payments and a staff portal where the team checks attendance and approves certificates. The
                         first 30 days on the new system, against the 30 days before launch:
                     </BlogText>
                     <div className="my-6 grid gap-4 sm:grid-cols-4">

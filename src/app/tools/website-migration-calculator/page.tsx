@@ -17,7 +17,7 @@ const terms = COMMERCIAL.map(({ label, value }) => ({ label, value }));
 const weeks = (plan: string) => terms.find((t) => t.label === `Delivery, ${plan}`)!.value.split(".")[0];
 
 const title = "Website Migration Cost Calculator: Plan Your Move";
-const description = `Free website migration calculator. Enter your pages, blog posts and products to see what has to move, how many old links need redirecting and a starting price from ${startingPrice("Starter")}. No signup.`;
+const description = `Free website migration calculator. Enter page, post and product counts to see what needs moving, how many redirects to plan and costs from ${startingPrice("Starter")}.`;
 
 export const metadata: Metadata = {
   title,

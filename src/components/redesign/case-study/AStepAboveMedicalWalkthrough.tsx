@@ -5,7 +5,7 @@ import CaseStudyWalkthrough, { type WalkthroughChapter } from "./CaseStudyWalkth
 const chapters: WalkthroughChapter[] = [
   {
     id: "editor", label: "Content editor", title: "An editor built for courses and locations.",
-    description: "The content editor separates courses from locations. Staff can change descriptions, durations and photographs without asking a developer to rewrite a page.",
+    description: "The site launched with more than 180 pages, including course, state and city pages. Staff edit course descriptions, durations, photos and locations in Sanity. The public calendar drops each class as soon as it starts.",
     detail: "Each location has its own web address and an active toggle. The editor explains how to remove a city from the location list without deleting its page, and warns against changing an existing address unnecessarily.",
     note: "The screenshots show the Sanity editor used for the website's content. Class operations have their own portal.",
     shots: [
@@ -25,7 +25,7 @@ const chapters: WalkthroughChapter[] = [
   },
   {
     id: "portal", label: "Team operations portal", title: "Bring the class schedule and its paperwork together.",
-    description: "The separate portal gives the team a class schedule with enrolment, instructor assignments and readiness status. Navigation groups student records, certificates, payments-related reporting, emails and account administration in one workspace.",
+    description: "Staff can check how many seats are booked, who is teaching and which classes still need work. Instructors can print a backup roster before class.",
     detail: "The exports screen offers spreadsheet downloads for students, classes, registrations, attendance, payments, certificates and accepted terms. Uploaded documents are stored separately from those spreadsheet records.",
     // 18 Nov 2026, owner: the screens match the live system. The portal captures predate launch
     // (28-29 Sep 2026), so their counts are labelled; "captured before launch" is dropped.
@@ -35,13 +35,13 @@ const chapters: WalkthroughChapter[] = [
         key: "classes", src: "/work/a-step-above-medical-portal-classes.png", width: 1912, height: 914,
         alt: "A Step Above Medical operations portal showing a class schedule, enrolment, instructor assignments, readiness indicators and an attention panel",
         label: "See what each class needs next",
-        body: "The class view keeps scheduling, enrolment and readiness beside each other, with an attention panel for items the team needs to review.",
+        body: "A class can have students enrolled and still be missing a start time. The attention panel flags the problem so staff can fix it before the class email goes out.",
       },
       {
         key: "exports", src: "/work/a-step-above-medical-portal-exports.png", width: 1912, height: 914,
         alt: "A Step Above Medical portal export screen with CSV downloads for students, classes, registrations, attendance, payments, certificates and terms records",
         label: "Take the records out as spreadsheets",
-        body: "Staff can download records as CSV files. The screen distinguishes these records from uploaded documents and says each download is logged.",
+        body: "Staff can check attendance by state or revenue by class in the reports, then download the records they need as CSV files. The portal logs each download.",
       },
     ],
   },

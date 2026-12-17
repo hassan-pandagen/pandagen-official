@@ -509,7 +509,7 @@ export default function SquarespaceTooSlowPage() {
                     <BlogText>
                         Squarespace&apos;s{" "}
                         <a href="https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>own export documentation</a>{" "}
-                        describes a WordPress-format XML file and lists what it leaves out, which as of December 7, 2026
+                        describes a WordPress-format XML file and lists what it leaves out, which
                         includes store pages, portfolio and several other page types, product data and video. Confirm
                         what it actually produces for your account and your page types before you budget the work,
                         because that list changes. Whatever the export misses has to come out by hand or by script,

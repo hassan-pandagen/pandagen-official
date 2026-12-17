@@ -12,7 +12,7 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 const path = "/services/shopify";
 const name = "Shopify Developer: Store Setup, Redesign & Speed";
-const description = "Hire a Shopify developer for store setup, theme redesign, speed optimization or a move to Shopify. Every old URL redirected, real orders tested. From $1,500, fixed in writing.";
+const description = "Shopify store setup, redesign and migration from $1,500. We fix slow pages, redirect old URLs and test real orders before launch.";
 
 export const metadata: Metadata = {
   title: name,

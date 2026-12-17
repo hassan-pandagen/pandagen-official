@@ -149,7 +149,7 @@ export default function WordPressMigrationCostPage() {
                             platform-migration prices for a host change.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed against current WordPress, Google and host documentation on August 2, 2026.
+                            This August 2, 2026 cost breakdown draws on WordPress, Google and hosting provider documentation.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -254,8 +254,7 @@ export default function WordPressMigrationCostPage() {
                         <BlogText>
                             Two different jobs share one word, and only one of them is worth agency money. Moving a
                             WordPress site from one host to another keeps the same software, theme, plugins and
-                            database. Nothing is rebuilt. Most hosting companies do that transfer when you buy a plan:
-                            as of August 2, 2026,{" "}
+                            database. Nothing is rebuilt. Some hosts offer migration when you buy a plan. For example,{" "}
                             <a href="https://kinsta.com/wordpress-hosting/migration/" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Kinsta</a>{" "}
                             publishes &ldquo;Unlimited Free WordPress Migrations From All Hosts&rdquo;, and{" "}
                             <a href="https://www.siteground.com/kb/how_is_a_website_transfered" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>SiteGround</a>{" "}

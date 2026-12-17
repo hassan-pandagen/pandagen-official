@@ -34,8 +34,9 @@ export default function Page() {
 
     <h2>What does a real before and after look like?</h2>
     <p>A Step Above Medical, a medical training business, ran its old WordPress site with an enquiry form. The team replied by email and sent each student a Stripe payment link. Certificates were made by hand. The owner confirmed those details on 21 October 2026.</p>
-    <p>We rebuilt the site with Next.js and a Sanity editor, and built a separate operations portal on Supabase. Students now book a class and pay by Stripe on the website. The system sends the booking emails automatically with the fees, dates and venue, and the portal issues certificates from a PDF template we designed. The <Link href="/work/a-step-above-medical">full case study</Link> has the before and after table.</p>
-    <p>The point for your own decision is the shape of the work, not the brand names. Before, every booking needed a person to read an enquiry, write a reply and send a payment link. After, the booking, the payment, the emails and the certificate follow from one action by the student. A scheduling tool would have covered the calendar part and none of the rest.</p>
+    <p>Students now choose a class and pay in full or leave a deposit through Stripe on the website. Checkout holds the seat for 30 minutes. Once the payment goes through, the student gets a confirmation email.</p>
+    <p>What happens if a student pays the rest in cash on the first day? Staff find the balance in a report and record the payment against the booking. The instructor records attendance. An administrator checks that the student has paid in full, signed the paperwork and met the course requirements before approving the certificate for email delivery.</p>
+    <p>Try that same booking in any tool you&apos;re considering. Can the person checking students in see what&apos;s owed? Can the person issuing certificates see who qualified? <Link href="/work/a-step-above-medical#medical-daily-workflow">See how the school handles both jobs</Link>.</p>
 
     <h2>What should you ask before you pick a route?</h2>
     <ul>

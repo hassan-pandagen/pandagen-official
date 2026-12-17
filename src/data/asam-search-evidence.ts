@@ -33,7 +33,7 @@ export const ASAM_WEB_SEARCH_COMPARISON = {
   before: {
     start: "2026-09-20",
     end: "2026-10-19",
-    label: "20 September–19 October 2026",
+    label: "20 September to 19 October 2026",
     clicks: 174,
     src: "/proof/asam-web-search-before-2026-09-20-to-10-19.png",
     alt: "astepabovemed.com Google Search Console Web report chart for 20 September to 19 October 2026, before relaunch. Blue shows daily clicks and purple shows impressions. The report recorded 174 clicks across the period.",
@@ -41,7 +41,7 @@ export const ASAM_WEB_SEARCH_COMPARISON = {
   after: {
     start: "2026-10-20",
     end: "2026-11-18",
-    label: "20 October–18 November 2026",
+    label: "20 October to 18 November 2026",
     clicks: 793,
     src: "/proof/asam-web-search-after-2026-10-20-to-11-18.png",
     alt: "astepabovemed.com Google Search Console Web report chart for 20 October to 18 November 2026, after relaunch. Blue shows daily clicks and purple shows impressions. The report recorded 793 clicks across the period at capture on 19 November.",

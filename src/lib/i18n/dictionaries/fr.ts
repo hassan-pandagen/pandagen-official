@@ -493,7 +493,7 @@ const fr: Dictionary = {
     meta: {
       title: "Tarifs et périmètre de création de sites | PandaCodeGen",
       description:
-        "Sites sur mesure et sites WordPress dès 1 500 $. Réparations et améliorations chiffrées selon le périmètre. Prix et prestations convenus par écrit avant les travaux.",
+        "Sites sur mesure et sites WordPress dès 1 500 $. Devis écrit avant les travaux, y compris pour les réparations et les améliorations.",
     },
     hero: {
       eyebrow: "Clarté contractuelle",

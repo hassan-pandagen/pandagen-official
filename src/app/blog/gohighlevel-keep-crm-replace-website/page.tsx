@@ -22,7 +22,7 @@ const canonicalUrl = "https://www.pandacodegen.com/blog/gohighlevel-keep-crm-rep
 // paragraphs cut, answer-first openers, lead-source (UTM) step added, year out of the title.
 const title = "Keep GoHighLevel as Your CRM and Replace Only the Website";
 const description =
-    "Yes, you can keep GoHighLevel for contacts, workflows and calendars and replace only the website. How the hybrid works, our tests of the lead handoff, and when to stay native.";
+    "Keep GoHighLevel for contacts, workflows and calendars while replacing your website. See how we tested form submissions and when to keep the built-in site.";
 
 export const dynamic = "force-static";
 
@@ -152,7 +152,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                             current site is costing you leads and someone will own the connection after launch.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Updated December 8, 2026. HighLevel&apos;s developer docs (webhooks, rate limits, MCP) and Vercel&apos;s crawler study rechecked December 8, 2026; HighLevel support articles on API keys last checked October 8, 2026.
+                            Updated December 8, 2026. HighLevel&apos;s developer docs (webhooks, rate limits, MCP) and Vercel&apos;s crawler study rechecked December 8, 2026; The API key guidance comes from our October 8, 2026 review of HighLevel support articles.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -265,7 +265,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         Keeping HighLevel as your CRM also keeps its AI connection. HighLevel&apos;s MCP server lets an
                         AI assistant find contacts, book appointments, send messages and update deals in your account.
                         Its documentation lists &ldquo;more than 700 actions across 38 HighLevel features&rdquo; (717 in its
-                        table), connected with your HighLevel login instead of an API key (checked 8 December 2026).
+                        table), connected with your HighLevel login instead of an API key.
                     </BlogText>
                     <BlogText>
                         Replacing only the website doesn&apos;t touch that, because the contacts, calendars and
@@ -523,7 +523,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     </BlogText>
                     <BlogText>
                         Google can render JavaScript. AI crawlers are a different case: Vercel&apos;s crawler analysis,
-                        published December 17, 2024 and rechecked December 8, 2026, found that GPTBot and Claude&apos;s crawler
+                        published December 17, 2024, found that GPTBot and Claude&apos;s crawler
                         fetch JavaScript files but don&apos;t execute them. That&apos;s a dated finding about specific bots, and one more
                         reason to serve the main content in the page itself.
                     </BlogText>

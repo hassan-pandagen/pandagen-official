@@ -11,7 +11,7 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 const path = "/services/website-maintenance";
 const name = "Website Maintenance Services";
 const title = "Website Maintenance Services & Plans | From $500/mo";
-const description = "Monthly website maintenance for sites we built or someone else did: updates, security patches, fixes, support, a written monthly report, 4 blog posts and on-page SEO. From $500 a month.";
+const description = "Website maintenance from $500 a month, even if someone else built your site. Includes fixes, security updates, on-page SEO, four posts and a monthly report.";
 
 export const metadata: Metadata = {
   title,

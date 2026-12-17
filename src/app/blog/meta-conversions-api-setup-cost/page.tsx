@@ -20,7 +20,7 @@ const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 // 13 Dec 2026: retitled for the top query, "meta conversions api consultant" (tothbot review).
 const title = "Meta Conversions API Setup: Consultant, DIY and Cost";
 const description =
-    "What a Meta Conversions API consultant sets up, the four routes from Meta's no-fee one-click setup to a custom build, and what moves the cost. Meta's documentation reread December 13, 2026.";
+    "What does a Meta Conversions API consultant do? Compare four setup options, from the free one-click setup to a custom build, and see what affects cost.";
 
 export const dynamic = "force-static";
 

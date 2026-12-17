@@ -187,7 +187,7 @@ export default function PageSpeedProcessGuide() {
                     </div>
                     <div className="my-6 overflow-x-auto">
                         <table className="w-full border-collapse text-left text-sm">
-                            <caption className="mb-2 text-left text-xs text-stone-500">How Lighthouse 10 and later weights the performance score. Source: Chrome Lighthouse performance scoring, checked December 16, 2026.</caption>
+                            <caption className="mb-2 text-left text-xs text-stone-500">How Lighthouse 10 and later weights the performance score. Source: <a href="https://developer.chrome.com/docs/lighthouse/performance/performance-scoring">Chrome Lighthouse performance scoring</a>.</caption>
                             <thead>
                                 <tr className="border-b border-stone-300">
                                     <th className="py-2 pr-4 font-semibold text-charcoal">Lab metric</th>

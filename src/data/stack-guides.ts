@@ -199,7 +199,7 @@ export const stackGuidePosts: StackGuidePost[] = [
     // 3 Dec 2026, owner: Discover-graded title used for link previews only; H1 and title tag unchanged.
     socialTitle: "Which Class Registration Software Issues CPR Cards? 8 Tools Checked",
     date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-02", eyebrow: "Booking / Training schools",
-    excerpt: "What class registration software does, the features a training school should check and how vendors charge, then eight tools and a custom build reviewed, with prices checked on each vendor's own site.",
+    excerpt: "Compare eight class registration tools with a custom booking system. See vendor prices, how fees work and which features training schools should test.",
     category: "Guide", readTime: "19 min", illustrationType: "cost", cardStat: "9 options", cardStatLabel: "Eight tools and a custom build, prices checked on each vendor's site",
     faqs: [
       { question: "Which class registration software issues AHA eCards?", answer: "Enrollware lists AHA, Red Cross and HSI eCard integration on its pricing page, and ClassByte says it issues student cards and eCards. JoinCPR and CPR Enroll keep card numbers and expiry dates, but say the certifying body issues the card itself. Checked 2 and 3 December 2026." },

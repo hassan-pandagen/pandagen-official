@@ -12,7 +12,7 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 const path = "/services/ai-seo";
 const name = "AI SEO & GEO Services for Small Business";
 const description =
-  "AI SEO, AEO and GEO for small business websites: ten buyer questions, one shipped improvement a month and an honest report, from $500 a month. No citation guarantees.";
+  "AI SEO for small businesses from $500 a month. We test ten buyer questions, improve your site each month and report what changed. Citations vary.";
 
 export const metadata: Metadata = {
   title: name,

@@ -20,7 +20,7 @@ const quotePrices = (partners + quoteData.markets.reduce((n, m) => n + m.listing
 const apps = appPricing.apps.length;
 
 const title = "Free Website Tools: Speed Test, Cost and Quote Checks";
-const description = `Free website tools built on data we collected ourselves: a Shopify speed test against ${stores} stores, a website quote checker, a migration calculator, a site audit and app bill calculators. No signup.`;
+const description = `Check a website quote, estimate migration costs or compare Shopify speed with ${stores} stores. Try our free site audit and app bill calculators.`;
 
 export const metadata: Metadata = {
   title,

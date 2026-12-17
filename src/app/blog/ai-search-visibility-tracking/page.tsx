@@ -207,7 +207,7 @@ export default function AiSearchVisibilityTracking() {
                     <BlogHeader id="bing-opportunity-ranges">Does a Bing opportunity range mean we already have those citations?</BlogHeader>
                     <BlogText>
                         No. If &quot;methods to measure AI search visibility for businesses&quot; appears under Top
-                        Opportunity Queries with a range of 51–100, that is an opportunity where other sites appear
+                        Opportunity Queries with a range of 51 to 100, that is an opportunity where other sites appear
                         and yours does not. It is neither your citation count nor monthly search volume.
                         Microsoft describes <a href="https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/" className="text-cognac hover:underline">Topics Portfolio</a> as
                         a beta planning tool with approximate ranges. Use the query to find a useful question your

@@ -1,4 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- ImageResponse renders raw image elements into the generated PNG. */
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import type { OgContent } from "@/lib/seo/og";
 
 const orange = "#b8410c";
@@ -23,21 +25,21 @@ type OgVariant = "migration" | "journal" | "case-study" | "engagement" | "profil
  * public/ and as the preview image on every share of that page. Redact before
  * adding, and assume both surfaces are permanent.
  */
-const caseStudyImages: Record<string, string> = {
-  "/work/mycustompatches": "/work/mycustompatches.png",
-  "/work/panda-patches": "/work/panda-patches.png",
-  "/work/ladies-4-jesus": "/work/ladies-4-jesus.png",
-  "/work/emblematic-studio": "/work/emblematic-studio.png",
+const caseStudyImages: Record<string, () => Promise<Buffer>> = {
+  "/work/mycustompatches": () => readFile(join(process.cwd(), "public/work/mycustompatches.png")),
+  "/work/panda-patches": () => readFile(join(process.cwd(), "public/work/panda-patches.png")),
+  "/work/ladies-4-jesus": () => readFile(join(process.cwd(), "public/work/ladies-4-jesus.png")),
+  "/work/emblematic-studio": () => readFile(join(process.cwd(), "public/work/emblematic-studio.png")),
   // Redacted 29 Aug 2026. Customer names, sales-agent email addresses, order
   // IDs, dates, amounts and the revenue tiles are all blurred. The unredacted
   // original lives in private-assets/ and must never return to public/. The
   // note above records what happened the first time it did.
-  "/work/enterprise-ops": "/work/enterprise-ops.png",
+  "/work/enterprise-ops": () => readFile(join(process.cwd(), "public/work/enterprise-ops.png")),
 };
 
-const profileImages: Record<string, string> = {
-  "/about/hassan": "/team/hassan.png",
-  "/about/imran": "/team/imran.png",
+const profileImages: Record<string, () => Promise<Buffer>> = {
+  "/about/hassan": () => readFile(join(process.cwd(), "public/team/hassan.png")),
+  "/about/imran": () => readFile(join(process.cwd(), "public/team/imran.png")),
 };
 
 function classify(path: string): OgVariant {
@@ -173,13 +175,12 @@ function JournalPanel({ content }: { content: OgContent }) {
   );
 }
 
-function CaseStudyPanel({ content, origin }: { content: OgContent; origin: string }) {
-  const asset = caseStudyImages[content.path];
+function CaseStudyPanel({ asset }: { asset?: string }) {
   return (
     <ArtifactShell note="CASE FILE / SELECTED WORK">
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}><span style={{ display: "flex", fontFamily: "Georgia, serif", fontSize: 27 }}>Implementation evidence</span><span style={{ display: "flex", fontSize: 10, letterSpacing: "0.13em", color: "#99928a" }}>FIRST-PARTY</span></div>
       <div style={{ display: "flex", width: "100%", height: 242, marginTop: 20, position: "relative", overflow: "hidden", background: "#292622", border: "1px solid #4d4842" }}>
-        {asset ? <img src={new URL(asset, origin).toString()} width={398} height={242} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : <div style={{ display: "flex", width: "100%", height: "100%", alignItems: "center", justifyContent: "center", fontFamily: "Georgia, serif", fontSize: 40, color: "#eee7dd" }}>Selected work</div>}
+        {asset ? <img src={asset} width={398} height={242} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : <div style={{ display: "flex", width: "100%", height: "100%", alignItems: "center", justifyContent: "center", fontFamily: "Georgia, serif", fontSize: 40, color: "#eee7dd" }}>Selected work</div>}
         <div style={{ position: "absolute", left: 0, bottom: 0, display: "flex", width: "100%", height: 54, background: "linear-gradient(transparent, rgba(15,14,12,.88))" }} />
       </div>
       <div style={{ display: "flex", justifyContent: "space-between", marginTop: 18 }}>
@@ -209,8 +210,7 @@ function EngagementPanel({ content }: { content: OgContent }) {
   );
 }
 
-function ProfilePanel({ content, origin }: { content: OgContent; origin: string }) {
-  const asset = profileImages[content.path];
+function ProfilePanel({ asset }: { asset?: string }) {
   return (
     <ArtifactShell note="ENGINEERING TEAM / PROFILE">
       <div style={{ display: "flex", justifyContent: "space-between", height: 318, marginTop: 2 }}>
@@ -218,7 +218,7 @@ function ProfilePanel({ content, origin }: { content: OgContent; origin: string 
           <span style={{ display: "flex", fontFamily: "Georgia, serif", fontSize: 29 }}>People accountable for the work.</span>
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>{["Architecture", "Implementation", "Validation", "Handover"].map((item, index) => <div key={item} style={{ display: "flex", gap: 10, alignItems: "center", color: "#c8c1b8", fontSize: 13 }}><span style={{ display: "flex", color: orange, fontSize: 11 }}>0{index + 1}</span>{item}</div>)}</div>
         </div>
-        {asset && <img src={new URL(asset, origin).toString()} width={186} height={318} alt="" style={{ objectFit: "cover", objectPosition: "center top", filter: "grayscale(1)", borderBottom: `5px solid ${orange}` }} />}
+        {asset && <img src={asset} width={186} height={318} alt="" style={{ objectFit: "cover", objectPosition: "center top", filter: "grayscale(1)", borderBottom: `5px solid ${orange}` }} />}
       </div>
       <PanelFooter left="FOUNDERS / ENGINEERS" right="Named responsibility." />
     </ArtifactShell>
@@ -244,7 +244,21 @@ function footerTerms(variant: OgVariant) {
   return ["URLS", "CONTENT", "ANALYTICS", "INTEGRATIONS"];
 }
 
-export function OgArtwork({ content, logoUrl, origin }: { content: OgContent; logoUrl: string; origin: string }) {
+// Read only the approved local PNGs. Never fetch from the request host.
+export async function loadOgImages(path: string) {
+  const load = Object.hasOwn(caseStudyImages, path) ? caseStudyImages[path]
+    : Object.hasOwn(profileImages, path) ? profileImages[path] : undefined;
+  const [logo, image] = await Promise.all([
+    readFile(join(process.cwd(), "public/logo.png")),
+    load?.(),
+  ]);
+  return {
+    logoUrl: "data:image/png;base64," + logo.toString("base64"),
+    asset: image ? "data:image/png;base64," + image.toString("base64") : undefined,
+  };
+}
+
+export function OgArtwork({ content, logoUrl, asset }: { content: OgContent; logoUrl: string; asset?: string }) {
   const variant = classify(content.path);
   const isHome = content.path === "/";
   const visualTitle = isHome ? "Rebuild without the reset." : content.title;
@@ -271,7 +285,7 @@ export function OgArtwork({ content, logoUrl, origin }: { content: OgContent; lo
           </div>
         </div>
         <div style={{ width: 483, height: 540, display: "flex", marginLeft: 6 }}>
-          {variant === "migration" && <MigrationPanel />}{variant === "journal" && <JournalPanel content={content} />}{variant === "case-study" && <CaseStudyPanel content={content} origin={origin} />}{variant === "engagement" && <EngagementPanel content={content} />}{variant === "profile" && <ProfilePanel content={content} origin={origin} />}{variant === "policy" && <PolicyPanel content={content} />}
+          {variant === "migration" && <MigrationPanel />}{variant === "journal" && <JournalPanel content={content} />}{variant === "case-study" && <CaseStudyPanel asset={asset} />}{variant === "engagement" && <EngagementPanel content={content} />}{variant === "profile" && <ProfilePanel asset={asset} />}{variant === "policy" && <PolicyPanel content={content} />}
         </div>
       </div>
     </div>

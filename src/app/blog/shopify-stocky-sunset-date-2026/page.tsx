@@ -19,7 +19,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "Shopify Stocky Sunset: What to Do Now It Has Shut Down";
 const description =
-    "Stocky stopped on August 31, 2026, and Shopify's 90-day read-only minimum passed on November 29. Export now if Stocky still opens, then rebuild in Shopify inventory.";
+    "Shopify retired Stocky on August 31, 2026. If you still have read-only access, export your data now. See how to rebuild your inventory in Shopify.";
 
 export const dynamic = "force-static";
 
@@ -149,8 +149,7 @@ export default function ShopifyStockySunsetPage() {
                             inventory app, and test the replacement before you rely on it.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Checked against Shopify&apos;s migration page and Stocky FAQ on December 5, 2026 (first
-                            verified August 8, 2026).
+                            Checked against Shopify&apos;s migration page and Stocky FAQ on December 5, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>

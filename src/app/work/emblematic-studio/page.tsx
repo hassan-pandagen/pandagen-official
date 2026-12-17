@@ -61,7 +61,7 @@ const pageFaqs: { question: string; answer: string }[] = [
     },
     {
         question: "Why build an editorial homepage instead of a standard ecommerce template?",
-        answer: "Because the product is judged by touch, and a grid of thumbnails removes exactly the information a buyer needs. A patch is assessed on stitch density, edge finish and how a material behaves in the light, none of which survives a 400px product card. The homepage is built as eight independent chapters that move a visitor from a flat drawing to an inspected object in the order the studio actually works. Keeping each chapter a separate component is what makes it maintainable — sections can be rewritten or reordered individually, so the page stays editable instead of becoming a bespoke artefact nobody dares touch.",
+        answer: "Because the product is judged by touch, and a grid of thumbnails removes exactly the information a buyer needs. A patch is assessed on stitch density, edge finish and how a material behaves in the light, none of which survives a 400px product card. The homepage is built as eight independent chapters that move a visitor from a flat drawing to an inspected object in the order the studio actually works. The studio can rewrite or move any chapter without rebuilding the rest of the page.",
     },
     {
         question: "What is deliberately not finished?",

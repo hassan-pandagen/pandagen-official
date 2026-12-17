@@ -38,7 +38,7 @@ const chapters: WalkthroughChapter[] = [
         height: 914,
         alt: "The Custom Chenille Patches product page, showing a photo gallery, a feature checklist and turnaround/MOQ details.",
         label: "Custom Chenille Patches",
-        body: "12–14 day standard turnaround, 4–7 day rush, MOQ as low as 50 units -- the specifics a buyer actually needs, not filler copy.",
+        body: "Standard orders take 12 to 14 days and rush orders take 4 to 7 days. Minimums start at 50 patches.",
       },
     ],
   },

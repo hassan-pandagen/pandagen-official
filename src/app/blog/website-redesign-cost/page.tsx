@@ -19,7 +19,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "Website Redesign Cost in 2026: Our Prices and What Moves Them";
 const description =
-    "A same-platform website redesign starts at $1,500, $3,500 or $5,000 with us. What moves the price: templates, design system, content, approvers and the redirect map most quotes leave out.";
+    "Our website redesigns start at $1,500, $3,500 or $5,000 on your current platform. See how templates, content and redirects affect your quote.";
 
 export const dynamic = "force-static";
 

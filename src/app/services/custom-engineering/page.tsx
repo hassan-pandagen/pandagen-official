@@ -12,7 +12,7 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 const path = "/services/custom-engineering";
 // 14 Dec 2026: title leads with the searched phrase ("custom crm development", "crm development services").
 const name = "Custom CRM Development Services & Custom Software";
-const description = "Custom CRM development services for small teams. We build your CRM, customer portal and workflow automation around how you already work. Scoped screens, roles and integrations; systems from $10,000.";
+const description = "Custom CRM development for small teams from $10,000. We connect customer records, staff tasks and a client portal around the way your team works.";
 
 export const metadata: Metadata = {
   title: name,

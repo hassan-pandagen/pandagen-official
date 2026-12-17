@@ -6,7 +6,7 @@ export default function AsamCompactProof() {
     <p className="text-base font-semibold leading-snug">“Because of them, our business has increased by six-fold.”</p>
     <p className="mt-1 text-xs">Jaime and Dillon Lynch, A Step Above Medical, video review</p>
     <p className="mt-3 text-2xl font-semibold">7 → 37 online bookings</p>
-    <p className="mt-1 text-xs leading-relaxed">20 Sep–19 Oct → 20 Oct–18 Nov 2026. Two 30-day periods; Google Ads spend rose about 27%.</p>
+    <p className="mt-1 text-xs leading-relaxed">20 Sep to 19 Oct → 20 Oct to 18 Nov 2026. Two 30-day periods; Google Ads spend rose about 27%.</p>
     <Link href="/work/a-step-above-medical" className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold underline underline-offset-4">See the results and how we measured them</Link>
   </aside>;
 }

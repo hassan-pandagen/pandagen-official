@@ -16,7 +16,7 @@ const path = "/services/training-business-websites";
 // The guide targets "class registration software", so this page takes "class booking system".
 const name = "Class Booking System for Training Schools";
 const title = `${name} | From $10,000`;
-const description = "Class booking systems and websites for training schools: online registration, Stripe payments, rosters, attendance and certificates. From $10,000, fixed in writing. See A Step Above Medical.";
+const description = "Class booking systems from $10,000 for training schools. See how A Step Above Medical handles registration, payments, rosters and certificates.";
 
 export const metadata: Metadata = {
   title,

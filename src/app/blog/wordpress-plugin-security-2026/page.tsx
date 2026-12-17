@@ -583,7 +583,7 @@ export default function WordPressPluginSecurity2026Page() {
                         ]}
                     />
                     <BlogText>
-                        As of 8 December 2026 the newest release on each branch is PHP 8.5.13, 8.4.28, 8.3.37 or 8.2.36,
+                        The 8 December 2026 release snapshot lists PHP 8.5.13, 8.4.28, 8.3.37 or 8.2.36,
                         all from 19 November, and PHP 8.6.0 came out the same day. All of them are later than the
                         PHP2Shell fixes.
                     </BlogText>

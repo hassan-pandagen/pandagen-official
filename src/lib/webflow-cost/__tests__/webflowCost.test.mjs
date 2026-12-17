@@ -76,7 +76,14 @@ test('cleanNumber turns bad typing into 0 and caps absurd values', () => {
 });
 
 test('calculator prices match the dated spec facts the post shows', () => {
-    const num = (id) => Number(specs[id].value.replace(/[^0-9.]/g, ''));
+    const checkedDates = new Set();
+    const valueFor = (id) => {
+        const { verifiedAt, value } = specs[id];
+        assert.match(verifiedAt, /^\d{4}-\d{2}-\d{2}$/, id);
+        checkedDates.add(verifiedAt);
+        return value;
+    };
+    const num = (id) => Number(valueFor(id).replace(/[^0-9.]/g, ''));
     const site = (id) => pricing.sitePlans.find((p) => p.id === id);
     const ws = (id) => pricing.workspacePlans.find((p) => p.id === id);
     assert.equal(site('basic').yearly, num('webflow-basic-price'));
@@ -87,7 +94,8 @@ test('calculator prices match the dated spec facts the post shows', () => {
     assert.equal(ws('core').yearly, num('webflow-core-price'));
     assert.equal(ws('growth').yearly, num('webflow-growth-price'));
     const has = (id, ...amounts) => {
-        for (const a of amounts) assert.ok(specs[id].value.includes('$' + a.toLocaleString('en-US')), id + ' lacks $' + a);
+        const value = valueFor(id);
+        for (const a of amounts) assert.ok(value.includes('$' + a.toLocaleString('en-US')), id + ' lacks $' + a);
     };
     for (const p of pricing.ecommercePlans) has('webflow-ecommerce-plan-prices', p.yearly, p.monthly);
     for (const id of ['freelancer', 'agency']) { const w = ws(id); has('webflow-freelancer-agency-workspace-prices', w.yearly, w.monthly); }
@@ -96,7 +104,7 @@ test('calculator prices match the dated spec facts the post shows', () => {
         const b = pricing.bandwidth.find((x) => x.label === label);
         has('webflow-premium-bandwidth-tiers', b.yearly, b.monthly);
     }
-    for (const id of ['webflow-basic-price', 'webflow-premium-price', 'webflow-core-price', 'webflow-growth-price']) {
-        assert.equal(specs[id].verifiedAt, pricing.checked, `${id} was not rechecked with the calculator data`);
-    }
+    // Individual prices can be rechecked between full calculator snapshots.
+    // Keep the snapshot tied to the oldest shared price, including monthly rates.
+    assert.equal(pricing.checked, [...checkedDates].sort()[0], 'Calculator date must match the oldest shared price check');
 });

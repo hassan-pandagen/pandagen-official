@@ -23,7 +23,7 @@ const canonicalUrl = "https://www.pandacodegen.com/blog/custom-website-5000-what
 // to /terms (100%, started within 4-5 business days), duplicate comparison paragraph cut.
 const pageTitle = "What a $5,000 Custom Website Includes, and What Costs More";
 const pageDescription =
-    "A $5,000 custom website buys our Scale tier: more than 20 pages, a large catalogue, subscriptions or more than one language. What is included, what is not, and how to compare quotes.";
+    "What does a $5,000 custom website include? See how our Scale package covers larger sites, subscriptions and multiple languages, and how to compare quotes.";
 
 export const dynamic = "force-static";
 

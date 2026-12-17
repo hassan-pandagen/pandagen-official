@@ -1,3 +1,4 @@
+import { asOf } from "@/data/spec-facts";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, Boxes, FileInput, ReceiptText, SearchCheck } from "lucide-react";
@@ -168,7 +169,7 @@ export default function SquarespaceMigrationCostPage() {
                             matters less than the kinds of pages you have.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Squarespace export rules checked October 20, 2026; pricing and terms checked December 11, 2026.
+                            Squarespace export rules checked {asOf("squarespace-export-scope")}; pricing and terms checked December 11, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>

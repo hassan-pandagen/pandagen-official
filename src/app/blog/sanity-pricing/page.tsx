@@ -21,7 +21,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "Sanity Pricing: Free vs Growth and What You'll Pay (2026)";
 const description =
-    "Sanity pricing: Free is $0 with hard limits, Growth is $15 per editor a month, Enterprise is custom. What counts as a request, overage rates, and what our sites use.";
+    "Sanity Growth costs $15 per seat a month. Compare the free plan limits, Growth overage rates and Enterprise pricing options with usage from our sites.";
 
 const free = spec("sanity-free-plan");
 const freeQuotas = spec("sanity-free-quotas");
@@ -179,7 +179,7 @@ export default function SanityPricingPage() {
                             feature instead of billing you.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Checked December 17, 2026 against sanity.io/pricing and Sanity&apos;s documentation, plus the
+                            Checked {asOf("sanity-free-quotas")} against sanity.io/pricing and Sanity&apos;s documentation, plus the
                             usage dashboards of three sites we run.
                         </p>
                       </div>
@@ -188,7 +188,7 @@ export default function SanityPricingPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId={postId} published="2026-12-17" readTime="8 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="sanity-pricing" published="2026-12-17" readTime="8 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">How much does Sanity CMS cost?</h2>
@@ -279,7 +279,7 @@ export default function SanityPricingPage() {
 
                     <BlogHeader>What do Sanity overage and add-ons cost?</BlogHeader>
                     <BlogText>
-                        On Growth, usage past the allowance costs {overage.value}. As of December 17, 2026, the fixed-price
+                        On Growth, usage past the allowance costs {overage.value}. As of {asOf("sanity-free-quotas")}, the fixed-price
                         add-ons are: {addons.value}.
                     </BlogText>
 

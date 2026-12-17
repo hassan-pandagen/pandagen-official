@@ -15,7 +15,7 @@ const name = "Small Business Website Design";
 // page 1 (position 9.1, 13 Sep to 11 Dec) with no clicks, and "small business website redesign"
 // is searched about as often as "small business web design" (seodata.dev, US, 14 Dec).
 const title = `Small Business Website Design & Redesign | From ${startingPrice("Starter")}`;
-const description = `Small business web design and redesign from ${startingPrice("Starter")}, price fixed in writing first. A new site or a rebuild of the one you have, with an editor you can use. You work with the founders.`;
+const description = `Small business web design and redesign from ${startingPrice("Starter")}. Work directly with our founders, get a fixed quote and edit your own site after launch.`;
 
 export const metadata: Metadata = {
   title,

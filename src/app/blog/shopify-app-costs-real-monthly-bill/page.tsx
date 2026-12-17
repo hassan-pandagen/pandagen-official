@@ -260,7 +260,7 @@ export default function ShopifyAppCostsPage() {
                             <a href="#build-an-app" className={sourceLinkClass}>what it costs to build a Shopify app</a>.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed August 2, 2026 against current Shopify documentation. App prices rechecked October 4 and December 5, 2026; Shopify&apos;s billing pages October 4, 2026. Mobile app builder prices and Shopify&apos;s developer fees read December 5, 2026.
+                            App prices rechecked October 4 and December 5, 2026; Shopify&apos;s billing pages October 4, 2026. Mobile app builder prices and Shopify&apos;s developer fees read December 5, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -588,8 +588,7 @@ export default function ShopifyAppCostsPage() {
                         every order.
                     </BlogText>
                     <InsightBox variant="warning" label="Don't trust a card rate you read in an article, including this one">
-                        Shopify quotes card processing rates per country, and shopify.com/pricing geo-redirects. Checked on
-                        August 2, 2026 from outside the US, the request landed on a regional pricing page where the card-rate
+                        Shopify quotes card processing rates per country, and shopify.com/pricing geo-redirects. In our August 2, 2026 test from outside the US, the request landed on a regional pricing page where the card-rate
                         rows are <strong>absent entirely</strong>, because Shopify Payments isn&apos;t offered in that
                         market. A US rate copied into a blog post can describe a product you can&apos;t buy. Open your own
                         country&apos;s Shopify pricing page, or the Payments section of your admin, and read the rate that

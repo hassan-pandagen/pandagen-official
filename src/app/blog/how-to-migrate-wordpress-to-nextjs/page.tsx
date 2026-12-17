@@ -478,7 +478,7 @@ export default function MigrateWordPressToNextJSPage() {
                             "Accounts, code and content in your name at handover",
                         ]} />
                         <BlogText>
-                            <strong>Do you need a Vercel partner?</strong> No. Vercel runs a partner programme with a public Solution Partner directory, which listed 114 partners when we checked on August 2, 2026. A listing records a commercial relationship with one hosting company, not audited delivery quality, and many capable Next.js teams deploy to AWS, Cloudflare or your own infrastructure without joining. PandaCodeGen isn't listed. Judge a team on comparable work, scope, testing and ownership terms.
+                            <strong>Do you need a Vercel partner?</strong> No. Vercel runs a partner programme with a public Solution Partner directory. A listing records a commercial relationship with one hosting company, not audited delivery quality, and many capable Next.js teams deploy to AWS, Cloudflare or your own infrastructure without joining. PandaCodeGen isn't listed. Judge a team on comparable work, scope, testing and ownership terms.
                         </BlogText>
                         <BlogText>
                             See our <Link href="/services/wordpress-migration" className="text-cognac underline font-semibold">WordPress to Next.js migration services</Link> for what's included.

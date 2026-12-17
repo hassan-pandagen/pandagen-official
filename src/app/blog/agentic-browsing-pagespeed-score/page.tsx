@@ -219,7 +219,7 @@ export default function AgenticBrowsingPage() {
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">
                                 Audits returned by the PageSpeed Insights API under the agentic-browsing category,
-                                first verified 29 August 2026 and rechecked 8 October, 30 November and 15 December 2026
+                                rechecked 8 October, 30 November and 15 December 2026
                                 (Lighthouse 13.8.0). Audit identifiers are Google&apos;s own.
                             </caption>
                             <thead>
@@ -552,7 +552,7 @@ export default function AgenticBrowsingPage() {
                             <li><a className="text-cognac underline underline-offset-4" href="https://github.com/GoogleChrome/lighthouse/blob/main/core/audits/agentic/agent-accessibility-tree.js" target="_blank" rel="noreferrer">Lighthouse source: agent-accessibility-tree audit</a> and the <a className="text-cognac underline underline-offset-4" href="https://github.com/GoogleChrome/lighthouse/blob/main/core/config/default-config.js" target="_blank" rel="noreferrer">category config</a> (checked December 15, 2026, version 13.8.0)</li>
                             <li><a className="text-cognac underline underline-offset-4" href="https://github.com/GoogleChrome/lighthouse/blob/main/core/audits/agentic/ard-schema.js" target="_blank" rel="noreferrer">Lighthouse source: ard-schema audit</a> (checked November 30, 2026)</li>
                             <li><a className="text-cognac underline underline-offset-4" href="https://github.com/GoogleChrome/lighthouse/releases/tag/v13.6.0" target="_blank" rel="noreferrer">Lighthouse 13.6.0 release</a> (October 27, 2026)</li>
-                            <li><a className="text-cognac underline underline-offset-4" href="https://www.w3.org/TR/wai-aria-1.2/" target="_blank" rel="noreferrer">W3C: WAI-ARIA 1.2</a> and <a className="text-cognac underline underline-offset-4" href="https://www.w3.org/WAI/ARIA/apg/" target="_blank" rel="noreferrer">WAI-ARIA Authoring Practices</a> (checked July 31, 2026)</li>
+                            <li><a className="text-cognac underline underline-offset-4" href="https://www.w3.org/TR/wai-aria-1.2/" target="_blank" rel="noreferrer">W3C: WAI-ARIA 1.2</a> and <a className="text-cognac underline underline-offset-4" href="https://www.w3.org/WAI/ARIA/apg/" target="_blank" rel="noreferrer">WAI-ARIA Authoring Practices</a></li>
                         </ul>
                     </section>
 

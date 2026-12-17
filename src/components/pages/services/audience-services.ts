@@ -535,7 +535,7 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["Can you move our classes and students from our current booking tool?", "Yes. Where your current tool allows it, we export upcoming classes, students and their payment status, import them into the new system and check the counts match. Your old website pages are redirected to their new addresses, so links and search listings keep working. Both systems run side by side until a live booking test passes."],
     ["Have you built a booking system for a training business?", `Yes. We built A Step Above Medical's class booking system. Students choose a date, pay through Stripe and receive automatic emails. Staff can check who's coming, record attendance and approve certificates from the same portal.`],
     ["Can students pay a deposit to hold a seat?", "Yes, when your booking rules need it. Stripe takes either the full fee or a deposit at registration, and the portal records what each student has paid. We agree the deposit, balance and refund rules with you before the build."],
-    ["Can certificates be issued from the system?", "Yes. Certificates are issued from the staff portal using your template. For A Step Above Medical, certificates are emailed after the class."],
-    ["Can it connect to QuickBooks?", "Yes, when the project needs it. Payments can be sent to your accounting software. A Step Above Medical's payments sync to QuickBooks every 30 minutes."],
+    ["Can certificates be issued from the system?", "Yes. We use your certificate template and your rules for who qualifies. At A Step Above Medical, the portal checks attendance, payment and required paperwork. An administrator approves the certificate before the student receives it by email."],
+    ["Can it connect to QuickBooks?", "Yes, when the project needs it. Payments can be sent to your accounting software. At A Step Above Medical, payments and refunds sync to QuickBooks every 30 minutes."],
   ],
 };

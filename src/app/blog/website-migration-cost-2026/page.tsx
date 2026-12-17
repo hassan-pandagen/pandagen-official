@@ -22,7 +22,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "Website Migration Cost in 2026: From $1,500 by Site Size";
 const description =
-    "Moving hosts is often free; moving platforms is a rebuild. Migration prices by site size from $1,500, and what drives cost on WordPress, Wix, Webflow and Shopify.";
+    "Moving hosts can be free. Moving platforms may mean rebuilding. Compare migration costs from $1,500 for WordPress, Wix, Webflow and Shopify sites.";
 
 export const dynamic = "force-static";
 

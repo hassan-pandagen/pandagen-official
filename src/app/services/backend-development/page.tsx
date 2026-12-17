@@ -12,7 +12,7 @@ const path = "/services/backend-development";
 // seodata.dev, read 8 Oct 2026). Naming one vendor also told buyers with another database
 // that we were not for them. Supabase stays the usual choice, named in the title and body.
 const name = "Backend Development Services: Supabase & APIs";
-const description = "Backend development for customer portals, logins, private files and business records. Supabase or your existing database, tested access rules, APIs and admin screens. Systems from $10,000.";
+const description = "We build logins, private file access and admin tools for customer portals and test who can see each record. Complete systems start at $10,000.";
 
 export const metadata: Metadata = {
   title: name,

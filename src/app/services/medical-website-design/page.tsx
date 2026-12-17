@@ -13,7 +13,7 @@ import { startingPrice } from "@/data/company-facts";
 const path = "/services/medical-website-design";
 const name = "Medical Website Design for Clinics";
 const title = `${name} | From ${startingPrice("Starter")}`;
-const description = `Medical websites for practices and clinics: treatment pages, provider bios, booking through your EHR or practice system, WCAG 2.2 AA, and HIPAA scoping when you need it. From ${startingPrice("Starter")}.`;
+const description = `Medical websites from ${startingPrice("Starter")} for practices and clinics. We build treatment pages and provider profiles and connect booking to your existing practice system.`;
 
 export const metadata: Metadata = {
   title,

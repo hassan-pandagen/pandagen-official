@@ -20,7 +20,7 @@ const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 // 12 Dec 2026: retitled toward the searches Search Console shows ("pandacodegen.com alternatives" at position 1.5, "web development agency alternative" at 33). Was "Top Custom Web Development Agencies USA (2026): A Disclosed Shortlist".
 const title = "Top Custom Web Development Agencies USA (2026): Shortlist and Alternatives";
 const description =
-    "Eight US web development agencies and talent marketplaces, described from their own pages on December 12, 2026, and the projects where you should pick one of them over us.";
+    "Compare eight US web development agencies and talent marketplaces by project type using details from their websites, checked December 12, 2026.";
 
 export const dynamic = "force-static";
 

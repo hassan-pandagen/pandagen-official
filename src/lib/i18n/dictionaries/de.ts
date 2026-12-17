@@ -493,7 +493,7 @@ const de: Dictionary = {
     meta: {
       title: "Preise und Leistungsumfang für Websites | PandaCodeGen",
       description:
-        "WordPress- und individuelle Websites ab 1.500 $. Reparaturen und Verbesserungen nach Umfang. Preis und Leistungen werden vor Arbeitsbeginn schriftlich vereinbart.",
+        "WordPress-Websites und individuelle Websites ab 1.500 $. Reparaturen nach Aufwand. Preis und Leistungen vereinbaren wir vorab schriftlich.",
     },
     hero: {
       eyebrow: "Vertragliche Klarheit",

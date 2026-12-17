@@ -8,7 +8,7 @@ import { WordPressMigrationPreview, migrationFaqs } from "@/components/pages/ser
 
 const path = "/services/wordpress-migration";
 const name = "WordPress Migration Services: Move to Next.js";
-const description = "Move off WordPress to Next.js from $1,500, fixed price in writing. Every old URL listed and redirected, posts and titles kept, forms rebuilt and tested before launch.";
+const description = "WordPress to Next.js migration starts at $1,500. We keep your posts and titles, redirect old URLs and test rebuilt forms before launch.";
 
 export const metadata: Metadata = {
   title: name,

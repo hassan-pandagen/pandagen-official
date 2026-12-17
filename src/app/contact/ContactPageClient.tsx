@@ -295,5 +295,5 @@ function ContactField({ label, id, hint, required = false, children }: {
 }
 
 function ContactSelect({ label, id, name, options }: { label: string; id: string; name: string; options: string[] }) {
-  return <ContactField label={label} id={id} hint="optional"><select id={id} name={name} defaultValue="" className={inputClass}><option value="">Not sure yet</option>{options.map((option) => <option key={option} value={option}>{option}</option>)}</select></ContactField>;
+  return <ContactField label={label} id={id} hint="optional"><select id={id} name={name} defaultValue="" className={inputClass}><option value="">Not sure yet</option>{options.map((option) => <option key={option} value={option}>{option.replace("\u2013", " to ")}</option>)}</select></ContactField>;
 }

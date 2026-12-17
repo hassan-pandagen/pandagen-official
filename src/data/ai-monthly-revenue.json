@@ -14,7 +14,7 @@
     { "month": "2026-08", "label": "August 2026", "aiOrders": 40, "aiRevenueUsd": 10027.84, "totalOrders": 204, "totalRevenueUsd": 72690.76 },
     { "month": "2026-09", "label": "September 2026", "aiOrders": 25, "aiRevenueUsd": 12296.49, "totalOrders": 227, "totalRevenueUsd": 79428.31 },
     { "month": "2026-10", "label": "October 2026", "aiOrders": 29, "aiRevenueUsd": 9325.55, "totalOrders": 264, "totalRevenueUsd": 82463.99 },
-    { "month": "2026-11", "label": "November 2026 (1–19, partial)", "aiOrders": 15, "aiRevenueUsd": 4246.59, "totalOrders": 150, "totalRevenueUsd": 43147.04 }
+    { "month": "2026-11", "label": "November 2026 (1 to 19, partial)", "aiOrders": 15, "aiRevenueUsd": 4246.59, "totalOrders": 150, "totalRevenueUsd": 43147.04 }
   ],
   "repullOfStudyWindow": { "window": "1 March to 18 August 2026", "aiRevenueUsd": 15803.76 },
   "googleAiImpressions": {"instrument": "Google Search Console, Performance, Generative AI features, Search type: Web", "from": "2026-07-26", "to": "2026-10-25", "label": "26 July to 25 October 2026", "impressionsApprox": 78900}

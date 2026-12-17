@@ -1,5 +1,13 @@
 {
   "specs": {
+    "apple-app-tracking-transparency": {
+      "vendor": "Apple",
+      "label": "App Tracking Transparency",
+      "value": "apps must ask permission to track users",
+      "verifiedAt": "2026-12-15",
+      "reviewDays": 90,
+      "source": "https://developer.apple.com/app-store/user-privacy-and-data-use/"
+    },
     "vercel-hobby-price": {
       "vendor": "Vercel",
       "plan": "Hobby",
@@ -1650,14 +1658,6 @@
       "reviewDays": 90,
       "source": "https://support.wix.com/en/article/google-workspace-faqs"
     },
-    "booking-calcom-free": {
-      "vendor": "Cal.com",
-      "label": "Cal.com free plan and Teams price",
-      "value": "lists a free plan for one user with unlimited event types that can accept Stripe and PayPal payments, and a Teams plan at $12 per user per month on yearly billing",
-      "verifiedAt": "2026-10-25",
-      "reviewDays": 60,
-      "source": "https://cal.com/pricing"
-    },
     "wix-product-csv-export": {
       "vendor": "Wix",
       "label": "Wix Stores product export",
@@ -1691,6 +1691,14 @@
       "verifiedAt": "2026-12-17",
       "reviewDays": 90,
       "source": "https://support.wix.com/en/article/customizing-your-pages-url-structure-in-seo-settings"
+    },
+    "booking-calcom-free": {
+      "vendor": "Cal.com",
+      "label": "Cal.com free plan and Teams price",
+      "value": "lists a free plan for one user with unlimited event types that can accept Stripe and PayPal payments, and a Teams plan at $12 per user per month on yearly billing",
+      "verifiedAt": "2026-10-25",
+      "reviewDays": 60,
+      "source": "https://cal.com/pricing"
     },
     "booking-calendly-payments": {
       "vendor": "Calendly",

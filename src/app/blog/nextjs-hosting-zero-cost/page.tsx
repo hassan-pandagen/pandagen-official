@@ -168,7 +168,7 @@ export default function NextjsHostingZeroCostPage() {
                             {`Short answer: as of ${asOf("vercel-hobby-fast-data-transfer")}, Vercel's Hobby plan costs ${spec("vercel-hobby-price").value} for personal or non-commercial projects and includes ${spec("vercel-hobby-fast-data-transfer").value} of Fast Data Transfer. A production business website should use Vercel Pro, which as of ${asOf("vercel-pro-price")} starts at ${spec("vercel-pro-price").value}, including one deploying seat, with metered usage on top.`}
                         </p>
                         <p className="mb-6 text-xs text-stone-500">
-                            Last checked 9 December 2026 against Vercel&apos;s pricing page, plan docs and terms of service
+                            Last checked {asOf("vercel-hobby-price")} against Vercel&apos;s pricing page, plan docs and terms of service
                             (updated 19 October 2026). Each figure shows the month it was read. Netlify Pro figures were read in
                             October 2026 and not rechecked.
                         </p>
@@ -475,7 +475,7 @@ export default function NextjsHostingZeroCostPage() {
 
                         <BlogText>
                             Vercel&apos;s Fair Use Guidelines used to give examples of what counts as commercial. That section isn&apos;t on the
-                            page as of December 2026, so the terms are now the rule to read. In our reading, a client site, a
+                            page, so the terms are now the rule to read. In our reading, a client site, a
                             store, a company brochure site or a lead-generation page is commercial, so we put those on Pro. A
                             portfolio, a personal blog or a learning project fits Hobby. If a project is borderline, ask
                             Vercel support.
@@ -666,7 +666,7 @@ export default function NextjsHostingZeroCostPage() {
                             <li>
                                 <a href="https://vercel.com/docs/bot-management" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Bot Protection</a>,
                                 a managed firewall ruleset Vercel offers on all plans (docs read on 9 December 2026). On one of
-                                our store projects, in a 24-hour window checked on 9 December 2026, the firewall challenged
+                                our store projects, in a 24-hour sample from 9 December 2026, the firewall challenged
                                 2.3k requests, denied 6 and rate-limited 22, and Bot Protection triggered about 2.6k times.
                                 That shows the traffic the rules handled, not money saved, and our plan keeps only 24 hours of
                                 firewall history. Vercel&apos;s docs also say Bot Protection doesn&apos;t work well behind a reverse

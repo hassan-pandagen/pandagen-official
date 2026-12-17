@@ -17,7 +17,7 @@ const canonical = "https://www.pandacodegen.com/services/ecommerce";
 // "ecommerce website development" (seodata.dev, US: about 3,600 and 1,900 a month). The page
 // ranked only for our own name, so there was no ranking to protect.
 const name = "Ecommerce Website Design & Development";
-const description = "Ecommerce website development on Shopify, WooCommerce or a custom storefront: product pages, checkout, order tracking and store migration. From $1,500, fixed price in writing.";
+const description = "Online stores from $1,500 on Shopify, WooCommerce or a custom platform. We build product pages, set up checkout and order tracking, and migrate stores.";
 
 export const metadata: Metadata = {
   title: name,

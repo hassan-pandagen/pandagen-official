@@ -22,7 +22,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = "https://www.pandacodegen.com/blog/gohighlevel-website-speed";
 const title = "HighLevel Site Slow? How to Speed Up GoHighLevel (2026)";
 const description =
-    "How to speed up a HighLevel (GoHighLevel) site: the two built-in speed settings, nine in-platform fixes, how to test your page, and when replacing the frontend is worth it.";
+    "Speed up a GoHighLevel site with two built-in settings and nine fixes. Learn how to test your pages and decide when to rebuild.";
 
 export const dynamic = "force-static";
 
@@ -171,7 +171,7 @@ export default function HighLevelSpeedGuide() {
                             of trusting a quoted range.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed August 3, 2026 against current Google, Chrome and HighLevel primary guidance. HighLevel&apos;s speed guidance rechecked October 4, 2026.
+                            The original August 3, 2026 analysis draws on Google, Chrome and HighLevel guidance. HighLevel&apos;s speed guidance rechecked October 4, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>

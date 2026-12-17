@@ -1,6 +1,5 @@
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
 // Fallback social image. Verified against the 15 Sep 2026 build: exactly one
 // generated page uses it, /services/wordpress, which is a 308 redirect
 // artifact -- every other page sets its own via ogImageForPath. Corrected for

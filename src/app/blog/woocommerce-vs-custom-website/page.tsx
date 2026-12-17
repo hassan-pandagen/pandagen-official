@@ -20,7 +20,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "WooCommerce vs Custom Website (2026): When a Rebuild Pays Off";
 const description =
-    "WooCommerce or a custom website? Who maintains what, WooCommerce defaults to check, when a custom build pays off compared with plugins, and what we moved off WordPress.";
+    "Compare WooCommerce with a custom store. See who handles maintenance, which settings to check and when a custom build costs less than adding plugins.";
 
 export const dynamic = "force-static";
 

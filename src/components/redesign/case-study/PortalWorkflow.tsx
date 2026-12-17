@@ -1,6 +1,6 @@
 import { BODY, DISPLAY, T } from "@/components/redesign/tokens";
 
-// Live workflows supplied by Hassan on 30 October 2026. No outcome metrics inferred.
+// Live workflows supplied by Hassan, including the ASAM portal walkthrough. No outcome metrics inferred.
 const workflows = {
   patches: {
     intro: "Our founder-affiliated Panda Patches store connects orders, customer approvals and production in one operations portal.",
@@ -15,19 +15,21 @@ const workflows = {
     ],
   },
   medical: {
-    intro: "The portal runs routine booking and class administration automatically and puts anything that needs a person in one Needs attention list.",
+    intro: "Staff open the 'Needs attention' list to see which payments are unfinished, which group members still need to register and which certificates failed to reach students.",
     steps: ["Booking", "Registration", "Class preparation", "Attendance", "Certificate"],
     items: [
       // 19 Nov 2026: confirmed from the live portal (seats_taken, prevent_overbooking,
       // set_registration_hold, expire_registration_holds every minute): paid bookings take a seat
       // within capacity; an unpaid checkout holds it for 30 minutes. No class has filled yet, so
       // don't claim an overbooking was prevented.
-      ["Seats follow booking status", "Paid bookings take a seat within the class's capacity, and an unpaid checkout's seat is released after 30 minutes. Waitlists help fill places as they become available."],
-      ["Students and instructors get the details", "New bookings alert the owner and trigger student confirmation emails. Class details go out before the session, and instructors receive their class rosters."],
-      ["Group bookings keep individual records", "Someone can book seats for others, with each attendee receiving a link to complete registration. Signed terms stay with each booking."],
-      ["Attendance leads to certificates", "Staff record attendance and late arrivals for each day. Certificates are emailed after the class, keeping completion administration in the same workflow."],
-      ["Payments stay matched to students", "Payments are matched to the correct student and sync to QuickBooks every 30 minutes. Refunds and transfers remain in the records."],
-      ["Advertising follows paid bookings", "Paid bookings are reported to Google Ads, and refunds trigger conversion adjustments. This connects advertising measurement to recorded payments and refunds."],
+      ["Who gets the last seat?", "Checkout holds a seat for 30 minutes. Payment confirms the place. If checkout expires, the seat opens up again and the next person on the waitlist has a limited time to claim it."],
+      ["One payment, separate registrations", "An employer can pay for a group. Each attendee gets a link to enter their own details and sign the terms. Staff can see which version each person signed."],
+      ["Getting ready for class", "A booking alerts the owner and sends the student a confirmation. The portal holds the class details email until staff confirm the instructor, start time, venue and required documents."],
+      ["When a class moves", "If staff cancel or reschedule a class, they can record each student's choice and move them to another date. The portal checks transfer deadlines, previous transfers and any difference in tuition."],
+      ["One record per student", "Each student's page brings together bookings, payments, emails, signed documents and certificates. If a student calls about a previous class, staff can check the history and add a note while they talk."],
+      ["From attendance to a certificate", "Instructors see their own rosters and record attendance and late arrivals each day. Once staff confirm attendance, full payment, paperwork and course requirements, an administrator approves the numbered PDF certificate for email delivery."],
+      ["Deposits and final payments", "Students can pay in full or leave a deposit online. Staff use the outstanding balances report to collect the rest on day one and record cash or card payments against the booking. Payments and refunds sync to QuickBooks every 30 minutes."],
+      ["What counts as a sale", "The website reports paid bookings to Google Ads. If a booking is refunded or cancelled, the system adjusts the conversion so the ad report reflects the change."],
     ],
   },
 };

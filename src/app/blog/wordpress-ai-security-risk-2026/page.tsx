@@ -232,7 +232,7 @@ export default function WordPressAiSecurityRiskPage() {
 
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200">
                         <table className="w-full border-collapse text-left text-sm">
-                            <caption className="px-3 pt-3 text-left text-xs text-stone-500">AI Engine advisories published October 9 to December 5, 2026, by weakness type (checked December 11, 2026)</caption>
+                            <caption className="px-3 pt-3 text-left text-xs text-stone-500">AI Engine advisories published October 9 to December 5, 2026, by weakness type</caption>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-3">Missing authorization (permission check)</td><td className="p-3 font-semibold">7</td></tr>
                                 <tr><td className="p-3">Cross-site scripting</td><td className="p-3 font-semibold">5</td></tr>

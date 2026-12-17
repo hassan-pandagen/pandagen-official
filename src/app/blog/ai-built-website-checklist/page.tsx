@@ -77,7 +77,7 @@ const sections = {
     search: "6. Check the pages you want search engines to find",
     measurement: "7. Reconcile measurement with business records",
     monitoring: "8. Confirm who notices a failure and how you recover",
-    builders: "What current AI builders already check",
+    builders: "What AI builders can check for you",
     why: "Why we check beyond the success screen",
     repeat: "When to repeat the checks",
 } as const;
@@ -99,7 +99,7 @@ const builderRows: { name: string; href: string; help: React.ReactNode; verify: 
     },
     {
         name: "Replit", href: "https://docs.replit.com/features/publishing/monitoring-a-deployment",
-        help: <>Scheduled uptime checks and downtime emails when enabled; separate <a href="https://docs.replit.com/features/publishing/seo-rating" className={linkClass}>SEO checks after publishing</a></>,
+        help: <>Scheduled uptime checks and downtime emails when enabled on eligible paid plans, plus separate <a href="https://docs.replit.com/features/publishing/seo-rating" className={linkClass}>SEO checks after publishing</a></>,
         verify: "Which checks ran and whether your customer journey also completed",
     },
     {
@@ -270,7 +270,7 @@ export default function AiBuiltWebsiteChecklistPage() {
                     <BlogText><strong>Pass:</strong> the monitored conditions, recipient and response owner are known, with a tested alert where supported and a recorded recovery route. Unknown coverage remains a gap even when the dashboard is green.</BlogText>
 
                     <BlogHeader id="builders">{sections.builders}</BlogHeader>
-                    <BlogText>The tools are improving. Blanket claims that they only generate a page once are inaccurate. These are documented examples checked on 17 September 2026, not a ranking or a test of your project.</BlogText>
+                    <BlogText>Documentation for these seven builders checked on 15 December 2026. The last column shows what you still need to test on your own site.</BlogText>
                     <div className="overflow-x-auto rounded-xl border border-stone-200 mb-6" tabIndex={0} role="region" aria-label="What each AI builder documents, and what to verify yourself">
                         <table className="w-full text-sm leading-relaxed">
                             <caption className="sr-only">Documented builder capabilities and what still needs verifying on your own project</caption>

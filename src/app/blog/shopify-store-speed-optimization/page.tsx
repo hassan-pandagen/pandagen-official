@@ -223,7 +223,7 @@ export default function ShopifySpeedOptimizationPage() {
                                 Layout Shift at 0.1 or less, measured at the 75th percentile. Shopify&apos;s admin reports those
                                 three numbers in its{" "}
                                 <a href="https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports" target="_blank" rel="noopener noreferrer" className={sourceLink}>web performance reports</a>;
-                                its old speed report page now redirects there (checked December 6, 2026). A PageSpeed Insights
+                                its old speed report page now redirects there (checked {asOf("shopify-speed-report-lag")}). A PageSpeed Insights
                                 lab score of 90 or more is labelled good, but it&apos;s a single simulated test, not what shoppers saw.
                             </BlogText>
 

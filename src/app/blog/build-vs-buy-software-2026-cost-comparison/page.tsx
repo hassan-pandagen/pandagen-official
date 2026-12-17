@@ -379,7 +379,7 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <BlogHeader id="school-booking-example">A worked example: one school&apos;s booking system</BlogHeader>
                     <BlogText>
-                        A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. The system we built puts course pages, booking, deposits, student emails, certificates and the QuickBooks sync in one place its staff manage.
+                        A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. One test for a booking tool is what happens when the school moves a class. In the portal we built, staff record each student&apos;s choice and can see whether a transfer changes the tuition due. If your team has to work that out by hand, include that time in the cost of buying the software.
                     </BlogText>
                     <BlogText>
                         That was the build-versus-buy question in practice: class registration software takes bookings well, but here certificates issued after an administrator&apos;s approval and payments synced to QuickBooks had to sit in the same place as the booking. That is why a custom build suited it, in our judgement.

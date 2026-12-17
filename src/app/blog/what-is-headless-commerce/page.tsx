@@ -367,7 +367,7 @@ export default function WhatIsHeadlessCommercePage() {
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[900px] border-collapse text-left text-sm">
                             <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
-                                BigCommerce row checked against its documentation on December 8, 2026. Shopify and Medusa rows date from our August 2, 2026 reading and were not reread for this update.
+                                The BigCommerce row reflects the December 8, 2026 review of its documentation. Shopify and Medusa rows date from our August 2, 2026 reading and were not reread for this update.
                                 The BigCommerce coverage figures come from IDC&apos;s June 2024 report and may have changed since.
                             </caption>
                             <thead className="bg-stone-100 text-charcoal">

@@ -29,7 +29,7 @@ const usd = (n: number) => `$${n.toLocaleString("en-US", { maximumFractionDigits
 const span = (b: { low: number; high: number }) => `${usd(b.low)} to ${usd(b.high)}`;
 
 const title = "Website Quote Checker: Compare Your Quote With Real Prices";
-const description = `Free website cost calculator. Enter your quote and compare it with ${totalListings} real prices from Upwork and Fiverr freelancers, Webflow agencies and Next.js agencies. No signup.`;
+const description = `Compare your website quote with ${totalListings} prices from Upwork and Fiverr freelancers and Webflow and Next.js agencies. Free, with no signup.`;
 
 export const metadata: Metadata = {
   title,

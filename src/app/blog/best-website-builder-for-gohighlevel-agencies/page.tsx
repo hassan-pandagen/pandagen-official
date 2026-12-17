@@ -21,7 +21,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
     title: { absolute: "Best Website Builder for GoHighLevel Agencies in 2026" },
-    description: "GHL Native, Simvoly, SiteSwan, Duda, Webflow and custom Next.js compared for GoHighLevel agencies, with prices checked December 2026 and what each lets you keep if you leave.",
+    description: "Compare GHL Native, Simvoly, SiteSwan, Duda, Webflow and Next.js for GoHighLevel agencies. See December 2026 prices and what you keep if you leave.",
     alternates: {
         canonical: "/blog/best-website-builder-for-gohighlevel-agencies",
     },
@@ -106,7 +106,7 @@ const articleSchema = {
                 { "@type": "CreativeWork", "name": "Webflow Pricing", "url": "https://webflow.com/pricing" },
                 { "@type": "CreativeWork", "name": "Webflow May 2026 Pricing Update", "url": "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026" },
                 { "@type": "CreativeWork", "name": "Webflow Status Page", "url": "https://status.webflow.com" },
-                { "@type": "Dataset", "name": "Webflow published incidents, 12 months to 11 December 2026", "url": "https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" }
+                { "@type": "Dataset", "description": "Incidents published on Webflow status pages in the 12 months ending December 11, 2026.", "name": "Webflow published incidents, 12 months to 11 December 2026", "url": "https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" }
             ]
         },
         {

@@ -145,7 +145,7 @@ export default function WhyCompetitorOutranksYouPage() {
                             comparing the same search, place, device and day, then fix the smallest thing the evidence
                             supports. Every search they win is a customer who may never see you.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Updated November 30, 2026. Google and Bing AI guidance checked November 30, 2026; other sources reviewed October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">This article draws on our October 8, 2026 research. Google and Bing AI guidance last checked November 30, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="why-competitor-outranks-you" />

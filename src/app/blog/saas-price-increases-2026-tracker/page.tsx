@@ -1,3 +1,4 @@
+import { asOf } from "@/data/spec-facts";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, BellRing, CalendarClock, CheckCircle2, ReceiptText } from "lucide-react";
@@ -176,7 +177,7 @@ export default function SaasPriceIncreases2026TrackerPage() {
                             bandwidth add-ons. Klaviyo&apos;s 2025 active-profile rule still raises some 2026 email bills.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Microsoft and Klaviyo sources checked {reviewDate}. Webflow prices checked December 5, 2026, and its
+                            Microsoft and Klaviyo sources checked {reviewDate}. Webflow prices checked {asOf("webflow-basic-monthly-price")}, and its
                             rollout article November 27, 2026. For your own bill, check your renewal quote, contract and usage.
                         </p>
                       </div>

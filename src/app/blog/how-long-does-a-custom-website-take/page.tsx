@@ -20,7 +20,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "How Long Does It Take to Build a Website? Custom Timeline (2026)";
 const description =
-    "A custom website takes 1 to 2 weeks for up to 7 pages, 2 to 4 weeks for 8 to 20 pages and 3 to 6 weeks for larger sites, once content is ready. What changes the date.";
+    "Once content is ready, allow 1 to 2 weeks for up to 7 pages, 2 to 4 weeks for 8 to 20 pages and 3 to 6 weeks for larger sites. See what affects timing.";
 
 export const dynamic = "force-static";
 

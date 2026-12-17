@@ -12,7 +12,7 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
-import { spec } from "@/data/spec-facts";
+import { asOf, spec } from "@/data/spec-facts";
 import WebflowCostCalculator from "@/components/blog/WebflowCostCalculator";
 import webflowPricing from "@/data/webflow-pricing.json";
 import partnerPrices from "@/data/webflow-partner-prices.json";
@@ -213,7 +213,7 @@ export default function WebflowTrueCostPage() {
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Webflow plan prices">
                         <table className="w-full min-w-[620px] text-left text-sm">
-                            <caption className="p-4 text-left text-stone-600">Official prices checked December 5, 2026; base plans before tax and optional extras.</caption>
+                            <caption className="p-4 text-left text-stone-600">Official prices checked {asOf("webflow-basic-monthly-price")}; base plans before tax and optional extras.</caption>
                             <thead className="bg-stone-100 text-charcoal"><tr><th scope="col" className="p-4">Plan</th><th scope="col" className="p-4">With yearly billing</th><th scope="col" className="p-4">With monthly billing</th><th scope="col" className="p-4">Starting use case</th></tr></thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4">Starter</th><td className="p-4">Free</td><td className="p-4">Free</td><td className="p-4">Build and publish on a webflow.io address</td></tr>
@@ -359,7 +359,7 @@ export default function WebflowTrueCostPage() {
                         <BlogText>
                             Answer four groups of questions and the calculator builds the budget table for your site, year one
                             and year two. Webflow&apos;s prices for plans, bandwidth, Workspaces, seats and add-ons are filled
-                            in from its pricing page as of December 5, 2026; you type the rest from your own invoices. It
+                            in from its pricing page as of {asOf("webflow-basic-monthly-price")}; you type the rest from your own invoices. It
                             opens on the example above, so it starts at {money(EXAMPLE_BUDGET.totalFirst)}.
                         </BlogText>
                     </div>

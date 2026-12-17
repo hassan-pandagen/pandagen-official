@@ -11,7 +11,7 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 const path = "/services/woocommerce";
 const name = "WooCommerce Developer for Builds & Migrations";
-const description = "WooCommerce development, checkout repair and store migration: products, customers and orders moved under a written plan, every old URL redirected, checkout tested. From $1,500.";
+const description = "WooCommerce development and migration from $1,500. We move products, orders and customer records, redirect old URLs and test checkout.";
 
 export const metadata: Metadata = {
   title: name,

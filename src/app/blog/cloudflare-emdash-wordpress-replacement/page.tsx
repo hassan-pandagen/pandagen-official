@@ -18,7 +18,7 @@ import {
 } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
-import { spec } from "@/data/spec-facts";
+import { asOf, spec } from "@/data/spec-facts";
 import type { Metadata } from "next";
 
 const emdashFAQs = blogPosts.find((post) => post.id === "cloudflare-emdash-wordpress-replacement")?.faqs ?? [];
@@ -35,7 +35,7 @@ const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 export const dynamic = "force-static";
 
 const pageTitle = "Is Cloudflare EmDash a WordPress Replacement?";
-const pageDescription = "Cloudflare calls EmDash stable, and it is at 1.7.1, but runs only inside Astro with a young plugin registry. When to pilot it, and when WordPress or a rebuild fits.";
+const pageDescription = "EmDash 1.7.1 runs inside Astro and has a small plugin registry. See when to try it, stay on WordPress or rebuild your site.";
 
 export const metadata: Metadata = {
     title: pageTitle,
@@ -533,7 +533,7 @@ export default function CloudflareEmDashPage() {
 
                         <BlogText>
                             Two specifics are worth having before anyone schedules a pilot. The number to put in front
-                            of a stakeholder is the version, {v("emdash-current-version")} as of December 2026, along with
+                            of a stakeholder is the version, {v("emdash-current-version")} as of {asOf("emdash-current-version")}, along with
                             the release notes for it. And the admin can be tried before anything is installed: the
                             EmDash Playground at try.emdashcms.com lets the person who will actually write on the site
                             judge the editor without a deployment or a migration decision attached to it.
