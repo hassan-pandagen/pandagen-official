@@ -535,7 +535,7 @@ export const blogPosts: BlogPost[] = [
         answer: "Ask what the quote includes. Discovery workshops, content writing, a queue before work starts, long review windows, vendor lead time and integrations all add calendar time. A range without a comparable scope and schedule method isn't a reliable benchmark."
       },
       {
-        question: "What is the single biggest thing that slows a website project down?",
+        question: "What slows a website project down most?",
         answer: "Content readiness is a common schedule dependency. A project with approved copy, images, decision owners, and prompt review can move faster than one that still needs subject-matter review, permissions, or several approval rounds. The written scope should identify who supplies each asset, the review window, and how client-side delays affect the delivery schedule."
       },
       {
@@ -544,7 +544,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Can you build a website in a week?",
-        answer: "Yes, for a Starter site with ready content. Send us your deadline, the pages you need, the content you have ready and who can approve it. We’ll confirm what we can build and test in a week, what can follow later and any extra cost before you decide."
+        answer: "Yes, at the fast end of Starter, with ready content. Send us your deadline, the pages you need, the content you have ready and who can approve it. We’ll confirm what we can build and test in a week, what can follow later and any extra cost before you decide."
       },
       {
         question: "How do you make builds faster than a typical agency?",

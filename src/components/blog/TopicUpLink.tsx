@@ -64,6 +64,8 @@ const MONEY_OVERRIDE: Record<string, string> = {
     // 17 Dec 2026: Payload runs inside Next.js, so its pricing post points at the Next.js service.
     "payload-cms-pricing": "/services/nextjs-development",
     "sanity-pricing": "/services/sanity-development",
+    // 17 Dec 2026: the timeline post's reader is pricing a website, not custom software.
+    "how-long-does-a-custom-website-take": "/pricing",
 };
 
 // 14 Dec 2026: budget and ownership guides a small business owner reads before hiring.

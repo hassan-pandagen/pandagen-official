@@ -128,7 +128,7 @@ export default function WebsiteTimelineGuide() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Project planning</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            How Long Does a Custom Website Take? <span className="italic text-cognac">1 to 6 Weeks, Depending on Scope</span>
+                            How Long Does a Custom Website Take? <span className="italic text-cognac">1 to 6 Weeks for Most Sites</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             A custom website takes about 1 to 2 weeks for up to 7 pages, 2 to 4 weeks for 8 to 20
@@ -156,7 +156,7 @@ export default function WebsiteTimelineGuide() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The useful short answer</h2>
                         <BlogList
                             items={[
-                                "Content readiness and review speed move the date more often than the coding does.",
+                                "Content readiness and review speed decide much of the date, alongside the build itself.",
                                 "A migration adds work: listing every URL, mapping redirects, checking the new pages match the old, fixing analytics, the switchover itself, and watching it afterwards.",
                                 "Selling online or building an application adds more: the data, payments, who is allowed to do what, integrations, security, and every state the thing can be in.",
                                 "The contract should state dependencies, review windows, change control, acceptance and what moves the date.",
@@ -179,9 +179,10 @@ export default function WebsiteTimelineGuide() {
                         ))}
                     </div>
 
-                    <BlogHeader>The schedule formula</BlogHeader>
+                    <BlogHeader>How many hours does it take to build a website?</BlogHeader>
                     <BlogText>
-                        Calendar duration is not developer hours divided by eight. A project quoted at several months
+                        Hours don&apos;t predict a launch date, so we quote a fixed price and a calendar range, not an
+                        hourly estimate. Calendar duration is not developer hours divided by eight. A project quoted at several months
                         is rarely that many months of building. The gaps are where the time goes: a queue in front of
                         you, a review that takes four days to come back, an export nobody has requested from the old
                         platform, a decision waiting on someone who is in meetings all week. The schedule has to
@@ -205,7 +206,9 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>Typical timelines by project size</BlogHeader>
                     <BlogText>
-                        These are the website development timelines we plan around, not commitments. The dates that bind either side are the ones
+                        These are the website development timelines we plan around for a custom site built by our
+                        team, not commitments. Building it yourself on a template builder is a different job, so
+                        these ranges don&apos;t apply to it. The dates that bind either side are the ones
                         written into the accepted project terms after scoping, because the drivers in the right-hand column
                         vary enormously between projects. The same tier names appear on our{" "}
                         <Link href="/pricing" className="text-cognac hover:underline font-medium">pricing page</Link>, with the
@@ -255,17 +258,38 @@ export default function WebsiteTimelineGuide() {
                         </table>
                     </div>
 
+                    <BlogHeader>Is $1,500 a good price for a website?</BlogHeader>
+                    <BlogText>
+                        For a custom site of up to 7 pages, {startingPrice('Starter')} is our Starter price, and it
+                        takes 1 to 2 weeks with ready content. It includes a content editor for your words, images and
+                        business details, set up and documented, with training. More pages, a large catalogue or more
+                        than one language move a site into Growth or Scale. Our breakdown of{" "}
+                        <Link href="/blog/custom-website-5000-whats-included" className="text-cognac hover:underline font-medium">what a $5,000 custom website includes</Link>{" "}
+                        shows the next step up.
+                    </BlogText>
+
+                    <BlogHeader>What does a $10,000 website look like?</BlogHeader>
+                    <BlogText>
+                        At {"$10,000"} and up, the website comes with a business system: a staff or customer portal,
+                        online bookings and payments, and automatic confirmation, reminder and follow-up emails. It&apos;s
+                        paid 30 percent to start, 40 percent when the working system is ready to review, and the last
+                        30 percent after the booking system passes a live booking test and the site launches. The
+                        timeline is scoped individually, and the accounts stay in your name; our guide to{" "}
+                        <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline font-medium">what website ownership covers</Link>{" "}
+                        lists what you should hold at handover.
+                    </BlogText>
+
                     <BlogHeader>How long does a small business website take?</BlogHeader>
                     <BlogText>
                         A small business website with up to 7 pages and ready content usually takes 1 to 2 weeks with
-                        us. Most of that time goes to design back and forth and your review. With 8 to 20 pages it&apos;s
-                        2 to 4 weeks, and the date depends mostly on how fast the copy and images arrive and how quickly
+                        us. Design rounds and your review decide where in that range you land. With 8 to 20 pages it&apos;s
+                        2 to 4 weeks, and the date depends on how fast the copy and images arrive and how quickly
                         someone can approve them.
                     </BlogText>
 
                     <BlogHeader>How long does a redesign or migration take?</BlogHeader>
                     <BlogText>
-                        A redesign that keeps your URLs and content fits the same ranges as a new site. A migration adds
+                        A redesign that keeps your URLs and content can fit the same ranges as a new site. A migration adds
                         a URL inventory, redirect mapping, content moves, analytics checks and monitoring after the
                         switch, so we scope it individually, and a large one can run past 6 weeks. The MyCustomPatches
                         rebuild below, a decade-old WordPress store moved to Next.js, is one example.
@@ -322,7 +346,7 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>What the MyCustomPatches example does and does not show</BlogHeader>
                     <BlogText>
-                        The owner of MyCustomPatches, an independent client, confirmed a delivery time of about 22 days on July 21, 2026. That rebuild moved a decade-old WordPress store to Next.js and involved 13 templates, with zero downtime recorded at cutover. To estimate your own timeline, compare how many layouts you need, which content is ready and who can sign off on the work. See the{" "}
+                        The owner of MyCustomPatches, an independent client, confirmed a delivery time of about 22 days on July 21, 2026. That rebuild moved a decade-old WordPress store to Next.js and involved 13 templates, with zero downtime recorded at cutover. Our record doesn&apos;t say whether those were calendar or business days. To estimate your own timeline, compare how many layouts you need, which content is ready and who can sign off on the work. See the{" "}
                         <Link href="/work/mycustompatches" className="text-cognac hover:underline font-medium">MyCustomPatches project page</Link>, and the
                         rest of our{" "}
                         <Link href="/work" className="text-cognac hover:underline font-medium">delivered projects</Link>{" "}
@@ -394,7 +418,7 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>Can a site launch in one week?</BlogHeader>
                     <BlogText>
-                        Yes, for a Starter site with ready content. If you have a deadline next week, send us your content, the pages you need and the name of the person who can approve them. We’ll tell you what we can launch in time, what can follow later and what any extra hours cost. We include time to test forms, links and the mobile layout before launch.
+                        Yes, at the fast end of Starter, with ready content. If you have a deadline next week, send us your content, the pages you need and the name of the person who can approve them. We’ll tell you what we can launch in time, what can follow later and what any extra hours cost. We include time to test forms, links and the mobile layout before launch.
                     </BlogText>
 
                     <BlogHeader>Quality gates that should not be removed to save time</BlogHeader>
