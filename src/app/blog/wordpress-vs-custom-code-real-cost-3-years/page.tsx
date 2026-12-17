@@ -474,7 +474,7 @@ export default function WordPressVsCustomCostPage() {
                         ]}
                     />
                     <BlogText>
-                        The last of those deserves its own answer before the model is signed off, which we give in{" "}
+                        Portability and exit risk deserves its own answer before the model is signed off, which we give in{" "}
                         <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline">do you own your website</Link>.
                     </BlogText>
 
