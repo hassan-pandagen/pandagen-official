@@ -66,6 +66,9 @@ const sources = [
         url: "https://www.shopify.com/enterprise/blog/what-is-headless-commerce",
     },
     { name: "Shopify Storefront API", url: "https://shopify.dev/docs/api/storefront/latest" },
+    { name: "Shopify URL redirects (fixed /products and /collections paths)", url: "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect" },
+    { name: "Shopify product variants (2,048 variants, 3 options)", url: "https://help.shopify.com/en/manual/products/variants/add-variants" },
+    { name: "Shopify checkout extensibility by plan", url: "https://help.shopify.com/en/manual/checkout-settings/customize-checkout-configurations/checkout-extensibility" },
 ];
 
 const articleSchema = {
@@ -149,8 +152,8 @@ export default function ShopifyVsCustomWebsitePage() {
                             The main difference between Shopify and your own custom website is who runs the commerce
                             engine. Shopify hosts the checkout, admin and updates for a monthly plan. A custom build
                             gives you control of the storefront and what it connects to, and you take on its hosting,
-                            security and releases. Most stores should stay on Shopify unless a documented requirement
-                            it can&apos;t meet is blocking them.
+                            security and releases. Is it better to have your own website? Stay on Shopify unless a
+                            documented requirement it can&apos;t meet is blocking you.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Reviewed December 17, 2026 against Shopify&apos;s pricing, checkout and product help pages.
@@ -165,8 +168,9 @@ export default function ShopifyVsCustomWebsitePage() {
 
                     <BlogHeader>Shopify vs a custom website: the dealbreakers</BlogHeader>
                     <BlogText>
-                        These six points decide most switches. Shopify facts are from Shopify&apos;s own pages, checked
-                        in {asOf("shopify-plan-basic")}; the custom column describes a store we build for you.
+                        These six points decide most switches. Shopify facts come from Shopify&apos;s own pages: plan
+                        prices, checkout and variant limits checked December 17, 2026, and the payment provider fee read
+                        in {asOf("shopify-third-party-payment-fee")}. The custom column describes a store we build for you.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
@@ -177,7 +181,7 @@ export default function ShopifyVsCustomWebsitePage() {
                                 <tr><td className="p-4 font-bold">Monthly platform cost</td><td className="p-4">Basic {spec("shopify-plan-basic").value}, Grow {spec("shopify-plan-grow").value}, Advanced {spec("shopify-plan-advanced").value} (billed monthly); Plus from {spec("shopify-plan-plus").value} on a 3-year term</td><td className="p-4">No platform plan; hosting and services itemized in your proposal</td></tr>
                                 <tr><td className="p-4 font-bold">Payment provider</td><td className="p-4">Limited: a gateway other than Shopify Payments adds a fee of {spec("shopify-third-party-payment-fee").value}</td><td className="p-4">Any processor, with no platform fee on top of its rates</td></tr>
                                 <tr><td className="p-4 font-bold">Checkout changes</td><td className="p-4">Limited: {spec("shopify-checkout-customization-plans").value}</td><td className="p-4">Built to your flow on your payment provider&apos;s checkout or API</td></tr>
-                                <tr><td className="p-4 font-bold">Variants and options</td><td className="p-4">Limited: {spec("shopify-variant-limits").value}; more needs an app or line item properties</td><td className="p-4">No platform cap; the data model is built for your catalogue</td></tr>
+                                <tr><td className="p-4 font-bold">Variants and options</td><td className="p-4">Limited: {spec("shopify-variant-limits").value}; more needs an app or line item properties</td><td className="p-4">No platform cap; limits are set by the data model built for your catalogue</td></tr>
                                 <tr><td className="p-4 font-bold">Apps</td><td className="p-4">Each app can add scripts to your pages and its own charge</td><td className="p-4">Features are built or bought one at a time, with no app layer</td></tr>
                                 <tr><td className="p-4 font-bold">Hosting, security and updates</td><td className="p-4">Shopify runs them</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
                             </tbody>
@@ -289,10 +293,10 @@ export default function ShopifyVsCustomWebsitePage() {
 
                     <BlogHeader>What we run ourselves</BlogHeader>
                     <BlogText>
-                        Panda Patches, a store owned by our founders and not an independent client, runs on a custom
+                        Panda Patches, a store owned by our founder and not an independent client, runs on a custom
                         Next.js storefront instead of Shopify. Its configurator takes five choices, backing, shape,
                         border, size and quantity, and sends them as a quote request; on Shopify a product with more
-                        than 3 options needs an app or line item properties. Payments run through Square, after a move
+                        than 3 options needs an app or line item properties. Checkout runs through Square, after a move
                         from Stripe, with no platform fee on top. Content is edited in Sanity on the Free plan, with the
                         usage shown in our <Link href="/blog/sanity-pricing" className={inlineLinkClass}>Sanity pricing post</Link>, and
                         the site is hosted on Vercel. What we take on in return: hosting, updates, security and every
@@ -300,7 +304,7 @@ export default function ShopifyVsCustomWebsitePage() {
                         <Link href="/work/panda-patches" className={inlineLinkClass}>Panda Patches case study</Link>.
                     </BlogText>
 
-                    <BlogHeader>1. Compare commerce requirements first</BlogHeader>
+                    <BlogHeader>Compare commerce requirements first</BlogHeader>
                     <BlogText>
                         Write down what the store has to do before you compare any platform against any other. Six
                         domains cover most of it: what you sell and how it is priced and taxed, how money is taken,
@@ -328,20 +332,20 @@ export default function ShopifyVsCustomWebsitePage() {
                     <BlogHeader>What is the downside of using Shopify?</BlogHeader>
                     <BlogText>
                         The downside of Shopify is a set of platform limits that configuration doesn&apos;t move: the
-                        checkout, the URL structure, variant caps, the gateway fee and app scripts. Check these early,
+                        checkout steps, fixed URL paths, variant caps, the gateway fee and app scripts. Check these early,
                         because they change the shape of the answer, not the size of the work:
                     </BlogText>
                     <BlogList
                         items={[
                             "Checkout is Shopify-controlled. Apps that change the information, shipping and payment steps need Shopify Plus; the Thank you and Order status pages can be customized from Basic up.",
-                            "Storefront URLs keep Shopify's product and collection path structure, and a product that sits in several collections can be reachable at more than one address. Decide how canonicals and internal links handle that.",
+                            "Shopify's /products and /collections paths are fixed: its URL redirect help page says you can't redirect URLs that use them. Plan your URL map around that.",
                             "Each product allows up to 2,048 variants and 3 options. Check that against a configurator, made-to-order range or B2B price list before designing around it.",
                             "Taking payment through a gateway other than Shopify Payments adds a platform fee per transaction on top of the processor's own rate: 2% on Basic down to 0.2% on Plus.",
                             "Each installed app can add its own scripts to the pages it touches, so the app list is a performance decision and a cost decision at the same time.",
                         ]}
                     />
 
-                    <BlogHeader>2. Use current commercial terms</BlogHeader>
+                    <BlogHeader>Use current commercial terms</BlogHeader>
                     <BlogText>
                         Shopify prices, card rates, transaction fees and feature entitlements vary by plan, term and
                         region. App charges can be recurring or usage-based and some apps bill outside Shopify. Use the
@@ -362,7 +366,7 @@ export default function ShopifyVsCustomWebsitePage() {
                         Shopify, headless Shopify and a custom stack solve different problems. Compare them against what you need, not against each other.
                     </BlogQuote>
 
-                    <BlogHeader>3. Build a comparable total-cost model</BlogHeader>
+                    <BlogHeader>Build a comparable total-cost model</BlogHeader>
                     <BlogText>
                         Five cost lines have to appear on both sides of the comparison for it to mean anything: what
                         you pay providers, what implementation costs, what it costs to operate once it is live, what
@@ -394,14 +398,15 @@ export default function ShopifyVsCustomWebsitePage() {
                     {/* 17 Dec 2026: cut to one paragraph and renamed after the tothbot review (heading overclaimed). Numbers from research-facts.json, verified 8 Oct 2026. */}
                     <BlogHeader>Accessibility on Shopify: what the data shows</BlogHeader>
                     <BlogText>
-                        {finding("ecommerce-errors-2026").statement}, and Prestashop averaged 143.2. Ecommerce home pages
+                        {finding("ecommerce-errors-2026").statement}. Prestashop averaged 143.2, so Shopify had the lowest
+                        average of the three ecommerce platforms WebAIM listed (figures as of our October 8, 2026 check). Ecommerce home pages
                         carry product grids, filters and cart widgets, so the number describes the category as much as
                         the platform. {finding("top-failure-types-2026").statement}. Contrast and alt text are theme
                         decisions, so they&apos;re fixable without leaving Shopify. Source:{" "}
                         <a href={finding("ecommerce-errors-2026").source} target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>The WebAIM Million 2026</a>.
                     </BlogText>
 
-                    <BlogHeader>4. Measure performance instead of assigning platform scores</BlogHeader>
+                    <BlogHeader>Measure performance instead of assigning platform scores</BlogHeader>
                     <BlogText>
                         Shopify&apos;s <Link href="/blog/aeo-web-performance-glossary" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Web Performance</Link> reports show real-user LCP, INP and CLS by URL, page type, device
                         and time. Use them with repeated lab traces to identify the responsible work. A theme does not
@@ -431,7 +436,7 @@ export default function ShopifyVsCustomWebsitePage() {
                         <Link href="/blog/shopify-slow-losing-sales" className={inlineLinkClass}>how to build a revenue-side evidence model</Link>.
                     </BlogText>
 
-                    <BlogHeader>5. Compare ownership precisely</BlogHeader>
+                    <BlogHeader>Compare ownership precisely</BlogHeader>
                     <BlogText>
                         “Own the website” is too vague for a contract. Identify control of domain, DNS, Shopify
                         organization, payment accounts, repositories, hosting, CMS, analytics and vendor accounts.
@@ -505,13 +510,16 @@ export default function ShopifyVsCustomWebsitePage() {
 
                     <BlogHeader>Can Shopify handle high traffic and complex back-end integrations?</BlogHeader>
                     <BlogText>
-                        On Shopify, hosting and checkout capacity are Shopify&apos;s job on every plan, and back-end
-                        integrations run through apps or Shopify&apos;s APIs. In a headless or custom build, the
+                        Every Shopify plan includes hosting (Shopify&apos;s pricing page lists unlimited web hosting on
+                        all four plans), and back-end integrations run through apps or Shopify&apos;s APIs. In a headless or custom build, the
                         storefront hosting, caching, monitoring and each integration move to your side, so ask who load
                         tests them and who fixes them at 2 AM. We don&apos;t quote capacity figures we haven&apos;t measured.
                     </BlogText>
 
                     <BlogHeader>How to compare Shopify website proposals</BlogHeader>
+                    <BlogText>
+                        Compare proposals on scope, total cost, ownership, SEO handling and aftercare.
+                    </BlogText>
                     <BlogList
                         items={[
                             "Scope: the pages, features and integrations listed, and the test that decides the work is accepted.",
@@ -522,7 +530,7 @@ export default function ShopifyVsCustomWebsitePage() {
                         ]}
                     />
 
-                    <BlogHeader>9. Make migration SEO-safe</BlogHeader>
+                    <BlogHeader>Make migration SEO-safe</BlogHeader>
                     <BlogText>
                         Search visibility survives a replatform when the URL inventory is captured before anything
                         moves, every changed address is mapped to a permanent redirect, and the new storefront renders
@@ -547,16 +555,16 @@ export default function ShopifyVsCustomWebsitePage() {
 
                     <BlogHeader>What it costs the business, and how we help</BlogHeader>
                     <BlogText>
-                        The wrong choice shows up as a monthly app bill that keeps growing, a store that slows with each app, or staff running orders through workarounds. For most stores the fix is cleaning up apps inside Shopify, and we do that work too.
+                        The wrong choice shows up as a monthly app bill that keeps growing, a store that slows with each app, or staff running orders through workarounds. When slow pages or the app bill are the problem, cleaning up apps inside Shopify is the first fix, and we do that work too.
                     </BlogText>
                     <BlogText>
                         When the store needs something the theme and apps can&apos;t do, such as a product configurator or one storefront across several markets, we scope a headless or custom build with a written acceptance test. See <Link href="/services/ecommerce" className="text-cognac hover:underline font-medium">e-commerce development</Link>.
                     </BlogText>
-                    <BlogHeader>10. Use project-specific commercial terms</BlogHeader>
+                    <BlogHeader>Use project-specific commercial terms</BlogHeader>
                     <BlogText>
-                        PandaCodeGen&apos;s website tiers are $1,500 Starter, $3,500 Growth and Scale from $5,000; a
-                        store is scoped individually, usually at Scale for a complex catalogue. Website and store builds
-                        are paid 30 percent at onboarding and 70 percent at launch. Builds with bookings, payments and a
+                        PandaCodeGen&apos;s website tiers are $1,500 Starter, $3,500 Growth and Scale from $5,000. An
+                        online store sits in those website tiers, usually Scale for a large catalogue or custom commerce
+                        logic, and is paid 30 percent at onboarding and 70 percent at launch. Builds with bookings, payments and a
                         portal start at $10,000 and are paid 30/40/30, with the last 30 percent after a live booking test. Refund, ownership,
                         performance, support and change-control rights follow the accepted contract, not a generic
                         platform comparison. The{" "}
