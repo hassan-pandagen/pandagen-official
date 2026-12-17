@@ -355,7 +355,7 @@ export default function WebflowVsCustomWebsitePage() {
                     <BlogText>
                         For a concrete example of a website connected to business operations, see our{" "}
                         <Link href="/work/a-step-above-medical" className="text-cognac hover:underline">A Step Above Medical training platform case study</Link>.
-                        It isn&apos;t a Webflow move: we rebuilt its WordPress website with Next.js and Sanity and built
+                        It was a WordPress move: we rebuilt its WordPress website with Next.js and Sanity and built
                         a separate Supabase portal for classes, students, payments and certificates. If those
                         operational workflows are what your business needs, our{" "}
                         <Link href="/services/backend-development" className="text-cognac hover:underline">backend development service</Link>{" "}
