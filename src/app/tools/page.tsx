@@ -73,6 +73,18 @@ const tools = [
     get: `Answers from our dated price data inside Claude or ChatGPT: ${partners.toLocaleString("en-US")} Webflow partner starting prices, platform and hosting prices, and Shopify app bills.`,
     data: "The same price files the calculators use. The connector is free and read-only.",
   },
+  {
+    href: "/blog/website-migration-checklist#download",
+    name: "Website migration checklist",
+    get: "A 30-step checklist for moving a site without losing search traffic, forms or email, and a redirect map template. Both are CSV files that open in Excel or Google Sheets.",
+    data: "Google's site-move guidance and the steps we follow on our own migrations.",
+  },
+  {
+    href: "/blog/website-rfp-template#download",
+    name: "Website RFP template",
+    get: "A Word template with the 10 sections agencies need to send proposals you can compare: dates, scope, budget, what to include and how you'll choose.",
+    data: "What we see from the bidder's side when we answer website RFPs.",
+  },
 ];
 
 const faqs = [

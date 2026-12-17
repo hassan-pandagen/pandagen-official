@@ -324,6 +324,15 @@
     "ogFile": "og/website-migration-checklist.webp"
   },
   {
+    "id": "website-rfp-template",
+    "title": "Website RFP Template: Free Web Design Request for Proposal (Word)",
+    "scenario": "architecture",
+    "photo": "unique/website-rfp-template.webp",
+    "subject": "generated editorial photograph",
+    "file": "website-rfp-template.webp",
+    "ogFile": "og/website-rfp-template.webp"
+  },
+  {
     "id": "shopify-stocky-sunset-date-2026",
     "title": "Shopify Stocky Sunset: What to Do Now It Has Shut Down",
     "scenario": "migration",

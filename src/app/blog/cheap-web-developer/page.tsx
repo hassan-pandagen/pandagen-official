@@ -336,7 +336,10 @@ export default function CheapWebDeveloperPage() {
           <BlogHeader id="compare-quotes">How to compare two quotes side by side</BlogHeader>
           <BlogText>
             Compare quotes line by line, not by the total. Put them next to this table. A cheap quote that
-            matches the left column is a better risk than an expensive one that matches the right.
+            matches the left column is a better risk than an expensive one that matches the right. If you
+            haven&apos;t asked for quotes yet, our free{" "}
+            <Link href="/blog/website-rfp-template" className="text-cognac hover:underline">website RFP template</Link>{" "}
+            asks every developer for the same things, which makes this comparison much easier.
           </BlogText>
           <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
             <table className="w-full min-w-[650px] border-collapse text-sm">

@@ -1031,6 +1031,29 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
+    id: "website-rfp-template",
+    cardStat: "10",
+    cardStatLabel: "Sections, in a free Word template",
+    title: "Website RFP Template: Free Web Design Request for Proposal (Word)",
+    excerpt: "A free website RFP template in Word: the 10 sections agencies need to send comparable proposals, plus what we see from the bidder's side that gets better ones.",
+    category: "Guide",
+    readTime: "8 min",
+    date: "Dec 18",
+    author: "Hassan",
+    role: "Co-founder, Lead Engineer",
+    featured: false,
+    illustrationType: 'cost',
+    lastModified: "2026-12-18",
+    faqs: [
+      { question: "What should a website RFP include?", answer: "Key dates, a short description of your organization, the current site, goals and how you'll measure them, the scope split into must-haves, nice-to-haves and out of scope, technical requirements, a budget range, what each proposal must contain, how you'll choose, and one contact for questions. The template on this page has all ten as a free Word file." },
+      { question: "Should I include a budget in a website RFP?", answer: "Yes, as a range. Without one, one agency prices a template site and another a custom platform, and the proposals can't be compared. A range also lets agencies tell you what fits inside it instead of guessing." },
+      { question: "How long should agencies get to respond to a website RFP?", answer: "Leave room for a written questions round before the deadline, so bidders can ask about gaps in the scope and every bidder gets the same answers. The template has a key-dates section for the questions deadline, the date answers go out and the proposal deadline." },
+      { question: "What is the difference between an RFP, an RFQ and an RFI?", answer: "An RFP (request for proposal) asks agencies how they would do the work and what it would cost, so you compare approach as well as price. An RFQ (request for quotation) asks only for a price on a fully defined scope. An RFI (request for information) gathers information before you write either." },
+      { question: "Is there a website redesign RFP template?", answer: "Use the same template and add what a migration needs: the current platform and its page, post and product counts, which pages bring in search traffic and enquiries, what content moves or gets rewritten, and a requirement that every old address redirects to its closest new page." },
+      { question: "Can you review my RFP before I send it?", answer: "Yes. Send us the draft and we'll point out anything that will make proposals hard to compare. You're free to send the RFP to any agency afterwards." },
+    ]
+  },
+  {
     id: "shopify-stocky-sunset-date-2026",
     title: "Shopify Stocky Sunset: What to Do Now It Has Shut Down",
     excerpt: "Shopify says Stocky stopped managing inventory on August 31, 2026, and its 90-day read-only minimum passed on November 29. What to export if Stocky still opens, why suppliers have to be recreated by hand, which APIs stopped, and how to compare replacements.",

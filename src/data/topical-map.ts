@@ -389,6 +389,8 @@ export const clusters: Cluster[] = [
       'online-booking-small-business-website',
       // 18 Nov 2026: class registration software or a custom booking system.
       'class-registration-software-vs-custom-booking-system',
+      // 18 Dec 2026: free RFP template for buyers about to collect quotes.
+      'website-rfp-template',
     ],
   },
   {

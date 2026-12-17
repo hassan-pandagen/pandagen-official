@@ -1275,3 +1275,9 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Inbound: will-migrating-hurt-my-seo's SEO checklist section links it. Also changed: wordpress-to-nextjs-migration-agencies anchor now "our WordPress to Next.js migration service" (the split query from the scan). Webflow migration links already used the right anchors, no change.
 - Not done: the service page title (another tool has uncommitted edits in that file); RFP template page (next template).
 - Check back: 17 Jan, 16 Feb, 18 Mar (impressions for "website migration checklist" / "seo migration checklist").
+
+## 2026-12-18 website-rfp-template (new template page, from the Search Console gap scan)
+- Why: same gap scan. seodata US monthly, 18 Dec: web design rfp template 90, website rfp template 50, website redesign rfp template 20.
+- New page /blog/website-rfp-template: answer-first opening, free Word download (public/resources/website-rfp-template.docx, generated from src/data/website-rfp-template.json), the 10-section template on the page, bidder-side advice from the RFPs we answer, a redesign section, budget links, tiers and refund line, 6 FAQs. Pricing cluster; cover is a mirrored crop of contract-handover.
+- Inbound: cheap-web-developer compare-quotes section links it. /tools now lists the migration checklist and the RFP template.
+- Check back: 17 Jan, 16 Feb, 18 Mar (impressions for the three template queries).

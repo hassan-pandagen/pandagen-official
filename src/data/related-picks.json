@@ -57,9 +57,10 @@
   ],
   "cheap-web-developer": [
     "how-much-does-a-website-cost",
+    "website-rfp-template",
     "agentic-browsing-pagespeed-score",
-    "wordpress-april-2026-evidence",
     "how-to-achieve-100-pagespeed",
+    "wordpress-april-2026-evidence",
     "will-migrating-hurt-my-seo",
     "website-rebuild-cost-2026",
     "wix-migration-cost",
@@ -94,10 +95,10 @@
     "how-to-speed-up-your-website"
   ],
   "custom-website-5000-whats-included": [
-    "how-much-does-a-website-cost",
     "website-migration-cost-2026",
     "meta-conversions-api-setup-cost",
     "fix-meta-ad-tracking-2026",
+    "how-much-does-a-website-cost",
     "website-rebuild-cost-2026",
     "website-redesign-cost",
     "agentic-browsing-pagespeed-score",
@@ -724,6 +725,12 @@
     "how-to-speed-up-your-website",
     "do-you-own-your-website",
     "how-to-achieve-100-pagespeed"
+  ],
+  "website-rfp-template": [
+    "website-migration-checklist",
+    "website-redesign-cost",
+    "how-much-does-a-website-cost",
+    "cheap-web-developer"
   ],
   "what-is-headless-commerce": [
     "which-website-builders-can-go-headless",
