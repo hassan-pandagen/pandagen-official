@@ -54,6 +54,6 @@ export default function Page() {
     </ul>
 
     <h2>Where we fit</h2>
-    <p>Here’s how we price a WordPress move. Starter from $1,500 covers up to 7 pages with a content editor, Growth from $3,500 covers 8 to 20 pages with a full migration and redirects for old links, and Scale from $5,000 covers larger sites. The price is fixed once the written scope is agreed. Read what moves in <Link href="/services/wordpress-migration">our WordPress migration service</Link>, the <Link href="/blog/website-migration-cost-2026">migration cost guide</Link>, or compare the platforms in <Link href="/blog/wordpress-vs-nextjs">WordPress vs Next.js</Link>. If you want a price for your own site, <Link href="/contact">send us its address</Link>.</p>
+    <p>Here’s how we price a WordPress move. Starter from $1,500 covers up to 7 pages with a content editor, Growth from $3,500 covers 8 to 20 pages with a full migration and redirects for old links, and Scale from $5,000 covers larger sites. The price is fixed once the written scope is agreed. Read what moves in <Link href="/services/wordpress-migration">our WordPress to Next.js migration service</Link>, the <Link href="/blog/website-migration-cost-2026">migration cost guide</Link>, or compare the platforms in <Link href="/blog/wordpress-vs-nextjs">WordPress vs Next.js</Link>. If you want a price for your own site, <Link href="/contact">send us its address</Link>.</p>
   </StackGuide>;
 }

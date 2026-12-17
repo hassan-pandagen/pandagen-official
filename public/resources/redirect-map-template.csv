@@ -1,0 +1,5 @@
+Old URL,New URL,Redirect type,Why this destination,Tested on staging (Y/N),Tested live (Y/N)
+https://www.example.com/services/web-design.html,https://www.example.com/services/web-design,301,Same page; .html dropped,,
+https://www.example.com/blog/2024/05/spring-offer,https://www.example.com/blog/spring-offer,301,Same post; date folders removed,,
+https://www.example.com/old-pricing,https://www.example.com/pricing,301,Closest matching page,,
+https://www.example.com/team/jane,https://www.example.com/about,301,Page merged into About,,

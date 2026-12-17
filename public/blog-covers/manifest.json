@@ -118,7 +118,7 @@
   },
   {
     "id": "woocommerce-vs-custom-website",
-    "title": "WooCommerce vs Custom Website in 2026: A Requirements Guide",
+    "title": "WooCommerce vs Custom Website (2026): When a Rebuild Pays Off",
     "scenario": "commerce",
     "photo": "unique/woocommerce-vs-custom-website.webp",
     "subject": "generated editorial photograph",
@@ -163,7 +163,7 @@
   },
   {
     "id": "how-long-does-a-custom-website-take",
-    "title": "How Long Does a Custom Website Take? A 2026 Schedule Guide",
+    "title": "How Long Does It Take to Build a Website? Custom Timeline (2026)",
     "scenario": "architecture",
     "photo": "wireframe-wall",
     "subject": "editorial photograph",
@@ -315,6 +315,15 @@
     "ogFile": "og/website-migration-cost-2026.webp"
   },
   {
+    "id": "website-migration-checklist",
+    "title": "Website Migration Checklist: 30 Steps to Keep SEO, Forms and Email Working",
+    "scenario": "migration",
+    "photo": "unique/website-migration-checklist.webp",
+    "subject": "generated editorial photograph",
+    "file": "website-migration-checklist.webp",
+    "ogFile": "og/website-migration-checklist.webp"
+  },
+  {
     "id": "shopify-stocky-sunset-date-2026",
     "title": "Shopify Stocky Sunset: What to Do Now It Has Shut Down",
     "scenario": "migration",
@@ -415,7 +424,7 @@
   },
   {
     "id": "squarespace-vs-custom-website",
-    "title": "Squarespace vs Custom Website in 2026: How to Choose",
+    "title": "Squarespace vs Custom Website (2026): When to Stay, When to Build",
     "scenario": "editor",
     "photo": "unique/squarespace-vs-custom-website.webp",
     "subject": "generated editorial photograph",
@@ -424,7 +433,7 @@
   },
   {
     "id": "wix-vs-custom-website",
-    "title": "Wix vs Custom Website: When to Stay on Wix and When to Leave",
+    "title": "Wix vs Custom Website (2026): When to Stay, When to Build",
     "scenario": "editor",
     "photo": "webflow-alt",
     "subject": "editorial photograph",
@@ -496,7 +505,7 @@
   },
   {
     "id": "webflow-vs-custom-website",
-    "title": "Webflow vs Custom Website: Which Fits Your Team and Budget",
+    "title": "Webflow vs Custom Website (2026): When to Stay, When to Build",
     "scenario": "editor",
     "photo": "unique/webflow-vs-custom-website.webp",
     "subject": "generated editorial photograph",
@@ -505,7 +514,7 @@
   },
   {
     "id": "shopify-vs-custom-website",
-    "title": "Shopify vs Custom Website in 2026: A Decision Framework",
+    "title": "Shopify vs Custom Website (2026): Which Fits Your Store?",
     "scenario": "commerce",
     "photo": "commerce",
     "subject": "editorial photograph",
@@ -649,7 +658,7 @@
   },
   {
     "id": "wordpress-vs-custom-code-real-cost-3-years",
-    "title": "WordPress vs Custom Code: A 3-Year Cost Model for 2026",
+    "title": "WordPress vs Custom Website Cost (2026): A 3-Year Model",
     "scenario": "cost",
     "photo": "unique/wordpress-vs-custom-code-real-cost-3-years.webp",
     "subject": "generated editorial photograph",

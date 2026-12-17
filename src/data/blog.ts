@@ -1008,6 +1008,29 @@ export const blogPosts: BlogPost[] = [
     ]
   },
   {
+    id: "website-migration-checklist",
+    cardStat: "30",
+    cardStatLabel: "Steps, with a free CSV and a redirect map template",
+    title: "Website Migration Checklist: 30 Steps to Keep SEO, Forms and Email Working",
+    excerpt: "A free website migration checklist and redirect map template: 30 steps before, during and after launch, including the SEO steps that protect your rankings.",
+    category: "Guide",
+    readTime: "9 min",
+    date: "Dec 18",
+    author: "Hassan",
+    role: "Co-founder, Lead Engineer",
+    featured: false,
+    illustrationType: 'migration',
+    lastModified: "2026-12-18",
+    faqs: [
+      { question: "What should a website migration checklist include?", answer: "Four phases: an inventory of every URL, form, integration and account on the old site; a build and test on a hidden staging copy; a launch day with redirects, DNS and Search Console steps in order; and checks in the first weeks after launch. Our 30-step version is on this page and as a free CSV." },
+      { question: "What is an SEO migration checklist?", answer: "It's the part of a migration checklist that protects search visibility: list every URL, record a baseline, send each changed URL to its closest new page with a 301 redirect, carry over titles, descriptions and structured data, submit the new sitemap, and fix 404s after launch. Nobody can guarantee rankings through a move; these steps remove the avoidable losses." },
+      { question: "How long should you keep redirects after a website migration?", answer: "Google's guidance is to keep them as long as possible, generally at least 1 year, so it can transfer signals to the new URLs. We leave them in place after that too, because removing them only breaks old links." },
+      { question: "Do 301 redirects lose SEO value?", answer: "Google says permanent redirects, such as 301s, don't cause a loss in PageRank. Rankings can still move for a while as Google recrawls the new URLs, which is why you compare Search Console against a baseline after launch." },
+      { question: "Do I need the Change of Address tool in Search Console?", answer: "Only if the domain or subdomain changes, for example from oldbrand.com to newbrand.com. A redesign or a platform change on the same domain doesn't need it; submit the new sitemap instead." },
+      { question: "How long does a website migration take?", answer: "Most custom sites take 1 to 6 weeks, depending on page count and what has to be rebuilt; a store or a site with bookings and payments is scoped individually. MyCustomPatches' move from WordPress took about 22 days by the owner's count." },
+    ]
+  },
+  {
     id: "shopify-stocky-sunset-date-2026",
     title: "Shopify Stocky Sunset: What to Do Now It Has Shut Down",
     excerpt: "Shopify says Stocky stopped managing inventory on August 31, 2026, and its 90-day read-only minimum passed on November 29. What to export if Stocky still opens, why suppliers have to be recreated by hand, which APIs stopped, and how to compare replacements.",

@@ -658,6 +658,16 @@
     "cheap-web-developer",
     "website-redesign-cost"
   ],
+  "website-migration-checklist": [
+    "will-migrating-hurt-my-seo",
+    "wordpress-migration-cost",
+    "woocommerce-migration-cost",
+    "webflow-migration-cost",
+    "wix-migration-cost",
+    "squarespace-migration-cost",
+    "website-portability",
+    "website-migration-cost-2026"
+  ],
   "website-migration-cost-2026": [
     "wordpress-migration-cost",
     "woocommerce-migration-cost",
@@ -776,6 +786,7 @@
     "wordpress-migration-cost"
   ],
   "will-migrating-hurt-my-seo": [
+    "website-migration-checklist",
     "how-long-does-a-custom-website-take",
     "squarespace-migration-cost",
     "wix-migration-cost",

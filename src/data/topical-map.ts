@@ -401,7 +401,7 @@ export const clusters: Cluster[] = [
     entityIds: ['nextjs'],
     relatedClusterIds: ['wordpress', 'webflow', 'seo-aeo', 'pricing'],
     caseStudyHrefs: ['/work/ladies-4-jesus', '/work/mycustompatches'],
-    postIds: ['will-migrating-hurt-my-seo', 'website-migration-cost-2026', 'woocommerce-migration-cost', 'lovable-site-not-showing-on-google', 'website-portability'],
+    postIds: ['will-migrating-hurt-my-seo', 'website-migration-cost-2026', 'website-migration-checklist', 'woocommerce-migration-cost', 'lovable-site-not-showing-on-google', 'website-portability'],
   },
   {
     id: 'seo-aeo',

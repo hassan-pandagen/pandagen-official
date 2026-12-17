@@ -52,6 +52,7 @@ const coverByArticle = {
   "cheap-web-developer": "contract-handover",
   "how-to-speed-up-your-website": "stopwatch-phone",
   "website-migration-cost-2026": "migration-alt",
+  "website-migration-checklist": "site-plan",
   "shopify-stocky-sunset-date-2026": "parcel-bench",
   "webflow-user-accounts-sunset-date-2026": "webflow",
   "website-rebuild-cost-2026": "invoice-detail",
