@@ -10,17 +10,17 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
+import { spec, asOf } from "@/data/spec-facts";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
-const PlatformComparisonAnimation = dynamicImport(() => import("@/components/blog/PlatformComparisonAnimation"));
 
 const postId = "woocommerce-vs-custom-website";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "WooCommerce vs Custom Website in 2026: A Requirements Guide";
+const title = "WooCommerce vs Custom Website (2026): When a Rebuild Pays Off";
 const description =
-    "WooCommerce, headless WooCommerce or a custom store, compared on features, editing, speed, security, SEO, data, ownership and running cost.";
+    "WooCommerce or a custom website? Who maintains what, WooCommerce defaults to check, when a custom build pays off compared with plugins, and what we moved off WordPress.";
 
 export const dynamic = "force-static";
 
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-20",
-        modifiedTime: "2026-11-09",
+        modifiedTime: "2026-12-17",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/woocommerce-vs-custom-website")],
@@ -72,7 +72,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/woocommerce-vs-custom-website"),
             datePublished: "2026-05-20",
-            dateModified: "2026-11-09",
+            dateModified: "2026-12-17",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -106,7 +106,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-05-20",
-            dateModified: "2026-11-09",
+            dateModified: "2026-12-17",
             inLanguage: "en-US",
         },
         {
@@ -139,10 +139,14 @@ export default function WooCommerceVsCustomWebsitePage() {
                             WooCommerce vs Custom Website: <span className="italic text-cognac">Choose by Requirements</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            You can improve your existing WooCommerce store, keep its order-management tools behind a new storefront, or replace it with a custom system. Choose by how customers buy and how staff handle products, payments, orders and fulfilment.
+                            The main difference between WooCommerce and a custom website is who maintains the store&apos;s
+                            moving parts. WooCommerce gives you open-source software, plugins and WordPress editing, and you
+                            maintain the updates, hosting and security. A custom build is designed around your workflows,
+                            and you or your developer own its code and services. Stay on WooCommerce unless a measured
+                            problem survives tuning.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed against current WooCommerce and Google documentation on November 9, 2026.
+                            WooCommerce defaults, HPOS, caching and CSV docs checked December 17, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -151,10 +155,6 @@ export default function WooCommerceVsCustomWebsitePage() {
                     </header>
 
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="woocommerce-vs-custom-website" published="2026-05-20" readTime="16 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
-
-                    <div className="my-10">
-                        <PlatformComparisonAnimation />
-                    </div>
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
@@ -167,6 +167,54 @@ export default function WooCommerceVsCustomWebsitePage() {
                             ]}
                         />
                     </section>
+
+                    <BlogHeader id="dealbreakers">WooCommerce vs a custom website: the dealbreakers</BlogHeader>
+                    <BlogText>
+                        These are WooCommerce defaults worth checking before you blame the platform. Each one is read
+                        from WooCommerce&apos;s own code or docs, with the date we checked it.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">What to check</th><th className="p-4">WooCommerce default</th><th className="p-4">Custom website</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Checkout</td><td className="p-4">Blocks checkout on {spec("woocommerce-blocks-checkout-default").value}; classic checkout fields: {spec("woocommerce-classic-checkout-fields").value}; guest checkout {spec("woocommerce-guest-checkout-default").value} (checked {asOf("woocommerce-blocks-checkout-default")})</td><td className="p-4">Built to your flow on your payment provider</td></tr>
+                                <tr><td className="p-4 font-bold">Shipping estimate</td><td className="p-4">&quot;Hide shipping costs until an address is entered&quot; is {spec("woocommerce-shipping-cost-requires-address-default").value} (checked {asOf("woocommerce-shipping-cost-requires-address-default")})</td><td className="p-4">Whatever rule you specify</td></tr>
+                                <tr><td className="p-4 font-bold">Cart fragments</td><td className="p-4">Loaded {spec("woocommerce-cart-fragments-default").value} (checked {asOf("woocommerce-cart-fragments-default")})</td><td className="p-4">No WordPress cart script</td></tr>
+                                <tr><td className="p-4 font-bold">APIs</td><td className="p-4">REST API: {spec("woocommerce-rest-api-scope").value}; Store API: {spec("woocommerce-store-api-scope").value} (checked {asOf("woocommerce-rest-api-scope")})</td><td className="p-4">The API is whatever your build exposes</td></tr>
+                                <tr><td className="p-4 font-bold">Order storage</td><td className="p-4">HPOS {spec("woocommerce-hpos-default").value} (checked {asOf("woocommerce-hpos-default")})</td><td className="p-4">Your own database schema</td></tr>
+                                <tr><td className="p-4 font-bold">Plugins</td><td className="p-4">Each plugin&apos;s developer updates and supports it; you test the updates</td><td className="p-4">Features built or bought one at a time</td></tr>
+                                <tr><td className="p-4 font-bold">Hosting, security and code</td><td className="p-4">You pick the host and keep WordPress, the theme and plugins patched</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <BlogHeader id="pay-off">Does a custom WooCommerce build pay off compared with a theme and plugins?</BlogHeader>
+                    <BlogText>
+                        A custom build pays off when your plugin licenses plus a maintenance retainer cost more each
+                        year than a defined one-off build plus its running costs, or when checkout keeps breaking after
+                        updates and you keep paying a developer to repair it. If neither is true, tuning the store you
+                        have costs less. Our{" "}
+                        <Link href="/blog/woocommerce-migration-cost" className="text-cognac hover:underline font-medium">WooCommerce migration cost breakdown</Link>{" "}
+                        lists what the move itself costs.
+                    </BlogText>
+
+                    <BlogHeader id="downsides">What are the downsides of WooCommerce?</BlogHeader>
+                    <BlogText>
+                        WooCommerce limitations are mostly upkeep: you maintain WordPress, the theme, every plugin and
+                        the hosting, and a plugin update can break checkout. The defaults in the table above are things
+                        to check and configure, not flaws. Is WooCommerce good? Yes, for a store whose catalog and
+                        workflows fit maintained plugins, with someone who keeps them updated.
+                    </BlogText>
+
+                    <BlogHeader id="alternatives">What are the alternatives to WooCommerce?</BlogHeader>
+                    <BlogText>
+                        The two main alternatives are a hosted platform such as Shopify, where the platform runs hosting
+                        and updates for a monthly plan, and a custom website built around your workflows. Our{" "}
+                        <Link href="/blog/shopify-vs-custom-website" className="text-cognac hover:underline font-medium">Shopify vs custom website comparison</Link>{" "}
+                        covers the hosted side, with Shopify&apos;s plan prices and limits.
+                    </BlogText>
 
                     <div className="my-8 grid gap-4 sm:grid-cols-4">
                         {[
@@ -217,9 +265,8 @@ export default function WooCommerceVsCustomWebsitePage() {
                         </table>
                     </div>
                     <BlogText>
-                        Mostly in the left column? Stop here and go and tune what you already own. The rest of this
-                        article will still be true later, it is just not your problem yet. Mostly in the right column?
-                        The sections below are where the money and the risk actually sit.
+                        Mostly in the left column? Tune what you already own first. Mostly in the right column? The
+                        sections below are where the money and the risk sit.
                     </BlogText>
 
                     <BlogHeader id="define">First define what custom means</BlogHeader>
@@ -259,9 +306,9 @@ export default function WooCommerceVsCustomWebsitePage() {
                         WooCommerce, a headless WooCommerce storefront and a custom platform solve different problems. The right one follows your requirements, not a universal ranking.
                     </BlogQuote>
 
-                    <BlogHeader id="features">Capabilities and extension fit</BlogHeader>
+                    <BlogHeader id="features">Capabilities and plugin fit</BlogHeader>
                     <BlogText>
-                        WooCommerce can be a strong fit when mature extensions cover subscriptions, bookings,
+                        WooCommerce can be a strong fit when mature plugins (WooCommerce calls them extensions) cover subscriptions, bookings,
                         memberships, taxes, shipping, feeds or payment methods. Evaluate the exact extension, its data
                         ownership, support, update record and compatibility. A custom build must recreate or integrate
                         each required capability, including edge cases that a feature checklist often misses.
@@ -295,11 +342,6 @@ export default function WooCommerceVsCustomWebsitePage() {
                     <BlogText>
                         On an uncached WooCommerce request, PHP, database queries, theme code and relevant plugin hooks can contribute to response time. A cached public product or category page can avoid much of that work. Cart, checkout and account pages contain customer-specific state, so WooCommerce documents excluding them from full-page caches. Profile these routes separately. A pre-rendered storefront still needs live services for stock, pricing, payments and orders.
                     </BlogText>
-                    <InsightBox variant="tip" label="Tune before you rebuild">
-                        If hosting, object caching, database health and plugin count have never been reviewed, you do
-                        not yet know the ceiling of the store you already own. That work is cheaper than a rebuild, it
-                        is reversible, and it produces the baseline any rebuild has to beat. Do it first, then decide.
-                    </InsightBox>
 
                     <BlogHeader id="security">Security and dependency responsibility</BlogHeader>
                     <BlogText>
@@ -323,15 +365,14 @@ export default function WooCommerceVsCustomWebsitePage() {
                     <BlogHeader id="data">Data model and portability</BlogHeader>
                     <BlogText>
                         Inventory products, variants, media, customers, consent, orders, refunds, subscriptions,
-                        coupons, tax, shipping, payment references and extension-owned fields. WooCommerce provides a
-                        product CSV tool and APIs, but not every extension&apos;s records share one universal export.
+                        coupons, tax, shipping, payment references and extension-owned fields. WooCommerce includes a
+                        built-in Product CSV Importer and Exporter and APIs, but not every extension&apos;s records share one universal export.
                         A custom system needs documented schemas, export procedures and reconciliation controls as well.
                     </BlogText>
 
                     <BlogHeader id="hpos">High-Performance Order Storage</BlogHeader>
                     <BlogText>
-                        WooCommerce&apos;s HPOS uses dedicated order tables and is enabled by default for new
-                        installations from version 8.2. Existing stores may be on legacy storage, HPOS or compatibility
+                        WooCommerce&apos;s HPOS uses dedicated order tables and is {spec("woocommerce-hpos-default").value}, released in October 2023. Existing stores may be on legacy storage, HPOS or compatibility
                         synchronization. Confirm the authoritative data store and extension compatibility before
                         estimating performance or migration work. HPOS is an operational input, not proof that either
                         architecture wins every comparison.
@@ -340,16 +381,9 @@ export default function WooCommerceVsCustomWebsitePage() {
                     <BlogHeader id="cost">Compare total operating cost, not a headline build price</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                        Compare three years of the same commerce capability. WooCommerce can involve hosting, paid extensions and maintenance; custom commerce involves infrastructure, services and engineering. In either case, every integration needs an owner when the provider or your business process changes.
+                        Compare three years of the same commerce capability across these six cost lines, priced from your own invoices.
                     </BlogText>
                     </div>
-                    <BlogText>
-                        There is no honest monthly figure for WooCommerce that is not your own. What it costs you is
-                        the sum of six lines you can read off invoices you already receive, and the reason published
-                        averages disagree so wildly is that they are averaging stores with different extension sets,
-                        different hosting and different amounts of someone&apos;s time. Price these six from your own
-                        account rather than from anybody&apos;s benchmark, including ours.
-                    </BlogText>
                     <BlogList
                         items={[
                             "Discovery, design, implementation, data migration and testing",
@@ -360,10 +394,21 @@ export default function WooCommerceVsCustomWebsitePage() {
                             "Future changes, integration replacement and exit cost",
                         ]}
                     />
-                    <InsightBox variant="info" label="What our own store demonstrates">
-                        On <Link href="/work/panda-patches" className="text-cognac hover:underline">Panda Patches</Link>,
-                        the store our co-founder Imran owns, we connected orders, mockup approvals, payments and production tasks. Try following one order through your WooCommerce extensions. Where does someone have to check an inbox or copy a detail by hand? Include that time alongside extension fees when you compare the options, and budget for testing, updates and support on either route.
-                    </InsightBox>
+                    <BlogHeader id="what-we-moved">What we moved off WordPress, and what we run ourselves</BlogHeader>
+                    <BlogText>
+                        <Link href="/work/mycustompatches" className="text-cognac hover:underline font-medium">MyCustomPatches</Link>, an independent client, was a
+                        decade-old WordPress store. We rebuilt it in custom Next.js in about 22 days, with 13 templates
+                        and zero downtime at cutover. Two limits: it&apos;s a quote-request site with no checkout, so it
+                        shows a WordPress migration, not a WooCommerce checkout replacement, and our record doesn&apos;t
+                        say whether the 22 days were calendar or business days.
+                    </BlogText>
+                    <BlogText>
+                        <Link href="/work/panda-patches" className="text-cognac hover:underline font-medium">Panda Patches</Link> is a store owned by our founder, not an
+                        independent client. It runs on a custom Next.js storefront with a Sanity editor, Square
+                        checkout and Vercel hosting, and connects orders, mockup approvals, payments and production
+                        tasks in one place. Try following one order through your WooCommerce plugins: wherever someone
+                        checks an inbox or copies a detail by hand, count that time alongside plugin fees.
+                    </BlogText>
                     <BlogText>
                         Use the same period, capabilities, traffic assumptions, service levels and internal labor rates.
                         Do not present a fixed WooCommerce or custom cost as universal. PandaCodeGen&apos;s published
@@ -466,7 +511,9 @@ export default function WooCommerceVsCustomWebsitePage() {
                             Published comparisons tend to say custom development runs to &ldquo;several months&rdquo;
                             against days or weeks for a plugin-based store. That is true of some custom projects and it
                             is not a property of custom code. Timeline follows scope, integration count and how fast
-                            the client can make decisions, so the honest version is a range with the drivers named.
+                            the client can make decisions, so the honest version is a range with the drivers named. Our{" "}
+                            <Link href="/blog/how-long-does-a-custom-website-take" className="text-cognac hover:underline font-medium">custom website timeline guide</Link>{" "}
+                            gives our published ranges by project size.
                         </BlogText>
 
                         {/* 8 Oct 2026: MyCustomPatches said "rankings stable within two weeks of launch"; the approved record (case-study-facts.json, rankings) is no ranking losses in the 30 days after launch. Enterprise Ops said "twenty-six Supabase Edge Functions" (the 15 Sep count; the owner's 30 Sep record is 36) and "ten months" (it started November 2025). */}
@@ -529,14 +576,17 @@ export default function WooCommerceVsCustomWebsitePage() {
                     <BlogText>
                         The blunt version, and it is an opinion rather than a finding: WooCommerce is an excellent place
                         to start and an awkward place to scale. The day it stops being the cheapest way to sell and
-                        starts being the thing you spend your week managing, you have outgrown it. Until that day, the
-                        rebuild is a cost without a corresponding problem.
+                        starts being the thing you spend your week managing, you have outgrown it. Until then, a rebuild
+                        may cost more than it solves.
                     </BlogText>
 
                     <BlogHeader id="terms">PandaCodeGen scope and ownership</BlogHeader>
                     <BlogText>
-                        PandaCodeGen tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale, with
-                        custom scope where needed. A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. Custom deliverables transfer after full payment under the signed agreement.
+                        PandaCodeGen&apos;s website tiers are $1,500 Starter, $3,500 Growth and $5,000 Scale. An online
+                        store sits in those tiers, usually Scale for a large catalogue or custom commerce logic, and is
+                        paid 30 percent at onboarding and 70 percent at launch. Builds with bookings, payments and a
+                        portal start at $10,000 and are paid 30/40/30, with the last 30 percent after a live booking
+                        test. The code and design files we create for you are handed over with the production accounts.
                         PandaCodeGen retains reusable internal tools, templates and pre-existing code, while third-party
                         components keep their original licenses. Client domain, hosting, repository and business
                         accounts can remain client-controlled when agreed. Current tiers are listed on the{" "}

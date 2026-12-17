@@ -2,22 +2,34 @@
   "aeo-playbook-built-into-every-website": [
     "ai-referral-revenue-2026",
     "webflow-true-cost",
-    "how-to-achieve-100-pagespeed"
+    "how-to-achieve-100-pagespeed",
+    "lovable-site-not-showing-on-google",
+    "core-web-vitals-explained",
+    "ai-search-visibility-tracking",
+    "aeo-web-performance-glossary"
   ],
   "aeo-web-performance-glossary": [
     "aeo-playbook-built-into-every-website",
     "lovable-site-not-showing-on-google",
-    "ai-search-visibility-tracking"
+    "ai-search-visibility-tracking",
+    "agentic-browsing-pagespeed-score",
+    "what-is-llms-txt",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "will-migrating-hurt-my-seo",
+    "web-accessibility-glossary"
   ],
   "agentic-browsing-pagespeed-score": [
     "what-is-llms-txt",
     "aeo-web-performance-glossary",
-    "google-universal-commerce-protocol-what-it-means-for-your-store"
+    "google-universal-commerce-protocol-what-it-means-for-your-store",
+    "fix-meta-ad-tracking-2026"
   ],
   "ai-built-website-checklist": [
     "gohighlevel-keep-crm-replace-website",
     "lovable-site-not-showing-on-google",
-    "do-you-own-your-website"
+    "do-you-own-your-website",
+    "is-it-cheaper-to-build-your-own-website"
   ],
   "ai-referral-revenue-2026": [
     "aeo-playbook-built-into-every-website",
@@ -29,17 +41,32 @@
   "best-website-builder-for-gohighlevel-agencies": [
     "core-web-vitals-explained",
     "how-to-achieve-100-pagespeed",
-    "gohighlevel-website-speed"
+    "gohighlevel-website-speed",
+    "leaving-webflow-2026",
+    "gohighlevel-keep-crm-replace-website",
+    "gohighlevel-vs-wordpress",
+    "how-much-does-a-website-cost",
+    "custom-website-5000-whats-included",
+    "ai-search-visibility-tracking"
   ],
   "build-vs-buy-software-2026-cost-comparison": [
     "best-website-builder-for-gohighlevel-agencies",
     "shopify-app-costs-real-monthly-bill",
-    "class-registration-software-vs-custom-booking-system"
+    "class-registration-software-vs-custom-booking-system",
+    "saas-price-increases-2026-tracker"
   ],
   "cheap-web-developer": [
     "how-much-does-a-website-cost",
     "agentic-browsing-pagespeed-score",
-    "wordpress-april-2026-evidence"
+    "wordpress-april-2026-evidence",
+    "how-to-achieve-100-pagespeed",
+    "will-migrating-hurt-my-seo",
+    "website-rebuild-cost-2026",
+    "wix-migration-cost",
+    "lovable-site-not-showing-on-google",
+    "do-you-own-your-website",
+    "top-custom-web-development-agencies-usa-2026",
+    "website-migration-cost-2026"
   ],
   "class-registration-software-vs-custom-booking-system": [
     "online-booking-small-business-website"
@@ -47,32 +74,86 @@
   "cloudflare-emdash-wordpress-replacement": [
     "wordpress-plugin-security-2026",
     "how-to-fix-slow-wordpress",
-    "nextjs-sanity-stack"
+    "nextjs-sanity-stack",
+    "google-algorithm-updates",
+    "core-web-vitals-explained",
+    "wordpress-migration-cost",
+    "wordpress-vs-nextjs"
   ],
   "core-web-vitals-explained": [
     "how-website-speed-affects-seo",
     "why-competitor-outranks-you",
-    "how-to-fix-slow-wordpress"
+    "how-to-fix-slow-wordpress",
+    "how-to-achieve-100-pagespeed",
+    "wix-too-slow",
+    "squarespace-too-slow",
+    "woocommerce-too-slow",
+    "shopify-dawn-theme-slow",
+    "divi-theme-slow",
+    "gohighlevel-website-speed",
+    "how-to-speed-up-your-website"
   ],
   "custom-website-5000-whats-included": [
     "website-migration-cost-2026",
     "meta-conversions-api-setup-cost",
-    "fix-meta-ad-tracking-2026"
+    "fix-meta-ad-tracking-2026",
+    "how-much-does-a-website-cost",
+    "website-rebuild-cost-2026",
+    "website-redesign-cost",
+    "agentic-browsing-pagespeed-score",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "how-to-speed-up-your-website",
+    "do-you-own-your-website",
+    "cheap-web-developer",
+    "website-developer-agency",
+    "top-custom-web-development-agencies-usa-2026",
+    "how-long-does-a-custom-website-take"
   ],
   "divi-theme-slow": [
     "agentic-browsing-pagespeed-score",
     "wordpress-vs-nextjs",
-    "wordpress-vs-custom-code-real-cost-3-years"
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "how-to-fix-slow-wordpress",
+    "core-web-vitals-explained",
+    "will-migrating-hurt-my-seo",
+    "how-to-migrate-wordpress-to-nextjs",
+    "wordpress-migration-cost",
+    "elementor-kills-seo",
+    "how-website-speed-affects-seo",
+    "wordpress-traffic-drop-speed"
   ],
   "do-you-own-your-website": [
     "website-portability",
     "webflow-true-cost",
-    "is-squarespace-bad-for-seo"
+    "is-squarespace-bad-for-seo",
+    "wix-migration-cost",
+    "webflow-user-accounts-sunset-date-2026",
+    "gohighlevel-keep-crm-replace-website",
+    "wix-vs-custom-website",
+    "squarespace-vs-custom-website",
+    "webflow-vs-custom-website",
+    "shopify-vs-custom-website",
+    "woocommerce-vs-custom-website",
+    "website-migration-cost-2026",
+    "will-migrating-hurt-my-seo",
+    "custom-website-5000-whats-included",
+    "cheap-web-developer",
+    "website-developer-agency"
   ],
   "elementor-kills-seo": [
     "wordpress-traffic-drop-speed",
     "wordpress-plugin-security-2026",
-    "how-website-speed-affects-seo"
+    "how-website-speed-affects-seo",
+    "how-to-fix-slow-wordpress",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "wordpress-vs-nextjs",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "will-migrating-hurt-my-seo",
+    "how-to-migrate-wordpress-to-nextjs",
+    "wordpress-migration-cost",
+    "divi-theme-slow"
   ],
   "fix-meta-ad-tracking-2026": [
     "meta-conversions-api-setup-cost",
@@ -82,67 +163,155 @@
   "for-agencies-offer-custom-web-development": [
     "best-website-builder-for-gohighlevel-agencies",
     "gohighlevel-website-speed",
-    "website-developer-agency"
+    "website-developer-agency",
+    "top-nextjs-agencies-2026",
+    "do-you-own-your-website",
+    "how-much-does-a-website-cost",
+    "how-long-does-a-custom-website-take",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "will-migrating-hurt-my-seo",
+    "top-custom-web-development-agencies-usa-2026",
+    "pagepro-alternatives"
   ],
   "gohighlevel-keep-crm-replace-website": [
     "gohighlevel-vs-wordpress",
     "gohighlevel-website-speed",
-    "best-website-builder-for-gohighlevel-agencies"
+    "best-website-builder-for-gohighlevel-agencies",
+    "will-migrating-hurt-my-seo",
+    "website-developer-agency",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "do-you-own-your-website",
+    "how-much-does-a-website-cost"
   ],
   "gohighlevel-vs-wordpress": [
     "gohighlevel-website-speed",
     "best-website-builder-for-gohighlevel-agencies",
-    "gohighlevel-keep-crm-replace-website"
+    "gohighlevel-keep-crm-replace-website",
+    "will-migrating-hurt-my-seo"
   ],
   "gohighlevel-website-speed": [
     "how-to-achieve-100-pagespeed",
     "how-to-speed-up-your-website",
-    "how-website-speed-affects-seo"
+    "how-website-speed-affects-seo",
+    "core-web-vitals-explained",
+    "why-competitor-outranks-you",
+    "gohighlevel-keep-crm-replace-website",
+    "best-website-builder-for-gohighlevel-agencies",
+    "for-agencies-offer-custom-web-development",
+    "website-migration-cost-2026",
+    "will-migrating-hurt-my-seo"
   ],
   "google-algorithm-updates": [
     "agentic-browsing-pagespeed-score",
     "how-to-speed-up-your-website",
-    "why-competitor-outranks-you"
+    "why-competitor-outranks-you",
+    "core-web-vitals-explained",
+    "how-website-speed-affects-seo",
+    "how-to-achieve-100-pagespeed",
+    "how-to-fix-slow-wordpress",
+    "wix-too-slow",
+    "is-squarespace-bad-for-seo",
+    "shopify-dawn-theme-slow",
+    "will-migrating-hurt-my-seo",
+    "wordpress-traffic-drop-speed"
   ],
   "google-universal-commerce-protocol-what-it-means-for-your-store": [
     "what-is-headless-commerce",
     "shopify-headless",
-    "woocommerce-too-slow"
+    "woocommerce-too-slow",
+    "shopify-store-speed-optimization",
+    "core-web-vitals-explained",
+    "website-rebuild-cost-2026",
+    "shopify-vs-custom-website"
   ],
   "how-long-does-a-custom-website-take": [
     "custom-website-5000-whats-included",
     "how-much-does-a-website-cost",
-    "do-you-own-your-website"
+    "do-you-own-your-website",
+    "website-migration-cost-2026",
+    "will-migrating-hurt-my-seo",
+    "how-to-speed-up-your-website",
+    "core-web-vitals-explained"
   ],
   "how-much-does-a-website-cost": [
     "nextjs-hosting-zero-cost",
     "how-long-does-a-custom-website-take",
-    "cheap-web-developer"
+    "cheap-web-developer",
+    "shopify-app-costs-real-monthly-bill",
+    "webflow-true-cost",
+    "squarespace-vs-custom-website",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "website-developer-agency",
+    "top-custom-web-development-agencies-usa-2026",
+    "top-nextjs-agencies-2026",
+    "website-rebuild-cost-2026",
+    "website-redesign-cost",
+    "website-migration-cost-2026",
+    "how-to-achieve-100-pagespeed"
   ],
   "how-to-achieve-100-pagespeed": [
     "core-web-vitals-explained",
     "how-website-speed-affects-seo",
-    "how-to-speed-up-your-website"
+    "how-to-speed-up-your-website",
+    "how-to-fix-slow-wordpress",
+    "divi-theme-slow",
+    "agentic-browsing-pagespeed-score",
+    "aeo-playbook-built-into-every-website",
+    "will-migrating-hurt-my-seo"
   ],
   "how-to-fix-slow-wordpress": [
     "how-to-speed-up-your-website",
     "elementor-kills-seo",
-    "divi-theme-slow"
+    "divi-theme-slow",
+    "core-web-vitals-explained",
+    "will-migrating-hurt-my-seo",
+    "how-to-achieve-100-pagespeed",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "wordpress-migration-cost",
+    "woocommerce-too-slow",
+    "how-website-speed-affects-seo",
+    "how-to-migrate-wordpress-to-nextjs"
   ],
   "how-to-migrate-wordpress-to-nextjs": [
     "will-migrating-hurt-my-seo",
     "cloudflare-emdash-wordpress-replacement",
-    "wordpress-plugin-security-2026"
+    "wordpress-plugin-security-2026",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "top-nextjs-agencies-2026",
+    "wordpress-vs-nextjs",
+    "how-to-fix-slow-wordpress",
+    "why-we-chose-nextjs-over-wordpress-2026"
   ],
   "how-to-speed-up-your-website": [
     "lovable-site-not-showing-on-google",
     "shopify-store-speed-optimization",
-    "woocommerce-too-slow"
+    "woocommerce-too-slow",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "how-to-fix-slow-wordpress",
+    "wix-too-slow",
+    "squarespace-too-slow",
+    "gohighlevel-website-speed",
+    "website-migration-cost-2026",
+    "how-website-speed-affects-seo"
   ],
   "how-website-speed-affects-seo": [
     "how-to-speed-up-your-website",
     "why-competitor-outranks-you",
-    "google-algorithm-updates"
+    "google-algorithm-updates",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "wordpress-traffic-drop-speed",
+    "aeo-web-performance-glossary",
+    "how-to-fix-slow-wordpress",
+    "wix-too-slow",
+    "squarespace-too-slow",
+    "shopify-dawn-theme-slow",
+    "gohighlevel-website-speed",
+    "will-migrating-hurt-my-seo"
   ],
   "is-it-cheaper-to-build-your-own-website": [
     "website-redesign-cost",
@@ -152,22 +321,44 @@
   "is-squarespace-bad-for-seo": [
     "squarespace-too-slow",
     "is-wix-bad-for-seo",
-    "why-competitor-outranks-you"
+    "why-competitor-outranks-you",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "how-website-speed-affects-seo",
+    "google-algorithm-updates",
+    "aeo-playbook-built-into-every-website",
+    "squarespace-vs-custom-website",
+    "squarespace-migration-cost",
+    "will-migrating-hurt-my-seo"
   ],
   "is-wix-bad-for-seo": [
     "wix-too-slow",
     "how-website-speed-affects-seo",
-    "why-competitor-outranks-you"
+    "why-competitor-outranks-you",
+    "is-squarespace-bad-for-seo",
+    "will-migrating-hurt-my-seo",
+    "wix-vs-custom-website"
   ],
   "leaving-webflow-2026": [
     "webflow-user-accounts-sunset-date-2026",
     "what-is-headless-commerce",
-    "webflow-migration-cost"
+    "webflow-migration-cost",
+    "core-web-vitals-explained",
+    "google-algorithm-updates",
+    "will-migrating-hurt-my-seo",
+    "webflow-true-cost"
   ],
   "lovable-site-not-showing-on-google": [
     "why-competitor-outranks-you",
     "google-algorithm-updates",
-    "will-migrating-hurt-my-seo"
+    "will-migrating-hurt-my-seo",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "website-migration-cost-2026",
+    "nextjs-sanity-stack",
+    "how-to-migrate-wordpress-to-nextjs",
+    "aeo-web-performance-glossary",
+    "aeo-playbook-built-into-every-website"
   ],
   "meta-conversions-api-setup-cost": [
     "fix-meta-ad-tracking-2026",
@@ -176,12 +367,27 @@
   "nextjs-hosting-zero-cost": [
     "core-web-vitals-explained",
     "how-website-speed-affects-seo",
-    "how-to-achieve-100-pagespeed"
+    "how-to-achieve-100-pagespeed",
+    "wordpress-vs-nextjs",
+    "how-to-speed-up-your-website",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "website-monthly-running-cost",
+    "wordpress-migration-cost"
   ],
   "nextjs-sanity-stack": [
     "sanity-vs-wordpress",
     "sanity-vs-supabase",
-    "nextjs-hosting-zero-cost"
+    "nextjs-hosting-zero-cost",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "do-you-own-your-website",
+    "top-nextjs-agencies-2026",
+    "cloudflare-emdash-wordpress-replacement",
+    "wordpress-vs-nextjs",
+    "why-we-chose-nextjs-over-wordpress-2026",
+    "how-much-does-a-website-cost",
+    "website-rebuild-cost-2026",
+    "will-migrating-hurt-my-seo"
   ],
   "online-booking-small-business-website": [
     "website-monthly-running-cost"
@@ -189,7 +395,13 @@
   "pagepro-alternatives": [
     "core-web-vitals-explained",
     "top-nextjs-agencies-2026",
-    "top-custom-web-development-agencies-usa-2026"
+    "top-custom-web-development-agencies-usa-2026",
+    "website-developer-agency",
+    "website-migration-cost-2026",
+    "website-rebuild-cost-2026",
+    "do-you-own-your-website",
+    "how-to-achieve-100-pagespeed",
+    "cheap-web-developer"
   ],
   "payload-cms-pricing": [
     "website-monthly-running-cost",
@@ -199,7 +411,11 @@
   "saas-price-increases-2026-tracker": [
     "build-vs-buy-software-2026-cost-comparison",
     "webflow-true-cost",
-    "leaving-webflow-2026"
+    "leaving-webflow-2026",
+    "webflow-migration-cost",
+    "webflow-vs-custom-website",
+    "shopify-app-costs-real-monthly-bill",
+    "website-migration-cost-2026"
   ],
   "sanity-pricing": [
     "payload-cms-pricing",
@@ -213,87 +429,192 @@
   "sanity-vs-wordpress": [
     "nextjs-sanity-stack",
     "sanity-pricing",
-    "website-monthly-running-cost"
+    "website-monthly-running-cost",
+    "how-to-migrate-wordpress-to-nextjs",
+    "sanity-vs-supabase"
   ],
   "shopify-app-costs-real-monthly-bill": [
     "build-vs-buy-software-2026-cost-comparison",
     "saas-price-increases-2026-tracker",
-    "shopify-store-speed-optimization"
+    "shopify-store-speed-optimization",
+    "core-web-vitals-explained",
+    "shopify-dawn-theme-slow",
+    "shopify-slow-losing-sales",
+    "shopify-plus-still-slow",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "shopify-vs-custom-website",
+    "what-is-headless-commerce",
+    "shopify-headless",
+    "shopify-stocky-sunset-date-2026"
   ],
   "shopify-dawn-theme-slow": [
     "shopify-store-speed-optimization",
     "how-to-achieve-100-pagespeed",
-    "shopify-headless"
+    "shopify-headless",
+    "shopify-plus-still-slow",
+    "shopify-slow-losing-sales",
+    "shopify-vs-custom-website",
+    "shopify-app-costs-real-monthly-bill"
   ],
   "shopify-headless": [
     "nextjs-hosting-zero-cost",
     "shopify-app-costs-real-monthly-bill",
-    "what-is-headless-commerce"
+    "what-is-headless-commerce",
+    "shopify-dawn-theme-slow",
+    "shopify-store-speed-optimization",
+    "shopify-plus-still-slow",
+    "shopify-vs-custom-website",
+    "fix-meta-ad-tracking-2026",
+    "will-migrating-hurt-my-seo",
+    "google-universal-commerce-protocol-what-it-means-for-your-store",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "shopify-slow-losing-sales"
   ],
   "shopify-plus-still-slow": [
     "shopify-vs-custom-website",
     "shopify-store-speed-optimization",
-    "aeo-web-performance-glossary"
+    "aeo-web-performance-glossary",
+    "core-web-vitals-explained",
+    "shopify-app-costs-real-monthly-bill",
+    "shopify-dawn-theme-slow",
+    "shopify-slow-losing-sales",
+    "shopify-headless",
+    "what-is-headless-commerce",
+    "how-to-achieve-100-pagespeed"
   ],
   "shopify-slow-losing-sales": [
     "shopify-store-speed-optimization",
     "meta-conversions-api-setup-cost",
-    "fix-meta-ad-tracking-2026"
+    "fix-meta-ad-tracking-2026",
+    "shopify-headless"
   ],
   "shopify-stocky-sunset-date-2026": [
     "shopify-vs-custom-website",
     "what-is-headless-commerce",
-    "do-you-own-your-website"
+    "do-you-own-your-website",
+    "build-vs-buy-software-2026-cost-comparison",
+    "shopify-app-costs-real-monthly-bill",
+    "website-migration-cost-2026",
+    "shopify-store-speed-optimization",
+    "shopify-headless"
   ],
   "shopify-store-speed-optimization": [
     "shopify-dawn-theme-slow",
     "shopify-plus-still-slow",
-    "how-to-speed-up-your-website"
+    "how-to-speed-up-your-website",
+    "how-website-speed-affects-seo",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "shopify-app-costs-real-monthly-bill",
+    "google-algorithm-updates",
+    "what-is-headless-commerce",
+    "shopify-headless",
+    "shopify-vs-custom-website",
+    "shopify-slow-losing-sales",
+    "website-rebuild-cost-2026"
   ],
   "shopify-vs-custom-website": [
     "shopify-app-costs-real-monthly-bill",
     "shopify-headless",
-    "woocommerce-vs-custom-website"
+    "woocommerce-vs-custom-website",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "sanity-pricing",
+    "what-is-headless-commerce",
+    "aeo-web-performance-glossary",
+    "shopify-plus-still-slow",
+    "core-web-vitals-explained",
+    "shopify-dawn-theme-slow",
+    "shopify-store-speed-optimization",
+    "shopify-slow-losing-sales",
+    "do-you-own-your-website",
+    "will-migrating-hurt-my-seo",
+    "webflow-vs-custom-website",
+    "wix-vs-custom-website",
+    "squarespace-vs-custom-website"
   ],
   "squarespace-migration-cost": [
     "website-migration-cost-2026",
     "squarespace-vs-custom-website",
-    "how-much-does-a-website-cost"
+    "how-much-does-a-website-cost",
+    "will-migrating-hurt-my-seo",
+    "is-squarespace-bad-for-seo",
+    "how-long-does-a-custom-website-take",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "squarespace-too-slow",
+    "how-to-speed-up-your-website",
+    "do-you-own-your-website"
   ],
   "squarespace-too-slow": [
     "how-to-achieve-100-pagespeed",
     "wix-too-slow",
-    "core-web-vitals-explained"
+    "core-web-vitals-explained",
+    "how-to-speed-up-your-website",
+    "is-squarespace-bad-for-seo",
+    "how-website-speed-affects-seo",
+    "squarespace-vs-custom-website",
+    "squarespace-migration-cost",
+    "will-migrating-hurt-my-seo"
   ],
   "squarespace-vs-custom-website": [
     "wix-vs-custom-website",
     "webflow-vs-custom-website",
-    "shopify-vs-custom-website"
+    "shopify-vs-custom-website",
+    "core-web-vitals-explained",
+    "squarespace-too-slow",
+    "how-much-does-a-website-cost",
+    "website-migration-cost-2026",
+    "website-portability",
+    "squarespace-migration-cost",
+    "do-you-own-your-website",
+    "is-squarespace-bad-for-seo",
+    "will-migrating-hurt-my-seo",
+    "how-long-does-a-custom-website-take"
   ],
   "top-custom-web-development-agencies-usa-2026": [
     "what-is-headless-commerce",
     "website-developer-agency",
-    "how-much-does-a-website-cost"
+    "how-much-does-a-website-cost",
+    "website-redesign-cost",
+    "top-nextjs-agencies-2026",
+    "pagepro-alternatives",
+    "cheap-web-developer"
   ],
   "top-nextjs-agencies-2026": [
     "will-migrating-hurt-my-seo",
     "how-to-migrate-wordpress-to-nextjs",
-    "how-to-achieve-100-pagespeed"
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "how-much-does-a-website-cost",
+    "how-long-does-a-custom-website-take",
+    "top-custom-web-development-agencies-usa-2026",
+    "pagepro-alternatives",
+    "website-developer-agency"
   ],
   "web-accessibility-glossary": [
     "agentic-browsing-pagespeed-score",
     "web-accessibility-statistics-2026",
-    "core-web-vitals-explained"
+    "core-web-vitals-explained",
+    "aeo-web-performance-glossary"
   ],
   "web-accessibility-statistics-2026": [
     "web-accessibility-glossary",
     "is-squarespace-bad-for-seo",
-    "wordpress-vs-nextjs"
+    "wordpress-vs-nextjs",
+    "core-web-vitals-explained"
   ],
   "webflow-migration-cost": [
     "website-migration-cost-2026",
     "webflow-true-cost",
-    "webflow-user-accounts-sunset-date-2026"
+    "webflow-user-accounts-sunset-date-2026",
+    "will-migrating-hurt-my-seo",
+    "nextjs-hosting-zero-cost",
+    "webflow-vs-custom-website",
+    "leaving-webflow-2026",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "how-website-speed-affects-seo"
   ],
   "webflow-true-cost": [
     "webflow-user-accounts-sunset-date-2026",
@@ -303,27 +624,60 @@
   "webflow-user-accounts-sunset-date-2026": [
     "leaving-webflow-2026",
     "do-you-own-your-website",
-    "webflow-vs-custom-website"
+    "webflow-vs-custom-website",
+    "webflow-true-cost",
+    "will-migrating-hurt-my-seo",
+    "how-long-does-a-custom-website-take",
+    "webflow-migration-cost"
   ],
   "webflow-vs-custom-website": [
     "webflow-user-accounts-sunset-date-2026",
     "website-portability",
-    "webflow-true-cost"
+    "webflow-true-cost",
+    "do-you-own-your-website",
+    "webflow-migration-cost",
+    "how-much-does-a-website-cost",
+    "core-web-vitals-explained",
+    "will-migrating-hurt-my-seo",
+    "leaving-webflow-2026",
+    "website-migration-cost-2026"
   ],
   "website-developer-agency": [
     "how-much-does-a-website-cost",
     "how-long-does-a-custom-website-take",
-    "what-is-headless-commerce"
+    "what-is-headless-commerce",
+    "do-you-own-your-website",
+    "core-web-vitals-explained",
+    "for-agencies-offer-custom-web-development",
+    "top-custom-web-development-agencies-usa-2026",
+    "how-to-achieve-100-pagespeed",
+    "cheap-web-developer",
+    "website-redesign-cost"
   ],
   "website-migration-cost-2026": [
     "wordpress-migration-cost",
     "woocommerce-migration-cost",
-    "webflow-migration-cost"
+    "webflow-migration-cost",
+    "wix-migration-cost",
+    "squarespace-migration-cost",
+    "shopify-headless",
+    "gohighlevel-keep-crm-replace-website",
+    "how-to-achieve-100-pagespeed",
+    "website-redesign-cost",
+    "how-much-does-a-website-cost",
+    "will-migrating-hurt-my-seo",
+    "leaving-webflow-2026",
+    "how-to-migrate-wordpress-to-nextjs",
+    "how-long-does-a-custom-website-take",
+    "webflow-user-accounts-sunset-date-2026",
+    "is-squarespace-bad-for-seo",
+    "gohighlevel-website-speed"
   ],
   "website-monthly-running-cost": [
     "nextjs-hosting-zero-cost",
     "sanity-vs-supabase",
-    "do-you-own-your-website"
+    "do-you-own-your-website",
+    "how-much-does-a-website-cost"
   ],
   "website-portability": [
     "do-you-own-your-website",
@@ -333,17 +687,43 @@
   "website-rebuild-cost-2026": [
     "website-redesign-cost",
     "website-migration-cost-2026",
-    "cheap-web-developer"
+    "cheap-web-developer",
+    "website-developer-agency",
+    "wordpress-migration-cost",
+    "webflow-migration-cost",
+    "squarespace-migration-cost",
+    "wix-migration-cost",
+    "shopify-vs-custom-website",
+    "gohighlevel-keep-crm-replace-website",
+    "will-migrating-hurt-my-seo",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "agentic-browsing-pagespeed-score",
+    "how-long-does-a-custom-website-take"
   ],
   "website-redesign-cost": [
     "how-much-does-a-website-cost",
     "website-rebuild-cost-2026",
-    "website-migration-cost-2026"
+    "website-migration-cost-2026",
+    "website-developer-agency",
+    "cheap-web-developer",
+    "top-custom-web-development-agencies-usa-2026",
+    "how-to-speed-up-your-website",
+    "do-you-own-your-website",
+    "how-to-achieve-100-pagespeed"
   ],
   "what-is-headless-commerce": [
     "which-website-builders-can-go-headless",
     "shopify-store-speed-optimization",
-    "shopify-dawn-theme-slow"
+    "shopify-dawn-theme-slow",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "nextjs-sanity-stack",
+    "nextjs-hosting-zero-cost",
+    "shopify-headless",
+    "shopify-vs-custom-website",
+    "woocommerce-vs-custom-website",
+    "will-migrating-hurt-my-seo",
+    "website-rebuild-cost-2026"
   ],
   "what-is-llms-txt": [
     "lovable-site-not-showing-on-google",
@@ -353,77 +733,177 @@
   "which-website-builders-can-go-headless": [
     "what-is-headless-commerce",
     "shopify-headless",
-    "wix-too-slow"
+    "wix-too-slow",
+    "leaving-webflow-2026",
+    "squarespace-migration-cost",
+    "gohighlevel-keep-crm-replace-website",
+    "gohighlevel-website-speed",
+    "best-website-builder-for-gohighlevel-agencies"
   ],
   "why-competitor-outranks-you": [
     "lovable-site-not-showing-on-google",
     "agentic-browsing-pagespeed-score",
-    "google-algorithm-updates"
+    "google-algorithm-updates",
+    "core-web-vitals-explained",
+    "how-website-speed-affects-seo",
+    "how-to-achieve-100-pagespeed",
+    "how-to-fix-slow-wordpress",
+    "is-squarespace-bad-for-seo",
+    "wix-too-slow",
+    "wordpress-april-2026-evidence",
+    "aeo-playbook-built-into-every-website",
+    "divi-theme-slow",
+    "fix-meta-ad-tracking-2026",
+    "will-migrating-hurt-my-seo"
   ],
   "why-we-chose-nextjs-over-wordpress-2026": [
     "wordpress-vs-nextjs",
     "wordpress-vs-custom-code-real-cost-3-years",
-    "wordpress-plugin-security-2026"
+    "wordpress-plugin-security-2026",
+    "how-to-fix-slow-wordpress",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "wordpress-ai-security-risk-2026",
+    "do-you-own-your-website",
+    "top-nextjs-agencies-2026",
+    "cloudflare-emdash-wordpress-replacement",
+    "will-migrating-hurt-my-seo",
+    "how-to-migrate-wordpress-to-nextjs",
+    "wordpress-migration-cost"
   ],
   "will-migrating-hurt-my-seo": [
     "how-long-does-a-custom-website-take",
     "squarespace-migration-cost",
-    "wix-migration-cost"
+    "wix-migration-cost",
+    "webflow-migration-cost",
+    "wordpress-migration-cost",
+    "woocommerce-migration-cost",
+    "website-migration-cost-2026",
+    "how-to-speed-up-your-website",
+    "how-to-migrate-wordpress-to-nextjs"
   ],
   "wix-migration-cost": [
     "how-much-does-a-website-cost",
     "cheap-web-developer",
-    "website-rebuild-cost-2026"
+    "website-rebuild-cost-2026",
+    "agentic-browsing-pagespeed-score",
+    "will-migrating-hurt-my-seo"
   ],
   "wix-too-slow": [
     "how-to-speed-up-your-website",
     "squarespace-too-slow",
-    "how-website-speed-affects-seo"
+    "how-website-speed-affects-seo",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "why-competitor-outranks-you",
+    "is-wix-bad-for-seo",
+    "do-you-own-your-website",
+    "wix-vs-custom-website",
+    "wix-migration-cost",
+    "will-migrating-hurt-my-seo"
   ],
   "wix-vs-custom-website": [
     "squarespace-vs-custom-website",
     "webflow-vs-custom-website",
-    "shopify-vs-custom-website"
+    "shopify-vs-custom-website",
+    "core-web-vitals-explained",
+    "wix-too-slow",
+    "will-migrating-hurt-my-seo",
+    "how-website-speed-affects-seo",
+    "is-wix-bad-for-seo",
+    "do-you-own-your-website",
+    "website-portability",
+    "how-much-does-a-website-cost",
+    "website-migration-cost-2026",
+    "wix-migration-cost",
+    "how-long-does-a-custom-website-take",
+    "class-registration-software-vs-custom-booking-system"
   ],
   "woocommerce-low-conversion-rate": [
     "shopify-slow-losing-sales",
     "woocommerce-too-slow",
-    "shopify-plus-still-slow"
+    "shopify-plus-still-slow",
+    "woocommerce-vs-custom-website",
+    "woocommerce-migration-cost"
   ],
   "woocommerce-migration-cost": [
     "woocommerce-too-slow",
     "will-migrating-hurt-my-seo",
-    "core-web-vitals-explained"
+    "core-web-vitals-explained",
+    "do-you-own-your-website",
+    "woocommerce-vs-custom-website",
+    "how-to-achieve-100-pagespeed",
+    "how-much-does-a-website-cost",
+    "website-migration-cost-2026"
   ],
   "woocommerce-too-slow": [
     "how-website-speed-affects-seo",
     "how-to-speed-up-your-website",
-    "how-to-fix-slow-wordpress"
+    "how-to-fix-slow-wordpress",
+    "how-to-achieve-100-pagespeed",
+    "core-web-vitals-explained",
+    "wordpress-ai-security-risk-2026",
+    "woocommerce-low-conversion-rate",
+    "what-is-headless-commerce",
+    "woocommerce-vs-custom-website",
+    "woocommerce-migration-cost"
   ],
   "woocommerce-vs-custom-website": [
+    "woocommerce-migration-cost",
+    "shopify-vs-custom-website",
     "woocommerce-too-slow",
     "woocommerce-low-conversion-rate",
-    "will-migrating-hurt-my-seo"
+    "will-migrating-hurt-my-seo",
+    "website-migration-cost-2026",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "what-is-headless-commerce",
+    "how-to-migrate-wordpress-to-nextjs",
+    "how-long-does-a-custom-website-take",
+    "do-you-own-your-website"
   ],
   "wordpress-ai-security-risk-2026": [
     "wordpress-plugin-security-2026",
     "how-to-fix-slow-wordpress",
-    "wordpress-vs-nextjs"
+    "wordpress-vs-nextjs",
+    "cloudflare-emdash-wordpress-replacement",
+    "how-to-migrate-wordpress-to-nextjs",
+    "do-you-own-your-website",
+    "wordpress-april-2026-evidence"
   ],
   "wordpress-april-2026-evidence": [
     "wordpress-ai-security-risk-2026",
     "how-to-fix-slow-wordpress",
-    "wordpress-plugin-security-2026"
+    "wordpress-plugin-security-2026",
+    "woocommerce-too-slow",
+    "what-is-headless-commerce",
+    "how-to-migrate-wordpress-to-nextjs",
+    "will-migrating-hurt-my-seo",
+    "wordpress-vs-custom-code-real-cost-3-years"
   ],
   "wordpress-migration-cost": [
     "website-migration-cost-2026",
     "elementor-kills-seo",
-    "divi-theme-slow"
+    "divi-theme-slow",
+    "how-to-fix-slow-wordpress",
+    "how-to-migrate-wordpress-to-nextjs",
+    "nextjs-sanity-stack",
+    "will-migrating-hurt-my-seo",
+    "wordpress-traffic-drop-speed",
+    "core-web-vitals-explained",
+    "how-to-achieve-100-pagespeed",
+    "wordpress-ai-security-risk-2026",
+    "wordpress-april-2026-evidence",
+    "do-you-own-your-website",
+    "how-long-does-a-custom-website-take",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "wordpress-vs-nextjs",
+    "why-we-chose-nextjs-over-wordpress-2026"
   ],
   "wordpress-plugin-security-2026": [
     "wordpress-vs-nextjs",
     "wordpress-ai-security-risk-2026",
-    "how-to-fix-slow-wordpress"
+    "how-to-fix-slow-wordpress",
+    "cloudflare-emdash-wordpress-replacement"
   ],
   "wordpress-to-nextjs-migration-agencies": [
     "website-migration-cost-2026",
@@ -432,16 +912,36 @@
   "wordpress-traffic-drop-speed": [
     "how-to-fix-slow-wordpress",
     "core-web-vitals-explained",
-    "how-to-achieve-100-pagespeed"
+    "how-to-achieve-100-pagespeed",
+    "how-website-speed-affects-seo",
+    "how-to-migrate-wordpress-to-nextjs",
+    "will-migrating-hurt-my-seo",
+    "wordpress-vs-nextjs",
+    "divi-theme-slow",
+    "elementor-kills-seo"
   ],
   "wordpress-vs-custom-code-real-cost-3-years": [
     "wordpress-vs-nextjs",
     "cloudflare-emdash-wordpress-replacement",
-    "how-much-does-a-website-cost"
+    "how-much-does-a-website-cost",
+    "how-to-fix-slow-wordpress",
+    "wordpress-ai-security-risk-2026",
+    "core-web-vitals-explained",
+    "do-you-own-your-website",
+    "elementor-kills-seo",
+    "divi-theme-slow",
+    "wordpress-migration-cost",
+    "website-migration-cost-2026"
   ],
   "wordpress-vs-nextjs": [
     "how-to-fix-slow-wordpress",
     "will-migrating-hurt-my-seo",
-    "how-to-migrate-wordpress-to-nextjs"
+    "how-to-migrate-wordpress-to-nextjs",
+    "core-web-vitals-explained",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "do-you-own-your-website",
+    "divi-theme-slow",
+    "elementor-kills-seo",
+    "wordpress-traffic-drop-speed"
   ]
 }

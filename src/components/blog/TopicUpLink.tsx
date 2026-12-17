@@ -66,6 +66,8 @@ const MONEY_OVERRIDE: Record<string, string> = {
     "sanity-pricing": "/services/sanity-development",
     // 17 Dec 2026: the timeline post's reader is pricing a website, not custom software.
     "how-long-does-a-custom-website-take": "/pricing",
+    // 17 Dec 2026: WooCommerce readers want the WooCommerce service, not custom CRM.
+    "woocommerce-vs-custom-website": "/services/woocommerce",
 };
 
 // 14 Dec 2026: budget and ownership guides a small business owner reads before hiring.

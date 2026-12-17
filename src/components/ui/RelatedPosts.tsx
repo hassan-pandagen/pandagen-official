@@ -46,7 +46,8 @@ export default function RelatedPosts({
   // Posts that already show 2 hub mates are untouched.
   // 17 Dec 2026: swap the last card that isn't a hub mate, best-ranked mates first, so an
   // editorial pick with no hub mates still ends with 2 (the old loop overwrote its own swap).
-  for (const mate of [...ranked, ...hubMates]) {
+  // Hub mates this article links to in its own text come first (the picks list carries all of them).
+  for (const mate of [...editorial, ...ranked, ...hubMates]) {
     if (picked.filter(id => hubMates.has(id)).length >= 2 || picked.length < maxPosts) break;
     if (!hubMates.has(mate) || mate === currentPostId || picked.includes(mate) || !byId.has(mate)) continue;
     const slot = picked.findLastIndex(id => !hubMates.has(id));

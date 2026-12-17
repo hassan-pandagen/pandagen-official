@@ -232,6 +232,15 @@
       "verifiedAt": "2026-10-08",
       "source": "https://shopify.dev/docs/api/storefront"
     },
+    "woocommerce-hpos-default": {
+      "vendor": "WooCommerce",
+      "label": "High-Performance Order Storage (HPOS) default",
+      "value": "enabled by default for new installations from WooCommerce 8.2",
+      "qualifier": "WooCommerce 8.2 was released in October 2023. Existing stores may still use legacy order storage or compatibility sync",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 180,
+      "source": "https://developer.woocommerce.com/docs/features/orders/high-performance-order-storage/"
+    },
     "woocommerce-store-api-scope": {
       "vendor": "WooCommerce",
       "label": "Store API scope",

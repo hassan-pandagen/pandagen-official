@@ -46,10 +46,12 @@ for (const id of order) {
     chosen.push(target);
     used.set(target, (used.get(target) ?? 0) + 1);
   }
-  if (chosen.length) picks[id] = chosen;
+  // The rest of the post's own links follow, uncounted: RelatedPosts uses them only to
+  // pick which same-hub posts fill the 2 hub slots, before falling back to the ranking.
+  if (chosen.length) picks[id] = [...chosen, ...linksByPost.get(id).filter((t) => !chosen.includes(t))];
 }
 
 const sorted = Object.fromEntries(Object.keys(picks).sort().map((k) => [k, picks[k]]));
 await writeFile(path.join(root, "src", "data", "related-picks.json"), `${JSON.stringify(sorted, null, 2)}\n`);
-const counts = Object.values(sorted).map((p) => p.length);
+const counts = Object.values(sorted).map((p) => Math.min(p.length, CARDS));
 console.log(`${Object.keys(sorted).length} of ${linksByPost.size} posts have picks; full 3: ${counts.filter((n) => n === 3).length}; busiest target: ${Math.max(...used.values())} cards`);
