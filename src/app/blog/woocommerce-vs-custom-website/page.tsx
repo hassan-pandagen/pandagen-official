@@ -1,6 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Boxes, Database, GitBranch, Store } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -146,7 +146,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                             problem survives tuning.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            WooCommerce defaults, HPOS, caching and CSV docs checked December 17, 2026.
+                            HPOS, caching and CSV docs checked December 17, 2026; other WooCommerce defaults read from WooCommerce&apos;s code and docs in {asOf("woocommerce-blocks-checkout-default")}.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -160,9 +160,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "Use WooCommerce when its catalog, content, extension and editing model fit the business and the team can operate it.",
                                 "Consider headless WooCommerce when the back office still fits but the customer experience needs a separately engineered frontend.",
-                                "Consider a custom platform when the core data model or workflows are the differentiator and packaged commerce creates repeated constraints.",
                                 "Before choosing, test one complete order, refund, stock update and staff-editing journey on the proposed stack.",
                             ]}
                         />
@@ -179,7 +177,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                                 <tr><th className="p-4">What to check</th><th className="p-4">WooCommerce default</th><th className="p-4">Custom website</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Checkout</td><td className="p-4">Blocks checkout on {spec("woocommerce-blocks-checkout-default").value}; classic checkout fields: {spec("woocommerce-classic-checkout-fields").value}; guest checkout {spec("woocommerce-guest-checkout-default").value} (checked {asOf("woocommerce-blocks-checkout-default")})</td><td className="p-4">Built to your flow on your payment provider</td></tr>
+                                <tr><td className="p-4 font-bold">Checkout</td><td className="p-4">Blocks checkout on {spec("woocommerce-blocks-checkout-default").value}; classic checkout fields: {spec("woocommerce-classic-checkout-fields").value}; guest checkout {spec("woocommerce-guest-checkout-default").value} (checked {asOf("woocommerce-blocks-checkout-default")}; sources: <a href={spec("woocommerce-blocks-checkout-default").source} className="text-cognac hover:underline" target="_blank" rel="noopener noreferrer">blocks default</a>, <a href={spec("woocommerce-classic-checkout-fields").source} className="text-cognac hover:underline" target="_blank" rel="noopener noreferrer">checkout fields</a>)</td><td className="p-4">Built to your flow on your payment provider</td></tr>
                                 <tr><td className="p-4 font-bold">Shipping estimate</td><td className="p-4">&quot;Hide shipping costs until an address is entered&quot; is {spec("woocommerce-shipping-cost-requires-address-default").value} (checked {asOf("woocommerce-shipping-cost-requires-address-default")})</td><td className="p-4">Whatever rule you specify</td></tr>
                                 <tr><td className="p-4 font-bold">Cart fragments</td><td className="p-4">Loaded {spec("woocommerce-cart-fragments-default").value} (checked {asOf("woocommerce-cart-fragments-default")})</td><td className="p-4">No WordPress cart script</td></tr>
                                 <tr><td className="p-4 font-bold">APIs</td><td className="p-4">REST API: {spec("woocommerce-rest-api-scope").value}; Store API: {spec("woocommerce-store-api-scope").value} (checked {asOf("woocommerce-rest-api-scope")})</td><td className="p-4">The API is whatever your build exposes</td></tr>
@@ -202,10 +200,13 @@ export default function WooCommerceVsCustomWebsitePage() {
 
                     <BlogHeader id="downsides">What are the downsides of WooCommerce?</BlogHeader>
                     <BlogText>
-                        WooCommerce limitations are mostly upkeep: you maintain WordPress, the theme, every plugin and
+                        The main downside of WooCommerce is upkeep: you maintain WordPress, the theme, every plugin and
                         the hosting, and a plugin update can break checkout. The defaults in the table above are things
-                        to check and configure, not flaws. Is WooCommerce good? Yes, for a store whose catalog and
-                        workflows fit maintained plugins, with someone who keeps them updated.
+                        to check and configure, not flaws.
+                    </BlogText>
+                    <BlogText>
+                        Is WooCommerce good? Yes, for a store whose catalog and workflows fit maintained plugins, with
+                        someone who keeps them updated.
                     </BlogText>
 
                     <BlogHeader id="alternatives">What are the alternatives to WooCommerce?</BlogHeader>
@@ -215,21 +216,6 @@ export default function WooCommerceVsCustomWebsitePage() {
                         <Link href="/blog/shopify-vs-custom-website" className="text-cognac hover:underline font-medium">Shopify vs custom website comparison</Link>{" "}
                         covers the hosted side, with Shopify&apos;s plan prices and limits.
                     </BlogText>
-
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: Store, title: "WooCommerce", body: "Integrated WordPress content, catalog and plugin ecosystem." },
-                            { icon: GitBranch, title: "Headless Woo", body: "Woo operations with a separately deployed customer frontend." },
-                            { icon: Boxes, title: "Custom", body: "Purpose-built workflows and interfaces with selected services." },
-                            { icon: Database, title: "Decision", body: "Capabilities, data, operations, ownership and exit." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
 
                     <BlogHeader id="framework">Four questions that decide this</BlogHeader>
                     <BlogText>
@@ -247,9 +233,9 @@ export default function WooCommerceVsCustomWebsitePage() {
                                     <td className="p-4">Pricing, configuration or fulfillment rules require repeated manual work that a defined custom workflow would remove</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold">Extension load</td>
-                                    <td className="p-4">Maintained extensions cover the required workflows and updates pass staging checks</td>
-                                    <td className="p-4">A long extension list, renewals adding up, and checkout has broken from an update before</td>
+                                    <td className="p-4 font-bold">Plugin load</td>
+                                    <td className="p-4">Maintained plugins cover the required workflows and updates pass staging checks</td>
+                                    <td className="p-4">A long plugin list, renewals adding up, and checkout has broken from an update before</td>
                                 </tr>
                                 <tr>
                                     <td className="p-4 font-bold">Budget</td>
@@ -293,9 +279,9 @@ export default function WooCommerceVsCustomWebsitePage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-4 font-bold">Editing</td><td className="p-4">WordPress and Woo admin</td><td className="p-4">Woo admin plus preview integration</td><td className="p-4">Chosen CMS and operational interface</td></tr>
-                                <tr><td className="p-4 font-bold">Features</td><td className="p-4">Core plus extensions and custom code</td><td className="p-4">Same backend with frontend API work</td><td className="p-4">Explicitly designed or integrated</td></tr>
+                                <tr><td className="p-4 font-bold">Features</td><td className="p-4">Core plus plugins and custom code</td><td className="p-4">Same backend with frontend API work</td><td className="p-4">Explicitly designed or integrated</td></tr>
                                 <tr><td className="p-4 font-bold">Performance</td><td className="p-4">Depends on implementation and operations</td><td className="p-4">Frontend control with backend and API constraints</td><td className="p-4">Depends on architecture and implementation</td></tr>
-                                <tr><td className="p-4 font-bold">Updates</td><td className="p-4">Core, WordPress, theme and extensions</td><td className="p-4">Woo stack plus frontend dependencies</td><td className="p-4">Updates to the website, its software and connected services</td></tr>
+                                <tr><td className="p-4 font-bold">Updates</td><td className="p-4">Core, WordPress, theme and plugins</td><td className="p-4">Woo stack plus frontend dependencies</td><td className="p-4">Updates to the website, its software and connected services</td></tr>
                                 <tr><td className="p-4 font-bold">Ownership</td><td className="p-4">Code, data, licenses and accounts vary</td><td className="p-4">More repositories and deployment boundaries</td><td className="p-4">Defined by contract and provider terms</td></tr>
                                 <tr><td className="p-4 font-bold">Exit</td><td className="p-4">Products export; other data needs inventory</td><td className="p-4">Backend plus frontend and integration handoff</td><td className="p-4">Data, code, documentation and service portability</td></tr>
                             </tbody>
@@ -308,8 +294,8 @@ export default function WooCommerceVsCustomWebsitePage() {
 
                     <BlogHeader id="features">Capabilities and plugin fit</BlogHeader>
                     <BlogText>
-                        WooCommerce can be a strong fit when mature plugins (WooCommerce calls them extensions) cover subscriptions, bookings,
-                        memberships, taxes, shipping, feeds or payment methods. Evaluate the exact extension, its data
+                        WooCommerce can be a strong fit when mature plugins (also called extensions) cover subscriptions, bookings,
+                        memberships, taxes, shipping, feeds or payment methods. Evaluate the exact plugin, its data
                         ownership, support, update record and compatibility. A custom build must recreate or integrate
                         each required capability, including edge cases that a feature checklist often misses.
                     </BlogText>
@@ -345,7 +331,7 @@ export default function WooCommerceVsCustomWebsitePage() {
 
                     <BlogHeader id="security">Security and dependency responsibility</BlogHeader>
                     <BlogText>
-                        WooCommerce means somebody keeps WordPress itself, the themes, the extensions, the hosting and the privileged
+                        WooCommerce means somebody keeps WordPress itself, the themes, the plugins, the hosting and the privileged
                         access. A custom platform still depends on frameworks, packages, infrastructure and vendors.
                         Compare patch ownership, least privilege, secrets, logging, backups, recovery, testing and
                         incident response. Fewer plugins do not prove zero vulnerabilities, and more components do not
@@ -365,15 +351,15 @@ export default function WooCommerceVsCustomWebsitePage() {
                     <BlogHeader id="data">Data model and portability</BlogHeader>
                     <BlogText>
                         Inventory products, variants, media, customers, consent, orders, refunds, subscriptions,
-                        coupons, tax, shipping, payment references and extension-owned fields. WooCommerce includes a
-                        built-in Product CSV Importer and Exporter and APIs, but not every extension&apos;s records share one universal export.
+                        coupons, tax, shipping, payment references and plugin-owned fields. WooCommerce includes a
+                        built-in Product CSV Importer and Exporter and APIs, but not every plugin&apos;s records share one universal export.
                         A custom system needs documented schemas, export procedures and reconciliation controls as well.
                     </BlogText>
 
                     <BlogHeader id="hpos">High-Performance Order Storage</BlogHeader>
                     <BlogText>
                         WooCommerce&apos;s HPOS uses dedicated order tables and is {spec("woocommerce-hpos-default").value}, released in October 2023. Existing stores may be on legacy storage, HPOS or compatibility
-                        synchronization. Confirm the authoritative data store and extension compatibility before
+                        synchronization. Confirm the authoritative data store and plugin compatibility before
                         estimating performance or migration work. HPOS is an operational input, not proof that either
                         architecture wins every comparison.
                     </BlogText>
@@ -388,12 +374,23 @@ export default function WooCommerceVsCustomWebsitePage() {
                         items={[
                             "Discovery, design, implementation, data migration and testing",
                             "Hosting, CDN, storage, search, email, monitoring and provider usage",
-                            "Themes, extensions, software subscriptions and payment fees",
+                            "Themes, plugins, software subscriptions and payment fees",
                             "Security maintenance, updates, incident response and backups",
                             "Content, merchandising, development and support time",
                             "Future changes, integration replacement and exit cost",
                         ]}
                     />
+                    <BlogText>
+                        Use the same period, capabilities, traffic assumptions, service levels and internal labor rates.
+                        Do not present a fixed WooCommerce or custom cost as universal. PandaCodeGen&apos;s published
+                        project tiers are starting points for defined scope, not an industry price benchmark.
+                        Comparable inputs are collected in our{" "}
+                        <Link href="/blog/woocommerce-migration-cost" className="text-cognac hover:underline font-medium">WooCommerce migration cost breakdown</Link>, the
+                        wider{" "}
+                        <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline font-medium">website migration cost guide</Link>{" "}
+                        and a{" "}
+                        <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="text-cognac hover:underline font-medium">three-year platform running cost comparison</Link>.
+                    </BlogText>
                     <BlogHeader id="what-we-moved">What we moved off WordPress, and what we run ourselves</BlogHeader>
                     <BlogText>
                         <Link href="/work/mycustompatches" className="text-cognac hover:underline font-medium">MyCustomPatches</Link>, an independent client, was a
@@ -409,17 +406,6 @@ export default function WooCommerceVsCustomWebsitePage() {
                         tasks in one place. Try following one order through your WooCommerce plugins: wherever someone
                         checks an inbox or copies a detail by hand, count that time alongside plugin fees.
                     </BlogText>
-                    <BlogText>
-                        Use the same period, capabilities, traffic assumptions, service levels and internal labor rates.
-                        Do not present a fixed WooCommerce or custom cost as universal. PandaCodeGen&apos;s published
-                        project tiers are starting points for defined scope, not an industry price benchmark.
-                        Comparable inputs are collected in our{" "}
-                        <Link href="/blog/woocommerce-migration-cost" className="text-cognac hover:underline font-medium">WooCommerce migration cost breakdown</Link>, the
-                        wider{" "}
-                        <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline font-medium">website migration cost guide</Link>{" "}
-                        and a{" "}
-                        <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="text-cognac hover:underline font-medium">three-year platform running cost comparison</Link>.
-                    </BlogText>
 
                     <BlogHeader id="when-woo">When WooCommerce is likely the better fit</BlogHeader>
                     <div data-speakable="true">
@@ -432,20 +418,20 @@ export default function WooCommerceVsCustomWebsitePage() {
                             "Required commerce workflows are well served by maintained WooCommerce capabilities.",
                             "The team values WordPress content and merchandising workflows.",
                             "The current store can meet measured performance and reliability requirements after repair.",
-                            "The business has clear ownership for extension updates, security and operations.",
+                            "The business has clear ownership for plugin updates, security and operations.",
                             "A rebuild would cost more without solving an important customer or staff problem.",
                         ]}
                     />
                     <BlogText>
-                        WooCommerce offers an open-source store, an established extension ecosystem and a choice of hosts. Before replacing it, document the remaining constraint. The following are reasons to investigate a custom option, rather than proof that WooCommerce itself cannot do the job:
+                        WooCommerce offers an open-source store, an established plugin ecosystem and a choice of hosts. Before replacing it, document the remaining constraint. The following are reasons to investigate a custom option, rather than proof that WooCommerce itself cannot do the job:
                     </BlogText>
                     <BlogList
                         items={[
                             "Hosting, caching, database and plugin count have already been tuned and the measured problem remains.",
-                            "Checkout or another critical path breaks after core, WooCommerce or extension updates, and a developer is repeatedly paid to repair it.",
-                            "Required business logic such as unusual pricing, B2B tiers, bundle rules or a deep internal integration is being assembled from stacked extensions.",
-                            "Extension licenses and a maintenance retainer add up to more per year than a defined one-off build plus its running costs.",
-                            "A required capability depends on an extension that is unmaintained, unsupported or incompatible with the version you must run.",
+                            "Checkout or another critical path breaks after core, WooCommerce or plugin updates, and a developer is repeatedly paid to repair it.",
+                            "Required business logic such as unusual pricing, B2B tiers, bundle rules or a deep internal integration is being assembled from stacked plugins.",
+                            "Plugin licenses and a maintenance retainer add up to more per year than a defined one-off build plus its running costs.",
+                            "A required capability depends on an plugin that is unmaintained, unsupported or incompatible with the version you must run.",
                         ]}
                     />
 
@@ -465,7 +451,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                         ]}
                     />
                     <BlogText>
-                        Price the loss as well as the gain. Front-end extensions that render through WordPress hooks,
+                        Price the loss as well as the gain. Front-end plugins that render through WordPress hooks,
                         shortcodes or the theme stop working the moment the storefront is a separate application.
                         Reviews, wishlists, loyalty, upsell prompts and chat tied to store data all have to be rebuilt,
                         replaced with a service or dropped. You also end up operating two deployments, two dependency
@@ -519,12 +505,12 @@ export default function WooCommerceVsCustomWebsitePage() {
                         {/* 8 Oct 2026: MyCustomPatches said "rankings stable within two weeks of launch"; the approved record (case-study-facts.json, rankings) is no ranking losses in the 30 days after launch. Enterprise Ops said "twenty-six Supabase Edge Functions" (the 15 Sep count; the owner's 30 Sep record is 36) and "ten months" (it started November 2025). */}
                         <BlogText>
                             Two of our own projects mark out that range, and both are published with their details so
-                            you can check the claim rather than take it. <Link href="/work/mycustompatches" className="text-cognac hover:underline font-medium">MyCustomPatches</Link>{" "}
-                            moved every page, product and blog post onto a custom Next.js build in <strong>about 22
+                            you can check the claim rather than take it. <Link href="/work/mycustompatches" className="text-cognac hover:underline font-medium">MyCustomPatches</Link>,
+                            a quote-request site with no checkout, moved every page, product page and blog post from WordPress onto a custom Next.js build in <strong>about 22
                             days</strong>, with a full crawl validation before DNS cutover and no ranking losses recorded
                             in the 30 days after launch. At the other end,{" "}
                             <Link href="/work/enterprise-ops" className="text-cognac hover:underline font-medium">an operations platform</Link>{" "}
-                            with 36 Supabase Edge Functions (the count on 30 September 2026), live profit calculations and real user roles has been in{" "}
+                            with live profit calculations and real user roles has been in{" "}
                             <strong>continuous development since November 2025</strong> and is still being added to. Same team, same stack, a very different elapsed time,
                             driven entirely by what was being built.
                         </BlogText>
@@ -567,7 +553,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                     <BlogText>
                         Stay on WooCommerce if the store is small, if nobody has tuned it yet, or if it already runs
                         quickly and reliably and maintenance is not eating anyone&apos;s week. Move when you have
-                        already tuned it and the measured problem is still there, when the extension and retainer bill
+                        already tuned it and the measured problem is still there, when the plugin and retainer bill
                         has quietly become a rebuild&apos;s worth of money every year, or when the business logic you
                         need is being assembled out of stacked plugins. Choose headless only when the back office
                         genuinely fits and the storefront genuinely does not, because it is the option that leaves you
