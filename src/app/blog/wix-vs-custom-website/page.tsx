@@ -8,6 +8,7 @@ import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import { requiredMetric } from "@/data/case-study-facts";
 import TopicUpLink from "@/components/blog/TopicUpLink";
+import { spec, asOf } from "@/data/spec-facts";
 import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
@@ -21,9 +22,11 @@ const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 // 30 Nov 2026: checkpoint pass (crawled, not indexed). This page is the stay-or-leave
 // decision; the migration mechanics (exports, domain, timing) live on wix-migration-cost and are
 // linked, not repeated. Answer-first openers; refund line per /terms.
-const title = "Wix vs Custom Website: When to Stay on Wix and When to Leave";
+// 17 Dec 2026: second checkpoint pass. Wix help articles re-read; the Harmony press release and
+// "Aria" could not be found on Wix's newsroom, so the section now cites the Harmony help centre only.
+const title = "Wix vs Custom Website (2026): When to Stay, When to Build";
 const description =
-    "Stay on Wix while its editor, apps and plan cover what you need. Move to a custom website when your team works around Wix by hand. How to tell which one you are.";
+    "Should you stay on Wix or build a custom website? Check your plan costs, the apps you rely on and how much work your team still does by hand.";
 
 export const dynamic = "force-static";
 
@@ -44,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-12",
-        modifiedTime: "2026-11-30",
+        modifiedTime: "2026-12-17",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wix-vs-custom-website")],
@@ -57,8 +60,13 @@ const sources = [
     { name: "Wix Core Web Vitals", url: "https://support.wix.com/en/article/site-performance-about-core-web-vitals" },
     { name: "Wix Velo APIs", url: "https://dev.wix.com/docs/velo/apis" },
     { name: "Wix product export", url: "https://support.wix.com/en/article/wix-stores-exporting-your-product-list" },
-    { name: "Wix site transfer", url: "https://support.wix.com/en/article/transferring-a-premium-site-to-another-wix-account" },
-    { name: "Wix Harmony launch (Wix, January 2026)", url: "https://www.wix.com/press-room/home/post/wix-launches-wix-harmony-the-ai-website-builder-that-merges-human-and-artificial-intelligence-rein" },
+    { name: "Wix contacts export", url: "https://support.wix.com/en/article/wix-contacts-exporting-your-contacts" },
+    { name: "Wix free site transfer", url: "https://support.wix.com/en/article/transferring-a-free-site-to-another-wix-account" },
+    { name: "Wix URL structure in SEO Settings", url: "https://support.wix.com/en/article/customizing-your-pages-url-structure-in-seo-settings" },
+    { name: "Wix domain transfer away from Wix", url: "https://support.wix.com/en/article/transferring-your-wix-domain-away-from-wix-2477749" },
+    { name: "Wix Google Workspace FAQs", url: "https://support.wix.com/en/article/google-workspace-faqs" },
+    { name: "About Wix Headless", url: "https://dev.wix.com/docs/go-headless/get-started/about-wix-headless" },
+    { name: "Using the Wix Harmony Editor (Wix Help Center)", url: "https://support.wix.com/en/using-the-wix-harmony-editor" },
 ];
 
 const articleSchema = {
@@ -71,7 +79,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/wix-vs-custom-website"),
             description,
             datePublished: "2026-04-12",
-            dateModified: "2026-11-30",
+            dateModified: "2026-12-17",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -135,16 +143,16 @@ export default function WixVsCustomWebsitePage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Platform comparison</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Wix vs Custom Website: <span className="italic text-cognac">When to Stay and When to Leave</span>
+                            Wix vs Custom Website (2026): <span className="italic text-cognac">When to Stay, When to Build</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Stay on Wix while its editor, apps and plan cover what your business needs. Consider a custom
-                            website when your staff work around Wix by hand, or a feature you need is blocked on your plan.
-                            Wix gives you the editor, hosting and tools in one place. A custom site is built around your
-                            bookings, payments and records, but needs a developer to maintain it. Our custom builds start at
-                            $1,500, at a fixed price, and you own the code.
+                            The main difference: Wix gives you the editor, hosting and business apps in one subscription,
+                            and your site stays on Wix&apos;s platform. A custom website is built around your bookings,
+                            payments and records, the code is yours, and someone has to maintain it. Stay on Wix while its
+                            plan covers what you need. Go custom when your staff work around Wix by hand, or a feature you
+                            need is blocked on your plan.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Reviewed against current primary documentation on November 30, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Wix export, transfer and URL articles re-read December 17, 2026; Wix Headless, domain and email facts checked October 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="wix-vs-custom-website" />
@@ -196,21 +204,23 @@ export default function WixVsCustomWebsitePage() {
                         ))}
                     </div>
 
-                    <BlogHeader id="matrix">Wix vs custom website comparison</BlogHeader>
+                    <BlogHeader id="dealbreakers">Wix vs a custom website: the dealbreakers</BlogHeader>
                     <BlogText>
-                        Across all five rows the trade is the same one: Wix hands you a working system and keeps the decisions, custom hands you the decisions and the engineering work that comes with them. Editing, features and hosting all arrive ready on one side and have to be designed on the other. The two rows people skip are change surface and exit, and those are the ones that matter three years in.
+                        Each Wix row comes from Wix&apos;s own help center or developer docs, with the date we checked it.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[940px] border-collapse text-left text-sm">
+                        <table className="w-full min-w-[760px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Decision area</th><th className="p-4">Wix</th><th className="p-4">Custom website</th></tr>
+                                <tr><th className="p-4">What to check</th><th className="p-4">Wix</th><th className="p-4">Custom website</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Editing</td><td className="p-4">Integrated visual editor and managed business tools</td><td className="p-4">Chosen CMS and workflow must be designed and integrated</td></tr>
-                                <tr><td className="p-4 font-bold">Features</td><td className="p-4">Current Wix capabilities, apps and Velo APIs</td><td className="p-4">Explicitly scoped code and third-party services</td></tr>
-                                <tr><td className="p-4 font-bold">Hosting</td><td className="p-4">Managed as part of the platform</td><td className="p-4">Providers, limits and operations selected by the team</td></tr>
-                                <tr><td className="p-4 font-bold">Change surface</td><td className="p-4">Platform, apps, settings and custom code</td><td className="p-4">Application, packages, providers, APIs and custom code</td></tr>
-                                <tr><td className="p-4 font-bold">Exit</td><td className="p-4">Data-specific exports and Wix account transfer options</td><td className="p-4">Depends on repository, data, account and license terms</td></tr>
+                                <tr><td className="p-4 font-bold">Site export</td><td className="p-4">CSV exports for CMS collections, contacts, products and orders; no documented export of the site itself to another host (checked {asOf("wix-product-csv-export")})</td><td className="p-4">Code, content and database you can move</td></tr>
+                                <tr><td className="p-4 font-bold">Product export</td><td className="p-4">{spec("wix-product-csv-export").value} (checked {asOf("wix-product-csv-export")})</td><td className="p-4">Your own product data and images</td></tr>
+                                <tr><td className="p-4 font-bold">URLs</td><td className="p-4">{spec("wix-url-prefixes").value} (checked {asOf("wix-url-prefixes")})</td><td className="p-4">You set every URL pattern</td></tr>
+                                <tr><td className="p-4 font-bold">Account transfer</td><td className="p-4">{spec("wix-free-site-transfer").value} (checked {asOf("wix-free-site-transfer")})</td><td className="p-4">Accounts set up in your name from the start</td></tr>
+                                <tr><td className="p-4 font-bold">Domain</td><td className="p-4">Unlock it, use the code Wix emails, and wait 60 days after a purchase or contact change (checked {asOf("wix-domain-transfer-rules")})</td><td className="p-4">Registered in your name at a registrar you pick</td></tr>
+                                <tr><td className="p-4 font-bold">Business email</td><td className="p-4">Google Workspace moves to Google through Wix Customer Care, and the move can&apos;t be undone (checked {asOf("wix-workspace-transfer")})</td><td className="p-4">Email set up directly with your provider</td></tr>
+                                <tr><td className="p-4 font-bold">Hosting, security and code</td><td className="p-4">Wix hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -221,6 +231,41 @@ export default function WixVsCustomWebsitePage() {
                         and{" "}
                         <Link href="/blog/shopify-vs-custom-website" className={inlineLinkClass}>Shopify and a custom website</Link>.
                     </BlogText>
+
+                    <BlogHeader id="disadvantages">What are the disadvantages of Wix?</BlogHeader>
+                    <BlogText>
+                        The main disadvantages of Wix are portability and control. Wix documents CSV exports for your
+                        data but no way to move the site itself to another host, so leaving means a rebuild. Product
+                        exports stop at 5,000 rows per file and skip digital products. Your bill is the plan plus any
+                        paid apps from the App Market. People also search why Wix is slow or hard to use; speed depends
+                        on the apps and media on each page, and{" "}
+                        <Link href="/blog/wix-too-slow" className={inlineLinkClass}>our slow-Wix guide</Link> shows how to find the cause.
+                    </BlogText>
+
+                    <BlogHeader id="is-wix-good">Is Wix good? The pros and cons</BlogHeader>
+                    <BlogText>
+                        Wix is good for a small business whose needs fit what its plan includes: one subscription
+                        covers the editor, hosting and business apps, and non-technical staff can run it. It&apos;s a
+                        weaker fit when you need to own the site outright or connect it to systems Wix doesn&apos;t support.
+                    </BlogText>
+                    <p className="mb-2 font-bold text-charcoal">Pros</p>
+                    <BlogList
+                        items={[
+                            "One visual editor (Wix Editor or Wix Studio) that non-technical staff can use.",
+                            "Hosting, certificates and platform updates come with the plan.",
+                            "Bookings, stores, members and CMS collections are built in, with the App Market and Velo for more.",
+                            "Wix Headless lets a developer build a custom front end on Wix's back office later.",
+                        ]}
+                    />
+                    <p className="mb-2 font-bold text-charcoal">Cons</p>
+                    <BlogList
+                        items={[
+                            "No documented way to export the site itself; only data exports as CSV.",
+                            "Product CSV exports stop at 5,000 rows per file and skip digital products.",
+                            "Features are limited to what your plan and the App Market offer.",
+                            "Paid apps add to the plan price.",
+                        ]}
+                    />
 
                     <BlogHeader id="editing">Editing and publishing</BlogHeader>
                     <BlogText>
@@ -233,10 +278,10 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="harmony">Does Wix Harmony change the decision?</BlogHeader>
                     <BlogText>
-                        Wix Harmony changes how you build on Wix, not where your site lives. Wix launched it in January
-                        2026 as its new AI editor: you describe a change in plain language to an AI agent called Aria,
-                        then fine-tune it by hand. The site still runs on Wix&apos;s platform, so editing gets easier
-                        while the ownership and export questions below stay the same.
+                        Wix Harmony changes how you build on Wix, not where your site lives. It&apos;s Wix&apos;s
+                        AI-assisted editor, with its own section in Wix&apos;s help center (Using the Wix Harmony
+                        Editor). The site still runs on Wix&apos;s platform, so editing may get easier while the
+                        ownership and export questions below stay the same.
                     </BlogText>
                     <BlogText>
                         If editing was your main reason to leave Wix, try Harmony first. If the reason is a feature
@@ -308,22 +353,33 @@ export default function WixVsCustomWebsitePage() {
                         and the speed side of page experience in{" "}
                         <Link href="/blog/how-website-speed-affects-seo" className={inlineLinkClass}>how site speed relates to search performance</Link>.
                         Each Wix control and its documented limit is listed in{" "}
-                        <Link href="/blog/is-wix-bad-for-seo" className={inlineLinkClass}>is Wix bad for SEO</Link>.
+                        <Link href="/blog/is-wix-bad-for-seo" className={inlineLinkClass}>is Wix bad for SEO</Link>,
+                        with our December 2026 test of 58 live Wix homepages.
                     </BlogText>
 
-                    <BlogHeader id="export">Export, portability and ownership</BlogHeader>
+                    <BlogHeader id="export">Does Wix lock you in?</BlogHeader>
                     <BlogText>
-                        On Wix you own your data but not a portable site: Wix exports CMS collections, contacts,
-                        physical products and orders as separate files, not the design. On a custom site, ownership
-                        depends on the contract, which should name the code repository, domain, accounts and licences.
+                        Partly. Your data comes out: Wix documents CSV exports for CMS collections, contacts (
+                        {spec("wix-contacts-export").value}), products and orders. Your domain can move to another
+                        registrar, and Google Workspace email can move to Google. The site itself doesn&apos;t come
+                        out: Wix documents no export of the design or pages to another host, which is the vendor
+                        lock-in people mean. On a custom site, ownership depends on the contract, which should name the
+                        code repository, domain, accounts and licences.
                     </BlogText>
                     <BlogText>
-                        Checked against Wix&apos;s support documentation on October 8, 2026: digital-product export is
-                        unsupported, and each product CSV is limited to 5,000 rows. Eligible sites can also be
-                        transferred between Wix accounts. We unpack what those terms mean in practice in{" "}
+                        Checked against Wix&apos;s help center on {asOf("wix-product-csv-export")}: product exports allow{" "}
+                        {spec("wix-product-csv-export").value}, and {spec("wix-free-site-transfer").value}. We unpack what those terms mean in practice in{" "}
                         <Link href="/blog/do-you-own-your-website" className={inlineLinkClass}>do you actually own your website</Link>,
                         and set Wix&apos;s exports beside seven other platforms in{" "}
                         <Link href="/blog/website-portability" className={inlineLinkClass}>what each website platform lets you export</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="headless">Can you keep Wix and still go custom?</BlogHeader>
+                    <BlogText>
+                        Yes, with Wix Headless. Wix states its {spec("wix-headless-solutions").value} are available
+                        headlessly, so a developer can build a custom front end while Wix keeps the back office. It&apos;s{" "}
+                        {spec("wix-headless-price").value}; {spec("wix-headless-price").qualifier} (checked{" "}
+                        {asOf("wix-headless-price")}). The site still depends on Wix, so this doesn&apos;t solve lock-in.
                     </BlogText>
 
                     <BlogHeader id="security">Security and maintenance</BlogHeader>
@@ -359,10 +415,10 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="timeline">How long each one takes to launch</BlogHeader>
                     <BlogText>
-                        This is the difference people feel first, and it is real. <strong>Wix can have something
-                        live the same afternoon.</strong> You pick a template, replace the content, connect a
-                        domain, and the hosting, certificates and updates are somebody else&apos;s problem from
-                        then on. Nothing in a <Link href="/services/custom-engineering" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">custom build</Link> competes with that, and if speed to launch is the
+                        Most custom sites take 1 to 6 weeks, depending on page count and integrations; the phases are in{" "}
+                        <Link href="/blog/how-long-does-a-custom-website-take" className={inlineLinkClass}>how long a custom website takes</Link>.
+                        A Wix site can go live as soon as you&apos;ve picked a template, replaced the content and
+                        connected a domain, and hosting, certificates and updates come with the plan. Nothing in a <Link href="/services/custom-engineering" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">custom build</Link> competes with that, and if speed to launch is the
                         binding constraint, we&apos;d recommend the builder.
                     </BlogText>
                     <BlogText>
@@ -374,7 +430,7 @@ export default function WixVsCustomWebsitePage() {
                         For a sense of the actual range rather than &ldquo;weeks or months&rdquo;, two of our own
                         projects are published with their details:{" "}
                         <Link href="/work/mycustompatches" className={inlineLinkClass}>MyCustomPatches</Link>{" "}
-                        moved from WordPress to a custom build in <strong>about 22 days</strong>,{/* 8 Oct 2026: was "moved every page, product and blog post", stronger than the case study, which withdrew its URL count. It was a WordPress move, not a Wix one. */}
+                        moved from WordPress to a custom build in <strong>about 22 days</strong> (a WordPress move, not a Wix one),{/* 8 Oct 2026: was "moved every page, product and blog post", stronger than the case study, which withdrew its URL count. It was a WordPress move, not a Wix one. */}
                         and <Link href="/work/enterprise-ops" className={inlineLinkClass}>an operations platform</Link>{" "}
                         with {requiredMetric("enterprise-ops", "edge-functions")} edge functions and live profit calculations has been in <strong>continuous
                         development since November 2025</strong>.{/* 8 Oct 2026: was "for ten months", which had gone stale. The enterprise-ops case study dates the start to November 2025. */} The spread between them is scope and integration count, not the choice of custom code. Decision
@@ -389,9 +445,9 @@ export default function WixVsCustomWebsitePage() {
                         custom automatically supports any workload at one price.
                     </BlogText>
 
-                    <BlogHeader id="when-wix">When Wix is enough</BlogHeader>
+                    <BlogHeader id="when-wix">Who should stay on Wix</BlogHeader>
                     <BlogText>
-                        Stay on Wix when the editing and managed workflow serve the team, and when the features you need exist and behave correctly on the live plan rather than on the pricing page. The deciding condition is the last one: if migration value does not justify the cost and the risk, the honest answer is that you already have what you need.
+                        Stay on Wix when the editing and managed workflow serve the team, and when the features you need exist and behave correctly on the live plan rather than on the pricing page. The deciding condition is the last one: if migration value does not justify the cost and the risk, you already have what you need.
                     </BlogText>
                     <BlogList
                         items={[
@@ -403,7 +459,7 @@ export default function WixVsCustomWebsitePage() {
                         ]}
                     />
 
-                    <BlogHeader id="when-custom">When custom deserves a serious look</BlogHeader>
+                    <BlogHeader id="when-custom">Who should go custom</BlogHeader>
                     <BlogText>
                         Custom earns evaluation once you have proved, not assumed, that a specific requirement stays blocked on Wix. The word doing the work is proved: a verified experience or integration requirement, a rendering or content model the platform will not give you, or an accessibility target that platform-controlled work prevents. The last condition is organizational rather than technical, and it decides the outcome more often than the first four.
                     </BlogText>
@@ -444,13 +500,16 @@ export default function WixVsCustomWebsitePage() {
                     <BlogText>
                         That is the point to compare a custom build that connects the site to bookings, payments and records. We did that for a training school that took enquiries through a form and replied with payment links; the <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">A Step Above Medical case study</Link> shows the system. For booking-led businesses, see <Link href="/blog/class-registration-software-vs-custom-booking-system" className="text-cognac hover:underline font-medium">booking software or a custom system</Link>, and our Wix work is on <Link href="/services/wix" className="text-cognac hover:underline font-medium">Wix migration</Link>.
                     </BlogText>
-                    <BlogHeader id="offer">PandaCodeGen terms</BlogHeader>
+                    <BlogHeader id="offer">What a move to custom costs with us</BlogHeader>
                     <BlogText>
-                        Our custom builds start at $1,500 (Starter, up to 7 pages), $3,500 (Growth, 8 to 20 pages) and
-                        $5,000 (Scale). The price is fixed in writing, paid 30 percent when we start and 70 percent on
-                        delivery. If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
-                        it. Starter includes 15 days of free support after launch, and Growth and Scale include 30. The
-                        code, domain and hosting are yours at handover.
+                        PandaCodeGen&apos;s website tiers are Starter from $1,500 (up to 7 pages), Growth from $3,500 (8
+                        to 20 pages) and Scale from $5,000 (more than 20 pages or a complex store), paid 30 percent at
+                        onboarding and 70 percent at launch. Builds with bookings, payments and a member or customer
+                        portal start at $10,000 and are paid 30/40/30, with the last 30 percent after a live booking
+                        test. If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start
+                        the refund within 4 to 5 business days. Starter includes 15 days of free support after launch,
+                        and Growth and Scale include 30. At handover you receive the code and design files we create,
+                        with documentation and control of the production accounts.
                     </BlogText>
 
                     {postFAQs.length > 0 && (

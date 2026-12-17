@@ -1658,6 +1658,40 @@
       "reviewDays": 60,
       "source": "https://cal.com/pricing"
     },
+    "wix-product-csv-export": {
+      "vendor": "Wix",
+      "label": "Wix Stores product export",
+      "value": "up to 5,000 rows per CSV file, and digital products can't be exported",
+      "qualifier": "each product image, GIF or video takes its own row, so fewer than 5,000 products fit in one file",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 90,
+      "source": "https://support.wix.com/en/article/wix-stores-exporting-your-product-list"
+    },
+    "wix-contacts-export": {
+      "vendor": "Wix",
+      "label": "Wix contacts export",
+      "value": "up to 50,000 contacts at once to a CSV file, by the site owner",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 90,
+      "source": "https://support.wix.com/en/article/wix-contacts-exporting-your-contacts"
+    },
+    "wix-free-site-transfer": {
+      "vendor": "Wix",
+      "label": "Moving a site to another Wix account",
+      "value": "a free site can be transferred to another Wix account at any time",
+      "qualifier": "the article covers free sites; it states no rule for sites with a Premium plan",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 90,
+      "source": "https://support.wix.com/en/article/transferring-a-free-site-to-another-wix-account"
+    },
+    "wix-url-prefixes": {
+      "vendor": "Wix",
+      "label": "Wix URL structure",
+      "value": "blog posts sit under /post/ and store products under /product-page/ by default; the prefix can be changed in SEO Settings, and Wix adds redirects automatically",
+      "verifiedAt": "2026-12-17",
+      "reviewDays": 90,
+      "source": "https://support.wix.com/en/article/customizing-your-pages-url-structure-in-seo-settings"
+    },
     "booking-calendly-payments": {
       "vendor": "Calendly",
       "label": "Calendly payments by plan",
