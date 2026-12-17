@@ -157,7 +157,7 @@ export default function ShopifyVsCustomWebsitePage() {
                             documented requirement it can&apos;t meet is blocking you.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Shopify plan prices, checkout and variant limits checked December 17, 2026; payment provider fee read October 2026.
+                            Shopify plan prices, fees, checkout and variant limits checked December 17, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -170,8 +170,7 @@ export default function ShopifyVsCustomWebsitePage() {
                     <BlogHeader>Shopify vs a custom website: the dealbreakers</BlogHeader>
                     <BlogText>
                         These six points decide most switches. Shopify facts come from Shopify&apos;s own pages: plan
-                        prices, checkout and variant limits checked December 17, 2026, and the payment provider fee read
-                        in {asOf("shopify-third-party-payment-fee")}. The custom column describes a store we build for you.
+                        prices, the payment provider fee, and checkout and variant limits, all checked December 17, 2026. The custom column describes a store we build for you.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
