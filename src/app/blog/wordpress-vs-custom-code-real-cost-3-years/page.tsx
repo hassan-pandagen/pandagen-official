@@ -1,7 +1,6 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, Scale } from "lucide-react";
-import { asOf } from "@/data/spec-facts";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -53,6 +52,9 @@ const sources = [
     { name: "WordPress maintenance documentation", url: "https://wordpress.org/documentation/article/wordpress-site-maintenance/" },
     { name: "WordPress hardening guide", url: "https://developer.wordpress.org/advanced-administration/security/hardening/" },
     { name: "WordPress export documentation", url: "https://wordpress.org/documentation/article/tools-export-screen/" },
+    { name: "Managing WordPress plugins", url: "https://wordpress.org/documentation/article/manage-plugins/" },
+    { name: "Updating WordPress", url: "https://wordpress.org/documentation/article/updating-wordpress/" },
+    { name: "Plugin and theme auto-updates", url: "https://wordpress.org/documentation/article/plugins-themes-auto-updates/" },
     { name: "Next.js deployment documentation", url: "https://nextjs.org/docs/app/getting-started/deploying" },
     { name: "Vercel current pricing", url: "https://vercel.com/pricing" },
     { name: "Vercel Pro plan", url: "https://vercel.com/docs/plans/pro-plan" },
@@ -134,7 +136,7 @@ export default function WordPressVsCustomCostPage() {
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             The main difference between WordPress and a custom website over three years is who does the upkeep, not the build price. In our worked example for a 15-page site, WordPress totals $4,550 to $12,600 and a custom build $7,820 to $13,100, so the ranges overlap. Your own invoices and hours decide which is cheaper.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Worked example and our prices updated December 18, 2026; Vercel prices from our register, checked {asOf("vercel-pro-price")}.</p>
+                        <p className="mt-4 text-xs text-stone-500">Worked example and our prices updated December 18, 2026; Vercel Pro price from our register, checked December 3, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="wordpress-vs-custom-code-real-cost-3-years" />
@@ -172,7 +174,7 @@ export default function WordPressVsCustomCostPage() {
                         and internal time on both sides. If the case is new capability, budget for that capability openly.
                     </InsightBox>
 
-                    <BlogHeader id="define">Define both options</BlogHeader>
+                    <BlogHeader id="define">Define both options and what each must deliver</BlogHeader>
                     <BlogText>
                         WordPress may mean shared or managed hosting, a custom theme or builder, a set of plugins and
                         internal or retained support. Custom code may mean Next.js or another framework with a CMS,
@@ -184,7 +186,6 @@ export default function WordPressVsCustomCostPage() {
                         <Link href="/blog/cloudflare-emdash-wordpress-replacement" className="text-cognac hover:underline">whether Cloudflare EmDash replaces WordPress</Link>.
                     </BlogText>
 
-                    <BlogHeader id="requirements">Freeze a shared capability baseline</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             Fix what both options have to deliver before you price either one, so the two quotes are for the same thing. Six areas make up the baseline. If a custom scope drops a capability a WordPress plugin supplies today, the lower number is a smaller project, not a saving. If WordPress includes features the business no longer needs, remove them from both.
@@ -227,26 +228,6 @@ export default function WordPressVsCustomCostPage() {
                             </tbody>
                         </table>
                     </div>
-
-                    <BlogHeader id="formula">Use visible formulas</BlogHeader>
-                    <BlogText>
-                        The arithmetic is shown here instead of the result, because the result is yours and depends on
-                        six inputs only you hold. A three-year total published without those six terms cannot be
-                        checked by the reader, which is what makes most of the ones you will find useless. Fill these
-                        in from your own invoices and your own time records.
-                    </BlogText>
-                    <div className="my-6 rounded-xl border border-stone-200 bg-stone-50 p-6 font-mono text-sm leading-7 text-stone-700">
-                        Three-year cost = initial work
-                        {" "}<br />+ recurring providers and software
-                        {" "}<br />+ internal and external operating labor
-                        {" "}<br />+ planned roadmap changes
-                        {" "}<br />+ evidence-led contingency
-                        {" "}<br />+ exit work inside the period
-                    </div>
-                    <BlogText>
-                        Store quantity, unit cost, frequency, start date, inflation or renewal rule, source, confidence
-                        and owner for each input. A total without these fields is not an auditable model.
-                    </BlogText>
 
                     <BlogHeader id="wordpress-inputs">WordPress inputs</BlogHeader>
                     <div data-speakable="true">
@@ -356,7 +337,7 @@ export default function WordPressVsCustomCostPage() {
                             in-house spending a couple of hours a month on the site either way.
                         </BlogText>
                         <BlogText>
-                        This scenario uses Vercel Pro for the custom site, $20 a month (checked {asOf("vercel-pro-price")}): $720 over 36 months before overages, additional paid seats or taxes. Vercel Hobby is restricted to personal, non-commercial use. That is a Vercel plan rule, not a minimum price for every custom website or hosting provider. See <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Vercel pricing</a> and its <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Hobby terms</a>.
+                        This scenario uses Vercel Pro for the custom site, $20 a month (checked December 3, 2026): $720 over 36 months before overages, additional paid seats or taxes. Vercel Hobby is restricted to personal, non-commercial use. That is a Vercel plan rule, not a minimum price for every custom website or hosting provider. See <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Vercel pricing</a> and its <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Hobby terms</a>.
                     </BlogText>
 
                         <BlogText>
@@ -484,15 +465,9 @@ export default function WordPressVsCustomCostPage() {
                         ]}
                     />
                     <BlogText>
-                        Do not use a pessimistic WordPress column and optimistic custom column. Apply the same confidence
-                        and evidence rules, then show which inputs change the decision.
-                    </BlogText>
-
-                    <BlogHeader id="sensitivity">Find the decision-sensitive inputs</BlogHeader>
-                    <BlogText>
-                        Change one input at a time: traffic, content volume, internal labor rate, provider usage,
-                        maintenance hours, roadmap scope or migration price. If a small change reverses the answer, the
-                        business case is fragile and should not be marketed as a certain saving.
+                        Use the same evidence rules for both columns, then change one input at a time (hours, labor
+                        rate, provider usage, roadmap scope or migration price). If a small change reverses the answer,
+                        the case is fragile.
                     </BlogText>
 
                     <BlogHeader id="nonfinancial">Non-financial decision criteria</BlogHeader>
@@ -540,14 +515,19 @@ export default function WordPressVsCustomCostPage() {
 
                     <BlogHeader id="choose-wordpress">Is WordPress good?</BlogHeader>
                     <BlogText>
-                        Yes, for many sites. WordPress is the lower-risk and lower-cost choice when the current workflows fit, maintained
-                        extensions cover required capability, the team is effective with the editor and measured
+                        In our experience, yes for many sites. WordPress is the lower-risk and lower-cost choice when the current workflows fit,
+                        maintained plugins (also called extensions) cover what you need, the team is effective with the editor and measured
                         problems can be repaired. Mature niche features may be expensive to reproduce responsibly.
                     </BlogText>
 
                     <BlogHeader id="choose-custom">What are the disadvantages of WordPress?</BlogHeader>
                     <BlogText>
-                        The main disadvantages of WordPress show up as upkeep: plugin updates and renewals, compatibility checks after each update, and plugins that can&apos;t follow your business rules. A custom build can make sense when staff keep copying information between systems, plugins cannot follow your business rules, or recurring workarounds cost more than fixing the underlying problem. Include moving your content, training, hosting and ongoing maintenance in the comparison. The transition line item is broken down in{" "}
+                        In our experience, the main disadvantages of WordPress show up as upkeep: plugin updates and renewals, compatibility checks after each update, and plugins that can&apos;t follow your business rules. Those are the lines in the forgotten-costs table above.
+                    </BlogText>
+
+                    <BlogHeader id="when-custom">When custom may win</BlogHeader>
+                    <BlogText>
+                        A custom build can make sense when staff keep copying information between systems, plugins cannot follow your business rules, or recurring workarounds cost more than fixing the underlying problem. Include moving your content, training, hosting and ongoing maintenance in the comparison. The transition line item is broken down in{" "}
                         <Link href="/blog/wordpress-migration-cost" className="text-cognac hover:underline">WordPress migration cost</Link>{" "}
                         and{" "}
                         <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline">what drives migration cost</Link>, and
