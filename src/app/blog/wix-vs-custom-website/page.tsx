@@ -9,7 +9,7 @@ import { postCrumbs } from "@/data/hubs";
 import { requiredMetric } from "@/data/case-study-facts";
 import TopicUpLink from "@/components/blog/TopicUpLink";
 import { spec, asOf } from "@/data/spec-facts";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -161,22 +161,6 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="wix-vs-custom-website" published="2026-04-12" readTime="12 min read" />
 
-                    <BlogText>
-                        Three Wix users on r/WIX in 2026, in their own words: one who paid for a rebuild and still gave up, one whose plan price more than doubled, and one who says Wix pays for itself. Each quote links to the original post.
-                    </BlogText>
-                    <BlogQuote>
-                        The vendor lock in is extreme. I had a hobby site on wix. I didnt know this was not &quot;wix studio&quot;, and the site wouldn&apos;t load on any ios apple device. … I then was so fed up I paid a wix studio developer $500 to rebuild it on wix studio. Great. It finally expired and I did not even bother with it anymore just money flushed down the drain and many hours wasted because of this awful company and vendor lock in.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/jn024 · r/WIX · Apr 4, 2026 · 8 upvotes · <a href="https://www.reddit.com/r/WIX/comments/1scmih1/warning_do_not_use_wix/oece1a3/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-                    <BlogQuote>
-                        My plan (Core) jumped from $160/yr to $348/yr without any notification of this 120% fee increase. No email about a fee increase, nothing, just whacked it onto my card.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/maxplanar · r/WIX · Feb 4, 2026 · 27 upvotes, 39 comments · <a href="https://www.reddit.com/r/WIX/comments/1qw4n12/will_be_leaving_wix_due_to_120_increase_in_fees/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-                    <BlogQuote>
-                        I have had my website (which sounds much more complicated than yours) for 5 years. Apart from 1 app which became paid (maps), and Instagram that once a year disconnects and I have to reconnect I had zero issue. I generate almost 1mil$ with it and considering how much it would cost for me to replicate it in WordPress or hiring a web designer, WIX is pretty cost effective and awesome to use.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/MasterMirkinen · r/WIX · Aug 19, 2026 · 8 upvotes · <a href="https://www.reddit.com/r/WIX/comments/1vsqwnu/is_it_time_to_leave_wix_behind/p4ndyw7/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The decision in one minute</h2>
                         <BlogList
@@ -214,7 +198,7 @@ export default function WixVsCustomWebsitePage() {
                                 <tr><th className="p-4">What to check</th><th className="p-4">Wix</th><th className="p-4">Custom website</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Site export</td><td className="p-4">CSV exports for CMS collections, contacts, products and orders; no documented export of the site itself to another host (checked {asOf("wix-product-csv-export")})</td><td className="p-4">Code, content and database you can move</td></tr>
+                                <tr><td className="p-4 font-bold">Site export</td><td className="p-4">CSV exports for CMS collections, contacts, products and orders; we found no documented export of the site itself to another host (checked {asOf("wix-product-csv-export")})</td><td className="p-4">Code, content and database you can move</td></tr>
                                 <tr><td className="p-4 font-bold">Product export</td><td className="p-4">{spec("wix-product-csv-export").value} (checked {asOf("wix-product-csv-export")})</td><td className="p-4">Your own product data and images</td></tr>
                                 <tr><td className="p-4 font-bold">URLs</td><td className="p-4">{spec("wix-url-prefixes").value} (checked {asOf("wix-url-prefixes")})</td><td className="p-4">You set every URL pattern</td></tr>
                                 <tr><td className="p-4 font-bold">Account transfer</td><td className="p-4">{spec("wix-free-site-transfer").value} (checked {asOf("wix-free-site-transfer")})</td><td className="p-4">Accounts set up in your name from the start</td></tr>
@@ -224,27 +208,19 @@ export default function WixVsCustomWebsitePage() {
                             </tbody>
                         </table>
                     </div>
-                    <BlogText>
-                        The same table is worth reading beside the other builders. We run the comparison for{" "}
-                        <Link href="/blog/squarespace-vs-custom-website" className={inlineLinkClass}>Squarespace and a custom website</Link>,{" "}
-                        <Link href="/blog/webflow-vs-custom-website" className={inlineLinkClass}>Webflow and a custom website</Link>{" "}
-                        and{" "}
-                        <Link href="/blog/shopify-vs-custom-website" className={inlineLinkClass}>Shopify and a custom website</Link>.
-                    </BlogText>
 
                     <BlogHeader id="disadvantages">What are the disadvantages of Wix?</BlogHeader>
                     <BlogText>
                         The main disadvantages of Wix are portability and control. Wix documents CSV exports for your
-                        data but no way to move the site itself to another host, so leaving means a rebuild. Product
-                        exports stop at 5,000 rows per file and skip digital products. Your bill is the plan plus any
-                        paid apps from the App Market. People also search why Wix is slow or hard to use; speed depends
+                        data, and we found no documented way to move the site itself to another host, so leaving means a
+                        rebuild. Your bill is the plan plus any paid apps from the App Market. People also search why Wix is slow or hard to use; speed depends
                         on the apps and media on each page, and{" "}
                         <Link href="/blog/wix-too-slow" className={inlineLinkClass}>our slow-Wix guide</Link> shows how to find the cause.
                     </BlogText>
 
                     <BlogHeader id="is-wix-good">Is Wix good? The pros and cons</BlogHeader>
                     <BlogText>
-                        Wix is good for a small business whose needs fit what its plan includes: one subscription
+                        Wix is good for a small business whose needs fit its plan: one subscription
                         covers the editor, hosting and business apps, and non-technical staff can run it. It&apos;s a
                         weaker fit when you need to own the site outright or connect it to systems Wix doesn&apos;t support.
                     </BlogText>
@@ -260,12 +236,19 @@ export default function WixVsCustomWebsitePage() {
                     <p className="mb-2 font-bold text-charcoal">Cons</p>
                     <BlogList
                         items={[
-                            "No documented way to export the site itself; only data exports as CSV.",
-                            "Product CSV exports stop at 5,000 rows per file and skip digital products.",
+                            "We found no documented way to export the site itself; data exports as CSV.",
                             "Features are limited to what your plan and the App Market offer.",
                             "Paid apps add to the plan price.",
                         ]}
                     />
+
+                    <BlogHeader id="why-leave">Why are people leaving Wix?</BlogHeader>
+                    <BlogText>
+                        From what Wix documents, the usual reasons are the ones in the table above: the site can&apos;t
+                        be exported to another host, product exports are capped, and features stop at what the plan and
+                        the App Market offer. The reason we hear most from owners is staff doing by hand what the site
+                        should do, such as copying bookings into a spreadsheet or chasing payments by email.
+                    </BlogText>
 
                     <BlogHeader id="editing">Editing and publishing</BlogHeader>
                     <BlogText>
@@ -278,9 +261,8 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="harmony">Does Wix Harmony change the decision?</BlogHeader>
                     <BlogText>
-                        Wix Harmony changes how you build on Wix, not where your site lives. It&apos;s Wix&apos;s
-                        AI-assisted editor, with its own section in Wix&apos;s help center (Using the Wix Harmony
-                        Editor). The site still runs on Wix&apos;s platform, so editing may get easier while the
+                        Wix Harmony changes how you build on Wix, not where your site lives. Wix&apos;s Harmony
+                        editor has its own section in Wix&apos;s help center (Using the Wix Harmony Editor). The site still runs on Wix&apos;s platform, so editing may get easier while the
                         ownership and export questions below stay the same.
                     </BlogText>
                     <BlogText>
@@ -311,17 +293,8 @@ export default function WixVsCustomWebsitePage() {
                     <BlogText>
                         Neither Wix nor custom is automatically faster: speed depends on the templates, apps, media and
                         third-party code on each page. Wix gives you real-user Core Web Vitals and a Site Speed
-                        dashboard. A custom site can choose its rendering and caching, but custom code and third-party
-                        services can still be slow. Compare representative routes with field evidence where available
-                        and repeated lab tests under recorded conditions.
+                        dashboard. Test the pages that bring in money on both options, under the same conditions.
                     </BlogText>
-                    <InsightBox variant="info" label="Why we do not attach a score band to either platform">
-                        A performance score belongs to one route, on one device, on one date, under recorded conditions.
-                        It moves with templates, apps, media weight and third-party code far more than it moves with the
-                        platform name, so a band applied to every site on a platform will misprice your specific case in
-                        both directions. Pick the routes that carry your revenue, test each of them repeatedly on both
-                        options under the same conditions, and decide from that evidence.
-                    </InsightBox>
                     <BlogText>
                         <Link href="/blog/core-web-vitals-explained" className={inlineLinkClass}>Core Web Vitals explained</Link>{" "}
                         covers what to record on each run, and{" "}
@@ -359,15 +332,14 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="export">Does Wix lock you in?</BlogHeader>
                     <BlogText>
-                        Partly. Your data comes out: Wix documents CSV exports for CMS collections, contacts (
+                        Partly: your data exports, but the site itself doesn&apos;t. Wix documents CSV exports for CMS collections, contacts (
                         {spec("wix-contacts-export").value}), products and orders. Your domain can move to another
-                        registrar, and Google Workspace email can move to Google. The site itself doesn&apos;t come
-                        out: Wix documents no export of the design or pages to another host, which is the vendor
-                        lock-in people mean. On a custom site, ownership depends on the contract, which should name the
+                        registrar, and Google Workspace email can move to Google. We found no documented export of
+                        the design or pages to another host, which is the vendor lock-in people mean. On a custom site, ownership depends on the contract, which should name the
                         code repository, domain, accounts and licences.
                     </BlogText>
                     <BlogText>
-                        Checked against Wix&apos;s help center on {asOf("wix-product-csv-export")}: product exports allow{" "}
+                        Checked against Wix&apos;s help center on December 17, 2026: product exports allow{" "}
                         {spec("wix-product-csv-export").value}, and {spec("wix-free-site-transfer").value}. We unpack what those terms mean in practice in{" "}
                         <Link href="/blog/do-you-own-your-website" className={inlineLinkClass}>do you actually own your website</Link>,
                         and set Wix&apos;s exports beside seven other platforms in{" "}
@@ -415,16 +387,11 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="timeline">How long each one takes to launch</BlogHeader>
                     <BlogText>
-                        Most custom sites take 1 to 6 weeks, depending on page count and integrations; the phases are in{" "}
+                        Most custom sites take 1 to 6 weeks; a store or a build with bookings, payments and a portal is scoped individually. The phases are in{" "}
                         <Link href="/blog/how-long-does-a-custom-website-take" className={inlineLinkClass}>how long a custom website takes</Link>.
-                        A Wix site can go live as soon as you&apos;ve picked a template, replaced the content and
-                        connected a domain, and hosting, certificates and updates come with the plan. Nothing in a <Link href="/services/custom-engineering" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">custom build</Link> competes with that, and if speed to launch is the
+                        In our view, Wix is faster to launch: once you&apos;ve picked a template, replaced the content
+                        and connected a domain, hosting, certificates and updates come with the plan. Nothing in a <Link href="/services/custom-engineering" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">custom build</Link> competes with that, and if speed to launch is the
                         binding constraint, we&apos;d recommend the builder.
-                    </BlogText>
-                    <BlogText>
-                        A custom build is measured in weeks, because Wix exports your content but not your design. Our{" "}
-                        <Link href="/blog/wix-migration-cost" className={inlineLinkClass}>Wix migration cost guide</Link>{" "}
-                        explains why that turns the move into a rebuild.
                     </BlogText>
                     <BlogText>
                         For a sense of the actual range rather than &ldquo;weeks or months&rdquo;, two of our own
@@ -439,10 +406,7 @@ export default function WixVsCustomWebsitePage() {
 
                     <BlogHeader id="scale">Scale</BlogHeader>
                     <BlogText>
-                        Wix and custom both handle growth, but test the limits you'll actually hit: scale is not just traffic. It includes content volume, markets, editor concurrency, catalog,
-                        orders, integrations, reliability, release frequency, governance and support. Test the required
-                        limits against current Wix documentation and the proposed custom providers. Don&apos;t assume
-                        custom automatically supports any workload at one price.
+                        Wix and custom both handle growth; check the limits you&apos;ll actually hit (catalog, orders, editors, integrations) against Wix&apos;s documentation and the custom providers you&apos;re quoted.
                     </BlogText>
 
                     <BlogHeader id="when-wix">Who should stay on Wix</BlogHeader>
@@ -498,8 +462,33 @@ export default function WixVsCustomWebsitePage() {
                         Wix stops fitting when staff do by hand what the website should do: copying bookings into a spreadsheet, chasing payments by email, retyping customer details into another system. Each of those costs hours every week, and each is where mistakes happen.
                     </BlogText>
                     <BlogText>
-                        That is the point to compare a custom build that connects the site to bookings, payments and records. We did that for a training school that took enquiries through a form and replied with payment links; the <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">A Step Above Medical case study</Link> shows the system. For booking-led businesses, see <Link href="/blog/class-registration-software-vs-custom-booking-system" className="text-cognac hover:underline font-medium">booking software or a custom system</Link>, and our Wix work is on <Link href="/services/wix" className="text-cognac hover:underline font-medium">Wix migration</Link>.
+                        That is the point to compare a custom build that connects the site to bookings, payments and records. We did that for a training school that took enquiries through a form and replied with payment links. It was a WordPress move, not a Wix one; the <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">A Step Above Medical case study</Link> shows the system. For booking-led businesses, see <Link href="/blog/class-registration-software-vs-custom-booking-system" className="text-cognac hover:underline font-medium">booking software or a custom system</Link>, and our Wix work is on <Link href="/services/wix" className="text-cognac hover:underline font-medium">Wix migration</Link>.
                     </BlogText>
+                    <BlogText>
+                        We run the same comparison for{" "}
+                        <Link href="/blog/squarespace-vs-custom-website" className={inlineLinkClass}>Squarespace and a custom website</Link>,{" "}
+                        <Link href="/blog/webflow-vs-custom-website" className={inlineLinkClass}>Webflow and a custom website</Link>{" "}
+                        and{" "}
+                        <Link href="/blog/shopify-vs-custom-website" className={inlineLinkClass}>Shopify and a custom website</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="users-say">What Wix users say</BlogHeader>
+                    <BlogText>
+                        Wix users&apos; opinions, not verified. Three posts from r/WIX in 2026: one who paid for a rebuild and still gave up, one who reports a plan price jump, and one who says Wix pays for itself. Each quote links to the post it came from.
+                    </BlogText>
+                    <BlogQuote>
+                        The vendor lock in is extreme. I had a hobby site on wix. I didnt know this was not &quot;wix studio&quot;, and the site wouldn&apos;t load on any ios apple device. … I then was so fed up I paid a wix studio developer $500 to rebuild it on wix studio. Great. It finally expired and I did not even bother with it anymore just money flushed down the drain and many hours wasted because of this awful company and vendor lock in.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4">u/jn024 · r/WIX · Apr 4, 2026 · 8 upvotes · <a href="https://www.reddit.com/r/WIX/comments/1scmih1/warning_do_not_use_wix/oece1a3/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <BlogQuote>
+                        My plan (Core) jumped from $160/yr to $348/yr without any notification of this 120% fee increase. No email about a fee increase, nothing, just whacked it onto my card.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4">u/maxplanar · r/WIX · Feb 4, 2026 · 27 upvotes, 39 comments · <a href="https://www.reddit.com/r/WIX/comments/1qw4n12/will_be_leaving_wix_due_to_120_increase_in_fees/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <BlogQuote>
+                        I have had my website (which sounds much more complicated than yours) for 5 years. Apart from 1 app which became paid (maps), and Instagram that once a year disconnects and I have to reconnect I had zero issue. I generate almost 1mil$ with it and considering how much it would cost for me to replicate it in WordPress or hiring a web designer, WIX is pretty cost effective and awesome to use.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4">u/MasterMirkinen · r/WIX · Aug 19, 2026 · 8 upvotes · <a href="https://www.reddit.com/r/WIX/comments/1vsqwnu/is_it_time_to_leave_wix_behind/p4ndyw7/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+
                     <BlogHeader id="offer">What a move to custom costs with us</BlogHeader>
                     <BlogText>
                         PandaCodeGen&apos;s website tiers are Starter from $1,500 (up to 7 pages), Growth from $3,500 (8

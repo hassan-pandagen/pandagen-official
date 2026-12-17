@@ -332,7 +332,9 @@ export default function WixMigrationCostPage() {
                     <BlogHeader id="four-routes">The four ways to move off Wix</BlogHeader>
                     <BlogText>
                         There are four ways to move off Wix, and the design gets rebuilt on every one of them. What
-                        changes is who does the rebuild, the redirects and the testing.
+                        changes is who does the rebuild, the redirects and the testing. If you haven&apos;t decided to
+                        leave yet, start with{" "}
+                        <Link href="/blog/wix-vs-custom-website" className={inlineLinkClass}>Wix vs a custom website</Link>.
                     </BlogText>
                     <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">

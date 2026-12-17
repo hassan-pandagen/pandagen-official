@@ -788,6 +788,7 @@
   ],
   "wix-migration-cost": [
     "how-much-does-a-website-cost",
+    "wix-vs-custom-website",
     "cheap-web-developer",
     "website-rebuild-cost-2026",
     "agentic-browsing-pagespeed-score",
@@ -807,21 +808,21 @@
     "will-migrating-hurt-my-seo"
   ],
   "wix-vs-custom-website": [
-    "squarespace-vs-custom-website",
-    "webflow-vs-custom-website",
-    "shopify-vs-custom-website",
     "wix-too-slow",
-    "core-web-vitals-explained",
     "will-migrating-hurt-my-seo",
-    "how-website-speed-affects-seo",
     "is-wix-bad-for-seo",
+    "core-web-vitals-explained",
+    "how-website-speed-affects-seo",
     "do-you-own-your-website",
     "website-portability",
     "how-much-does-a-website-cost",
     "website-migration-cost-2026",
     "how-long-does-a-custom-website-take",
     "wix-migration-cost",
-    "class-registration-software-vs-custom-booking-system"
+    "class-registration-software-vs-custom-booking-system",
+    "squarespace-vs-custom-website",
+    "webflow-vs-custom-website",
+    "shopify-vs-custom-website"
   ],
   "woocommerce-low-conversion-rate": [
     "shopify-slow-losing-sales",
