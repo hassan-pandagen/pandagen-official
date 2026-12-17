@@ -6,7 +6,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { compareQuote, planMetrics, platformFacts, quartiles } from '../costCheck.ts';
+import { compareQuote, planMetrics, platformFacts, quartiles, PLATFORMS } from '../costCheck.ts';
 
 const data = (f) => JSON.parse(fs.readFileSync(path.join(import.meta.dirname, '../../../data', f), 'utf8'));
 const INDEX = data('webflow-partner-price-index.json');
@@ -69,4 +69,9 @@ test('platform facts carry their date and source, and go due after reviewDays (d
     };
     const out = platformFacts(facts, 'wix', new Date('2026-12-06'));
     assert.deepEqual(out.map((f) => [f.label, f.dueForRecheck, f.checkedOn]), [['A', true, '2026-10-01'], ['B', false, '2026-10-01']]);
+});
+
+test('every platform the connector accepts has at least one dated fact', () => {
+    const specs = data('spec-facts.json').specs;
+    for (const p of PLATFORMS) assert.ok(platformFacts(specs, p, new Date()).length > 0, `no facts for ${p}`);
 });

@@ -110,7 +110,7 @@ export function planMetrics(plan: { limit?: Metered; included?: Metered; percent
 }
 
 /** Platforms and hosts the connector answers for (vendors in spec-facts.json). */
-export const PLATFORMS = ["Webflow", "Shopify", "Wix", "Squarespace", "WooCommerce", "WordPress.org", "Framer", "Vercel", "Netlify", "Hostinger", "SiteGround", "Bluehost"] as const;
+export const PLATFORMS = ["Webflow", "Shopify", "Wix", "Squarespace", "WooCommerce", "WordPress.org", "Framer", "Vercel", "Netlify", "Hostinger", "SiteGround", "Bluehost", "Sanity", "Payload", "Supabase", "Neon", "Cloudflare"] as const;
 
 export type Fact = {
     vendor: string;
