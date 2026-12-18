@@ -145,7 +145,7 @@ const dealbreakers = [
     },
     {
         item: "Free plan limits",
-        why: "Free has public datasets only and 10,000 documents, with drafts counted. Growth is $15 per seat a month.",
+        why: "Free has public datasets only and 10,000 documents, with drafts counted. Growth costs $15 per seat a month.",
         check: "Your document count, editor seats, and whether any content must stay private.",
     },
     {
@@ -166,7 +166,7 @@ const builds = [
     {
         site: "Ladies 4 Jesus (nonprofit community site)",
         href: "/work/ladies-4-jesus",
-        inSanity: "Ten content types, including devotionals, blog posts, testimonies, Q&A, comments and pages.",
+        inSanity: "Ten schema types: two single pages (site settings and Paint & Praise) and eight document types, such as devotionals, blog posts, testimonies, Q&A, comments and pages.",
         outside: "Video uploads in Vercel Blob. A Sanity webhook removes the file when a submission is rejected or deleted.",
         editors: "A non-technical administrator, in Sanity Studio at /studio.",
     },
@@ -401,8 +401,8 @@ export default function NextjsSanityStackPage() {
                         marked pending isn&apos;t a draft. If submissions must be unreadable, not just hidden, make that
                         a dataset access decision.
                     </BlogText>
-                    <InsightBox variant="info" label="What we measured on 2 August 2026">
-                        Loaded in headless Chromium, one unthrottled run from one location: time to first byte (TTFB)
+                    <InsightBox variant="info" label="One lab run, 2 August 2026">
+                        The site has changed since then (a blog post type was added). Loaded in headless Chromium, one unthrottled run from one location: time to first byte (TTFB)
                         81 ms, 65 requests and 629 KB transferred, of which 273 KB was CSS and fonts and 216 KB was
                         JavaScript. The typography on a design-led site costs real bytes. One lab run isn&apos;t what
                         visitors experience; the site&apos;s own field data is the better measure.
@@ -430,8 +430,9 @@ export default function NextjsSanityStackPage() {
 
                     <BlogHeader id="cost">What does Sanity cost?</BlogHeader>
                     <BlogText>
-                        Sanity has a $0 Free plan with up to 20 seats, two public datasets and 10,000 documents, and
-                        Growth costs $15 per seat a month with private datasets and 25,000 documents. Drafts count toward
+                        Sanity has a $0 Free plan with no time limit, up to 20 user seats, public datasets only and 10,000
+                        documents. Growth costs $15 per seat a month and adds private datasets, the Editor, Developer and
+                        Contributor roles and 25,000 documents. Drafts count toward
                         the document limit, and the API request, CDN, asset and bandwidth allowances are the same on both
                         plans. Our{" "}
                         <Link href="/blog/sanity-pricing" className={sourceLinkClass}>Sanity pricing guide</Link>{" "}
@@ -489,7 +490,7 @@ export default function NextjsSanityStackPage() {
 
                     <BlogHeader id="takeover">Which agencies can take over an unfinished Next.js and Sanity site?</BlogHeader>
                     <BlogText>
-                        Any agency that has shipped Next.js and Sanity can take one over, if the handover is complete.
+                        Any agency that has shipped Next.js and Sanity should be able to take one over, if the handover is complete.
                         Ask the current developer for the items below before anyone new touches the code, and ask each
                         agency what it has shipped on this stack. The three sites above are builds we started
                         ourselves, so hold us to the same list.
