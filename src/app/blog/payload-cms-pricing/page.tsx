@@ -325,7 +325,7 @@ export default function PayloadCmsPricingPage() {
                         <Link href="/blog/sanity-pricing" className={sourceLinkClass}>Sanity pricing guide</Link>{" "}
                         covers its plans and limits, and the{" "}
                         <Link href="/blog/sanity-vs-wordpress" className={sourceLinkClass}>Sanity vs WordPress comparison</Link>{" "}
-                        tests both on real editing tasks.
+                        tests both on real editing tasks. Our <Link href="/blog/nextjs-sanity-stack" className={sourceLinkClass}>Next.js and Sanity guide</Link> lists six dealbreakers to check first.
                     </BlogText>
 
                     <InsightBox variant="info" label="What this page doesn't claim">

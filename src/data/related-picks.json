@@ -370,6 +370,7 @@
     "how-website-speed-affects-seo",
     "how-to-achieve-100-pagespeed",
     "wordpress-vs-nextjs",
+    "nextjs-sanity-stack",
     "how-to-speed-up-your-website",
     "wordpress-vs-custom-code-real-cost-3-years",
     "website-monthly-running-cost",
@@ -378,17 +379,18 @@
   "nextjs-sanity-stack": [
     "sanity-vs-wordpress",
     "sanity-vs-supabase",
-    "nextjs-hosting-zero-cost",
+    "sanity-pricing",
     "how-to-achieve-100-pagespeed",
     "core-web-vitals-explained",
-    "do-you-own-your-website",
     "top-nextjs-agencies-2026",
+    "nextjs-hosting-zero-cost",
+    "do-you-own-your-website",
     "cloudflare-emdash-wordpress-replacement",
     "wordpress-vs-nextjs",
-    "why-we-chose-nextjs-over-wordpress-2026",
+    "payload-cms-pricing",
+    "will-migrating-hurt-my-seo",
     "how-much-does-a-website-cost",
-    "website-rebuild-cost-2026",
-    "will-migrating-hurt-my-seo"
+    "website-rebuild-cost-2026"
   ],
   "online-booking-small-business-website": [
     "website-monthly-running-cost"
@@ -407,7 +409,8 @@
   "payload-cms-pricing": [
     "website-monthly-running-cost",
     "sanity-pricing",
-    "sanity-vs-wordpress"
+    "sanity-vs-wordpress",
+    "nextjs-sanity-stack"
   ],
   "saas-price-increases-2026-tracker": [
     "build-vs-buy-software-2026-cost-comparison",
@@ -421,7 +424,8 @@
   "sanity-pricing": [
     "payload-cms-pricing",
     "sanity-vs-wordpress",
-    "website-monthly-running-cost"
+    "website-monthly-running-cost",
+    "nextjs-sanity-stack"
   ],
   "sanity-vs-supabase": [
     "website-monthly-running-cost",
@@ -965,6 +969,7 @@
     "divi-theme-slow",
     "how-to-fix-slow-wordpress",
     "core-web-vitals-explained",
+    "nextjs-sanity-stack",
     "how-to-migrate-wordpress-to-nextjs",
     "will-migrating-hurt-my-seo",
     "wordpress-vs-custom-code-real-cost-3-years",

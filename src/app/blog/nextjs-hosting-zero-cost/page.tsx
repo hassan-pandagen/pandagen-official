@@ -270,7 +270,7 @@ export default function NextjsHostingZeroCostPage() {
                         <BlogHeader>What a WordPress invoice bundles that a Vercel invoice doesn&apos;t</BlogHeader>
 
                         <BlogText>
-                            A managed WordPress plan is one line that already contains backups, security, caching, support and a traffic allowance. A Vercel invoice is a platform fee plus metered usage, and the rest of the stack (CMS, database, search, email, monitoring) arrives as separate bills. Three rows below compare like with like: cost, SSL and CDN. The rest depend on what you built, which is why the load-time and PageSpeed rows say the same thing on both sides.
+                            A managed WordPress plan is one line that already contains backups, security, caching, support and a traffic allowance. A Vercel invoice is a platform fee plus metered usage, and the rest of the stack (CMS, database, search, email, monitoring) arrives as separate bills. For the CMS line, see <Link href="/blog/nextjs-sanity-stack" className="text-cognac hover:underline">when Next.js and Sanity are worth running together</Link>. Three rows below compare like with like: cost, SSL and CDN. The rest depend on what you built, which is why the load-time and PageSpeed rows say the same thing on both sides.
                         </BlogText>
 
                         {/* Comparison Table */}

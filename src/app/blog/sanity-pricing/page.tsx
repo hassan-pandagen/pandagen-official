@@ -344,7 +344,7 @@ export default function SanityPricingPage() {
                         with the editor set up for your content and training included. See the{" "}
                         <Link href="/pricing" className={sourceLinkClass}>pricing page</Link> for each tier, and{" "}
                         <Link href="/blog/website-monthly-running-cost" className={sourceLinkClass}>what a website costs each month</Link>{" "}
-                        covers the running bill beyond Sanity.
+                        covers the running bill beyond Sanity. Whether Sanity fits your site at all is covered in <Link href="/blog/nextjs-sanity-stack" className={sourceLinkClass}>our Next.js and Sanity guide</Link>.
                     </BlogText>
 
                     <InsightBox variant="info" label="What this page doesn't claim">

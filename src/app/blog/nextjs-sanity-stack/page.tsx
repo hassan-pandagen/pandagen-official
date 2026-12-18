@@ -7,21 +7,19 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
-import { finding } from "@/data/research-facts";
 import { blogPosts } from "@/data/blog";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
-const PlatformComparisonAnimation = dynamicImport(() => import("@/components/blog/PlatformComparisonAnimation"));
 
 const postId = "nextjs-sanity-stack";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Next.js and Sanity in 2026: Fit, Cost and Tradeoffs";
+const title = "Next.js and Sanity (2026): When to Use Them, What They Cost";
 const description =
-    "A source-led guide to Next.js with Sanity: rendering, editorial workflow, localization, pricing, security, and when a simpler stack is the better choice.";
+    "What Sanity does in a Next.js site, what next-sanity connects, the dealbreakers to check, Sanity's $0 and $15 plans, and three sites we built on the pair.";
 
 export const dynamic = "force-static";
 
@@ -31,17 +29,18 @@ export const metadata: Metadata = {
     alternates: { canonical: `/blog/${postId}` },
     keywords: [
         "Next.js Sanity",
+        "next-sanity",
+        "Sanity Next.js",
         "Next.js headless CMS",
-        "Sanity CMS website",
-        "Sanity pricing 2026",
-        "Sanity vs WordPress",
+        "Sanity pricing",
+        "Sanity hreflang",
     ],
     openGraph: {
         title,
         description,
         type: "article",
         publishedTime: "2026-07-23",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-18",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/nextjs-sanity-stack")],
@@ -51,12 +50,16 @@ export const metadata: Metadata = {
 };
 
 const sources = [
-    { name: "Sanity and Next.js documentation", url: "https://www.sanity.io/docs/nextjs/introduction" },
-    { name: "Sanity visual editing documentation", url: "https://www.sanity.io/docs/visual-editing" },
-    { name: "Sanity localization documentation", url: "https://www.sanity.io/docs/studio/localization" },
-    { name: "Sanity current pricing", url: "https://www.sanity.io/pricing" },
-    { name: "Sanity technical limits", url: "https://www.sanity.io/docs/content-lake/technical-limits" },
-    { name: "Next.js App Router documentation", url: "https://nextjs.org/docs/app" },
+    { name: "Sanity: Next.js documentation (next-sanity)", url: "https://www.sanity.io/docs/nextjs/introduction" },
+    { name: "Sanity: visual editing documentation", url: "https://www.sanity.io/docs/visual-editing" },
+    { name: "Sanity: localization documentation", url: "https://www.sanity.io/docs/studio/localization" },
+    { name: "Sanity: how queries work (GROQ)", url: "https://www.sanity.io/docs/content-lake/how-queries-work" },
+    { name: "Sanity: keeping your data safe (dataset visibility and custom roles)", url: "https://www.sanity.io/docs/content-lake/keeping-your-data-safe" },
+    { name: "Sanity: pricing", url: "https://www.sanity.io/pricing" },
+    { name: "Sanity: technical limits", url: "https://www.sanity.io/docs/content-lake/technical-limits" },
+    { name: "W3Techs: Next.js usage statistics (read 18 December 2026)", url: "https://w3techs.com/technologies/details/js-nextjs" },
+    { name: "W3Techs: Sanity usage statistics (read 18 December 2026)", url: "https://w3techs.com/technologies/details/cm-sanity" },
+    { name: "Next.js: App Router documentation", url: "https://nextjs.org/docs/app" },
 ];
 
 const articleSchema = {
@@ -69,14 +72,14 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/nextjs-sanity-stack"),
             datePublished: "2026-07-23",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-18",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
                 name: "Hassan Jamal",
                 jobTitle: "Co-founder and Lead Engineer",
                 url: "https://www.pandacodegen.com/about/hassan",
-                knowsAbout: ["Next.js", "React", "Rendering strategies", "Web performance"],
+                knowsAbout: ["Next.js", "React", "Sanity", "Headless CMS", "Web performance"],
                 image: { "@type": "ImageObject", url: "https://www.pandacodegen.com/team/hassan.png", width: 400, height: 400 },
                 sameAs: ["https://www.linkedin.com/in/hassan-jamal-713ba6228/", "https://github.com/hassan-pandagen"],
             },
@@ -84,8 +87,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Next.js and content management",
             inLanguage: "en-US",
-            wordCount: 3247,
-            timeRequired: "PT16M",
+            wordCount: 2600,
+            timeRequired: "PT12M",
             about: [
                 { "@type": "Thing", "name": "Next.js", "sameAs": ["https://nextjs.org/", "https://en.wikipedia.org/wiki/Next.js"] },
                 { "@type": "Thing", "name": "Sanity", "sameAs": ["https://www.sanity.io/"] },
@@ -119,6 +122,63 @@ const articleSchema = {
 const sourceLinkClass =
     "font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac";
 
+const dealbreakers = [
+    {
+        item: "Two systems to run",
+        why: "Sanity hosts the content and the Next.js site is hosted separately, often on Vercel. Each has its own account, settings, bill and failure points.",
+        check: "Who owns both systems, and the connection between them, after launch.",
+    },
+    {
+        item: "A smaller hiring pool",
+        why: "W3Techs puts Sanity on less than 0.1% of the websites whose CMS it knows. Fewer developers have used it than WordPress.",
+        check: "What each developer or agency has shipped on Sanity, with a link you can open.",
+    },
+    {
+        item: "Preview takes setup",
+        why: "Draft preview and click-to-edit need the project ID, dataset, tokens, allowed origins, preview URLs and Draft Mode set up correctly.",
+        check: "That editors can see a draft before publishing, on staging and on the live site.",
+    },
+    {
+        item: "Languages are built, not switched on",
+        why: "Sanity stores translations. The Next.js site writes the hreflang tags, routes, slugs and fallbacks.",
+        check: "Which languages, who edits each one, and what shows when a translation is missing.",
+    },
+    {
+        item: "Free plan limits",
+        why: "Free has public datasets only and 10,000 documents, with drafts counted. Growth is $15 per seat a month.",
+        check: "Your document count, editor seats, and whether any content must stay private.",
+    },
+    {
+        item: "Leaving later",
+        why: "Content lives in Sanity's Content Lake. The schema lives in your code repository.",
+        check: "That you hold export access, the schema code and a list of your assets in your own name.",
+    },
+];
+
+const builds = [
+    {
+        site: "A Step Above Medical (training school)",
+        href: "/work/a-step-above-medical",
+        inSanity: "Course and location content.",
+        outside: "Classes, enrolments, attendance and exports in a Supabase staff portal. Students book and pay through Stripe.",
+        editors: "The school's staff.",
+    },
+    {
+        site: "Ladies 4 Jesus (nonprofit community site)",
+        href: "/work/ladies-4-jesus",
+        inSanity: "Ten content types, including devotionals, blog posts, testimonies, Q&A, comments and pages.",
+        outside: "Video uploads in Vercel Blob. A Sanity webhook removes the file when a submission is rejected or deleted.",
+        editors: "A non-technical administrator, in Sanity Studio at /studio.",
+    },
+    {
+        site: "Panda Patches (owned by our co-founder)",
+        href: "/work/panda-patches",
+        inSanity: "Product pages, patch styles, location pages, blog posts and FAQs.",
+        outside: "Order data in Supabase. Checkout through Square.",
+        editors: "The store's team.",
+    },
+];
+
 export default function NextjsSanityStackPage() {
     return (
         <>
@@ -138,13 +198,14 @@ export default function NextjsSanityStackPage() {
                             Next.js and Sanity: <span className="italic text-cognac">Fit, Cost and Tradeoffs</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Next.js builds the website your visitors see. Sanity is where your team writes and stores
-                            the content. The two work well together for custom, content-heavy sites, but this is not the
-                            right setup for every business. Pick it because your requirements call for it, not because
-                            it is popular. Where custom code is the answer, PandaCodeGen builds it from $1,500 at a fixed price, has no minimum project size, and hands you code you own.
+                            What is Sanity in Next.js? Sanity is the content system where your team writes and edits.
+                            Next.js is the website that displays it, and Sanity&apos;s next-sanity toolkit connects the
+                            two. Use both when you need a custom site and a real editing workflow. Skip it when the site
+                            is small and rarely changes, because you&apos;d be running two systems for little gain.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Updated October 7, 2026 with buying guides and service scope. Vendor pricing has its own dated review in the cost section below.
+                            Updated December 18, 2026. We build sites on this stack; three of them are listed below with
+                            what Sanity does in each.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -152,23 +213,17 @@ export default function NextjsSanityStackPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="nextjs-sanity-stack" published="2026-07-23" readTime="16 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="nextjs-sanity-stack" published="2026-07-23" readTime="12 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The decision in one minute</h2>
                         <BlogList
                             items={[
-                                "Use both when you need a custom-built site and a real editing workflow for your team. You are running two systems, so there should be a reason.",
-                                "Before you pick a CMS, check: how content is structured, whether editors can preview changes, whether it handles other languages, who can edit what, how easily you can get your content out, what it costs, and who can support it.",
-                                "Next.js can send finished HTML to browsers and crawlers. Whether the site is actually fast, crawlable, accessible and secure still comes down to how it is built.",
+                                "Use both when you need a custom-built site and a real editing workflow for your team. You're running two systems, so there should be a reason.",
                                 "If your site is small and rarely changes, you may not need a headless CMS at all.",
                             ]}
                         />
                     </section>
-
-                    <div className="my-10">
-                        <PlatformComparisonAnimation />
-                    </div>
 
                     <div className="my-8 grid gap-4 sm:grid-cols-3">
                         {[
@@ -184,12 +239,47 @@ export default function NextjsSanityStackPage() {
                         ))}
                     </div>
 
-                    <BlogHeader>What the integration currently provides</BlogHeader>
+                    <BlogHeader id="dealbreakers">What rules out a Sanity Next.js build?</BlogHeader>
                     <BlogText>
-                        Sanity&apos;s current Next.js documentation describes an official next-sanity toolkit for App
-                        Router and Pages Router patterns. It covers server-side content queries, Next.js caching,
-                        Draft Mode, live content, webhook validation, Portable Text and visual editing. The frontend and
-                        content system remain separate products with separate configuration and failure modes.
+                        Six things rule it out more often than any feature gap: running two systems, a smaller hiring
+                        pool, preview setup, languages, the Free plan&apos;s limits, and how you&apos;d leave. Check each
+                        one against your own team before you compare features. The table was checked on 18 December 2026.
+                    </BlogText>
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                        <table className="w-full min-w-[720px] text-left text-sm">
+                            <caption className="sr-only">Six dealbreakers for a Next.js and Sanity build, checked 18 December 2026</caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th scope="col" className="p-4">Dealbreaker</th>
+                                    <th scope="col" className="p-4">The problem</th>
+                                    <th scope="col" className="p-4">What to check</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                {dealbreakers.map((row) => (
+                                    <tr key={row.item}>
+                                        <th scope="row" className="p-4 font-bold">{row.item}</th>
+                                        <td className="p-4">{row.why}</td>
+                                        <td className="p-4">{row.check}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        The plan limits are in our{" "}
+                        <Link href="/blog/sanity-pricing" className={sourceLinkClass}>Sanity pricing guide</Link>, and
+                        the usage figures come from W3Techs, quoted in full further down.
+                    </BlogText>
+
+                    <BlogHeader id="next-sanity">What is next-sanity?</BlogHeader>
+                    <BlogText>
+                        next-sanity is Sanity&apos;s official toolkit for connecting Sanity to Next.js. Sanity&apos;s
+                        Next.js documentation says it works with the App Router and the Pages Router, and covers
+                        fetching content on the server, Next.js caching, Draft Mode, live content, webhook validation,
+                        Portable Text and visual editing. The site asks Sanity for content in GROQ, Sanity&apos;s query
+                        language. The website and the content system stay two separate products, each with its own
+                        settings and failure points.
                     </BlogText>
                     <BlogText>
                         Visual editing lets an editor click text on the page and land on the right field in Sanity
@@ -203,220 +293,181 @@ export default function NextjsSanityStackPage() {
                     <BlogText>
                         Next.js gives you server and client components, static and dynamic pages, caching and streaming.
                         Those are useful tools for getting crawlable output and staying inside a performance budget. They
-                        do not make every page fast on their own. What still slows a page down: your queries, how you
+                        don&apos;t make every page fast on their own. What still slows a page down: your queries, how you
                         handle caching, images, fonts, the JavaScript you ship to the browser, and any third-party
                         scripts your visitors have consented to.
                     </BlogText>
                     <InsightBox variant="warning" label="No framework outcome guarantee">
-                        A Next.js and Sanity build does not guarantee 90-plus <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link>, rankings or AI citations.
+                        A Next.js and Sanity build doesn&apos;t guarantee 90-plus <Link href="/blog/how-to-achieve-100-pagespeed" className={sourceLinkClass}>Lighthouse</Link> scores, rankings or AI citations.
                         When a 90-plus target is accepted, PandaCodeGen names representative pages, mobile and desktop
                         profiles and three recorded passing runs per page and profile in the signed terms.
-                    </InsightBox>
-                    <InsightBox variant="info" label="What a Sanity content model looks like in practice">
-                        Panda Patches runs on this stack. Its editor organizes content into models for products,
-                        blog posts, FAQs, location pages, patch styles and company facts. A document type is a
-                        reusable set of fields for one kind of content, not an uploaded PDF or a count of pages.
-                        A product type, for example, can hold many individual product entries. The right set of
-                        types depends on what the team needs to edit and reuse. Panda Patches is owned and operated by <Link href="/about/imran" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Imran</Link> Raza
-                        Ladhani, a PandaCodeGen co-founder. PandaCodeGen builds and maintains the platform and holds no stake in the store.
                     </InsightBox>
                     <BlogText>
                         How those numbers are gathered, and how lab runs differ from field data, is covered in{" "}
                         <Link href="/blog/core-web-vitals-explained" className={sourceLinkClass}>Core Web Vitals explained</Link>.
-                        Building the frontend to a budget rather than to a framework default is the work described on our{" "}
+                        Building the frontend to a budget is the work described on our{" "}
                         <Link href="/services/custom-engineering" className={sourceLinkClass}>custom engineering service</Link> page.
                     </BlogText>
 
-                    <BlogHeader id="moving-away">Why do people say they are moving away from Next.js?</BlogHeader>
+                    <BlogHeader id="still-relevant">Is Next.js still relevant in 2026?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Because it asks you to hold more decisions than a framework used to, and for some teams that
-                            trade is a bad one. The complaints that recur are consistent and worth taking seriously:
-                            caching behavior that changes between major versions and has to be relearned, a rendering
-                            model with enough options that two developers on one project can disagree about which to
-                            use, and a gravitational pull toward one hosting provider that is convenient until you want
-                            to leave. None of those makes it a bad choice. They make it a choice with an ongoing
-                            attention cost, and a team that wants a framework to be settled rather than evolving will
-                            feel that cost every upgrade.
+                            Yes. On 18 December 2026, W3Techs reported Next.js on 4.4% of all websites, and on 6.0% of
+                            the websites whose JavaScript library it can identify. Sanity is far smaller: W3Techs puts it
+                            on less than 0.1% of the websites whose content management system it knows, and it
+                            doesn&apos;t publish a figure below that line, so there&apos;s no trend to quote. W3Techs
+                            updates both numbers daily.
                         </BlogText>
                     </div>
                     <BlogText>
-                        Where that lands for this stack specifically: if your site is content-led and someone will own
-                        the upgrades, the flexibility is the reason you are here and the cost is fair. If nobody will
-                        own them, you are buying a system that decays quietly, and a simpler setup will serve you longer
-                        with less. That is the same judgement the section on when a simpler stack is better makes, and
-                        it is worth making before the build rather than at the first major version bump.
+                        The difference is a hiring and continuity question, not a quality one. Fewer people have used Sanity,
+                        so expect a smaller pool of developers and fewer answers when you search for a problem. If
+                        you&apos;re hiring for it, ask each candidate what they&apos;ve shipped on this stack;{" "}
+                        <Link href="/blog/top-nextjs-agencies-2026" className={sourceLinkClass}>our Next.js agency shortlist</Link>{" "}
+                        lists the other questions worth asking.
                     </BlogText>
 
-                    <BlogHeader id="live-example">A build you can open and check</BlogHeader>
+                    <BlogHeader id="moving-away">Why are people leaving Next.js?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            <a href="https://www.ladies4jesus.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Ladies 4 Jesus</a>{" "}
-                            went live on this stack and is public, so nothing below has to be taken on trust. It runs
-                            Next.js 16 on the App Router with React 19.2 and Tailwind v4, with Sanity v6 as the CMS
-                            and Vercel for hosting. The content model is nine schemas: two singletons for site settings
-                            and one page, and seven document types for devotionals, testimonies, questions, generic
-                            pages, comments, contact messages and content reports.
+                            Our view: three complaints come up most. Caching behavior has changed between major
+                            versions and has to be relearned, the rendering options are wide enough that two developers
+                            on one project can disagree, and there&apos;s a pull toward one hosting provider. None of
+                            those makes Next.js a bad choice. They make it one that needs someone to own the upgrades.
+                            If nobody will, a simpler setup will serve you longer.
                         </BlogText>
                     </div>
+
+                    <BlogHeader id="hreflang">Does Sanity automatically generate hreflang tags?</BlogHeader>
                     <BlogText>
-                        Two decisions in it are the ones this article has been describing, and they are worth seeing in
-                        a real project. <strong>The Studio is embedded in the application at <code>/studio</code> rather
-                        than deployed separately</strong>, which means schema changes ship with an ordinary git push and
-                        there is no second deploy step to forget. And <strong>content edits reach the live site in about
-                        sixty seconds through revalidation, with no code deploy at all</strong>. A non-technical
-                        administrator runs the site day to day without a developer in the loop. That is the whole
-                        argument for this pairing, and it either works in practice or it does not.
+                        No. Sanity stores your content and its translations; the Next.js site renders the pages, so the
+                        hreflang tags are written in the Next.js code. Sanity documents field-level and document-level
+                        localization patterns and optional plugins, and Next.js will serve a route per language. The
+                        project still has to decide which document is the translation of which, what happens when one
+                        is missing, how slugs work per language, the hreflang and canonical tags, the sitemaps, who can
+                        edit which language, and how preview and publishing behave for each.
+                    </BlogText>
+
+                    <BlogHeader id="built-on-it">What we built on it</BlogHeader>
+                    <BlogText>
+                        We built these three sites on Next.js and Sanity. In each one, Sanity holds the content the
+                        owner edits, and orders, bookings or uploads sit in another system. Two are independent
+                        clients; Panda Patches is owned by our co-founder Imran, and we label it that way.
+                    </BlogText>
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                        <table className="w-full min-w-[720px] text-left text-sm">
+                            <caption className="sr-only">Three Next.js and Sanity sites built by PandaCodeGen: what Sanity holds, what sits outside it, and who edits</caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th scope="col" className="p-4">Site</th>
+                                    <th scope="col" className="p-4">What Sanity holds</th>
+                                    <th scope="col" className="p-4">What sits outside Sanity</th>
+                                    <th scope="col" className="p-4">Who edits</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                {builds.map((row) => (
+                                    <tr key={row.site}>
+                                        <th scope="row" className="p-4 font-bold">
+                                            <Link href={row.href} className={sourceLinkClass}>{row.site}</Link>
+                                        </th>
+                                        <td className="p-4">{row.inSanity}</td>
+                                        <td className="p-4">{row.outside}</td>
+                                        <td className="p-4">{row.editors}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        How much of Sanity&apos;s Free plan real sites use is measured in our{" "}
+                        <Link href="/blog/sanity-pricing" className={sourceLinkClass}>Sanity Free plan usage data</Link>.
                     </BlogText>
                     <BlogText>
-                        The same tools can serve a community site and an online store.{" "}
-                        <Link href="/work/ladies-4-jesus" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Ladies 4 Jesus</Link>{" "}
-                        is an independent client. Its owner manages nine types of content and reviews five kinds of submissions in Sanity Studio.{" "}
-                        <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Panda Patches</Link>{" "}
-                        uses the same setup to manage product pages for our co-founder Imran’s store. In both cases, the starting point was deciding what the owner needed to change without a developer.
+                        <a href="https://www.ladies4jesus.com" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Ladies 4 Jesus</a>{" "}
+                        is public, so you can check it yourself. Its code, as we checked it on 18 December 2026, runs
+                        Next.js 16 on the App Router with React 19.2, Tailwind CSS 4 and Sanity v6, hosted on Vercel.
+                        Sanity Studio is embedded in the site at <code>/studio</code>, so schema changes ship with the
+                        site&apos;s normal deploy. Its pages refresh from Sanity every 60 seconds, so content edits reach
+                        the live site in about a minute with no code deploy.
                     </BlogText>
                     <BlogText>
-                        The moderation model is worth noting because it is a content-modeling decision rather than a
-                        feature. Five of the seven document types are user-submitted (testimonies, questions,
-                        comments, messages and reports) and each carries a status field, so nothing a visitor
-                        submits <em>appears on the site</em> until it is approved in the Studio. Be precise about what
-                        that does and does not mean, because we were not precise enough here before. The filter controls
-                        what the site renders; it is not access control. Sanity&apos;s own guidance says a filter
-                        &ldquo;selects documents, not queries&rdquo;, and on a public dataset anyone can query the
-                        Content Lake without authorization. Unauthenticated reads do exclude drafts, but an ordinary
-                        document marked pending is not a draft. If submissions must be unreadable rather than merely
-                        unpublished, that is a dataset access decision, not a query one.
+                        Moderation on Ladies 4 Jesus is a content-model decision. Testimonies, comments, contact
+                        messages and content reports each carry a status field, and the site only shows a testimony or
+                        comment once it&apos;s approved in Studio. That status controls what the site shows; it
+                        isn&apos;t access control. Sanity&apos;s own guidance says a filter &ldquo;selects documents,
+                        not queries&rdquo;, and that on a public dataset &ldquo;everyone can query for content in the
+                        dataset without being authorized&rdquo;. Unauthenticated reads exclude drafts, but a document
+                        marked pending isn&apos;t a draft. If submissions must be unreadable, not just hidden, make that
+                        a dataset access decision.
                     </BlogText>
-                    <InsightBox variant="info" label="What we measured, and what it does not prove">
-                        Loaded on August 2, 2026 in headless Chromium 150, one unthrottled run from a single location:
-                        time to first byte (TTFB) 81 ms, 65 requests, 629 KB transferred in total. <strong>Of that, 273 KB is
-                        CSS and fonts and 216 KB is JavaScript</strong>, which is the honest weak spot. The
-                        typography choices on a design-led site cost real bytes, and we are not going to present that as
-                        a performance win. One lab run from one machine is not what visitors experience, and this figure
-                        is a starting point for the site&apos;s own field data rather than a score.
+                    <InsightBox variant="info" label="What we measured on 2 August 2026">
+                        Loaded in headless Chromium, one unthrottled run from one location: time to first byte (TTFB)
+                        81 ms, 65 requests and 629 KB transferred, of which 273 KB was CSS and fonts and 216 KB was
+                        JavaScript. The typography on a design-led site costs real bytes. One lab run isn&apos;t what
+                        visitors experience; the site&apos;s own field data is the better measure.
                     </InsightBox>
                     <BlogText>
-                        Two things it does not yet demonstrate, stated so the example is not read as more than it is.
-                        The site launched recently, so there is no traffic, ranking or conversion history to report and
-                        we will not invent one. And its structured data is currently Organization and WebSite only, so
-                        the article-level schema this site argues for elsewhere is not yet on it. Both are checkable
-                        today by anyone who opens the page source.
+                        Three sites aren&apos;t a sample. They show how we set Sanity up for owners who edit without a
+                        developer, not what your build will cost or how fast it will be.
                     </BlogText>
 
                     <BlogHeader>Content modeling and editorial fit</BlogHeader>
                     <BlogText>
-                        Model reusable business concepts rather than treating every page as an unstructured canvas, and put the rules in the schema itself. Structured content improves consistency and reuse, but an overly abstract model slows editors down, and a page builder can be the better answer when visual composition changes frequently. Fit depends on the operating team, not on a CMS leaderboard.
+                        Model the things your business reuses, such as services, locations, people, evidence and
+                        articles, and put the rules in the schema itself. Structured content keeps pages consistent,
+                        but an overly abstract model slows editors down, and a page builder can suit a team that
+                        rearranges pages visually every week. File-based content can suit a site where developers make
+                        every update.
                     </BlogText>
                     <BlogList
                         items={[
-                            "Model reusable business concepts such as services, locations, people, evidence and articles instead of treating every page as an unstructured canvas.",
                             "Prototype the jobs your editors really do: writing a piece, getting it reviewed, previewing it, scheduling it, translating it, and taking it down.",
-                            "Put the rules in the schema itself: what has to be filled in, how documents reference each other, who owns the slug, how images work, how rich text is stored, and which metadata is mandatory.",
-                            "Check an editor can do the everyday things without calling a developer, and without being handed access they do not need.",
+                            "Put the rules in the schema: what has to be filled in, how documents reference each other, who owns the slug, how images work, how rich text is stored, and which metadata is mandatory.",
+                            "Check an editor can do the everyday things without calling a developer, and without being handed access they don't need.",
                         ]}
                     />
-                    <BlogText>
-                        Structured content can improve consistency and reuse, but an overly abstract model can slow
-                        editors. A page builder can be preferable when visual composition changes frequently. File-based
-                        content can be preferable when developers own every update. Fit depends on the operating team,
-                        not a CMS leaderboard.
-                    </BlogText>
 
-                    <BlogHeader>Localization is a model, not a checkbox</BlogHeader>
+                    <BlogHeader id="cost">What does Sanity cost?</BlogHeader>
                     <BlogText>
-                        Sanity documents field-level and document-level localization patterns and optional plugins.
-                        Next.js will happily serve a route per locale. The project still has to decide which document is
-                        the translation of which, what happens when one is missing, how slugs work per language, the
-                        hreflang and canonical tags, the sitemaps, who is allowed to edit which language, and how
-                        preview and publishing behave for each. Sanity does not automatically create a complete multilingual search implementation.
-                    </BlogText>
-
-                    <BlogHeader>Current Sanity pricing needs careful reading</BlogHeader>
-                    <BlogText>
-                        Sanity&apos;s pricing page, rechecked on 8 October 2026, lists Free at $0 for individuals experimenting or shipping
-                        smaller projects, with up to 20 seats, two permission roles and two public-only datasets. It
-                        lists Growth at $15 per seat per month with up to 50 seats and five roles. Growth does not
-                        raise the dataset count: it is still two, but they can be private rather than public only.
-                        Enterprise is custom-priced.
-                    </BlogText>
-                    <BlogText>
-                        The same table sets limits on how many documents you can hold, how many requests and how much
-                        bandwidth you get, how many assets and webhooks, how many roles, and which features are
-                        included. The document cap is the one most likely to bind first: <strong>10,000 on Free and
-                        25,000 on Growth</strong>, and drafts count toward it. The other meters do not move between
-                        those two plans at all: API requests (250,000/month), API CDN requests (1 million/month),
-                        assets (100 GB) and bandwidth (100 GB) are identical on Free and Growth, and only Growth can
-                        exceed them by paying. Free is not accurately described as covering “most business websites.” Match dataset
-                        privacy, editor roles, document volume, usage, preview, scheduling, security and support needs
-                        to the current plan before estimating cost.
-                    </BlogText>
-                    <BlogText>
-                        The CMS line is only part of the running bill. Our note on{" "}
+                        Sanity has a $0 Free plan with up to 20 seats, two public datasets and 10,000 documents, and
+                        Growth costs $15 per seat a month with private datasets and 25,000 documents. Drafts count toward
+                        the document limit, and the API request, CDN, asset and bandwidth allowances are the same on both
+                        plans. Our{" "}
+                        <Link href="/blog/sanity-pricing" className={sourceLinkClass}>Sanity pricing guide</Link>{" "}
+                        has the full December 2026 table, and{" "}
                         <Link href="/blog/nextjs-hosting-zero-cost" className={sourceLinkClass}>what Next.js hosting actually costs</Link>{" "}
-                        covers the deployment side, and the{" "}
-                        <Link href="/pricing" className={sourceLinkClass}>published planning tiers</Link>{" "}
-                        show where build cost sits alongside it.
+                        covers the other half of the bill.
                     </BlogText>
 
                     <BlogHeader>Security and governance boundaries</BlogHeader>
                     <BlogText>
-                        Two systems means two credential surfaces, and the one that leaks is usually the CMS token rather than the site. Keep write and draft-read tokens server-side under least privilege, verify that a webhook genuinely came from Sanity, and watch for revalidation that failed silently. The last item is the one to settle in writing before the build starts, because it is about who holds the exports and the recovery steps.
+                        Two systems means two sets of credentials, and the one that leaks is usually the CMS token, not
+                        the site. Keep write and draft-read tokens server-side under least privilege, check that each
+                        webhook really came from Sanity, and watch for revalidation that failed without an error.
                     </BlogText>
                     <BlogList
                         items={[
                             "Use separate production and non-production datasets and credentials where the risk model requires it.",
-                            "Keep write and draft-read tokens server-side and apply least privilege.",
-                            "Check that a webhook really came from Sanity, make sure the same one cannot be replayed against you, and watch for revalidation that quietly failed.",
+                            "Make sure an old webhook can't be replayed against you.",
                             "Go through who can see which dataset, who holds which role, which origins are allowed, who can reach preview, and which editor accounts are still active long after someone left.",
                             "Keep the content exports, the schema code, a list of your assets and written recovery steps under whatever ownership you agreed.",
                         ]}
                     />
                     <BlogText>
-                        That last point is the one worth settling in writing before the build starts. Our{" "}
+                        Settle ownership in writing before the build starts. Our{" "}
                         <Link href="/blog/do-you-own-your-website" className={sourceLinkClass}>checklist on website and account ownership</Link>{" "}
                         lists the accounts and records a client should hold in their own name.
                     </BlogText>
 
-                    <BlogHeader>How widely used is this stack, actually</BlogHeader>
+                    <BlogHeader id="alternatives">How does Sanity compare with WordPress, Payload and Contentful?</BlogHeader>
                     <BlogText>
-                        Worth establishing before the comparison sections, because the two halves of this stack are not
-                        in the same position and most writing about it treats them as one thing.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>{finding("nextjs-adoption-2026").statement}.</BlogHighlight> That is a mainstream
-                        framework by any reading. The CMS beside it is not:{" "}
-                        {finding("sanity-adoption-2026").statement}. W3Techs does not publish a figure below that
-                        threshold, so there is no trend to quote either.
-                    </BlogText>
-                    <BlogText>
-                        We are stating this plainly because we build on it and it would be easy not to. Anyone telling
-                        you this stack is surging is describing a feeling rather than a measurement, and{" "}
-                        {finding("sanity-adoption-2026").limitation.charAt(0).toLowerCase() +
-                            finding("sanity-adoption-2026").limitation.slice(1)}
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>What follows from it is a hiring and continuity question, not a quality one.</BlogHighlight>{" "}
-                        A niche CMS means a smaller pool of people who have used it, and a slower answer when you search
-                        for a problem. That is a real cost and it is separate from whether the software is good. If
-                        you will hire for it, ask each candidate what they have shipped on this stack;{" "}
-                        <Link href="/blog/top-nextjs-agencies-2026" className={sourceLinkClass}>our Next.js agency shortlist</Link>{" "}
-                        lists the other questions worth asking. Weigh it
-                        against the thing the next section is about, which is whether the editing experience actually
-                        works for the person who has to use it every week.
-                    </BlogText>
-                    <BlogText>
-                        Both figures were read from W3Techs on {finding("sanity-adoption-2026").verifiedAt}.{" "}
-                        {finding("nextjs-adoption-2026").limitation}
-                    </BlogText>
-
-                    <BlogHeader>Compare alternatives on equivalent requirements</BlogHeader>
-                    <BlogText>
-                        WordPress, Contentful, Payload, Storyblok, Sanity and file-based content have different strengths,
-                        licensing, deployment and operating models. If anyone tells you Sanity is safer, cheaper, faster or more flexible, ask what they compared it
-                        against, on what date, and whether both sides covered the same scope. Judge the plan you would
-                        actually be on and the way it would actually be built. Newer options belong on the same list;{" "}
-                        <Link href="/blog/cloudflare-emdash-wordpress-replacement" className={sourceLinkClass}>our review of Cloudflare&apos;s EmDash CMS</Link>{" "}
-                        applies these questions to one of them.
+                        Compare them on the same requirements, checked on the same day. WordPress, Contentful, Payload,
+                        Storyblok, Sanity and file-based content differ in licensing, hosting and who runs the servers.
+                        If anyone tells you Sanity is safer, cheaper, faster or more flexible, ask what they compared it
+                        against, on what date, and whether both sides covered the same scope.{" "}
+                        <Link href="/blog/cloudflare-emdash-wordpress-replacement" className={sourceLinkClass}>Our review of Cloudflare&apos;s EmDash CMS</Link>{" "}
+                        applies these questions to a newer option.
                     </BlogText>
                     <BlogList
                         items={[
@@ -429,77 +480,56 @@ export default function NextjsSanityStackPage() {
                         ]}
                     />
                     <BlogText>
-                        The WordPress side of that comparison is written up separately in{" "}
-                        <Link href="/blog/wordpress-vs-nextjs" className={sourceLinkClass}>WordPress against Next.js</Link>{" "}
-                        and in{" "}
-                        <Link href="/blog/why-we-chose-nextjs-over-wordpress-2026" className={sourceLinkClass}>the reasoning behind our own stack choice</Link>.
-                        If the current site is already on WordPress, our{" "}
-                        <Link href="/services/wordpress-migration" className={sourceLinkClass}>WordPress migration service</Link>{" "}
-                        page describes how the move is scoped.
+                        For the two most common alternatives, our{" "}
+                        <Link href="/blog/wordpress-vs-nextjs" className={sourceLinkClass}>Next.js vs WordPress comparison</Link>{" "}
+                        covers speed, editing and upkeep, and our{" "}
+                        <Link href="/blog/payload-cms-pricing" className={sourceLinkClass}>Payload CMS pricing guide</Link>{" "}
+                        covers the self-hosted option.
                     </BlogText>
 
-                    <BlogHeader>Two production sites we have shipped on this stack</BlogHeader>
+                    <BlogHeader id="takeover">Which agencies can take over an unfinished Next.js and Sanity site?</BlogHeader>
                     <BlogText>
-                        Everything above is checkable against Sanity&apos;s and Vercel&apos;s own documentation, which
-                        is deliberate. This section is the part that is not: what actually happened when we built on
-                        it. Both projects have a published record, and one of them is founder-affiliated, which is
-                        stated here rather than left for you to work out.
+                        Any agency that has shipped Next.js and Sanity can take one over, if the handover is complete.
+                        Ask the current developer for the items below before anyone new touches the code, and ask each
+                        agency what it has shipped on this stack. The three sites above are builds we started
+                        ourselves, so hold us to the same list.
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Administrator access to the Sanity project, the code repository with the schema, and the hosting account, all in your name.",
+                            "Written down: the tokens, the roles, the datasets, the allowed origins, the webhooks, and which environment each belongs to.",
+                            "How to export content, deploy, monitor and roll back, and who to call.",
+                            "A demonstration of published, draft and preview working, and of what caching and revalidation actually do.",
+                            "One real example of each page type checked for metadata, what actually renders, accessibility and speed.",
+                        ]}
+                    />
+                    <BlogText>
+                        When the build replaces a site that already ranks, add the URL and redirect checks in{" "}
+                        <Link href="/blog/will-migrating-hurt-my-seo" className={sourceLinkClass}>what a migration does to search visibility</Link>{" "}
+                        to the same list.
                     </BlogText>
 
-                    <BlogHeader>Ladies 4 Jesus, an independent client</BlogHeader>
-                    <BlogText>
-                        A community site on Next.js 16 with Sanity, where every visitor submission is moderated before
-                        it appears publicly. The Studio is embedded in the application at <code>/studio</code> rather
-                        than hosted separately, so the owner edits content at the same domain she visits, and edits
-                        reach the live site in about sixty seconds through revalidation with no code deploy.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>
-                            The decision that mattered on this project was the CMS, not the framework.
-                        </BlogHighlight>{" "}
-                        Sanity was chosen because a non-technical owner had to run content, moderation, gallery and
-                        settings without a developer, and she does. That is the requirement most stack comparisons
-                        skip, because it cannot be established from a feature table.
-                    </BlogText>
-                    <BlogText>
-                        One integration detail is worth taking if you are building something similar: video uploads go
-                        to Vercel Blob rather than into the CMS, and a Sanity webhook fires on rejection or deletion to
-                        remove the associated asset. Without that, rejected submissions accumulate in storage
-                        indefinitely and nobody notices until the bill does. The full record is in the{" "}
-                        <Link href="/work/ladies-4-jesus" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">
-                            Ladies 4 Jesus case study
-                        </Link>
-                        .
-                    </BlogText>
+                    <BlogHeader id="who-should-choose">Who should choose Next.js and Sanity</BlogHeader>
+                    <BlogList
+                        items={[
+                            "Your team edits content every week and needs preview, roles and structured content.",
+                            "The site needs features a site builder doesn't offer, such as bookings, a portal or custom integrations.",
+                            "You'll reuse the same content across pages, languages or channels.",
+                            "Someone will own upgrades to both systems after launch.",
+                        ]}
+                    />
 
-                    <BlogHeader>Panda Patches, founder-affiliated and labelled as such</BlogHeader>
+                    <BlogHeader id="simpler">Who should choose something simpler</BlogHeader>
                     <BlogText>
-                        Our co-founder Imran Raza Ladhani owns and runs Panda Patches. His team needs to update product information and prices while customers request quotes and approve artwork.
-                    </BlogText>
-                    <BlogText>
-                        We moved the storefront from WordPress to Next.js. Sanity handles product content, Supabase stores order data and Square handles checkout. That lets the team edit product pages without changing how payments work. Google Search Console showed no ranking losses during the first 30 days after launch. See the{" "}
-                        <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">
-                            Panda Patches project notes
-                        </Link>
-                        .
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>What neither project establishes</BlogHighlight> is what your build will cost or
-                        how fast it will be. Two sites is not a sample, the requirements were ours and our
-                        clients&apos;, and nothing here is a benchmark. It is first-hand experience offered as
-                        experience, which is worth more than a feature comparison and less than a measurement of your
-                        own project.
-                    </BlogText>
-
-                    <BlogHeader>When a simpler stack is better</BlogHeader>
-                    <BlogText>
-                        If your site is small and rarely changes, you may not need a headless CMS at all. The deciding question is not capability but ownership: if nobody will own the two systems and the integration between them, you are buying something that decays quietly, and a simpler setup will serve you longer with less.
+                        If your site is small and rarely changes, you may not need a headless CMS at all. Ownership
+                        decides it more than features: if nobody will own the two systems and the connection between
+                        them, a simpler setup will serve you longer.
                     </BlogText>
                     <BlogList
                         items={[
                             "The site is small, rarely changes and has no non-technical editing requirement.",
-                            "Your team needs to build pages visually, and nobody has shown you the Studio doing that.",
-                            "The budget will not carry two systems, the work to connect them, and someone owning it afterwards.",
+                            "Your team needs to build pages visually, and nobody has shown you Sanity Studio doing that.",
+                            "The budget won't carry two systems, the work to connect them, and someone owning it afterwards.",
                             "The managed platform you already pay for meets your needs on search, speed, integrations, governance and getting your data out.",
                         ]}
                     />
@@ -508,27 +538,7 @@ export default function NextjsSanityStackPage() {
                         <Link href="/blog/how-much-does-a-website-cost" className={sourceLinkClass}>what shapes the cost of a custom website</Link>{" "}
                         and{" "}
                         <Link href="/blog/website-rebuild-cost-2026" className={sourceLinkClass}>what a rebuild involves</Link>{" "}
-                        before committing to two operated systems.
-                    </BlogText>
-
-                    <BlogHeader>Acceptance and handover</BlogHeader>
-                    <BlogText>
-                        Acceptance is a demonstration, not a document. Someone has to show published, draft and preview working, show what caching and revalidation actually do, and walk one real example of each page type through metadata, rendered output, accessibility and performance checks. The handover half is what people forget: tokens, roles, datasets, allowed origins, webhooks, deploy, monitoring, rollback, and who to call.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Approved content schema and editor-task test script.",
-                            "Someone shows you published, draft and preview working, and shows you what caching and revalidation actually do.",
-                            "A real example of each page type checked for metadata, what actually renders, accessibility and speed.",
-                            "Written down: the tokens, the roles, the datasets, the allowed origins, the webhooks, and who owns each environment.",
-                            "Handed to you: how to export, how to deploy, what to monitor, how to roll back, and who to call.",
-                        ]}
-                    />
-                    <BlogText>
-                        When the build replaces a site that already ranks, add the URL and redirect checks set out in{" "}
-                        <Link href="/blog/will-migrating-hurt-my-seo" className={sourceLinkClass}>what a migration does to search visibility</Link>{" "}
-                        to the same acceptance list. To scope a specific content model and locale set, use the{" "}
-                        <Link href="/contact" className={sourceLinkClass}>contact form</Link>.
+                        before committing to two systems.
                     </BlogText>
 
                     <BlogHeader>Primary sources</BlogHeader>
@@ -545,11 +555,15 @@ export default function NextjsSanityStackPage() {
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
                         <h2 className="mb-3 text-3xl font-bold">Book a call with the founders</h2>
+                        <p className="mb-4 max-w-2xl leading-relaxed text-stone-300">
+                            We map your content, what your editors actually do each week, the languages you need, what it
+                            connects to and who should own what. Then we tell you whether Sanity is right or whether
+                            something simpler is.
+                        </p>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            We map your content, what your editors actually have to do each week, the languages you need,
-                            what it connects to and who should own what. Only then do we tell you whether Sanity is
-                            right or whether something simpler is. The proposal carries the current vendor prices and
-                            an acceptance test you can measure.
+                            Websites start at $1,500, and sites with bookings, payments and a staff or customer portal
+                            start at $10,000, paid 30/40/30. If we fail to deliver the signed scope, we refund 100% of the
+                            fees paid for it and start the refund within 4 to 5 business days.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-bold text-white transition hover:bg-cognac/90">
                             Book a 15-min call <ArrowRight className="h-5 w-5" />
