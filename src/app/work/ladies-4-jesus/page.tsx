@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: "Ladies 4 Jesus: A Moderated Community an Owner Runs Alone",
         description:
-            "Nine content types, five moderated submission paths, video upload with automatic cleanup, and a CMS the owner runs without a developer. Build record.",
+            "Ten content types, five moderated submission paths, video upload with automatic cleanup, and a CMS the owner runs without a developer. Build record.",
         type: "article",
         url: canonicalUrl,
         images: [ogImageForPath("/work/ladies-4-jesus")],
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Ladies 4 Jesus: A Moderated Community an Owner Runs Alone",
-        description: "Nine content types, five moderated submission paths, and a CMS the owner runs without a developer.",
+        description: "Ten content types, five moderated submission paths, and a CMS the owner runs without a developer.",
     },
     alternates: { canonical: "/work/ladies-4-jesus" },
 };
@@ -35,7 +35,7 @@ const pageFaqs: { question: string; answer: string }[] = [
     },
     {
         question: "How does the moderation workflow actually work?",
-        answer: "Five of the nine content types are visitor-submitted: testimonies, questions, comments, contact messages, and content reports. Each carries a moderation status and is written to the CMS in a pending state by a server-side route, never directly from the browser. Nothing a visitor submits is rendered publicly until the owner sets it to approved in the Studio. The public queries filter on that status, so an unapproved item cannot appear even by accident.",
+        answer: "Five of the ten content types take visitor submissions: testimonies, questions, comments, contact messages, and content reports. Each is written to the CMS by a server-side route, never directly from the browser. Testimonies, comments, messages and reports carry a moderation status and arrive pending; a question appears only after the owner answers it in the Studio. The public queries filter on the status or the answer, so an unapproved item cannot appear even by accident.",
     },
     {
         question: "What happens to a video when a testimony is rejected or deleted?",
