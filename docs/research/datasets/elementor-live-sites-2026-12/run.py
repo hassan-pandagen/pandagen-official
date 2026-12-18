@@ -4,11 +4,14 @@ Elementor sites. Same method as ../divi-live-sites-2026-12, plus heading and DOM
 Method
 1. Collect site links from Elementor's public "Showcase" blog posts (2018 to 2022, the
    posts listed under elementor.com/blog/category/showcase/).
-2. Keep a site only if its home page HTML still loads /wp-content/plugins/elementor/ today.
-   The first 30 confirmed sites, in alphabetical order of host, are tested.
+2. Keep a site only if its home page HTML still loads /wp-content/plugins/elementor/ today
+   and shows at least 100 words of text (this drops placeholder pages, such as a default
+   WordPress "Hello world" install). The first 30 such sites, in alphabetical order of host,
+   are tested.
 3. From the home page HTML as served (before JavaScript): the Elementor version from the
-   generator meta tag, whether Elementor Pro loads, the number of H1 headings, and how many
-   times the heading outline skips a level going down (for example H2 straight to H4).
+   generator meta tag, whether Elementor Pro loads, the number of H1 headings, how many
+   times the heading outline skips a level going down (for example H2 straight to H4), the
+   number of visible words and the number of links.
 4. Run PageSpeed Insights (mobile, performance) once per home page and record the score,
    LCP, TBT, CLS, DOM element count, JavaScript transfer size and total page weight.
 
@@ -16,9 +19,9 @@ Sites are written to results.csv by ID only. The ID-to-domain map is written to 
 given as the second argument, which must be outside the repository.
 
 Usage: py -3.13 run.py <env-file-with-PAGESPEED-key> <private-map-path>
-E13 has no performance score: PageSpeed could not measure its Speed Index ("Chrome didn't
-collect any screenshots during the page load"), and three re-runs on 18 December 2026 gave the
-same result. Its other metrics are from the first run.
+A site can have no performance score when PageSpeed can't measure one metric. On 18 December
+2026 one site's Speed Index failed on every run with "Chrome didn't collect any screenshots
+during the page load"; its other metrics are kept.
 One run per page, lab data, one date. Showcase sites were picked by Elementor as good
 examples, so this is not a random sample of Elementor sites and not an Elementor benchmark.
 """
@@ -94,6 +97,13 @@ def headings(html):
     return levels.count(1), skips, len(levels)
 
 
+def text_and_links(html):
+    body = re.sub(r"(?is)<(script|style|noscript|template|head)\b.*?</\1>", " ", html)
+    words = len(re.sub(r"<[^>]+>", " ", body).split())
+    links = len(re.findall(r"(?i)<a\b[^>]*\bhref=", body))
+    return words, links
+
+
 def check_elementor(item):
     host, url = item
     try:
@@ -104,9 +114,13 @@ def check_elementor(item):
         return None
     m = re.search(r'(?i)<meta[^>]+name="generator"[^>]+content="Elementor ([0-9][0-9.]*)', html)
     h1, skips, total = headings(html)
+    words, links = text_and_links(html)
+    if words < 100:
+        return None
     return {"host": host, "url": final, "elementor_version": m.group(1) if m else "",
             "elementor_pro": "yes" if "/wp-content/plugins/elementor-pro/" in html else "no",
-            "h1_count": h1, "heading_skips": skips, "headings_total": total}
+            "h1_count": h1, "heading_skips": skips, "headings_total": total,
+            "html_words": words, "html_links": links}
 
 
 def psi(url, key):
@@ -161,6 +175,7 @@ def main():
     with cf.ThreadPoolExecutor(4) as ex:
         done = list(ex.map(one, found))
     fields = ["id", "elementor_version", "elementor_pro", "h1_count", "heading_skips", "headings_total",
+              "html_words", "html_links",
               "lighthouse", "performance_score", "lcp_ms", "tbt_ms", "cls", "dom_elements", "js_kib", "total_kib"]
     with open(os.path.join(HERE, "results.csv"), "w", newline="", encoding="utf-8") as f, \
             open(private_map, "w", newline="", encoding="utf-8") as pm:
@@ -174,7 +189,7 @@ def main():
             n += 1
             sid = "E%02d" % n
             pm.write("%s,%s\n" % (sid, row["url"]))
-            w.writerow({"id": sid, **{k: row[k] for k in fields[1:6]}, **data})
+            w.writerow({"id": sid, **{k: row[k] for k in fields[1:8]}, **data})
     print(n, "rows written")
 
 

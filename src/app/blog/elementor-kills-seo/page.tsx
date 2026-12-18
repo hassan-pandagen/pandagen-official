@@ -185,10 +185,11 @@ export default function ElementorSeoPage() {
                     <BlogHeader id="seo-friendly">Is Elementor SEO friendly?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Yes, for most small business sites. Elementor writes headings, text and links into the
-                            HTML the server sends, so Google can read them without running JavaScript: all 30 live Elementor sites we tested sent their headings in the first HTML.
-                            Yoast SEO and Rank Math both work inside the Elementor editor, so titles, descriptions and
-                            schema are set the same way as on any WordPress site. Whether a particular Elementor site is
+                            Yes, it can be. Elementor builds its pages on the server, so headings and links reach Google
+                            in the first HTML without running JavaScript: in our sample (18 December 2026), all 30 live
+                            Elementor home pages sent both. Yoast SEO says it works inside Elementor&apos;s editor and Rank
+                            Math lists a native Elementor integration, so titles, descriptions and schema are set the same
+                            way as on any WordPress site. Whether a particular Elementor site is
                             good for SEO depends on what its templates ship, which is what the checks below test.
                         </BlogText>
                     </div>
@@ -230,7 +231,7 @@ export default function ElementorSeoPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-3 font-semibold">1. One H1, no skipped levels</td><td className="p-3">In Chrome DevTools, run document.querySelectorAll(&apos;h1,h2,h3,h4,h5,h6&apos;) and read the tags in order</td><td className="p-3">The HTML Tag setting on each Heading widget; restyle the size with CSS</td></tr>
                                 <tr><td className="p-3 font-semibold">2. Content in the first HTML</td><td className="p-3">View the page source (Ctrl+U) and search for a sentence and a link from the page</td><td className="p-3">Move text out of sliders, tabs or widgets that load it after the page opens</td></tr>
-                                <tr><td className="p-3 font-semibold">3. SEO plugin active in the editor</td><td className="p-3">Open the page in Elementor and look for the Yoast SEO or Rank Math panel</td><td className="p-3">Set the title, description and schema there, page by page</td></tr>
+                                <tr><td className="p-3 font-semibold">3. SEO plugin active in the editor</td><td className="p-3">Open the page in Elementor and look for your SEO plugin&apos;s panel</td><td className="p-3">Set the title, description and schema there or on the WordPress edit screen, page by page</td></tr>
                                 <tr><td className="p-3 font-semibold">4. Element count by template</td><td className="p-3">Run document.querySelectorAll(&apos;*&apos;).length on each template</td><td className="p-3">Flatten nested containers and drop wrapper widgets</td></tr>
                                 <tr><td className="p-3 font-semibold">5. Builder files on pages that don&apos;t use them</td><td className="p-3">Load a plain text page with the DevTools Network panel open</td><td className="p-3">Elementor&apos;s performance features; remove unused add-on packs</td></tr>
                                 <tr><td className="p-3 font-semibold">6. Elementor Pro version</td><td className="p-3">Plugins screen: 4.2.2 or later</td><td className="p-3">Update; 4.2.2 fixed a critical file upload flaw on 19 August 2026</td></tr>
@@ -248,7 +249,7 @@ export default function ElementorSeoPage() {
                     {/* 18 Dec 2026: first-party scan. Raw rows and script: docs/research/datasets/elementor-live-sites-2026-12/. Sites by ID only. */}
                     <div data-speakable="true">
                         <BlogText>
-                            Only 10 of the 30 live Elementor sites we tested had a clean heading outline: one H1 and no skipped levels. Eight had no H1 at all, five had more than one, and 14 skipped a level somewhere. Speed varied more than structure: the median mobile score was 69, but 8 of the 29 sites that returned a score reached 90 or more.
+                            In our sample (18 December 2026), only 9 of the 30 live Elementor home pages had a clean heading outline: one H1 and no skipped levels. Eight had no H1 at all, six had more than one, and 15 skipped a level somewhere. Speed varied more than structure: the median mobile score was 69, and 7 of the 29 sites that returned a score reached 90 or more.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Elementor sample results">
@@ -257,29 +258,32 @@ export default function ElementorSeoPage() {
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
                                     <th scope="col" className="p-3 font-bold">What we measured</th>
-                                    <th scope="col" className="p-3 font-bold">Result (30 home pages)</th>
+                                    <th scope="col" className="p-3 font-bold">Result (30 home pages, 18 Dec 2026)</th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-3 font-semibold">Mobile performance score</td><td className="p-3">Median 69; 8 of 29 scored 90 or more, 4 scored under 50 (PageSpeed couldn&apos;t score one site because it couldn&apos;t measure its Speed Index)</td></tr>
-                                <tr><td className="p-3 font-semibold">Largest Contentful Paint (lab)</td><td className="p-3">Median 5.0 seconds; 5 of 30 at 2.5 seconds or faster</td></tr>
-                                <tr><td className="p-3 font-semibold">Total Blocking Time (lab)</td><td className="p-3">Median 88 ms</td></tr>
-                                <tr><td className="p-3 font-semibold">Cumulative Layout Shift (lab)</td><td className="p-3">Median 0.002; 4 of 30 above 0.1</td></tr>
-                                <tr><td className="p-3 font-semibold">Page elements (DOM)</td><td className="p-3">Median 779; from 66 to 3,068</td></tr>
-                                <tr><td className="p-3 font-semibold">JavaScript transferred</td><td className="p-3">Median 504 KiB</td></tr>
-                                <tr><td className="p-3 font-semibold">Total page weight</td><td className="p-3">Median 3.8 MB; from 0.1 MB to 36 MB</td></tr>
+                                <tr><td className="p-3 font-semibold">Mobile performance score</td><td className="p-3">Median 69; 7 of 29 scored 90 or more, 4 scored under 50 (PageSpeed couldn&apos;t score one site because it couldn&apos;t measure its Speed Index)</td></tr>
+                                <tr><td className="p-3 font-semibold">Largest Contentful Paint (lab)</td><td className="p-3">Median 4.9 seconds; 6 of 30 at 2.5 seconds or faster</td></tr>
+                                <tr><td className="p-3 font-semibold">Total Blocking Time (lab)</td><td className="p-3">Median 114 ms</td></tr>
+                                <tr><td className="p-3 font-semibold">Cumulative Layout Shift (lab)</td><td className="p-3">Median 0.0015; 2 of 30 above 0.1</td></tr>
+                                <tr><td className="p-3 font-semibold">Page elements (DOM)</td><td className="p-3">Median 956; from 194 to 3,240</td></tr>
+                                <tr><td className="p-3 font-semibold">JavaScript transferred</td><td className="p-3">Median 715 KiB</td></tr>
+                                <tr><td className="p-3 font-semibold">Total page weight</td><td className="p-3">Median 3.5 MiB; from 0.2 MiB to 36.2 MiB</td></tr>
                                 <tr><td className="p-3 font-semibold">Headings in the HTML the server sends</td><td className="p-3">30 of 30</td></tr>
-                                <tr><td className="p-3 font-semibold">Exactly one H1</td><td className="p-3">17 of 30 (8 had none, 5 had more than one)</td></tr>
-                                <tr><td className="p-3 font-semibold">Skipped a heading level at least once</td><td className="p-3">14 of 30</td></tr>
-                                <tr><td className="p-3 font-semibold">One H1 and no skipped levels</td><td className="p-3">10 of 30</td></tr>
+                                <tr><td className="p-3 font-semibold">Links in the HTML the server sends</td><td className="p-3">30 of 30</td></tr>
+                                <tr><td className="p-3 font-semibold">Exactly one H1</td><td className="p-3">16 of 30 (8 had none, 6 had more than one)</td></tr>
+                                <tr><td className="p-3 font-semibold">Skipped a heading level at least once</td><td className="p-3">15 of 30</td></tr>
+                                <tr><td className="p-3 font-semibold">One H1 and no skipped levels</td><td className="p-3">9 of 30</td></tr>
                                 <tr><td className="p-3 font-semibold">Elementor Pro loaded</td><td className="p-3">28 of 30</td></tr>
+                                <tr><td className="p-3 font-semibold">Elementor version (generator tag)</td><td className="p-3">3.20 to 4.4; 5 sites didn&apos;t show one</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
                         How we picked them: we took the sites linked from Elementor&apos;s own showcase blog posts
                         (2018 to 2022) and kept the first 30, in alphabetical order, whose home page still loads
-                        Elementor today. On 18 December 2026 we read each home page&apos;s HTML as the server sends it,
+                        Elementor and shows at least 100 words, which leaves out placeholder pages such as a default
+                        WordPress install. On 18 December 2026 we read each home page&apos;s HTML as the server sends it,
                         then ran Google PageSpeed Insights once on mobile (Lighthouse 13.8.0).
                     </BlogText>
                     <BlogText>
@@ -300,7 +304,7 @@ export default function ElementorSeoPage() {
                             <BlogHighlight>broken heading hierarchy</BlogHighlight>. In a visual editor you choose a
                             heading by how large it looks, so a designer who wants smaller text picks H4, and the page
                             ships with an outline that reads H1, then H4, then H2. The page looks right and its
-                            structure is wrong. On the 30 live Elementor sites we tested, only 10 had one H1 and no skipped levels.
+                            structure is wrong. In our sample (18 December 2026), only 9 of 30 live Elementor home pages had one H1 and no skipped levels.
                         </BlogText>
                     </div>
                     <BlogText>
@@ -309,16 +313,13 @@ export default function ElementorSeoPage() {
                         by changing the HTML Tag setting on the Heading widget and restyling the size with CSS, not by
                         picking the tag that gives the size you wanted. It&apos;s free, it doesn&apos;t touch the theme,
                         and it&apos;s a workflow habit, so name it before any rebuild or it comes along to the new site.
-                        Lighthouse&apos;s experimental{" "}
-                        <Link href="/blog/agentic-browsing-pagespeed-score" className={sourceLinkClass}>Agentic Browsing check</Link>{" "}
-                        reads the accessibility tree, not heading order, so it won&apos;t catch this one.
                     </BlogText>
 
                     <BlogHeader id="core-web-vitals">Does Elementor affect Core Web Vitals?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             It can, because every Elementor page carries builder markup, CSS and scripts, but your
-                            images, plugins, fonts, hosting and third-party scripts usually matter as much. On the 30 live Elementor sites we tested, the median mobile Largest Contentful Paint was 5.0 seconds in the lab, yet 8 of 29 still scored 90 or more, so a fast Elementor site is possible.
+                            images, plugins, fonts, hosting and third-party scripts usually matter as much. In our sample (18 December 2026), the median mobile Largest Contentful Paint on 30 live Elementor home pages was 4.9 seconds in the lab, and 7 of the 29 that returned a score reached 90 or more.
                             Judge your own pages on real-user data in Search Console, not on a lab score.
                         </BlogText>
                     </div>
@@ -333,6 +334,11 @@ export default function ElementorSeoPage() {
                     </BlogText>
 
                     <BlogHeader id="optimize">Optimize in place before you rebuild</BlogHeader>
+                    <BlogText>
+                        Elementor adds work in a few predictable places: builder files loaded on pages that don&apos;t
+                        use the widgets, CSS written per element, wrapper markup for every section and widget, and
+                        add-on packs that bring their own files. Most of that is a setting, not a migration.
+                    </BlogText>
                     <figure className="my-10 overflow-hidden rounded-xl border border-stone-200 bg-stone-50">
                         <Image src="/blog-images/elementor-editor-official.png" alt="Elementor editor with its widget panel, top bar and editing canvas" width={993} height={773} sizes="(min-width: 768px) 640px, 90vw" className="h-auto w-full" />
                         <figcaption className="px-4 py-3 text-xs leading-relaxed text-stone-600">
@@ -340,9 +346,6 @@ export default function ElementorSeoPage() {
                         </figcaption>
                     </figure>
                     <BlogText>
-                        Elementor adds work in a few predictable places: builder files loaded on pages that don&apos;t
-                        use the widgets, CSS written per element, wrapper markup for every section and widget, and
-                        add-on packs that bring their own files. Most of that is a setting, not a migration.
                         Elementor&apos;s help page on performance features (last updated November 19, 2026) lists three
                         stable options in its Performance tab: optimized image loading, optimized Gutenberg loading and
                         lazy-loaded background images. Optimized control loading and element caching are still marked
@@ -424,6 +427,7 @@ export default function ElementorSeoPage() {
                         <li><a href="https://elementor.com/help/what-are-performance-experiments/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Elementor: improve performance features (last updated November 19, 2026)</a></li>
                         <li><a href="https://wordpress.org/plugins/wordpress-seo/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Yoast SEO on WordPress.org (Elementor integration), read December 18, 2026</a></li>
                         <li><a href="https://wordpress.org/plugins/seo-by-rank-math/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Rank Math SEO on WordPress.org (Elementor integration), read December 18, 2026</a></li>
+                        <li><a href="https://www.wordfence.com/blog/2026/09/attackers-actively-exploiting-critical-vulnerability-in-elementor-pro-plugin/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Wordfence: attackers exploiting the Elementor Pro file upload flaw (CVE-2026-32475)</a></li>
                         <li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Google Search Central: Core Web Vitals</a></li>
                         <li><a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Google Search Central: page experience</a></li>
                     </ul>

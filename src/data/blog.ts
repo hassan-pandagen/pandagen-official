@@ -2156,10 +2156,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "elementor-kills-seo",
-    cardStat: "10 of 30",
+    cardStat: "9 of 30",
     cardStatLabel: "Live Elementor sites with a clean heading outline",
     title: "Elementor SEO (2026): Does It Hurt Rankings, and What to Fix",
-    excerpt: "Elementor isn't bad for SEO by itself. Only 10 of 30 live Elementor sites we tested had a clean heading outline. The six checks to run and where to fix each.",
+    excerpt: "Elementor isn't bad for SEO by itself. Only 9 of 30 live Elementor home pages we tested had a clean heading outline. The six checks to run and where to fix each.",
     category: "Performance",
     readTime: "9 min",
     date: "Mar 10",
