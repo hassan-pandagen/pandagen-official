@@ -49,7 +49,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 9. top-custom-web-development-agencies-usa-2026: done 12 Dec (shortlist + alternatives, 8 entries rechecked)
 10. meta-conversions-api-setup-cost: done 13 Dec (consultant-first, Meta facts reread, 6 FAQs)
 11. shopify-headless: done 14 Dec
-12. elementor-kills-seo: in progress 18 Dec (tothbot package sent)
+12. elementor-kills-seo: done 18 Dec (30-site dataset, six-check table, retitled to "Elementor SEO")
 13. webflow-user-accounts-sunset-date-2026 (check dates aren't stale)
 14. how-to-fix-slow-wordpress: done 16 Dec
 15. shopify-dawn-theme-slow: done 16 Dec
@@ -58,7 +58,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 
 Order: real search volume first (seodata US, 18 Dec), then Search Console impressions (90 days to 16 Dec, impressions / clicks). The first three: elementor-kills-seo ("elementor seo" cluster about 600/month, position 32), webflow-user-accounts-sunset-date-2026 (90 to 140/month, position 8), wordpress-vs-nextjs (about 190/month, position 15 to 17). pagepro-alternatives rechecked 18 Dec: every "alternatives" query on the site stopped on 20 Nov and none has measurable volume, so it stays parked (recheck 23 Dec as planned).
 
-1. [ ] elementor-kills-seo (193 / 3)
+1. [x] elementor-kills-seo (193 / 3)
 2. [ ] webflow-user-accounts-sunset-date-2026 (213 / 0)
 3. [ ] wordpress-vs-nextjs (193 / 1)
 4. [ ] pagepro-alternatives (471 / 0)

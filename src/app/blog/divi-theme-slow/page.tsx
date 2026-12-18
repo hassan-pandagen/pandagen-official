@@ -461,7 +461,9 @@ export default function DiviThemeSlowPage() {
                         37 examples and not as a Divi average. We don&apos;t name the sites. You can read{" "}
                         <a href="https://github.com/hassan-pandagen/pandagen-official/blob/main/docs/research/datasets/divi-live-sites-2026-12/results.csv" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>the result rows</a>{" "}
                         and{" "}
-                        <a href="https://github.com/hassan-pandagen/pandagen-official/blob/main/docs/research/datasets/divi-live-sites-2026-12/run.py" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>the script</a>.
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/blob/main/docs/research/datasets/divi-live-sites-2026-12/run.py" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>the script</a>. We ran the same kind of scan on 30 live Elementor sites,
+                        with a heading check added, for our{" "}
+                        <Link href="/blog/elementor-kills-seo" className={sourceLinkClass}>Elementor SEO</Link>{" "}guide.
                     </BlogText>
                     <BlogText>
                         What it means for you: layout shift and oversized images were the problems PageSpeed

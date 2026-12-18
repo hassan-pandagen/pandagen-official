@@ -312,8 +312,8 @@ export default function SlowWordPressGuide() {
                         assets, cron and external requests, then disable or replace one suspect at a time and repeat the
                         same test. Preserve required security, accessibility, commerce and editorial behavior. The
                         patterns, scorecard and consolidation table below show what to look for.
-                        Page builders deserve a test of their own, covered in{" "}
-                        <Link href="/blog/elementor-kills-seo" className={inlineLinkClass}>how Elementor affects SEO</Link> and{" "}
+                        Page builders deserve a test of their own, covered in our{" "}
+                        <Link href="/blog/elementor-kills-seo" className={inlineLinkClass}>Elementor SEO</Link>{" "}guide and in{" "}
                         <Link href="/blog/divi-theme-slow" className={inlineLinkClass}>how the Divi theme affects page speed</Link>.
                     </BlogText>
                     <BlogText>

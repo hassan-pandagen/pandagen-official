@@ -190,6 +190,18 @@ export const datasets: DatasetEntry[] = [
         format: "text/csv",
         keywords: ["agentic browsing", "PageSpeed Insights", "AI agents"],
     },
+    {
+        folder: "elementor-live-sites-2026-12",
+        posts: ["elementor-kills-seo"],
+        name: "Heading structure and PageSpeed results on 30 live Elementor sites (18 December 2026)",
+        description: "Home pages of 30 live sites linked from Elementor's showcase blog posts (2018 to 2022) that still load Elementor, read on 18 December 2026. From the server HTML: H1 count and skipped heading levels (10 of 30 had one H1 and no skipped levels). From PageSpeed Insights (Lighthouse 13.8.0, mobile, one run): performance score (median 69 of the 29 that returned one), LCP, TBT, CLS, DOM elements, JavaScript and total page weight. Sites are numbered, not named. Includes the run script.",
+        collected: "2026-12-18",
+        variableMeasured: "H1 count, skipped heading levels, mobile performance score, LCP, TBT, CLS, DOM elements, JavaScript and page weight per home page",
+        measurementTechnique: "Server HTML read by script; PageSpeed Insights API v5, performance category, mobile strategy, one run per page",
+        file: "results.csv",
+        format: "text/csv",
+        keywords: ["Elementor", "SEO", "heading structure", "PageSpeed Insights"],
+    },
 ];
 
 export function datasetSchemas(postId: string) {
