@@ -2,7 +2,7 @@
 
 Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's customer test) and freshness, using real Search Console searches. Posts change one at a time, after the tothbot review and owner approval; nothing is deleted from ranking pages.
 
-## Status: where we are (updated 9 Dec 2026)
+## Status: where we are (updated 18 Dec 2026)
 
 **Rule: posts marked Done are locked.** Don't rework them again until their check-back date. The only edits allowed before then are fact rechecks the spec guard flags (prices, dates) or a change the owner asks for. Details of each change are in `article-checkpoints-log.md`.
 
@@ -48,11 +48,51 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 8. webflow-migration-cost: done 12 Dec (both directions; owns "webflow migration cost")
 9. top-custom-web-development-agencies-usa-2026: done 12 Dec (shortlist + alternatives, 8 entries rechecked)
 10. meta-conversions-api-setup-cost: done 13 Dec (consultant-first, Meta facts reread, 6 FAQs)
-11. shopify-headless
-12. elementor-kills-seo
+11. shopify-headless: done 14 Dec
+12. elementor-kills-seo: in progress 18 Dec (tothbot package sent)
 13. webflow-user-accounts-sunset-date-2026 (check dates aren't stale)
-14. how-to-fix-slow-wordpress
-15. shopify-dawn-theme-slow
+14. how-to-fix-slow-wordpress: done 16 Dec
+15. shopify-dawn-theme-slow: done 16 Dec
+
+**Where we are, 18 Dec 2026.** 88 posts in src/data/blog.ts; 55 have a review section in article-checkpoints-log.md (Part 1, batches 1 to 4, and the reviews from 15 to 18 Dec). New this week: website-migration-checklist and website-rfp-template. **33 to go**, about mid-January at 2 to 3 a day.
+
+Order: real search volume first (seodata US, 18 Dec), then Search Console impressions (90 days to 16 Dec, impressions / clicks). The first three: elementor-kills-seo ("elementor seo" cluster about 600/month, position 32), webflow-user-accounts-sunset-date-2026 (90 to 140/month, position 8), wordpress-vs-nextjs (about 190/month, position 15 to 17). pagepro-alternatives rechecked 18 Dec: every "alternatives" query on the site stopped on 20 Nov and none has measurable volume, so it stays parked (recheck 23 Dec as planned).
+
+1. [ ] elementor-kills-seo (193 / 3)
+2. [ ] webflow-user-accounts-sunset-date-2026 (213 / 0)
+3. [ ] wordpress-vs-nextjs (193 / 1)
+4. [ ] pagepro-alternatives (471 / 0)
+5. [ ] nextjs-sanity-stack (260 / 3)
+6. [ ] how-website-speed-affects-seo (162 / 0)
+7. [ ] wordpress-traffic-drop-speed (162 / 0)
+8. [ ] ai-built-website-checklist (108 / 7)
+9. [ ] for-agencies-offer-custom-web-development (98 / 0)
+10. [ ] website-portability (93 / 1)
+11. [ ] gohighlevel-vs-wordpress (88 / 0)
+12. [ ] lovable-site-not-showing-on-google (76 / 0)
+13. [ ] wordpress-migration-cost (58 / 0)
+14. [ ] woocommerce-low-conversion-rate (54 / 0)
+15. [ ] how-to-speed-up-your-website (51 / 0)
+16. [ ] what-is-llms-txt (41 / 0)
+17. [ ] google-universal-commerce-protocol-what-it-means-for-your-store (38 / 0)
+18. [ ] which-website-builders-can-go-headless (38 / 0)
+19. [ ] shopify-plus-still-slow (37 / 0)
+20. [ ] website-developer-agency (27 / 0)
+21. [ ] aeo-playbook-built-into-every-website (27 / 0)
+22. [ ] google-algorithm-updates (23 / 0)
+23. [ ] ai-referral-revenue-2026 (17 / 0)
+24. [ ] woocommerce-migration-cost (16 / 0)
+25. [ ] web-accessibility-glossary (14 / 0)
+26. [ ] how-much-does-a-website-cost (13 / 0)
+27. [ ] do-you-own-your-website (12 / 0)
+28. [ ] web-accessibility-statistics-2026 (8 / 0)
+29. [ ] why-we-chose-nextjs-over-wordpress-2026 (7 / 0)
+30. [ ] is-it-cheaper-to-build-your-own-website (5 / 0)
+31. [ ] core-web-vitals-explained (4 / 0)
+32. [ ] cms-market-share-2026 (4 / 0)
+33. [ ] ai-search-visibility-tracking (3 / 0)
+
+After the last post: let Google recrawl through December and January (request indexing for each pushed post; judge nothing before its 28-day check). Then a full Screaming Frog crawl (180 URLs in the sitemap, under the free 500-URL limit): broken links, redirect chains, missing or duplicate titles and descriptions, canonicals, orphan pages, heavy images. Fix, push, resubmit the sitemap. Measure in February and March against each post's baseline.
 
 **Does first-party data help? (set 11 Dec, judge at the 90-day checks)**
 - The test: compare pages that gained our own data with pages that only got rewrites, on the queries each one targeted, over equal 90-day windows. Pages with data: will-migrating-hurt-my-seo (123-URL test), wordpress-ai-security-risk-2026 (AI Engine count), leaving-webflow-2026 (outage count), cloudflare-emdash-wordpress-replacement, what-is-headless-commerce. One page proves nothing, so look for a pattern across several.
