@@ -17,9 +17,9 @@ const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalB
 const postId = "webflow-user-accounts-sunset-date-2026";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "Webflow User Accounts Sunset: January 29, 2026 Recovery Guide";
+const title = "Webflow User Accounts Discontinued: How to Replace Memberships";
 const description =
-    "Webflow sunset User Accounts on January 29, 2026. What stopped, what Webflow says about data, gated content and subscriptions, and how to scope a replacement.";
+    "Webflow discontinued User Accounts (Memberships) on January 29, 2026. What to check now: logins, gates, User pages, redirects and Stripe, and how to replace memberships.";
 
 export const dynamic = "force-static";
 
@@ -30,7 +30,11 @@ export const metadata: Metadata = {
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     keywords: [
         "Webflow User Accounts sunset",
+        "Webflow User Accounts discontinued",
         "Webflow Memberships discontinued",
+        "Webflow membership",
+        "Webflow membership site",
+        "Memberstack Webflow",
         "Webflow member migration",
         "Webflow User Accounts January 29 2026",
         "replace Webflow User Accounts",
@@ -40,7 +44,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-22",
-        modifiedTime: "2026-11-09",
+        modifiedTime: "2026-12-18",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/webflow-user-accounts-sunset-date-2026")],
@@ -49,8 +53,10 @@ export const metadata: Metadata = {
 };
 
 const sources = [
-    { name: "Webflow User Accounts sunset", url: "https://help.webflow.com/hc/en-us/articles/36046006227731-User-Accounts-sunset" },
-    { name: "Webflow deprecation announcement", url: "https://webflow.com/updates/deprecating-logic-and-user-accounts" },
+    { name: "Webflow: User Accounts sunset (updated November 25, 2026)", url: "https://help.webflow.com/hc/en-us/articles/36046006227731-User-Accounts-sunset" },
+    { name: "Webflow: deprecating Logic and User Accounts (December 11, 2024)", url: "https://webflow.com/updates/deprecating-logic-and-user-accounts" },
+    { name: "Outseta: Webflow User Accounts migration offer, read December 18, 2026", url: "https://www.outseta.com/webflow-user-accounts-migration" },
+    { name: "Memberstack: migrate from Webflow User Accounts, read December 18, 2026", url: "https://www.memberstack.com/migrate-from-webflow-user-accounts" },
     { name: "Historical Webflow user-account export instructions", url: "https://help.webflow.com/hc/en-us/articles/33961370848275-Import-export-user-accounts" },
     { name: "Webflow Logic sunset", url: "https://help.webflow.com/hc/en-us/articles/36045959707667-Logic-sunset" },
     { name: "Webflow code export limitations", url: "https://help.webflow.com/hc/en-us/articles/33961386739347-How-do-I-export-my-Webflow-site-code" },
@@ -66,7 +72,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/webflow-user-accounts-sunset-date-2026"),
             description,
             datePublished: "2026-04-22",
-            dateModified: "2026-11-09",
+            dateModified: "2026-12-18",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -86,8 +92,7 @@ const articleSchema = {
                 { "@type": "Thing", name: "Content management system", sameAs: ["https://en.wikipedia.org/wiki/Content_management_system"] },
                 { "@type": "Thing", name: "Website migration", sameAs: ["https://en.wikipedia.org/wiki/Data_migration"] },
             ],
-            wordCount: 3039,
-            timeRequired: "PT14M",
+            timeRequired: "PT12M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
         },
@@ -100,7 +105,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-04-22",
-            dateModified: "2026-11-09",
+            dateModified: "2026-12-18",
             breadcrumb: { "@id": "https://www.pandacodegen.com/blog/webflow-user-accounts-sunset-date-2026#breadcrumb" },
             inLanguage: "en-US",
         },
@@ -134,17 +139,17 @@ export default function WebflowUserAccountsSunsetPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Webflow migration</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Webflow User Accounts Sunset: <span className="italic text-cognac">Recovery After January 29, 2026</span>
+                            Webflow User Accounts Discontinued: <span className="italic text-cognac">What to Check and How to Replace Memberships</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Webflow User Accounts is gone. For sites that had not migrated, Webflow removed access to
-                            your account data, account pages turned into static pages, anything you had behind a
-                            members-only gate became public, User Accounts sign-in stopped working, and Stripe subscriptions that
-                            qualified kept running. Start by working out what you actually had, not by picking a
-                            replacement.
+                            Yes, Webflow discontinued User Accounts, its built-in membership feature, on January 29,
+                            2026. Members can no longer log in, visitors can&apos;t sign up, and Webflow didn&apos;t move the
+                            account data into the CMS. For memberships, Webflow points to partner apps such as Outseta
+                            and Memberstack. If you&apos;re still cleaning up, check your login pages, your gates and your
+                            Stripe subscriptions.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed November 9, 2026 against Webflow&apos;s current help center, feature sunsets page and product updates. The January 29, 2026 date has not changed.
+                            Reviewed December 18, 2026 against Webflow&apos;s User Accounts sunset article (updated November 25, 2026), Webflow&apos;s December 11, 2024 announcement, and the Outseta and Memberstack migration pages.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -155,24 +160,51 @@ export default function WebflowUserAccountsSunsetPage() {
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="webflow-user-accounts-sunset-date-2026" published="2026-04-22" readTime="14 min read" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">Verified status</h2>
+                        <h2 className="mb-4 text-2xl font-bold text-charcoal">Key dates</h2>
                         <BlogList
                             items={[
-                                "Webflow announced the sunset on December 11, 2024, in the same update as Webflow Logic.",
-                                "The feature was originally released as Webflow Memberships; both names describe the same product.",
-                                "New sites could no longer enable User Accounts after January 31, 2025.",
-                                "User Accounts functionality, dedicated APIs and webhooks ended January 29, 2026.",
-                                "For sites still using it, Webflow says account data was not migrated to the CMS.",
-                                "Webflow recommended Outseta, Memberstack or another ecosystem provider, not one mandatory replacement.",
+                                "December 11, 2024: Webflow announced the sunset, in the same update as Webflow Logic.",
+                                "January 31, 2025: the last day Webflow customers could enable User Accounts on a site.",
+                                "June 27, 2025: Webflow Logic, the native automation tool, ended.",
+                                "January 29, 2026: User Accounts, originally called Memberships, ended, along with its APIs and webhooks.",
                             ]}
                         />
                     </section>
 
-                    <InsightBox variant="warning" label="Check these three things first">
-                        On a site that still relied on Webflow User Accounts, test a member login, open formerly gated
-                        pages while logged out, and match active Stripe subscriptions to working access. Protect
-                        exposed content and contact affected paying members before treating this as a design project.
-                    </InsightBox>
+                    <BlogHeader id="check-first">What to check first</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Six things changed on sites that still used User Accounts. The middle column is what
+                            Webflow&apos;s sunset article says (updated November 25, 2026, read December 18, 2026). The
+                            last column is what to test on your own site.
+                        </BlogText>
+                    </div>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="What to check after the Webflow User Accounts sunset">
+                        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+                            <caption className="sr-only">What changed when Webflow retired User Accounts, and what to check on your site</caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th scope="col" className="p-3 font-bold">Area</th>
+                                    <th scope="col" className="p-3 font-bold">What Webflow says</th>
+                                    <th scope="col" className="p-3 font-bold">What to check</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-3 font-semibold">Login and sign-up</td><td className="p-3">Site visitors can no longer sign up or log in</td><td className="p-3">Where /log-in and /sign-up send people today</td></tr>
+                                <tr><td className="p-3 font-semibold">Account data</td><td className="p-3">No longer accessible, and not migrated to the CMS</td><td className="p-3">Old CSV exports, Stripe, your CRM and your email platform</td></tr>
+                                <tr><td className="p-3 font-semibold">Gates</td><td className="p-3">Existing gates may still restrict content on the published site</td><td className="p-3">Every formerly gated page, opened logged out on the live site</td></tr>
+                                <tr><td className="p-3 font-semibold">User pages</td><td className="p-3">Stay in the Pages panel; can&apos;t be deleted, only redirected</td><td className="p-3">A 301 redirect for each one (steps below)</td></tr>
+                                <tr><td className="p-3 font-semibold">Stripe</td><td className="p-3">Paid subscriptions (Webflow Ecommerce) stay in your Stripe account and subscribers keep being charged</td><td className="p-3">Each active subscriber against working access</td></tr>
+                                <tr><td className="p-3 font-semibold">APIs and webhooks</td><td className="p-3">Retired</td><td className="p-3">Every integration that read member data or received member events</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        To match Stripe subscribers to access, use our{" "}
+                        <a href="/resources/webflow-member-reconciliation.csv" download className={sourceLinkClass}>member reconciliation worksheet (CSV)</a>:
+                        one row per subscriber, with what they pay for, whether they can get in today, where you found
+                        the record and what you&apos;ll do about it.
+                    </BlogText>
 
                     <div className="my-8 grid gap-4 sm:grid-cols-4">
                         {[
@@ -189,41 +221,23 @@ export default function WebflowUserAccountsSunsetPage() {
                         ))}
                     </div>
 
-                    <BlogHeader>What happened on January 29, 2026</BlogHeader>
-                    <BlogText>
-                        Webflow&apos;s
-                        {" "}<a href="https://help.webflow.com/hc/en-us/articles/36046006227731-User-Accounts-sunset" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>official sunset article</a>
-                        {" "}says User Accounts functionality became unavailable, its dedicated APIs and webhooks
-                        stopped, and no new or existing site could add it. This is a completed product change, not a
-                        forecast.
-                    </BlogText>
-
-                    <BlogHeader>What was affected on unmigrated sites</BlogHeader>
+                    <BlogHeader id="discontinued">Are Webflow User Accounts discontinued?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Five things stopped at once, and all five are stated in Webflow&apos;s own sunset article rather than inferred. The first one decides your recovery options: Webflow did not move account data into the CMS, so whatever was not exported before the date is not sitting inside Webflow waiting to be found.
+                            Yes. Webflow&apos;s{" "}
+                            <a href="https://help.webflow.com/hc/en-us/articles/36046006227731-User-Accounts-sunset" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>sunset article</a>{" "}
+                            says it retired User Accounts on January 29, 2026: you can&apos;t add it to a site or manage
+                            accounts in the Designer, visitors can&apos;t sign up or log in, and the User Accounts APIs and
+                            webhooks are retired. It also says there&apos;s no way to fully remove User Accounts from a site
+                            that used it, which is why the old User pages are still in the Pages panel.
                         </BlogText>
                     </div>
-                    <BlogList
-                        items={[
-                            "Access to User Accounts and its data was lost because Webflow did not migrate it into the CMS.",
-                            "User Accounts pages were converted to regular static pages.",
-                            "Content gates were removed.",
-                            "Members could no longer log in on published sites.",
-                            "Integrations and workflows using the dedicated APIs or webhooks stopped working.",
-                        ]}
-                    />
-                    <InsightBox variant="warning" label="Do not overstate recoverability">
-                        Webflow documents the data loss inside its product. A business may still have lawful copies in
-                        a prior CSV, CRM, email platform, payment processor, backup or integration, but that must be
-                        verified case by case. This article cannot promise recovery.
-                    </InsightBox>
 
                     <BlogText>
-                        Note that User Accounts was not the only deprecation in this cycle. Webflow Logic, its native
-                        automation tool, was sunset on June 27, 2025, which broke lead routing, form notifications, CRM
-                        sync and content workflows built on it. If your site used both, you may be looking at two separate
-                        gaps rather than one, and they need separate inventories. We covered the wider pattern in{" "}
+                        User Accounts wasn&apos;t the only feature Webflow retired in this cycle. Webflow Logic, its native
+                        automation tool, ended on June 27, 2025, so any form routing, notifications or CRM sync built on
+                        it stopped earlier. If your site used both, list the two gaps separately. We cover the wider
+                        picture in{" "}
                         <Link href="/blog/leaving-webflow-2026" className={sourceLinkClass}>why teams are leaving Webflow in 2026</Link>.
                     </BlogText>
 
@@ -238,10 +252,10 @@ export default function WebflowUserAccountsSunsetPage() {
 
                     <h3 className="mt-6 text-xl font-bold text-charcoal">One: login stopped working</h3>
                     <BlogText>
-                        Existing members can no longer sign in. Depending on how the site was built, the login route may
-                        error, redirect nowhere useful, or return a 404. Members who bookmarked the login URL get the same
-                        result, and password resets through the old flow produce nothing. This is the failure customers
-                        notice first and the one that generates support volume.
+                        Visitors can no longer sign up or log in, but the /log-in and /sign-up pages are still in the
+                        Pages panel and can&apos;t be deleted. Members who bookmarked the login page land on a page that no
+                        longer logs them in. This is the failure customers notice first, and the one that fills the
+                        support inbox.
                     </BlogText>
 
                     <h3 className="mt-6 text-xl font-bold text-charcoal">Two: member records were not carried over</h3>
@@ -255,30 +269,24 @@ export default function WebflowUserAccountsSunsetPage() {
                         <Link href="/blog/do-you-own-your-website" className={sourceLinkClass}>do you actually own your website</Link>.
                     </BlogText>
 
-                    <h3 className="mt-6 text-xl font-bold text-charcoal">Three: gated pages became public</h3>
+                    <h3 className="mt-6 text-xl font-bold text-charcoal">Three: gates that may still lock content</h3>
                     <BlogText>
-                        Pages previously restricted to members were converted to regular static pages. Paid content became
-                        openly readable, and any layout driven by logged-in member state either broke visually or rendered
-                        placeholder values. Worth auditing deliberately: this is the failure mode with the clearest
-                        commercial and, depending on what was gated, potentially contractual consequences.
+                        Webflow says existing User pages and content gates may still be present, and those gates may
+                        still restrict access to content on the published site. With sign-in gone, that can leave paying
+                        members locked out of what they pay for. Open every formerly gated page logged out on the live
+                        site, note what a visitor sees, and decide page by page whether it should be public, redirected
+                        or moved behind the new system.
                     </BlogText>
 
-                    <InsightBox variant="warning" label="The combination that needs attention first">
-                        If subscriptions ran through Stripe, they sat outside Webflow and in many cases continued to
-                        charge. That produces the worst pairing available: customers still being billed while unable to
-                        log in to whatever they are paying for. Reconcile billing against working access first. List the
-                        subscriptions that are still active, identify which of those customers have no working login,
-                        and decide the support and refund position before a customer raises it for you.
-                    </InsightBox>
-
-                    <BlogHeader>Check subscription and customer harm separately</BlogHeader>
-                    <BlogText>
-                        Webflow says paid subscriptions for Webflow Ecommerce customers remained available in Stripe
-                        and subscribers would continue to be charged. Do not assume every affected business uses that
-                        configuration or that chargebacks occurred. Check which subscriptions are still active and what each one entitles the
-                        customer to. Then check access, cancellations, refunds, support cases and customer
-                        communications in the actual systems rather than in the site&apos;s documentation.
-                    </BlogText>
+                    <BlogHeader id="stripe">What happens to my Stripe subscriptions?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            They keep charging. Webflow says that for Webflow Ecommerce customers using paid
+                            subscriptions, the subscriptions are still in your Stripe account and subscribers continue
+                            to be charged. That leaves the worst pairing: customers billed for access they can no longer
+                            log in to. Reconcile billing against working access before you pick a replacement.
+                        </BlogText>
+                    </div>
                     <BlogList
                         items={[
                             "List active Stripe products, prices, subscriptions and customer status.",
@@ -288,15 +296,33 @@ export default function WebflowUserAccountsSunsetPage() {
                         ]}
                     />
 
-                    <BlogHeader>Replacement option one: a Webflow ecosystem provider</BlogHeader>
+                    <BlogHeader id="memberships">Can Webflow still do memberships?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Not natively. Webflow&apos;s sunset article says to use a third-party membership tool for gated
+                            content. It names Outseta and Memberstack, and points to its app marketplace and certified
+                            agency partners for other options. Most Webflow membership sites end up on one of the three
+                            routes below.
+                        </BlogText>
+                    </div>
+
+                    <h3 className="mt-6 text-xl font-bold text-charcoal">Option one: a Webflow membership app</h3>
                     <BlogText>
-                        Webflow recommended Outseta and Memberstack and pointed customers to its broader app ecosystem
-                        and certified partners. A managed provider can reduce custom identity engineering. Evaluate the
-                        current feature set, pricing, data processing, migration, Webflow integration, billing,
-                        portability, support and exit path. The historical transition discount is not a permanent price.
+                        Webflow&apos;s article (updated November 25, 2026) lists two partner offers: 50% off any Outseta
+                        plan for 12 months with free VIP migration, and an unlimited Memberstack free trial with 50% off
+                        any plan for 6 months. When we read the vendors&apos; own migration pages on December 18, 2026,
+                        they described something narrower: Outseta offers free migration of subscribers, payments and
+                        customer records on every paid plan, and Memberstack offers an unlimited free trial and a 30-day
+                        money-back guarantee. These are vendor-stated offers, so check the terms and any expiry with the
+                        vendor before you plan around them.
+                    </BlogText>
+                    <BlogText>
+                        Beyond the offer, compare current pricing, how it scales with member count, data processing,
+                        billing, support and the exit path. Memberstack&apos;s migration page also notes that passwords
+                        don&apos;t transfer, so plan for every member to set a new one.
                     </BlogText>
 
-                    <BlogHeader>Replacement option two: another managed identity system</BlogHeader>
+                    <h3 className="mt-6 text-xl font-bold text-charcoal">Option two: another managed identity service</h3>
                     <BlogText>
                         A dedicated identity or membership provider can support login, sessions, password reset,
                         social sign-in, multifactor authentication and organization features. The website still needs
@@ -305,7 +331,7 @@ export default function WebflowUserAccountsSunsetPage() {
                         the implementation team.
                     </BlogText>
 
-                    <BlogHeader>Replacement option three: custom application code</BlogHeader>
+                    <h3 className="mt-6 text-xl font-bold text-charcoal">Option three: custom application code</h3>
                     <BlogText>
                         Custom does not mean building cryptography or authentication primitives from scratch. A typical
                         implementation uses a maintained identity provider or library and customizes the application&apos;s
@@ -316,27 +342,22 @@ export default function WebflowUserAccountsSunsetPage() {
                     <BlogText>
                         A managed identity service can handle sign-in and account recovery, while your application controls which member can access which content. A self-hosted identity library gives your team more operating responsibility, including sessions, recovery and abuse prevention. Even where the library has no per-user license fee, database, email, hosting and maintenance costs remain. Choose by required flows, security capability and a tested export path, not just where a user table lives. Our <Link href="/services/custom-engineering" className={sourceLinkClass}>custom engineering service</Link> covers the application and handover work around identity.
                     </BlogText>
-
-                    <BlogHeader>Is a managed replacement a fix or a deferral?</BlogHeader>
                     <BlogText>
-                        Both, depending on what membership is worth to you. A managed provider fixes the outage now and
-                        moves the deprecation decision from Webflow&apos;s roadmap onto that provider&apos;s roadmap; it
-                        does not remove the decision. Webflow User Accounts was itself Webflow&apos;s own answer
-                        when it launched memberships. It ran a little over three years, and the mechanism that ended it,
-                        a vendor deciding a feature no longer fits its strategy, applies equally to whichever provider you
-                        move to next. If you are weighing the platform itself rather than just the membership layer, our{" "}
-                        <Link href="/blog/webflow-vs-custom-website" className={sourceLinkClass}>Webflow versus custom website comparison</Link>{" "}
-                        and the{" "}
-                        <Link href="/blog/webflow-true-cost" className={sourceLinkClass}>breakdown of what Webflow costs over time</Link>{" "}
-                        both set out the trade-offs.
+                        One build of ours, as an example and not a Webflow recovery:{" "}
+                        <Link href="/work/a-step-above-medical" className={sourceLinkClass}>A Step Above Medical</Link>, a
+                        phlebotomy and IV therapy school whose WordPress site we rebuilt with Next.js. Students book
+                        classes and pay through Stripe, and staff run classes, enrolments, attendance and exports from an
+                        admin portal.
                     </BlogText>
+
+                    <h3 className="mt-6 text-xl font-bold text-charcoal">Which option fits</h3>
                     <BlogText>
-                        That is not an argument against managed providers. It is an argument for matching the decision to
-                        what membership actually is in your business:
+                        A managed provider fixes the outage now, but it moves the next deprecation decision onto that
+                        provider&apos;s roadmap. Match the choice to what membership is in your business:
                     </BlogText>
                     <BlogList
                         items={[
-                            "If membership is a supporting feature, our default is to evaluate a managed provider first. Your team still owns configuration, access rules, integrations and testing. Keep member and entitlement exports usable.",
+                            "In our view, if membership is a supporting feature, start by evaluating a managed provider. Your team still owns configuration, access rules, integrations and testing. Keep member and entitlement exports usable.",
                             "If membership is central to the business, consider owning the entitlement and billing logic while using a maintained identity component. Custom code gives control over that application, but its libraries and providers still change.",
                             "For either choice, test the exit path before committing: member identifiers, entitlement records, payment references and account recovery need a documented transfer plan.",
                         ]}
@@ -347,6 +368,13 @@ export default function WebflowUserAccountsSunsetPage() {
                         notice period applies to feature changes. Introductory migration discounts are time-limited by
                         design; price the engagement on the standard rate you will pay in year two.
                     </InsightBox>
+                    <BlogText>
+                        If you&apos;re weighing the platform itself and not only the membership layer, our{" "}
+                        <Link href="/blog/webflow-vs-custom-website" className={sourceLinkClass}>Webflow versus custom website comparison</Link>{" "}
+                        and the{" "}
+                        <Link href="/blog/webflow-true-cost" className={sourceLinkClass}>breakdown of what Webflow costs over time</Link>{" "}
+                        set out the trade-offs.
+                    </BlogText>
 
                     <BlogHeader>Build a like-for-like requirement matrix</BlogHeader>
                     <div data-speakable="true">
@@ -369,26 +397,26 @@ export default function WebflowUserAccountsSunsetPage() {
                         </table>
                     </div>
 
-                    <BlogHeader id="pages-and-redirects">What happened to the pages themselves, and how to redirect them</BlogHeader>
+                    <BlogHeader id="pages-and-redirects">How do I redirect /sign-up and /log-in?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Two different things happened to User Accounts pages, and which one applies to you depends
-                            on whether you acted before the date. Webflow&apos;s <a href="https://help.webflow.com/hc/en-us/articles/36046006227731-User-Accounts-sunset" target="_blank" rel="nofollow noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">User Accounts sunset article</a>, read November 9, 2026, says
-                            that on a site which migrated off proactively, any User Systems utility pages are set to
-                            draft on the next publish. On a site that still had User Accounts enabled on January 29,
-                            2026, it says those pages were migrated to regular static pages instead, the content gates
-                            were removed, and the account data was not migrated to the CMS. Draft and published are
-                            very different outcomes for search, so check which one your site actually got.
+                            Add a 301 redirect for each User page, and put a % symbol before the hyphen in the old path,
+                            for example <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">/sign%-up</code>.
+                            Without it, Webflow shows an error and doesn&apos;t add the redirect. Webflow says User pages
+                            can&apos;t be deleted, so a redirect is the only way to stop people landing on them.
                         </BlogText>
                     </div>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Go to Site settings, Publishing, 301 redirects, and click Add.</li>
+                        <li>Enter the old path with a % before the hyphen, such as /sign%-up or /log%-in.</li>
+                        <li>Enter the new path, such as your new member login or join page.</li>
+                        <li>Click Add redirect path, and repeat for each User page.</li>
+                        <li>Publish the site, then open each old URL to confirm it redirects.</li>
+                    </ol>
                     <BlogText>
-                        The redirect question follows immediately, because <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">/log-in</code>
-                        and <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">/sign-up</code> were
-                        real URLs that people had bookmarked and that other sites had linked. The same Webflow article
-                        documents 301 redirects under Site settings, Publishing, 301 redirects, and it carries one
-                        trap worth knowing before you sit down to do it: you must put a percent symbol before the
-                        hyphen when entering the old path, or the redirect errors and is not added. That single
-                        character is why a batch of these silently fails to save.
+                        Point /log-in at your new member login, or at a page that tells members how they get in now.
+                        Point /sign-up at your join or pricing page. Members bookmarked these URLs and other sites linked
+                        to them, so check them in Search Console in the weeks after the change.
                     </BlogText>
 
                     <BlogHeader>Recovery playbook for an affected site</BlogHeader>
@@ -422,41 +450,38 @@ export default function WebflowUserAccountsSunsetPage() {
 
                     <BlogHeader>How much does replacement cost?</BlogHeader>
                     <BlogText>
-                        Price the identity and business system, not only the sign-in screen. Include discovery, data
-                        recovery, migration, UI, authorization, billing, consent, security, testing, customer
-                        communication, cutover, provider fees and ongoing support. PandaCodeGen&apos;s planning tiers
-                        start at $1,500 Starter, $3,500 Growth and $5,000 Scale, but membership and billing
-                        complexity can require custom scope. The full tier detail sits on the{" "}
+                        Price the whole membership system, not only the sign-in screen: data recovery, migration,
+                        access rules, billing, testing, customer messages, cutover and the provider&apos;s own fees. Our
+                        websites start at $1,500 (Starter), $3,500 (Growth) and $5,000 (Scale). Websites with bookings,
+                        payments and a staff or customer portal start at $10,000. Details are on the{" "}
                         <Link href="/pricing" className={sourceLinkClass}>pricing page</Link>, and{" "}
                         <Link href="/blog/webflow-migration-cost" className={sourceLinkClass}>our Webflow migration cost breakdown</Link>{" "}
-                        works through what changes the scope on a Webflow move specifically.
+                        covers what changes the scope on a Webflow move.
                     </BlogText>
 
-                    <BlogHeader>PandaCodeGen terms that must be written into the project</BlogHeader>
+                    <BlogHeader>PandaCodeGen terms that go into the signed agreement</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            These five clauses belong in a signed document rather than in an article, and they are published here so you can hold a proposal against them. None of them is unusual. The one worth reading twice is the refund condition, which is tied to undelivered scope rather than to a change of mind after work has started.
+                            These terms go in the signed agreement. We publish them here so you can hold any proposal,
+                            ours included, against them.
                         </BlogText>
                     </div>
                     <BlogList
                         items={[
-                            "30 percent at onboarding and 70 percent on delivery under the signed agreement.",
-                            "Refund for failure to deliver the signed scope, not a post-start change of preference.",
-                            "15 calendar days of launch defect support on Starter and 30 on Growth or Scale.",
+                            "Websites: 30% to start and 70% on delivery. Systems from $10,000: 30% to start, 40% when you can review the working system, and 30% after a live test.",
+                            "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days.",
+                            "15 calendar days of free post-launch support on Starter, and 30 on Growth, Scale and larger projects.",
                             "Custom-deliverable transfer after full payment; client content remains the client's.",
                             "Reusable PandaCodeGen tools and pre-existing code remain PandaCodeGen property; third-party licenses apply.",
                         ]}
                     />
 
-                    <BlogHeader>The broader lesson</BlogHeader>
+                    <BlogHeader>Plan the exit before you pick the next tool</BlogHeader>
                     <BlogText>
-                        The useful lesson is to separate website publishing, identity and paid access in your inventory. Know which service owns each record and what happens if it changes. A current export and a tested recovery procedure are more useful than an assurance that a chosen platform will never change.
-                    </BlogText>
-                    <BlogText>
-                        Any managed feature or provider can change. Custom systems also change through libraries,
-                        infrastructure and maintainers. The durable control is an exit plan: documented accounts,
-                        exportable data, standard protocols, dependency ownership, current runbooks and a tested
-                        recovery path. That is the principle behind our{" "}
+                        Any managed feature can change, and custom systems change too, through libraries,
+                        infrastructure and the people who maintain them. Separate publishing, identity and paid access
+                        in your inventory, and keep an exit plan for each: documented accounts, exportable data and a
+                        tested recovery path. That&apos;s the principle behind our{" "}
                         <Link href="/services/webflow" className={sourceLinkClass}>Webflow migration service</Link>, and you can
                         see how it plays out on live builds in our{" "}
                         <Link href="/work" className={sourceLinkClass}>client work</Link>.
