@@ -50,16 +50,16 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 10. meta-conversions-api-setup-cost: done 13 Dec (consultant-first, Meta facts reread, 6 FAQs)
 11. shopify-headless: done 14 Dec
 12. elementor-kills-seo: done 18 Dec (30-site dataset, six-check table, retitled to "Elementor SEO")
-13. webflow-user-accounts-sunset-date-2026 (check dates aren't stale)
+13. webflow-user-accounts-sunset-date-2026: done 18 Dec (retitled "Discontinued: How to Replace Memberships", facts from Webflow's 25 Nov article, reconciliation worksheet)
 14. how-to-fix-slow-wordpress: done 16 Dec
 15. shopify-dawn-theme-slow: done 16 Dec
 
-**Where we are, 18 Dec 2026.** 88 posts in src/data/blog.ts; 55 have a review section in article-checkpoints-log.md (Part 1, batches 1 to 4, and the reviews from 15 to 18 Dec). New this week: website-migration-checklist and website-rfp-template. **33 to go**, about mid-January at 2 to 3 a day.
+**Where we are, 18 Dec 2026.** 88 posts in src/data/blog.ts; 57 have a review section in article-checkpoints-log.md (Part 1, batches 1 to 4, and the reviews from 15 to 18 Dec, Elementor and Webflow User Accounts included). New this week: website-migration-checklist and website-rfp-template. **31 to go**, about mid-January at 2 to 3 a day.
 
 Order: real search volume first (seodata US, 18 Dec), then Search Console impressions (90 days to 16 Dec, impressions / clicks). The first three: elementor-kills-seo ("elementor seo" cluster about 600/month, position 32), webflow-user-accounts-sunset-date-2026 (90 to 140/month, position 8), wordpress-vs-nextjs (about 190/month, position 15 to 17). pagepro-alternatives rechecked 18 Dec: every "alternatives" query on the site stopped on 20 Nov and none has measurable volume, so it stays parked (recheck 23 Dec as planned).
 
 1. [x] elementor-kills-seo (193 / 3)
-2. [ ] webflow-user-accounts-sunset-date-2026 (213 / 0)
+2. [x] webflow-user-accounts-sunset-date-2026 (213 / 0)
 3. [ ] wordpress-vs-nextjs (193 / 1)
 4. [ ] pagepro-alternatives (471 / 0)
 5. [ ] nextjs-sanity-stack (260 / 3)
