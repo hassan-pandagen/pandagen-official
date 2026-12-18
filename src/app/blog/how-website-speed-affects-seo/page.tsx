@@ -48,9 +48,16 @@ export const metadata: Metadata = {
     twitter: { card: "summary_large_image", title, description },
 };
 
-// Google and web.dev documentation is verified before publication but is deliberately not listed
-// as a page source and not emitted into citation[]. Claims drawn from it are attributed in prose.
-// Do not reintroduce a `sources` array of Google URLs here.
+const sources = [
+    { name: "Google Search Central: page experience guidance (read 18 December 2026)", url: "https://developers.google.com/search/docs/appearance/page-experience" },
+    { name: "Google Search Central: Core Web Vitals (read 18 December 2026)", url: "https://developers.google.com/search/docs/appearance/core-web-vitals" },
+    { name: "web.dev: Web Vitals, thresholds and the 75th percentile (read 18 December 2026)", url: "https://web.dev/articles/vitals" },
+    { name: "Chrome for Developers: Chrome UX Report (CrUX) overview (read 18 December 2026)", url: "https://developer.chrome.com/docs/crux" },
+    { name: "PageSpeed Insights: about the field and lab data (read 18 December 2026)", url: "https://developers.google.com/speed/docs/insights/v5/about" },
+    { name: "Chrome for Developers: Lighthouse performance scoring (read 18 December 2026)", url: "https://developer.chrome.com/docs/lighthouse/performance/performance-scoring" },
+    { name: "Google Search Central: crawl budget guide (read 18 December 2026)", url: "https://developers.google.com/crawling/docs/crawl-budget" },
+    { name: "Google Search Central: mobile-first indexing (read 18 December 2026)", url: "https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing" },
+];
 
 const articleSchema = {
     "@context": "https://schema.org",
@@ -85,6 +92,7 @@ const articleSchema = {
             ],
             timeRequired: "PT9M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
+            citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
         },
         {
             "@type": "WebPage",
@@ -117,14 +125,14 @@ const claims = [
     {
         claim: "Mobile-first indexing means your mobile speed score decides rank.",
         verdict: "Half true.",
-        detail: "Google uses the mobile version of a site's content for indexing and ranking. That's about the content being on the mobile page, not about a mobile Lighthouse score.",
+        detail: <>Google <a href="https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">uses the mobile version of a site&apos;s content for indexing and ranking</a>. That&apos;s about the content being on the mobile page, not about a mobile Lighthouse score.</>,
         check: "That your mobile pages carry the same content, titles, structured data and images as desktop.",
     },
     {
         claim: "Faster pages get crawled more, so speed helps through crawl budget.",
         verdict: "Overstated for most sites.",
-        detail: "Google's crawl budget guide is written for sites with over a million pages, or over 10,000 pages that change daily, and says other sites don't need to read it.",
-        check: "Search Console's Page indexing report for pages stuck at \"Discovered - currently not indexed\".",
+        detail: <>Google&apos;s <a href="https://developers.google.com/crawling/docs/crawl-budget" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">crawl budget guide</a> is written for sites with over a million pages, or over 10,000 pages that change daily, and says other sites don&apos;t need to read it.</>,
+        check: "Search Console's Page indexing report. Many pages at \"Discovered - currently not indexed\" may point to crawl or quality issues.",
     },
     {
         claim: "Visitors leave after three seconds, and that bounce tells Google your page is poor.",
@@ -157,8 +165,8 @@ export default function SpeedAndSeoGuide() {
                             comes first.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Updated December 18, 2026. Google&apos;s Search Central, web.dev and PageSpeed Insights pages
-                            were rechecked that day.
+                            Updated December 18, 2026. The Google, web.dev and Lighthouse pages listed under Primary
+                            sources were read that day.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -184,7 +192,9 @@ export default function SpeedAndSeoGuide() {
                     <BlogHeader id="ranking-factor">Is page speed a ranking factor?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Yes, through Core Web Vitals. Google&apos;s page experience guidance says &ldquo;Core Web
+                            Yes, through Core Web Vitals. Google&apos;s{" "}
+                            <a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">page experience guidance</a>{" "}
+                            says &ldquo;Core Web
                             Vitals are used by our ranking systems&rdquo;, that there&apos;s no single page experience
                             signal, and that good results in reports or third-party tools don&apos;t guarantee top
                             rankings. Four claims about page speed come up again and again; here they are, graded.
@@ -214,7 +224,7 @@ export default function SpeedAndSeoGuide() {
 
                     <BlogHeader id="slow-site">Does a slow site hurt SEO?</BlogHeader>
                     <BlogText>
-                        It can, most when the pages competing with yours are about equally helpful. Google&apos;s page
+                        It can matter, most when the pages competing with yours are about equally helpful. Google&apos;s page
                         experience guidance says that when there&apos;s lots of helpful content for a query, a great page
                         experience can contribute to success, and that Google still shows the most relevant content even
                         when its page experience is sub-par. A slow page can also lose visitors before they read it,
@@ -226,8 +236,10 @@ export default function SpeedAndSeoGuide() {
                     <BlogText>
                         Yes, as one input among many. Core Web Vitals measure loading (Largest Contentful Paint, LCP),
                         responsiveness (Interaction to Next Paint, INP) and visual stability (Cumulative Layout Shift,
-                        CLS) for real Chrome users, collected in the Chrome UX Report (CrUX), which Google says informs
-                        its page experience ranking. web.dev sets &ldquo;good&rdquo; at LCP within 2.5 seconds, INP of
+                        CLS) for real Chrome users, collected in the{" "}
+                        <a href="https://developer.chrome.com/docs/crux" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Chrome UX Report (CrUX)</a>, which Google says informs
+                        its page experience ranking.{" "}
+                        <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">web.dev</a> sets &ldquo;good&rdquo; at LCP within 2.5 seconds, INP of
                         200 milliseconds or less and CLS of 0.1 or less, measured at the 75th percentile of page loads.{" "}
                         <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">
                             Core Web Vitals explained
@@ -237,8 +249,9 @@ export default function SpeedAndSeoGuide() {
 
                     <BlogHeader id="good-score">What is a good page speed score?</BlogHeader>
                     <BlogText>
-                        Lighthouse calls 90 to 100 good, but that&apos;s the tool&apos;s grade for one lab test, and
-                        Google doesn&apos;t publish 70, 90 or 100 as a ranking requirement. PageSpeed Insights shows
+                        <a href="https://developer.chrome.com/docs/lighthouse/performance/performance-scoring" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Lighthouse&apos;s scoring guide</a> calls 90 to 100 good, but that&apos;s the tool&apos;s grade for one lab test, and
+                        Google doesn&apos;t publish 70, 90 or 100 as a ranking requirement.{" "}
+                        <a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">PageSpeed Insights</a> shows
                         both: field data from real users over the previous 28 days, where a page has enough traffic,
                         and a Lighthouse lab run. Our{" "}
                         <Link href="/blog/how-to-achieve-100-pagespeed" className="text-cognac hover:underline">
@@ -395,6 +408,17 @@ export default function SpeedAndSeoGuide() {
                         guarantee rankings, which search engines control. Scoping sits under{" "}
                         <Link href="/services/wordpress-migration" className="text-cognac hover:underline">our WordPress migration service</Link>.
                     </BlogText>
+
+                    <BlogHeader>Primary sources</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 text-stone-700">
+                        {sources.map((source) => (
+                            <li key={source.url}>
+                                <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">
+                                    {source.name}
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
