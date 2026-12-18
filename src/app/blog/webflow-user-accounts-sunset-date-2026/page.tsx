@@ -299,8 +299,8 @@ export default function WebflowUserAccountsSunsetPage() {
                     <BlogHeader id="memberships">Can Webflow still do memberships?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Not natively. Webflow&apos;s sunset article says to use a third-party membership tool for gated
-                            content. It names Outseta and Memberstack, and points to its app marketplace and certified
+                            Webflow no longer offers built-in memberships. Its sunset article says to use a third-party
+                            membership tool for gated content. It names Outseta and Memberstack, and points to its app marketplace and certified
                             agency partners for other options. Most Webflow membership sites end up on one of the three
                             routes below.
                         </BlogText>
@@ -308,13 +308,13 @@ export default function WebflowUserAccountsSunsetPage() {
 
                     <h3 className="mt-6 text-xl font-bold text-charcoal">Option one: a Webflow membership app</h3>
                     <BlogText>
-                        Webflow&apos;s article (updated November 25, 2026) lists two partner offers: 50% off any Outseta
-                        plan for 12 months with free VIP migration, and an unlimited Memberstack free trial with 50% off
-                        any plan for 6 months. When we read the vendors&apos; own migration pages on December 18, 2026,
-                        they described something narrower: Outseta offers free migration of subscribers, payments and
-                        customer records on every paid plan, and Memberstack offers an unlimited free trial and a 30-day
-                        money-back guarantee. These are vendor-stated offers, so check the terms and any expiry with the
-                        vendor before you plan around them.
+                        Webflow&apos;s article (updated November 25, 2026) says Outseta offers 50% off any plan for 12
+                        months with free VIP migration, and Memberstack an unlimited free trial with 50% off any plan for
+                        6 months. The vendors&apos; own migration pages, read on December 18, 2026, didn&apos;t show a 50%
+                        discount or an expiry date: Outseta offers free migration of subscribers, payments and customer
+                        records on every paid plan, and Memberstack offers an unlimited free trial and a 30-day
+                        money-back guarantee. These are vendor-stated offers, so check the terms with the vendor before
+                        you plan around them.
                     </BlogText>
                     <BlogText>
                         Beyond the offer, compare current pricing, how it scales with member count, data processing,
@@ -408,7 +408,7 @@ export default function WebflowUserAccountsSunsetPage() {
                     </div>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Go to Site settings, Publishing, 301 redirects, and click Add.</li>
-                        <li>Enter the old path with a % before the hyphen, such as /sign%-up or /log%-in.</li>
+                        <li>Enter the old path with a % before the hyphen, such as /sign%-up.</li>
                         <li>Enter the new path, such as your new member login or join page.</li>
                         <li>Click Add redirect path, and repeat for each User page.</li>
                         <li>Publish the site, then open each old URL to confirm it redirects.</li>
@@ -470,7 +470,7 @@ export default function WebflowUserAccountsSunsetPage() {
                         items={[
                             "Websites: 30% to start and 70% on delivery. Systems from $10,000: 30% to start, 40% when you can review the working system, and 30% after a live test.",
                             "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days.",
-                            "15 calendar days of free post-launch support on Starter, and 30 on Growth, Scale and larger projects.",
+                            "15 calendar days of free post-launch support on Starter, and 30 calendar days on Growth, Scale and larger projects.",
                             "Custom-deliverable transfer after full payment; client content remains the client's.",
                             "Reusable PandaCodeGen tools and pre-existing code remain PandaCodeGen property; third-party licenses apply.",
                         ]}
