@@ -54,7 +54,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 14. how-to-fix-slow-wordpress: done 16 Dec
 15. shopify-dawn-theme-slow: done 16 Dec
 
-**Where we are, 18 Dec 2026.** 88 posts in src/data/blog.ts; 59 have a review section in article-checkpoints-log.md (Part 1, batches 1 to 4, and the reviews from 15 to 18 Dec, Elementor, Webflow User Accounts, wordpress-vs-nextjs and nextjs-sanity-stack included). New this week: website-migration-checklist and website-rfp-template. **29 to go**, about mid-January at 2 to 3 a day.
+**Where we are, 18 Dec 2026.** 88 posts in src/data/blog.ts; 60 have a review section in article-checkpoints-log.md (Part 1, batches 1 to 4, and the reviews from 15 to 18 Dec, Elementor, Webflow User Accounts, wordpress-vs-nextjs, nextjs-sanity-stack and how-website-speed-affects-seo included). New this week: website-migration-checklist and website-rfp-template. **28 to go**, about mid-January at 2 to 3 a day.
 
 Order: real search volume first (seodata US, 18 Dec), then Search Console impressions (90 days to 16 Dec, impressions / clicks). The first three: elementor-kills-seo ("elementor seo" cluster about 600/month, position 32), webflow-user-accounts-sunset-date-2026 (90 to 140/month, position 8), wordpress-vs-nextjs (about 190/month, position 15 to 17). pagepro-alternatives rechecked 18 Dec: every "alternatives" query on the site stopped on 20 Nov and none has measurable volume, so it stays parked (recheck 23 Dec as planned).
 
@@ -63,7 +63,7 @@ Order: real search volume first (seodata US, 18 Dec), then Search Console impres
 3. [x] wordpress-vs-nextjs (193 / 1)
 4. [ ] pagepro-alternatives (471 / 0)
 5. [x] nextjs-sanity-stack (260 / 3)
-6. [ ] how-website-speed-affects-seo (162 / 0)
+6. [x] how-website-speed-affects-seo (162 / 0)
 7. [ ] wordpress-traffic-drop-speed (162 / 0)
 8. [ ] ai-built-website-checklist (108 / 7)
 9. [ ] for-agencies-offer-custom-web-development (98 / 0)

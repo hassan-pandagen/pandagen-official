@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -17,9 +17,9 @@ const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButto
 const postId = "how-website-speed-affects-seo";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
-const title = "How Website Speed Affects SEO: Evidence and Limits in 2026";
+const title = "Does Page Speed Affect SEO? What Google Says and Our Data (2026)";
 const description =
-    "How Core Web Vitals fit Google's page experience systems, why Lighthouse isn't a ranking cutoff, and how to test search and business effects properly.";
+    "Yes, narrowly. What Google says about Core Web Vitals and rankings, four common page speed claims graded, and what our tests of live sites found.";
 
 export const dynamic = "force-static";
 
@@ -29,18 +29,18 @@ export const metadata: Metadata = {
     alternates: { canonical: `/blog/${postId}` },
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     keywords: [
-        "how website speed affects SEO",
-        "website speed ranking factor",
+        "does page speed affect SEO",
+        "website speed SEO",
+        "page speed ranking factor",
         "Core Web Vitals SEO",
-        "PageSpeed ranking",
-        "slow website SEO impact",
+        "site speed and SEO",
     ],
     openGraph: {
         title,
         description,
         type: "article",
         publishedTime: "2026-03-09",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-18",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/how-website-speed-affects-seo")],
@@ -62,7 +62,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/how-website-speed-affects-seo"),
             description,
             datePublished: "2026-03-09",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-18",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -81,9 +81,9 @@ const articleSchema = {
                 { "@type": "Thing", name: "Web performance", sameAs: ["https://en.wikipedia.org/wiki/Web_performance"] },
                 { "@type": "Thing", name: "Core Web Vitals", sameAs: ["https://en.wikipedia.org/wiki/Core_Web_Vitals"] },
                 { "@type": "Thing", name: "Lighthouse", sameAs: ["https://en.wikipedia.org/wiki/Lighthouse_(software)"] },
+                { "@type": "Thing", name: "Search engine optimization", sameAs: ["https://en.wikipedia.org/wiki/Search_engine_optimization"] },
             ],
-            wordCount: 2013,
-            timeRequired: "PT10M",
+            timeRequired: "PT9M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
         },
         {
@@ -107,6 +107,32 @@ const articleSchema = {
     ],
 };
 
+const claims = [
+    {
+        claim: "Core Web Vitals are used by Google's ranking systems.",
+        verdict: "True, with a limit.",
+        detail: "Google's page experience guidance says \"Core Web Vitals are used by our ranking systems\", and that good results in reports or third-party tools don't guarantee top rankings.",
+        check: "Search Console's Core Web Vitals report for your important pages.",
+    },
+    {
+        claim: "Mobile-first indexing means your mobile speed score decides rank.",
+        verdict: "Half true.",
+        detail: "Google uses the mobile version of a site's content for indexing and ranking. That's about the content being on the mobile page, not about a mobile Lighthouse score.",
+        check: "That your mobile pages carry the same content, titles, structured data and images as desktop.",
+    },
+    {
+        claim: "Faster pages get crawled more, so speed helps through crawl budget.",
+        verdict: "Overstated for most sites.",
+        detail: "Google's crawl budget guide is written for sites with over a million pages, or over 10,000 pages that change daily, and says other sites don't need to read it.",
+        check: "Search Console's Page indexing report for pages stuck at \"Discovered - currently not indexed\".",
+    },
+    {
+        claim: "Visitors leave after three seconds, and that bounce tells Google your page is poor.",
+        verdict: "Not supported.",
+        detail: "Google hasn't published a seconds threshold or a bounce-rate rule. Slow pages can still lose visitors, and that costs leads whether or not rankings move.",
+        check: "Drop-off on your slowest pages in your own analytics, by device.",
+    },
+];
 
 export default function SpeedAndSeoGuide() {
     return (
@@ -123,15 +149,16 @@ export default function SpeedAndSeoGuide() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">SEO and performance</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            How Website Speed Affects SEO <span className="italic text-cognac">Without a Fake Formula</span>
+                            Does Website Speed Affect SEO? <span className="italic text-cognac">Yes, Narrowly.</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Google uses Core Web Vitals in its broader ranking systems and recommends good page
-                            experience. It also says good scores do not guarantee top rankings and relevance remains
-                            fundamental. There is no universal “100 milliseconds equals one percent” rule.
+                            Yes, website speed affects SEO, but narrowly. Google says it uses Core Web Vitals in its
+                            ranking systems, and also says good scores don&apos;t guarantee top rankings. Relevance still
+                            comes first.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 8, 2026 against current Google Search and PageSpeed guidance.
+                            Updated December 18, 2026. Google&apos;s Search Central, web.dev and PageSpeed Insights pages
+                            were rechecked that day.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -139,36 +166,127 @@ export default function SpeedAndSeoGuide() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="how-website-speed-affects-seo" published="2026-03-09" readTime="10 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="how-website-speed-affects-seo" published="2026-03-09" readTime="9 min read" />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The defensible answer</h2>
-                        <p className="mb-4 leading-relaxed text-stone-700">
-                            Yes, site speed affects SEO, and it does so through one narrow channel: Core Web Vitals
-                            feed Google&apos;s ranking systems as one input among many. What it does not do is set a
-                            score you have to clear. There is no Lighthouse number that guarantees a position or
-                            triggers a penalty, and a fast page that answers the query badly still loses to a slower
-                            page that answers it well. Five propositions hold up; everything else you will read on
-                            this topic is inference from them. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
-                        </p>
                         <BlogList
                             items={[
                                 "Core Web Vitals contribute to Google's broader ranking systems; they are not the whole ranking algorithm.",
                                 "Google publishes no Lighthouse score that guarantees a position or triggers a fixed penalty.",
                                 "Mobile-first indexing concerns the mobile version's content; a mobile lab score is not an indexing grade.",
-                                "Performance can affect whether a visitor can use a page, but commercial impact depends on the route, audience and funnel.",
+                                "Page speed can affect whether a visitor can use a page, but what that's worth depends on the route, audience and funnel.",
                                 "Use Search Console, field performance, analytics and a release log to test a property-specific hypothesis.",
                             ]}
                         />
                     </section>
 
+                    <BlogHeader id="ranking-factor">Is page speed a ranking factor?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Yes, through Core Web Vitals. Google&apos;s page experience guidance says &ldquo;Core Web
+                            Vitals are used by our ranking systems&rdquo;, that there&apos;s no single page experience
+                            signal, and that good results in reports or third-party tools don&apos;t guarantee top
+                            rankings. Four claims about page speed come up again and again; here they are, graded.
+                        </BlogText>
+                    </div>
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                        <table className="w-full min-w-[720px] text-left text-sm">
+                            <caption className="sr-only">Four common claims about page speed and SEO, graded against Google&apos;s guidance, checked 18 December 2026</caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th scope="col" className="p-4">The claim</th>
+                                    <th scope="col" className="p-4">Verdict</th>
+                                    <th scope="col" className="p-4">What to check on your site</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                {claims.map((row) => (
+                                    <tr key={row.claim}>
+                                        <th scope="row" className="p-4 font-bold">{row.claim}</th>
+                                        <td className="p-4"><strong>{row.verdict}</strong> {row.detail}</td>
+                                        <td className="p-4">{row.check}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <BlogHeader id="slow-site">Does a slow site hurt SEO?</BlogHeader>
+                    <BlogText>
+                        It can, most when the pages competing with yours are about equally helpful. Google&apos;s page
+                        experience guidance says that when there&apos;s lots of helpful content for a query, a great page
+                        experience can contribute to success, and that Google still shows the most relevant content even
+                        when its page experience is sub-par. A slow page can also lose visitors before they read it,
+                        which costs leads whatever happens to rankings. There&apos;s no fixed size to the loss; the
+                        measurement steps further down show how to estimate it for your own pages.
+                    </BlogText>
+
+                    <BlogHeader id="core-web-vitals">Do Core Web Vitals affect SEO?</BlogHeader>
+                    <BlogText>
+                        Yes, as one input among many. Core Web Vitals measure loading (Largest Contentful Paint, LCP),
+                        responsiveness (Interaction to Next Paint, INP) and visual stability (Cumulative Layout Shift,
+                        CLS) for real Chrome users, collected in the Chrome UX Report (CrUX), which Google says informs
+                        its page experience ranking. web.dev sets &ldquo;good&rdquo; at LCP within 2.5 seconds, INP of
+                        200 milliseconds or less and CLS of 0.1 or less, measured at the 75th percentile of page loads.{" "}
+                        <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">
+                            Core Web Vitals explained
+                        </Link>{" "}
+                        explains each metric and how to fix it.
+                    </BlogText>
+
+                    <BlogHeader id="good-score">What is a good page speed score?</BlogHeader>
+                    <BlogText>
+                        Lighthouse calls 90 to 100 good, but that&apos;s the tool&apos;s grade for one lab test, and
+                        Google doesn&apos;t publish 70, 90 or 100 as a ranking requirement. PageSpeed Insights shows
+                        both: field data from real users over the previous 28 days, where a page has enough traffic,
+                        and a Lighthouse lab run. Our{" "}
+                        <Link href="/blog/how-to-achieve-100-pagespeed" className="text-cognac hover:underline">
+                            guide to checking your PageSpeed score and reaching 90+
+                        </Link>{" "}
+                        explains how to record the test so the number means something.
+                    </BlogText>
+                    <InsightBox variant="warning" label="Common category error">
+                        Search Console Core Web Vitals, CrUX field data and a mobile Lighthouse score are related
+                        performance tools, not interchangeable values. Label the source, population, period and
+                        conditions every time.
+                    </InsightBox>
+
+                    <BlogHeader id="live-sites">How many live sites meet Google&apos;s 2.5-second LCP?</BlogHeader>
+                    <BlogText>
+                        Few, in the two page-builder samples we tested. Of 30 live Elementor sites tested on 18 December
+                        2026, 6 had a mobile lab LCP within 2.5 seconds, and the median was 4.9 seconds. Of 37 live Divi
+                        sites tested on 15 December 2026, 5 did, with a median of about 5.0 seconds. These are lab runs on
+                        WordPress page-builder sites, not field data and not all websites. They show how uncommon fast
+                        loading is in those samples, not what it earns in rankings. The method and data are in{" "}
+                        <Link href="/blog/elementor-kills-seo" className="text-cognac hover:underline">our Elementor test</Link>{" "}
+                        and{" "}
+                        <Link href="/blog/divi-theme-slow" className="text-cognac hover:underline">our Divi test</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="one-rebuild">One rebuild we measured, and what it doesn&apos;t prove</BlogHeader>
+                    <BlogText>
+                        <Link href="/work/a-step-above-medical" className="text-cognac hover:underline">A Step Above Medical</Link>,
+                        a phlebotomy and IV therapy school and an independent client, moved off a Divi WordPress site to
+                        a Next.js site we built, live on 20 October 2026. Its home page scored 62 for mobile performance
+                        in PageSpeed Insights on 17 October 2026, from our baseline report (the old site is gone, so that
+                        run can&apos;t be repeated), and{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/blob/main/docs/research/datasets/asam-pagespeed-2026-12-13.json" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">99 on 13 December 2026</a>.
+                    </BlogText>
+                    <BlogText>
+                        Website bookings went from 7 in the 30 days before launch to 37 in the 30 days after (20 September
+                        to 19 October against 20 October to 18 November 2026). Google Ads spend rose about 27% over the
+                        same period, and the platform, hosting and templates all changed in the same release, so speed
+                        can&apos;t take the credit on its own. It&apos;s one site, not a benchmark, and we don&apos;t claim
+                        a ranking change from it.
+                    </BlogText>
+
                     <h2 className="mt-12 mb-3 text-2xl font-bold text-charcoal">Three evidence streams, and why you need all three</h2>
                     <p className="mb-2 leading-relaxed text-stone-700">
-                        A speed-and-search argument is only as good as the evidence behind it, and no single stream
-                        settles it. Search data tells you what changed in rankings and impressions but not why.
+                        One kind of evidence can&apos;t settle the speed-and-search question on its own. Search data tells you what changed in rankings and impressions but not why.
                         Experience data tells you what real visitors met and what a lab trace blames it on. Business
-                        data tells you whether any of it was worth money. Read one stream alone and you will attribute
-                        a traffic change to speed that a competitor&apos;s new page actually caused.
+                        data tells you whether any of it was worth money. Read one stream alone and you can credit speed
+                        with a traffic change that a competitor&apos;s new page caused.
                     </p>
                     <div className="my-8 grid gap-4 sm:grid-cols-3">
                         {[
@@ -184,56 +302,9 @@ export default function SpeedAndSeoGuide() {
                         ))}
                     </div>
 
-                    <BlogHeader>What Google confirms about Core Web Vitals</BlogHeader>
-                    <BlogText>
-                        Google&apos;s guidance, as read on October 8, 2026, defines Core Web Vitals as real-user metrics for loading,
-                        responsiveness and visual stability. At the 75th percentile, the published “good” thresholds are
-                        LCP within 2.5 seconds, INP within 200 milliseconds and CLS at or below 0.1. Google says its
-                        ranking systems use these metrics, while also stating that strong page experience does not
-                        override relevance and good report scores do not guarantee top rank.
-                    </BlogText>
-                    <BlogText>
-                        There is no single “most important SEO speed metric” disclosed by Google for every query.{" "}
-                        <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">
-                            LCP, INP and CLS
-                        </Link>{" "}
-                        cover different parts of experience. A technically relevant issue is the one that
-                        affects the visitor journey and fails the measured distribution.
-                    </BlogText>
-
-                    <BlogHeader>PageSpeed score is not a ranking cutoff</BlogHeader>
-                    <BlogText>
-                        PageSpeed Insights can show eligible field data and a Lighthouse lab result. The 0-to-100
-                        Lighthouse performance score is a weighted diagnostic generated under a synthetic profile. It
-                        changes with page state, test conditions and tool versions. The 90-to-100 range is Lighthouse&apos;s
-                        own &ldquo;good&rdquo; band, meaning the tool&apos;s verdict on its own weighted diagnostic, and
-                        that is the whole of what it means. Google does not publish 70, 90 or 100 as a direct ranking
-                        requirement. Our{" "}
-                        <Link href="/blog/how-to-achieve-100-pagespeed" className="text-cognac hover:underline">
-                            repeatable process for improving a Lighthouse score
-                        </Link>{" "}
-                        explains how to record the test profile so the number means something.
-                    </BlogText>
-                    <InsightBox variant="warning" label="Common category error">
-                        Search Console Core Web Vitals, CrUX field data and a mobile Lighthouse score are related
-                        performance tools, not interchangeable values. Label the source, population, period and
-                        conditions every time.
-                    </InsightBox>
-
-                    <BlogHeader>Mobile-first indexing does not mean “mobile score decides rank”</BlogHeader>
-                    <BlogText>
-                        Google primarily uses the mobile version of content for indexing and ranking. Its guidance
-                        focuses on keeping mobile content, metadata, structured data, images and crawl access equivalent
-                        and usable. This does not turn one mobile Lighthouse run into a ranking score.
-                    </BlogText>
-
-                    <BlogQuote>
-                        Google says good scores do not guarantee top rankings. Relevance still comes first.
-                    </BlogQuote>
-
                     <BlogHeader>Why speed and search results can move together</BlogHeader>
                     <BlogText>
-                        Several mechanisms can produce that pattern, and they are worth separating before deciding what
+                        Several things can produce that pattern, and they&apos;re worth separating before deciding what
                         to fix. The technical side is covered in{" "}
                         <Link href="/blog/how-to-speed-up-your-website" className="text-cognac hover:underline">
                             how to find what slows a website down
@@ -247,68 +318,29 @@ export default function SpeedAndSeoGuide() {
                     <BlogList
                         items={[
                             "Core Web Vitals are one part of Google's broader systems.",
-                            "Server failure, blocked resources or broken rendering can affect crawl and usable content as well as performance.",
+                            "A failing server, slow server response (TTFB), blocked resources or broken rendering can change what Googlebot can crawl and index, not just how fast the page feels.",
                             "A redesign or migration usually changes the content, the internal links, the metadata, the layout, the tracking and the platform all at once.",
-                            "Demand, competitors, how results are displayed, your links, the season and Google itself can all shift while you are changing speed.",
+                            "Demand, competitors, how results are displayed, your links, the season and Google itself can all shift while you're changing speed.",
                         ]}
                     />
                     <BlogText>
-                        The presence of a correlation does not identify the mechanism or prove a fixed effect. Claims
-                        that bounce rate automatically lowers rank, every 100 milliseconds creates the same revenue
-                        change, or speed alone moves a page a fixed number of positions exceed Google&apos;s guidance.
-                    </BlogText>
-
-                    <BlogHeader id="grading-the-claims">Four things you will be told, graded</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Search this question and four claims come back almost every time. They are not equally
-                            true, and the weakest one is usually stated with the most confidence. Taking them in order
-                            of how well they hold up.
-                        </BlogText>
-                    </div>
-                    <BlogText>
-                        <strong>Core Web Vitals are used by ranking systems. True.</strong> Google says so directly,
-                        and also says good scores do not guarantee top rankings and that relevance remains
-                        fundamental. Both halves are the claim; quoting only the first half is where the trouble
-                        starts.
-                    </BlogText>
-                    <BlogText>
-                        <strong>Mobile-first indexing means mobile speed matters most. Half true, and the wrong
-                        half is usually the one repeated.</strong> Google primarily uses the mobile version of
-                        content for indexing, which is about the content being present and crawlable on mobile. It
-                        does not mean a mobile Lighthouse score decides rank.
-                    </BlogText>
-                    <BlogText>
-                        <strong>Faster pages get crawled more, so speed helps via crawl budget. Overstated for
-                        almost every site that asks.</strong> Crawl budget is real and server response time does
-                        affect it, but Google has said it is not something most sites need to think about; it becomes
-                        a live concern at large URL counts or on sites generating pages faster than they can be
-                        crawled. If you have a few hundred pages, this is not your problem.
-                    </BlogText>
-                    <BlogText>
-                        <strong>Visitors leave after three seconds, and that bounce signals poor quality to search
-                        engines. This is the myth.</strong> The first half is a usability observation that varies
-                        enormously by intent, device and what the visitor came for. The second half is the part to
-                        reject: your analytics bounce rate is not a ranking input, and a specific second-count
-                        threshold is not something Google publishes. The claim survives because it sounds like it
-                        should be true, and because it is repeated in forum answers that predate the current guidance
-                        entirely.
+                        A correlation doesn&apos;t show the mechanism. Claims that bounce rate lowers rank, that every 100
+                        milliseconds changes revenue by the same amount, or that speed alone moves a page a set number
+                        of positions go beyond anything Google has published.
                     </BlogText>
 
                     <BlogHeader>How to measure a search effect</BlogHeader>
                     <BlogText>
                         Proving that a search change came from speed means ruling out everything else that shipped with
-                        it, which is why the release log comes first and the performance data comes fourth. Six steps
-                        do that. The last one is the one that gets skipped: report the competing explanations you could
-                        not eliminate, because a finding that names its own uncertainty is the only kind worth acting
-                        on.
+                        it, which is why the release log comes first and the performance data comes fourth. The last
+                        step is the one that gets skipped: report the explanations you couldn&apos;t rule out.
                     </BlogText>
                     <BlogList
                         items={[
                             "Note the exact release, and list every content, link, design, tracking, URL and technical change that went with it.",
                             "Compare Search Console pages and queries by country, device and search type across sensible periods.",
-                            "Check that Google can find the page, that it loads without an error, that nothing is blocking it, and that the content is actually in the page rather than loaded afterwards.",
-                            "Compare URL or template field Core Web Vitals where eligible data exists and retain lab traces for diagnosis.",
+                            "Check that Google can find the page, that it loads without an error, that nothing is blocking it, and that the content is in the page, not loaded afterwards.",
+                            "Compare URL or template field Core Web Vitals where there's enough data, and keep lab traces for diagnosis.",
                             "Use unaffected pages or staged rollouts as a comparison where the site and risk permit it.",
                             "Report uncertainty and competing explanations instead of assigning the full change to speed.",
                         ]}
@@ -328,14 +360,14 @@ export default function SpeedAndSeoGuide() {
 
                     <BlogHeader>How to measure business impact</BlogHeader>
                     <BlogText>
-                        Value a speed change from your own funnel rather than by borrowing somebody else&apos;s
-                        multiplier. Define the journey, segment it, watch the failure signals rather than only the
-                        conversions, and control for everything else that moved. Then state the result as a range with
-                        a confidence level. A single number with no range is the shape of a claim that was not
-                        measured. The evidentiary standard behind all of this is set out in our{" "}
+                        Value a speed change from your own funnel, not from somebody else&apos;s multiplier. A vendor
+                        case study shows what one company measured in one period; use it for ideas and methods, not as
+                        a number for your site. Define the journey, segment it, watch the failure signals as well as the
+                        conversions, control for everything else that moved, and state the result as a range. The
+                        standard behind this is in our{" "}
                         <Link href="/editorial-policy" className="text-cognac hover:underline">editorial policy</Link>, and{" "}
                         <Link href="/blog/aeo-web-performance-glossary" className="text-cognac hover:underline">the performance glossary</Link>{" "}
-                        defines the terms precisely.
+                        defines the terms.
                     </BlogText>
                     <BlogList
                         items={[
@@ -343,111 +375,39 @@ export default function SpeedAndSeoGuide() {
                             "Segment by route, device, traffic source, market, new or returning visitor and experiment state.",
                             "Track usability and failure signals such as interaction delay, form error, abandonment and support contacts.",
                             "Control or document offer, price, campaign, creative, inventory, seasonality and other releases.",
-                            "Use a range and confidence level; do not linearly extrapolate another company's case study.",
                         ]}
                     />
 
-                    <BlogHeader>How to read performance case studies</BlogHeader>
+                    <BlogHeader id="platform">Is the platform the problem?</BlogHeader>
                     <BlogText>
-                        A vendor-published case study can show that a named company changed particular metrics and observed
-                        particular outcomes during a stated period. It does not establish the same multiplier for
-                        another industry, traffic mix, implementation or experiment. Use it to generate hypotheses and
-                        study methods, then measure your own property.
-                    </BlogText>
-
-                    <BlogHeader id="our-own-rebuild">Our own rebuild, and what it does not prove</BlogHeader>
-                    <BlogText>
-                        <Link href="/work/panda-patches" className="text-cognac hover:underline">
-                            Panda Patches
-                        </Link>{" "}
-                        is owned by a PandaCodeGen co-founder, so this is founder-affiliated evidence rather
-                        than an independent client result. It ran on WordPress and WooCommerce before we rebuilt it on
-                        Next.js, Sanity, Supabase and Square. <strong>We are not publishing before-and-after scores for
-                        it here</strong>, because we do not hold dated test records with the device profile, network
-                        conditions and run count that would make those numbers mean anything. A figure without its
-                        method is not evidence, and separating those two things is what this page is about.
-                    </BlogText>
-                    <InsightBox variant="warning" label="Why there is no number in the paragraph above">
-                        Hold us to the standard we just set. We own a rebuilt property and we still cannot show you a
-                        defensible before-and-after for it, which is a worse position for us than having one. Even with
-                        clean records the figure would not isolate anything, because that rebuild changed the platform,
-                        the hosting, the templates and the images in the same release. The number is missing on purpose,
-                        and it is the same reason to distrust any single-property figure handed to you without its
-                        conditions attached.
-                    </InsightBox>
-
-                    <BlogHeader>Framework and platform choice</BlogHeader>
-                    <BlogText>
-                        WordPress, Shopify, Webflow, Wix, Squarespace and Next.js do not have universal score or ranking
-                        ceilings. Compare representative routes, content, integrations, field data, editor needs,
-                        security, ownership, operating cost and available controls. Optimize the current platform first
-                        when it can do what you need. Move when it cannot, and when the total cost makes moving worth it.
-                    </BlogText>
-                    <BlogText>
-                        Where you think the platform itself is the problem, start with the page-by-page diagnostic for that
-                        stack:{" "}
-                        <Link href="/blog/how-to-fix-slow-wordpress" className="text-cognac hover:underline">
-                            fixing a slow WordPress site
-                        </Link>
-                        ,{" "}
-                        <Link href="/blog/wix-too-slow" className="text-cognac hover:underline">
-                            testing a slow Wix site
-                        </Link>
-                        ,{" "}
-                        <Link href="/blog/squarespace-too-slow" className="text-cognac hover:underline">
-                            testing a slow Squarespace site
-                        </Link>{" "}
+                        Sometimes. WordPress, Shopify, Webflow, Wix, Squarespace and Next.js don&apos;t have universal
+                        speed or ranking ceilings, so optimize the current platform first when it can do what you need,
+                        and move when it can&apos;t. Start with the check for your stack:{" "}
+                        <Link href="/blog/how-to-fix-slow-wordpress" className="text-cognac hover:underline">fixing a slow WordPress site</Link>,{" "}
+                        <Link href="/blog/wix-too-slow" className="text-cognac hover:underline">testing a slow Wix site</Link>,{" "}
+                        <Link href="/blog/squarespace-too-slow" className="text-cognac hover:underline">testing a slow Squarespace site</Link>,{" "}
+                        <Link href="/blog/shopify-dawn-theme-slow" className="text-cognac hover:underline">diagnosing a Shopify Dawn theme</Link>{" "}
                         or{" "}
-                        <Link href="/blog/shopify-dawn-theme-slow" className="text-cognac hover:underline">
-                            diagnosing a Shopify Dawn theme
-                        </Link>
-                        . On GoHighLevel, the same check is{" "}
-                        <Link href="/blog/gohighlevel-website-speed" className="text-cognac hover:underline">
-                            speeding up a GoHighLevel website
-                        </Link>
-                        .
-                    </BlogText>
-
-                    <BlogHeader>Migration protects controls, not outcomes</BlogHeader>
-                    <BlogText>
-                        These are the controls a migration plan should name, and{" "}
-                        <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline">
-                            what a migration does to search visibility
-                        </Link>{" "}
-                        explains how each one is tested. Scoping and delivery sit under{" "}
-                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline">
-                            our WordPress migration service
-                        </Link>{" "}
-                        and{" "}
-                        <Link href="/services/custom-engineering" className="text-cognac hover:underline">
-                            custom engineering
-                        </Link>
-                        .
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Keep valuable URLs stable where practical and map every approved change to a relevant destination.",
-                            "Keep your content, your titles and descriptions, your internal links, your images and your markup exactly as they were.",
-                            "Crawl staging and production, test redirects and errors, submit sitemaps and keep rollback.",
-                            "Record representative performance acceptance and monitor Search Console after launch.",
-                        ]}
-                    />
-                    <BlogText>
-                        These practices reduce avoidable technical risk. They do not guarantee ranking retention,
-                        recovery, traffic growth or a timeline because search engines control those outcomes. What a
-                        scoped engagement covers is set out on our{" "}
-                        <Link href="/pricing" className="text-cognac hover:underline">
-                            pricing page
-                        </Link>
-                        .
+                        <Link href="/blog/gohighlevel-website-speed" className="text-cognac hover:underline">speeding up a GoHighLevel website</Link>.
+                        If you do move,{" "}
+                        <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline">what a migration does to search visibility</Link>{" "}
+                        lists the redirect and content checks to run. They reduce technical risk; they can&apos;t
+                        guarantee rankings, which search engines control. Scoping sits under{" "}
+                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline">our WordPress migration service</Link>.
                     </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Get your SEO-safe performance plan</h2>
+                        <p className="mb-4 leading-relaxed text-stone-300">
+                            We connect page-level field and lab evidence to your search and funnel data, then scope
+                            optimization or a rebuild without inventing a ranking or revenue result.
+                        </p>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            We will connect route-level field and lab evidence to search and funnel data, then scope
-                            optimization or migration without inventing a ranking or revenue result.
+                            Websites start at $1,500, and sites with bookings, payments and a staff or customer portal
+                            start at $10,000, paid 30/40/30. If we fail to deliver the signed scope, we refund 100% of the
+                            fees paid for it and start the refund within 4 to 5 business days. See the{" "}
+                            <Link href="/pricing" className="underline">pricing page</Link> for each tier.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">
                             Book a 15-min call <ArrowRight className="h-4 w-4" />
