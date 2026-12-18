@@ -55,6 +55,7 @@ const sources = [
     { name: "WordPress REST API", url: "https://developer.wordpress.org/rest-api/" },
     { name: "WordPress performance guide", url: "https://developer.wordpress.org/advanced-administration/performance/optimization/" },
     { name: "WordPress backups", url: "https://developer.wordpress.org/advanced-administration/security/backup/" },
+    { name: "Next.js documentation", url: "https://nextjs.org/docs" },
     { name: "Next.js server and client components", url: "https://nextjs.org/docs/app/getting-started/server-and-client-components" },
     { name: "Next.js caching guide", url: "https://nextjs.org/docs/app/getting-started/caching" },
     { name: "Next.js production checklist", url: "https://nextjs.org/docs/app/guides/production-checklist" },
@@ -188,11 +189,12 @@ export default function WordPressVsNextJsPage() {
                     <BlogText>
                         What we found on live WordPress page-builder sites: on 30{" "}
                         <Link href="/blog/elementor-kills-seo" className="text-cognac hover:underline">Elementor showcase sites we tested</Link>{" "}
-                        on 18 December 2026, the median mobile Largest Contentful Paint was 4.9 seconds in the lab and
-                        6 of 30 were within 2.5 seconds. On 37{" "}
-                        <Link href="/blog/divi-theme-slow" className="text-cognac hover:underline">live Divi sites</Link>, 5 of 37 were. These
-                        are WordPress sites built with page builders, not all WordPress sites, and we don&apos;t have a
-                        matching sample of Next.js sites, so don&apos;t read them as a head-to-head.
+                        on 18 December 2026, the median mobile lab Largest Contentful Paint (LCP) was 4.9 seconds, and
+                        6 of 30 had a lab LCP within 2.5 seconds. In our sample of{" "}
+                        <Link href="/blog/divi-theme-slow" className="text-cognac hover:underline">37 live Divi sites</Link>, tested on
+                        15 December 2026, the median lab LCP was about 5.0 seconds and 5 of 37 were within 2.5 seconds.
+                        These are WordPress sites built with page builders, not all WordPress sites, and we don&apos;t
+                        have a matching sample of Next.js sites, so don&apos;t read them as a head-to-head.
                     </BlogText>
                     <h3 className="mt-6 text-xl font-bold text-charcoal">How we build speed into a Next.js site</h3>
                     <BlogList items={[
@@ -214,8 +216,9 @@ export default function WordPressVsNextJsPage() {
                     <div data-speakable="true">
                         <BlogText>
                             Neither wins in general. WordPress is the better fit when pages and articles are the job and
-                            your team likes its editor. Next.js, a React framework developers build a site on, is the
-                            better fit when the website has to run part of the business: bookings, payments, customer
+                            your team likes its editor. Next.js, which{" "}
+                            <a href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">its docs</a>{" "}
+                            describe as a React framework for building full-stack web applications, is the better fit when the website has to run part of the business: bookings, payments, customer
                             records and staff work. These five differences usually decide it.
                         </BlogText>
                     </div>
@@ -390,13 +393,12 @@ export default function WordPressVsNextJsPage() {
 
                     <BlogHeader id="cost">What does each cost to build and run?</BlogHeader>
                     <BlogText>
-                        WordPress is usually cheaper to start when a maintained theme and plugins fit your needs. A
-                        Next.js build costs more up front and can replace manual work and overlapping subscriptions.
-                        Compare three years, not the launch invoice: our{" "}
-                        <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="text-cognac hover:underline">three-year cost model for WordPress and custom code</Link>{" "}
-                        does the sums, and{" "}
-                        <Link href="/blog/wordpress-migration-cost" className="text-cognac hover:underline">what a WordPress migration costs</Link>{" "}
-                        covers how a move is priced.
+                        WordPress is usually cheaper to start, and a Next.js build costs more up front but can replace
+                        manual work and overlapping subscriptions. Compare three years in our{" "}
+                        <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="text-cognac hover:underline">three-year cost model for WordPress and custom code</Link>,
+                        and see{" "}
+                        <Link href="/blog/wordpress-migration-cost" className="text-cognac hover:underline">what a WordPress to Next.js migration costs</Link>{" "}
+                        for the price of the move.
                     </BlogText>
 
                     <BlogHeader id="accessibility">Will customers find it easier to use?</BlogHeader>
