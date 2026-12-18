@@ -961,14 +961,14 @@
     "website-migration-cost-2026"
   ],
   "wordpress-vs-nextjs": [
-    "how-to-fix-slow-wordpress",
-    "will-migrating-hurt-my-seo",
-    "how-to-migrate-wordpress-to-nextjs",
-    "core-web-vitals-explained",
-    "wordpress-vs-custom-code-real-cost-3-years",
-    "do-you-own-your-website",
-    "divi-theme-slow",
     "elementor-kills-seo",
-    "wordpress-traffic-drop-speed"
+    "divi-theme-slow",
+    "how-to-fix-slow-wordpress",
+    "core-web-vitals-explained",
+    "how-to-migrate-wordpress-to-nextjs",
+    "will-migrating-hurt-my-seo",
+    "wordpress-vs-custom-code-real-cost-3-years",
+    "wordpress-migration-cost",
+    "do-you-own-your-website"
   ]
 }
