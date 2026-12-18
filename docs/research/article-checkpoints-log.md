@@ -33,6 +33,8 @@ last one lands around mid-January 2027.
 
 Order: most Search Console impressions first (90 days to 16 Dec 2026). Impressions / clicks.
 
+Reordered 18 Dec by real search volume (seodata US): next up elementor-kills-seo ("elementor seo" cluster about 600/month, position 32), webflow-user-accounts-sunset-date-2026 (90 to 140/month, position 8), wordpress-vs-nextjs (about 190/month, position 15 to 17). pagepro-alternatives moved down: every "alternatives" query on the site stopped on 20 Nov and none has measurable volume, so its 471 impressions look automated; it still ranks 1 to 3.
+
 1. [ ] pagepro-alternatives (471 / 0)
 2. [ ] nextjs-sanity-stack (260 / 3)
 3. [ ] webflow-user-accounts-sunset-date-2026 (213 / 0)
