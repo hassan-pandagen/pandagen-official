@@ -9,7 +9,7 @@ export const partnerFaqs: readonly { q: string; a: string }[] = [
   },
   {
     q: "Will our clients know PandaCodeGen is building the site?",
-    a: "No. We stay completely invisible. Your GitHub, your Vercel deployment, your custom domain, your brand emails if you want them routed that way. Your client sees YOUR agency as the builder.",
+    a: "Only if you tell them. We never contact your client, and the code, commits, deployments and emails carry your agency's name, not ours: your GitHub, your Vercel, your domain. Whether to introduce us is your decision. If a client's contract requires you to name subcontractors, that's yours to handle.",
   },
   {
     q: "What if the client wants to meet the developer?",

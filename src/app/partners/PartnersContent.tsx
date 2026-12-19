@@ -23,7 +23,7 @@ const processSteps = [
   {
     step: "02",
     title: "We Build. Invisibly.",
-    desc: "Custom Next.js build under your brand. Your GitHub, your Vercel, your domain, your deploys. We communicate only with you. Your client never knows we exist.",
+    desc: "Custom Next.js build under your brand. Your GitHub, your Vercel, your domain, your deploys. We communicate only with you and never contact your client. Nothing we deliver carries our name.",
     duration: "Days 4-14",
   },
   {
@@ -196,7 +196,7 @@ export default function PartnersContent() {
             commitment: "One pilot project to start",
             fit: "Full-service agencies adding development capacity without hiring engineers.",
             includes: [
-              "We stay invisible to your clients",
+              "We never contact your clients, and you decide whether to introduce us",
               "Your GitHub, Vercel, domain and branding",
               "Our fixed scope plus your 35% markup becomes your client quote: our $3,500 becomes your $4,725, which is a 25.9% gross margin on that sale before your own costs",
               "Mutual NDA signed before any project detail is shared",

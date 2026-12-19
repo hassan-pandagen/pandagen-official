@@ -229,10 +229,10 @@ export default function WhiteLabelDevelopmentGuide() {
                     </div>
                     <p className="mb-6 text-xs text-stone-500">Terms as published on <Link href="/partners" className="text-cognac hover:underline">/partners</Link>, read December 19, 2026.</p>
                     <BlogText>
-                        Whether the client knows a partner exists depends on the agreements. On white-label work we
-                        communicate only with the agency under a mutual NDA, but procurement rules, the access the work
-                        needs or the client&apos;s own contract can require disclosure, so don&apos;t promise a client
-                        they&apos;ll never know.
+                        Whether the client knows a partner exists is the agency&apos;s decision. On white-label work we
+                        communicate only with the agency under a mutual NDA and never contact the client, but
+                        procurement rules, the access the work needs or the client&apos;s own contract can require
+                        disclosure, so don&apos;t promise a client they&apos;ll never know.
                     </BlogText>
 
                     <BlogHeader id="cost">How much does white-label web development cost?</BlogHeader>
