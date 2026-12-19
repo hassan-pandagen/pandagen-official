@@ -2217,33 +2217,37 @@ export const blogPosts: BlogPost[] = [
   {
     id: "wordpress-traffic-drop-speed",
     cardStat: "4 paths",
-    cardStatLabel: "Measurement, technical, demand and search",
-    title: "WordPress Traffic Drop in 2026: Speed, SEO, Tracking or Demand?",
-    excerpt: "Diagnose a WordPress traffic drop across tracking, technical changes, search demand, Google updates, content, competitors and page experience.",
+    cardStatLabel: "Tracking, technical, demand and Google updates",
+    title: "WordPress Traffic Drop Diagnosis: Find the Cause in 2026",
+    excerpt: "Traffic fell? Check tracking first, then indexing, releases, demand and Google updates. A WordPress checklist and a free diagnosis worksheet.",
     category: "WordPress",
-    readTime: "8 min",
+    readTime: "9 min",
     date: "Jan 28",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'traffic',
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-19",
     faqs: [
       {
         question: "Why is my website traffic decreasing?",
-        answer: "Possible causes include tracking, crawl or indexing defects, a release, changing demand, competition, content quality, Google systems or page experience. Define the affected metric, dates, pages, queries, devices and channels, then test each hypothesis with Search Console, analytics, server and release evidence."
+        answer: "Start with tracking, indexing, a recent release or a change in demand, because those are the cheapest to rule out. Then check Google updates, competitors and content. Define what fell, on which dates and pages, and test each cause against Search Console, GA4 and your release log."
+      },
+      {
+        question: "Did a Google update cause my traffic drop?",
+        answer: "Compare your drop date with the Google Search Status Dashboard. If a core update was rolling out and pages across the site fell, test the update as the cause, but Google advises against quick fixes. Compare the pages that fell with those that held before you change anything."
+      },
+      {
+        question: "How long does it take to recover from a traffic drop?",
+        answer: "It depends on the cause, and nobody can promise a date. Fixed tracking counts correctly from the day it's repaired, and technical fixes wait for Google to recrawl. After a core update, Google says to wait at least a full week after it finishes, and some sites wait for the next core update."
       },
       {
         question: "Does website speed affect SEO?",
-        answer: "Google says Core Web Vitals are used by its ranking systems, but page experience is broader and good scores do not guarantee top rankings. Check whether field performance changed before the decline and whether the affected pages, devices and dates align. A later Lighthouse score does not prove causation."
-      },
-      {
-        question: "How do I check if my site is too slow?",
-        answer: "Use field Core Web Vitals for affected page groups where data exists, then repeat controlled lab tests under recorded device, network, region, consent and account conditions. Inspect origin, cache, assets, JavaScript, third parties and interactions rather than relying on one score."
+        answer: "Yes, Google says Core Web Vitals are used by its ranking systems, but page experience isn't one signal and good scores don't guarantee top rankings. Check whether field data for the affected pages got worse before the drop before you blame speed."
       },
       {
         question: "Can I recover lost traffic from a slow website?",
-        answer: "Repairing a confirmed performance regression can improve user experience, but traffic recovery depends on the actual cause and search processing. Fix the supported cause, monitor affected cohorts and avoid promising a ranking or recovery window."
+        answer: "Only if speed was the confirmed cause. Fix the measured slowdown, then watch the affected pages in Search Console. Google has to recrawl them first, and nobody can promise when or whether the traffic returns."
       }
     ]
   },
