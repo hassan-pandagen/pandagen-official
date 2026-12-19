@@ -15,6 +15,12 @@ const covers = {
   "website-monthly-running-cost": ["assets/blog-photo-sources/server-cables.webp", "attention"],
   "wordpress-to-nextjs-migration-agencies": ["public/work/emblematic-studio.png", "top"],
   "online-booking-small-business-website": ["public/work/a-step-above-medical-preview-homepage.png", "top"],
+  // 19 Dec 2026: the five guides added 18 Nov had no cover (Screaming Frog baseline found the 404s).
+  "class-registration-software-vs-custom-booking-system": ["public/work/a-step-above-medical-portal-classes.png", "left top"],
+  "how-to-document-business-workflows": ["public/work/northdeck-group-process.png", "top"],
+  "how-to-budget-for-custom-software": ["public/work/panda-patches-crm-new-order.png", "left top"],
+  "when-to-rebuild-an-aging-system": ["public/work/enterprise-ops.png", "left top"],
+  "supabase-vercel-cost": ["public/work/a-step-above-medical-portal-exports.png", "left top"],
 };
 for (const [id, [source, position, region]] of Object.entries(covers)) {
   // region: crop to the useful part of a wide screenshot first, so cards show the content.
