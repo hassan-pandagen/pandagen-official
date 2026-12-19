@@ -1,0 +1,35 @@
+{
+ "responseColumns": ["Ref", "Requirement", "Must or nice to have", "Meets? Yes / Partly / No / Alternative", "How you'll deliver it (and proposal page)", "In the fixed price? Yes, or extra cost", "Assumptions or exceptions"],
+ "responseExample": [
+  {"ref": "5.3", "requirement": "Learner sign-up form, sent to the program coordinator", "priority": "Must have", "meets": "Yes", "how": "An online form in English and Spanish. Each sign-up emails the coordinator and is stored where only staff log-ins can see it (page 5).", "inPrice": "Yes", "assumptions": "None"},
+  {"ref": "5.4", "requirement": "Placement-test booking in an open time slot", "priority": "Must have", "meets": "Yes", "how": "Learners pick a slot from times the coordinator sets in the editor, and both get a confirmation email (page 5).", "inPrice": "Yes", "assumptions": "Email reminders are included; text-message reminders are not."},
+  {"ref": "5.6", "requirement": "Donations into the donor database", "priority": "Must have", "meets": "Partly", "how": "One-off and monthly gifts through your current payment provider, on a donate page on your own site (page 6).", "inPrice": "Yes", "assumptions": "The link into the donor database depends on what your payment provider supports. We confirm it in the first week."},
+  {"ref": "5.8", "requirement": "Redirects from every old page and moved post", "priority": "Must have", "meets": "Yes", "how": "A redirect map for all 40 pages and about 50 moved posts, tested before launch and checked in Search Console after it (page 7).", "inPrice": "Yes", "assumptions": "Archived posts don't need pages of their own on the new site."},
+  {"ref": "5.12", "requirement": "Log-in area for volunteer tutors' lesson materials", "priority": "Nice to have", "meets": "Alternative", "how": "A password-protected materials page at launch, with a full tutor log-in as a later option (page 6).", "inPrice": "Extra: $[amount]", "assumptions": "Quoted separately, so it stays out of the price comparison."}
+ ],
+ "oneOffLines": ["Discovery and planning", "Design", "Build and integrations", "Content migration and redirects", "Testing, accessibility and launch", "Training and handover"],
+ "runningLines": ["Hosting", "Maintenance, security updates and support", "Software licences, plugins and paid services", "Other running costs (say what)"],
+ "scoreScale": [
+  {"score": 5, "label": "Excellent", "meaning": "Meets the requirement in full, with clear evidence and a plan you can check."},
+  {"score": 4, "label": "Good", "meaning": "Meets the requirement in full; a few details are thin."},
+  {"score": 3, "label": "Satisfactory", "meaning": "Meets the requirement, with weaknesses you'd want fixed."},
+  {"score": 2, "label": "Below average", "meaning": "Meets only part of the requirement."},
+  {"score": 1, "label": "Unsatisfactory", "meaning": "Mentions the requirement but doesn't show how it will be met."},
+  {"score": 0, "label": "Does not meet", "meaning": "Doesn't meet the requirement, or doesn't answer it."}
+ ],
+ "exampleBids": [
+  {"name": "Bidder A", "build": 12500, "monthly": 400},
+  {"name": "Bidder B", "build": 15000, "monthly": 150},
+  {"name": "Bidder C", "build": 17500, "monthly": 100}
+ ],
+ "exampleScores": {
+  "Bidder A": [[4, 3, 4], [3, 3, 4], [4, 2, 3]],
+  "Bidder B": [[4, 4, 3], [4, 3, 3], [5, 4, 1]],
+  "Bidder C": [[5, 4, 4], [4, 4, 5], [5, 3, 4]]
+ },
+ "exampleConsensus": {
+  "Bidder A": [4, 3, 4],
+  "Bidder B": [4, 4, 3],
+  "Bidder C": [5, 4, 4]
+ }
+}
