@@ -11,6 +11,7 @@ import { BlogAuthor, BlogHeader, BlogList, BlogText } from "@/components/ui/Blog
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import rfpSections from "@/data/website-rfp-template.json";
+import rfpExample from "@/data/website-rfp-example.json";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
@@ -22,9 +23,11 @@ const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 // src/data/website-rfp-template.json; public/resources/website-rfp-template.docx is generated
 // from the same file, so regenerate the Word file whenever the JSON changes.
 // The advice section is first-hand from the bidder's side; it names no RFP issuer.
-const title = "Website RFP Template: Free Web Design Request for Proposal (Word)";
+// 19 Dec 2026: filled-in example added (src/data/website-rfp-example.json, a fictional nonprofit).
+// Both Word files come from scripts/make_rfp_docx.py (template | example).
+const title = "Website RFP Template and Example: Free Web Design RFP (Word)";
 const description =
-    "A free website RFP template in Word: the 10 sections agencies need to send comparable proposals, plus what we see from the bidder's side that gets better ones.";
+    "A free website RFP template in Word, a filled-in example for a fictional nonprofit redesign, and what we see from the bidder's side that gets better proposals.";
 
 export const dynamic = "force-static";
 
@@ -33,13 +36,13 @@ export const metadata: Metadata = {
     description,
     alternates: { canonical: `/blog/${postId}` },
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
-    keywords: ["website RFP template", "web design RFP template", "website redesign RFP template", "request for proposal website", "website RFP"],
+    keywords: ["website RFP template", "website RFP example", "web design RFP template", "website redesign RFP template", "request for proposal website", "website RFP"],
     openGraph: {
         title,
         description,
         type: "article",
         publishedTime: "2026-12-18",
-        modifiedTime: "2026-12-18",
+        modifiedTime: "2026-12-19",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath(`/blog/${postId}`)],
@@ -61,7 +64,7 @@ const articleSchema = {
             image: ogImageUrlForPath(`/blog/${postId}`),
             description,
             datePublished: "2026-12-18",
-            dateModified: "2026-12-18",
+            dateModified: "2026-12-19",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -80,7 +83,7 @@ const articleSchema = {
                 { "@type": "Thing", name: "Request for proposal", sameAs: ["https://en.wikipedia.org/wiki/Request_for_proposal"] },
                 { "@type": "Thing", name: "Web design", sameAs: ["https://en.wikipedia.org/wiki/Web_design"] },
             ],
-            timeRequired: "PT8M",
+            timeRequired: "PT9M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
         },
@@ -104,6 +107,10 @@ const articleSchema = {
         },
     ],
 };
+
+const exampleHighlights = rfpExample.sections
+    .filter((section) => section.tip && section.says)
+    .map((section) => ({ section: section.h.replace(/^\d+\.\s*/, ""), says: section.says, why: section.tip }));
 
 const inlineLinkClass =
     "font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac";
@@ -130,26 +137,32 @@ export default function WebsiteRfpTemplatePage() {
                             how much, so their proposals can be compared side by side. This template has the 10
                             sections a good one covers: key dates, about you, the current site, goals, scope, technical
                             requirements, budget, what to include in a proposal, how you&apos;ll choose, and a contact.
-                            Download it as a Word file or copy it from this page.
+                            Download it as a Word file, copy it from this page, or start from the filled-in example below.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Written December 18, 2026, from the bidder&apos;s side: we answer website RFPs from nonprofits, public bodies and businesses in the US, Canada and Europe.</p>
+                        <p className="mt-4 text-xs text-stone-500">Written December 18, 2026, example added December 19, from the bidder&apos;s side: we answer website RFPs from nonprofits, public bodies and businesses in the US, Canada and Europe.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id={postId} />
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId={postId} published="2026-12-18" readTime="8 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId={postId} published="2026-12-18" readTime="9 min read" />
 
                     <section id="download" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-3 text-2xl font-bold text-charcoal">Download the website RFP template</h2>
+                        <h2 className="mb-3 text-2xl font-bold text-charcoal">Download the website RFP template and example</h2>
                         <p className="mb-5 leading-relaxed text-stone-700">
-                            A Word file, free, with no email needed. It opens in Word or Google Docs. Replace everything
-                            in [square brackets], delete what doesn&apos;t apply, and send it as a PDF.
+                            Two Word files, free, with no email needed. Both open in Word or Google Docs. In the template,
+                            replace everything in [square brackets], delete what doesn&apos;t apply, and send it as a PDF.
+                            The example shows the same template filled in for a made-up nonprofit.
                         </p>
-                        <a href="/resources/website-rfp-template.docx" download className="inline-flex items-center gap-2 rounded-full bg-charcoal px-5 py-3 text-sm font-bold text-white hover:bg-black">
-                            <Download className="h-4 w-4" aria-hidden="true" /> Website RFP template (Word)
-                        </a>
+                        <div className="flex flex-wrap gap-3">
+                            <a href="/resources/website-rfp-template.docx" download className="inline-flex items-center gap-2 rounded-full bg-charcoal px-5 py-3 text-sm font-bold text-white hover:bg-black">
+                                <Download className="h-4 w-4" aria-hidden="true" /> Website RFP template (Word)
+                            </a>
+                            <a href="/resources/website-rfp-example.docx" download className="inline-flex items-center gap-2 rounded-full border border-charcoal/30 bg-white px-5 py-3 text-sm font-bold text-charcoal hover:border-charcoal">
+                                <Download className="h-4 w-4" aria-hidden="true" /> Filled-in example (Word)
+                            </a>
+                        </div>
                     </section>
 
                     <BlogHeader id="template">The website RFP template</BlogHeader>
@@ -168,6 +181,60 @@ export default function WebsiteRfpTemplatePage() {
                             </div>
                         ))}
                     </div>
+
+                    <BlogHeader id="example">Website RFP example: the template filled in</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Here is the template filled in for Alder Creek Literacy Council, a made-up nonprofit replacing
+                            a 2019 WordPress site. It needs online class sign-ups, donations, two languages and an
+                            accessible design, which covers most of what a redesign RFP has to say. Every name, address,
+                            date and figure in it is invented to show the format, so set your own scope and budget.
+                        </BlogText>
+                    </div>
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                        <table className="w-full min-w-[640px] text-left text-sm">
+                            <caption className="sr-only">Five lines from the website RFP example and why each is written that way</caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th scope="col" className="p-4">Section</th>
+                                    <th scope="col" className="p-4">What the example says</th>
+                                    <th scope="col" className="p-4">Why it&apos;s written this way</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                {exampleHighlights.map((row) => (
+                                    <tr key={row.section}>
+                                        <th scope="row" className="p-4 font-bold">{row.section}</th>
+                                        <td className="p-4">{row.says}</td>
+                                        <td className="p-4">{row.why}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <details className="group my-6 rounded-2xl border border-stone-200 bg-white p-6 md:p-8">
+                        <summary className="cursor-pointer font-bold text-charcoal">Read the full example ({rfpExample.sections.length} sections)</summary>
+                        <p className="mt-6 mb-2 font-serif text-2xl text-charcoal">{rfpExample.title}</p>
+                        <p className="mb-6 rounded-xl bg-cognac/5 p-4 text-sm text-stone-700"><strong className="text-cognac">Example.</strong> {rfpExample.note}</p>
+                        {rfpExample.sections.map((section) => (
+                            <div key={section.h} className="mb-6 last:mb-0">
+                                <h3 className="mb-2 text-lg font-bold text-charcoal">{section.h}</h3>
+                                <ul className="list-disc space-y-1 pl-6 text-stone-700">
+                                    {section.items.map((item) => <li key={item}>{item}</li>)}
+                                </ul>
+                                {section.tip && (
+                                    <p className="mt-3 rounded-lg bg-stone-100 p-3 text-sm italic text-stone-600">
+                                        <span className="font-bold not-italic text-cognac">Why it&apos;s written this way:</span> {section.tip}
+                                    </p>
+                                )}
+                            </div>
+                        ))}
+                    </details>
+                    <BlogText>
+                        The example is also a{" "}
+                        <a href="/resources/website-rfp-example.docx" download className={inlineLinkClass}>Word file</a>, with
+                        the same notes, if you&apos;d rather edit it than start from the blank template.
+                    </BlogText>
 
                     <BlogHeader id="better-proposals">How to get better proposals: what we see from the bidder&apos;s side</BlogHeader>
                     <BlogText>

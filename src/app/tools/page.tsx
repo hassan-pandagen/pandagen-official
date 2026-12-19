@@ -82,7 +82,7 @@ const tools = [
   {
     href: "/blog/website-rfp-template#download",
     name: "Website RFP template",
-    get: "A Word template with the 10 sections agencies need to send proposals you can compare: dates, scope, budget, what to include and how you'll choose.",
+    get: "A Word template with the 10 sections agencies need to send proposals you can compare (dates, scope, budget, what to include and how you'll choose), plus a filled-in example.",
     data: "What we see from the bidder's side when we answer website RFPs.",
   },
 ];
