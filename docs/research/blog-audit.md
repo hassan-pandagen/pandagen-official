@@ -67,7 +67,7 @@ Order: real search volume first (seodata US, 18 Dec), then Search Console impres
 7. [x] wordpress-traffic-drop-speed (162 / 0)
 8. [x] ai-built-website-checklist (108 / 7)
 9. [x] for-agencies-offer-custom-web-development (98 / 0)
-10. [ ] website-portability (93 / 1)
+10. [x] website-portability (93 / 1)
 11. [ ] gohighlevel-vs-wordpress (88 / 0)
 12. [ ] lovable-site-not-showing-on-google (76 / 0)
 13. [ ] wordpress-migration-cost (58 / 0)

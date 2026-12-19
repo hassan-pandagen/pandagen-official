@@ -14,6 +14,8 @@
  *    date in `checkedAt`. The quote is copied exactly (curly apostrophes and
  *    all), so anyone can re-find it with Ctrl+F on the linked page. Re-read the
  *    page before changing a row, and move `checkedAt` only when you have.
+ *    Where the vendor's sentence has a typo, the quote keeps it and adds [sic].
+ *    Where the quote is a list item, `listedUnder` holds the heading above it.
  * 2. No adverse claim without a quote, and no claim about any platform's
  *    quality. Where a platform IS portable (self-hosted WordPress and
  *    WooCommerce are GPL open source; Shopify exports products, customers and
@@ -74,7 +76,12 @@ export interface PortabilityFact {
   /** Plans or conditions the row depends on, where the vendor states them. */
   plans?: string;
   /** A second source, when the detail makes a second claim. Same rules. */
-  also?: { sourceUrl: string; quote: string };
+  also?: { sourceUrl: string; quote: string; listedUnder?: string };
+  /**
+   * When the quote is a list item, the heading or lead-in sentence it sits under
+   * on the vendor page, so a short item still reads as the vendor's full rule.
+   */
+  listedUnder?: string;
 }
 
 export interface LicenceNote {
@@ -83,9 +90,13 @@ export interface LicenceNote {
   quote: string;
 }
 
-/** The date every vendor row below was read. */
-export const PORTABILITY_CHECKED = "2026-10-08";
-export const PORTABILITY_CHECKED_LABEL = "8 October 2026";
+/**
+ * The date every vendor row below was read. First read 8 Oct 2026; every row,
+ * licence line and Sanity/Next.js source re-read 19 Dec 2026, when Wix and
+ * Squarespace had reworded four of the quoted sentences (rows updated to match).
+ */
+export const PORTABILITY_CHECKED = "2026-12-19";
+export const PORTABILITY_CHECKED_LABEL = "19 December 2026";
 
 /**
  * Where "the full comparison" links point. Switched 4 Oct 2026 to the post
@@ -120,10 +131,12 @@ export const ITEM_LABELS: Record<PortabilityItem, string> = {
 const ITEM_ORDER: PortabilityItem[] = ["design", "pages", "posts", "collections", "products", "customers", "orders", "media", "extras", "domain"];
 
 export const PLATFORMS: Record<PlatformId, { name: string; note?: string; licence: LicenceNote }> = {
+  // 19 Dec 2026: Wix's terms (revised 22 Oct 2026) no longer serve the old
+  // "does not claim ownership" sentence, so this cites Wix's ownership help page.
   wix: { name: "Wix", licence: {
-    detail: "Wix doesn't claim ownership of your content.",
-    sourceUrl: "https://www.wix.com/about/terms-of-use",
-    quote: "Wix does not claim ownership rights on your User Content or the content you connected to the Wix Services." } },
+    detail: "Wix's help center says a site and its content belong to the owner of the Wix account they were made in.",
+    sourceUrl: "https://support.wix.com/en/article/wix-site-and-content-ownership",
+    quote: "The owner of any sites or content is the owner of the Wix account under which the content was created." } },
   squarespace: { name: "Squarespace", licence: {
     detail: "Squarespace owns the templates.",
     sourceUrl: "https://www.squarespace.com/terms-of-service",
@@ -155,7 +168,8 @@ export const PLATFORMS: Record<PlatformId, { name: string; note?: string; licenc
 };
 
 const C = PORTABILITY_CHECKED;
-const WP_EXPORT_QUOTE = "This format, which is called and WordPress eXtended RSS or WXR file, will contain your posts, pages, custom post types, comments, custom fields, categories, tags, custom taxonomies, and users.";
+// "called and [sic]": the stray "and" is in WordPress's own sentence.
+const WP_EXPORT_QUOTE = "This format, which is called and [sic] WordPress eXtended RSS or WXR file, will contain your posts, pages, custom post types, comments, custom fields, categories, tags, custom taxonomies, and users.";
 const WOO_COE_QUOTE = "The WooCommerce Customer / Order / Coupon Export extension lets you export your site’s customers, orders, or coupons to a CSV or XML file.";
 const WOO_REPORT_CSV = { sourceUrl: "https://woocommerce.com/document/woocommerce-analytics/", quote: "an option to download a CSV copy of the data used in the report for further analysis." };
 
@@ -186,9 +200,10 @@ export const PLATFORM_PORTABILITY: readonly PortabilityFact[] = [
     sourceUrl: "https://support.wix.com/en/article/wix-contacts-exporting-your-contacts",
     quote: "You can export up to 50,000 site contacts at once to a CSV file." },
   { platform: "wix", item: "orders", status: "exports", checkedAt: C,
-    detail: "Orders export to a spreadsheet file for Wix Stores, Bookings, Restaurants and Donations.",
+    detail: "Orders export from the Orders tab to a spreadsheet file.",
     sourceUrl: "https://support.wix.com/en/article/exporting-orders-3126323",
-    quote: "Important: This article is relevant for Wix Stores, Wix Bookings, Wix Restaurants Orders, Wix Donations, and is in the process of becoming available for Pricing Plans." },
+    quote: "You can export the data you need and remove the data you're not interested in at the moment.",
+    also: { sourceUrl: "https://support.wix.com/en/article/exporting-orders-3126323", quote: "The time of purchase recorded in the CSV file is always given in Coordinated Universal Time (UTC)." } },
   { platform: "wix", item: "media", status: "partial", checkedAt: C,
     detail: "Files you uploaded download from the Media Manager, folder by folder. Free Wix and Shutterstock media can't be downloaded.",
     sourceUrl: "https://support.wix.com/en/article/wix-media-downloading-files-from-the-media-manager",
@@ -200,17 +215,21 @@ export const PLATFORM_PORTABILITY: readonly PortabilityFact[] = [
 
   // ── Squarespace ──────────────────────────────────────────────────────────
   { platform: "squarespace", item: "design", status: "stays", checkedAt: C,
-    detail: "The export is a content file formatted for WordPress of some of the content. Design and styling don't come with it, because many features rely on Squarespace's own code.",
+    detail: "The export is a content file, in WordPress's format, holding some of the content. Style settings and custom CSS don't come with it, because many features rely on Squarespace's own code.",
     sourceUrl: "https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content",
-    quote: "Not everything will export, as many features rely on our platform’s JavaScript and CSS." },
+    quote: "Many features rely on our platform's JavaScript and CSS, so some content doesn't export." },
   { platform: "squarespace", item: "pages", status: "partial", checkedAt: C,
     detail: "Layout pages with text and image blocks export. Album, cover, index, calendar, portfolio and store pages don't. Trial sites can't export at all.",
     sourceUrl: "https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content",
-    quote: "Other page types (including album pages, cover pages, index pages, info pages, calendar pages, portfolio pages, and store pages)" },
+    listedUnder: "Content that doesn't export",
+    quote: "Other page types (including album pages, cover pages, index pages, info pages, calendar pages, portfolio pages, and store pages)",
+    also: { sourceUrl: "https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content", quote: "You can't export from a trial site." } },
   { platform: "squarespace", item: "posts", status: "partial", checkedAt: C,
     detail: "One blog page exports with its posts and up to 1,000 comments per post. Any other blog pages stay behind.",
     sourceUrl: "https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content",
-    quote: "One blog page, including all of its posts and up to 1000 comments per post" },
+    listedUnder: "Content that exports",
+    quote: "One blog page, including all of its posts and up to 1000 comments per post",
+    also: { sourceUrl: "https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content", listedUnder: "Content that doesn't export", quote: "More than one blog page" } },
   { platform: "squarespace", item: "products", status: "exports", checkedAt: C,
     detail: "Commerce products export to an editable spreadsheet, up to 10,000 products.",
     sourceUrl: "https://support.squarespace.com/hc/en-us/articles/360000694948-Export-products-to-a-csv",
@@ -220,9 +239,9 @@ export const PLATFORM_PORTABILITY: readonly PortabilityFact[] = [
     sourceUrl: "https://support.squarespace.com/hc/en-us/articles/360046485652-The-Contacts-panel",
     quote: "Notes and saved addresses aren't in the .csv export, except for a customer's last used address on a physical product order." },
   { platform: "squarespace", item: "orders", status: "exports", checkedAt: C,
-    detail: "Orders export to a spreadsheet file on every plan.",
+    detail: "Orders download as a spreadsheet file from the Orders panel.",
     sourceUrl: "https://support.squarespace.com/hc/en-us/articles/206540677-Export-Commerce-orders",
-    quote: "Exporting via .csv is available on all plans." },
+    quote: "Download your orders as a .csv spreadsheet, or send new orders to Google Drive or Zapier automatically." },
   { platform: "squarespace", item: "media", status: "partial", checkedAt: C,
     detail: "Images and uploaded videos don't export in bulk. Images download one at a time from the Asset library.",
     sourceUrl: "https://support.squarespace.com/hc/en-us/articles/205814028-Import-to-and-export-from-your-site",
@@ -261,7 +280,8 @@ export const PLATFORM_PORTABILITY: readonly PortabilityFact[] = [
     // below was on the CMS import page, not the Assets panel page.
     detail: "The code export includes the images uploaded to the Assets panel, on Workspace plans. Images and files in editable content lists export only as links, so Webflow says to keep the old site or download them by hand.",
     sourceUrl: "https://help.webflow.com/hc/en-us/articles/33961386739347-How-do-I-export-my-Webflow-site-code",
-    quote: "with all the images uploaded in your site’s Assets panel",
+    listedUnder: "The downloaded ZIP file contains all your site’s pages, styles, scripts, and images:",
+    quote: "An images folder with all the images uploaded in your site’s Assets panel",
     also: { sourceUrl: "https://help.webflow.com/hc/en-us/articles/33961290794771-How-do-I-import-content-into-the-Webflow-CMS", quote: "Unless you're migrating to a new Webflow site, keep the original site as a backup or download your images and files manually." } },
   { platform: "webflow", item: "domain", status: "exports", checkedAt: C,
     detail: "Domains bought through Webflow are bought from IONOS and sit in your own IONOS account.",
@@ -283,9 +303,11 @@ export const PLATFORM_PORTABILITY: readonly PortabilityFact[] = [
     sourceUrl: "https://help.shopify.com/en/manual/shopify-admin/duplicate-store",
     quote: "Optional: Copy and paste your blog posts and online store pages." },
   { platform: "shopify", item: "products", status: "exports", checkedAt: C,
-    detail: "Products export to a spreadsheet file, which Shopify suggests for backups and for moving products.",
+    detail: "Products export to a spreadsheet file, which Shopify suggests for backups and for moving products to a new Shopify store.",
     sourceUrl: "https://help.shopify.com/en/manual/products/import-export/export-products",
-    quote: "You can export your products to a CSV file to help with several tasks:" },
+    listedUnder: "You can export your products to a CSV file to help with several tasks:",
+    quote: "Creating a backup of your products.",
+    also: { sourceUrl: "https://help.shopify.com/en/manual/products/import-export/export-products", listedUnder: "You can export your products to a CSV file to help with several tasks:", quote: "Moving your existing products to a new Shopify store." } },
   { platform: "shopify", item: "customers", status: "exports", checkedAt: C,
     detail: "Customers and their details export to a spreadsheet file.",
     sourceUrl: "https://help.shopify.com/en/manual/customers/import-export-customers",
@@ -375,7 +397,7 @@ export const PLATFORM_PORTABILITY: readonly PortabilityFact[] = [
     detail: "For a domain bought through HighLevel, HighLevel is the listed registrant. You can transfer it out, but not within 60 days of registering or transferring it.",
     sourceUrl: "https://www.gohighlevel.com/terms-of-service",
     quote: "HighLevel will facilitate the purchase on your behalf, and HighLevel will be the listed registrant and administrative contact.",
-    also: { sourceUrl: "https://help.gohighlevel.com/support/solutions/articles/155000008384-transfer-a-domain-out-of-highlevel", quote: "It has been registered or transferred within past 60 days" } },
+    also: { sourceUrl: "https://help.gohighlevel.com/support/solutions/articles/155000008384-transfer-a-domain-out-of-highlevel", listedUnder: "A domain may be ineligible for transfer when:", quote: "It has been registered or transferred within past 60 days" } },
 
   // ── WordPress.com ────────────────────────────────────────────────────────
   { platform: "wordpress-com", item: "design", status: "partial", checkedAt: C,

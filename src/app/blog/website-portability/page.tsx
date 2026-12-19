@@ -49,11 +49,11 @@ const postId = "website-portability";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const path = "/blog/website-portability";
 const canonicalUrl = `https://www.pandacodegen.com${path}`;
-const title = "Can You Export Your Website? What 8 Platforms Let You Take";
+const title = "Website Builder Export Options: What 8 Platforms Let You Take (2026)";
 const description =
-    "We read the export docs of Wix, Squarespace, Webflow, Shopify, WooCommerce, GoHighLevel and WordPress. What leaves each one, what stays, and what to save first.";
+    "What 8 website builders let you export, from their own help pages: Wix, Squarespace, Webflow, Shopify, WooCommerce, GoHighLevel and both WordPress versions.";
 const published = "2026-10-04";
-const modified = "2026-10-09";
+const modified = "2026-12-19";
 
 /** The order platforms appear in, everywhere on this page. */
 const ORDER: PlatformId[] = ["wix", "squarespace", "webflow", "shopify", "woocommerce", "gohighlevel", "wordpress-com", "wordpress"];
@@ -82,11 +82,6 @@ const HEADER_NAME: Partial<Record<PlatformId, ReactNode>> = {
 const MATRIX = comparisonRows(ORDER);
 const name = (id: PlatformId) => PLATFORMS[id].name;
 const factsFor = (id: PlatformId) => MATRIX.map((row) => portabilityFact(id, row.item)).filter((f): f is PortabilityFact => Boolean(f));
-const fact = (id: PlatformId, item: PortabilityItem) => {
-    const found = portabilityFact(id, item);
-    if (!found) throw new Error(`website-portability: no ${id} row for "${item}" in platform-portability.ts`);
-    return found;
-};
 
 /** "A, B and C", with self-hosted WordPress lower-cased mid-sentence. */
 function joinNames(ids: PlatformId[]) {
@@ -107,16 +102,36 @@ const itemList = (id: PlatformId, status: PortabilityStatus) =>
 const DESIGN_MOVES = withStatus("design", ["exports"]);
 const DESIGN_PARTLY = withStatus("design", ["partial"]);
 const DESIGN_STAYS = withStatus("design", ["stays"]);
-const ORDERS_LEAVE = withStatus("orders", ["exports", "partial"]);
+const ORDERS_EXPORT = withStatus("orders", ["exports"]);
+const ORDERS_PARTLY = withStatus("orders", ["partial"]);
 const DOMAIN_MOVES = withStatus("domain", ["exports", "partial"]);
 
-/** Every distinct vendor page the rows rest on, for the sources list and JSON-LD. */
-const SOURCES = Array.from(
-    new Set([
-        ...PLATFORM_PORTABILITY.flatMap((row) => [row.sourceUrl, row.also?.sourceUrl].filter((url): url is string => Boolean(url))),
-        ...ORDER.map((id) => PLATFORMS[id].licence.sourceUrl),
-    ]),
-);
+/**
+ * Every distinct vendor page the rows rest on, named by platform and what it
+ * supports, for the visible sources list and the JSON-LD citations alike.
+ */
+const SOURCES = (() => {
+    const byUrl = new Map<string, { platforms: PlatformId[]; topics: string[] }>();
+    const add = (url: string, platform: PlatformId, topic: string) => {
+        const entry = byUrl.get(url) ?? { platforms: [], topics: [] };
+        if (!entry.platforms.includes(platform)) entry.platforms.push(platform);
+        if (!entry.topics.includes(topic)) entry.topics.push(topic);
+        byUrl.set(url, entry);
+    };
+    for (const row of PLATFORM_PORTABILITY) {
+        const topic = ITEM_LABELS[row.item].toLowerCase();
+        add(row.sourceUrl, row.platform, topic);
+        if (row.also) add(row.also.sourceUrl, row.platform, topic);
+    }
+    for (const id of ORDER) add(PLATFORMS[id].licence.sourceUrl, id, "ownership and licence terms");
+    return [...byUrl].map(([url, entry]) => ({
+        url,
+        name: `${joinNames(ORDER.filter((id) => entry.platforms.includes(id)))}: ${entry.topics.join("; ")}`,
+        host: new URL(url).hostname.replace(/^www\./, ""),
+    }));
+})();
+
+const linkClass = "font-medium text-cognac underline underline-offset-4 hover:text-charcoal";
 
 const statusClass: Record<PortabilityStatus, string> = { exports: p.exports, partial: p.partial, stays: p.stays };
 
@@ -127,29 +142,30 @@ const statusClass: Record<PortabilityStatus, string> = { exports: p.exports, par
  */
 const SECTIONS: Record<PlatformId, { heading: string; answer: ReactNode; steps: ReactNode[] }> = {
     wix: {
-        heading: "Wix: your records export, the site stays on Wix",
+        heading: "Can you export a Wix website?",
         answer: <>Wix lets your records leave and keeps the website. CMS collections, physical products, contacts and orders each have a documented export, and a domain bought from Wix can move to another registrar. The site itself only runs on Wix&apos;s servers, and Wix&apos;s help center says blog posts can&apos;t be exported to other platforms, so posts move by copy and paste or with a developer&apos;s help.</>,
         steps: [
             "Export every CMS collection, then the product list, contacts and orders, and open each file to check it isn't empty or cut short.",
             "Download the images and videos you uploaded from the Media Manager. Media from Wix's own free library and Shutterstock won't download, so note which pictures you'll need to replace.",
             "Copy each blog post's text, images, publish date and URL into a document or spreadsheet. There's no export to lean on.",
-            <>Check the domain if you bought it from Wix. {fact("wix", "domain").detail}</>,
+            "If you bought the domain from Wix, check its transfer wait in the website address row before you cancel.",
         ],
     },
     squarespace: {
-        heading: "Squarespace: a partial export of pages and one blog",
-        answer: <>Squarespace&apos;s site export is narrower than most owners expect. It writes a WordPress-format XML file that carries layout pages and a single blog, while album, cover, index, portfolio and store pages stay behind with the design. Store data does better: products, contacts and orders export to CSV on their own. Images come out one at a time from the Asset library.</>,
+        heading: "Can you export a Squarespace website?",
+        answer: <>Partly. Squarespace&apos;s site export writes a WordPress-format XML file that carries layout pages and a single blog, while album, cover, index, portfolio and store pages stay behind with the design. Store data does better: products, contacts and orders export to CSV on their own. Images come out one at a time from the Asset library.</>,
         steps: [
             "Run the site export from a paid site. Trial sites can't export.",
             "If you have more than one blog page, decide which one goes in the export and plan to copy the others by hand.",
             "Export products, contacts and orders separately. Each has its own CSV export.",
             "Download the images you'll keep, one at a time, before the subscription ends.",
-            <>Check the domain if it&apos;s registered with Squarespace. {fact("squarespace", "domain").detail}</>,
+            "If the domain is registered with Squarespace, check the website address row for an active lock before you cancel.",
         ],
     },
     webflow: {
-        heading: "Webflow: code export on Workspace plans, without the CMS wiring",
-        answer: <>Webflow exports real code. On Workspace plans you can download the site&apos;s HTML, CSS, JavaScript and Assets-panel images and host them anywhere. What doesn&apos;t survive is the dynamic layer: CMS content, ecommerce, forms and site search stop working in exported code. CMS collections export separately to CSV, so the content leaves; the link between content and templates doesn&apos;t.</>,
+        heading: "Can you export a Webflow site?",
+        answer: <>Webflow exports real code. On Workspace plans you can download the site&apos;s HTML, CSS, JavaScript and Assets-panel images and host them anywhere. What doesn&apos;t survive is the dynamic layer: CMS content, ecommerce, forms and site search stop working in exported code. CMS collections export separately to CSV, so the content leaves; the link between content and templates doesn&apos;t. Our guide to{" "}
+            <Link href="/blog/leaving-webflow-2026" className={linkClass}>leaving Webflow</Link> covers the rest of the move.</>,
         steps: [
             "Check which plan you're on. Code export sits with Workspace plans, not Site plans.",
             "Export every CMS collection to CSV, then download the images and files those collections link to. The CSV holds Webflow-hosted links, which stop working once the site is deleted.",
@@ -158,18 +174,18 @@ const SECTIONS: Record<PlatformId, { heading: string; answer: ReactNode; steps: 
         ],
     },
     shopify: {
-        heading: "Shopify: store data exports cleanly, pages and posts don't",
+        heading: "Can you export a Shopify store?",
         answer: <>Shopify is portable where a store needs it most. Products, customers and orders export to CSV from the admin, and Shopify suggests the product CSV for backups and for moving products. The theme downloads as code, but it&apos;s written in Shopify&apos;s own version of Liquid. Pages and blog posts move by copy and paste, and Shopify lists discount codes, issued gift cards, saved reports and traffic history as things that can&apos;t transfer.</>,
         steps: [
             "Export products, customers and orders to CSV. Include transaction history in the order export if your accountant needs it.",
             "Write down every live discount code and issued gift card balance, because neither transfers.",
             "Copy each page and blog post, with its URL, into a document.",
             "Download the theme .zip for reference, and the files you uploaded that you want to keep.",
-            <>Check the domain if you bought it through Shopify. {fact("shopify", "domain").detail}</>,
+            "If you bought the domain through Shopify, check its transfer wait in the website address row.",
         ],
     },
     woocommerce: {
-        heading: "WooCommerce: the store moves with your WordPress site",
+        heading: "Can you move a WooCommerce store?",
         answer: <>WooCommerce is open-source software installed on your own WordPress host, so the store&apos;s code, theme and uploaded files move with the site. Pages and posts leave through WordPress&apos;s built-in exporter and products through WooCommerce&apos;s product CSV tool. Customer, order and coupon records are the one gap: the built-in reports download as CSV, and complete records go through WooCommerce&apos;s separate Customer / Order / Coupon Export extension.</>,
         steps: [
             "Take a full backup of the files and the database from your host, and confirm you can download it.",
@@ -179,28 +195,28 @@ const SECTIONS: Record<PlatformId, { heading: string; answer: ReactNode; steps: 
         ],
     },
     gohighlevel: {
-        heading: "GoHighLevel: contacts and orders export, the website doesn't",
+        heading: "Can you export a GoHighLevel website?",
         answer: <>HighLevel exports the CRM side and keeps the website. Contacts, orders and media folders have documented exports, while HighLevel&apos;s help center says websites can&apos;t be exported in a form you can manage or edit outside HighLevel. Blog posts and products leave through the API, which means a developer. If you bought the domain through HighLevel, HighLevel is the listed registrant.</>,
         steps: [
             "Export contacts to CSV, and copy any long notes you need first: the export keeps only the latest note, shortened.",
             "Export orders, and download the file promptly, because the emailed link expires.",
             "Download each media folder as a ZIP.",
             "Ask a developer to pull blog posts and products through the API, or copy them by hand.",
-            <>Check the domain if you bought it through HighLevel. {fact("gohighlevel", "domain").detail}</>,
+            "If you bought the domain through HighLevel, start the transfer early: HighLevel is the listed registrant until it moves.",
         ],
     },
     "wordpress-com": {
-        heading: "WordPress.com: content exports in the standard WordPress format",
+        heading: "Can you export a WordPress.com site?",
         answer: <>WordPress.com is the hosted service run by Automattic, and its content export is a standard WordPress XML file. That export holds pages, posts, comments, categories and tags, with links to media rather than the files. The theme, design changes and plugins aren&apos;t in it; a full backup with themes, plugins and the database is a feature of the higher plans.</>,
         steps: [
             "Download the XML export from Tools, Export.",
             "Export the media library separately. The XML only links to it.",
             "If you're on a plan with backup downloads, download the full backup as well.",
-            <>Check the domain if it&apos;s registered with WordPress.com. {fact("wordpress-com", "domain").detail}</>,
+            "If the domain is registered with WordPress.com, check its transfer wait in the website address row.",
         ],
     },
     wordpress: {
-        heading: "Self-hosted WordPress: the whole site moves",
+        heading: "Can you move a self-hosted WordPress site?",
         answer: <>Self-hosted WordPress is open source under the GPL, and the files and database sit on a host you choose. WordPress&apos;s own documentation describes moving a site by copying the files and the database, and the built-in exporter writes content to a standard XML file. Lock-in on self-hosted WordPress comes from somewhere else: a commercial theme or plugin licence, or a host or developer who holds the accounts.</>,
         steps: [
             "Download a full backup of the files and the database, and keep a copy off the host.",
@@ -215,9 +231,10 @@ const OUR_ROWS = MATRIX.map((row) => ({ item: row.item, cell: OUR_BUILD[row.item
     (row, index, all) => all.findIndex((other) => other.cell.detail === row.cell.detail) === index,
 );
 
-// Visible article text, measured on the production build on 4 Oct 2026 (tables and
-// the sources list included, screen-reader-only link text excluded).
-const wordCount = 7275;
+// Article text measured on the dev render on 19 Dec 2026, collapsed tables and the
+// sources list included, screen-reader-only text excluded. About 4,100 words show
+// with every panel closed, which is what readTime below is based on.
+const wordCount = 7600;
 
 export const dynamic = "force-static";
 
@@ -226,6 +243,9 @@ export const metadata: Metadata = {
     description,
     alternates: { canonical: path },
     keywords: [
+        "website builder export options",
+        "export Squarespace website",
+        "export Wix website",
         "can I export my Wix website",
         "export Webflow site",
         "move website from Squarespace",
@@ -275,7 +295,7 @@ const articleSchema = {
             articleSection: "Guide",
             inLanguage: "en-US",
             wordCount,
-            timeRequired: "PT35M",
+            timeRequired: "PT18M",
             about: [
                 { "@type": "Thing", name: "Vendor lock-in", sameAs: ["https://en.wikipedia.org/wiki/Vendor_lock-in"] },
                 { "@type": "Thing", name: "Data portability", sameAs: ["https://en.wikipedia.org/wiki/Data_portability"] },
@@ -283,7 +303,7 @@ const articleSchema = {
             ],
             mentions: ORDER.map((id) => ({ "@type": "Thing", name: name(id) })),
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
-            citation: SOURCES.map((url) => ({ "@type": "CreativeWork", url })),
+            citation: SOURCES.map((source) => ({ "@type": "CreativeWork", url: source.url, name: source.name })),
         },
         {
             "@type": "WebPage",
@@ -308,8 +328,6 @@ const articleSchema = {
     ],
 };
 
-const linkClass = "font-medium text-cognac underline underline-offset-4 hover:text-charcoal";
-
 function Source({ href, label, context }: { href: string; label: string; context: string }) {
     return (
         <a href={href} target="_blank" rel="noopener noreferrer">
@@ -317,6 +335,15 @@ function Source({ href, label, context }: { href: string; label: string; context
             <span className="sr-only"> for {context} (opens in a new tab)</span>
             <ExternalLink aria-hidden="true" className="ml-1 inline h-3 w-3 align-baseline" />
         </a>
+    );
+}
+
+function Quote({ text, listedUnder }: { text: string; listedUnder?: string }) {
+    return (
+        <span className={p.quote}>
+            {listedUnder && <span className={p.listedUnder}>Listed under &ldquo;{listedUnder}&rdquo;</span>}
+            <q>{text}</q>
+        </span>
     );
 }
 
@@ -333,8 +360,10 @@ function PlatformTable({ id }: { id: PlatformId }) {
                 </tr>
             </thead>
             <tbody role="rowgroup">
-                {rows.map((row) => {
+                {rows.map((row, index) => {
                     const label = ITEM_LABELS[row.item];
+                    // One vendor sentence can support several rows; quote it once.
+                    const sameAs = rows.slice(0, index).find((earlier) => earlier.quote === row.quote);
                     return (
                         <tr role="row" key={row.item}>
                             <th scope="row" role="rowheader">{label}</th>
@@ -342,11 +371,14 @@ function PlatformTable({ id }: { id: PlatformId }) {
                                 <span className={`${p.chip} ${statusClass[row.status]}`}>{STATUS_LABELS[row.status]}</span>
                                 <p className={p.detail}>{row.detail}</p>
                                 {row.plans && <span className={p.plans}>{row.plans}</span>}
-                                <details className={p.evidence}>
-                                    <summary>The exact wording</summary>
-                                    <q className={p.quote}>{row.quote}</q>
-                                    {row.also && row.also.quote !== row.quote && <q className={p.quote}>{row.also.quote}</q>}
-                                </details>
+                                {sameAs ? (
+                                    <span className={p.plans}>Same sentence as the {ITEM_LABELS[sameAs.item].toLowerCase()} row.</span>
+                                ) : (
+                                    <Quote text={row.quote} listedUnder={row.listedUnder} />
+                                )}
+                                {row.also && row.also.quote !== row.quote && sameAs?.also?.quote !== row.also.quote && (
+                                    <Quote text={row.also.quote} listedUnder={row.also.listedUnder} />
+                                )}
                                 <span className={p.sourceRow}>
                                     <Source href={row.sourceUrl} label={`${platformName} source`} context={`${platformName}, ${label.toLowerCase()}`} />
                                     {row.also && row.also.sourceUrl !== row.sourceUrl && (
@@ -387,7 +419,7 @@ export default function WebsitePortabilityPage() {
                 <article className="mx-auto max-w-3xl rounded-2xl border border-stone-200 bg-white px-5 py-10 shadow-xs sm:px-8 md:px-14">
                     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
-                    <Breadcrumb schemaId={`${canonicalUrl}#breadcrumb`} items={postCrumbs(postId, "Can You Export Your Website?")} />
+                    <Breadcrumb schemaId={`${canonicalUrl}#breadcrumb`} items={postCrumbs(postId, "Website Builder Export Options")} />
                     <Link href="/blog" className="mb-8 mt-6 inline-flex items-center gap-2 text-sm font-medium text-stone-500 hover:text-charcoal">
                         <ArrowLeft className="h-4 w-4" /> Back to Insights
                     </Link>
@@ -396,12 +428,12 @@ export default function WebsitePortabilityPage() {
                         <div data-article-hero-copy>
                             <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Ownership and portability</p>
                             <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                                Can You Take Your Website With You? <span className="italic text-cognac">What 8 Platforms Let You Export</span>
+                                Website Builder Export Options and Vendor Lock-In: <span className="italic text-cognac">What 8 Platforms Let You Take</span>
                             </h1>
                             <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                                Your data usually can leave. The working website usually can&apos;t. We read the help pages of {ORDER.length} platforms
-                                on {PORTABILITY_CHECKED_LABEL}, and only {joinNames(DESIGN_MOVES)} let the whole site, design and code included, move
-                                to a host you choose.
+                                Your data usually can leave. The working website usually can&apos;t. We read the help pages of {ORDER.length} website
+                                builders and platforms on {PORTABILITY_CHECKED_LABEL}. The least vendor lock-in is on {joinNames(DESIGN_MOVES)}: if you
+                                control the hosting account, the whole site, design and code included, moves to a host you choose.
                             </p>
                         </div>
                         <div data-article-hero-screen>
@@ -414,25 +446,34 @@ export default function WebsitePortabilityPage() {
                         role="Co-founder and Lead Engineer"
                         postId={postId}
                         published={published}
-                        readTime="35 min read"
+                        readTime="18 min read"
                         bio="Hassan leads PandaCodeGen's migration work off WordPress, Webflow and GoHighLevel. Every one of those moves starts with the exports in this post."
                         linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                     />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-6 sm:p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
+                        <h2 className="mb-4 text-2xl font-bold text-charcoal">Which website builders let you export your site?</h2>
                         <BlogList
                             items={[
-                                `The whole site, design and code included, moves to another host only on ${joinNames(DESIGN_MOVES)}. Both are open-source software you run on your own hosting.`,
-                                `${joinNames(DESIGN_PARTLY)} export part of the design, with conditions: a plan, a platform-specific template language, or a backup feature on higher plans. Each section below names the condition.`,
-                                `${joinNames(DESIGN_STAYS)} document no way to run or edit the site somewhere else. Leaving one of them means a rebuild, so export the data first.`,
-                                `Order records have a documented export on ${joinNames(ORDERS_LEAVE)}. Products and customer lists usually come with them.`,
-                                `A domain bought through the platform can move to another registrar on all ${DOMAIN_MOVES.length} platforms here that sell domains, usually after a waiting period. The Domain name row has each one.`,
+                                `The whole site, design and code included, moves to another host only on ${joinNames(DESIGN_MOVES)}, and only if you control the hosting account. Both are open-source software.`,
+                                `${joinNames(DESIGN_PARTLY)} export part of the design, each with a condition: a plan, a template language or a higher-plan backup.`,
+                                `${joinNames(DESIGN_STAYS)} document no way to run or edit the site elsewhere, so leaving means a rebuild.`,
+                                `Order records have a built-in export on ${joinNames(ORDERS_EXPORT)}. On ${joinNames(ORDERS_PARTLY)}, full order records need a separate extension.`,
+                                `A domain bought through any of the ${DOMAIN_MOVES.length} platforms here that sell domains can move to another registrar, usually after a 60-day wait. On GoHighLevel, HighLevel stays the listed registrant until you transfer it.`,
                             ]}
                         />
                     </section>
 
                     <ArticleContents />
+
+                    <BlogHeader id="vendor-lock-in">What is vendor lock-in with a website builder?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Vendor lock-in with a website builder means your content can leave but the site can&apos;t: the records export, and
+                            the design, pages or working features have to be rebuilt somewhere else. How much stays behind differs by platform,
+                            and the <a href="#comparison" className={linkClass}>export comparison table</a> shows where the line falls on each one.
+                        </BlogText>
+                    </div>
 
                     <BlogHeader id="how-we-checked">How we checked each platform</BlogHeader>
                     <div data-speakable="true">
@@ -443,6 +484,10 @@ export default function WebsitePortabilityPage() {
                             tools or scrapers, because what they can pull out says nothing about what the platform supports.
                         </BlogText>
                     </div>
+                    <BlogText>
+                        We first read these pages on 8 October 2026 and read every one again on {PORTABILITY_CHECKED_LABEL}. By then Wix and
+                        Squarespace had reworded four of the sentences we quote, so those rows now quote the current text.
+                    </BlogText>
                     <BlogText>
                         Each row gets one of three labels. <strong>Exports</strong> means a built-in, documented export covers it.{" "}
                         <strong>Partly</strong> means an export covers only part of it, or it leaves only by copy and paste, a developer API, a
@@ -460,15 +505,30 @@ export default function WebsitePortabilityPage() {
                         <BlogText>
                             The pattern across the platforms is consistent. Records such as products, customers and orders have documented
                             exports almost everywhere. The design and the working pages are where platforms differ, and on{" "}
-                            {joinNames(DESIGN_STAYS)} nothing of the design leaves. The last column shows what you receive from a PandaCodeGen build, from our published
-                            terms. Platform names link to their section.
+                            {joinNames(DESIGN_STAYS)} nothing of the design leaves. The last column, set apart, shows what you receive from a
+                            PandaCodeGen build under our published terms; it isn&apos;t a platform finding. Platform names link to their section.
                         </BlogText>
                     </div>
+                    <BlogText>Three things make leaving hard. Check which one applies before you choose a platform or plan a move:</BlogText>
+                    <ul className={p.summary} aria-label="What makes leaving a platform hard">
+                        <li>
+                            <b>The design stays</b>
+                            <span>{joinNames(DESIGN_STAYS)} document no way to run or edit the site elsewhere.</span>
+                        </li>
+                        <li>
+                            <b>A plan is required</b>
+                            <span>Webflow&apos;s code export needs a paid Workspace plan, and WordPress.com&apos;s full backup download needs a Business or Commerce plan.</span>
+                        </li>
+                        <li>
+                            <b>Built for one platform</b>
+                            <span>Shopify&apos;s theme downloads, but it&apos;s written in Shopify&apos;s own version of Liquid.</span>
+                        </li>
+                    </ul>
 
                     <div className={p.matrixWrap}>
                         <table className={p.matrix} role="table">
                             <caption>
-                                What each platform&apos;s own documentation says you can take with you, read on {PORTABILITY_CHECKED_LABEL}.
+                                What each platform&apos;s own documentation says you can take with you, as of {PORTABILITY_CHECKED_LABEL}.
                             </caption>
                             <colgroup>
                                 <col className={p.itemCol} />
@@ -483,7 +543,7 @@ export default function WebsitePortabilityPage() {
                                             <a href={`#${ANCHOR[id]}`}>{HEADER_NAME[id] ?? name(id)}</a>
                                         </th>
                                     ))}
-                                    <th scope="col" role="columnheader" className={p.oursHead}>PandaCodeGen build</th>
+                                    <th scope="col" role="columnheader" className={p.oursHead}>PandaCodeGen build (our terms)</th>
                                 </tr>
                             </thead>
                             <tbody role="rowgroup">
@@ -498,7 +558,7 @@ export default function WebsitePortabilityPage() {
                                                     {cell ? STATUS_LABELS[cell.status] : "Not covered"}
                                                 </td>
                                             ))}
-                                            <td role="cell" className={ours.status === "exports" ? p.yours : p.account}>
+                                            <td role="cell" className={`${p.oursCell} ${ours.status === "exports" ? p.yours : p.account}`}>
                                                 <span className={p.mobileLabel} aria-hidden="true">PandaCodeGen build</span>
                                                 {OUR_STATUS_LABELS[ours.status]}
                                             </td>
@@ -522,30 +582,28 @@ export default function WebsitePortabilityPage() {
                         makes leaving free, but it&apos;s worth knowing before you choose.
                     </BlogText>
 
-                    <BlogHeader id="licences">Who owns the content, and who owns the template</BlogHeader>
+                    <BlogHeader id="licences">Who owns the content and the template?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Ownership and portability are different questions. Some of the terms below speak to your content, and others to the
-                            templates, themes or software the platform keeps as its own. A template the platform owns, or licenses to one store,
-                            was never part of what you owned, so no export would hand it to you. The terms come from the same check.
+                            Platform terms speak to two things: your content, and the templates, themes or software the platform keeps as its
+                            own. A template the platform owns, or licenses to one store, was never part of what you owned, so no export would
+                            hand it to you. Contracts, copyright and account control when an agency builds the site are covered in our{" "}
+                            <Link href="/blog/do-you-own-your-website" className={linkClass}>website ownership contract and control checklist</Link>.
                         </BlogText>
                     </div>
-                    <ul className={p.sourceList}>
-                        {ORDER.map((id) => (
-                            <li key={id}>
-                                <strong>{name(id)}.</strong> {PLATFORMS[id].licence.detail} <q className="italic text-stone-600">{PLATFORMS[id].licence.quote}</q>{" "}
-                                <a href={PLATFORMS[id].licence.sourceUrl} target="_blank" rel="noopener noreferrer">
-                                    Source<span className="sr-only"> for {name(id)} licence terms (opens in a new tab)</span>
-                                </a>
-                            </li>
-                        ))}
-                    </ul>
-                    <BlogText>
-                        The contract side of ownership, meaning copyright, assignment and who holds which account when an agency builds the
-                        site, is covered in our{" "}
-                        <Link href="/blog/do-you-own-your-website" className={linkClass}>website ownership contract and control checklist</Link>.
-                        This post sticks to what each platform lets you export.
-                    </BlogText>
+                    <details className={p.rows}>
+                        <summary>What each platform&apos;s terms say, quoted</summary>
+                        <ul className={p.sourceList}>
+                            {ORDER.map((id) => (
+                                <li key={id}>
+                                    <strong>{name(id)}.</strong> {PLATFORMS[id].licence.detail} <q className="italic text-stone-600">{PLATFORMS[id].licence.quote}</q>{" "}
+                                    <a href={PLATFORMS[id].licence.sourceUrl} target="_blank" rel="noopener noreferrer">
+                                        Source<span className="sr-only"> for {name(id)} licence terms (opens in a new tab)</span>
+                                    </a>
+                                </li>
+                            ))}
+                        </ul>
+                    </details>
 
                     {ORDER.map((id) => {
                         const section = SECTIONS[id];
@@ -557,7 +615,10 @@ export default function WebsitePortabilityPage() {
                                 </div>
                                 {PLATFORMS[id].note && <BlogText>{PLATFORMS[id].note}</BlogText>}
                                 <PlatformSummary id={id} />
-                                <PlatformTable id={id} />
+                                <details className={p.rows}>
+                                    <summary>All {factsFor(id).length} {name(id)} rows, each quoted from {name(id)}&apos;s own pages</summary>
+                                    <PlatformTable id={id} />
+                                </details>
                                 <h3 className="mb-3 mt-8 text-xl font-bold text-charcoal">Before you cancel {name(id)}</h3>
                                 <ol className="mb-8 list-decimal space-y-2 pl-6 text-stone-700">
                                     {section.steps.map((step, index) => <li key={index} className="leading-relaxed">{step}</li>)}
@@ -566,28 +627,30 @@ export default function WebsitePortabilityPage() {
                         );
                     })}
 
-                    <BlogHeader id="any-platform">Before you leave any platform: five things to save</BlogHeader>
+                    <BlogHeader id="any-platform">What should you save before leaving any platform?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            A platform&apos;s export only covers what the platform stores. Five more things decide whether a move off Wix,
-                            Squarespace, Webflow, Shopify, GoHighLevel or WordPress goes smoothly, and none of them is in any platform&apos;s export. Save them while the old site is still live,
-                            because a cancelled site can&apos;t be crawled.
+                            A platform&apos;s export only covers what the platform stores. Save these five things too, while the old site is
+                            still live, because a cancelled site can&apos;t be crawled. Our{" "}
+                            <Link href="/blog/website-migration-checklist" className={linkClass}>website migration checklist</Link> has the steps
+                            for each.
                         </BlogText>
                     </div>
                     <ol className="mb-8 list-decimal space-y-3 pl-6 text-stone-700">
-                        <li className="leading-relaxed">Crawl the live site and keep every URL, page title, meta description and status code. The new site needs a redirect for each URL that gets traffic, and our guide to <Link href="/blog/will-migrating-hurt-my-seo" className={linkClass}>protecting search traffic in a migration</Link> explains why.</li>
-                        <li className="leading-relaxed">Export a year of search data from Google Search Console, so you can compare before and after.</li>
-                        <li className="leading-relaxed">Take full-page screenshots of every page template on desktop and mobile. They&apos;re the brief for a rebuild when the design can&apos;t be exported.</li>
-                        <li className="leading-relaxed">List every form, booking widget, chat tool, pixel and email integration, and where each one sends its data.</li>
-                        <li className="leading-relaxed">Find out who the registrant is on the domain, which account it sits in, and when it renews.</li>
+                        <li className="leading-relaxed">Every URL, page title, meta description and status code, from a crawl of the live site.</li>
+                        <li className="leading-relaxed">A year of search data from Google Search Console.</li>
+                        <li className="leading-relaxed">Full-page screenshots of each page template, on desktop and mobile.</li>
+                        <li className="leading-relaxed">Every form, booking widget, chat tool, pixel and email integration, and where each sends its data.</li>
+                        <li className="leading-relaxed">The domain&apos;s registrant, the account it sits in, and its renewal date.</li>
                     </ol>
                     <BlogText>
-                        If you&apos;re costing the move rather than planning it, our{" "}
-                        <Link href="/blog/website-migration-cost-2026" className={linkClass}>website migration cost guide</Link>{" "}
-                        prices the same inventory by platform.
+                        To price a move, see our guides to{" "}
+                        <Link href="/blog/wix-migration-cost" className={linkClass}>Wix migration cost</Link>,{" "}
+                        <Link href="/blog/squarespace-migration-cost" className={linkClass}>Squarespace migration cost</Link> and{" "}
+                        <Link href="/blog/webflow-migration-cost" className={linkClass}>Webflow migration cost</Link>.
                     </BlogText>
 
-                    <BlogHeader id="ask-before-you-sign">What to ask any agency or builder before you sign</BlogHeader>
+                    <BlogHeader id="ask-before-you-sign">What should you ask a website builder or agency before you sign?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             The cheapest time to avoid lock-in is before the first payment. Ask these eight questions of any website builder
@@ -682,9 +745,10 @@ export default function WebsitePortabilityPage() {
                         before you rely on a row.
                     </BlogText>
                     <ol className={p.sourceList}>
-                        {SOURCES.map((url) => (
-                            <li key={url}>
-                                <a href={url} target="_blank" rel="noopener noreferrer">{url.replace(/^https:\/\//, "")}</a>
+                        {SOURCES.map((source) => (
+                            <li key={source.url}>
+                                <a href={source.url} target="_blank" rel="noopener noreferrer">{source.name}</a>{" "}
+                                <span className="text-stone-500">({source.host})</span>
                             </li>
                         ))}
                     </ol>

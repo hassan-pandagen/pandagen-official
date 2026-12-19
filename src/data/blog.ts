@@ -9,10 +9,8 @@ import { UPDATE_STATS, REGISTER_START, inProgressUpdate, longDate } from './goog
 import { COMMERCIAL, POST_LAUNCH_SUPPORT, SIGNED_SCOPE_REFUND } from './company-facts';
 import { asOf, spec } from './spec-facts';
 import { finding } from './research-facts';
-import { OWNERSHIP_ON_HANDOVER, PORTABILITY_CHECKED_LABEL, portabilityFact, type PlatformId, type PortabilityItem } from './platform-portability';
+import { OWNERSHIP_ON_HANDOVER, PORTABILITY_CHECKED_LABEL } from './platform-portability';
 
-/** A platform-portability row's plain-English detail, for the website-portability FAQs. Never retype these. */
-const portable = (platform: PlatformId, item: PortabilityItem) => portabilityFact(platform, item)?.detail ?? '';
 
 export type IllustrationType = 'wordpress' | 'speed' | 'code' | 'saas' | 'plugins' | 'traffic' | 'sales' | 'conversion' | 'ranking' | 'cost' | 'performance' | 'security' | 'aicommerce' | 'hosting' | 'webflow' | 'migration';
 
@@ -2439,24 +2437,24 @@ export const blogPosts: BlogPost[] = [
   {
     id: "website-portability",
     cardStat: "8 platforms",
-    cardStatLabel: "export docs read and quoted on 8 Oct 2026",
-    title: "Can You Export Your Website? What 8 Platforms Let You Take",
-    excerpt: "What Wix, Squarespace, Webflow, Shopify, WooCommerce, GoHighLevel and WordPress let you export, from their own help pages, and what to save before you cancel.",
+    cardStatLabel: "export docs read and quoted, rechecked 19 Dec 2026",
+    title: "Website Builder Export Options: What 8 Platforms Let You Take (2026)",
+    excerpt: "What Wix, Squarespace, Webflow, Shopify, WooCommerce, GoHighLevel and both WordPress versions let you export, from their own help pages, and what to save before you cancel.",
     category: "Guide",
-    readTime: "35 min",
+    readTime: "18 min",
     date: "Oct 4",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: "migration",
-    lastModified: "2026-10-09",
+    lastModified: "2026-12-19",
     faqs: [
-      { question: "Can I export my Wix website?", answer: `Not as a working site. ${portable('wix', 'design')} What does export, according to Wix's help center as read on ${PORTABILITY_CHECKED_LABEL}: CMS collections, physical products, contacts and orders. ${portable('wix', 'posts')}` },
-      { question: "Can I move my website from Squarespace to another platform?", answer: `Partly. ${portable('squarespace', 'design')} ${portable('squarespace', 'pages')} ${portable('squarespace', 'posts')} Products, contacts and orders export to CSV separately.` },
-      { question: "Can I export my Webflow site and host it somewhere else?", answer: `Yes, with limits. ${portable('webflow', 'design')} ${portable('webflow', 'collections')}` },
-      { question: "Can I export my GoHighLevel website?", answer: `Not in a form you can edit elsewhere. ${portable('gohighlevel', 'design')} ${portable('gohighlevel', 'pages')} Contacts, orders and media folders do export.` },
-      { question: "Which website platforms have the least vendor lock-in?", answer: `Of the eight platforms we checked on ${PORTABILITY_CHECKED_LABEL}, self-hosted WordPress and WooCommerce are the two where the whole site moves. ${portable('wordpress', 'design')} Both are open source under the GPL. Shopify's products, customers and orders export to CSV, but its theme is written for Shopify stores.` },
-      { question: "What should I export before cancelling a website builder?", answer: "Run every export the platform documents for products, customers, orders, collections and posts, and download the images you uploaded. Then crawl the live site for every URL and page title, screenshot each page template, list your forms and integrations, and check who the registrant on the domain is. Do it while the site is live: a cancelled site can't be crawled." },
+      { question: "Which website platforms have the least vendor lock-in?", answer: `Self-hosted WordPress and WooCommerce, if you control the hosting account: the whole site, design and code included, moves to a host you choose. Of the other six platforms we checked on ${PORTABILITY_CHECKED_LABEL}, Webflow, Shopify and WordPress.com export part of the design, while Wix, Squarespace and GoHighLevel export none of it.` },
+      { question: "Can I export my Wix website?", answer: "Not as a working site: Wix says a site has to be hosted and run on Wix's servers. CMS collections, physical products, contacts and orders export to CSV files, but blog posts can't be exported to other platforms." },
+      { question: "Can I move my website from Squarespace to another platform?", answer: "Partly: the site export is a WordPress-format file with layout pages and one blog, without the design or the other page types. Products, contacts and orders export to CSV separately, and a trial site can't export at all." },
+      { question: "Can I export my Webflow site and host it somewhere else?", answer: "Yes, with limits: a paid Workspace plan lets you download the HTML, CSS, JavaScript and Assets-panel images, but CMS content, ecommerce, forms and site search don't work in the exported code. CMS collections export separately to CSV files." },
+      { question: "Can I export my GoHighLevel website?", answer: "Not in a form you can edit elsewhere: HighLevel says websites can't be exported to be managed or edited outside HighLevel. Contacts, orders and media folders do export." },
+      { question: "What should I export before cancelling a website builder?", answer: "Run every export the platform documents, for products, customers, orders, collections and posts, and download the images you uploaded. Then, while the site is still live, crawl it for every URL and page title, screenshot each page template, list your forms and integrations, and check who the domain's registrant is." },
       { question: "What do I keep at the end of a PandaCodeGen build?", answer: `From our published terms: ${OWNERSHIP_ON_HANDOVER}` },
     ],
   },
