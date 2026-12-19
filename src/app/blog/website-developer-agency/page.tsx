@@ -1,6 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Accessibility, Code2, Search, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Accessibility, Code2, Search, ShieldCheck } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -172,7 +173,7 @@ export default function WebsiteDeveloperAgencyPage() {
                             { icon: Search, title: "Discover", body: "Crawlability, content, metadata, schema and measurement." },
                         ].map(({ icon: Icon, title: cardTitle, body }) => (
                             <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
+                                <Icon className="mb-3 h-11 w-11 text-cognac" />
                                 <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
                                 <p className="text-sm leading-relaxed text-stone-600">{body}</p>
                             </div>

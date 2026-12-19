@@ -1,16 +1,8 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import {
-    ArrowLeft,
-    ArrowRight,
-    CheckCircle2,
-    CircleDollarSign,
-    FileCode2,
-    Gauge,
-    Route,
-    ShieldCheck,
-} from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
+import { CircleDollarSign, FileCode2, Gauge, Route, ShieldCheck } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
@@ -272,8 +264,8 @@ export default function LeavingWebflow2026Page() {
                             {decisionSignals.map(({ icon: Icon, title, text }, index) => (
                                 <div key={title} className="rounded-xl border border-white/10 bg-white/[0.06] p-4">
                                     <div className="mb-3 flex items-center justify-between">
-                                        <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-cognac text-white">
-                                            <Icon className="h-5 w-5" aria-hidden="true" />
+                                        <span className="flex h-12 w-12 items-center justify-center text-orange-300">
+                                            <Icon className="h-11 w-11" aria-hidden="true" />
                                         </span>
                                         <span aria-hidden="true" className="font-serif text-3xl italic text-white/60">0{index + 1}</span>
                                     </div>

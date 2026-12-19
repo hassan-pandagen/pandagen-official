@@ -1,7 +1,8 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { AlertTriangle, ArrowLeft, ArrowRight, Bot, KeyRound, ListChecks, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { AlertTriangle, Bot, KeyRound, ListChecks, ShieldCheck } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -253,7 +254,7 @@ export default function WordPressAiSecurityRiskPage() {
                             { icon: ShieldCheck, title: "Response", body: "Patch, rotate, investigate and reduce unnecessary access." },
                         ].map(({ icon: Icon, title: cardTitle, body }) => (
                             <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
+                                <Icon className="mb-3 h-11 w-11 text-cognac" />
                                 <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
                                 <p className="text-sm leading-relaxed text-stone-600">{body}</p>
                             </div>
@@ -562,7 +563,7 @@ export default function WordPressAiSecurityRiskPage() {
                     </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <AlertTriangle className="mb-4 h-7 w-7 text-cognac" />
+                        <AlertTriangle className="mb-4 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Need the architecture reviewed before a migration?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             We can inventory the current WordPress features, integrations and ownership boundaries, then

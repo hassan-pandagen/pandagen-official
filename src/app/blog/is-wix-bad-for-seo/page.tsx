@@ -1,6 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, CheckCircle2, FileCode2, Gauge, SearchCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { CheckCircle2, FileCode2, Gauge, SearchCheck } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -209,7 +210,7 @@ export default function IsWixBadForSEOPage() {
                             { icon: Gauge, title: "What you don't", body: "Hosting, the platform's own scripts and a few fixed URL rules." },
                         ].map(({ icon: Icon, title: cardTitle, body }) => (
                             <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
+                                <Icon className="mb-3 h-11 w-11 text-cognac" />
                                 <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
                                 <p className="text-sm leading-relaxed text-stone-600">{body}</p>
                             </div>
@@ -528,7 +529,7 @@ export default function IsWixBadForSEOPage() {
                     </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
+                        <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 text-3xl font-bold">Want a second opinion on your Wix site?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             Talk to the founders. We&apos;ll run the checks above on your key pages, tell you what can be

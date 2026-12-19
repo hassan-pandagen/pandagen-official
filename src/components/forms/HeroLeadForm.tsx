@@ -1,7 +1,8 @@
 "use client";
 
 import { useRef } from "react";
-import { CheckCircle2, Send } from "lucide-react";
+import { Send } from "lucide-react";
+import { CheckCircle2 } from "@/components/ui/EditorialIcons";
 import CalModalButton from "@/components/ui/CalModalButton";
 import { PHONE } from "@/data/company-facts";
 import { trackGAEvent } from "@/components/GoogleAnalytics";

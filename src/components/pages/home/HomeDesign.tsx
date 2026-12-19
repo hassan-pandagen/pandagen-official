@@ -15,6 +15,7 @@ import SelectedWork from "@/components/redesign/SelectedWork";
 import WorkCard from "@/components/redesign/WorkCard";
 import HowWeWork from "@/components/redesign/HowWeWork";
 import ServicesGroups from "@/components/redesign/ServicesGroups";
+import SlidingActions, { SlidingLabel } from "@/components/ui/SlidingActions";
 import WrittenCheckButton from "@/components/ui/WrittenCheckButton";
 import ProofSection from "@/components/redesign/ProofSection";
 import FeaturesTrio from "@/components/redesign/FeaturesTrio";
@@ -107,14 +108,14 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
               <p className="max-w-[34rem] text-[18px] leading-[1.55] md:text-[20px]" style={{ color: BODY }}>
                 {HOME_INTRO}
               </p>
-              <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap md:mt-9">
+              <SlidingActions variant="fill" className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap md:mt-9">
                 {/* 22 Nov 2026, journey review: the free written check is the main step for every
                     kind of buyer; the training system stays one click away as a text link below. */}
                 <WrittenCheckButton
                   location="home_hero"
                   className="cta-solid inline-flex items-center justify-center gap-3 bg-[#1C1917] px-6 py-4 text-[16px] font-medium text-white"
                 >
-                  Get your free written check
+                  <SlidingLabel>Get your free written check</SlidingLabel>
                 </WrittenCheckButton>
                 <a
                   href={CAL_BOOKING_URL}
@@ -124,9 +125,9 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
                     <Image src="/team/hassan.png" alt="" width={28} height={28} className="h-7 w-7 shrink-0 rounded-full object-cover ring-2 ring-[#EBE9E4]" />
                     <Image src="/team/imran.png" alt="" width={28} height={28} className="h-7 w-7 shrink-0 rounded-full object-cover ring-2 ring-[#EBE9E4]" />
                   </span>
-                  Book a 15-minute call
+                  <SlidingLabel>Book a 15-minute call</SlidingLabel>
                 </a>
-              </div>
+              </SlidingActions>
               <p className="mt-6 text-[14px]" style={{ color: QUIET }}>
                 Fixed price in writing · Pay in stages · US Eastern hours · No mandatory retainer
               </p>

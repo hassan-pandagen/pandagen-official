@@ -1,6 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Scale } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Scale } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -554,7 +555,7 @@ export default function WordPressVsCustomCostPage() {
                     </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <Scale className="mb-4 h-7 w-7 text-cognac" />
+                        <Scale className="mb-4 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Compare both options from the same brief</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             Show us what your WordPress site does, what it costs and which tasks still take staff time. We will explain what a custom build could replace and give you a written price to compare.

@@ -1,7 +1,8 @@
 import styles from "./SalesActions.module.css";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, CalendarDays, GraduationCap, Mail, PanelsTopLeft, Plus } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Plus } from "lucide-react";
+import { CalendarDays, GraduationCap, Mail, PanelsTopLeft } from "@/components/ui/EditorialIcons";
 import { CLIENT_REVIEWS } from "@/data/reviews";
 import { BODY, DISPLAY, UI, T } from "@/components/redesign/tokens";
 
@@ -76,8 +77,8 @@ export default function SystemProof() {
                   <details open={index === 0} className="group border" style={{ borderColor: T.rule, backgroundColor: T.paperHi }}>
                     <summary className="grid cursor-pointer list-none grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 p-4 hover:bg-black/[0.025] focus-visible:outline-2 focus-visible:outline-offset-2 sm:gap-4 sm:p-5 [&::-webkit-details-marker]:hidden"
                       style={{ outlineColor: T.accent, fontFamily: UI }}>
-                      <span className="flex h-10 w-10 items-center justify-center border sm:h-11 sm:w-11" style={{ color: T.accentText, borderColor: T.rule }}>
-                        <Icon size={21} strokeWidth={1.75} aria-hidden="true" />
+                      <span className="flex h-11 w-11 items-center justify-center sm:h-12 sm:w-12" style={{ color: T.accentText }}>
+                        <Icon size={40} aria-hidden="true" />
                       </span>
                       <span>
                         <span className="mb-1 block text-[11px] uppercase tracking-[0.13em]" style={{ color: T.quiet }}>{label}</span>

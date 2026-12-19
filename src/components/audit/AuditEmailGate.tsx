@@ -1,7 +1,8 @@
 "use client";
 
 import { motion, AnimatePresence, useReducedMotion } from "motion/react";
-import { X, CheckCircle2, Mail, ArrowRight, Search } from "lucide-react";
+import { X, ArrowRight } from "lucide-react";
+import { CheckCircle2, Mail, Search } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import { useState, useEffect, useRef, useCallback } from "react";
 import { trackFBEvent } from "@/components/FacebookPixel";

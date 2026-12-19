@@ -1,6 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, GitBranch } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { GitBranch } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -551,7 +552,7 @@ export default function ShopifyHeadlessPage() {
                     </section>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <GitBranch className="mb-4 h-7 w-7 text-amber-300" />
+                        <GitBranch className="mb-4 h-11 w-11 text-amber-300" />
                         <h2 className="mb-3 text-3xl font-bold">Tell us what you have</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             We will map URLs, commerce requirements, app dependencies, data flows, test conditions and

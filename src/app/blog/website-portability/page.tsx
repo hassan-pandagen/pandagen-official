@@ -1,6 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink } from "lucide-react";
+import { CheckCircle2 } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -728,7 +729,7 @@ export default function WebsitePortabilityPage() {
                     </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-6 text-white sm:p-8">
-                        <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
+                        <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Planning to leave a platform?</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
                             Tell us which platform you&apos;re on. We&apos;ll go through what its exports cover for your site, what needs

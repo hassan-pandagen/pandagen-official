@@ -1,7 +1,8 @@
 import Link from "next/link";
 import actions from "./SalesActions.module.css";
 import type { CSSProperties } from "react";
-import { ArrowRight, ArrowRightLeft, Search, Workflow, type LucideIcon } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { ArrowRightLeft, Search, Workflow, type EditorialIcon } from "@/components/ui/EditorialIcons";
 import { DISPLAY, MONO, T } from "@/components/redesign/tokens";
 
 // 22 Nov 2026, customer journey review: the services list sat 14 screens down on desktop
@@ -9,7 +10,7 @@ import { DISPLAY, MONO, T } from "@/components/redesign/tokens";
 // This compact block sits third on the homepage, in the three groups the board chose
 // (business systems, moving your website, AI search). It keeps every link the old
 // ServicesStack section carried.
-const GROUPS: { title: string; icon: LucideIcon; featured?: boolean; body: string; links: [string, string][]; more: [string, string] }[] = [
+const GROUPS: { title: string; icon: EditorialIcon; featured?: boolean; body: string; links: [string, string][]; more: [string, string] }[] = [
   {
     title: "Business systems",
     icon: Workflow,
@@ -70,9 +71,9 @@ export default function ServicesGroups() {
               className={`${featured ? actions.onDark : ""} group flex min-w-0 flex-col border p-5 transition-shadow hover:shadow-[0_10px_26px_rgba(28,25,23,0.09)] focus-within:shadow-[0_10px_26px_rgba(28,25,23,0.09)] motion-reduce:transition-none sm:p-7`}
               style={{ backgroundColor: featured ? T.dark : T.paperHi, color: featured ? T.onDark : T.ink, borderColor: featured ? T.onDarkRule : T.rule }}
             >
-              <div className="mb-5 flex h-11 w-11 items-center justify-center border"
-                style={{ color: featured ? T.onDarkAccent : T.accentText, borderColor: featured ? T.onDarkRule : T.rule }}>
-                <Icon className="h-[22px] w-[22px] motion-safe:transition-transform motion-safe:group-hover:scale-110 motion-safe:group-focus-within:scale-110" strokeWidth={1.75} aria-hidden="true" />
+              <div className="mb-5 flex h-12 w-12 items-center justify-center"
+                style={{ color: featured ? T.onDarkAccent : T.accentText }}>
+                <Icon className="h-12 w-12 motion-safe:transition-transform motion-safe:group-hover:scale-110 motion-safe:group-focus-within:scale-110" aria-hidden="true" />
               </div>
               <h3 className="text-2xl font-semibold" style={{ fontFamily: MONO }}>{title}</h3>
               <p className="mt-3 text-[16px] leading-[1.6]" style={{ color: featured ? T.onDark : T.body }}>{body}</p>

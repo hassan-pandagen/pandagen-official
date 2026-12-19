@@ -1,4 +1,5 @@
 import ArticleJumpLinks from "@/components/blog/ArticleJumpLinks";
+import SlidingActions, { SlidingLabel } from "@/components/ui/SlidingActions";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowRight, RefreshCw } from "lucide-react";
@@ -593,17 +594,17 @@ export default function MigrateWordPressToNextJSPage() {
                         <p className="text-stone-600 mb-6 leading-relaxed">
                             The assessment puts fixing and speeding up your WordPress site side by side with rebuilding it in Next.js. Then it writes down every URL, what the migration would cost, where your PageSpeed scores start, which search settings we check, who handles launch and how we would restore the previous site. If the evidence does not justify moving, improving what you have is the better recommendation.
                         </p>
-                        <div className="flex flex-col sm:flex-row gap-3">
+                        <SlidingActions variant="fill" className="flex flex-col sm:flex-row gap-3">
                             <CalModalButton className="inline-flex items-center justify-center gap-2 bg-stone-900 text-white font-semibold px-6 py-3 rounded-lg hover:bg-stone-700 transition-colors">
-                                    Book Free Migration Assessment <ArrowRight className="w-4 h-4" />
-                                </CalModalButton>
+                                <SlidingLabel>Book Free Migration Assessment</SlidingLabel>
+                            </CalModalButton>
                             <Link
                                 href="/services/wordpress-migration"
                                 className="inline-flex items-center justify-center gap-2 border border-stone-300 text-stone-700 font-semibold px-6 py-3 rounded-lg hover:bg-stone-50 transition-colors"
                             >
-                                View WordPress Migration Service
+                                <SlidingLabel>View WordPress Migration Service</SlidingLabel>
                             </Link>
-                        </div>
+                        </SlidingActions>
                     </div>
 
                     {/* Key Takeaways */}

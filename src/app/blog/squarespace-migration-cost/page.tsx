@@ -1,7 +1,8 @@
 import { asOf } from "@/data/spec-facts";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Boxes, FileInput, ReceiptText, SearchCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Boxes, FileInput, ReceiptText, SearchCheck } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -187,7 +188,7 @@ export default function SquarespaceMigrationCostPage() {
                             { icon: ReceiptText, title: "Operate", body: "Hosting, vendors, support, maintenance and change." },
                         ].map(({ icon: Icon, title: cardTitle, body }) => (
                             <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
+                                <Icon className="mb-3 h-11 w-11 text-cognac" />
                                 <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
                                 <p className="text-sm leading-relaxed text-stone-600">{body}</p>
                             </div>
@@ -435,7 +436,7 @@ export default function SquarespaceMigrationCostPage() {
                     />
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <ReceiptText className="mb-4 h-7 w-7 text-amber-300" />
+                        <ReceiptText className="mb-4 h-11 w-11 text-amber-300" />
                         <h2 className="mb-3 text-3xl font-bold">Tell us what you have</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             We will inventory the current Squarespace site, identify export gaps, map SEO and feature

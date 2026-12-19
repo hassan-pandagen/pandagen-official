@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
-import { Gauge, ListChecks, Store } from "lucide-react";
+import { Gauge, ListChecks, Store } from "@/components/ui/EditorialIcons";
 import { ogImageForPath } from "@/lib/seo/og";
 import { shopifyStoreBenchmark as benchmark } from "@/data/shopify-store-benchmark";
 
@@ -124,8 +124,8 @@ export default function ShopifySpeedCheckPage() {
             <div className="space-y-5">
               {checks.map(({ icon: Icon, title: checkTitle, body }) => (
                 <div key={checkTitle} className="flex gap-4">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-cognac/10 text-cognac">
-                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center text-cognac">
+                    <Icon className="h-11 w-11" aria-hidden="true" />
                   </div>
                   <div>
                     <h2 className="font-bold text-charcoal">{checkTitle}</h2>

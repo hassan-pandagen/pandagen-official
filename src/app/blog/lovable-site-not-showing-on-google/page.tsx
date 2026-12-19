@@ -1,6 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, Bot, CheckCircle2, Code2, SearchCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Bot, CheckCircle2, Code2, SearchCheck } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -193,7 +194,7 @@ export default function LovableSiteNotShowingPage() {
                             { icon: Bot, title: "AEO", body: "Readable facts help you qualify. Nothing promises a citation." },
                         ].map(({ icon: Icon, title: cardTitle, body }) => (
                             <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-5 w-5 text-cognac" />
+                                <Icon className="mb-3 h-11 w-11 text-cognac" />
                                 <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
                                 <p className="text-sm leading-relaxed text-stone-600">{body}</p>
                             </div>
@@ -472,7 +473,7 @@ export default function LovableSiteNotShowingPage() {
                     </p>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
+                        <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 text-3xl font-bold">Book a call with the founders</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             We will verify the live Lovable deployment, Search Console evidence and current product

@@ -1,6 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { CheckCircle2 } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import Image from "next/image";
 import dynamicImport from "next/dynamic";
@@ -433,7 +434,7 @@ export default function ElementorSeoPage() {
                     </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
+                        <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Need help with your Elementor website?</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
                             We will inspect representative routes, search-sensitive URLs, plugins, third parties,

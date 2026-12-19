@@ -3,7 +3,8 @@
 import HeadingEmphasis from "@/components/redesign/HeadingEmphasis";
 
 
-import { ArrowDown, ArrowUpRight, CheckCircle2, ChevronDown, Mail, Phone, Send } from "lucide-react";
+import { ArrowDown, ArrowUpRight, ChevronDown, Mail, Phone, Send } from "lucide-react";
+import { CheckCircle2 } from "@/components/ui/EditorialIcons";
 import { PHONE } from "@/data/company-facts";
 import { BUDGET_RANGES } from "@/lib/forms/budgetRanges";
 import SocialLinks from "@/components/ui/SocialLinks";

@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { PHONE } from "@/data/company-facts";
 import SocialLinks from "@/components/ui/SocialLinks";
-import { ArrowRight, ArrowUpRight, Building2, Check, Quote, ShieldCheck } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Quote, ShieldCheck } from "lucide-react";
+import { Building2 } from "@/components/ui/EditorialIcons";
 import {
   SITE_URL,
   localeTags,
@@ -747,8 +748,8 @@ function HomeProof({ block }: { block: HomeContent["proof"] }) {
         </div>
 
         <div className="mt-12 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 border-y border-cognac/30 py-6">
-          <div className="row-span-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-cognac/10 text-cognac">
-            <Building2 className="h-5 w-5" aria-hidden="true" />
+          <div className="row-span-3 flex h-12 w-12 items-center justify-center text-cognac">
+            <Building2 className="h-11 w-11" aria-hidden="true" />
           </div>
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-cognac">{block.affiliation.label}</p>
           <p className="text-xl font-bold text-charcoal">{block.affiliation.title}</p>

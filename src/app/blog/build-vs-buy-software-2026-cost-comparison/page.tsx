@@ -1,7 +1,8 @@
 import ArticleJumpLinks from "@/components/blog/ArticleJumpLinks";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowRight, Scale, AlertTriangle, CheckCircle2, TrendingDown } from "lucide-react";
+import { ArrowRight, Scale, AlertTriangle, CheckCircle2 } from "lucide-react";
+import { TrendingDown } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 import lazyLoad from "next/dynamic";
@@ -479,7 +480,7 @@ export default function BuildVsBuySoftware2026Page() {
 
                     {/* Bottom CTA */}
                     <div className="my-6 md:my-10 p-8 bg-charcoal text-white rounded-2xl text-center">
-                        <TrendingDown className="w-8 h-8 text-amber-400 mx-auto mb-3" />
+                        <TrendingDown className="w-11 h-11 text-amber-400 mx-auto mb-3" />
                         <p className="font-bold text-xl mb-2">Run the Math on Your Workflow</p>
                         <p className="text-stone-300 mb-5 text-sm max-w-md mx-auto">Bring the current quote, invoice, user and usage counts, workflow map, integration list, and exit requirements. We will scope the replacement inputs and identify what still needs evidence before a build decision.</p>
                         <CalModalButton className="inline-flex items-center gap-2 px-8 py-3 bg-amber-400 text-charcoal font-bold rounded-full text-sm hover:bg-amber-300 transition-all">

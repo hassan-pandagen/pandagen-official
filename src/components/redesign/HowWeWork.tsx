@@ -1,6 +1,6 @@
 import HeadingEmphasis from "@/components/redesign/HeadingEmphasis";
 import { POST_LAUNCH_SUPPORT_SUMMARY } from "@/data/company-facts";
-import { Clock, FileCheck2, KeyRound, LifeBuoy, Route, ShieldCheck, UserRound, Users, Wallet } from "lucide-react";
+import { Clock, FileCheck2, KeyRound, LifeBuoy, Route, ShieldCheck, UserRound, Users, Wallet } from "@/components/ui/EditorialIcons";
 import { DISPLAY, MONO, T } from "@/components/redesign/tokens";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -62,7 +62,7 @@ export default function HowWeWork() {
         <ul className="mt-7 grid gap-6 md:grid-cols-3">
           {[rows[2], rows[3], rows[5]].map(({ label, Icon, text }) => (
             <li key={label} className="border-t pt-4" style={{ borderColor: T.onDarkRule }}>
-              <Icon size={22} aria-hidden="true" /><h3 className="mt-3 text-lg font-semibold">{label}</h3>
+              <Icon size={44} aria-hidden="true" /><h3 className="mt-3 text-lg font-semibold">{label}</h3>
               <p className="mt-2 text-base leading-relaxed" style={{ color: T.onDarkQuiet }}>{text}</p>
             </li>
           ))}

@@ -1,7 +1,8 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { SIGNED_SCOPE_REFUND } from "@/data/company-facts";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { CheckCircle2 } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -431,7 +432,7 @@ export default function WhiteLabelDevelopmentGuide() {
                     </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
+                        <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Scope a real partner opportunity</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
                             We will review the current site, client requirements, migration risks, responsibility split,

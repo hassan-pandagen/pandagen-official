@@ -1,6 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { Activity, ArrowLeft, ArrowRight, CheckCircle2, Gauge, MousePointerClick } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Activity, CheckCircle2, Gauge, MousePointerClick } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -283,7 +284,7 @@ export default function CoreWebVitalsExplainedPage() {
                         ].map(({ icon: Icon, metric, name, target, meaning }) => (
                             <div key={metric} className="rounded-xl border border-stone-200 bg-stone-50 p-6">
                                 <div className="mb-3 flex items-center gap-3">
-                                    <Icon className="h-6 w-6 text-cognac" />
+                                    <Icon className="h-10 w-10 shrink-0 text-cognac" />
                                     <h3 className="text-xl font-bold text-charcoal">
                                         {metric}: {name}
                                     </h3>
@@ -492,7 +493,7 @@ export default function CoreWebVitalsExplainedPage() {
                     </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
+                        <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Book a call with the founders</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
                             We will review representative routes, field and lab evidence, third-party dependencies,

@@ -486,3 +486,90 @@
 .surface :global(main :is(section, div)[class~="border"] > ul.space-y-3:last-child > li:last-child) {
   border-bottom: 0 !important;
 }
+
+/* Article links keep their resting underline as a reading cue. */
+.surface :global(main article :is(p, li) a:not([class*="bg-"], [data-related-posts] a, nav a, [data-sliding-actions] a)) {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 2px;
+  background-position: left bottom;
+  background-repeat: no-repeat;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: background-size 240ms ease-out, color 180ms ease-out;
+}
+
+.surface :global(main article :is(p, li) a:not([class*="bg-"], [data-related-posts] a, nav a, [data-sliding-actions] a):is(:hover, :focus-visible)) {
+  background-size: 100% 2px;
+  text-decoration-thickness: 1px;
+}
+
+.surface :global([data-related-cover]) {
+  flex: none;
+  width: clamp(68px, 13vw, 96px);
+  overflow: hidden;
+  aspect-ratio: 8 / 5;
+}
+
+.surface :global([data-related-cover] img) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 320ms ease-out;
+}
+
+.surface :global([data-related-title]) {
+  margin-right: auto;
+  text-decoration: underline transparent;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .22em;
+  transition: text-decoration-color 200ms ease-out;
+}
+
+.surface :global([data-related-posts] a:is(:hover, :focus-visible) [data-related-cover] img) {
+  transform: scale(1.055);
+}
+
+.surface :global([data-related-posts] a:is(:hover, :focus-visible) [data-related-title]) {
+  text-decoration-color: currentColor;
+}
+
+.surface :global(main article nav:has(a[href^="#"])) {
+  position: relative;
+}
+
+.surface :global(main article nav[data-article-marker]::after) {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset: 0 auto auto 0;
+  width: 3px;
+  height: 1em;
+  background: #ad3d0b;
+  transform: translate(var(--marker-x), var(--marker-y));
+  transition: transform 220ms ease-out;
+}
+
+.surface :global(main article :is(button, a).inline-flex[class*="bg-"]:not([data-sliding-actions] *)) {
+  background-image: linear-gradient(#0002, #0002);
+  background-repeat: no-repeat;
+  background-size: 0% 100%;
+  transition: background-size 300ms ease-out, background-color 150ms ease-out, color 150ms ease-out, scale 150ms ease-out;
+}
+
+.surface :global(main article :is(button, a).inline-flex[class*="bg-"]:not([data-sliding-actions] *):is(:hover, :focus-visible)) {
+  background-size: 100% 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .surface :global(main article :is(button, a).inline-flex[class*="bg-"]:not([data-sliding-actions] *)),
+  .surface :global(main article :is(p, li) a),
+  .surface :global([data-related-title]),
+  .surface :global([data-related-cover] img),
+  .surface :global(main article nav[data-article-marker]::after) {
+    transition: none !important;
+  }
+
+  .surface :global([data-related-posts] a:is(:hover, :focus-visible) [data-related-cover] img) {
+    transform: none;
+  }
+}

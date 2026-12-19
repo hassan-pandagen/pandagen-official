@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useId, useState, type ReactNode } from "react";
-import { ArrowRightLeft, BellRing, Calculator, CalendarDays, Check, FilePenLine, Mail, ReceiptText, Search } from "lucide-react";
+import { Check } from "lucide-react";
+import { ArrowRightLeft, BellRing, Calculator, CalendarDays, FilePenLine, Mail, ReceiptText, Search } from "@/components/ui/EditorialIcons";
 import { DISPLAY_SM, MONO, T } from "@/components/redesign/tokens";
 import actions from "./SalesActions.module.css";
 import WrittenCheckButton, { setChecklistTopics } from "@/components/ui/WrittenCheckButton";
@@ -66,9 +67,9 @@ export default function WebsiteChecklist({ children }: { children: ReactNode }) 
                 className="absolute inset-0 z-10 h-full w-full cursor-pointer opacity-0"
               />
               <div className="mb-3 flex items-center justify-between gap-3" aria-hidden="true">
-                <span className="flex h-9 w-9 items-center justify-center border motion-safe:transition-transform motion-safe:group-hover:scale-110 motion-safe:group-focus-within:scale-110"
-                  style={{ borderColor: checked ? T.accent : T.rule, color: T.accentText }}>
-                  <Icon size={20} strokeWidth={1.75} />
+                <span className="flex h-10 w-10 items-center justify-center motion-safe:transition-transform motion-safe:group-hover:scale-110 motion-safe:group-focus-within:scale-110"
+                  style={{ color: T.accentText }}>
+                  <Icon size={40} />
                 </span>
                 <span className="flex h-6 w-6 items-center justify-center rounded-[3px] border"
                   style={{ borderColor: checked ? T.accent : T.quiet, backgroundColor: checked ? T.accent : undefined, color: T.paperHi }}>

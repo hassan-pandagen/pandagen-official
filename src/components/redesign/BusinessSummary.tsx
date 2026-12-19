@@ -1,6 +1,7 @@
 import styles from "./SalesActions.module.css";
 import Link from "next/link";
-import { ArrowRight, MousePointer2, Workflow, KeyRound } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { MousePointer2, Workflow, KeyRound } from "@/components/ui/EditorialIcons";
 import { BODY, DISPLAY, UI, T } from "@/components/redesign/tokens";
 
 const BENEFITS = [
@@ -29,7 +30,7 @@ export default function BusinessSummary() {
         <div className="mt-12 grid gap-8 border-t pt-8 md:mt-16 md:grid-cols-3 md:gap-10" style={{ borderColor: T.onDarkRule }}>
           {BENEFITS.map(({ icon: Icon, title, text }) => (
             <div key={title}>
-              <Icon size={25} className="mb-5" style={{ color: T.onDarkAccent }} aria-hidden="true" />
+              <Icon size={48} className="mb-5" style={{ color: T.onDarkAccent }} aria-hidden="true" />
               <h3 className="mb-3 text-xl font-semibold" style={{ fontFamily: UI }}>{title}</h3>
               <p className="max-w-[25rem] text-base leading-relaxed" style={{ color: T.onDarkQuiet }}>{text}</p>
             </div>

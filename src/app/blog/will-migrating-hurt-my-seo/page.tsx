@@ -1,7 +1,8 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowRight, CheckCircle2, AlertTriangle, TrendingUp, Link2, Search } from "lucide-react";
+import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { AlertTriangle, Link2, Search, TrendingUp } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
@@ -301,19 +302,19 @@ export default function WillMigratingHurtSeoPage() {
 
                     <div className="my-8 grid gap-4">
                         <div className="p-5 bg-white border border-stone-200 rounded-xl">
-                            <div className="flex items-center gap-2 mb-2"><Search className="w-5 h-5 text-cognac shrink-0" /><p className="font-bold text-charcoal">1. Lost metadata</p></div>
+                            <div className="flex items-center gap-2 mb-2"><Search className="w-8 h-8 text-cognac shrink-0" /><p className="font-bold text-charcoal">1. Lost metadata</p></div>
                             <p className="text-sm text-stone-700 leading-relaxed">Titles, descriptions and structured data can be dropped or reset during a move because platforms model them differently. Inventory the current output, preserve approved values where appropriate and validate that structured data matches visible content. Descriptions can influence snippets but are not a promised ranking control.</p>
                         </div>
                         <div className="p-5 bg-white border border-stone-200 rounded-xl">
-                            <div className="flex items-center gap-2 mb-2"><TrendingUp className="w-5 h-5 text-cognac shrink-0" /><p className="font-bold text-charcoal">2. Page speed regression</p></div>
+                            <div className="flex items-center gap-2 mb-2"><TrendingUp className="w-8 h-8 text-cognac shrink-0" /><p className="font-bold text-charcoal">2. Page speed regression</p></div>
                             <p className="text-sm text-stone-700 leading-relaxed">A new implementation can regress real-user performance. Compare representative routes and field Core Web Vitals where available, then use repeated lab tests for diagnosis. Google uses Core Web Vitals in broader systems but <a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="nofollow noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4">says good scores do not guarantee top rankings</a>.</p>
                         </div>
                         <div className="p-5 bg-white border border-stone-200 rounded-xl">
-                            <div className="flex items-center gap-2 mb-2"><Link2 className="w-5 h-5 text-cognac shrink-0" /><p className="font-bold text-charcoal">3. Broken internal links and structure</p></div>
+                            <div className="flex items-center gap-2 mb-2"><Link2 className="w-8 h-8 text-cognac shrink-0" /><p className="font-bold text-charcoal">3. Broken internal links and structure</p></div>
                             <p className="text-sm text-stone-700 leading-relaxed">Internal links help people and crawlers discover related pages. Validate navigation, breadcrumbs, contextual links, anchor text and crawl depth. Check that important content remains present and useful instead of assuming one screen position creates a fixed ranking signal.</p>
                         </div>
                         <div className="p-5 bg-white border border-stone-200 rounded-xl">
-                            <div className="flex items-center gap-2 mb-2"><AlertTriangle className="w-5 h-5 text-cognac shrink-0" /><p className="font-bold text-charcoal">4. Wrong canonicals or blocked crawling</p></div>
+                            <div className="flex items-center gap-2 mb-2"><AlertTriangle className="w-8 h-8 text-cognac shrink-0" /><p className="font-bold text-charcoal">4. Wrong canonicals or blocked crawling</p></div>
                             <p className="text-sm text-stone-700 leading-relaxed">A misconfigured canonical tag or an accidental block in robots.txt can tell Google to ignore your new pages entirely, and Google&apos;s <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" target="_blank" rel="nofollow noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4">site-move guidance</a> is where the checks belong. These are invisible to the eye and only show up when traffic does not return. They must be checked at launch.</p>
                         </div>
                     </div>

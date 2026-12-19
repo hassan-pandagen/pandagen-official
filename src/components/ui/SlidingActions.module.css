@@ -1,0 +1,146 @@
+.group {
+  position: relative;
+  isolation: isolate;
+  --x: var(--first-x);
+  --w: var(--first-w);
+  --slide: 300ms cubic-bezier(.22, .73, .27, 1);
+  --active: 0;
+}
+
+.word {
+  position: relative;
+}
+
+.word > span {
+  display: none;
+}
+
+.group.line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  align-items: center;
+}
+
+.group.line > :is(a, button) {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0;
+  border: 0;
+  color: white;
+  background: transparent;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-color: #f58144;
+  transition: scale 150ms ease-out;
+}
+
+.group.line > :is(a, button) > span {
+  transition: transform 180ms ease-out;
+}
+
+.group[data-aligned]::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #1c1917;
+  clip-path: inset(0 calc(100% - var(--x) - var(--w)) 0 var(--x));
+  transition: clip-path var(--slide);
+}
+
+.line[data-aligned]::before {
+  top: auto;
+  height: 3px;
+  background: #f58144;
+}
+
+.group.line[data-aligned] > :is(a, button) {
+  text-decoration: none;
+}
+
+.group.fill[data-aligned] > :is(a, button) {
+  position: relative;
+  background: transparent;
+  border-color: transparent;
+  color: #1c1917;
+  box-shadow: none;
+  transition: scale 150ms ease-out;
+}
+
+.group.fill[data-aligned] > :is(a, button)::before,
+.group.fill[data-aligned] > :is(a, button)::after {
+  display: none;
+}
+
+.fill[data-aligned] .word > span {
+  position: absolute;
+  inset: 0;
+  display: block;
+  color: white;
+  pointer-events: none;
+  user-select: none;
+  clip-path: inset(-4px calc(100% + var(--label-x) - var(--x) - var(--w)) -4px calc(var(--x) - var(--label-x)));
+  transition: clip-path var(--slide);
+}
+
+.fill[data-aligned] .word::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -3px;
+  height: 2px;
+  background: #ad3d0b;
+  opacity: var(--active);
+  transition: opacity 180ms ease-out;
+}
+
+.fill[data-aligned] > :nth-child(2) .word::after {
+  opacity: calc(1 - var(--active));
+}
+
+.group[data-aligned]:has(> :nth-child(2):focus-visible) {
+  --x: var(--second-x);
+  --w: var(--second-w);
+  --active: 1;
+}
+
+.group > :is(button, a):focus-visible {
+  outline: 3px solid #ad3d0b;
+  outline-offset: 4px;
+}
+
+.group.line > :is(button, a):focus-visible {
+  outline-color: #f58144;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .group[data-aligned]:has(> :nth-child(2):hover):not(:has(> :focus-visible)) {
+    --x: var(--second-x);
+    --w: var(--second-w);
+    --active: 1;
+  }
+
+  .group.line > :is(a, button):hover > span {
+    transform: translate(2px, -2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .group {
+    --slide: 0s;
+  }
+  .group > :is(button, a),
+  .group.line > :is(a, button) > span,
+  .fill[data-aligned] .word::after {
+    transition: none;
+  }
+  .group.line > :is(a, button):hover > span {
+    transform: none;
+  }
+}

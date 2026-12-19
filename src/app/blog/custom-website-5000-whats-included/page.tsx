@@ -1,7 +1,8 @@
 import { POST_LAUNCH_SUPPORT, SIGNED_SCOPE_REFUND } from "@/data/company-facts";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, CheckCircle2, ClipboardCheck, Package } from "lucide-react";
+import { ArrowLeft, ArrowRight, Package } from "lucide-react";
+import { CheckCircle2, ClipboardCheck } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -463,7 +464,7 @@ export default function CustomWebsite5000Page() {
                     </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <CheckCircle2 className="mb-5 h-8 w-8 text-cognac" />
+                        <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Book a call with the founders</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
                             We will inventory the important pages, integrations, search signals, data, performance

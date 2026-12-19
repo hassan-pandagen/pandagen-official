@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BadgeDollarSign, Calculator, Layers, Receipt, Scale, ShoppingBag } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { BadgeDollarSign, Calculator, Layers, Receipt, Scale, ShoppingBag } from "@/components/ui/EditorialIcons";
 import { ogImageForPath } from "@/lib/seo/og";
 import CopyAddress from "@/components/pages/CopyAddress";
 import partnerIndex from "@/data/webflow-partner-price-index.json";
@@ -245,7 +246,7 @@ export default function WebsiteCostCheckPage() {
           <ul className={styles.questions}>
             {tools.map(({ icon: Icon, name, ask, gives }) => (
               <li key={name}>
-                <h3><Icon size={18} strokeWidth={1.5} aria-hidden="true" /> {name}</h3>
+                <h3><Icon size={36} aria-hidden="true" /> {name}</h3>
                 <div>
                   <p className={styles.prompt}>“{ask}”</p>
                   <p>{gives}</p>

@@ -1,9 +1,19 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { blogPosts } from "@/data/blog";
 import { getRelatedPostIds, TITLE_PILOT_PAGES } from "@/data/topical-map";
 import relatedPicks from "@/data/related-picks.json";
 import { hubForPost, hubPostIds } from "@/data/hubs";
+
+// These guides have no matching WebP. Keep their titles and links in the ranking.
+const textOnlyPosts = new Set([
+  "class-registration-software-vs-custom-booking-system",
+  "how-to-budget-for-custom-software",
+  "how-to-document-business-workflows",
+  "supabase-vercel-cost",
+  "when-to-rebuild-an-aging-system",
+]);
 
 interface RelatedPostsProps {
   currentPostId: string;
@@ -75,7 +85,18 @@ export default function RelatedPosts({
               href={`/blog/${post.id}`}
               className="group flex items-center justify-between gap-4 py-4 font-semibold text-charcoal hover:text-cognac focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cognac"
             >
-              <span>{post.title}</span>
+              {!textOnlyPosts.has(post.id) && (
+                <span data-related-cover="">
+                  <Image
+                    src={`/blog-covers/${post.id}.webp?v=20261001`}
+                    alt=""
+                    width={96}
+                    height={60}
+                    unoptimized
+                  />
+                </span>
+              )}
+              <span data-related-title="">{post.title}</span>
               <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
             </Link>
           </li>

@@ -1,7 +1,8 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowLeft, ArrowRight, SearchCheck, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { SearchCheck, ShieldCheck } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import lazyLoad from "next/dynamic";
 import type { Metadata } from "next";
@@ -589,7 +590,7 @@ Total: ____ / 20`}</pre>
           </BlogQuote>
 
           <div className="my-10 p-8 bg-charcoal text-white rounded-2xl text-center">
-            <SearchCheck className="w-8 h-8 text-cognac mx-auto mb-3" />
+            <SearchCheck className="w-11 h-11 text-cognac mx-auto mb-3" />
             <p className="text-xl font-bold mb-2">Want a second opinion on a quote?</p>
             <p className="text-sm text-stone-300 max-w-xl mx-auto mb-6">
               Send us the quote you have and your current site. We&apos;ll tell you what it covers, what it
