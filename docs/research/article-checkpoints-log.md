@@ -1362,3 +1362,16 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - FAQs: "How do I check if my site is too slow?" removed; two added (Google update, recovery time); the rest answer-first.
 - Checked: tsc, eslint, build, unicode_guard (only the known squarespace flag) and link_guard pass; deslop flags reworded. Other tool's icon hunks in page.tsx left unstaged.
 - Check back: 18 Jan, 17 Feb, 19 Mar (impressions, clicks, CTR for wordpress traffic drop and website traffic dropped queries). Request indexing after deploy.
+
+## 2026-12-19 ai-built-website-checklist (tothbot review)
+
+- Baseline (GSC, 18 Sep to 16 Dec): 108 impressions, 7 clicks, CTR 6.48%, average position 6.1; by month Sep 29, Oct 47, Nov 19, Dec 13; every query anonymized. Indexed, last crawled 8 Dec.
+- One title everywhere (title tag, H1, schema, blog card): "AI-Built Website Checklist: 8 Checks Before Launch". "And after changes" moved to the description. First words and URL unchanged.
+- Answer-first opening listing the eight checks (uses "AI-generated website" once). Start-here box shortened so it doesn't repeat it.
+- New H2 "Five problems that should stop a launch": table of dealbreakers mapped to checks 2, 3, 4, 6 and 8. "Why we check beyond the success screen" moved up under it.
+- New question H2s: "What is needed to launch a website?" and "Is my AI-built website secure?" (journeys only, not a security assessment; the old scope-table sentence saying the same was cut). "Vibe-coded" used once in check 6.
+- Trims: one Pass caveat in check 7, the "no universal promise" sentence in When to repeat.
+- All 15 cited pages re-read 19 Dec. Builder rows updated: Lovable (code, visitor errors and failed connector requests; plan must include monitoring; checks use credits), Replit (uptime checks email you if the app goes down; paid plans, not Scheduled Deployments), Webflow (AEO agents need a Team or Enterprise plan and use AI credits). Bolt, v0, Wix, Framer unchanged. Stripe (Services Agreement prohibits live-mode testing with real payment details; duplicate webhook events), Resend (email.sent vs email.delivered), Google URL Inspection (Test live URL, View tested page, HTML tab; unicode arrow removed) and W3C Easy Checks confirmed.
+- Builder table now "rechecked on 19 December 2026"; hero date line shows published and updated dates; Method note dated. Visible Primary sources list (15) with citation schema. dateModified and lastModified 2026-12-19.
+- Checked: tsc, eslint, build, unicode_guard (only the known squarespace flag), link_guard pass. Scanner flags were all in unchanged text, left as is.
+- Check back: 18 Jan, 17 Feb, 19 Mar. No query rows, so track page clicks and CTR. Request indexing after deploy. Live-site sample of AI-built sites belongs on lovable-site-not-showing-on-google if we run it.

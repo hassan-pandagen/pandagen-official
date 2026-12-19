@@ -16,11 +16,31 @@ export const dynamic = "force-static";
 const postId = "ai-built-website-checklist";
 const postFAQs = blogPosts.find(p => p.id === postId)?.faqs ?? [];
 const RelatedPosts = lazyLoad(() => import("@/components/ui/RelatedPosts"));
-const TITLE = "AI-Built Website Checklist: 8 Practical Checks";
-const DESC = "Check enquiries, payments, mobile use and search access on your AI-built website. Eight practical checks, evidence to save and when to repeat them.";
+const TITLE = "AI-Built Website Checklist: 8 Checks Before Launch";
+const DESC = "Eight checks for an AI-built website before launch and after changes: enquiries, payments, accounts, mobile use, search and alerts, plus a free record.";
 const URL_PATH = `/blog/${postId}`;
 const CANONICAL = `https://www.pandacodegen.com${URL_PATH}`;
 const PUBLISHED = "2026-09-17T00:00:00+05:00";
+const MODIFIED = "2026-12-19T00:00:00+05:00";
+
+// Every page below was read on 19 Dec 2026; the builder table and inline links point to the same URLs.
+const sources = [
+    { name: "Stripe: Testing (read 19 December 2026)", url: "https://docs.stripe.com/testing" },
+    { name: "Stripe: Webhooks, handle duplicate events (read 19 December 2026)", url: "https://docs.stripe.com/webhooks" },
+    { name: "Resend: Webhook event types (read 19 December 2026)", url: "https://resend.com/docs/webhooks/event-types" },
+    { name: "Resend: Add a domain, SPF and DKIM records (read 19 December 2026)", url: "https://resend.com/docs/add-a-domain" },
+    { name: "Google Workspace: Troubleshoot Gmail not getting contact form messages (read 19 December 2026)", url: "https://knowledge.workspace.google.com/admin/support/troubleshooting/troubleshoot-gmail-not-getting-contact-form-messages" },
+    { name: "Google Search Console Help: URL Inspection tool (read 19 December 2026)", url: "https://support.google.com/webmasters/answer/9012289?hl=en" },
+    { name: "W3C WAI: Easy Checks, a first review of web accessibility (read 19 December 2026)", url: "https://www.w3.org/WAI/test-evaluate/preliminary/" },
+    { name: "Lovable: Project monitoring (read 19 December 2026)", url: "https://docs.lovable.dev/features/project-monitoring" },
+    { name: "Replit: Monitoring your app (read 19 December 2026)", url: "https://docs.replit.com/features/publishing/monitoring-a-deployment" },
+    { name: "Replit: SEO rating (read 19 December 2026)", url: "https://docs.replit.com/features/publishing/seo-rating" },
+    { name: "Bolt: Stripe integration (read 19 December 2026)", url: "https://support.bolt.new/integrations/stripe" },
+    { name: "v0: Agentic features (read 19 December 2026)", url: "https://v0.app/docs/agentic-features" },
+    { name: "Wix: Understanding automation run logs (read 19 December 2026)", url: "https://support.wix.com/en/article/wix-automations-understanding-run-logs" },
+    { name: "Framer: Form webhook setup (read 19 December 2026)", url: "https://www.framer.com/help/articles/framer-form-webhook-setup/" },
+    { name: "Webflow: AEO agents overview (read 19 December 2026)", url: "https://help.webflow.com/hc/en-us/articles/51704193319955-AEO-agents-overview" },
+];
 
 export const metadata: Metadata = {
     title: TITLE,
@@ -29,7 +49,7 @@ export const metadata: Metadata = {
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     openGraph: {
         title: TITLE, description: DESC, type: "article",
-        publishedTime: PUBLISHED, modifiedTime: PUBLISHED,
+        publishedTime: PUBLISHED, modifiedTime: MODIFIED,
         authors: ["Hassan Jamal"], url: CANONICAL, images: [ogImageForPath(URL_PATH)],
     },
     twitter: { card: "summary_large_image", title: TITLE, description: DESC },
@@ -41,7 +61,7 @@ const articleSchema = {
         {
             "@type": "Article", "@id": `${CANONICAL}#article`,
             "headline": TITLE, "description": DESC, "image": ogImageUrlForPath(URL_PATH),
-            "datePublished": PUBLISHED, "dateModified": PUBLISHED,
+            "datePublished": PUBLISHED, "dateModified": MODIFIED,
             "author": {
                 "@type": "Person", "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
                 "name": "Hassan Jamal", "url": "https://www.pandacodegen.com/about/hassan",
@@ -49,6 +69,7 @@ const articleSchema = {
             "publisher": { "@id": "https://www.pandacodegen.com/#organization" },
             "mainEntityOfPage": { "@type": "WebPage", "@id": `${CANONICAL}#webpage` },
             "articleSection": "Engineering", "inLanguage": "en-US", "timeRequired": "PT14M",
+            "citation": sources.map((source) => ({ "@type": "CreativeWork", ...source })),
         },
         {
             "@type": "FAQPage", "@id": `${CANONICAL}#faq`,
@@ -60,7 +81,7 @@ const articleSchema = {
         {
             "@type": "WebPage", "@id": `${CANONICAL}#webpage`, "url": CANONICAL,
             "name": TITLE, "description": DESC, "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
-            "datePublished": PUBLISHED, "dateModified": PUBLISHED, "inLanguage": "en-US",
+            "datePublished": PUBLISHED, "dateModified": MODIFIED, "inLanguage": "en-US",
         },
     ],
 };
@@ -68,6 +89,7 @@ const articleSchema = {
 // Shared labels keep the server-rendered contents and the section headings aligned,
 // so the two cannot drift apart. Same pattern as the DIY cost article.
 const sections = {
+    dealbreakers: "Five problems that should stop a launch",
     scope: "Choose the checks that apply to your site",
     offer: "1. Check the offer and the next action",
     enquiry: "2. Follow an enquiry through to the person answering it",
@@ -79,14 +101,17 @@ const sections = {
     monitoring: "8. Confirm who notices a failure and how you recover",
     builders: "What AI builders can check for you",
     why: "Why we check beyond the success screen",
+    needs: "What is needed to launch a website?",
+    secure: "Is my AI-built website secure?",
     repeat: "When to repeat the checks",
 } as const;
 const contents = [
+    ["dealbreakers", sections.dealbreakers], ["why", sections.why],
     ["scope", sections.scope], ["offer", sections.offer], ["enquiry", sections.enquiry],
     ["payments", sections.payments], ["accounts", sections.accounts], ["mobile", sections.mobile],
     ["search", sections.search], ["measurement", sections.measurement], ["monitoring", sections.monitoring],
-    ["builders", sections.builders], ["why", sections.why], ["repeat", sections.repeat],
-    ["faq-heading", "Frequently asked questions"],
+    ["builders", sections.builders], ["needs", sections.needs], ["secure", sections.secure], ["repeat", sections.repeat],
+    ["faq-heading", "Frequently asked questions"], ["sources", "Primary sources"],
 ];
 const linkClass = "font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac";
 const cellClass = "p-4 text-left align-top border-b border-stone-200";
@@ -94,12 +119,12 @@ const cellClass = "p-4 text-left align-top border-b border-stone-200";
 const builderRows: { name: string; href: string; help: React.ReactNode; verify: string }[] = [
     {
         name: "Lovable", href: "https://docs.lovable.dev/features/project-monitoring",
-        help: <>Scheduled code and visitor-error monitoring, with email findings, on eligible plans</>,
+        help: <>Scheduled checks of code, visitor errors and failed connector requests, with email alerts, on plans that include it; each check uses credits</>,
         verify: "Whether it is enabled, its schedule and edit condition, available credits and who reviews findings",
     },
     {
         name: "Replit", href: "https://docs.replit.com/features/publishing/monitoring-a-deployment",
-        help: <>Scheduled uptime checks and downtime emails when enabled on eligible paid plans, plus separate <a href="https://docs.replit.com/features/publishing/seo-rating" className={linkClass}>SEO checks after publishing</a></>,
+        help: <>Scheduled uptime checks that email you if the app goes down (paid plans, not Scheduled Deployments), plus separate <a href="https://docs.replit.com/features/publishing/seo-rating" className={linkClass}>SEO checks after publishing</a></>,
         verify: "Which checks ran and whether your customer journey also completed",
     },
     {
@@ -124,7 +149,7 @@ const builderRows: { name: string; href: string; help: React.ReactNode; verify: 
     },
     {
         name: "Webflow", href: "https://help.webflow.com/hc/en-us/articles/51704193319955-AEO-agents-overview",
-        help: <>Recurring AEO-agent recommendations on eligible plans</>,
+        help: <>Recurring AEO-agent recommendations on Team or Enterprise plans, using AI credits</>,
         verify: "The enabled scope and checks outside technical/content recommendations",
     },
 ];
@@ -146,12 +171,17 @@ export default function AiBuiltWebsiteChecklistPage() {
                     </div>
                     <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-5">
                         AI-Built Website Checklist:{" "}
-                        <span className="font-serif italic text-cognac">8 Checks Before Launch and After Changes</span>
+                        <span className="font-serif italic text-cognac">8 Checks Before Launch</span>
                     </h1>
 <p className="mt-5 text-base leading-7"><Link href="/free-audit" className="underline underline-offset-4">Start the automated checks with our free website audit, then complete the manual launch tests below.</Link></p>
+                    <p className="text-lg text-stone-600 leading-relaxed mb-4" data-speakable="true">
+                        Before you launch an AI-built or AI-generated website, check eight things: the offer and
+                        buttons, form delivery, payments, account access, mobile and keyboard use, search access,
+                        measurement against business records, and who gets alerted when something fails. Complete your
+                        main customer journey, find the record it created, and repeat the affected checks after any change.
+                    </p>
                     <p className="text-lg text-stone-600 leading-relaxed mb-6">
-                        An AI website builder can get your small business online, connect services and help you test
-                        the result. Some now monitor published sites and alert you to problems. The useful question is
+                        Some AI builders now monitor published sites and alert you to problems. The useful question is
                         what those checks cover on your site, and whether the enquiry, booking or purchase your
                         customer started actually completed.
                     </p>
@@ -163,7 +193,7 @@ export default function AiBuiltWebsiteChecklistPage() {
                     <BlogCoverFigure id="ai-built-website-checklist" />
                       </div>
                     </div>
-                    <p className="mt-3 text-sm text-stone-500">Published <time dateTime="2026-09-17">September 17, 2026</time> · Vendor documentation checked on that date.</p>
+                    <p className="mt-3 text-sm text-stone-500">Published <time dateTime="2026-09-17">September 17, 2026</time>. Updated <time dateTime="2026-12-19">December 19, 2026</time>, with vendor documentation rechecked that day.</p>
                 </div>
             </section>
             <section className="px-4 md:px-6 pb-20">
@@ -171,10 +201,9 @@ export default function AiBuiltWebsiteChecklistPage() {
                     <aside aria-label="Start here" className="mb-8 p-5 bg-stone-50 border border-stone-200 rounded-2xl">
                         <p className="font-bold text-charcoal mb-3">Start here</p>
                         <p className="text-stone-700 leading-relaxed">
-                            Complete your main customer journey, find the resulting record in the system that handles
-                            it, and check that the person responsible can act on it. Repeat the affected checks after
-                            changes. You can do the owner checks below yourself; payment simulations and permission
-                            testing may need your developer or platform support.
+                            Check that the person responsible can act on each record your test creates. You can do the
+                            owner checks below yourself; payment simulations and permission testing may need your
+                            developer or platform support.
                         </p>
                     </aside>
 
@@ -195,6 +224,28 @@ export default function AiBuiltWebsiteChecklistPage() {
                         </ol>
                     </nav>
 
+                    <BlogHeader id="dealbreakers">{sections.dealbreakers}</BlogHeader>
+                    <BlogText>Fix these before you send customers to the site. Each one maps to a check below.</BlogText>
+                    <div className="overflow-x-auto rounded-xl border border-stone-200 mb-8" tabIndex={0} role="region" aria-label="Problems that should stop a launch">
+                        <table className="w-full text-sm leading-relaxed">
+                            <caption className="sr-only">Five launch-stopping problems, why they matter and which check finds them</caption>
+                            <thead className="bg-stone-50"><tr><th scope="col" className={cellClass}>Dealbreaker</th><th scope="col" className={cellClass}>Why it stops a launch</th><th scope="col" className={cellClass}>Check</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row" className={cellClass}>Enquiries go to a wrong or placeholder address</th><td className={cellClass}>The form shows success and nobody receives the lead</td><td className={cellClass}><a href="#enquiry" className={linkClass}>2</a></td></tr>
+                                <tr><th scope="row" className={cellClass}>Payments not tested in test mode</th><td className={cellClass}>You don&apos;t know whether a payment, a decline and a refund each create the right record</td><td className={cellClass}><a href="#payments" className={linkClass}>3</a></td></tr>
+                                <tr><th scope="row" className={cellClass}>One account can read another&apos;s records</th><td className={cellClass}>Customer data is exposed to other customers</td><td className={cellClass}><a href="#accounts" className={linkClass}>4</a></td></tr>
+                                <tr><th scope="row" className={cellClass}>Main content missing from the page Google fetches</th><td className={cellClass}>Search engines can&apos;t see what the page says</td><td className={cellClass}><a href="#search" className={linkClass}>6</a></td></tr>
+                                <tr><th scope="row" className={cellClass}>Nobody receives failure alerts</th><td className={cellClass}>A broken form or checkout goes unnoticed until a customer complains</td><td className={cellClass}><a href="#monitoring" className={linkClass}>8</a></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <BlogHeader id="why">{sections.why}</BlogHeader>
+                    <BlogText>Our quote form can return a success message to a suspected spam bot without sending an email. An automated test can trigger that response too. Test with a real submission and check that the message reaches the right inbox.</BlogText>
+                    <BlogText>On 15 September 2026, our internal review caught a syntax error that stopped two new email templates from sending. We fixed it that day. The review couldn’t tell us whether anyone missed a message.</BlogText>
+                    <BlogText>Those templates were part of the <Link href="/work/enterprise-ops" className={linkClass}>CRM we built for Panda Patches</Link>, the store our co-founder Imran Raza Ladhani runs. For a flow like this, send a test order through each template and check what both the customer and the team receive.</BlogText>
+                    <BlogText>The same questions apply to custom code, an AI-built site or a hosted template: what did you test, what happened downstream, and what evidence did you keep?</BlogText>
+
                     <BlogHeader id="scope">{sections.scope}</BlogHeader>
                     <div className="overflow-x-auto rounded-xl border border-stone-200 mb-6" tabIndex={0} role="region" aria-label="Which checks apply to which kind of site">
                         <table className="w-full text-sm leading-relaxed">
@@ -207,7 +258,6 @@ export default function AiBuiltWebsiteChecklistPage() {
                             </tbody>
                         </table>
                     </div>
-                    <BlogText>These are checks for essential customer journeys. They do not replace a full security, accessibility or performance assessment.</BlogText>
 
                     <BlogHeader id="offer">{sections.offer}</BlogHeader>
                     <BlogText>Read your main pages as a customer. Confirm the price, what it includes, delivery terms, and any results or testimonials. Read the contact details as a customer who intends to use them: the phone number, the postal address and the opening hours all have to be the ones your business actually keeps. Replace invented examples or unsupported promises left in generated copy.</BlogText>
@@ -252,8 +302,8 @@ export default function AiBuiltWebsiteChecklistPage() {
                     <BlogText><strong>Pass:</strong> you complete the tested task with both input methods and can recover from the tested errors. Save the device/browser and any blocked step. This is a basic usability check; W3C notes that easy checks can pass while other accessibility barriers remain. <a href="https://www.w3.org/WAI/test-evaluate/preliminary/" className={linkClass}>W3C accessibility checks</a></BlogText>
 
                     <BlogHeader id="search">{sections.search}</BlogHeader>
-                    <BlogText>Use Google Search Console&apos;s URL Inspection to compare its indexed-page information, where available, with a fresh live test. Those are separate observations, not one reading. Choose representative public pages: your homepage, an important service or product page, and a recently added page. Include different page templates where possible.</BlogText>
-                    <BlogText>Read the indexed-page result first. Then select <strong>Test live URL</strong>, followed by <strong>View tested page → HTML</strong>, to inspect the current deployment&apos;s rendered content. Confirm that the main content is present and the intended public page is accessible for indexing.</BlogText>
+                    <BlogText>On a vibe-coded or AI-built site, use Google Search Console&apos;s URL Inspection to compare its indexed-page information, where available, with a fresh live test. Those are separate observations, not one reading. Choose representative public pages: your homepage, an important service or product page, and a recently added page. Include different page templates where possible.</BlogText>
+                    <BlogText>Read the indexed-page result first. Then select <strong>Test live URL</strong>, then <strong>View tested page</strong> and open the <strong>HTML</strong> tab, to inspect what Google got from the current deployment. Confirm that the main content is present and the intended public page is accessible for indexing.</BlogText>
                     <BlogText>Keep the results separate: the live test does not guarantee indexing, and Google&apos;s selected canonical is determined during indexing. An intentional private or excluded page should not be made public just to pass this check. <a href="https://support.google.com/webmasters/answer/9012289?hl=en" className={linkClass}>Google&apos;s URL Inspection instructions</a></BlogText>
                     <BlogText><strong>Pass for this check:</strong> the sampled intended public pages have accessible content and no unexplained indexing block. Record indexing status separately. For a Lovable-specific problem, use our <Link href="/blog/lovable-site-not-showing-on-google" className={linkClass}>Lovable search diagnostic</Link>.</BlogText>
 
@@ -261,7 +311,7 @@ export default function AiBuiltWebsiteChecklistPage() {
                     <BlogText>Choose a period with enough activity to compare, and use the same timezone and definitions. Compare recorded enquiries with the form system or CRM, and orders with the commerce/payment records. Separate test submissions, spam, failed payments, duplicates and refunds.</BlogText>
                     <BlogText>A button click is not necessarily an enquiry. A payment notification is not necessarily a new order. Check which event your analytics counts before comparing totals.</BlogText>
                     <BlogText>Consent choices, blocked scripts and processing delays can explain differences. Record the gap you can explain and investigate the rest; do not force totals to match by changing definitions. Where source attribution matters, distinguish captured referrers or campaign details from customers saying how they found you.</BlogText>
-                    <BlogText><strong>Pass:</strong> the events represent the intended actions, and the scope and known gaps are documented. A small or incomplete sample should remain inconclusive. Identical totals alone do not prove every order or enquiry was matched correctly.</BlogText>
+                    <BlogText><strong>Pass:</strong> the events represent the intended actions, and the scope and known gaps are documented. Identical totals alone do not prove every order or enquiry was matched correctly.</BlogText>
 
                     <BlogHeader id="monitoring">{sections.monitoring}</BlogHeader>
                     <BlogText>Open the monitoring settings available in your builder, hosting and connected services. Check what is enabled, the last successful run, the alert recipient, and any plan or credit conditions. A site-availability check answers a different question from a completed checkout test.</BlogText>
@@ -270,7 +320,7 @@ export default function AiBuiltWebsiteChecklistPage() {
                     <BlogText><strong>Pass:</strong> the monitored conditions, recipient and response owner are known, with a tested alert where supported and a recorded recovery route. Unknown coverage remains a gap even when the dashboard is green.</BlogText>
 
                     <BlogHeader id="builders">{sections.builders}</BlogHeader>
-                    <BlogText>Documentation for these seven builders checked on 15 December 2026. The last column shows what you still need to test on your own site.</BlogText>
+                    <BlogText>Documentation for these seven builders rechecked on 19 December 2026. The last column shows what you still need to test on your own site.</BlogText>
                     <div className="overflow-x-auto rounded-xl border border-stone-200 mb-6" tabIndex={0} role="region" aria-label="What each AI builder documents, and what to verify yourself">
                         <table className="w-full text-sm leading-relaxed">
                             <caption className="sr-only">Documented builder capabilities and what still needs verifying on your own project</caption>
@@ -288,14 +338,14 @@ export default function AiBuiltWebsiteChecklistPage() {
                     </div>
                     <BlogText>Use the help already available. Keep a record of the complete business result, including any stage the builder&apos;s own report cannot establish.</BlogText>
 
-                    <BlogHeader id="why">{sections.why}</BlogHeader>
-                    <BlogText>Our quote form can return a success message to a suspected spam bot without sending an email. An automated test can trigger that response too. Test with a real submission and check that the message reaches the right inbox.</BlogText>
-                    <BlogText>On 15 September 2026, our internal review caught a syntax error that stopped two new email templates from sending. We fixed it that day. The review couldn’t tell us whether anyone missed a message.</BlogText>
-                    <BlogText>Those templates were part of the <Link href="/work/enterprise-ops" className={linkClass}>CRM we built for Panda Patches</Link>, the store our co-founder Imran Raza Ladhani runs. For a flow like this, send a test order through each template and check what both the customer and the team receive.</BlogText>
-                    <BlogText>The same questions apply to custom code, an AI-built site or a hosted template: what did you test, what happened downstream, and what evidence did you keep?</BlogText>
+                    <BlogHeader id="needs">{sections.needs}</BlogHeader>
+                    <BlogText>Beyond a domain, hosting and the pages themselves, a website is ready to launch when the eight checks above pass for the journeys your business depends on, and someone owns the follow-up when one fails.</BlogText>
+
+                    <BlogHeader id="secure">{sections.secure}</BlogHeader>
+                    <BlogText>These checks cover customer journeys and don&apos;t replace a security assessment. If the site takes payments, stores customer records or has logins, have a developer or security specialist review it before launch, alongside a full accessibility and performance check.</BlogText>
 
                     <BlogHeader id="repeat">{sections.repeat}</BlogHeader>
-                    <BlogText>Repeat the affected journey after changes to a form, recipient, payment integration, permissions, domain or publishing setup. Check domain and certificate expiry, service renewals, payment details and alert recipients. A missed renewal can interrupt the site, connected services or monitoring without a code change. Check new public page templates for usability and search access. There is no useful universal promise that this takes one hour or two.</BlogText>
+                    <BlogText>Repeat the affected journey after changes to a form, recipient, payment integration, permissions, domain or publishing setup. Check domain and certificate expiry, service renewals, payment details and alert recipients. A missed renewal can interrupt the site, connected services or monitoring without a code change. Check new public page templates for usability and search access.</BlogText>
                     <BlogList items={[
                         <><strong>A small enquiry site:</strong> a weekly delivery check can be a starting policy.</>,
                         <><strong>A busy store:</strong> consider daily reconciliation and automated alerts for critical failures.</>,
@@ -306,6 +356,12 @@ export default function AiBuiltWebsiteChecklistPage() {
 
                     <span id="faq" />
                     <BlogFaq faqs={postFAQs} />
+                    <h2 id="sources" className="text-2xl text-charcoal font-bold mt-10 mb-4">Primary sources</h2>
+                    <ul className="list-disc pl-6 mb-8 space-y-2 text-sm text-stone-700 leading-relaxed">
+                        {sources.map((source) => (
+                            <li key={source.url}><a href={source.url} className={linkClass}>{source.name}</a></li>
+                        ))}
+                    </ul>
                     <section id="summary" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-6">
                         <h2 className="text-2xl text-charcoal font-bold mb-3">Not sure whether your site passes?</h2>
                         <p className="text-stone-700 leading-relaxed mb-5">Send the URL, what the site should do and the check you could not complete. A founder will reply and explain the next step. Any paid work is scoped and quoted before it starts. You do not need to decide on a rebuild before getting in touch.</p>
@@ -313,7 +369,7 @@ export default function AiBuiltWebsiteChecklistPage() {
                             Ask a founder about your site <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                         </Link>
                     </section>
-                    <p className="text-sm text-stone-500 leading-relaxed">Method: current vendor and provider documentation, this repository&apos;s form code and a dated internal operations audit. We did not run a controlled comparison across the seven builders or measure their failure rates. The check record is a reusable template, not a claim that these tests have been completed on your site. <Link href="/editorial-policy" className={linkClass}>How we publish and correct information</Link>.</p>
+                    <p className="text-sm text-stone-500 leading-relaxed">Method: vendor and provider documentation (rechecked 19 December 2026), this repository&apos;s form code and a dated internal operations audit. We did not run a controlled comparison across the seven builders or measure their failure rates. The check record is a reusable template, not a claim that these tests have been completed on your site. <Link href="/editorial-policy" className={linkClass}>How we publish and correct information</Link>.</p>
                     <div className="mt-12 pt-8 border-t border-stone-200"><TopicUpLink postId={postId} /></div>
                     <RelatedPosts currentPostId={postId} />
                 </article>

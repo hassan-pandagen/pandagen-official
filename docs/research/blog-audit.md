@@ -65,7 +65,7 @@ Order: real search volume first (seodata US, 18 Dec), then Search Console impres
 5. [x] nextjs-sanity-stack (260 / 3)
 6. [x] how-website-speed-affects-seo (162 / 0)
 7. [x] wordpress-traffic-drop-speed (162 / 0)
-8. [ ] ai-built-website-checklist (108 / 7)
+8. [x] ai-built-website-checklist (108 / 7)
 9. [ ] for-agencies-offer-custom-web-development (98 / 0)
 10. [ ] website-portability (93 / 1)
 11. [ ] gohighlevel-vs-wordpress (88 / 0)
