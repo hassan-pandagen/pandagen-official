@@ -338,8 +338,8 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogHeader id="tracking">Which one tracks leads and ad clicks more reliably?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            HighLevel&apos;s builder has the shorter path to lead attribution, which is how you see which
-                            ad produced which lead. HighLevel says its forms, surveys, calendars, chat widgets and order forms
+                            HighLevel&apos;s builder has the shorter path to lead attribution, so you can see which ad
+                            produced which lead. HighLevel says its forms, surveys, calendars, chat widgets and order forms
                             capture attribution when a contact completes them, and every contact stores both a first and a
                             latest attribution. On WordPress, HighLevel documents the same capture for leads that come
                             through a HighLevel form or a form that External Tracking supports.
@@ -476,11 +476,11 @@ export default function GoHighLevelVsWordPressPage() {
                         <Link href="/blog/best-website-builder-for-gohighlevel-agencies" className={sourceLinkClass}>website builder comparison for HighLevel agencies</Link>.
                     </BlogText>
 
-                    <BlogHeader id="hosting">What do you get with HighLevel&apos;s WordPress hosting?</BlogHeader>
+                    <BlogHeader id="hosting">What do you get with HighLevel WordPress hosting?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            HighLevel&apos;s WordPress hosting is an add-on for HighLevel customers, from{" "}
-                            {ghlWordPressHosting.value} for one site. HighLevel&apos;s hosting article lists, for every
+                            HighLevel WordPress hosting is an add-on for HighLevel customers, from{" "}
+                            {ghlWordPressHosting.value}. HighLevel&apos;s hosting article lists, for every
                             plan, Cloudflare Enterprise CDN, daily backups with one-click restore kept for up to the last 30
                             days, a staging environment and a 24/7 support channel, and the LeadConnector plugin comes
                             installed and connected.
@@ -488,14 +488,14 @@ export default function GoHighLevelVsWordPressPage() {
                     </div>
                     <BlogList
                         items={[
-                            "Standard: 1 site, 12 GB storage, $10 a month or $9 a month billed annually.",
-                            "Utility: 25 sites, 60 GB pooled storage, $220 a month or $208 a month billed annually.",
-                            "Unlimited: unlimited sites, 500 GB pooled storage, $497 a month or $414 a month billed annually.",
+                            "Standard hosting: 1 site, 12 GB storage, $10 a month or $9 a month billed annually.",
+                            "Utility hosting: 25 sites, 60 GB pooled storage, $220 a month or $208 a month billed annually.",
+                            "Unlimited hosting (not the $297 Unlimited HighLevel plan): unlimited sites, 500 GB pooled storage, $497 a month or $414 a month billed annually.",
                         ]}
                     />
                     <BlogText>
                         All three are billed on top of your HighLevel plan, with no contract, according to the same
-                        article, which was last modified July 9, 2026. Is it fast and reliable? The article describes the
+                        article, which was last modified July 9, 2026 and was still the current version on December 22. Is it fast and reliable? The article describes the
                         setup, not measured results, and we have no test of our own to report, so treat speed as unproven
                         until you test your own page. Hosting also doesn&apos;t update your plugins, which the next section
                         covers.
@@ -515,8 +515,8 @@ export default function GoHighLevelVsWordPressPage() {
                         core releases automatically by default. Plugins and themes update automatically only if an
                         administrator turns that on for each one, or in special cases the WordPress.org security team decides.
                         So someone still has to check the plugin list every month, and fix things when an update breaks a
-                        form: restore the backup, find the plugin that caused it, and test the form again. If that someone
-                        is your agency, multiply it by every client site you run. HighLevel&apos;s hosting backups and
+                        form: restore the backup, find the plugin that caused it, and test the form again. If you run client
+                        sites as an agency, that job repeats on every one of them. HighLevel&apos;s hosting backups and
                         staging copy cover part of the job but don&apos;t update plugins for you. If you&apos;d rather pay
                         for it, our{" "}
                         <Link href="/services/wordpress" className={sourceLinkClass}>Website Care &amp; SEO Plan</Link>{" "}
@@ -563,8 +563,8 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogHeader id="cancel">What happens to a HighLevel site if you stop paying?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            A HighLevel builder site goes with the subscription. HighLevel&apos;s cancellation article says
-                            that after you cancel, &ldquo;All funnels and related data will no longer be accessible,&rdquo;
+                            A HighLevel builder site goes with the subscription. HighLevel&apos;s cancellation article,
+                            checked December 22, 2026, says that after you cancel, &ldquo;All funnels and related data will no longer be accessible,&rdquo;
                             and that it keeps cancelled account data for 90 days, during which you can reactivate. After 90
                             days the data is deleted and &ldquo;cannot be recovered.&rdquo;
                         </BlogText>
@@ -572,8 +572,8 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogText>
                         The same article tells you to export funnels and websites before you cancel, and offers a paused
                         account at $27 a month that keeps your data. We couldn&apos;t find a HighLevel help article that
-                        exports a builder site as files you can host somewhere else, so plan on rebuilding the pages if you
-                        leave. A WordPress site&apos;s files and database are yours, and any WordPress host can run them.
+                        exports a builder site as files you can host somewhere else, so check with HighLevel before you rely
+                        on exporting, and plan for a rebuild if you can&apos;t. A WordPress site&apos;s files and database are yours, and any WordPress host can run them.
                     </BlogText>
 
                     <BlogHeader id="third-option">Is there an option between the two?</BlogHeader>
