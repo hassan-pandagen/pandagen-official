@@ -73,6 +73,8 @@ const sources = [
     { name: "HighLevel: nested URL paths", url: "https://help.gohighlevel.com/support/solutions/articles/155000005779-nested-url-paths-support-for-websites-funnels-ecomm-webinars" },
     { name: "HighLevel: adding schema markup in funnels and websites", url: "https://help.gohighlevel.com/support/solutions/articles/155000007406-how-to-manually-add-schema-markups-in-funnels-websites" },
     { name: "HighLevel: getting started with blogs", url: "https://help.gohighlevel.com/support/solutions/articles/48001220286-default-blog-flow-getting-started-with-blogs" },
+    { name: "HighLevel: what happens to your data when you cancel", url: "https://help.gohighlevel.com/support/solutions/articles/155000004281-what-happen-s-to-your-data-when-you-cancel-your-highlevel-subscription-" },
+    { name: "HighLevel: can HighLevel websites be exported?", url: "https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-" },
     { name: "WordPress.org: requirements", url: "https://wordpress.org/about/requirements/" },
     { name: "WordPress.org: license", url: "https://wordpress.org/about/license/" },
     { name: "Make WordPress Core: XML sitemaps in WordPress 5.5", url: "https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/" },
@@ -571,9 +573,12 @@ export default function GoHighLevelVsWordPressPage() {
                     </div>
                     <BlogText>
                         The same article tells you to export funnels and websites before you cancel, and offers a paused
-                        account at $27 a month that keeps your data. We couldn&apos;t find a HighLevel help article that
-                        exports a builder site as files you can host somewhere else, so check with HighLevel before you rely
-                        on exporting, and plan for a rebuild if you can&apos;t. A WordPress site&apos;s files and database are yours, and any WordPress host can run them.
+                        account at $27 a month that keeps your data. Exporting won&apos;t give you a site you can run
+                        elsewhere, though. HighLevel&apos;s{" "}
+                        <a href="https://help.gohighlevel.com/support/solutions/articles/155000007342-can-highlevel-websites-be-exported-" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>export article</a>{" "}
+                        says it &ldquo;does not support exporting websites in a way that allows them to be managed or
+                        edited outside the HighLevel platform,&rdquo; so plan for a rebuild if you leave. A WordPress
+                        site&apos;s files and database are yours, and any WordPress host can run them.
                     </BlogText>
 
                     <BlogHeader id="third-option">Is there an option between the two?</BlogHeader>
