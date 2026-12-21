@@ -649,7 +649,8 @@ export default function WebsiteRfpTemplatePage() {
                         <h2 className="mb-3 font-serif text-3xl">Want us to read your RFP before it goes out?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             Send us the draft. We&apos;ll point out anything that will make proposals hard to compare,
-                            and you&apos;re free to send it to anyone you like afterwards.
+                            and you&apos;re free to send it to anyone you like afterwards. We&apos;ll review a draft for
+                            anyone, whether or not we later bid, and we never use it to gain an advantage in the bidding.
                         </p>
                         <QuoteModalButton cta="rfp_template_review" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us to read your draft <ArrowRight className="h-4 w-4" />
