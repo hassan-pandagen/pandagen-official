@@ -48,7 +48,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-12-18",
-        modifiedTime: "2026-12-19",
+        modifiedTime: "2026-12-21",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath(`/blog/${postId}`)],
@@ -126,7 +126,7 @@ const articleSchema = {
             image: ogImageUrlForPath(`/blog/${postId}`),
             description,
             datePublished: "2026-12-18",
-            dateModified: "2026-12-19",
+            dateModified: "2026-12-21",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -195,15 +195,16 @@ export default function WebsiteRfpTemplatePage() {
                             Website RFP Template: <span className="italic text-cognac">A Free Web Design Request for Proposal</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A website RFP (request for proposal) tells agencies what you need, by when and for roughly
-                            how much, so their proposals can be compared side by side. This template has the 10
-                            sections a good one covers: key dates, about you, the current site, goals, scope, technical
-                            requirements, budget, what to include in a proposal, how you&apos;ll choose, and a contact.
+                            A website RFP (request for proposal) tells agencies what your web design or website development
+                            project needs, by when and for roughly how much, so their proposals can be compared side by
+                            side. This template has the 10 sections a good one covers: key dates, about you, the current
+                            site, goals, the scope of work, technical requirements, budget, what to include in a proposal,
+                            your evaluation criteria, and a contact.
                             It also has a response form and a pricing schedule, so every bidder answers the same rows and
                             prices the same three years. Download it as a Word file with a filled-in example, a scoring
                             sheet and a sample proposal.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Written December 18, 2026, updated December 19 with the example, scoring sheet, sample proposal and counts from 27 RFPs. Written from the bidder&apos;s side: we answer website RFPs from nonprofits, public bodies and businesses in the US, Canada and Europe.</p>
+                        <p className="mt-4 text-xs text-stone-500">Written December 18, 2026; updated December 19 with the example, scoring sheet, sample proposal and counts from 27 RFPs, and December 21 with the RFP steps and interview questions. Written from the bidder&apos;s side: we answer website RFPs from nonprofits, public bodies and businesses in the US, Canada and Europe.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id={postId} />
@@ -218,7 +219,8 @@ export default function WebsiteRfpTemplatePage() {
                             Four files, free, with no email needed. In the template, replace everything in [square
                             brackets], delete what doesn&apos;t apply, and send it as a PDF. The example shows it filled in
                             for a made-up nonprofit. The scoring sheet (Excel or Google Sheets) scores the proposals you
-                            get back, and the sample proposal shows how a bidder might answer the example.
+                            get back, and the sample proposal shows how a bidder might answer the example. Check your own
+                            procurement rules before you issue it.
                         </p>
                         <div className="flex flex-wrap gap-3">
                             <a href="/resources/website-rfp-template.docx" download className="inline-flex items-center gap-2 rounded-full bg-charcoal px-5 py-3 text-sm font-bold text-white hover:bg-black">
@@ -236,10 +238,22 @@ export default function WebsiteRfpTemplatePage() {
                         </div>
                     </section>
 
+                    <BlogHeader id="steps">The 7 steps of a website RFP</BlogHeader>
+                    <ol className="my-6 list-decimal space-y-2 pl-6 text-lg leading-relaxed text-stone-700">
+                        <li><a href="#template" className={inlineLinkClass}>Write the RFP</a> from the template, with the scope of work split into must-haves, nice-to-haves and out of scope.</li>
+                        <li><a href="#better-proposals" className={inlineLinkClass}>Issue it</a> with at least four weeks to respond.</li>
+                        <li><a href="#better-proposals" className={inlineLinkClass}>Run a written questions round</a> and share every answer with every bidder.</li>
+                        <li><a href="#response-form" className={inlineLinkClass}>Receive proposals</a> on the response form and pricing schedule.</li>
+                        <li><a href="#scoring" className={inlineLinkClass}>Score each proposal</a> on your own, then agree one score per criterion as a panel.</li>
+                        <li><a href="#interviews" className={inlineLinkClass}>Interview the shortlist.</a></li>
+                        <li><a href="#sample-proposal" className={inlineLinkClass}>Decide</a>, and write the scope, the three-year price and account ownership into the contract.</li>
+                    </ol>
+
                     <BlogHeader id="template">The website RFP template</BlogHeader>
                     <BlogText>
-                        Here is the full template. Section 5 is the one that decides whether proposals are comparable:
-                        split it into must-haves, nice-to-haves and out of scope, so every agency prices the same thing.
+                        Here is the full template. Section 5, the scope of work, is the one that decides whether proposals
+                        are comparable: split it into must-haves, nice-to-haves and out of scope, so every bidder prices
+                        the same thing.
                     </BlogText>
                     <div className="my-6 rounded-2xl border border-stone-200 bg-stone-50 p-6 md:p-8">
                         <p className="mb-6 font-serif text-2xl text-charcoal">Request for Proposal: Website [Redesign / New Build] for [Organization name]</p>
@@ -342,7 +356,7 @@ export default function WebsiteRfpTemplatePage() {
                         How we counted: these are the website RFPs we received or found and considered bidding on between
                         mid-October and mid-December 2026. 13 came from public bodies, 10 from nonprofits and 4 from
                         associations; 18 were in the US, 3 in Canada, 3 in the UK, and one each in Austria, Sri Lanka and
-                        Switzerland. 17 were redesigns with a content move. It&apos;s a small sample that leans toward
+                        Switzerland. 18 included a content move (2 of them as an option). It&apos;s a small sample that leans toward
                         projects a small agency can bid on, and RFPs we turned down early aren&apos;t in it, so read the
                         counts as a pattern, not a national rate. We don&apos;t name the issuers.
                     </BlogText>
@@ -398,17 +412,18 @@ export default function WebsiteRfpTemplatePage() {
                     </div>
                     <BlogText>
                         Annex B, the pricing schedule, asks for one-off costs in {rfpForms.oneOffLines.length} phases
-                        ({rfpForms.oneOffLines.join(", ").toLowerCase()}), running costs for years 1 to 3 (hosting;
+                        ({rfpForms.oneOffLines.join("; ").toLowerCase()}), running costs for years 1 to 3 (hosting;
                         maintenance and support; licences and paid services; anything else), and a three-year total.
                         Optional extras go on a separate line, so they stay out of the comparison.
                     </BlogText>
 
-                    <BlogHeader id="scoring">How to score website proposals</BlogHeader>
+                    <BlogHeader id="scoring">How do you score website proposals?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Publish your criteria and their weights in the RFP. Then have each panel member score every
-                            proposal from 0 to 5 on their own, agree one score per criterion as a panel, and score price on
-                            the three-year total instead of the build alone. For US federal grant money the first step is a
+                            Publish your evaluation criteria and their weights in the RFP, as a simple scoring matrix. Then
+                            have each panel member score every proposal from 0 to 5 on their own, agree one score per
+                            criterion as a panel, and score price on the three-year total (the total cost of ownership)
+                            instead of the build alone. For US federal grant money the first step is a
                             rule: under 2 CFR 200.320, &ldquo;all evaluation factors and their relative importance must be
                             identified.&rdquo; Of the 27 RFPs we reviewed, 22 published criteria and 12 gave weights.
                         </BlogText>
@@ -478,13 +493,14 @@ export default function WebsiteRfpTemplatePage() {
                     </div>
                     <BlogText>
                         Bidder A has the cheapest build and the most expensive three years: {usd(scoredBids[0].total3 - lowestThreeYear)} more
-                        than Bidder B. Scored on the build alone, A would take all {priceWeight} price points; scored on
-                        three years, B does. Bidder C wins here on quality, but when quality scores are close, scoring the
-                        build alone rewards the bid that costs you more.
+                        than Bidder B. Scored on the build alone, A takes all {priceWeight} price points and comes second
+                        overall; scored on three years, it comes last. Its {usd(scoredBids[0].monthly)} a month is also over
+                        the example RFP&apos;s $250-a-month running budget, which a three-year score shows and a
+                        build-only score hides. Bidder C wins either way, on quality.
                     </BlogText>
                     <BlogText>
                         How much should price weigh? In the 12 RFPs we reviewed that weighted their criteria, the median
-                        price weight was 20%, and every published list included cost or value. Minnesota sets a floor for
+                        price weight was 20%, and all 22 that published criteria listed cost or value among them. Minnesota sets a floor for
                         its state professional and technical contracts: &ldquo;price must comprise a minimum of 30
                         percent of the total available points&rdquo;. The example uses {priceWeight}%.
                     </BlogText>
@@ -501,7 +517,7 @@ export default function WebsiteRfpTemplatePage() {
                             two scorers are 2 or more points apart.
                         </li>
                         <li>
-                            Keep prices away from the panel until quality is scored. Oregon: &ldquo;At no time should the
+                            Keep prices from the panel until quality is scored, as Oregon&apos;s guidance does: &ldquo;At no time should the
                             evaluation committee ever see or be informed of the cost proposals&rdquo;. Someone outside
                             the panel enters prices on the sheet&apos;s price tab.
                         </li>
@@ -519,6 +535,20 @@ export default function WebsiteRfpTemplatePage() {
                         scorers, and a consensus tab that ranks the bidders. It opens filled in with the three bids
                         above, so you can see it work before you clear it.
                     </BlogText>
+
+                    <BlogHeader id="interviews">What to ask shortlisted bidders in the interview</BlogHeader>
+                    <BlogText>
+                        15 of the 27 RFPs we reviewed had an interview or demo stage. Use it for what a written proposal
+                        can&apos;t show, and score it against the same criteria, on your own first:
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Walk through the Partly and Alternative rows in your Annex A, and what each one costs.",
+                            "Meet the people who will do the work, not only the person presenting.",
+                            "Show the editor on a similar site doing a task your staff do every week, such as updating a class schedule.",
+                            "Explain how they would meet a fixed launch date, and what they need from you to hit it.",
+                        ]}
+                    />
 
                     <BlogHeader id="sample-proposal">A sample proposal that answers the example RFP</BlogHeader>
                     <div data-speakable="true">
@@ -541,10 +571,10 @@ export default function WebsiteRfpTemplatePage() {
                         ]}
                     />
 
-                    <BlogHeader id="better-proposals">How to get better proposals: what we see from the bidder&apos;s side</BlogHeader>
+                    <BlogHeader id="better-proposals">Common website RFP mistakes, from the bidder&apos;s side</BlogHeader>
                     <BlogText>
-                        We read RFPs to decide whether to bid. These are the things that decide how many good agencies
-                        answer yours and how comparable their prices are, with the counts from the 27 we reviewed.
+                        We read RFPs to decide whether to bid. These mistakes cut how many good bidders answer yours and
+                        how comparable their prices are. Each line is the fix, with the counts from the 27 we reviewed.
                     </BlogText>
                     <BlogList
                         items={[
@@ -553,7 +583,7 @@ export default function WebsiteRfpTemplatePage() {
                             "Ask for running costs in a fixed format, not only the build price. 23 of the 27 asked for them, but only 4 supplied a form, so the totals rarely lined up. Annex B fixes that.",
                             "Only ask for insurance, registrations, certifications or years of experience you actually need. Each one cuts the number of small agencies that can bid, and we've passed on RFPs for that reason. For US federal grant money, 2 CFR 200.319 lists \"Requiring unnecessary experience and excessive bonding\" as a restriction on competition.",
                             "Give bidders time. Partners for Public Good recommends \"4-6 weeks as the minimum time the RFP is open\". The median in our sample was 29 days, and the shortest was 9.",
-                            "Run a written questions round and share every answer with every bidder. 16 of the 27 had one and 11 shared the answers. Arizona State University sets its question deadline \"at 2 weeks prior to the close of the RFP\"; in the 14 RFPs that set a question deadline, the median was 15.5 days before proposals were due.",
+                            "Run a written questions round and share every answer with every bidder. 16 of the 27 had one, 14 of those set a question deadline, and 11 shared the answers. Arizona State University sets its question deadline \"at 2 weeks prior to the close of the RFP\"; in our 14, the median was 15.5 days before proposals were due.",
                             "Ask for the domain, hosting, code and content accounts in your organization's name, with a full handover. 20 of the 27 mentioned ownership or a handover; write it into yours so it's in the contract.",
                         ]}
                     />
@@ -561,9 +591,10 @@ export default function WebsiteRfpTemplatePage() {
                     <BlogHeader id="redesign">Website redesign RFP: what to add</BlogHeader>
                     <BlogText>
                         If you&apos;re replacing a site, give bidders what a migration needs: the current platform and
-                        how many pages, posts and products it has; which pages bring in search traffic and enquiries;
-                        what content moves, what gets rewritten and what gets cut; and a requirement that every old
-                        address redirects to its closest new page. Of the 18 RFPs in our sample that included a content
+                        how many pages, posts and products it has (a sitemap export or a short site audit lists them);
+                        which pages bring in search traffic and enquiries; what content moves, what gets rewritten and
+                        what gets cut; and a requirement that every old address gets a 301 redirect to its closest new
+                        page. Of the 18 RFPs in our sample that included a content
                         move, only 7 mentioned redirects or keeping search rankings. Our{" "}
                         <Link href="/blog/website-migration-checklist" className={inlineLinkClass}>website migration checklist</Link>{" "}
                         lists the steps a bidder should plan for, and{" "}
@@ -579,10 +610,8 @@ export default function WebsiteRfpTemplatePage() {
                         <Link href="/tools/website-quote-check" className={inlineLinkClass}>our website quote checker</Link>{" "}
                         puts each price beside listed prices from marketplaces and agencies, and{" "}
                         <Link href="/blog/cheap-web-developer" className={inlineLinkClass}>how to compare two quotes</Link>{" "}
-                        lists what to check line by line. If you send this RFP to us, our website tiers are Starter
-                        from $1,500 (up to 7 pages), Growth from $3,500 (8 to 20 pages) and Scale from $5,000 (more than
-                        20 pages or a complex store), paid 30 percent at onboarding and 70 percent at launch. Builds with
-                        bookings, payments and a portal start at $10,000, paid 30/40/30. If we fail to deliver the
+                        lists what to check line by line. If you send this RFP to us, our websites start at $1,500 for up
+                        to 7 pages, and builds with bookings, payments and a portal start at $10,000. If we fail to deliver the
                         signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business
                         days. Full details are on our{" "}
                         <Link href="/pricing" className={inlineLinkClass}>pricing page</Link>.
