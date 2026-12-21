@@ -2,14 +2,13 @@ import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { SIGNED_SCOPE_REFUND } from "@/data/company-facts";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { Blocks, Database, FileSearch, Gauge, Route } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -42,7 +41,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-22",
-        modifiedTime: "2026-10-09",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wordpress-migration-cost")],
@@ -67,7 +66,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-22",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-22",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -103,7 +102,7 @@ const articleSchema = {
             description,
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-03-22",
-            dateModified: "2026-10-09",
+            dateModified: "2026-12-22",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -140,17 +139,16 @@ export default function WordPressMigrationCostPage() {
                             WordPress to Next.js Migration Cost: <span className="italic text-cognac">Scope Before Price</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Rebuilding a WordPress site as a custom Next.js build starts at $1,500 with PandaCodeGen, $3,500 for
-                            a broader marketing site, and $5,000 where templates, data or integrations
-                            multiply. Those are our prices, not a market average. Before you use any of them: if you
-                            only want the same WordPress site on a different host, that is a different job and it is
-                            usually free. Kinsta publishes &ldquo;unlimited free WordPress migrations from all hosts&rdquo;, and
-                            SiteGround publishes a free Migrator plugin that moves multiple WordPress sites from any
-                            host, and sells a manual transfer handled by its support team. Do not pay
-                            platform-migration prices for a host change.
+                            Rebuilding a WordPress site as a custom Next.js build costs from $1,500 with PandaCodeGen
+                            for a small site of up to 7 pages, $3,500 for a broader marketing site, and $5,000 where
+                            templates, data or integrations multiply. Those are our prices, not a market average. If you
+                            only want the same WordPress site on a different host, that&apos;s a different job and it&apos;s
+                            usually free: Kinsta&apos;s migration page is titled &ldquo;Unlimited Free WordPress Migrations
+                            From All Hosts&rdquo;, and SiteGround offers a free Migrator plugin plus one free professional
+                            migration for new clients. Don&apos;t pay platform-migration prices for a host change.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            This August 2, 2026 cost breakdown draws on WordPress, Google and hosting provider documentation.
+                            Checked December 22, 2026 against WordPress, Google and hosting provider documentation.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -165,7 +163,7 @@ export default function WordPressMigrationCostPage() {
                         <BlogList
                             items={[
                                 "Moving the same WordPress site to a new host is a different job and usually free, so don't pay platform-migration prices for a host change.",
-                                "Templates, data and integrations move a quote between tiers, and URL count rarely does.",
+                                "Page count sets the starting tier. Templates, data and integrations move a quote between tiers.",
                                 "A cheap quote usually leaves out forwarding every old URL, content reconciliation, rebuilding page-builder layouts and form handling end to end.",
                                 "If the measured bottleneck is specific and repairable, fix it on WordPress and re-test before concluding the platform is the constraint.",
                             ]}
@@ -179,11 +177,11 @@ export default function WordPressMigrationCostPage() {
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">PandaCodeGen planning tiers</h2>
                         <p className="mb-4 leading-relaxed text-stone-700">
-                            Our planning prices start at $1,500 for a small site, $3,500 for a larger marketing site and $5,000 when the project needs more page types, data or business connections. We agree a fixed price before starting. Your proposal lists exactly what is included, how we check the finished work, what happens if it falls short and how ownership is handed over. We have no minimum project size.
+                            Our planning prices start at $1,500 for a small site, $3,500 for a larger marketing site and $5,000 when the project needs more page types, data or business connections. Page count sets the starting tier, and Starter covers up to 7 pages. The number of distinct templates, the state of the data and the integrations then decide whether a quote moves up. We agree a fixed price before starting. Your proposal lists exactly what is included, how we check the finished work, what happens if it falls short and how ownership is handed over. We have no minimum project size. After launch, our Website Care &amp; SEO Plan starts at $500 a month and covers hosting, maintenance, fixes and on-page SEO; that&apos;s our price, and no build requires it.
                         </p>
                         <BlogList
                             items={[
-                                "Starter begins at $1,500 for a small, bounded migration.",
+                                "Starter begins at $1,500 for a small, bounded migration of up to 7 pages.",
                                 "Growth begins at $3,500 for broader content, templates, CMS or integration work.",
                                 "Scale begins at $5,000 for larger or more operationally sensitive scope.",
                                 "Bigger stores, apps, regulated data and unusual integrations are priced on their own.",
@@ -197,31 +195,15 @@ export default function WordPressMigrationCostPage() {
                         because ranges like that mix unlike project types, scopes, regions and levels of finish, and a
                         figure stated without a defined sample and scope is not something a buyer can plan against. The
                         published averages you will find elsewhere mostly average a free host transfer together with a
-                        full platform rebuild, which is why they land anywhere from $0 to five figures. Establish which
+                        full platform rebuild, which is why they spread so widely. Establish which
                         job you are buying first, then use our tiers as a starting point and let the accepted written
                         terms set the final price, included work, sign-off checks and how we correct problems.
                     </InsightBox>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-5">
-                        {[
-                            { icon: Route, title: "URLs", body: "Routes, status, value and redirect disposition." },
-                            { icon: Blocks, title: "Templates", body: "Layouts, blocks, forms and interactive behavior." },
-                            { icon: Database, title: "Data", body: "Content, media, users, commerce and plugin fields." },
-                            { icon: FileSearch, title: "Evidence", body: "SEO, accessibility, analytics and functional QA." },
-                            { icon: Gauge, title: "Acceptance", body: "Profiles, pages, runs, exclusions and remedy." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-11 w-11 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
                     <BlogHeader id="tiers">Which tier your migration lands in</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Our migrations start at $1,500 for a small site on a few repeatable templates, and rise with the number of distinct templates, the state of the data and the integrations that have to survive the move. URL count is rarely what sends a quote up a tier. Read the fourth column, because that is where most quotes actually move.
+                            Page count sets where a quote starts: Starter covers up to 7 pages on a few repeatable templates, from $1,500. Beyond that, the number of distinct templates, the state of the data and the integrations that have to survive the move decide the tier, and those three explain most gaps between two quotes for the same site. Read the fourth column, because that&apos;s where most quotes move.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -247,21 +229,17 @@ export default function WordPressMigrationCostPage() {
 
                     <BlogHeader id="host-vs-platform">Are you changing hosts, or changing platforms?</BlogHeader>
 
-                    <BlogQuote>
-                        Rebuilding on Next.js is not one price. It is three tiers, and templates, data and integrations move you between them.
-                    </BlogQuote>
-
                     <div data-speakable="true">
                         <BlogText>
                             Two different jobs share one word, and only one of them is worth agency money. Moving a
                             WordPress site from one host to another keeps the same software, theme, plugins and
-                            database. Nothing is rebuilt. Some hosts offer migration when you buy a plan. For example,{" "}
+                            database, and nothing is rebuilt. That&apos;s the free job from the top of this page: ask your
+                            incoming host first, because{" "}
                             <a href="https://kinsta.com/wordpress-hosting/migration/" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Kinsta</a>{" "}
-                            publishes &ldquo;Unlimited Free WordPress Migrations From All Hosts&rdquo;, and{" "}
+                            and{" "}
                             <a href="https://www.siteground.com/kb/how_is_a_website_transfered" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>SiteGround</a>{" "}
-                            publishes a free Migrator plugin and sells a manual transfer done by its support team. Ask your
-                            incoming host first. <strong>If all you need is a host change, do not pay migration prices
-                            for it.</strong>
+                            both move standard WordPress sites as part of their hosting. <strong>If all you need is a host
+                            change, don&apos;t pay migration prices for it.</strong>
                         </BlogText>
                     </div>
                     <BlogText>
@@ -269,7 +247,7 @@ export default function WordPressMigrationCostPage() {
                         something that works differently: templates, plugins, forms, search, checkout and the editor
                         workflow are reproduced rather than transferred, and every URL has to be mapped so the search
                         traffic survives. That is what the tiers above price. Published figures that mix the two jobs
-                        are why quotes for a &ldquo;WordPress migration&rdquo; run from $0 to five figures, and why the
+                        are why quotes for a &ldquo;WordPress migration&rdquo; vary so widely, and why the
                         same phrase can honestly describe a free one-click host transfer and a full rebuild. Our{" "}
                         <Link href="/blog/website-migration-cost-2026" className={inlineLinkClass}>cross-platform migration cost guide</Link>{" "}
                         applies the same split to every source platform.
@@ -279,12 +257,11 @@ export default function WordPressMigrationCostPage() {
                         built is a hosting or performance decision rather than a migration, and{" "}
                         <Link href="/blog/how-to-fix-slow-wordpress" className={inlineLinkClass}>our method for fixing a slow WordPress site</Link>{" "}
                         covers it for a fraction of a rebuild budget. A fourth: staying on WordPress.com rather than
-                        self-hosting. WordPress.com publishes a $0 plan on a wordpress.com subdomain with no custom
-                        domain, then Personal at $4 a month, Premium at $8, Business at $25 and Commerce at $45, all
+                        self-hosting. WordPress.com publishes a free plan, then Personal at $4 a month, Premium at $8, Business at $25 and Commerce at $45, all
                         billed annually, with a custom domain free for the first year on paid annual plans. Those
                         figures are read from{" "}
                         <a href="https://wordpress.com/pricing/" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>WordPress.com&apos;s pricing page</a>{" "}
-                        on August 2, 2026, and they change; check them before budgeting against them.
+                        on December 22, 2026, and they change; check them before budgeting against them.
                     </BlogText>
 
                     <BlogHeader id="diy-plugin">The DIY plugin route, and the four things that break it</BlogHeader>
@@ -292,14 +269,14 @@ export default function WordPressMigrationCostPage() {
                         <BlogText>
                             Between a free host transfer and a paid rebuild sits the option most cost articles list and
                             then drop: moving the site yourself with a migration plugin. For a standard WordPress site
-                            going to another WordPress host, that route genuinely works and genuinely costs almost
+                            going to another WordPress host, that route works and costs almost
                             nothing. It is the right answer more often than an agency will tell you. What nobody tells
                             you is where it stops working, which is the part worth knowing before you start at ten at
                             night.
                         </BlogText>
                     </div>
                     <BlogText>
-                        Four conditions account for most of the failures we get called in to finish. A database large
+                        Four conditions are where the plugin route breaks. A database large
                         enough that the export times out on shared hosting, which usually shows up as a partial
                         archive rather than an error. Serialized data in the options table, where a find-and-replace
                         on the old domain silently corrupts anything the plugin did not unserialize first. Custom
@@ -320,7 +297,8 @@ export default function WordPressMigrationCostPage() {
                         One template can produce hundreds of consistent posts, while ten manually composed pages may
                         contain ten distinct layouts and behaviors. Group URLs by template, content model and journey.
                         Record page-builder components, shortcodes, reusable blocks, custom post types, taxonomies,
-                        forms and conditional behavior. Price the systems that generate the pages, not only the URL total.
+                        forms and conditional behavior. Price the systems that generate the pages, not only the URL total, so a large blog on one
+                        template can cost less to move than a handful of hand-built landing pages.
                     </BlogText>
 
                     <BlogHeader id="inventory">The migration inventory</BlogHeader>
@@ -357,7 +335,7 @@ export default function WordPressMigrationCostPage() {
                         items={[
                             "Every existing web address forwarded to its new page, including archive pages, tag and category pages, image pages and campaign links. Pointing everything at the homepage is not forwarding, it is losing them.",
                             "Content migration with reconciliation, not just an export. Counts checked, fields mapped, relationships preserved, media re-linked and exceptions reported.",
-                            "Page-builder layouts rebuilt as templates. Elementor, Divi, WPBakery and similar store layout as their own markup and shortcodes, so what comes out of a WordPress export is not something a different architecture can render. In every inventory we have run, those pages were rebuilt rather than transferred, and someone has to price that.",
+                            "Page-builder layouts rebuilt as templates. Elementor, Divi, WPBakery and similar store layout as their own markup and shortcodes, so what comes out of a WordPress export is not something a different architecture can render. In the inventories we&apos;ve run, those pages had to be rebuilt, and someone has to price that.",
                             "Form handling end to end: submission, validation, spam protection, notification delivery, storage and whatever CRM or email tool currently receives the data.",
                             "The editorial experience after launch. Which CMS, which fields, who can publish, how preview and scheduling work. A site nobody can update is a problem you discover in week three.",
                             "Your analytics and cookie consent keep working, so your history still lines up and nothing quietly stops tracking on launch day.",
@@ -371,7 +349,7 @@ export default function WordPressMigrationCostPage() {
                         that turned out to be larger than the export suggested, and integrations discovered late because
                         they were configured by someone who has since left. None of these are dishonest on the seller&apos;s
                         part. They are the predictable consequence of quoting before inventorying. Ask any provider how
-                        they price scope discovered mid-project, and get the answer in writing before you start.
+                        they price scope discovered mid-project, and get the answer in writing before you start, so a surprise plugin becomes a priced change, not an argument.
                     </InsightBox>
 
                     <BlogHeader id="export">What WordPress export covers</BlogHeader>
@@ -489,7 +467,7 @@ export default function WordPressMigrationCostPage() {
                         ]}
                     />
                     <BlogText>
-                        The owner of MyCustomPatches, an independent client, confirmed on July 21, 2026 that the rebuild took about 22 days. If you’re budgeting for a move, compare the templates, forms and file uploads you need with the work we did there. The{" "}
+                        The owner of MyCustomPatches, an independent client (a separate business we don&apos;t own), confirmed on July 21, 2026 that the rebuild took about 22 days. If you’re budgeting for a move, compare the templates, forms and file uploads you need with the work we did there. The{" "}
                         <Link href="/work/mycustompatches" className={inlineLinkClass}>MyCustomPatches case study</Link>{" "}
                         sets out what was in that scope, and{" "}
                         <Link href="/blog/how-long-does-a-custom-website-take" className={inlineLinkClass}>how long a custom website takes to build</Link>{" "}
@@ -546,10 +524,10 @@ export default function WordPressMigrationCostPage() {
                         applies only when the accepted project terms record it.
                     </BlogText>
 
-                    <BlogHeader id="quote">How to compare migration quotes</BlogHeader>
+                    <BlogHeader id="quote">How to compare migration quotes from agencies</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Put two quotes side by side and check that they cover the same work. These six checks help you spot what is missing. Pay particular attention to testing and launch: the quote should say who checks the site, who approves it and what happens if the switch goes wrong.
+                            Whichever WordPress to Next.js migration agency you pick, put two quotes side by side and check that they cover the same work. Templates, data cleanup and integrations explain most gaps between them, and these six checks show what&apos;s missing. Pay particular attention to testing and launch: the quote should say who checks the site, who approves it and what happens if the switch goes wrong.
                         </BlogText>
                     </div>
                     <BlogList
@@ -587,7 +565,7 @@ export default function WordPressMigrationCostPage() {
                     <BlogText>
                         Five documents carry the third-party claims on this page: the WordPress pages behind what an
                         export does and does not contain, and the Kinsta, SiteGround and WordPress.com pages behind
-                        the free-migration and plan-price figures. All five were read on August 2, 2026. Vendor
+                        the free-migration and plan-price figures. All five were read on December 22, 2026. Vendor
                         pricing and migration offers change without notice, so open them rather than quoting this
                         page.
                     </BlogText>
