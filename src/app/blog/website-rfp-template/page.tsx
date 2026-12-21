@@ -58,6 +58,7 @@ export const metadata: Metadata = {
 
 const sources = [
     { name: "Oregon Department of Administrative Services: Proposal evaluation guidance", url: "https://www.oregon.gov/das/opm/pages/evaluation.aspx" },
+    { name: "Hawaii State Procurement Office: Develop proposal evaluation strategy (cost normalization)", url: "https://spo.hawaii.gov/procurement-wizard/?p=371" },
     { name: "2 CFR 200.320: Procurement methods (evaluation factors and their relative importance)", url: "https://www.law.cornell.edu/cfr/text/2/200.320" },
     { name: "2 CFR 200.318: General procurement standards (conflicts of interest)", url: "https://www.law.cornell.edu/cfr/text/2/200.318" },
     { name: "2 CFR 200.319: Competition (unnecessary experience requirements)", url: "https://www.law.cornell.edu/cfr/text/2/200.319" },
@@ -455,7 +456,8 @@ export default function WebsiteRfpTemplatePage() {
                     </div>
                     <BlogText>
                         For price, Oregon&apos;s guidance gives a formula: &ldquo;Cost Score = (Lowest Cost Proposal /
-                        Proposal Cost) x Total Points&rdquo;. Apply it to the three-year total from Annex B, not the build
+                        Proposal Cost) x Total Points&rdquo;. Hawaii&apos;s State Procurement Office uses the same ratio,
+                        &ldquo;(Low Bid / Offeror Bid) x Total Points&rdquo;, so the lowest bid gets every price point. Apply it to the three-year total from Annex B, not the build
                         price. UK guidance under the Procurement Act 2023 makes the same point: &ldquo;it should be the
                         life-cycle cost that is used in the assessment of tenders&rdquo;. Here is why, with three made-up
                         bids for the Alder Creek example (price worth {priceWeight} points, quality {100 - priceWeight}):
