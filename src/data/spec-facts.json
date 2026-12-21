@@ -322,7 +322,7 @@
       "label": "Monthly price",
       "value": "$97 a month",
       "qualifier": "or $970 a year; 3 sub-accounts; the Website & Funnel Builder is listed among the core features on every plan",
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://www.gohighlevel.com/pricing"
     },
@@ -332,17 +332,17 @@
       "label": "Monthly price",
       "value": "$297 a month",
       "qualifier": "or $2,970 a year; unlimited sub-accounts and Basic API access",
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://www.gohighlevel.com/pricing"
     },
     "gohighlevel-agency-pro-price": {
       "vendor": "HighLevel",
-      "plan": "Agency Pro",
+      "plan": "Founder (the pricing page's FAQ calls it Pro; earlier named Agency Pro)",
       "label": "Monthly price",
       "value": "$497 a month",
       "qualifier": "or $4,970 a year; adds SaaS Mode and Advanced API access",
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://www.gohighlevel.com/pricing"
     },
@@ -352,16 +352,16 @@
       "label": "Price",
       "value": "$10 a month for one site",
       "qualifier": "an optional add-on billed on top of a HighLevel plan, not included in one; $9 a month billed annually",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://help.gohighlevel.com/support/solutions/articles/48001231366-wordpress-hosting-specs-market-comparison-and-new-pricing-plans"
     },
     "wordpress-org-plugin-count": {
       "vendor": "WordPress.org",
       "label": "Free plugins in the directory",
-      "value": "over 74,000",
+      "value": "over 83,000",
       "qualifier": "as stated on the WordPress.org plugin directory",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-22",
       "source": "https://wordpress.org/plugins/"
     },
     "shopify-theme-store-min-perf": {

@@ -51,7 +51,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-10-04",
-        modifiedTime: "2026-10-29",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath(`/blog/${postId}`)],
@@ -92,7 +92,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-10-04",
-            dateModified: "2026-10-29",
+            dateModified: "2026-12-22",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -127,7 +127,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-10-04",
-            dateModified: "2026-10-29",
+            dateModified: "2026-12-22",
             inLanguage: "en-US",
         },
         {
@@ -167,7 +167,7 @@ const comparisonRows: [string, string, string][] = [
     ],
     [
         "URLs",
-        "Nested paths up to 5 levels (in beta). /b/ and /post/ are reserved for the blog",
+        "Nested paths up to 5 levels (still marked beta on December 22, 2026). /b/ and /post/ are reserved for the blog",
         "Permalink structure you choose. Core redirects a post's old slug to its new address",
     ],
     [
@@ -188,7 +188,7 @@ const comparisonRows: [string, string, string][] = [
     [
         "Who maintains it",
         "HighLevel runs the hosting and the builder",
-        "You, or whoever you pay. WordPress says hosts aren't responsible for the application you install",
+        "You, or a developer or care plan you pay for. WordPress says hosts aren't responsible for the application you install",
     ],
 ];
 
@@ -214,11 +214,12 @@ export default function GoHighLevelVsWordPressPage() {
                             paid traffic. It&apos;s included in every HighLevel plan, and its forms, calendars and
                             attribution work with no connector in between. Choose WordPress connected to HighLevel if the
                             site has to win search traffic with a blog and lots of service or location pages, and you
-                            have someone to own hosting and updates. In both cases HighLevel stays your CRM.
+                            have someone to own hosting and updates. In both cases HighLevel stays your CRM. (GoHighLevel
+                            calls itself HighLevel on its own site, so this page uses that name from here on.)
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Checked October 4, 2026 against HighLevel&apos;s pricing page and help center, and
-                            WordPress.org&apos;s own documentation.
+                            Published October 4, 2026. Every price and figure re-checked December 22, 2026 against
+                            HighLevel&apos;s pricing page and help center, and WordPress.org&apos;s own documentation.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -240,10 +241,10 @@ export default function GoHighLevelVsWordPressPage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "HighLevel's builder costs nothing extra, keeps every lead and its attribution inside one product, and suits funnels, offers and simple service sites.",
-                                `WordPress costs hosting and upkeep, and gives you a real blog, a sitemap that maintains itself, your choice of host and theme, and ${wpPlugins.value} free plugins.`,
+                                "HighLevel's builder costs nothing extra and keeps every lead and its attribution inside one product, so you can see which ad brought in which lead. It suits funnels, offers and simple service sites.",
+                                `WordPress costs hosting and upkeep. In return you get a full blog, a sitemap that lists new pages without a manual step, your choice of host and theme, and ${wpPlugins.value} free plugins for features such as directories or members areas.`,
                                 "WordPress talks to HighLevel through the free LeadConnector plugin, embed codes, or HighLevel's External Tracking script. You don't have to give up the CRM to use it.",
-                                "Neither one is fast or slow by default. Measure your own pages on the same test before you blame either.",
+                                "Neither GoHighLevel nor WordPress is faster by default. Measure your own pages on the same test before you blame either.",
                             ]}
                         />
                     </section>
@@ -265,7 +266,8 @@ export default function GoHighLevelVsWordPressPage() {
                     <InsightBox variant="info" label="Where we sit">
                         PandaCodeGen builds both. We make WordPress websites, and we build front ends
                         that send leads into HighLevel, both from $1,500. We earn from either answer, so this page sticks to
-                        what HighLevel and WordPress publish about themselves, and links each source at the bottom.
+                        what HighLevel and WordPress publish about themselves, and links each source at the bottom. If your
+                        site is a few landing pages for ads, we&apos;ll tell you to stay on HighLevel&apos;s builder.
                     </InsightBox>
 
                     <ArticleContents />
@@ -300,15 +302,16 @@ export default function GoHighLevelVsWordPressPage() {
                         </table>
                     </div>
                     <BlogText>
-                        Every row comes from the vendor&apos;s own pricing page or help center, read on October 4, 2026.
-                        HighLevel changes its builder often (nested URL paths were still marked beta when we checked), so
-                        open the linked article before you rely on a row for a client.
+                        Every row comes from the vendor&apos;s own pricing page or help center, re-checked on December 22,
+                        2026. HighLevel changes its builder often, so open the linked article before you rely on a row for
+                        a client.
                     </BlogText>
 
                     <BlogHeader id="forms">How do forms, calendars and chat get from WordPress into HighLevel?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Install the free LeadConnector plugin, which HighLevel publishes on WordPress.org. It adds
+                            Forms, calendars and chat get from WordPress into HighLevel through the free LeadConnector
+                            plugin, which HighLevel publishes on WordPress.org. It adds
                             HighLevel forms, surveys, quizzes, calendars, chat and review widgets to WordPress pages through
                             blocks or shortcodes such as <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">[leadconnector_form]</code>,
                             and it can import funnel steps as WordPress pages. Because the forms are still HighLevel forms,
@@ -323,20 +326,23 @@ export default function GoHighLevelVsWordPressPage() {
                         &ldquo;Forms embedded via iframes or third-party widgets are not supported.&rdquo;
                     </BlogText>
                     <BlogText>
-                        One thing to read before you install. On October 4, 2026, WordPress.org showed the LeadConnector
-                        plugin with 20,000+ active installations, tested up to WordPress 7.1.2, and a rating of 2.3 out of
-                        5 from 11 reviews. Eleven reviews is too few to judge the plugin by, but it&apos;s enough to justify
-                        testing a submission end to end on a staging copy before it touches a live site. If your site runs on
-                        HighLevel&apos;s own WordPress hosting, HighLevel says the plugin is installed and configured for you.
+                        One thing to read before you install. On December 22, 2026, WordPress.org showed the LeadConnector
+                        plugin with 20,000+ active installations, tested up to WordPress 7.1.5, and a rating of 2.3 out of
+                        5 from 23 reviews. That&apos;s still too few reviews to judge the plugin by, but it&apos;s enough to
+                        justify a test on a staging copy before it touches a live site: submit each form and calendar once,
+                        check the contact appears in HighLevel with its source, and check its workflow fired. If your site
+                        runs on HighLevel&apos;s own WordPress hosting, HighLevel says the plugin is &ldquo;automatically
+                        installed and configured for you.&rdquo;
                     </BlogText>
 
                     <BlogHeader id="tracking">Which one tracks leads and ad clicks more reliably?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            HighLevel&apos;s builder has the shorter path. HighLevel says its forms, surveys, calendars,
-                            chat widgets and order forms capture attribution when a contact completes them, and every contact
-                            stores both a first and a latest attribution. On WordPress you get the same data only when the
-                            lead comes through a HighLevel form or a form that External Tracking supports.
+                            HighLevel&apos;s builder has the shorter path to lead attribution, which is how you see which
+                            ad produced which lead. HighLevel says its forms, surveys, calendars, chat widgets and order forms
+                            capture attribution when a contact completes them, and every contact stores both a first and a
+                            latest attribution. On WordPress, HighLevel documents the same capture for leads that come
+                            through a HighLevel form or a form that External Tracking supports.
                         </BlogText>
                     </div>
                     <BlogText>
@@ -358,7 +364,7 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogHeader id="speed">Is GoHighLevel or WordPress faster?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Neither platform has a fixed speed. HighLevel&apos;s own troubleshooting article says a
+                            Neither GoHighLevel nor WordPress is faster by default. HighLevel&apos;s own troubleshooting article says a
                             well-optimized HighLevel page typically scores above 80 on mobile and above 95 on desktop, and
                             that its dev team doesn&apos;t provide debugging support for page speed. A WordPress site&apos;s
                             speed depends on the host, the theme and every plugin you add, so there&apos;s no WordPress
@@ -366,19 +372,17 @@ export default function GoHighLevelVsWordPressPage() {
                         </BlogText>
                     </div>
                     <BlogText>
-                        HighLevel&apos;s speed advice is specific: turn on &ldquo;Optimise Javascript&rdquo; and &ldquo;Image
-                        optimisation&rdquo; in funnel settings, resize images before you upload them, keep images above the fold
-                        under 200 KB, use native HighLevel forms instead of third-party embeds, and set the chat widget to load
-                        on user interaction. The same tips cut weight on WordPress too, because a HighLevel form or chat widget
-                        embedded in a WordPress page brings its own scripts with it. Our{" "}
+                        A HighLevel form or chat widget embedded in a WordPress page brings its own scripts with it, so
+                        HighLevel&apos;s speed advice applies to both. Our{" "}
                         <Link href="/blog/gohighlevel-website-speed" className={sourceLinkClass}>step-by-step guide to a slow HighLevel site</Link>{" "}
-                        shows how to measure one page before and after each change.
+                        covers that advice and shows how to measure one page before and after each change.
                     </BlogText>
 
                     <BlogHeader id="seo">Which gives you more SEO control?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            WordPress gives you more control, mainly over URLs, the blog and the sitemap. HighLevel covers the
+                            WordPress gives you more SEO control than HighLevel&apos;s builder, mainly over URLs, the blog and
+                            the sitemap. HighLevel covers the
                             page-level basics: titles, meta descriptions, custom meta tags, a schema generator with 140+ types,
                             301 redirects and a blog with slug, meta data and canonical fields. What it adds in convenience it
                             takes back in a few fixed rules.
@@ -386,7 +390,7 @@ export default function GoHighLevelVsWordPressPage() {
                     </div>
                     <BlogList
                         items={[
-                            "Sitemap: in HighLevel you choose pages for each domain and click Generate & Save. WordPress core has published a sitemap index at /wp-sitemap.xml since version 5.5, covering public post types, taxonomies, author archives and the homepage.",
+                            "Sitemap: in HighLevel you choose pages for each domain and click Generate & Save. WordPress core has published a sitemap index at /wp-sitemap.xml since version 5.5. WordPress's announcement says it covers public post types and taxonomies, author archives and the homepage, so a new page is listed without a manual step.",
                             "Blog: HighLevel reserves /b/ for the blog and /post/ for posts, doesn't support separate blog pages per category, and says forms and surveys can't be added to blog posts yet. WordPress has posts, categories and tags in core.",
                             "Canonical tags: HighLevel blog posts have a canonical field. On website and funnel pages, HighLevel's documented method is pasting a canonical tag into the custom meta tags area.",
                             "Crawl controls: inspect the live robots.txt, page indexing settings and sitemap on either platform. A missing help article is not evidence that a control is unavailable in your account.",
@@ -401,12 +405,13 @@ export default function GoHighLevelVsWordPressPage() {
                         indexing in Search Console separately.
                     </BlogText>
                     <BlogText>
-                        We ran one check of our own on October 4, 2026. HighLevel&apos;s own pricing page, whose scripts and
-                        images load from HighLevel&apos;s leadconnectorhq.com and msgsndr.com domains, returned 1,447 words of
-                        text in its raw HTML when fetched with no JavaScript, every plan price included, in a 934 KB document.
-                        It had no canonical tag. That&apos;s one page HighLevel built for itself, not a sample of customer
-                        sites, but it shows text arriving in the server response, which is what crawlers that don&apos;t run
-                        JavaScript need. Check your own pages the same way with View Source.
+                        We ran one check of our own, first on October 4, 2026 and again on December 22. We fetched
+                        HighLevel&apos;s own pricing page, whose scripts and images load from HighLevel&apos;s
+                        leadconnectorhq.com and msgsndr.com domains, with no JavaScript run, and counted the text in the raw
+                        HTML. On December 22 it returned 1,482 words, every plan price included, in a 1,009 KB document, and
+                        it now has a canonical tag (it had none in October). That&apos;s one page HighLevel built for itself,
+                        not a sample of customer sites, but it shows text arriving in the server response, which is what
+                        crawlers that don&apos;t run JavaScript need. Check your own pages the same way with View Source.
                     </BlogText>
                     <BlogText>
                         These controls don&apos;t decide rankings by themselves. A HighLevel site with useful, specific pages can outrank a
@@ -417,10 +422,10 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogHeader id="cost">What does each option cost per month?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            HighLevel&apos;s builder adds nothing to your HighLevel bill. WordPress adds hosting and whatever
-                            paid themes or plugins you choose. HighLevel&apos;s WordPress hosting starts at{" "}
-                            {ghlWordPressHosting.value}, and HighLevel says all of its WordPress hosting plans are in
-                            addition to a HighLevel plan. Its own worked example: &ldquo;HighLevel Starter ($97/mo) +
+                            A HighLevel builder site adds nothing to your HighLevel bill. A WordPress site adds hosting and
+                            whatever paid themes or plugins you choose. HighLevel&apos;s WordPress hosting starts at{" "}
+                            {ghlWordPressHosting.value} ($9 a month billed annually), and HighLevel says all of its WordPress
+                            hosting plans are in addition to a HighLevel plan. Its own worked example: &ldquo;HighLevel Starter ($97/mo) +
                             WordPress Standard ($10/mo) = $107/mo.&rdquo;
                         </BlogText>
                     </div>
@@ -436,7 +441,7 @@ export default function GoHighLevelVsWordPressPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
                                     <td className="p-4 font-semibold">HighLevel plan</td>
-                                    <td className="p-4">Starter {ghlStarter.value}, Unlimited {ghlUnlimited.value}, Agency Pro {ghlAgencyPro.value}</td>
+                                    <td className="p-4">Starter {ghlStarter.value}, Unlimited {ghlUnlimited.value}, Founder {ghlAgencyPro.value}</td>
                                     <td className="p-4">The same plan. The CRM doesn&apos;t change</td>
                                 </tr>
                                 <tr>
@@ -447,17 +452,17 @@ export default function GoHighLevelVsWordPressPage() {
                                 <tr>
                                     <td className="p-4 font-semibold">Hosting</td>
                                     <td className="p-4">Included</td>
-                                    <td className="p-4">HighLevel WordPress hosting from {ghlWordPressHosting.value} ({ghlWordPressHosting.qualifier}), or any other host</td>
+                                    <td className="p-4">HighLevel WordPress hosting from {ghlWordPressHosting.value} (an optional add-on billed on top of a HighLevel plan), or any other host</td>
                                 </tr>
                                 <tr>
                                     <td className="p-4 font-semibold">Themes and plugins</td>
                                     <td className="p-4">Not applicable</td>
-                                    <td className="p-4">{wpPlugins.value} free plugins on WordPress.org. Paid licences vary</td>
+                                    <td className="p-4">WordPress.org lists {wpPlugins.value} free plugins. Paid licences vary</td>
                                 </tr>
                                 <tr>
                                     <td className="p-4 font-semibold">Upkeep</td>
                                     <td className="p-4">Your time editing pages</td>
-                                    <td className="p-4">Updates, backups and fixes, done by you or paid for</td>
+                                    <td className="p-4">Plugin updates, backups, security and fixes, done by you or paid for</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -465,10 +470,35 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogText>
                         HighLevel plan prices are from{" "}
                         <a href={ghlStarter.source} target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>HighLevel&apos;s pricing page</a>,
-                        checked October 4, 2026, where annual billing is also listed. HighLevel&apos;s hosting article lists
-                        larger WordPress tiers for agencies hosting many sites. The plan fee is the line
+                        checked December 22, 2026, where annual billing is also listed. The pricing page names the $497
+                        plan Founder; its FAQ calls it the Pro plan. The plan fee is the line
                         most comparisons stop at; the per-sub-account add-ons that change it at agency scale are set out in our{" "}
                         <Link href="/blog/best-website-builder-for-gohighlevel-agencies" className={sourceLinkClass}>website builder comparison for HighLevel agencies</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="hosting">What do you get with HighLevel&apos;s WordPress hosting?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            HighLevel&apos;s WordPress hosting is an add-on for HighLevel customers, from{" "}
+                            {ghlWordPressHosting.value} for one site. HighLevel&apos;s hosting article lists, for every
+                            plan, Cloudflare Enterprise CDN, daily backups with one-click restore kept for up to the last 30
+                            days, a staging environment and a 24/7 support channel, and the LeadConnector plugin comes
+                            installed and connected.
+                        </BlogText>
+                    </div>
+                    <BlogList
+                        items={[
+                            "Standard: 1 site, 12 GB storage, $10 a month or $9 a month billed annually.",
+                            "Utility: 25 sites, 60 GB pooled storage, $220 a month or $208 a month billed annually.",
+                            "Unlimited: unlimited sites, 500 GB pooled storage, $497 a month or $414 a month billed annually.",
+                        ]}
+                    />
+                    <BlogText>
+                        All three are billed on top of your HighLevel plan, with no contract, according to the same
+                        article, which was last modified July 9, 2026. Is it fast and reliable? The article describes the
+                        setup, not measured results, and we have no test of our own to report, so treat speed as unproven
+                        until you test your own page. Hosting also doesn&apos;t update your plugins, which the next section
+                        covers.
                     </BlogText>
 
                     <BlogHeader id="maintenance">Who keeps the site running?</BlogHeader>
@@ -484,9 +514,14 @@ export default function GoHighLevelVsWordPressPage() {
                         WordPress does some of this on its own. New installations since WordPress 5.6 update minor and major
                         core releases automatically by default. Plugins and themes update automatically only if an
                         administrator turns that on for each one, or in special cases the WordPress.org security team decides.
-                        So someone still has to check the plugin list every month. If that someone is your agency, multiply it
-                        by every client site you run. HighLevel&apos;s WordPress hosting includes daily backups kept for up to
-                        30 days and a staging copy, which covers part of the job but doesn&apos;t update plugins for you.
+                        So someone still has to check the plugin list every month, and fix things when an update breaks a
+                        form: restore the backup, find the plugin that caused it, and test the form again. If that someone
+                        is your agency, multiply it by every client site you run. HighLevel&apos;s hosting backups and
+                        staging copy cover part of the job but don&apos;t update plugins for you. If you&apos;d rather pay
+                        for it, our{" "}
+                        <Link href="/services/wordpress" className={sourceLinkClass}>Website Care &amp; SEO Plan</Link>{" "}
+                        starts at $500 a month and covers updates, fixes, support and on-page SEO, with hosting included.
+                        That&apos;s our price, not a market rate.
                     </BlogText>
 
                     <BlogHeader id="choose">Choose HighLevel&apos;s builder when, choose WordPress when</BlogHeader>
@@ -502,7 +537,7 @@ export default function GoHighLevelVsWordPressPage() {
                             <h3 className="mb-4 text-lg font-bold text-charcoal">Choose HighLevel&apos;s builder when</h3>
                             <ul className="list-disc space-y-2.5 pl-5 text-sm leading-relaxed text-stone-700">
                                 <li>The site is mainly funnels, offers and landing pages for ads.</li>
-                                <li>You want attribution on every lead without a plugin or script in between.</li>
+                                <li>You want attribution on every lead without a plugin or script in between, so you see which ad produced which lead.</li>
                                 <li>The site is a handful of pages with a light blog, or none.</li>
                                 <li>Nobody on the team will update plugins or watch a host.</li>
                                 <li>You run many client sites and want them all on one platform and one bill.</li>
@@ -514,21 +549,38 @@ export default function GoHighLevelVsWordPressPage() {
                                 <li>Organic search is a main source of leads and you publish often.</li>
                                 <li>You need categories, tags and many service or location pages.</li>
                                 <li>You need a feature a WordPress plugin already provides, such as a directory or a members area.</li>
-                                <li>You want to choose your own host and move the site without rebuilding it.</li>
+                                <li>You want to choose your own host and move the site without rebuilding it, so a host change doesn&apos;t force a redesign.</li>
                                 <li>Someone, in-house or paid, will own updates, backups and security.</li>
                             </ul>
                         </div>
                     </div>
                     <BlogText>
-                        If you&apos;re still unsure, start in HighLevel. It costs nothing extra, and a small site can move to
-                        WordPress later with the redirect steps further down this page.
+                        If you&apos;re still unsure, our advice is to start in HighLevel. It costs nothing extra, and a small
+                        site can move to WordPress later with the{" "}
+                        <a href="#switching" className={sourceLinkClass}>redirect steps further down this page</a>.
+                    </BlogText>
+
+                    <BlogHeader id="cancel">What happens to a HighLevel site if you stop paying?</BlogHeader>
+                    <div data-speakable="true">
+                        <BlogText>
+                            A HighLevel builder site goes with the subscription. HighLevel&apos;s cancellation article says
+                            that after you cancel, &ldquo;All funnels and related data will no longer be accessible,&rdquo;
+                            and that it keeps cancelled account data for 90 days, during which you can reactivate. After 90
+                            days the data is deleted and &ldquo;cannot be recovered.&rdquo;
+                        </BlogText>
+                    </div>
+                    <BlogText>
+                        The same article tells you to export funnels and websites before you cancel, and offers a paused
+                        account at $27 a month that keeps your data. We couldn&apos;t find a HighLevel help article that
+                        exports a builder site as files you can host somewhere else, so plan on rebuilding the pages if you
+                        leave. A WordPress site&apos;s files and database are yours, and any WordPress host can run them.
                     </BlogText>
 
                     <BlogHeader id="third-option">Is there an option between the two?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Yes. You can keep HighLevel as the CRM and put a custom-coded website in front of it, connected
-                            through HighLevel&apos;s API and webhooks. That gives you WordPress-level control of URLs and
+                            A custom-coded front end connected to HighLevel&apos;s API and webhooks sits between the two.
+                            HighLevel stays the CRM, and the website in front of it is code you own. That gives you WordPress-level control of URLs and
                             content without the plugin upkeep, and it costs a build and an integration someone has to own.
                         </BlogText>
                     </div>
@@ -552,7 +604,7 @@ export default function GoHighLevelVsWordPressPage() {
                     </div>
                     <ol className="my-6 list-decimal space-y-3 pl-6 text-lg leading-relaxed text-stone-700">
                         <li>Export the URL, title, meta description and status code of every live page with a crawler such as Screaming Frog (free up to 500 URLs).</li>
-                        <li>Match each old URL to a new one. HighLevel blog posts live under /post/, so moving them to WordPress changes every post URL unless you set the same permalink pattern.</li>
+                        <li>Match each old URL to a new one (a URL mapping sheet). HighLevel blog posts live under /post/, so moving them to WordPress changes every post URL unless you set the same permalink pattern.</li>
                         <li>Create the 301 redirects on the platform that will serve the domain after launch.</li>
                         <li>Submit a test lead through every form and calendar, and check it reaches the right pipeline and fires its workflow.</li>
                         <li>Submit the new sitemap in Google Search Console and compare pages and queries there for the following weeks.</li>
