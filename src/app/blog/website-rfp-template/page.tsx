@@ -205,7 +205,7 @@ export default function WebsiteRfpTemplatePage() {
                             prices the same three years. Download it as a Word file with a filled-in example, a scoring
                             sheet and a sample proposal.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Written December 18, 2026; updated December 19 with the example, scoring sheet, sample proposal and counts from 27 RFPs, and December 21 with the RFP steps and interview questions. Written from the bidder&apos;s side: we answer website RFPs from nonprofits, public bodies and businesses in the US, Canada and Europe.</p>
+                        <p className="mt-4 text-xs text-stone-500">Written December 18, 2026; updated December 19 with the example, scoring sheet, sample proposal and counts from 27 RFPs, and December 21 with the RFP steps and interview questions. Written from the bidder&apos;s side: we answer website RFPs from nonprofits, public bodies and businesses in the US, Canada and Europe, so we gain from clear ones. That&apos;s why the advice leans on rules that protect the buyer: published weights, prices kept from the panel, declared conflicts and accounts in your name.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id={postId} />
@@ -220,8 +220,10 @@ export default function WebsiteRfpTemplatePage() {
                             Four files, free, with no email needed. In the template, replace everything in [square
                             brackets], delete what doesn&apos;t apply, and send it as a PDF. The example shows it filled in
                             for a made-up nonprofit. The scoring sheet (Excel or Google Sheets) scores the proposals you
-                            get back, and the sample proposal shows how a bidder might answer the example. Check your own
-                            procurement rules before you issue it.
+                            get back, and the sample proposal shows how a bidder might answer the example. Your
+                            organization&apos;s procurement rules come first, so check them before you issue it; the federal
+                            rules quoted here apply only to US federal grant money. The example&apos;s names and budget are
+                            invented, so replace all of them before you send anything to bidders.
                         </p>
                         <div className="flex flex-wrap gap-3">
                             <a href="/resources/website-rfp-template.docx" download className="inline-flex items-center gap-2 rounded-full bg-charcoal px-5 py-3 text-sm font-bold text-white hover:bg-black">
@@ -331,7 +333,8 @@ export default function WebsiteRfpTemplatePage() {
                         <BlogText>
                             Most of the 27 website RFPs we reviewed asked for running costs as well as the build (23) and
                             mentioned accessibility (24). Only 9 stated a budget, and only 4 supplied a form for prices or
-                            answers, so in the rest each bidder chose its own format. Here is what the 27 included.
+                            answers, so in the rest each bidder chose its own format. It&apos;s a small sample, so read it as
+                            a pattern. Here is what the 27 included.
                         </BlogText>
                     </div>
                     <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
@@ -376,7 +379,9 @@ export default function WebsiteRfpTemplatePage() {
                         We&apos;ve seen the difference from the bidder&apos;s side. When one evaluation panel explained
                         why another bidder beat us, the reason was a concept that was more detailed, easier to follow, and
                         mapped each requirement to the planned work more clearly. A response form makes every bidder do
-                        that, so the panel compares answers instead of writing styles. Annex A has these columns:
+                        that, so the panel compares answers instead of writing styles. The{" "}
+                        <a href="#sample-proposal" className={inlineLinkClass}>sample proposal</a> further down is a full
+                        15-page answer built on these columns. Annex A has these columns:
                     </BlogText>
                     <BlogList items={rfpForms.responseColumns} />
                     <BlogText>
@@ -415,7 +420,10 @@ export default function WebsiteRfpTemplatePage() {
                         Annex B, the pricing schedule, asks for one-off costs in {rfpForms.oneOffLines.length} phases
                         ({rfpForms.oneOffLines.join("; ").toLowerCase()}), running costs for years 1 to 3 (hosting;
                         maintenance and support; licences and paid services; anything else), and a three-year total.
-                        Optional extras go on a separate line, so they stay out of the comparison.
+                        Optional extras go on a separate line, so they stay out of the comparison. Without a fixed layout
+                        the totals rarely line up: 23 of the 27 RFPs we reviewed asked for running costs, but only 4
+                        supplied a form for them. The template uses three years; use the term that matches your own
+                        contract.
                     </BlogText>
 
                     <BlogHeader id="scoring">How do you score website proposals?</BlogHeader>
@@ -498,7 +506,9 @@ export default function WebsiteRfpTemplatePage() {
                         than Bidder B. Scored on the build alone, A takes all {priceWeight} price points and comes second
                         overall; scored on three years, it comes last. Its {usd(scoredBids[0].monthly)} a month is also over
                         the example RFP&apos;s $250-a-month running budget, which a three-year score shows and a
-                        build-only score hides. Bidder C wins either way, on quality.
+                        build-only score hides. Bidder C wins either way, on quality. Whether an over-budget bid is scored
+                        or ruled out is your call, so say which in the RFP. The bids are made up, so the table shows the
+                        arithmetic, not evidence about real bids.
                     </BlogText>
                     <BlogText>
                         How much should price weigh? In the 12 RFPs we reviewed that weighted their criteria, the median
@@ -516,18 +526,20 @@ export default function WebsiteRfpTemplatePage() {
                             Agree one score per criterion, and don&apos;t just average. The UK Cabinet Office&apos;s
                             2021 bid evaluation note asks panels to &ldquo;agree a single justifiable consensus score
                             (which should not simply be an average)&rdquo;. The scoring sheet flags every criterion where
-                            two scorers are 2 or more points apart.
+                            two scorers are 2 or more points apart, so the panel discusses the gap instead of hiding it in
+                            an average.
                         </li>
                         <li>
                             Keep prices from the panel until quality is scored, as Oregon&apos;s guidance does: &ldquo;At no time should the
                             evaluation committee ever see or be informed of the cost proposals&rdquo;. Someone outside
-                            the panel enters prices on the sheet&apos;s price tab.
+                            the panel enters prices on the sheet&apos;s price tab, so price doesn&apos;t colour the quality
+                            scores.
                         </li>
                         <li>
                             Declare conflicts before anyone reads a proposal. Under 2 CFR 200.318, no one with &ldquo;a
                             real or apparent conflict of interest may participate in the selection, award, or
                             administration&rdquo; of a federally funded contract. The sheet has a declaration for each
-                            panel member.
+                            panel member, so a challenged award has a record.
                         </li>
                     </ol>
                     <BlogText>
@@ -535,7 +547,8 @@ export default function WebsiteRfpTemplatePage() {
                         <a href="/resources/website-rfp-scoring-sheet.xlsx" download className={inlineLinkClass}>scoring sheet</a>{" "}
                         does the arithmetic: criteria and weights, three-year price points, a tab for each of three
                         scorers, and a consensus tab that ranks the bidders. It opens filled in with the three bids
-                        above, so you can see it work before you clear it.
+                        above and gives the same totals ({scoredBids.map((bid) => pts(bid.total)).join(", ")}), so you can
+                        see it work before you clear it.
                     </BlogText>
 
                     <BlogHeader id="interviews">What to ask shortlisted bidders in the interview</BlogHeader>
