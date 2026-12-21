@@ -1,14 +1,14 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { Bot, CheckCircle2, Code2, SearchCheck } from "@/components/ui/EditorialIcons";
+import { Bot, CheckCircle2 } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, CodeWindow, ComparisonGrid, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText, CodeWindow, ComparisonGrid, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-07-12",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/lovable-site-not-showing-on-google")],
@@ -64,6 +64,9 @@ const sources = [
         url: "https://support.google.com/webmasters/answer/9012289",
     },
     { name: "OpenAI: crawlers and bots", url: "https://developers.openai.com/api/docs/bots" },
+    { name: "Anthropic: does Anthropic crawl data from the web", url: "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" },
+    { name: "Lovable: projects, newer and older app stacks", url: "https://docs.lovable.dev/features/projects/overview" },
+    { name: "Lovable: upgrade a project to TanStack Start", url: "https://docs.lovable.dev/features/upgrade-to-tanstack-start" },
     {
         name: "Vercel: the rise of the AI crawler (December 17, 2024)",
         url: "https://vercel.com/blog/the-rise-of-the-ai-crawler",
@@ -80,7 +83,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/lovable-site-not-showing-on-google"),
             datePublished: "2026-07-12",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-22",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -114,7 +117,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-07-12",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-22",
             inLanguage: "en-US",
         },
         {
@@ -156,12 +159,13 @@ export default function LovableSiteNotShowingPage() {
                             from May 13, 2026 use TanStack Start and return server-rendered HTML, and older React and
                             Vite projects are pre-rendered on request for verified search and AI crawlers. That leaves
                             the duller explanations, which are also the fixable ones: the project was never publicly
-                            published, the URL you are checking is not the one that can be indexed, or the page is
-                            indexed and simply is not ranking. Work through them in that order before anyone quotes
-                            you for a rebuild. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
+                            published, you&apos;re checking a lovable.app address that can&apos;t be indexed instead of
+                            your custom domain, or the page is indexed and simply isn&apos;t ranking. Work through them in
+                            that order before anyone quotes you for a rebuild.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Checked against current Lovable and Google documentation on October 8, 2026.
+                            Published July 12, 2026. Re-checked against current Lovable, Google, Chrome, OpenAI,
+                            Anthropic and Vercel sources on December 22, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -179,38 +183,28 @@ export default function LovableSiteNotShowingPage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The current rendering model</h2>
                         <BlogList
                             items={[
-                                "Lovable says new apps created from May 13, 2026 use TanStack Start with server-side rendering.",
-                                "Older React and Vite apps use on-request pre-rendering on deployed public URLs for verified search, social and AI crawlers.",
-                                "Private, unpublished and branded workspace URLs are not indexable; a public deployment is required.",
+                                "Lovable says new apps created from May 13, 2026 (June 22, 2026 in Enterprise workspaces) use TanStack Start with server-side rendering.",
+                                "Older React and Vite projects use on-request pre-rendering on deployed public URLs for verified search, social and AI crawlers.",
+                                "Older projects can switch: Lovable's upgrade to TanStack Start usually costs 10 to 35 credits, and you can revert it from version history.",
+                                "Unpublished projects, projects with restricted access and branded workspace URLs never appear in search. Lovable says to connect a custom domain to build search presence.",
                                 "Getting the technical side right does not guarantee Google indexes you, ranks you, or that an AI quotes you.",
                             ]}
                         />
                     </section>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-3">
-                        {[
-                            { icon: SearchCheck, title: "Indexing", body: "Is it public, is it indexable, and what does URL Inspection say." },
-                            { icon: Code2, title: "Rendered output", body: "Verify the output Google actually fetched, not only browser source or a generic scanner." },
-                            { icon: Bot, title: "AEO", body: "Readable facts help you qualify. Nothing promises a citation." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-11 w-11 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
                     <BlogText>
                         Before any of that, find out which of Lovable&apos;s two rendering paths your project is on,
-                        because they fail differently and they test differently.
+                        because they fail differently and they test differently. Ask Lovable in the project chat
+                        &ldquo;What stack is this project on?&rdquo;, or open package.json in the Code tab: a newer app
+                        lists @tanstack/react-start and an older one doesn&apos;t. A project made from a template or a
+                        remix keeps the stack it started with, even if you created it recently.
                     </BlogText>
 
                     <ComparisonGrid
                         left={{
                             label: "Older React or Vite project",
                             items: [
-                                "Created before May 13, 2026",
+                                "Created before May 13, 2026, or from an older template or remix",
                                 "Verified search and AI crawlers get pre-rendered HTML",
                                 "Everyone else gets the single-page app shell",
                                 "Your own fetch shows the shell, not what Googlebot receives",
@@ -233,7 +227,7 @@ export default function LovableSiteNotShowingPage() {
                     </BlogText>
                     <BlogList
                         items={[
-                            "View source, not Inspect. On the live page press Ctrl+U, then Ctrl+F for your main headline. Inspect shows the page after JavaScript has run, which is the one view that cannot answer this question.",
+                            "View source, not Inspect. On the live page press Ctrl+U, then Ctrl+F for your main headline, so you see what the server sent, not what JavaScript built. Inspect shows the page after JavaScript has run, which is the one view that can't answer this question.",
                             "Fetch it as an ordinary client. Run the curl below and read what comes back. On an older React or Vite project you will see the single-page app shell: a near-empty body whose only real element is a mount point, usually <div id=\"root\"></div>, with your content nowhere in the response. That exact string is what to search the output for.",
                             "Ask Google what it actually received. Search Console, URL Inspection, then View crawled page. This is the authoritative answer for Google and it beats every third-party scanner.",
                             "Pull the Agentic Browsing checks in PageSpeed Insights. The category is experimental, needs Chrome 150 or later, and reports a ratio of checks passed rather than a score out of 100.",
@@ -254,7 +248,7 @@ export default function LovableSiteNotShowingPage() {
 
                     <BlogHeader>Step 1: confirm the project is eligible to be indexed</BlogHeader>
                     <BlogText>
-                        Before debugging anything, establish whether the URL is allowed to be indexed at all. Lovable's documentation states that unpublished, private and branded workspace URLs are never indexable, so if that is the address you have been checking, nothing you do to the content will help. Confirm the published canonical host, its status code, the robots directives and the sitemap contents.
+                        These checks apply to both stacks. Before debugging anything, establish whether the URL is allowed to be indexed at all. Lovable&apos;s documentation says unpublished projects, projects with restricted access and branded workspace URLs never appear in search, so if that is the address you have been checking, nothing you do to the content will help. Confirm the published canonical host, its status code, the robots directives and the sitemap contents. Searching your own lovable.app address or domain name only tells you whether Google has the site at all; ranking for a topic is a separate test, covered in Step 5.
                     </BlogText>
                     <BlogList
                         items={[
@@ -262,17 +256,15 @@ export default function LovableSiteNotShowingPage() {
                             "Open the intended canonical host and confirm the page returns the expected content and a successful status.",
                             "Check for a sitewide noindex meta tag, X-Robots-Tag header or robots.txt rule that blocks the page.",
                             "Confirm that the sitemap exists, uses the intended host and contains the page's current canonical URL.",
-                            "Choose one primary custom domain and redirect alternate connected domains where the current product supports it.",
+                            "Choose one primary custom domain and redirect alternate connected domains where the current product supports it, so Google indexes the address you want.",
                         ]}
                     />
 
                     <InsightBox variant="info" label="The two-addresses problem">
                         Lovable can leave you with more than one address for the same site: the published lovable.app
                         URL and the custom domain you connected later. If both stay reachable, Google can settle on the
-                        one you did not want and keep it. The documentation is firm on one part of this. Private
-                        projects, unpublished projects and branded workspace URLs are never indexable, so if that is
-                        the address you have been checking, nothing you do to the content will help. Decide which host
-                        is canonical, point the others at it, and make the sitemap and the canonical tags agree.
+                        one you did not want and keep it. Decide which host is canonical, point the others at it, and
+                        make the sitemap and the canonical tags agree.
                     </InsightBox>
 
                     <BlogHeader>Step 2: use Lovable&apos;s current review</BlogHeader>
@@ -283,9 +275,9 @@ export default function LovableSiteNotShowingPage() {
                         Lovable&apos;s SEO and AI search review checks metadata, Open Graph data, structured data,
                         content structure, robots.txt, sitemap and indexing. It no longer runs Lighthouse, so it
                         doesn&apos;t report on page speed, accessibility or mobile usability; Lovable sends you to
-                        PageSpeed Insights for those. Published projects receive additional live checks. The scan does
-                        not rerun automatically on every publish, so run it again after a material change and confirm
-                        the result reflects the latest code.
+                        PageSpeed Insights for those. Published projects receive additional live checks. The first scan
+                        starts on its own; after a material change, click Scan again so the result reflects your latest
+                        code.
                     </BlogText>
                     <BlogText>
                         Lovable also documents a Google Search Console workflow when its connector is enabled. Verify
@@ -298,16 +290,15 @@ export default function LovableSiteNotShowingPage() {
                         describes, with the profile and run count written down.
                     </BlogText>
 
-                    <BlogQuote>
-                        An empty page for crawlers is usually not the problem it looks like on current Lovable.
-                    </BlogQuote>
-
                     <BlogHeader>Step 3: inspect what Google fetched</BlogHeader>
                     <BlogText>
                         Use Search Console URL Inspection for the exact canonical URL. Review index status, the
                         user-declared and Google-selected canonical, crawl state and the crawled page. Test the live
-                        URL when appropriate. This is more probative than concluding that Google saw an empty page
-                        because a third-party scanner or a normal curl request returned the older app&apos;s SPA shell.
+                        URL when appropriate. This is the record of what Googlebot actually received, which a
+                        third-party scanner or a normal curl request can&apos;t give you. If the status reads
+                        &ldquo;Crawled - currently not indexed&rdquo; or &ldquo;Discovered - currently not
+                        indexed&rdquo;, Google knows the page and hasn&apos;t indexed it, which points to Steps 4 and 5
+                        rather than to rendering.
                     </BlogText>
                     <BlogText>
                         The crawl, index and rendered-output group in our{" "}
@@ -317,15 +308,15 @@ export default function LovableSiteNotShowingPage() {
                         works from the same evidence, on any stack.
                     </BlogText>
                     <BlogText>
-                        Lovable says its older-stack pre-rendering is limited to verified crawlers, while unverified
-                        agents receive the regular single-page app. Newer TanStack Start apps return server-rendered
+                        Lovable says pre-rendering for older React and Vite projects is limited to verified crawlers,
+                        while unverified agents receive the regular single-page app. Newer TanStack Start apps return server-rendered
                         HTML more broadly. First identify the project stack and hosting path, then test the correct
                         output.
                     </BlogText>
 
                     <BlogHeader>Step 4: validate page-level signals</BlogHeader>
                     <BlogText>
-                        Once the page can be indexed, six signals decide whether it deserves to rank. Unique accurate titles and descriptions, one clear topic per route with meaningful internal links, an accurate self-referencing canonical, structured data only where it matches visible content, and a mobile experience that is measured rather than eyeballed. The last question is the honest one: does this page answer the query better than the pages already indexed?
+                        Once the page can be indexed, these six checks decide whether it deserves to rank, ending with whether it beats the pages already indexed.
                     </BlogText>
                     <BlogList
                         items={[
@@ -350,9 +341,9 @@ export default function LovableSiteNotShowingPage() {
                         An indexed page can still receive no impressions because demand, intent, content quality,
                         competition, links, location or SERP presentation work against it. Compare pages and queries in
                         Search Console. Do not diagnose a rendering failure from “zero traffic” alone. If the change
-                        overlaps a Google rollout, check the dates against the{" "}
+                        overlaps a Google rollout, check the dates against our{" "}
                         <Link href="/blog/google-algorithm-updates" className="text-cognac hover:underline">
-                            record of the March 2026 core update
+                            record of Google&apos;s core updates
                         </Link>
                         .
                     </BlogText>
@@ -361,6 +352,11 @@ export default function LovableSiteNotShowingPage() {
                         codes, crawlable links and careful canonical handling. Server-side or pre-rendering can help
                         users and crawlers, but Google also processes JavaScript. Architecture is one input, not an
                         automatic index or rank decision.
+                    </BlogText>
+                    <BlogText>
+                        After you fix something, open URL Inspection for the exact URL, run the live test and click
+                        Request indexing. Google doesn&apos;t say how long that takes. If the page still isn&apos;t
+                        indexed after all five steps, the four conditions below decide whether a rebuild is the answer.
                     </BlogText>
 
                     <BlogHeader>When a migration is actually justified</BlogHeader>
@@ -419,15 +415,16 @@ export default function LovableSiteNotShowingPage() {
 
                     <BlogHeader>Do ChatGPT and Claude crawlers run JavaScript?</BlogHeader>
                     <BlogText>
-                        Design as though they do not, and be suspicious of anyone stating it as a current fact in
-                        either direction. The most-cited measurement is Vercel&apos;s crawler analysis, which found that
-                        GPTBot and ClaudeBot fetched JavaScript files, 11.5 and 23.8 percent of their requests, without
-                        executing them. That is a real finding from a large sample. It was also published in December
-                        2024, which is a long time ago in this particular area.
+                        Neither OpenAI nor Anthropic documents whether its crawlers run JavaScript, so keep the content
+                        that matters in the HTML your server sends. The most-cited measurement is Vercel&apos;s crawler
+                        analysis, which found that ChatGPT&apos;s and Claude&apos;s crawlers fetched JavaScript files,
+                        11.5 and 23.8 percent of their requests, without executing them. That is a real finding from a
+                        large sample. It was also published on December 17, 2024, which is a long time ago in this
+                        particular area.
                     </BlogText>
                     <BlogText>
-                        Neither OpenAI nor Anthropic documents current rendering behavior for its crawlers.
-                        OpenAI&apos;s bots page names each agent and what it is for and says nothing about JavaScript.
+                        OpenAI&apos;s bots page and Anthropic&apos;s crawler help page each name their agents and what
+                        they&apos;re for, and neither says anything about JavaScript.
                         Treat every confident blanket claim about what AI crawlers can render as undated until someone
                         shows you the date. The safe design does not change either way: keep the content that matters
                         in the HTML your server sends, then read your own logs to see which agents actually requested
@@ -469,7 +466,7 @@ export default function LovableSiteNotShowingPage() {
                         Correction, July 24, 2026: an earlier version of this article said Lovable, Bolt and Replit all
                         deliver an empty shell to every crawler, and presented migrating to Next.js as the fix.
                         Lovable&apos;s documentation contradicts that, and the byte counts quoted were not reproducible.
-                        The article was rewritten around the documented behavior. Sources rechecked October 8, 2026.
+                        The article was rewritten around the documented behavior. Sources rechecked December 22, 2026.
                     </p>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
@@ -478,7 +475,8 @@ export default function LovableSiteNotShowingPage() {
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             We will verify the live Lovable deployment, Search Console evidence and current product
                             controls first. If a rebuild is justified, the plan names routes, integrations, acceptance
-                            tests, ownership, launch controls and support.
+                            tests, ownership, launch controls and support. Our builds are a fixed price from $1,500, with
+                            no minimum project size, and you own the code at the end.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-bold text-white transition hover:bg-cognac/90">
                             Book a 15-min call <ArrowRight className="h-5 w-5" />
