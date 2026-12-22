@@ -213,8 +213,8 @@ export default function WooCommerceLowConversionRatePage() {
                         IRP divides transactions by sessions and publishes a figure for each sector. In November those
                         ran from {spec("irp-conversion-spread-nov-2026").value}, with Cycling and Bike Accessories at
                         the bottom and Pottery Supplies at the top. The same table read 2.23% overall in August and
-                        1.83% in October, so the month you pick matters as well as the sector. Read{" "}
-                        {asOf("irp-conversion-rate-nov-2026")}.
+                        1.83% in October, so the month you pick matters as well as the sector. We
+                        read these figures on December 22, 2026, and IRP updates them monthly.
                     </BlogText>
                     <BlogText>
                         Contentsquare worked from 99 billion sessions across more than 6,000 sites and reports returning
@@ -223,10 +223,9 @@ export default function WooCommerceLowConversionRatePage() {
                         equally well built.
                     </BlogText>
                     <BlogText>
-                        Be careful with the 2.66% that benchmark round-ups credit to Dynamic Yield. When we read its
-                        benchmark page on October 8, 2026, it showed industry cuts and no single global average. On
-                        December 22, 2026 that address redirected to a Mastercard product page, so you can&apos;t check
-                        the figure at the source any more.
+                        Don&apos;t use the 2.66% that benchmark round-ups credit to Dynamic Yield. The benchmark page
+                        showed no single global average when we read it on October 8, 2026, and by December 22 the
+                        address redirected to a Mastercard product page.
                     </BlogText>
                     <BlogText>
                         The closest comparison for your own store is in Google Analytics.{" "}
@@ -343,7 +342,8 @@ export default function WooCommerceLowConversionRatePage() {
                     <BlogText>
                         Look at two things on your store. Does the header cart count arrive late, or briefly show the wrong
                         number? And do recent orders contain quantities customers later asked you to correct? A shopper
-                        who thinks the first click failed can click again, which can produce duplicate quantities. Our
+                        who thinks the first click failed can click again, which can produce duplicate quantities. To check, open the Network panel in your
+                        browser&apos;s developer tools, filter for <code>wc-ajax</code> and reload a page. Our
                         WooCommerce speed guide shows{" "}
                         <Link href="/blog/woocommerce-too-slow#add-to-cart" className={inlineLink}>how to find and time the request</Link>,
                         so you know whether your store makes it on every page.
@@ -380,7 +380,8 @@ export default function WooCommerceLowConversionRatePage() {
                         <Link href="/blog/woocommerce-too-slow#test-store" className={inlineLink}>measured this on a WooCommerce test store</Link>{" "}
                         on December 7, 2026: adding a simulated carrier rate that takes 250 ms to answer raised the
                         checkout&apos;s recalculation after a new address from 59 ms to 312 ms (median of 15 runs, on a
-                        laptop with no network delay). The outside call was most of the wait. A home page speed score
+                        laptop with no network delay). The outside call was most of the wait. The test shows added waiting time and says nothing about
+                        lost orders. A home page speed score
                         never loads the checkout, so it won&apos;t show you this.
                     </BlogText>
                     <BlogText>
@@ -407,8 +408,8 @@ export default function WooCommerceLowConversionRatePage() {
                         {spec("woocommerce-classic-checkout-fields").value} in the billing section. The block checkout
                         shows 10 and requires 8, hiding company name and making phone optional. Some countries change
                         which address fields are required. Company name and the second address line are the usual ones
-                        to remove, so fewer fields stand between the shopper and the pay button. Test it against your
-                        own checkout number.
+                        to remove, so fewer fields stand between the shopper and the pay button. Compare
+                        your checkout completion rate before and after.
                     </BlogText>
 
                     <BlogHeader id="unexpected-cost">Why does shipping cost shown late lose the order?</BlogHeader>
@@ -425,8 +426,8 @@ export default function WooCommerceLowConversionRatePage() {
                         calculate.
                     </BlogText>
                     <BlogText>
-                        Rebuilding the front end won&apos;t fix a late shipping price, so rule this out before you pay for
-                        one.
+                        A rebuild that keeps the same shipping setup won&apos;t fix a late price, so rule this out before
+                        you pay for one.
                     </BlogText>
 
                     <BlogHeader id="wp-admin">Does a slow wp-admin affect your conversion rate?</BlogHeader>
@@ -510,7 +511,8 @@ export default function WooCommerceLowConversionRatePage() {
                         <Link href="/services/woocommerce" className={inlineLink}>
                             WooCommerce service
                         </Link>{" "}
-                        starts with an assessment, so you find out which one you need before you pay for either.
+                        starts with an assessment, so you find out which one you need before you pay for either. New websites
+                        start at $1,500 for up to 7 pages, and larger stores are priced on their own scope.
                     </BlogText>
 
                     <BlogHeader id="what-to-ask">What should you ask before accepting a conversion quote?</BlogHeader>

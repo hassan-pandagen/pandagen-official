@@ -251,7 +251,7 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                                 <tr><td className="p-4 font-bold">Text appears, main image arrives late</td><td className="p-4">The image is too large, or the browser finds it late</td><td className="p-4"><a href="#lcp-element" className="text-cognac hover:underline">Checks 5</a> and <a href="#images-video" className="text-cognac hover:underline">6</a></td></tr>
                                 <tr><td className="p-4 font-bold">Page looks ready but taps do nothing</td><td className="p-4">JavaScript is keeping the phone busy</td><td className="p-4"><a href="#javascript-long-tasks" className="text-cognac hover:underline">Check 8</a>, then <a href="#third-parties" className="text-cognac hover:underline">check 10</a></td></tr>
                                 <tr><td className="p-4 font-bold">Page jumps while you read</td><td className="p-4">Images, banners or fonts load without reserved space</td><td className="p-4"><a href="#stabilize-layout" className="text-cognac hover:underline">Check 9</a></td></tr>
-                                <tr><td className="p-4 font-bold">Fast the second time, slow the first</td><td className="p-4">Your browser is reusing files a new visitor has to download</td><td className="p-4"><a href="#fast-for-you" className="text-cognac hover:underline">Read this</a>, then <a href="#cache-cdn" className="text-cognac hover:underline">check 11</a></td></tr>
+                                <tr><td className="p-4 font-bold">Fast the second time, slow the first</td><td className="p-4">Your browser is reusing files a new visitor has to download</td><td className="p-4"><a href="#fast-for-you" className="text-cognac hover:underline">Why it seems fast to you</a>, then <a href="#cache-cdn" className="text-cognac hover:underline">check 11</a></td></tr>
                                 <tr><td className="p-4 font-bold">Only product, cart or booking pages are slow</td><td className="p-4">That page has its own scripts, database work or outside services</td><td className="p-4"><a href="#confirm-route" className="text-cognac hover:underline">Check 1</a></td></tr>
                             </tbody>
                         </table>
@@ -327,7 +327,7 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                         Google&apos;s good thresholds are LCP at or under 2.5 seconds, Interaction to Next Paint (INP) at or
                         under 200 milliseconds and Cumulative Layout Shift (CLS) at or under 0.1, each judged at the{" "}
                         <a href="https://web.dev/articles/defining-core-web-vitals-thresholds" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">75th percentile of visits</a>.
-                        Once a page meets all three, you can stop tuning it. Our{" "}
+                        Once a page meets all three in field data, move on to other work and retest after each update. Our{" "}
                         <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">Core Web Vitals explainer</Link>{" "}
                         covers what each one measures, and the{" "}
                         <Link href="/blog/how-to-achieve-100-pagespeed" className="text-cognac hover:underline">100 PageSpeed guide</Link>{" "}
@@ -392,8 +392,9 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                     <BlogText>
                         In Chrome DevTools, open the Network panel, click the first request and read &ldquo;Waiting for server
                         response&rdquo;. Test twice, because the first visit after a cache clears is often slower. If the
-                        number is small on both, leave your hosting alone and go to the next check. A new host can&apos;t
-                        shrink a large image or remove a script.
+                        wait is short next to the total load time on both, hosting isn&apos;t the main problem, so go to
+                        the next check. If many of your visitors live far from your server, run a test from their region
+                        in WebPageTest too.
                     </BlogText>
 
                     <BlogHeader id="lcp-element">5. Find the element that holds up the page</BlogHeader>
@@ -569,15 +570,18 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                         <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Send us the page that feels slow</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            Run the{" "}
-                            <Link href="/free-audit" className="font-semibold underline underline-offset-4">free website audit</Link>{" "}
-                            for a report on screen, or ask us there for a written review of up to three public pages.
+                            The free audit gives you a report on screen. You can also ask us there for a written review of up to three public pages.
                             We&apos;ll email up to three prioritized recommendations within 24 hours, and tell you if you
                             don&apos;t need a developer.
                         </p>
-                        <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">
-                            Book a 15-min call <ArrowRight className="h-4 w-4" />
-                        </CalModalButton>
+                        <div className="flex flex-wrap items-center gap-4">
+                            <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">
+                                Run the free audit <ArrowRight className="h-4 w-4" />
+                            </Link>
+                            <CalModalButton className="font-semibold text-white underline underline-offset-4">
+                                Or book a 15-minute call
+                            </CalModalButton>
+                        </div>
                     </section>
 
                     {postFAQs.length > 0 && <BlogFaq faqs={postFAQs} />}
