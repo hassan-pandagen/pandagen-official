@@ -249,26 +249,39 @@ export default function LovableSiteNotShowingPage() {
                     <BlogHeader>We ran this test on two Lovable sites</BlogHeader>
                     <BlogText>
                         An ordinary request got the full page from the new stack and an empty page from the browser-only
-                        one, while Google&apos;s own tool saw the content on both. We built two small test sites on
-                        Lovable&apos;s free plan, gave each a made-up phrase, then checked them on December 21 and 22, 2026.
+                        one, every time. Google&apos;s own tool saw the content on both. We built two small test sites on
+                        Lovable&apos;s free plan, gave each page a made-up phrase, and repeated the checks on December 22, 2026.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Check on the home page</th><th className="p-4">New stack (TanStack Start)</th><th className="p-4">Browser-only (React and Vite)</th></tr>
+                                <tr><th className="p-4">Check</th><th className="p-4">New stack (TanStack Start)</th><th className="p-4">Browser-only (React and Vite)</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Plain request, no crawler name</td><td className="p-4">Headline, test phrase and page title all there</td><td className="p-4">Empty root element, no headline, phrase or title</td></tr>
-                                <tr><td className="p-4 font-bold">Google Rich Results Test</td><td className="p-4">Headline, phrase and title all there</td><td className="p-4">Headline, phrase and title all there</td></tr>
+                                <tr><td className="p-4 font-bold">Ordinary request for the page</td><td className="p-4">Headline and phrase present, 6 of 6</td><td className="p-4">Empty root element, 0 of 6</td></tr>
+                                <tr><td className="p-4 font-bold">Same request, asking for Markdown</td><td className="p-4">Headline and phrase present, 6 of 6</td><td className="p-4">Headline and phrase present, 6 of 6</td></tr>
+                                <tr><td className="p-4 font-bold">Google Rich Results Test</td><td className="p-4">Headline and phrase present, 2 of 2</td><td className="p-4">Headline and phrase present, 4 of 4</td></tr>
+                                <tr><td className="p-4 font-bold">A page that doesn&apos;t exist</td><td className="p-4">404, as it should be</td><td className="p-4">200 with an empty page</td></tr>
+                                <tr><td className="p-4 font-bold">Sitemap and canonical tag</td><td className="p-4">Not there</td><td className="p-4">Not there</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        So a blank result from your own fetch doesn&apos;t prove Google sees a blank page. It does show what
-                        a tool that reads only the first response would get. Two limits: the browser-only site is a new
-                        project we asked Lovable to build that way, not one of its original older projects, and the test
-                        can&apos;t tell whether Google&apos;s tool ran the JavaScript or was sent a pre-rendered copy. To repeat
-                        the check on your site, open Google&apos;s{" "}
+                        A blank result from your own fetch doesn&apos;t prove Google sees a blank page. It shows what a tool
+                        gets if it asks for ordinary HTML and doesn&apos;t run JavaScript. The Markdown row is the way
+                        around that: Lovable&apos;s documentation says any client that asks for Markdown gets a Markdown
+                        version, on both stacks. Claude&apos;s web reader read all four test pages that way.
+                    </BlogText>
+                    <CodeWindow filename="terminal">{`curl -s -H "Accept: text/markdown" https://yoursite.com/`}</CodeWindow>
+                    <BlogText>
+                        The missing-page row needs a fix on a browser-only site. A 200 tells an ordinary visitor or tool that a
+                        mistyped or deleted address is a real page, and Google calls that a soft 404. Ask Lovable for a
+                        sitemap and canonical tags too, because neither test site came with them.
+                    </BlogText>
+                    <BlogText>
+                        Two limits. The browser-only site is a new project we asked Lovable to build that way, not one of
+                        its original older projects. And the test can&apos;t tell whether Google&apos;s tool ran the JavaScript
+                        or was sent a pre-rendered copy. To repeat the check on your site, open Google&apos;s{" "}
                         <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Rich Results Test</a>,
                         enter your address, choose View tested page and search the HTML for your headline. It works without
                         a Search Console account.
