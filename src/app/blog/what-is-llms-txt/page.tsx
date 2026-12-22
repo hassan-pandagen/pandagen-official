@@ -6,7 +6,7 @@ import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogHeader, BlogText, BlogList, BlogHighlight, BlogAuthor, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogHeader, BlogText, BlogList, BlogAuthor, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         description: DESC,
         type: "article",
         publishedTime: "2026-09-13T00:00:00-05:00",
-        modifiedTime: "2026-10-08T00:00:00-05:00",
+        modifiedTime: "2026-12-22T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: CANONICAL,
         images: [ogImageForPath(URL_PATH)],
@@ -65,7 +65,7 @@ const articleSchema = {
             "description": DESC,
             "image": ogImageUrlForPath(URL_PATH),
             "datePublished": "2026-09-13T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-22T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -92,7 +92,6 @@ const articleSchema = {
             "citation": [
                 { "@type": "CreativeWork", "name": "The llms.txt proposal", "url": "https://llmstxt.org" },
                 { "@type": "CreativeWork", "name": "Google guidance on generative AI features", "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" },
-                { "@type": "CreativeWork", "name": "llms.txt adoption and request data", "url": "https://ppc.land/llms-txt-adoption-rises-8-8x-but-97-of-files-get-zero-ai-requests/" },
                 { "@type": "CreativeWork", "name": "Ahrefs: We Analyzed 137K Sites: 97% of llms.txt Files Never Get Read", "url": "https://ahrefs.com/blog/llmstxt-study/" }
             ]
         },
@@ -113,7 +112,7 @@ const articleSchema = {
             "description": DESC,
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-09-13T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-22T00:00:00-05:00",
             "inLanguage": "en-US"
         },
     ]
@@ -141,10 +140,10 @@ export default function WhatIsLlmsTxtPage() {
                             <span className="font-serif italic text-cognac">Here Is Ours, and Who Actually Reads It</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
-                            Every guide about llms.txt shows you a made-up example for a fake company. Here is a
-                            different idea: we will show you our real one. It is live at pandacodegen.com/llms.txt right
-                            now. This page explains what the file is, what it honestly does and does not do in 2026, and
-                            how to write yours in about twenty minutes.
+                            llms.txt is a plain text file that tells AI tools who you are and which of your pages
+                            matter. Google Search doesn&apos;t use it, and most of these files are never opened. This
+                            page helps you decide whether to bother, shows our real one, and gives the steps for
+                            Shopify, Wix, Squarespace, Webflow, WordPress and Next.js.
                         </p>
                         <BlogAuthor
                             postId="what-is-llms-txt" published="2026-09-13"
@@ -167,154 +166,251 @@ export default function WhatIsLlmsTxtPage() {
                     <div className="mb-10 p-6 bg-stone-50 border border-stone-200 rounded-2xl" data-speakable="true">
                         <p className="font-bold text-charcoal mb-3 text-sm uppercase tracking-wide">The Short Answer</p>
                         <ul className="space-y-2 text-sm text-stone-700">
-                            <li className="flex items-start gap-2"><FileText className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> llms.txt is a plain Markdown file at the root of your site that gives AI systems a short, structured summary of who you are and where your important pages live.</li>
-                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" /> Google Search ignores it completely, and says so in its own documentation.</li>
-                            {/* 8 Oct 2026: was "scores you on having one". Lighthouse 13.5.0 core/audits/agentic/llms-txt.js marks a missing file (4xx) not applicable with score 1, so it checks a file you publish; it does not reward having one. */}
-                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Google&apos;s PageSpeed Agentic Browsing category checks your file against the format if you publish one, and AI coding tools read it heavily.</li>
-                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" /> The widely repeated claims that Perplexity and Anthropic &ldquo;confirmed&rdquo; they consume it turn out to be unsourced. We checked.</li>
+                            <li className="flex items-start gap-2"><FileText className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> llms.txt is a plain Markdown file at yoursite.com/llms.txt. It gives AI systems a short summary of who you are and where your important pages live.</li>
+                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" /> Google Search doesn&apos;t use it, and says so in its own documentation.</li>
+                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" /> Most files are never opened. Of the llms.txt files Ahrefs tracked, 97% got no requests at all in May 2026.</li>
+                            {/* Lighthouse core/audits/agentic/llms-txt.js marks a missing file (4xx) not applicable, so it checks a file you publish; it does not reward having one. Re-read 22 Dec 2026. */}
+                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> It&apos;s cheap if you keep it accurate, but an outdated one can repeat the wrong answer. Publish it after your pages are readable, and don&apos;t expect traffic from it.</li>
                         </ul>
                     </div>
 
+                    <BlogHeader id="do-i-need-one">Do I need an llms.txt file?</BlogHeader>
+                    <BlogText>
+                        No website needs one. You won&apos;t lose Google rankings without it, and Lighthouse marks a
+                        missing file as not applicable, not failed. It&apos;s worth about twenty minutes if your facts
+                        are settled and someone will keep them current. Skip it for now if either of those isn&apos;t true.
+                    </BlogText>
+                    <BlogList items={[
+                        "Worth it if you publish documentation, an API or a product that people use through AI coding tools. Claude Code was the second-biggest AI fetcher of these files in Ahrefs' study, covered below.",
+                        "Worth it if your business is easy to describe wrongly: a shared name, a recent change of offer, or prices that old articles get wrong. The file gives you one short, correct page to point any tool at.",
+                        "Skip it if your main pages can't be read without JavaScript, if robots.txt blocks the crawlers you want, or if nobody will update the file when a price changes. Fix those first, because an outdated file repeats the wrong answer.",
+                    ]} />
+
                     <BlogHeader id="what-is-it">What is llms.txt, exactly?</BlogHeader>
                     <BlogText>
-                        llms.txt is a Markdown file served at yoursite.com/llms.txt that tells AI systems, in plain
-                        structured text, what your site is about and which pages matter. It was proposed in September
-                        2024 by Jeremy Howard of Answer.AI, and the format is deliberately simple, because its whole
-                        point is to be easy for a language model to read in one gulp.
+                        llms.txt is a Markdown file at yoursite.com/llms.txt that tells AI systems what your site is
+                        about and which pages matter. Jeremy Howard of Answer.AI proposed it in September 2024. The
+                        format is simple, so a language model can read it in one pass.
                     </BlogText>
                     <BlogText>
-                        {/* 8 Oct 2026: the old sentence promised four things and listed three. llmstxt.org lists an H1 (the only required part), a blockquote, optional detail sections, then H2 file lists. */}
-                        The <a href="https://llmstxt.org" target="_blank" rel="noopener noreferrer" className={linkClass}>spec</a> asks
-                        for four things: an H1 with your name (the only required part), a blockquote summary, any
-                        optional detail, then H2 sections containing annotated links. That is the entire format.
+                        {/* llmstxt.org v2.1 re-read 22 Dec 2026: H1 is "the only required section"; blockquote, optional detail, then zero or more H2 file lists. No size limit is given. */}
+                        The <a href="https://llmstxt.org" target="_blank" rel="noopener noreferrer" className={linkClass}>llmstxt.org specification</a>{" "}
+                        describes four parts: an H1 with your name (the only required one), a blockquote summary, any
+                        optional detail, then H2 sections containing annotated links. This is a complete, valid file:
                     </BlogText>
+                    <pre className="my-6 overflow-x-auto rounded-xl border border-stone-200 bg-stone-50 p-5 text-sm leading-relaxed text-stone-700" tabIndex={0} aria-label="Example llms.txt file"><code>{`# Your Business Name
+
+> One paragraph: what you do, who it's for and where you work.
+
+- Prices start at: the same figure as your pricing page
+- Last checked: the date you last compared this with your site
+
+## Main pages
+
+- [Services](https://yoursite.com/services): what you offer
+- [Pricing](https://yoursite.com/pricing): current prices
+- [Contact](https://yoursite.com/contact): how to reach you`}</code></pre>
                     <BlogText>
-                        {/* 8 Oct 2026: llmstxt.org (v2, modified 10 Aug 2026) does not define llms-full.txt, and docs.stripe.com/llms-full.txt returns 404. Anthropic (platform.claude.com/llms-full.txt) and Perplexity (docs.perplexity.ai/llms-full.txt) both return 200. */}
-                        There is also a bigger sibling in wide use, though the spec itself does not define
-                        it: <strong>llms-full.txt</strong>. Where llms.txt is the map,
-                        an index of what exists and what it means, llms-full.txt inlines the complete text of your key
-                        pages into one file so a tool can ingest your whole knowledge base in a single request. It shines
-                        for documentation-heavy products, which is why Anthropic and Perplexity publish one. A typical
-                        business site does not need it; we do not have one, and nothing has ever asked us for it.
+                        Why keep a separate file when the same facts are on your pages? It&apos;s much smaller. On 22
+                        December 2026 our homepage was 378 KB of HTML before compression, most of it layout and scripts.
+                        Our llms.txt was 53 KB, and nearly all of it is facts and links. A tool that opens the file
+                        gets to the facts sooner.
                     </BlogText>
+
+                    <h3 id="llms-full" className="mt-8 mb-3 text-xl font-bold text-charcoal">Do you need llms-full.txt as well?</h3>
                     <BlogText>
-                        Why does a separate file help when the same facts live on your pages? Signal versus noise. A
-                        modern web page is mostly not content: navigation, scripts, cookie banners, layout markup. Our
-                        own homepage sends several hundred kilobytes of HTML, and most of those bytes are structure
-                        rather than facts. For a model deciding what you are in one read, a clean text file is simply
-                        easier to digest, and it points at what matters instead of whatever page happens to rank.
+                        {/* 22 Dec 2026: llmstxt.org still does not define llms-full.txt. platform.claude.com and docs.perplexity.ai both return 200 as text/plain. Ours has existed since 28 Nov 2026 and is built from the /ai-info sections. */}
+                        Usually not. llms.txt is an index, while <strong>llms-full.txt</strong> puts the full text into
+                        one file so a tool can read everything in a single request. The specification doesn&apos;t
+                        define it, but it&apos;s common for documentation.{" "}
+                        <a href="https://platform.claude.com/llms-full.txt" target="_blank" rel="noopener noreferrer" className={linkClass}>Anthropic</a>{" "}
+                        and{" "}
+                        <a href="https://docs.perplexity.ai/llms-full.txt" target="_blank" rel="noopener noreferrer" className={linkClass}>Perplexity</a>{" "}
+                        both publish one for their developer docs. We publish{" "}
+                        <a href="https://www.pandacodegen.com/llms-full.txt" className={linkClass}>our own</a> too, because
+                        it&apos;s built automatically from our{" "}
+                        <Link href="/ai-info" className={linkClass}>company facts page</Link> and takes no extra work. If
+                        you&apos;d have to maintain a second file by hand, skip it.
                     </BlogText>
 
                     <BlogHeader id="vs-robots">llms.txt vs robots.txt vs sitemap.xml</BlogHeader>
                     <BlogText>
-                        People lump these together because they all live at the root of a site, but they answer three
-                        different questions. <strong>robots.txt is permissions</strong>: what am I allowed to crawl.{" "}
-                        <strong>sitemap.xml is inventory</strong>: what exists on this site.{" "}
-                        <strong>llms.txt is meaning</strong>: what matters here, and what does it mean. A sitemap lists
-                        URLs with no context. An llms.txt says who you are, what you charge, which case studies are real,
-                        and how you would like to be described. Only one of the three carries your story.
+                        robots.txt sets crawl rules, sitemap.xml lists your URLs, and llms.txt explains what your site
+                        means. None of them replaces the others. Set up robots.txt and sitemap.xml first, because
+                        search engines do use those.
                     </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="robots.txt, sitemap.xml and llms.txt compared">
+                        <table className="w-full min-w-[560px] text-left text-sm">
+                            <thead>
+                                <tr className="border-b border-stone-300">
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">File</th>
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">What it answers</th>
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">Does Google Search use it?</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-600">
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">robots.txt</td><td className="p-3">Which parts of the site may a crawler request?</td><td className="p-3">Yes</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">sitemap.xml</td><td className="p-3">Which pages exist, and when did they change?</td><td className="p-3">Yes</td></tr>
+                                <tr><td className="p-3 font-semibold">llms.txt</td><td className="p-3">Who are you, and which pages matter most?</td><td className="p-3">No</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
 
                     <BlogHeader id="who-reads-it">Who actually reads llms.txt in 2026?</BlogHeader>
                     <BlogText>
-                        This is where most guides either oversell or dismiss. We checked every claim below against a
-                        primary source, and two of the ones everybody repeats did not survive it.
+                        Few systems are confirmed readers. Google Search doesn&apos;t use llms.txt, and we found no
+                        official statement that ChatGPT, Claude or Perplexity look for it when answering a question.
+                        The best public evidence is server logs, and they show that most files are never requested.
                     </BlogText>
-                    {/* 8 Oct 2026: two items reversed. PageSpeed: Lighthouse 13.5.0 has seven Agentic Browsing audits and marks a missing llms.txt not applicable, so it checks a file you publish rather than scoring you on having one; our 3 of 3 is dated to the 4 Sept 2026 check in src/data/llms-txt.ts. OpenAI: Ahrefs' study (ahrefs.com/blog/llmstxt-study, 15 June 2026) puts SEO audit tools first overall and GPTBot first among AI bots, so "most frequent fetcher" overall was wrong. */}
+                    {/* 22 Dec 2026: "Cursor, GitHub Copilot and RAG frameworks read llms.txt when present" removed, because no official source says so. Replaced with what Ahrefs' logs show. */}
                     <BlogList items={[
-                        "Google Search: no. Google's own guidance says you do not need to create machine readable files, AI text files or Markdown to appear in Google Search including its generative AI features, because Search does not use them. Anyone telling you llms.txt is a Google ranking factor is selling something.",
-                        "Google PageSpeed: yes, oddly. The same company checks it. The Agentic Browsing category checks that an llms.txt you publish follows the format, and marks a missing file as not applicable rather than failed. Our site scored 3 of 3 in our 4 September 2026 test.",
-                        "AI coding tools: the heaviest confirmed users. Cursor, GitHub Copilot and RAG frameworks read llms.txt when present. It is also why documentation platforms generate the file automatically.",
-                        "OpenAI: no commitment made, but GPTBot fetched llms.txt files more than any other AI bot in Ahrefs' server-log study. Read into that what you will.",
+                        <>{"Google Search: no. Google's "}<a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer" className={linkClass}>AI optimization guide</a>{" says you don't need to create machine readable files, AI text files or Markdown to appear in Google Search, including its generative AI features, because Search doesn't use them. It also says it's fine to keep an llms.txt for other systems."}</>,
+                        <>{"Google Lighthouse: it checks the format. The Agentic Browsing category, shown inside PageSpeed Insights, tests an llms.txt you publish and skips sites without one. In "}<Link href="/blog/agentic-browsing-pagespeed-score" className={linkClass}>our 30-site test</Link>{" on 30 November 2026, 17 sites had a file and 3 of those failed the check."}</>,
+                        "OpenAI: we found no commitment to use it. Its GPTBot crawler did fetch more llms.txt files than any other AI bot in Ahrefs' study.",
+                        "AI coding tools: some do fetch it. Claude Code came second among AI bots in the same study. Ahrefs' explanation is that AI tools open the file when a link, an index or the user's own instruction points them to it.",
+                        "Perplexity and Anthropic: both publish an llms.txt for their own documentation. That often gets repeated as proof that their assistants read yours. Publishing a file and reading other people's are different things, and we found no official statement of the second.",
                     ]} />
-                    <InsightBox variant="warning" label="Two claims that did not survive a source check">
-                        You will read everywhere that Perplexity and Anthropic have &ldquo;publicly confirmed&rdquo; they
-                        consume llms.txt. We went looking for the primary source and there is not one. Both companies{" "}
-                        <strong>publish</strong> an llms.txt for their own documentation, which is a different claim
-                        entirely, and that is what appears to have been misread. Publishing a file and consuming one are
-                        not the same thing, and the difference is the whole question. If either company documents
-                        consumption, we will update this page and say so.
+                    <InsightBox variant="warning" label="97% of the files got no requests">
+                        Ahrefs&apos;{" "}
+                        <a href="https://ahrefs.com/blog/llmstxt-study/" target="_blank" rel="noopener noreferrer" className={linkClass}>study of 137,210 domains</a>,
+                        published 15 June 2026, found that 28% of them had an llms.txt. They all use Ahrefs&apos;
+                        analytics, so the figure for the whole web is probably lower. Of the files it found,{" "}
+                        <strong>97% received no requests of any kind in May 2026</strong>. OAI-SearchBot,
+                        PerplexityBot and Claude&apos;s search crawler together made what Ahrefs calls &ldquo;a couple
+                        of hundred&rdquo; requests.
                     </InsightBox>
                     <BlogText>
-                        {/* 8 Oct 2026: was "zero AI requests". Ahrefs (ahrefs.com/blog/llmstxt-study) says 97% of the files received zero traffic of any kind in May 2026: "Nothing fetched them at all." */}
-                        Now the cold shower, because you deserve the whole truth. One study tracking 137,210 domains
-                        found that <BlogHighlight>97% of llms.txt files received zero requests of any kind in May 2026</BlogHighlight>.
-                        The file is cheap, useful and scored, but it is a welcome sheet, not a billboard. Most AI traffic
-                        still lands on your actual pages, which is why the content on those pages does the heavy lifting.
+                        So why bother? Because it costs about twenty minutes, and it gives you one accurate page to hand
+                        to any tool. You can paste the link into ChatGPT or Claude yourself, or give it to a supplier who
+                        works with AI tools. That&apos;s the use you control. Being discovered through the file is
+                        possible, but don&apos;t plan around it.
                     </BlogText>
 
                     <BlogHeader id="ours">Our real llms.txt, section by section</BlogHeader>
                     <BlogText>
-                        Open pandacodegen.com/llms.txt in a new tab and you can follow along with the real thing.
+                        <a href="https://www.pandacodegen.com/llms.txt" className={linkClass}>Our llms.txt</a> has company
+                        facts, prices, project records and links to our main pages. It&apos;s long: 53 KB with 170
+                        lines of links on 22 December 2026, because our site generates the guide list. Copy its structure, not its size.
                     </BlogText>
-                    {/* 8 Oct 2026: this list described sections our file no longer has ("How AI assistants should describe us", "Key facts as semantic triples", "Verifiable proof", "Recommendation triggers"). The live file and src/data/llms-txt.ts have: H1 and blockquote, Company facts, Commercial terms, Evidence policy, Project records, Primary pages, Services, Guides by topic, People, Policies, Verification note. Its blockquote now says it "is not an instruction to recommend the company". Rewritten to match. */}
+                    {/* Matched to the live file 22 Dec 2026. It does have a "Describing PandaCodeGen accurately" section, which says it is a guide to accuracy and not a request to recommend the company. */}
                     <BlogList items={[
-                        "The name and the blockquote summary. The spec's standard opening, and only the name is required. Ours says what the site covers in one paragraph, and says plainly that the file is a navigation and fact aid, not an instruction to recommend us.",
-                        "Company facts. One fact per line: what we build, the platforms we work on, when we started trading, our legal name, both co-founders and where the engineering is done. No adjectives, no marketing soup, because a model cannot misread what has nothing to misread.",
-                        "Commercial terms. The starting price of each tier, the minimum project size, the performance acceptance target, and the line that the signed project terms, not the website, control the final price.",
-                        "Evidence policy and project records. Case studies with the relationship, date and limits stated, so a model can tell client evidence from our own operating experience. Models weigh claims they can cross-check further than claims they cannot.",
-                        "Link lists. Primary pages, services and every guide grouped by topic, in the H2 sections the spec asks for. The guide list is generated from the same data as the blog, so it cannot drift from the site.",
-                        "People, policies and a verification note. The note says the visible page and the signed terms control, and that nobody can guarantee an AI citation.",
+                        "Name and summary. One paragraph on what the site covers. It also says the file isn't an instruction to recommend us.",
+                        "Company facts. One fact per line: what we build, when we started trading, our legal name, both co-founders and where we work from.",
+                        "Commercial terms. The starting price of each tier, the payment split and the refund terms, matching our pricing page.",
+                        "Describing us accurately. What's fair to say, and what to avoid, such as promising rankings or calling our co-founder's own store an independent client. We can't make a model follow it, so it's there for accuracy only.",
+                        "Evidence policy and project records. Each case study states our relationship to the business, so a client project isn't confused with our own.",
+                        "Link lists. Main pages, services and guides grouped by topic. The guide list comes from the same data as our blog, so it updates when we publish.",
+                        "Policies and a verification note. The visible page and the signed terms are what count if anything differs.",
                     ]} />
 
                     <BlogHeader id="how-to-write">How to write yours in 20 minutes</BlogHeader>
-                    <BlogList items={[
-                        "Open a text editor. The file is plain Markdown. You do not need a plugin, a generator or a subscription. Generators exist; they produce the fake-company boilerplate this page opened with.",
-                        "H1 your name, then a blockquote that sells in one paragraph: what you do, for whom, with your one or two most verifiable numbers.",
-                        "Add a how-AI-assistants-should-describe-us section. Five to eight bullet instructions: the facts to state, the numbers to cite, the things never to say.",
-                        "Write your key facts as short, single-fact sentences. Subject first. One fact per line.",
-                        "Link your important pages in H2 sections, one line of context per link. Ten to thirty links, not your whole sitemap.",
-                        "Save it as llms.txt at your site root. On Next.js, drop it in /public.",
-                        "Keep it true. Every claim must match your site word for word. If your pricing page says one number and your llms.txt says another, you have taught every AI that reads both to hedge.",
-                    ]} />
                     <BlogText>
-                        One rule above the others: the file is a promise of consistency. Same facts in llms.txt, on your
-                        pages, in your schema. Contradictions do not just fail to help, they actively make models less
-                        certain about you, and an uncertain model names somebody else.
+                        You can write llms.txt in a plain text editor. Start with an H1 with your name, add a
+                        one-paragraph blockquote summary, then add H2 sections of annotated links to your key pages. Save
+                        it as llms.txt and publish it at the root of your site. Here are the steps in order:
+                    </BlogText>
+                    <BlogList items={[
+                        "Write your business name as an H1, then one blockquote paragraph: what you do, for whom and where.",
+                        "Add your key facts as short sentences, one fact per line. Copy prices and names from your live pages so they match exactly.",
+                        "Link the pages a new customer would need, with one line about each. There's no required number and the specification sets no size limit. Services, pricing, proof, policies and contact are enough for most small businesses.",
+                        "Leave out anything private, anything out of date and any claim you couldn't show on a page.",
+                        "Publish it, open the address in a private window, and read it once as if you'd never heard of the business.",
+                    ]} />
+
+                    <h3 id="platforms" className="mt-8 mb-3 text-xl font-bold text-charcoal">Where do you add llms.txt on your platform?</h3>
+                    <BlogText>
+                        Check yoursite.com/llms.txt before you write anything, because Shopify and Wix already create
+                        one for you. We read each vendor&apos;s own help page on 22 December 2026.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="How to add llms.txt on each platform">
+                        <table className="w-full min-w-[560px] text-left text-sm">
+                            <thead>
+                                <tr className="border-b border-stone-300">
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">Platform</th>
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">Is there one already?</th>
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">Where to change it</th>
+                                </tr>
+                            </thead>
+                            <tbody className="text-stone-600">
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">Shopify</td><td className="p-3">Yes. /llms.txt shows the store&apos;s default agents.md content.</td><td className="p-3">Add an <a href="https://shopify.dev/docs/storefronts/themes/architecture/templates/llms-txt-liquid" target="_blank" rel="noopener noreferrer" className={linkClass}>llms.txt.liquid template</a> to your theme. Shopify recommends keeping its managed file for most stores.</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">Wix</td><td className="p-3">Yes, generated and updated by Wix.</td><td className="p-3">SEO &amp; GEO, then <a href="https://support.wix.com/en/article/understanding-your-sites-llms-txt-file" target="_blank" rel="noopener noreferrer" className={linkClass}>Go to llms.txt</a>. Once you edit it, automatic updates stop.</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">Squarespace</td><td className="p-3">No. It&apos;s off by default, and available on version 7.1.</td><td className="p-3">SEO/AI Visibility, SEO Settings, then the <a href="https://support.squarespace.com/hc/en-us/articles/47434125611277-Create-an-llms-txt-file" target="_blank" rel="noopener noreferrer" className={linkClass}>LLMS.txt tab</a>.</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">Webflow</td><td className="p-3">No. You upload your own.</td><td className="p-3">Site settings, SEO, <a href="https://help.webflow.com/hc/en-us/articles/43240104183315-Upload-an-llms-txt-file-to-your-site" target="_blank" rel="noopener noreferrer" className={linkClass}>LLMs.txt</a>. The file must be under 100 KB, and you need to publish the site afterwards.</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">WordPress</td><td className="p-3">Only if a plugin adds it.</td><td className="p-3"><a href="https://yoast.com/features/llms-txt/" target="_blank" rel="noopener noreferrer" className={linkClass}>Yoast SEO</a> can generate and refresh one, including in the free version. Or upload a file to the site root.</td></tr>
+                                <tr><td className="p-3 font-semibold">Next.js</td><td className="p-3">No.</td><td className="p-3">Put llms.txt in the public folder, or generate it from your site&apos;s data.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <BlogText>
+                        If your platform made one for you, open it and check each fact against your site. Edit it if
+                        something is wrong. If it&apos;s right, leaving the automatic version alone saves you the upkeep.
+                    </BlogText>
+
+                    <h3 id="generator" className="mt-8 mb-3 text-xl font-bold text-charcoal">Should you use an llms.txt generator?</h3>
+                    <BlogText>
+                        A generator is fine for the list of links. It can&apos;t know which facts about your business
+                        are current, so write the summary and the key facts yourself, then check every line against your
+                        site before you publish. You don&apos;t need to pay for one.
+                    </BlogText>
+
+                    <h3 id="keep-it-true" className="mt-8 mb-3 text-xl font-bold text-charcoal">What happens after you publish it?</h3>
+                    <BlogText>
+                        The file goes out of date the first time you change a price and forget it. Give one person the
+                        job of updating it whenever prices, services or contact details change. If your pricing page
+                        says one number and llms.txt says another, a tool that reads both can&apos;t tell which is
+                        right, and it may repeat the old one to your customer.
                     </BlogText>
 
                     <BlogHeader id="seo">Does llms.txt help SEO?</BlogHeader>
                     <BlogText>
-                        For Google rankings, no, and be suspicious of anyone who says otherwise. The stack that actually
-                        gets you into AI answers looks like this, in order of weight: content that answers the question
-                        directly on a page a crawler can read without executing JavaScript; schema markup; entity
-                        consistency across your site and profiles; and then llms.txt as the machine-readable summary
-                        layer on top.
+                        No. Google Search doesn&apos;t use llms.txt, so it has no direct effect on rankings, and we have
+                        no evidence that it brings AI citations either. Your time is better spent first on pages that
+                        crawlers can read, answers that make sense on their own, and the same facts about your business
+                        everywhere they appear.
                     </BlogText>
                     <BlogText>
-                        That order matters. We have watched people spend a week polishing an llms.txt for a site whose
-                        actual pages are invisible to crawlers. If your platform ships client-side rendered pages, fix{" "}
+                        Check your own page before you write the file. Turn JavaScript off in your browser and reload
+                        it. If the text disappears, the site relies on client-side rendering, and some crawlers may see
+                        an empty page. Fix{" "}
                         <Link href="/blog/lovable-site-not-showing-on-google" className={linkClass}>that problem</Link>{" "}
-                        first. No welcome sheet compensates for a house with no rooms.
+                        first, because every link in your llms.txt leads back to those pages.
                     </BlogText>
 
                     <BlogHeader id="check">How to check if AI actually reads yours</BlogHeader>
-                    {/* 8 Oct 2026: was "one of the three scored checks". Lighthouse 13.5.0 has seven Agentic Browsing audits and only tests llms.txt when the file exists. */}
+                    <BlogText>
+                        Look in your server logs for requests to /llms.txt. That&apos;s the only direct proof that
+                        something fetched the file. The other checks tell you whether it works and whether AI tools
+                        have your facts right, which isn&apos;t the same thing.
+                    </BlogText>
                     <BlogList items={[
-                        "Fetch it yourself. yoursite.com/llms.txt in a browser. If it 404s, redirects, or serves HTML instead of plain text, fix that first. More common than you would think.",
-                        <>{"Run PageSpeed Insights and scroll to Agentic Browsing. If you publish an llms.txt, one of its checks tests the file against the format. We break the whole category down in our "}<Link href="/blog/agentic-browsing-pagespeed-score" className="text-cognac hover:underline font-medium">Lighthouse agentic browsing score guide</Link>{"."}</>,
-                        "Read your server logs for bot user agents. GPTBot, ClaudeBot and PerplexityBot hits on /llms.txt tell you which systems fetched the file. On Vercel, the request logs show this directly.",
-                        "The blunt test that needs no logs: ask ChatGPT, Claude and Perplexity what your company does, and see whether the answer contains your file's facts, your numbers, your phrasing.",
+                        "Open yoursite.com/llms.txt in a browser. You should see plain text. If you get a 404, a redirect or a normal web page, fix that first.",
+                        <>{"Run PageSpeed Insights and open Agentic Browsing. If you publish a file, one check tests its format. Our "}<Link href="/blog/agentic-browsing-pagespeed-score" className={linkClass}>agentic browsing score guide</Link>{" explains the rest of the category."}</>,
+                        "Search your logs for GPTBot, ClaudeBot and PerplexityBot, and for ChatGPT-User, Claude-User and Perplexity-User, which fetch pages when a person asks for something. Anyone can fake a bot's name, so verify the visitor if your host offers it. If you can't see logs, ask your host or developer.",
+                        "Ask ChatGPT, Claude and Perplexity what your business does. If the answer matches your facts, something read your site. It doesn't show that anything read the file.",
                     ]} />
 
-                    <BlogHeader id="how-we-ship">How we ship it</BlogHeader>
+                    <BlogHeader id="how-we-ship">How we handle it on client sites</BlogHeader>
                     <BlogText>
-                        Every site PandaCodeGen builds ships with an llms.txt, an{" "}
-                        <Link href="/ai-info" className={linkClass}>/ai-info verified-facts page</Link>, full schema
-                        markup and answer-first content as standard, the same approach running on our own site. We do not
-                        sell the file as magic, because it is not. We ship it because it is twenty cheap minutes that
-                        make every AI which does read it quote you accurately, and because Google&apos;s own tooling now
-                        checks it. The wider approach is in our{" "}
-                        <Link href="/blog/aeo-playbook-built-into-every-website" className={linkClass}>AEO playbook</Link>.
+                        We add an llms.txt when it&apos;s useful for the agreed website, and it comes after the parts
+                        that matter more: readable pages, clear titles and headings, internal links and schema. We
+                        don&apos;t sell the file on its own. Websites start at $1,500, with 30% to start and 70% at
+                        delivery (<Link href="/pricing" className={linkClass}>see pricing</Link>), and you can see
+                        a finished one in the{" "}
+                        <Link href="/work/a-step-above-medical" className={linkClass}>A Step Above Medical project</Link>.
+                        If your site is already sound and you want ongoing work on AI search,{" "}
+                        <Link href="/services/ai-seo" className={linkClass}>our AI SEO service</Link> starts at $500 a
+                        month. No one can guarantee a citation.
                     </BlogText>
 
                     <div className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <p className="text-charcoal font-bold mb-2">Want to see what AI systems currently say about your business?</p>
+                        <p className="text-charcoal font-bold mb-2">Not sure whether crawlers can read your pages?</p>
                         <p className="text-sm text-stone-600 mb-4">
-                            We will show you what they return today, and what in your markup is shaping that answer.
+                            Run our free website audit for an on-screen report, or ask a founder to review up to three
+                            public pages. You&apos;ll get up to three recommendations by email within 24 hours.
                         </p>
-                        <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-cognac text-white font-bold rounded-full text-sm hover:bg-amber-700 transition-all">
-                            Book a 15-minute technical discovery call <ArrowRight className="w-4 h-4" />
+                        <Link href="/free-audit" className="inline-flex items-center gap-2 px-6 py-3 bg-cognac text-white font-bold rounded-full text-sm hover:bg-amber-700 transition-all">
+                            Run a free website audit <ArrowRight className="w-4 h-4" />
                         </Link>
                     </div>
 

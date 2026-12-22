@@ -1454,3 +1454,13 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Held: actually removing the 78 KB of unused JavaScript and publishing a before and after (code work, not copy).
 - Second opinion on the edited page (tothbot, 22 Dec): applied free audit as the button and the call as the second link, "stop tuning" softened to field data and retesting, clearer server-wait test, test-by-region line restored, clearer table link. Kept: the A Step Above Medical result (named client with an approved case study, one run each already stated).
 - Watch: 5 Jan and 19 Jan 2027.
+
+## 2026-12-22 what-is-llms-txt (tothbot review, all six checks plus reasoning checks; title frozen)
+
+- Before (last 90 days): 40 impressions, 0 clicks, position 2.7, no US impressions, queries hidden. Indexed, last crawled 14 Sep. seodata US: llms txt 2,900; llms.txt generator 260; llms.txt example 30.
+- Re-checked 22 Dec: llmstxt.org v2.1; Google's AI optimization guide; Ahrefs' 137,210-domain study (15 June 2026); Lighthouse llms-txt audit source; the Anthropic and Perplexity files (200, plain text); Shopify, Wix, Squarespace, Webflow and Yoast help pages. Measured: our homepage 377,738 bytes of HTML, llms.txt 53,031 bytes with 170 link lines, llms-full.txt 39,846 bytes.
+- Errors fixed: said we have no llms-full.txt (we do, since 28 Nov); said every build ships with llms.txt (it's by scope); "Cursor, GitHub Copilot and RAG frameworks read llms.txt" (no official source found, removed); "ten to thirty links" (the specification sets no number, and ours has far more); minimum project size (we have none); "makes accurate citations more likely" (no evidence).
+- Changed: new "Do I need an llms.txt file?"; copyable example file; robots.txt, sitemap.xml and llms.txt table; platform table (Shopify and Wix create one already); generator, llms-full.txt and after-publishing sections; "so why bother?" next to the 97% figure, with Ahrefs' sample limit; every section and FAQ answer-first, one FAQ added; ending matches the offer, free audit is the main button.
+- Held: full versus short file test with ten questions (needs the owner's OK for paid API use); 30-day log count of requests to both files.
+- Second opinion on the edited page (tothbot, 22 Dec, main text pasted, tables and FAQs summarised): small fixes first. Applied: what the 97% covers, "harmless" removed, bot names in the Ahrefs box, what to do with an auto-made file. Its wording for the coding-tools line had no source, so the line now cites Ahrefs. Links it asked to restore were already on the page.
+- Watch: 5 Jan and 19 Jan 2027.
