@@ -1,7 +1,7 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { CircleDollarSign, FileSearch, Gauge, ShieldCheck } from "@/components/ui/EditorialIcons";
+import { FileSearch } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-19",
-        modifiedTime: "2026-12-05T00:00:00-06:00",
+        modifiedTime: "2026-12-22T00:00:00-06:00",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/shopify-app-costs-real-monthly-bill")],
@@ -107,7 +107,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-19",
-            dateModified: "2026-12-05T00:00:00-06:00",
+            dateModified: "2026-12-22T00:00:00-06:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -122,8 +122,8 @@ const articleSchema = {
             publisher: { "@id": "https://www.pandacodegen.com/#organization" },
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Shopify",
-            wordCount: 4264,
-            timeRequired: "PT20M",
+            wordCount: 3000,
+            timeRequired: "PT11M",
             about: [
                 { "@type": "Thing", name: "Shopify app costs" },
                 { "@type": "Thing", name: "Software subscription auditing" },
@@ -144,7 +144,7 @@ const articleSchema = {
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             datePublished: "2026-03-19",
-            dateModified: "2026-12-05T00:00:00-06:00",
+            dateModified: "2026-12-22T00:00:00-06:00",
             inLanguage: "en-US",
         },
         {
@@ -245,20 +245,20 @@ export default function ShopifyAppCostsPage() {
                             Shopify App Costs in 2026: <span className="italic text-cognac">Audit the Real Bill</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Published entry prices for the apps Shopify stores most often run go from $0 to about
-                            $150 a month each: Gorgias Starter $10, Judge.me Awesome $15, Smile Essential $15, PageFly
+                            Published entry-plan prices for the apps Shopify stores most often run go from $0 to about
+                            $150 a month each: Gorgias Starter $10, Judge.me Awesome $15, Smile Essential $15, Okendo Essential $19, PageFly
                             Builder $24, Vitals Starter $29.99, Loox Convert $49.99, and Recharge Starter $149 plus
                             1.5% and 20&cent; per transaction. Every figure comes from the vendor&apos;s own Shopify App
                             Store listing or pricing page, last checked December 5, 2026, and each is linked in the table below.
                             To total your own stack, use the{" "}
                             <a href="#app-bill-calculator" className={sourceLinkClass}>app bill calculator</a>.
-                            Your actual bill isn&apos;t the sum of those numbers. It&apos;s Shopify-billed subscriptions,
-                            usage charges, externally billed services and the operational dependencies each app creates.
+                            Your real bill is usually higher than those prices added up, because many apps also charge
+                            for usage and some bill you outside Shopify.
                         </p>
                         <p className="mt-3 leading-relaxed text-stone-600">
-                            Building your own app is a different bill: Shopify mobile app builders publish{" "}
-                            {money(SHOPNEY_ENTRY)} to {money(APPMAKER_ENTRY)} a month on their entry plans. See{" "}
-                            <a href="#build-an-app" className={sourceLinkClass}>what it costs to build a Shopify app</a>.
+                            A mobile app for your store costs more: the builders we checked start at{" "}
+                            {money(SHOPNEY_ENTRY)} to {money(APPMAKER_ENTRY)} a month. See{" "}
+                            <a href="#build-an-app" className={sourceLinkClass}>mobile app and development costs</a>.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             App prices rechecked October 4 and December 5, 2026; Shopify&apos;s billing pages October 4, 2026. Mobile app builder prices and Shopify&apos;s developer fees read December 5, 2026.
@@ -269,198 +269,22 @@ export default function ShopifyAppCostsPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="shopify-app-costs-real-monthly-bill" published="2026-03-19" readTime="9 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="shopify-app-costs-real-monthly-bill" published="2026-03-19" readTime="11 min read" />
 
+                    <BlogHeader id="quick-answers">Quick answers</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>How does Shopify app billing work?</strong> Most app charges are added to your Shopify bill. Each app has its own 30-day cycle, and some vendors bill you separately. <a href="#how-app-pricing-works" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">See how app pricing works</a>.</li>
+                        <li><strong>What does a subscription app cost?</strong> Recharge Starter is $149 a month plus 1.5% and 20&cent; per transaction. Bold Launch is $24.99 a month plus 2%.</li>
+                        <li><strong>What does a mobile app for my store cost?</strong> Builders&apos; entry plans run from $149 to $999 a month, plus $99 a year to Apple and $25 once to Google. <a href="#build-an-app" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">See mobile app and development costs</a>.</li>
+                        <li><strong>Does uninstalling an app stop the charges?</strong> For apps billed through Shopify, yes, though you may still pay for the current cycle. Apps that bill you directly have to be cancelled with the vendor. <a href="#cut-your-app-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">See how to cut the bill</a>.</li>
+                    </ul>
+
+                    <BlogHeader id="published-prices">Shopify app prices, checked {asOf("shopify-app-price-klaviyo")}</BlogHeader>
                     <BlogText>
-                        Three r/shopify voices on the app bill, in their own words: a six-year merchant whose apps are a third of the bill, a reply on what replacing an app with custom work costs, and a one-line test for keeping any app. Each is linked so you can read the full thread.
-                    </BlogText>
-                    <BlogQuote>
-                        I have been on Shopify for 6 years and my store does very well. Every month when I look at my bill over 1/3 of it is app charges. I want to do this, oh I need an app, I want to do that I need an app. The recurring monthly costs suck. Anyone feel this way?
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/merchantMedic</strong> · r/shopify · Feb 18, 2026 · 85 upvotes, 199 comments · <a href="https://www.reddit.com/r/shopify/comments/1r857c6/app_fatigue_im_tired/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-                    <BlogQuote>
-                        How long is the question. Sometimes our devs quote $5000+ and the app does the same job for $15 a month that&apos;s 28 years to break even lol
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/EpicRageGuy</strong> · r/shopify · Feb 18, 2026 · 32 upvotes · replying to “why not work with a dev and get the custom work done to get rid of the apps?” · <a href="https://www.reddit.com/r/shopify/comments/1r857c6/app_fatigue_im_tired/o62wfef/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-                    <BlogQuote>
-                        If you can&apos;t directly measure ROI with them (conversions or time saving)you probably don&apos;t need them.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/ThePracticalDad</strong> · r/shopify · Apr 16, 2026 · 11 upvotes · <a href="https://www.reddit.com/r/shopify/comments/1snbsz9/how_do_you_decide_which_paid_shopify_apps_are/ogkqa8s/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">How to work out your real monthly app bill</h2>
-                        <p className="mb-4 leading-relaxed text-stone-700">
-                            Your real app bill is four separate charge streams plus whatever vendors bill you outside
-                            Shopify, so adding up the App Store list prices won&apos;t give you the number. Recurring
-                            charges, usage-based charges, per-transaction percentages and one-off charges each behave
-                            differently as the store grows, and the externally billed ones don&apos;t appear on your
-                            Shopify invoice at all. Build the register from real bills before you touch anything. Our own terms, so you can check them against any quote: from $1,500 at a fixed price agreed before we start, no minimum project size, and the code, design files and accounts are yours at the end.
-                        </p>
-                        <BlogList
-                            items={[
-                                "Export actual Shopify bills and vendor invoices before comparing public list prices.",
-                                "Separate the charges out: what recurs, what's usage-based, what's per transaction, what's one-off, plus tax and currency conversion.",
-                                "Map the workflows, data and theme code attached to each app before uninstalling it.",
-                                "Measure app value and performance impact by route, device and reporting period.",
-                                "Replace or rebuild only when the accepted requirements and total cost support the decision.",
-                            ]}
-                        />
-                    </section>
-
-                    <h2 className="mt-12 mb-3 text-2xl font-bold text-charcoal">Three questions to ask of every app on the list</h2>
-                    <p className="mb-2 leading-relaxed text-stone-700">
-                        Price alone doesn&apos;t decide whether an app stays. A $15 app loading a script on every route
-                        can cost more than a $99 one that loads on two, and an app that holds data you can&apos;t
-                        export costs the most of all when you try to leave. Ask all three questions of each app before you rank them
-                        by invoice line.
-                    </p>
-                    <div className="my-8 grid gap-4 sm:grid-cols-3">
-                        {[
-                            { icon: CircleDollarSign, title: "Money", body: "What you paid, what it's billed on, and what renews." },
-                            { icon: Gauge, title: "Experience", body: "Field Core Web Vitals, script work, route coverage and feature use." },
-                            { icon: ShieldCheck, title: "Dependency", body: "What breaks if you remove it, and whether you get your data back." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-11 w-11 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <BlogHeader>1. Build the invoice register</BlogHeader>
-                    <BlogText>
-                        Start with twelve months of Shopify bills, card statements and vendor invoices. Record the app,
-                        account owner, billing channel, currency, tax, interval, base fee, metered unit, overage and
-                        renewal date. A public App Store price isn&apos;t evidence of what your store paid.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Separate subscription, usage, transaction and one-time charges.",
-                            "Match each charge to the installed app, sales channel or external vendor account.",
-                            "Record promotional, legacy, annual and negotiated terms without converting them into a false list-price comparison.",
-                            "Reconcile refunds, credits and pending charges to the period in which they apply.",
-                            "Assign a business owner and a technical owner to every active service.",
-                        ]}
-                    />
-
-                    <BlogHeader id="charge-types">2. Know which of the four charge types you&apos;re looking at</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Shopify groups app charges on your bill into four types: subscription charges for recurring
-                            use of an app, app usage charges that vary with how much you use it, one-time app purchases
-                            for a specific service or feature, and application credits issued on downgrades and certain
-                            other conditions. On the developer side, Shopify App Pricing supports recurring charges (for
-                            example $10 a month or $100 a year), usage-based pricing using fixed, graduated or volume
-                            structures, and combined plans that pair the two.
-                        </BlogText>
-                    </div>
-                    <BlogText>
-                        One line confuses more merchants than the rest of the invoice combined, and it isn&apos;t an app
-                        at all. Your Shopify bill carries the <strong>platform subscription for the store itself</strong>
-                        {" "}alongside the four app charge types above. If a charge appears that you can&apos;t match to
-                        anything in the register, check the plan line before hunting for a rogue app subscription. That
-                        amount also moves when you switch between monthly and annual billing, or when a trial or an
-                        introductory discount ends, which is usually what&apos;s happened when a familiar bill changes size
-                        without anyone installing anything. Match every line to either the platform plan or a named app
-                        before drawing conclusions, because an audit that files the plan fee under app spend will go
-                        looking for savings that were never there.
+                        These are the published prices of 15 apps many stores run, taken from each vendor&apos;s own App Store listing or pricing page. An expensive bill is rarely one expensive app. It usually comes from several apps added one at a time.
                     </BlogText>
                     <BlogText>
-                        Usage meters are limited to five active meters per plan and six pricing tiers per meter, they
-                        bill monthly, and on Shopify App Pricing usage caps are not currently supported, which is why a
-                        usage-metered app can produce a bill nobody budgeted for. Apps that still bill through
-                        Shopify&apos;s older Billing API can include a spending limit, and Shopify shows it under{" "}
-                        <strong>Settings &rarr; Apps</strong>, in each app&apos;s Billing and usage charges section.
-                        You can raise that limit in your admin but not lower it; to lower it, Shopify says to contact
-                        the app developer. Checked August 2 and October 4, 2026 against{" "}
-                        <a href="https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice/apps" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Shopify&apos;s guide to app charges on your bills</a>,{" "}
-                        <a href="https://shopify.dev/docs/apps/launch/billing/shopify-app-pricing" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Shopify App Pricing</a>{" "}
-                        and{" "}
-                        <a href="https://help.shopify.com/en/manual/apps/managing-apps#increase-app-spending-limits" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Shopify&apos;s guide to managing apps</a>.
-                    </BlogText>
-
-                    <h3 id="how-app-pricing-works" className="mt-10 mb-4 text-2xl font-bold text-charcoal">How Shopify app pricing works</h3>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Shopify apps charge in one of six ways: a free plan, a flat monthly or yearly fee, usage-based
-                            pricing, a flat fee plus usage, a fee plus a share of each transaction, or a one-time purchase.
-                            Shopify requires App Store apps to use its billing, so app charges normally land on your
-                            Shopify invoice, although some vendors also bill for their own services outside Shopify. Each
-                            app runs its own 30-day billing cycle, and Shopify adds what it owes to your next 30-day
-                            Shopify bill, so a usage charge from one app cycle can be split across two Shopify bills.
-                            Browsing the App Store is free and many apps are free to install. What you pay depends on the
-                            plan you approve in each app.
-                        </BlogText>
-                    </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
-                            <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Pricing model</th><th className="p-4">How it&apos;s billed</th><th className="p-4">Example, checked October 4, 2026</th><th className="p-4">What to check</th></tr>
-                            </thead>
-                            <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Free plan</td><td className="p-4">Nothing, up to a limit</td><td className="p-4">Judge.me Forever Free; Klaviyo free to 250 email contacts</td><td className="p-4">The limit that moves you onto a paid tier</td></tr>
-                                <tr><td className="p-4 font-bold">Flat recurring fee</td><td className="p-4">Fixed charge every 30 days, or yearly at a discount</td><td className="p-4">Shogun Build $39/mo, or $31/mo billed yearly</td><td className="p-4">Whether you&apos;re on monthly or annual billing</td></tr>
-                                <tr><td className="p-4 font-bold">Usage-based</td><td className="p-4">Varies with use over the app&apos;s 30-day cycle</td><td className="p-4">Postscript Starter: $49/mo minimum spend, then $0.009 per SMS</td><td className="p-4">The spending limit and current usage in Settings &rarr; Apps</td></tr>
-                                <tr><td className="p-4 font-bold">Flat fee plus usage</td><td className="p-4">Both, on the same bill</td><td className="p-4">Loox Convert $49.99/mo with 300 orders, then $50 per extra 300</td><td className="p-4">How close your volume runs to the next band</td></tr>
-                                <tr><td className="p-4 font-bold">Fee plus a share of transactions</td><td className="p-4">Platform fee plus a percentage of what the app processes</td><td className="p-4">Recharge Starter $149/mo plus 1.5% and 20&cent;; Bold Launch $24.99/mo plus 2%</td><td className="p-4">The percentage against your own subscription revenue</td></tr>
-                                <tr><td className="p-4 font-bold">One-time purchase</td><td className="p-4">A single charge on its own invoice, not your regular bill</td><td className="p-4">A one-off service such as moving data between platforms</td><td className="p-4">The separate invoice</td></tr>
-                                <tr><td className="p-4 font-bold">Billed outside Shopify</td><td className="p-4">Charged by the vendor directly, never on the Shopify bill</td><td className="p-4">Attentive, Klaviyo, Yotpo and Recharge listings say charges may be billed separately</td><td className="p-4">Card statements and the vendor&apos;s own account</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <BlogText>
-                        A few billing rules from{" "}
-                        <a href="https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice/apps" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Shopify&apos;s app charges guide</a>{" "}
-                        explain most of the surprises, read October 4, 2026:
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "An app can have only one active recurring charge, so changing plans means approving a new charge that replaces the old one.",
-                            "Upgrading mid-cycle is prorated. Shopify's own example: on a $5 plan, upgrading to a $15 plan on day 15 of 30 costs $5 + ($15 - $5) x 15/30 = $10 for that cycle.",
-                            "Downgrading mid-cycle earns an application credit for the difference, which you can spend on future app charges.",
-                            "Charges start when you approve the plan, so uninstalling a few days after installing can still leave a charge on your next bill.",
-                            "Refunds for app charges are the app developer's decision, even when the charge appears on your Shopify bill. Shopify says it can't guarantee them.",
-                            "Free trials are set per plan. On October 4, 2026 the listings in our table showed trials from 7 days (Gorgias, Vitals, Tidio) to 60 days (Recharge Starter), and every App Store listing we checked said its charges are billed in USD.",
-                        ]}
-                    />
-
-                    <BlogHeader>3. Find charges outside Shopify</BlogHeader>
-                    <BlogText>
-                        Shopify states that some third-party apps bill outside Shopify and those charges don&apos;t
-                        appear on the Shopify bill. Check card and bank records, team email, password management and
-                        procurement systems. Confirm which workspace and subscription it is before anyone cancels it. Once you have the
-                        full list,{" "}
-                        <Link href="/blog/build-vs-buy-software-2026-cost-comparison" className={sourceLinkClass}>our build-or-buy cost test</Link>{" "}
-                        is the next step for any tool you are thinking of replacing.
-                    </BlogText>
-                    <InsightBox variant="info" label="What uninstalling does and doesn't cancel">
-                        Shopify&apos;s own documentation states: &ldquo;Uninstalling a paid app cancels future recurring
-                        charges, but you might still be billed for the current billing cycle.&rdquo; On externally billed
-                        apps it&apos;s explicit: &ldquo;Uninstalling the app from your Shopify admin doesn&apos;t cancel
-                        external charges.&rdquo; Cancel those in the vendor&apos;s own account, confirm the cancellation
-                        in writing, and if you want the current cycle refunded, Shopify says to contact the app developer
-                        before uninstalling. Read from <a href="https://help.shopify.com/en/manual/apps/uninstalling-apps" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Shopify&apos;s uninstalling-apps documentation</a> on August 2, 2026 and unchanged on October 4, 2026.
-                    </InsightBox>
-
-                    <BlogHeader id="published-prices">What the common apps publish, checked {asOf("shopify-app-price-klaviyo")}</BlogHeader>
-                    <BlogText>
-                        An expensive app bill is rarely one expensive app. It&apos;s a stack that grew one decision at a
-                        time. Below is the published entry price for a common set of them, taken from
-                        each vendor&apos;s own Shopify App Store listing or pricing page on August 2, 2026. We rechecked every
-                        row on October 4, 2026. Fourteen prices were unchanged. Okendo&apos;s row changed: its pricing page
-                        now shows a price for each order band, where our August row said it published none. A few other
-                        rows gained detail. We read the listings again on October 19, 2026 and found no price
-                        changes. On December 5, 2026 we read every row again, opening the pages that load their prices
-                        by script in a browser. Recharge Starter rose from $99 plus 1.49% and 19&cent; to $149 plus 1.5%
-                        and 20&cent; per transaction. Vitals replaced its single plan and usage fees with plans set by
-                        order count. Tidio now sells its plans by conversation quota, with a separate Lyro AI
-                        track, and Growth&apos;s lowest monthly price is $49, where on October 4 it was $59. Okendo&apos;s
-                        own pricing page now shows only custom-priced bundles, so its row comes from its App Store
-                        listing, which no longer shows the $499 plan for up to 10,000 orders. Prices move, so recheck before you budget, and record what your
-                        store paid, not the list price.
-                        We log vendor price movements in our{" "}
-                        <Link href="/blog/saas-price-increases-2026-tracker" className={sourceLinkClass}>running log of software price changes</Link>.
+                        Prices move. Between October 4 and December 5, 2026, Recharge Starter rose from $99 plus 1.49% and 19&cent; to $149 plus 1.5% and 20&cent; per transaction, and Vitals replaced its single plan with plans set by order count. We log changes like these in our <Link href="/blog/saas-price-increases-2026-tracker" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">list of software price changes</Link>.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
@@ -487,12 +311,10 @@ export default function ShopifyAppCostsPage() {
                         </table>
                     </div>
                     <BlogText>
-                        Two patterns count for more than any one figure. Volume-metered pricing means the bill moves
-                        with your list size, order count or message volume instead of staying flat, so a tier that fits
-                        in January can be the wrong tier by November. And a platform fee plus a percentage of subscription
-                        revenue is two charges, not one: Recharge Starter publishes $149 a month plus 1.5% and 20&cent;
-                        per transaction, Bold Launch publishes $24.99 a month plus 2%. Model the percentage against your
-                        own subscription revenue before comparing it with a flat monthly fee.
+                        <strong>Some apps charge more as you grow.</strong> A plan that fits in January can be the wrong one by November if the price follows your email list, orders or messages.
+                    </BlogText>
+                    <BlogText>
+                        <strong>Subscription apps usually charge twice.</strong> Recharge Starter is $149 a month plus 1.5% and 20&cent; per transaction, and Bold Launch is $24.99 a month plus 2%. Work out the percentage on your own subscription sales before you compare either with a flat fee.
                     </BlogText>
                     {/* 19 Oct 2026: an illustrative bill built from the published prices above, so a
                         reader can see how fixed fees, percentages and per-transaction charges add up.
@@ -521,15 +343,13 @@ export default function ShopifyAppCostsPage() {
                         </table>
                     </div>
                     <BlogText>
-                        Three things stand out. First, the subscription app is the largest line, and much of it is
+                        The subscription app is the largest line, and much of it is
                         the percentage: {usd(RECHARGE_VARIABLE)} of Recharge&apos;s {usd(RECHARGE_TOTAL)} comes from the{" "}
                         {amount(RECHARGE, "starterPercent")}% and {Math.round(amount(RECHARGE, "starterPerTransaction") * 100)}&cent; per renewal, so that line grows every time subscription sales do while the others
-                        stay flat. Second, because this store uses Shopify Payments, Shopify charges it no additional
+                        stay flat. Because this store uses Shopify Payments, Shopify charges it no additional
                         third-party transaction fee. Card processing fees still apply either way. Run the same store on a
                         third-party gateway on the Basic plan and Shopify adds {THIRD_PARTY_FEE_BASIC}% of{" "}
-                        {money(STORE.sales)}, another {usd(STORE.sales * THIRD_PARTY_FEE_BASIC / 100)} a month, before the gateway&apos;s own fee. Third, check
-                        for overlap: if a theme feature or another app already does a job one of these apps is paid
-                        for, you are paying for it twice.
+                        {money(STORE.sales)}, another {usd(STORE.sales * THIRD_PARTY_FEE_BASIC / 100)} a month, before the gateway&apos;s own fee.
                     </BlogText>
                     {/* 5 Dec 2026: the linkable asset tothbot suggested. Same engine and prices as the worked example. */}
                     <BlogHeader id="app-bill-calculator">Shopify app bill calculator</BlogHeader>
@@ -548,25 +368,9 @@ export default function ShopifyAppCostsPage() {
                         published plan that fits. A plan sold at a starting price, such as Yotpo&apos;s or PageFly
                         Builder, is marked, because the vendor doesn&apos;t publish the steps. Attentive and the largest
                         Klaviyo, Okendo and Vitals tiers have no published price, so they stay out of the total until you
-                        type in what you pay. Copy the breakdown into the invoice register from step 1 and compare it with
-                        your real Shopify bill.
+                        type in what you pay. Then compare the result with your real Shopify bill.
                     </BlogText>
 
-                    <BlogText>
-                        When you weigh replacing an app with something you own, compare like with like: the yearly
-                        cost of the app against the one-time cost of building the replacement plus what it takes to
-                        maintain it over the time you plan to keep it, and only after confirming the replacement keeps
-                        every workflow your team relies on. A cheaper line on the invoice that drops a workflow is not
-                        a saving.
-                    </BlogText>
-                    <InsightBox variant="info" label="Two costs, not one">
-                        A page builder or theme extension has a monthly price and, depending on how it&apos;s built and
-                        which routes it loads on, a page-weight cost. The invoice is easy to find; the second cost only
-                        shows up when you measure your own storefront before and after. The performance section below
-                        covers how to test that on your store instead of assuming it, and{" "}
-                        <Link href="/blog/shopify-store-speed-optimization" className={sourceLinkClass}>our Shopify store speed guide</Link>{" "}
-                        works through the fixes once you know which app is responsible.
-                    </InsightBox>
 
                     <BlogHeader id="what-shopify-takes">How much does Shopify take from a $100 sale?</BlogHeader>
                     <div data-speakable="true">
@@ -582,11 +386,10 @@ export default function ShopifyAppCostsPage() {
                         </BlogText>
                     </div>
                     <BlogText>
-                        The two get blended into one percentage, which is why a quoted figure rarely matches your
-                        payout. The card rate mostly leaves Shopify and goes to the card
-                        networks and the acquirer. The third-party fee is Shopify charging you for not using its own
-                        processor. Only the second one is a lever you control by switching, and on Basic it is worth 2% of
-                        every order.
+                        These are two separate fees. The card rate pays for processing the card. The third-party fee
+                        is what Shopify charges when you don&apos;t use its own processor, and you can avoid it by
+                        switching to Shopify Payments where it&apos;s offered. On Basic that is 2% of every order, which
+                        can be a large cost next to your apps, so check it when you check the app bill.
                     </BlogText>
                     <InsightBox variant="warning" label="Don't trust a card rate you read in an article, including this one">
                         Shopify quotes card processing rates per country, and shopify.com/pricing geo-redirects. In our August 2, 2026 test from outside the US, the request landed on a regional pricing page where the card-rate
@@ -595,19 +398,13 @@ export default function ShopifyAppCostsPage() {
                         country&apos;s Shopify pricing page, or the Payments section of your admin, and read the rate that
                         applies to your store and plan.
                     </InsightBox>
-                    <BlogText>
-                        This belongs in the audit above. A gateway you kept for one legacy reason may be costing you a
-                        percentage of revenue that dwarfs every app on your invoice, and it&apos;ll never show up in the
-                        app charges you&apos;ve been reconciling. Put the payment line in the same register as the apps.
-                    </BlogText>
-
 
                     {/* 5 Dec 2026: what building an app costs. Search Console, 6 Sep to 5 Dec 2026: 523 of the
                         page's 1,021 query impressions asked about building an app or a mobile app ("shopify
                         mobile app pricing" alone 263), which the page didn't answer. Every price is in
                         spec-facts.json, read from the company's own page. PandaCodeGen doesn't sell custom
                         Shopify apps or store mobile apps, so this section quotes no price of ours. */}
-                    <BlogHeader id="build-an-app">What does it cost to build a Shopify app?</BlogHeader>
+                    <BlogHeader id="build-an-app">Shopify mobile app pricing and development cost</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
                             It depends on which kind of app you mean. A mobile app for your store, made with a builder
@@ -618,6 +415,7 @@ export default function ShopifyAppCostsPage() {
                             and you keep all of your first $1,000,000 in app revenue.
                         </BlogText>
                     </div>
+                    <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Shopify mobile app builder pricing and store fees</h3>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
@@ -634,163 +432,180 @@ export default function ShopifyAppCostsPage() {
                     <BlogText>
                         Turn the builder prices into yearly figures before you compare them with anything else.
                         Shopney&apos;s entry plan is {money(SHOPNEY_ENTRY * 12)} a year billed monthly, and Appmaker&apos;s is{" "}
-                        {money(APPMAKER_ENTRY * 12)} a year before its {amount("shopify-mobile-app-price-appmaker", "growthPercent")}% of in-app sales. Either one sits on top of your
-                        Shopify plan and the apps in the table further up, so put it in the same register.
+                        {money(APPMAKER_ENTRY * 12)} a year before its {amount("shopify-mobile-app-price-appmaker", "growthPercent")}% of in-app sales. Either one is on top of your
+                        Shopify plan and your other apps.
                     </BlogText>
+                    <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">What a custom Shopify app costs</h3>
                     <BlogText>
-                        A custom app for one store is what Shopify calls custom distribution: it installs on a single
-                        store, on several stores in the same Shopify Plus organization, or on development stores.
-                        Shopify&apos;s{" "}
-                        <a href="https://shopify.dev/docs/apps/launch/distribution/revenue-share" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>revenue share page</a>{" "}
-                        says registration isn&apos;t required for it, and{" "}
-                        <a href="https://shopify.dev/docs/apps/launch/distribution" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>the distribution page</a>{" "}
-                        says it can&apos;t charge merchants through Shopify&apos;s app billing, so the whole cost is the
-                        developer&apos;s quote and the upkeep after launch. Check the App Store first: inventory, ERP and
-                        CRM connectors are already listed there, and the Reddit reply near the top of this page puts the
-                        trade-off in numbers, a $5,000-plus quote against a $15-a-month app.
+                        A custom app is built for one store, or for several stores in the same Shopify Plus organization. It needs no App Store registration, and <a href="https://shopify.dev/docs/apps/launch/distribution" target="_blank" rel="noopener noreferrer" className="text-cognac underline">it can&apos;t charge you through Shopify</a>, so you pay the developer directly. There&apos;s no published price to compare, because the quote depends on:
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>What the app has to do.</strong> One automatic task is a much smaller job than an app with its own screens, users and reports.</li>
+                        <li><strong>What it connects to.</strong> Each outside system, such as stock, accounting or shipping software, adds work and testing.</li>
+                        <li><strong>Where it runs.</strong> The app may need its own hosting and database, which is a monthly bill.</li>
+                        <li><strong>Who looks after it.</strong> Shopify releases a new API version every three months and supports each one for at least 12 months, so the app needs updating after launch.</li>
+                    </ul>
+                    <BlogText>
+                        Check the App Store before you ask for a quote. Stock, accounting and CRM connections are already listed there. <a href="https://www.reddit.com/r/shopify/comments/1r857c6/app_fatigue_im_tired/o62wfef/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">One merchant on Reddit</a> put it this way: developers quoted $5,000 or more for a job an app did for $15 a month, which takes about 28 years to pay back.
                     </BlogText>
 
-                    <BlogQuote>
-                        A cheaper app may not do the same job. Compare what each one does, not what it costs.
-                    </BlogQuote>
 
-                    <BlogHeader>4. Measure value before comparing prices</BlogHeader>
+                    <BlogHeader id="charge-types">The four types of app charge on your bill</BlogHeader>
                     <BlogText>
-                        A cheaper product may not cover the same ground. Document the requirement each app
-                        satisfies, the people and routes that use it, the data it owns, its integrations and the failure
-                        mode if it disappears. Then compare candidates against the same acceptance criteria.
+                        Shopify <a href="https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice/apps" target="_blank" rel="noopener noreferrer" className="text-cognac underline">lists app charges in four groups</a>:
                     </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Subscription charges:</strong> the regular fee for an app.</li>
+                        <li><strong>Usage charges:</strong> they change with how much you use the app.</li>
+                        <li><strong>One-time purchases:</strong> a single payment for a service or feature.</li>
+                        <li><strong>Application credits:</strong> credit you can spend on future app charges, usually given after you move to a cheaper plan.</li>
+                    </ul>
+                    <BlogText>
+                        Your Shopify plan is on the same bill, and it isn&apos;t an app. If a familiar bill changes and you haven&apos;t installed anything, check whether you switched between monthly and yearly billing, or whether a trial or discount ended.
+                    </BlogText>
+                    <BlogText>
+                        Some apps with usage charges let you set a spending limit. If yours does, you&apos;ll see it under <strong>Settings, then Apps</strong>, in the app&apos;s billing section. You can raise the limit yourself, but <a href="https://help.shopify.com/en/manual/apps/managing-apps#increase-app-spending-limits" target="_blank" rel="noopener noreferrer" className="text-cognac underline">you have to ask the app&apos;s developer to lower it</a>. Some newer apps <a href="https://shopify.dev/docs/apps/launch/billing/shopify-app-pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline">can&apos;t set a cap</a> at the moment, so check their usage during the month.
+                    </BlogText>
+
+                    <h3 id="how-app-pricing-works" className="mt-10 mb-4 text-2xl font-bold text-charcoal">How Shopify app pricing works</h3>
+                    <div data-speakable="true">
+                        <BlogText>
+                            Shopify apps charge in one of six ways: a free plan, a flat monthly or yearly fee, usage-based
+                            pricing, a flat fee plus usage, a fee plus a share of each transaction, or a one-time purchase.
+                            Shopify requires App Store apps to use its billing, so app charges normally land on your
+                            Shopify invoice, although some vendors also bill for their own services outside Shopify. Each
+                            app runs its own 30-day billing cycle, and Shopify adds what it owes to your next 30-day
+                            Shopify bill, so a usage charge from one app cycle can be split across two Shopify bills.
+                            Browsing the App Store is free and many apps are free to install. What you pay depends on the
+                            plan you approve in each app.
+                        </BlogText>
+                    </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Area</th><th className="p-4">Evidence</th><th className="p-4">Decision question</th></tr>
+                                <tr><th className="p-4">Pricing model</th><th className="p-4">How it&apos;s billed</th><th className="p-4">Example, checked October 4, 2026</th><th className="p-4">What to check</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Commercial</td><td className="p-4">Invoice, contract and measured usage</td><td className="p-4">Is the tier correctly sized?</td></tr>
-                                <tr><td className="p-4 font-bold">Functional</td><td className="p-4">Requirements and workflow tests</td><td className="p-4">Can another tool meet the same accepted scope?</td></tr>
-                                <tr><td className="p-4 font-bold">Technical</td><td className="p-4">Scripts, APIs, theme changes and incidents</td><td className="p-4">What must be migrated or removed?</td></tr>
-                                <tr><td className="p-4 font-bold">Data</td><td className="p-4">Fields, exports, retention and permissions</td><td className="p-4">Can the store leave without losing required records?</td></tr>
-                                <tr><td className="p-4 font-bold">Outcome</td><td className="p-4">First-party funnel and operating data</td><td className="p-4">Does observed value justify total cost?</td></tr>
+                                <tr><td className="p-4 font-bold">Free plan</td><td className="p-4">Nothing, up to a limit</td><td className="p-4">Judge.me Forever Free; Klaviyo free to 250 email contacts</td><td className="p-4">The limit that moves you onto a paid tier</td></tr>
+                                <tr><td className="p-4 font-bold">Flat recurring fee</td><td className="p-4">Fixed charge every 30 days, or yearly at a discount</td><td className="p-4">Shogun Build $39/mo, or $31/mo billed yearly</td><td className="p-4">Whether you&apos;re on monthly or annual billing</td></tr>
+                                <tr><td className="p-4 font-bold">Usage-based</td><td className="p-4">Varies with use over the app&apos;s 30-day cycle</td><td className="p-4">Postscript Starter: $49/mo minimum spend, then $0.009 per SMS</td><td className="p-4">The spending limit and current usage in Settings, then Apps</td></tr>
+                                <tr><td className="p-4 font-bold">Flat fee plus usage</td><td className="p-4">Both, on the same bill</td><td className="p-4">Loox Convert $49.99/mo with 300 orders, then $50 per extra 300</td><td className="p-4">How close your volume runs to the next band</td></tr>
+                                <tr><td className="p-4 font-bold">Monthly fee plus a cut of each sale</td><td className="p-4">Platform fee plus a percentage of what the app processes</td><td className="p-4">Recharge Starter $149/mo plus 1.5% and 20&cent;; Bold Launch $24.99/mo plus 2%</td><td className="p-4">The percentage against your own subscription revenue</td></tr>
+                                <tr><td className="p-4 font-bold">One-time purchase</td><td className="p-4">A single charge on its own invoice, not your regular bill</td><td className="p-4">A one-off service such as moving data between platforms</td><td className="p-4">The separate invoice</td></tr>
+                                <tr><td className="p-4 font-bold">Billed outside Shopify</td><td className="p-4">Charged by the vendor directly, never on the Shopify bill</td><td className="p-4">Attentive, Klaviyo, Yotpo and Recharge listings say charges may be billed separately</td><td className="p-4">Card statements and the vendor&apos;s own account</td></tr>
                             </tbody>
                         </table>
                     </div>
-
-                    <BlogHeader>5. Test performance as a change, not a slogan</BlogHeader>
                     <BlogText>
-                        <a href="https://help.shopify.com/en/manual/online-store/web-performance/overview" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Shopify&apos;s web-performance overview</a>{" "}
-                        identifies apps, third-party libraries, analytics, theme code and media as factors that
-                        can affect performance, and its{" "}
-                        <a href="https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Web Performance reports</a>{" "}
-                        give real-user LCP, INP and CLS by time, URL and page type. Both read August 2, 2026. Pair that
-                        field view with repeatable lab tests and a script inventory. If those metric names are unfamiliar,{" "}
-                        <Link href="/blog/core-web-vitals-explained" className={sourceLinkClass}>Core Web Vitals explained</Link>{" "}
-                        defines each one, and{" "}
-                        <Link href="/blog/shopify-dawn-theme-slow" className={sourceLinkClass}>our analysis of a slow Dawn theme</Link>{" "}
-                        shows how theme code and apps compound. For the revenue side of the same question, see{" "}
-                        <Link href="/blog/shopify-slow-losing-sales" className={sourceLinkClass}>how to measure speed inside the conversion funnel</Link>{" "}
-                        and{" "}
-                        <Link href="/blog/shopify-slow-losing-sales" className={sourceLinkClass}>how to build a revenue-side evidence model</Link>;
-                        on Plus, <Link href="/blog/shopify-plus-still-slow" className={sourceLinkClass}>the plan tier doesn&apos;t change the app arithmetic</Link>.
+                        A few billing rules from{" "}
+                        <a href="https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice/apps" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Shopify&apos;s app charges guide</a>{" "}
+                        explain most of the surprises, read October 4, 2026:
                     </BlogText>
                     <BlogList
                         items={[
-                            "Record the affected route, device mix, consent state, geography and test date.",
-                            "Compare a controlled preview or release window, not unrelated before-and-after screenshots.",
-                            "Check whether the app loads globally when the feature appears on only a few routes.",
-                            "Verify that deferred loading preserves accessibility, analytics and purchase behavior.",
-                            "Don't turn a speed association into a guaranteed revenue or conversion claim.",
+                            "An app can have only one active recurring charge, so changing plans means approving a new charge that replaces the old one.",
+                            "Upgrading mid-cycle is prorated. Shopify's own example: on a $5 plan, upgrading to a $15 plan on day 15 of 30 costs $5 + ($15 - $5) x 15/30 = $10 for that cycle.",
+                            "Downgrading mid-cycle earns an application credit for the difference, which you can spend on future app charges.",
+                            "Charges start when you approve the plan, so uninstalling a few days after installing can still leave a charge on your next bill.",
+                            "Refunds for app charges are the app developer's decision, even when the charge appears on your Shopify bill. Shopify says it can't guarantee them.",
+                            "Free trials are set per plan. On October 4, 2026 the listings in our table showed trials from 7 days (Gorgias, Vitals, Tidio) to 60 days (Recharge Starter), and every App Store listing we checked said its charges are billed in USD.",
                         ]}
                     />
 
-                    <BlogHeader>6. Remove an app safely</BlogHeader>
-                    <BlogText>
-                        Uninstalling in the Shopify admin is the last step of a removal, not the first, and on its own
-                        it doesn&apos;t cancel a charge the vendor bills you directly. Export the data first, find the
-                        theme code and embeds the app left behind, cancel any external billing in the vendor&apos;s own
-                        account, and only then uninstall. Six steps in that order.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Read the current app listing and vendor instructions for extra uninstall steps.",
-                            "Export required data and document recovery or retention limitations.",
-                            "Identify theme code, app embeds, pixels, webhooks, flows and inventory locations.",
-                            "Cancel external billing directly with the vendor where applicable.",
-                            "Uninstall in Shopify, retain confirmation and monitor the next billing cycle.",
-                            "Regression-test storefront, checkout, email, analytics, fulfillment and support workflows.",
-                        ]}
-                    />
 
-                    <BlogHeader>7. Decide whether custom code belongs in the comparison</BlogHeader>
-                    <BlogText>
-                        <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Custom code</Link> can remove a vendor dependency when the requirement is stable and the business is
-                        prepared to own it. It doesn&apos;t make the function free. Include design, engineering, migration,
-                        hosting, monitoring, security, maintenance, provider changes, support and recovery in the total.
-                        Our{" "}
-                        <Link href="/services/ecommerce" className={sourceLinkClass}>ecommerce development service</Link>{" "}
-                        sets out how we scope that work,{" "}
-                        <Link href="/blog/shopify-vs-custom-website" className={sourceLinkClass}>Shopify versus a custom build</Link>{" "}
-                        compares the two operating models, and{" "}
-                        <Link href="/blog/what-is-headless-commerce" className={sourceLinkClass}>what headless commerce means</Link>{" "}
-                        covers the middle option of keeping Shopify as a backend.
-                    </BlogText>
-                    <InsightBox variant="info" label="First-party context">
-                        Panda Patches is owned by a PandaCodeGen co-founder and informs our operational experience. We&apos;re not
-                        publishing unreconciled revenue, app-cost or performance figures as proof that another merchant
-                        will achieve the same result. A client comparison must use that client&apos;s invoices and data.
-                        The store itself is written up in our{" "}
-                        <Link href="/work/panda-patches" className={sourceLinkClass}>Panda Patches case study</Link>, and a
-                        client store on a similar stack is covered in{" "}
-                        <Link href="/work/mycustompatches" className={sourceLinkClass}>the MyCustomPatches build</Link>.
-                    </InsightBox>
 
-                    <BlogHeader>8. Produce an auditable decision</BlogHeader>
+                    <BlogHeader id="cut-your-app-bill">How to check and cut your app bill</BlogHeader>
                     <BlogText>
-                        Every app ends the audit with one of six recorded verdicts, and each verdict has a condition that justifies it. Retain, right-size, consolidate, replace, rebuild, or investigate. Don&apos;t skip the last one: no decision is a legitimate outcome when the owner, the contract, the usage or a dependency is still unresolved, and recording it stops the same app being re-argued next quarter.
+                        Work from what you were charged, because older, yearly or discounted plans often differ from the prices listed today.
                     </BlogText>
-                    <BlogList
-                        items={[
-                            "Retain when the capability is used, required and acceptably priced.",
-                            "Right-size when measured use fits a lower tier without unacceptable peak or entitlement risk.",
-                            "Consolidate when one tested product covers the accepted workflows and migration cost is justified.",
-                            "Replace when a tested alternative offers better total value, not just a lower sticker price.",
-                            "Rebuild when ownership and flexibility justify the full lifecycle cost.",
-                            "Investigate when the owner, contract, usage, data or dependency is unresolved.",
-                        ]}
-                    />
                     <BlogText>
-                        If the decision lands on rebuild, our{" "}
-                        <Link href="/pricing" className={sourceLinkClass}>pricing page</Link> sets out the planning tiers,
-                        and{" "}
-                        <Link href="/blog/shopify-headless" className={sourceLinkClass}>going headless on Shopify</Link>{" "}
-                        covers the architecture most stores land on when they keep checkout where it is.
+                        <strong>1. List every charge.</strong> Go through 12 months of Shopify bills and card statements. For each app, write down the plan, the monthly cost, anything charged on usage, the renewal date and who on your team uses it.
                     </BlogText>
+                    <BlogText>
+                        <strong>2. Look for charges outside Shopify.</strong> Some vendors bill your card directly, so those charges <a href="https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice/apps" target="_blank" rel="noopener noreferrer" className="text-cognac underline">never appear on your Shopify bill</a>. Search your email for receipts too.
+                    </BlogText>
+                    <BlogText>
+                        <strong>3. Look for overlap.</strong> Check whether your theme, your Shopify plan or another app already does the same job. If it does, you&apos;re paying twice.
+                    </BlogText>
+                    <BlogText>
+                        <strong>4. Check the plan size.</strong> If you use far less than the plan allows, look at the next plan down and at what it leaves out.
+                    </BlogText>
+                    <BlogText>
+                        <strong>5. Check what the app does to your speed.</strong> An app can load its code on every page, even when customers see it on only one. Compare a page with the app on and off in a copy of your theme, and watch the real-visitor numbers in Shopify&apos;s <a href="https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports" target="_blank" rel="noopener noreferrer" className="text-cognac underline">web performance reports</a>. Our <Link href="/blog/shopify-store-speed-optimization" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify speed guide</Link> covers the fixes.
+                    </BlogText>
+                    <BlogText>
+                        Then decide what to do with each app:
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Decision</th><th scope="col" className="p-4">When it fits</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Keep</th><td className="p-4 align-top">You use it, you need it and the price is fair</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Move to a smaller plan</th><td className="p-4 align-top">Your real use fits the smaller plan, including your busy months</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Merge</th><td className="p-4 align-top">One app you already pay for can do both jobs</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Replace</th><td className="p-4 align-top">You&apos;ve tested a cheaper app and it does everything you need</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Build your own</th><td className="p-4 align-top">The need is steady, and building plus upkeep costs less over the years you&apos;ll use it</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        A cheaper app that drops something your team relies on isn&apos;t a saving. For any tool you&apos;re thinking of building yourself, use our <Link href="/blog/build-vs-buy-software-2026-cost-comparison" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">build or buy cost comparison</Link>.
+                    </BlogText>
+                    <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">How to remove an app without breaking your store</h3>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Read the vendor&apos;s uninstall instructions.</li>
+                        <li>Export the data you need, such as reviews, subscribers or loyalty points.</li>
+                        <li>Note any code the app added to your theme.</li>
+                        <li>Cancel with the vendor directly if it bills you outside Shopify.</li>
+                        <li>Ask the developer about a refund, if you want one, before you uninstall.</li>
+                        <li>Uninstall it, then test your product pages, cart, checkout and emails.</li>
+                        <li>Check the next bill.</li>
+                    </ol>
+                    <BlogText>
+                        Shopify says uninstalling <a href="https://help.shopify.com/en/manual/apps/uninstalling-apps" target="_blank" rel="noopener noreferrer" className="text-cognac underline">cancels future charges but you might still be billed for the current cycle</a>, and that it doesn&apos;t cancel charges billed outside Shopify.
+                    </BlogText>
+                    <BlogText>
+                        If you use Stocky, it stopped managing stock on August 31, 2026. Our <Link href="/blog/shopify-stocky-sunset-date-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Stocky guide</Link> covers what to use instead.
+                    </BlogText>
+
+                    <BlogHeader>When a new storefront is worth pricing</BlogHeader>
+                    <BlogText>
+                        A high app bill alone isn&apos;t a reason to rebuild. It&apos;s worth pricing when you&apos;ve already removed the apps you don&apos;t need and the theme still blocks something important, such as speed, design or a connection to another system. A new storefront doesn&apos;t make those functions free either: you pay for the build, the hosting and the upkeep.
+                    </BlogText>
+                    <BlogText>
+                        You can keep Shopify&apos;s admin and checkout and change only the front of the store. <Link href="/blog/shopify-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Headless Shopify</Link> covers that option and its costs, and <Link href="/blog/shopify-vs-custom-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify or a custom website</Link> compares it with leaving Shopify. Our websites start from $1,500 at a fixed price agreed before we start, and the <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> lists what each tier covers. For ecommerce work, see <Link href="/services/ecommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our ecommerce service</Link>.
+                    </BlogText>
+
+                    <BlogHeader>What merchants say about app costs</BlogHeader>
+
+                    <BlogQuote>
+                        I have been on Shopify for 6 years and my store does very well. Every month when I look at my bill over 1/3 of it is app charges. I want to do this, oh I need an app, I want to do that I need an app. The recurring monthly costs suck. Anyone feel this way?
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/merchantMedic</strong> · r/shopify · Feb 18, 2026 · 85 upvotes, 199 comments · <a href="https://www.reddit.com/r/shopify/comments/1r857c6/app_fatigue_im_tired/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <BlogQuote>
+                        How long is the question. Sometimes our devs quote $5000+ and the app does the same job for $15 a month that&apos;s 28 years to break even lol
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/EpicRageGuy</strong> · r/shopify · Feb 18, 2026 · 32 upvotes · replying to “why not work with a dev and get the custom work done to get rid of the apps?” · <a href="https://www.reddit.com/r/shopify/comments/1r857c6/app_fatigue_im_tired/o62wfef/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <BlogQuote>
+                        If you can&apos;t directly measure ROI with them (conversions or time saving)you probably don&apos;t need them.
+                    </BlogQuote>
+                    <p className="text-xs text-stone-500 mt-1 mb-4"><strong className="text-stone-600">u/ThePracticalDad</strong> · r/shopify · Apr 16, 2026 · 11 upvotes · <a href="https://www.reddit.com/r/shopify/comments/1snbsz9/how_do_you_decide_which_paid_shopify_apps_are/ogkqa8s/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <FileSearch className="mb-4 h-11 w-11 text-amber-300" />
-                        <h2 className="mb-3 text-3xl font-bold">Tell us what you have</h2>
+                        <h2 className="mb-3 text-3xl font-bold">Not sure which apps you still need?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            We&apos;ll map your current stack, required workflows, migration risks and test conditions
-                            before we recommend theme optimization, app consolidation or a headless build.
+                            Send us your store link and your app list. We&apos;ll look at what each app does and what it
+                            loads, and tell you whether to fix the theme, drop apps or price a new storefront.
                         </p>
                         <QuoteModalButton cta="shopify_app_costs_migration_plan" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us about your site <ArrowRight className="h-4 w-4" />
                         </QuoteModalButton>
                     </section>
 
-                    {/* 5 Dec 2026: matches the Stocky guide; Shopify's 90-day read-only minimum passed on 29 Nov, no end date given. */}
-                    <InsightBox variant="warning" label="Stocky stopped managing inventory on August 31, 2026">
-                        Its APIs stopped the same day, so anything that called them is failing now, and Shopify delisted
-                        Stocky from the App Store in February 2026. Shopify promised read-only access to export your
-                        data for at least 90 days after August 31. That minimum passed on November 29, 2026, and Shopify
-                        hasn&apos;t given an end date. If your Stocky still opens, export purchase orders and stocktakes
-                        today; supplier details can&apos;t be exported, so recreate them by hand. This was never a cost
-                        decision.
-                    </InsightBox>
-                    <BlogText>
-                        The{" "}
-                        <Link href="/blog/shopify-stocky-sunset-date-2026" className="text-cognac hover:underline font-medium">Stocky sunset guide</Link>{" "}
-                        covers what you can still export and what to use instead.
-                    </BlogText>
 
                     <BlogHeader>Primary sources</BlogHeader>
                     <ul className="mb-12 space-y-3 text-sm text-stone-600">

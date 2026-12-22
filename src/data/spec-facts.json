@@ -1354,7 +1354,7 @@
     "shopify-mobile-app-price-appmaker": {
       "vendor": "Appmaker",
       "label": "Published price for a Shopify mobile app builder",
-      "value": "Growth {growth:$}/mo plus {growthPercent:%} of in-app sales; Enterprise from $2,000/mo plus 0.3%, with solutioning and one-time development fees charged on top",
+      "value": "Growth {growth:$}/mo plus {growthPercent:%} of in-app sales; Enterprise from $2,000/mo plus 0.3%, with planning and one-time development fees charged on top",
       "qualifier": "Monthly list price as published by the vendor; Apple and Google developer account fees are extra",
       "verifiedAt": "2026-12-05",
       "reviewDays": 60,

@@ -2,14 +2,14 @@ import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { Boxes, Cable, Gauge, ShieldCheck } from "@/components/ui/EditorialIcons";
+
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-14",
-        modifiedTime: "2026-12-08",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/what-is-headless-commerce")],
@@ -78,7 +78,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-14",
-            dateModified: "2026-12-08",
+            dateModified: "2026-12-22",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -94,8 +94,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Ecommerce",
             keywords: ["what is headless commerce", "headless commerce definition", "headless vs traditional commerce", "Medusa versus headless Shopify"],
-            wordCount: 3660,
-            timeRequired: "PT15M",
+            wordCount: 2600,
+            timeRequired: "PT11M",
             inLanguage: "en-US",
             about: [
                 { "@type": "Thing", name: "Headless commerce", sameAs: ["https://en.wikipedia.org/wiki/E-commerce"] },
@@ -115,7 +115,7 @@ const articleSchema = {
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             datePublished: "2026-03-14",
-            dateModified: "2026-12-08",
+            dateModified: "2026-12-22",
             inLanguage: "en-US",
         },
         {
@@ -150,136 +150,103 @@ export default function WhatIsHeadlessCommercePage() {
                             What Is Headless Commerce? <span className="italic text-cognac">A Store Owner Guide</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Headless commerce (or headless ecommerce) is a setup where the shop your customers see is
-                            its own application, separate from the platform that runs products, carts, orders and
-                            checkout, and the two talk through APIs. That flexibility solves real
-                            problems when you need a particular experience or need to connect to other
-                            systems. It also leaves you with another application to secure, test and keep
-                            running.
+                            Headless commerce means the shop your customers see is one application, and your products, carts
+                            and orders run on another system, such as Shopify. APIs connect the two. You can design the
+                            storefront however you like and use the same products on a website, an app or a shop screen.
+                            You also have one more application to update, test and pay for.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Shopify and Medusa details on this page were read from their developer documentation on August 2, 2026 and were not reread for the December 8 update. BigCommerce details were read on December 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Shopify and Medusa details were re-read in their documentation in December 2026, and BigCommerce on December 8, 2026.</p>
                     <p className="mt-3 text-sm leading-relaxed text-stone-600">
-                        Disclosure: PandaCodeGen builds headless storefronts, so we have a commercial interest in
-                        one side of this question. That is why this page publishes measurements of live stores instead of a speed uplift, and no conversion
-                        figure and no market cost band, and why it puts the case for staying on a theme first.
-                    </p>
+                        We build headless storefronts, so we earn money from one side of this question. That&apos;s why this page
+                            shows our own test of 44 live stores and explains when a theme is the better choice.
+                        </p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="what-is-headless-commerce" />
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="what-is-headless-commerce" published="2026-03-14" readTime="15 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="what-is-headless-commerce" published="2026-03-14" readTime="11 min read" />
 
+
+                    <BlogHeader id="definition">Headless commerce in plain English</BlogHeader>
                     <BlogText>
-                        Two Shopify store owners, in their own words on r/shopify, on what apps and admin changes do to a themed store. Each quote links to the original post.
+                        Think of a shop with a front window and a stockroom. In a standard store, one company supplies both, and you choose from its window designs. In a headless store you build your own window and keep the stockroom. &quot;Headless&quot; just means the front, the &quot;head&quot;, has been taken off.
                     </BlogText>
-                    <BlogQuote>
-                        Our store has literally no front end apps whatsoever as I prefer to manually create them myself so I have full control over when they fire or not.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/SimilarControl · r/shopify · May 1, 2026 · 8 upvotes · <a href="https://www.reddit.com/r/shopify/comments/1t0ohfs/at_what_point_do_shopify_apps_actually_start/ojafdcu/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-                    <BlogQuote>
-                        Feels like they&apos;re optimizing for “new user simplicity” at the expense of power users. Every update adds guardrails and abstraction, but kills speed for people who actually live in the admin all day. The extra clicks for inventory is especially brutal, that used to be muscle memory fast. Wouldn&apos;t be surprised if it&apos;s driven by internal metrics (fewer mistakes, more onboarding success), but yeah… death by a thousand clicks is real.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/HusainKaizar · r/shopify · Apr 30, 2026 · 18 upvotes · <a href="https://www.reddit.com/r/shopify/comments/1t028ic/why_are_devs_on_a_tear_making_shopify_admin_less/oj61swh/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>The storefront</strong> is what shoppers see: the website, an app or a screen in a shop. You own its code and its hosting.</li>
+                        <li><strong>The commerce platform</strong> keeps your products, prices, stock, carts, orders and usually checkout. Shopify and BigCommerce are examples.</li>
+                        <li><strong>APIs</strong> are the connections that let the two pass information back and forth.</li>
+                        <li><strong>Upkeep</strong> is the part quotes often leave out. Someone has to update, test and watch the new storefront.</li>
+                    </ul>
 
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">Headless commerce in plain English</h2>
-                        <p className="mb-4 leading-relaxed text-stone-700">
-                            The commerce platform stays the system of record for products, inventory, orders,
-                            customers and checkout. What moves to you is the storefront: its code, its hosting, its
-                            release process, and any customer-facing feature a theme or an app used to provide. Four
-                            parts, and the fourth is the one that gets left out of quotes.
-                        </p>
-                        <BlogList
-                            items={[
-                                "The storefront renders the shopping experience.",
-                                "The commerce service keeps hold of your products, prices, stock, carts, customers, orders and checkout, depending which platform you pick.",
-                                "APIs and webhooks connect those parts with content, search, payments, analytics and operations.",
-                                "Headless is an architecture choice, not an automatic speed, conversion or SEO result.",
-                            ]}
-                        />
-                    </section>
-
-                    <BlogText>
-                        Before you choose a platform, check{" "}
-                        <Link href="/blog/which-website-builders-can-go-headless" className="font-semibold text-cognac underline underline-offset-4">
-                            which website builders support headless commerce
-                        </Link>{" "}
-                        and what you would need to keep, connect or rebuild.
-                    </BlogText>
-
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: Boxes, title: "Storefront", body: "Web, app, kiosk or another customer touchpoint." },
-                            { icon: Cable, title: "APIs", body: "Contracts connecting commerce, content and services." },
-                            { icon: Gauge, title: "Evidence", body: "Field and lab measurements on real journeys." },
-                            { icon: ShieldCheck, title: "Operations", body: "Security, releases, observability and ownership." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-11 w-11 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <BlogQuote>
-                        Going headless changes four things, and none of them is speed.
-                    </BlogQuote>
-
-                    <BlogHeader id="traditional-vs-headless">Traditional vs headless commerce</BlogHeader>
-                    <BlogText>
-                        Four questions separate the two, and none of them is about speed. Rendering moves from a platform theme to an app you build and deploy. Commerce goes from native features to APIs exposing selected capabilities. The change surface splits, so frontend, APIs and providers now move independently. And responsibility for security, testing and operations transfers to your team.
-                    </BlogText>
+                    <BlogHeader id="traditional-vs-headless">Standard store vs headless store</BlogHeader>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[900px] border-collapse text-left text-sm">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Question</th><th className="p-4">Coupled storefront</th><th className="p-4">Headless storefront</th></tr>
+                                <tr><th scope="col" className="p-4"></th><th scope="col" className="p-4">Standard themed store</th><th scope="col" className="p-4">Headless store</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Rendering</td><td className="p-4">Platform theme or native presentation layer</td><td className="p-4">Separately built and deployed application</td></tr>
-                                <tr><td className="p-4 font-bold">Commerce</td><td className="p-4">Native platform features and extensions</td><td className="p-4">APIs expose the selected commerce capabilities</td></tr>
-                                <tr><td className="p-4 font-bold">Change surface</td><td className="p-4">Usually fewer systems to coordinate</td><td className="p-4">Frontend, APIs, providers and integrations can change independently</td></tr>
-                                <tr><td className="p-4 font-bold">Responsibility</td><td className="p-4">More platform-managed behavior</td><td className="p-4">More application security, testing and operations owned by the team</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Design</th><td className="p-4 align-top">A theme you customize</td><td className="p-4 align-top">Any design you can pay to build</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Changing a page</th><td className="p-4 align-top">Drag, drop and publish</td><td className="p-4 align-top">Through a content editor you set up, or a developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Adding a feature</th><td className="p-4 align-top">Install an app</td><td className="p-4 align-top">Connect or build it</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Who fixes a broken page</th><td className="p-4 align-top">Mostly the platform and theme maker</td><td className="p-4 align-top">You or your developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Checkout</th><td className="p-4 align-top">Runs on the platform</td><td className="p-4 align-top">Usually still runs on the platform</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Monthly bill</th><td className="p-4 align-top">Plan plus apps</td><td className="p-4 align-top">Plan plus apps, hosting and upkeep</td></tr>
                             </tbody>
                         </table>
                     </div>
 
-                    <BlogHeader id="when-you-need-it">When headless commerce can be justified</BlogHeader>
+                    <BlogHeader id="what-each-benefit-costs">Benefits of headless commerce, and what each one costs</BlogHeader>
                     <BlogText>
-                        These are six conditions that usually hold together, not a menu to pick one from. The first five describe a requirement the current platform genuinely cannot meet; the sixth asks whether your organization can own the engineering and operations that follow. A slow or visually limited store does not automatically need headless, and optimizing what you have is the cheaper answer when it can satisfy the requirement.
+                        The main benefits are design freedom, one set of products across several channels, a better editor for content, and more control over how pages load. Each brings a cost with it.
                     </BlogText>
-                    <BlogList
-                        items={[
-                            "The required experience cannot be delivered reliably through the current theme or extension model.",
-                            "Multiple customer touchpoints need one governed commerce layer.",
-                            "Content, product and campaign workflows require a separate content system.",
-                            "Your merchandising, translation or integration needs have outgrown what you have now.",
-                            "Measured performance work remains constrained after realistic theme, media, app and infrastructure repairs.",
-                            "The organization can own the additional engineering and operational responsibilities.",
-                        ]}
-                    />
-                    <InsightBox variant="tip" label="Use the smallest sufficient intervention">
-                        A slow or visually limited store does not automatically need headless. Optimize the current
-                        implementation first when that can satisfy the accepted requirement with less cost and risk.
-                        Work through <Link href="/blog/shopify-store-speed-optimization" className={linkClass}>Shopify speed diagnostics</Link>{" "}
-                        and <Link href="/blog/shopify-dawn-theme-slow" className={linkClass}>theme-level inspection</Link> before
-                        treating architecture as the answer.
-                    </InsightBox>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Benefit</th><th scope="col" className="p-4">What you gain</th><th scope="col" className="p-4">What it costs you</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Design freedom</th><td className="p-4 align-top">Product builders, unusual layouts and buying steps a theme can&apos;t do</td><td className="p-4 align-top">A change that used to be a theme setting can become a developer&apos;s job</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Several channels</th><td className="p-4 align-top">A website, an app and shop screens using the same products and stock</td><td className="p-4 align-top">Little value until you have a second channel</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">A separate content editor</th><td className="p-4 align-top">Guides, campaigns and landing pages managed without touching the theme</td><td className="p-4 align-top">Another system to pay for, connect and learn</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Control over loading</th><td className="p-4 align-top">You decide which scripts run and when</td><td className="p-4 align-top">No speed gain unless someone looks after it, as our test below shows</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <BlogHeader id="what-you-lose">What you give up when you go headless</BlogHeader>
+                    <BlogText>
+                        You lose the theme editor, and most apps that add themselves to a theme. On Shopify, the drag-and-drop editor doesn&apos;t work on a headless storefront, because the storefront is your own application. Review widgets, pop-ups and other theme apps have to be replaced or connected by a developer.
+                    </BlogText>
+                    <BlogText>
+                        Plan for this before you price the build. If your marketing team can&apos;t change a page, developers will be doing it, every month. Include a content editor in the project, such as <Link href="/blog/nextjs-sanity-stack" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Sanity with Next.js</Link>, and agree which system owns each piece of content.
+                    </BlogText>
+
+                    <BlogHeader id="worth-it">Is headless commerce worth it?</BlogHeader>
+                    <BlogText>
+                        For most small stores we&apos;d say no. A theme costs less to run and your team can already use it. We&apos;d consider headless when all three of these are true:
+                    </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>You can name something your theme can&apos;t do, and you&apos;ve already tried to fix it there.</li>
+                        <li>Someone will look after the storefront after launch.</li>
+                        <li>The people who run campaigns will still be able to change pages themselves.</li>
+                    </ol>
+                    <BlogText>
+                        If only the first two are true, wait. The third is easy to miss and expensive to add later.
+                    </BlogText>
+                    <BlogText>
+                        Headless platforms are often sold to large companies. IDC&apos;s <a href="https://grow.bigcommerce.com/rs/904-GSB-901/images/researchreport_0624_idc_marketscape_headless_ent_en_us.pdf" target="_blank" rel="noopener noreferrer" className="text-cognac underline">June 2024 report on headless platforms for enterprise</a>, shared by BigCommerce, describes the buyers as typically selling $500 million or more a year. A smaller store can still have a good reason, such as a custom product builder or trade pricing a theme can&apos;t show.
+                    </BlogText>
+                    <BlogText>
+                        If the store is only slow, repair it first. Start with <Link href="/blog/shopify-store-speed-optimization" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify speed checks</Link>, or <Link href="/blog/woocommerce-too-slow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the WooCommerce version</Link>.
+                    </BlogText>
 
                     <BlogHeader id="performance">Is headless commerce faster?</BlogHeader>
                     <BlogText>
-                        It can be, but architecture alone proves nothing. A custom storefront can use deliberate
-                        rendering, caching, image, code-splitting and data-fetching strategies. It can also become slow
-                        through excessive scripts, poor queries, personalization, uncached work or large media.
-                        Compare the same representative product, collection, search, cart and content journeys using
-                        field Core Web Vitals where available and repeated lab tests under recorded conditions. Our{" "}
-                        <Link href="/blog/core-web-vitals-explained" className={linkClass}>Core Web Vitals reference</Link> defines
-                        the thresholds, and{" "}
-                        <Link href="/blog/how-to-achieve-100-pagespeed" className={linkClass}>what a PageSpeed score represents</Link>{" "}
-                        explains why a single lab run settles nothing.
+                        It can be, but don&apos;t choose it for speed alone. In our test of 44 live stores, 36 had real-shopper data, and loading times were about the same on headless and themed stores.
                     </BlogText>
+
                     <h3 id="what-we-measured" className="mt-10 mb-3 text-xl font-bold text-charcoal">What we measured on 44 live stores</h3>
                     <BlogText>
                         In the stores we measured, real-user load times were about the same. On December 8, 2026 we ran
@@ -309,7 +276,7 @@ export default function WhatIsHeadlessCommercePage() {
                                 <tr><td className="p-4 font-bold">Store&apos;s own JavaScript, home / product</td><td className="p-4">696 KB / 721 KB</td><td className="p-4">439 KB / 477 KB</td></tr>
                                 <tr><td className="p-4 font-bold">Third-party JavaScript, home / product</td><td className="p-4">1,067 KB / 1,056 KB</td><td className="p-4">959 KB / 1,072 KB</td></tr>
                                 <tr><td className="p-4 font-bold">Page weight, home / product</td><td className="p-4">4.8 MB / 3.3 MB</td><td className="p-4">4.8 MB / 4.5 MB</td></tr>
-                                <tr><td className="p-4 font-bold">Product data (JSON-LD) in the first HTML</td><td className="p-4">16 of 20</td><td className="p-4">20 of 24</td></tr>
+                                <tr><td className="p-4 font-bold">Product details search engines can read straight away (JSON-LD in the first HTML)</td><td className="p-4">16 of 20</td><td className="p-4">20 of 24</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -333,270 +300,53 @@ export default function WhatIsHeadlessCommercePage() {
                         <a href="/resources/headless-vs-theme-stores.csv" className={linkClass}>the CSV (88 rows)</a>.
                     </p>
 
-                    <BlogHeader id="examples">Examples of headless commerce patterns</BlogHeader>
-                    <BlogText>
-                        These are architecture examples, not outcome claims. Each pairs a commerce backend with a separately deployed storefront, and each carries its own versioning and support model. Current product behavior and plan limits still need checking when you scope a project, because these move.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "A Shopify backend with a Hydrogen storefront and Shopify-hosted Oxygen deployment.",
-                            "A Shopify backend with a separately hosted frontend using the Storefront and Customer Account APIs.",
-                            "A Medusa application with an independently built Next.js storefront using Store API routes.",
-                            "A commerce backend combined with Sanity for editorial content and visual editing.",
-                            "One commerce layer serving a website plus other authorized customer touchpoints.",
-                        ]}
-                    />
-                    <BlogText>
-                        These are architecture examples, not outcome claims. As read on August 2, 2026 and not reread since: Shopify documents a versioned Storefront
-                        API and recommends stable-version updates each quarter. Medusa documents a separate server,
-                        admin and storefront. Sanity documents visual editing for connected frontends. Current product
-                        behavior and plan limits still need to be checked when scoping a project. We describe the
-                        content-plus-frontend pairing we use most often in{" "}
-                        <Link href="/blog/nextjs-sanity-stack" className={linkClass}>the Next.js and Sanity stack</Link>, and the
-                        hosting side in{" "}
-                        <Link href="/blog/nextjs-hosting-zero-cost" className={linkClass}>what it takes to host a Next.js frontend</Link>.
-                    </BlogText>
 
                     <BlogHeader id="platforms">Headless commerce platforms</BlogHeader>
                     <BlogText>
-                        Shopify, BigCommerce and Medusa are the three backends we compare here. The first two
-                        are hosted platforms that keep running checkout and payments; Medusa is open-source software you
-                        host yourself. The question that separates them in practice is how much of each platform your
-                        storefront can reach through its APIs, so ask every vendor what share of its features each API
-                        exposes before you pick one.
+                        Shopify and BigCommerce are the usual choices for a store that wants someone else to run checkout. Medusa is software you host yourself, so you control it and you&apos;re responsible for it. Ask each vendor which features your storefront can reach through its APIs, because it&apos;s rarely all of them.
                     </BlogText>
+
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[900px] border-collapse text-left text-sm">
                             <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
-                                The BigCommerce row reflects the December 8, 2026 review of its documentation. Shopify and Medusa rows date from our August 2, 2026 reading and were not reread for this update.
+                                From each platform&apos;s own documentation, read in December 2026.
                                 The BigCommerce coverage figures come from IDC&apos;s June 2024 report and may have changed since.
                             </caption>
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Platform</th><th className="p-4">Who runs the backend</th><th className="p-4">How the storefront connects</th><th className="p-4">API coverage to ask about</th></tr>
+                                <tr><th className="p-4">Platform</th><th className="p-4">Who runs the backend</th><th className="p-4">How the storefront connects</th><th className="p-4">What the storefront can reach</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Shopify</td><td className="p-4">Shopify (hosted), including checkout and payments</td><td className="p-4">Storefront API, with Hydrogen (React) or your own stack</td><td className="p-4">Storefront API covers products, collections, contextual pricing and carts; check customer accounts, checkout and app extensions in discovery</td></tr>
+                                <tr><td className="p-4 font-bold">Shopify</td><td className="p-4">Shopify (hosted), including checkout and payments</td><td className="p-4">Storefront API, with Hydrogen (React) or your own stack</td><td className="p-4">Storefront API covers products, collections, prices by country or customer, and carts; check customer accounts, checkout and app extensions in discovery</td></tr>
                                 <tr><td className="p-4 font-bold">BigCommerce</td><td className="p-4">BigCommerce (hosted), including checkout and payments</td><td className="p-4">REST and GraphQL Storefront APIs</td><td className="p-4">IDC (June 2024): about 100% of functionality through REST, about 40% through GraphQL. BigCommerce&apos;s docs say the GraphQL Storefront API is read-only for products, and payment handling and storefront tokens need REST</td></tr>
-                                <tr><td className="p-4 font-bold">Medusa</td><td className="p-4">You: a Node.js application, database and providers</td><td className="p-4">Store API routes with publishable keys, often a Next.js storefront</td><td className="p-4">You own the server, so a missing route is code you write rather than a vendor limit</td></tr>
+                                <tr><td className="p-4 font-bold">Medusa</td><td className="p-4">You: a Node.js application, database and providers</td><td className="p-4">Medusa&apos;s own Store API, often with a Next.js storefront</td><td className="p-4">You own the server, so a missing route is code you write rather than a vendor limit</td></tr>
                             </tbody>
                         </table>
                     </div>
 
-                    <BlogHeader id="shopify">Shopify headless: Hydrogen or your own stack</BlogHeader>
                     <BlogText>
-                        Shopify&apos;s Storefront API exposes commerce capabilities such as products, collections,
-                        contextual pricing and carts. The Headless channel manages storefront tokens, permissions,
-                        publishing and attribution. Hydrogen is Shopify&apos;s supported React-based option, while
-                        Shopify also documents bringing another stack. API versioning, customer accounts, consent,
-                        checkout behavior, extensions and plan-specific needs belong in the technical discovery. Our{" "}
-                        <Link href="/blog/shopify-headless" className={linkClass}>headless Shopify cost and decision guide</Link> covers
-                        that discovery in more detail, and{" "}
-                        <Link href="/blog/shopify-vs-custom-website" className={linkClass}>Shopify compared with a custom build</Link>{" "}
-                        frames the wider platform question. We deliver this work through our{" "}
-                        <Link href="/services/ecommerce" className={linkClass}>ecommerce engineering service</Link>.
+                        <strong>Shopify.</strong> Your storefront reads products, search and the cart from the Storefront API and then <a href="https://shopify.dev/docs/storefronts/headless/bring-your-own-stack" target="_blank" rel="noopener noreferrer" className="text-cognac underline">hands shoppers to Shopify&apos;s checkout</a>. A second API handles customer sign-in and order history. You can use Hydrogen, Shopify&apos;s own toolkit, or any other framework. Our <Link href="/blog/shopify-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">headless Shopify guide</Link> covers the plans, the costs and the choice between them.
                     </BlogText>
+                    <BlogText>
+                        <strong>Medusa.</strong> There&apos;s no license fee for the main software, which is under the MIT open-source license. Some enterprise features now need <a href="https://github.com/medusajs/medusa/blob/develop/ENTERPRISE-LICENSE.md" target="_blank" rel="noopener noreferrer" className="text-cognac underline">a paid agreement</a>, so check that the ones you need are in the free part. You also pay for hosting and a database, and someone has to patch it, back it up and answer when checkout breaks at night.
+                    </BlogText>
+                    <BlogText>
+                        If you&apos;re on a website builder, check <Link href="/blog/which-website-builders-can-go-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">which builders can go headless</Link> first.
+                    </BlogText>
+                    <h3 id="headless-checkout" className="mt-8 mb-3 text-xl font-bold text-charcoal">What is a headless checkout?</h3>
+                    <BlogText>
+                        It&apos;s a checkout you design and run yourself, with the payment provider connected behind it. Most stores don&apos;t need one. Going headless with Shopify keeps Shopify&apos;s checkout, which already handles cards, taxes and fraud checks. Build your own only if the standard one blocks a sale you can point to, because you take on testing and security for the most sensitive page you have.
+                    </BlogText>
+                    <h3 id="examples" className="mt-8 mb-3 text-xl font-bold text-charcoal">Examples of headless setups</h3>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Shopify with a Hydrogen storefront, hosted on Shopify&apos;s Oxygen.</li>
+                        <li>Shopify with a Next.js storefront on separate hosting.</li>
+                        <li>Medusa with a Next.js storefront, all on servers you pay for.</li>
+                        <li>Shopify or BigCommerce for products, with Sanity for guides and campaign pages.</li>
+                    </ul>
 
-                    <BlogHeader id="medusa">Medusa as a commerce backend</BlogHeader>
+                    <BlogHeader id="cost">What headless commerce costs</BlogHeader>
                     <BlogText>
-                        Medusa separates its Node.js application and admin from the storefront. Its documentation
-                        supports building a storefront independently or starting from a Next.js storefront, with Store
-                        API routes and publishable keys connecting the application. This offers implementation
-                        flexibility, but the buyer must account for the commerce server, database, providers,
-                        storefront and operational ownership rather than comparing license labels alone. The same
-                        ownership question applies to any self-hosted stack, which is the ground covered in{" "}
-                        <Link href="/blog/woocommerce-vs-custom-website" className={linkClass}>WooCommerce compared with a custom build</Link>{" "}
-                        and on our <Link href="/services/woocommerce" className={linkClass}>WooCommerce service</Link> page.
-                    </BlogText>
-
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
-                            <thead className="bg-stone-100 text-charcoal">
-                                <tr>
-                                    <th className="p-4">Decision point</th>
-                                    <th className="p-4">Headless Shopify</th>
-                                    <th className="p-4">Medusa</th>
-                                </tr>
-                            </thead>
-                            <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Backend</td><td className="p-4">Shopify runs payments, inventory, checkout and fraud tooling</td><td className="p-4">You run the commerce application, database and providers</td></tr>
-                                <tr><td className="p-4 font-bold">Recurring platform fee</td><td className="p-4">Shopify plan and app fees continue to apply</td><td className="p-4">No license fee; Medusa is MIT-licensed. You pay for hosting, database and services instead</td></tr>
-                                <tr><td className="p-4 font-bold">Payments and PCI</td><td className="p-4">Handled within Shopify&apos;s scope</td><td className="p-4">Your responsibility, or your hosting provider&apos;s, to integrate and document</td></tr>
-                                <tr><td className="p-4 font-bold">Operational load</td><td className="p-4">Storefront only; the backend is somebody else&apos;s uptime problem</td><td className="p-4">Storefront plus commerce server, upgrades, backups and incident response</td></tr>
-                                <tr><td className="p-4 font-bold">Suited to</td><td className="p-4">Teams happy with Shopify&apos;s backend who want off Liquid</td><td className="p-4">Teams that want no platform dependency and have capacity to operate it</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <InsightBox variant="info" label="&ldquo;No platform fee&rdquo; is not &ldquo;no cost&rdquo;">
-                        The MIT license removes a license fee, not the work. Someone still has to run the commerce
-                        server, patch it, back it up, and answer the phone when checkout breaks at midnight. Compare total
-                        operating cost and who is accountable for uptime, not the license label.
-                    </InsightBox>
-
-                    <BlogHeader id="content">Where a headless CMS fits</BlogHeader>
-                    <BlogText>
-                        Product truth can remain in the commerce system while campaign pages, guides and editorial
-                        modules live in a content platform. Sanity&apos;s visual-editing documentation, read August 2, 2026, describes
-                        live previews and direct editing from the rendered page. Define which system owns each field,
-                        how product references resolve, who can publish and what happens when one system is unavailable.
-                    </BlogText>
-
-                    <BlogHeader id="what-each-benefit-costs">Benefits of headless commerce, and what each one costs</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Those three are the benefits almost every headless explainer leads with, and all three are
-                            real. None of them is free, and the cost is rarely in the same sentence as the benefit.
-                            Design freedom means the storefront is now code you own, so a visual change that used to be
-                            a theme setting becomes a development task and a deploy. Omnichannel means the commerce
-                            layer serves several surfaces, which is genuine leverage once you have a second surface and
-                            an overhead until you do.
-                        </BlogText>
-                    </div>
-                    <BlogText>
-                        The third one is worth reading carefully, because it is often stated backwards. Headless does
-                        not remove a release process, it adds one. A themed storefront publishes from the platform; a
-                        headless storefront builds, deploys and has to be rolled back by somebody. That can absolutely
-                        be faster, and on a team with continuous deployment it usually is, but the speed comes from
-                        the pipeline you now operate rather than from the architecture itself. If nobody owns that
-                        pipeline, updates get slower, not quicker.
-                    </BlogText>
-                    <BlogText>
-                        Worth knowing where the usual answer comes from: the explainers that rank for this question are
-                        mostly published by commerce platforms that sell headless products. That does not make them
-                        wrong, and we sell headless builds too, which is why the disclosure sits at the top of this
-                        page. It does mean the cost column is the part you will have to go looking for, so here it is
-                        in the same place as the benefits.
-                    </BlogText>
-
-                    <BlogHeader id="pros-cons">Pros and cons</BlogHeader>
-                    <BlogText>
-                        Read the two columns at different confidence levels. Everything on the left is something headless makes possible; everything on the right is something it makes certain. The advantages depend on how well you build, and the added responsibilities arrive regardless.
-                    </BlogText>
-                    <div className="my-6 grid gap-5 md:grid-cols-2">
-                        <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-6">
-                            <h3 className="mb-3 font-bold text-charcoal">Potential advantages</h3>
-                            <BlogList
-                                items={[
-                                    "Experience and frontend stack can be designed around the requirement.",
-                                    "Multiple channels can use governed commerce services.",
-                                    "Teams can choose explicit rendering, caching and deployment strategies.",
-                                    "Content and commerce workflows can be separated where useful.",
-                                ]}
-                            />
-                        </div>
-                        <div className="rounded-xl border border-amber-200 bg-amber-50 p-6">
-                            <h3 className="mb-3 font-bold text-charcoal">Added responsibilities</h3>
-                            <BlogList
-                                items={[
-                                    "Another application, dependency graph and deployment process.",
-                                    "API versioning, availability, rate limits and failure handling.",
-                                    "Preview, search, analytics, consent and merchandising integration.",
-                                    "Regression testing, security, observability and engineering ownership.",
-                                ]}
-                            />
-                        </div>
-                    </div>
-
-                    <BlogHeader id="seo">SEO and product discovery</BlogHeader>
-                    <BlogText>
-                        Preserve crawlable rendered content, stable product and collection URLs where practical,
-                        canonicals, internal links, status codes, sitemaps and accurate product structured data that
-                        matches visible content. Test variants, pagination, faceting and unavailable products. A
-                        framework or schema type does not guarantee indexing, rich results, rankings or AI citations.
-                        If the storefront move also changes URLs, read{" "}
-                        <Link href="/blog/will-migrating-hurt-my-seo" className={linkClass}>what happens to search visibility during a migration</Link>.
-                    </BlogText>
-
-                    <BlogHeader id="cost">What headless costs on a platform you already pay for</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Going headless doesn&apos;t replace your commerce platform&apos;s bill; it adds a storefront
-                            to it. On Shopify, the headless pieces themselves add little: Hydrogen is open source, and
-                            Shopify offers Oxygen hosting at no extra charge on its paid plans. The real costs are the
-                            build, the apps you replace, and whoever keeps the storefront running after launch. The
-                            Shopify guide linked in the Shopify section prices each line, from the Shopify plan to the
-                            quarterly API upgrades Shopify recommends. If you host the storefront
-                            yourself instead,{" "}
-                            <Link href="/blog/nextjs-hosting-zero-cost" className={linkClass}>what it takes to host a Next.js frontend</Link>{" "}
-                            sets out that line.
-                        </BlogText>
-                    </div>
-
-                    <BlogHeader id="what-you-lose">What you give up when you go headless</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            The editing experience, and it is the loss teams most often underestimate. A headless storefront is
-                            your own application, not a Liquid theme, so Shopify&apos;s theme editor does not apply to
-                            it. Neither do theme app extensions or any app that works by injecting itself into a theme.
-                            Anything a merchandiser used to change by dragging a section now needs either a content
-                            system wired up for the purpose or a developer. Checkout stays on Shopify, which is the part
-                            you want to keep, but everything in front of it becomes code you own.
-                        </BlogText>
-                    </div>
-                    <BlogText>
-                        Price that before you price the build. A storefront nobody on the marketing team can edit will
-                        get edited by the engineering team, and that is a recurring cost dressed up as a one-off. The
-                        honest version of this project includes whatever it takes to give the people who run campaigns
-                        their controls back.
-                    </BlogText>
-
-                    <BlogHeader id="worth-it">Is headless commerce worth it?</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            For most stores, no, and the reason is specific rather than cautious. Headless buys you
-                            control of the storefront and costs you the theme editor and an ongoing engineering
-                            commitment. It is worth it when you can name a
-                            requirement the theme demonstrably cannot meet after you have actually tried, when you have
-                            somebody who will own the storefront application after launch, and when the people who run
-                            campaigns will still be able to change a page without filing a ticket. Two out of three is
-                            not enough; the third one is where these projects quietly fail.
-                        </BlogText>
-                    </div>
-                    <BlogText>
-                        It helps to know who the enterprise platforms are built for. IDC&apos;s June 2024 MarketScape on
-                        headless commerce applications for enterprise, as distributed by BigCommerce, describes their
-                        buyers as &ldquo;typically multinational, multibrand firms transacting at a volume of $500+
-                        million in annual revenue.&rdquo; That is how IDC defines the buyer, not a rule about who can go
-                        headless, and a smaller store with a real blocked requirement can still justify it.
-                    </BlogText>
-                    <BlogText>
-                        The version of this question worth asking is not whether headless is better but what you are
-                        buying instead. The same budget spent on the existing theme, its images, its app load and its
-                        data layer usually moves the numbers that matter further, and it does not add an application to
-                        your maintenance. Run that comparison honestly before you commit;{" "}
-                        <Link href="/blog/shopify-store-speed-optimization" className={linkClass}>the Shopify speed diagnostics</Link>{" "}
-                        are the cheaper half of it, and if they close the gap you have saved a rebuild.
-                    </BlogText>
-
-                    <BlogHeader id="decision">A headless decision checklist</BlogHeader>
-                    <BlogText>
-                        Seven questions, and the first two decide the rest: what requirement is blocked today, what evidence proves it, and could a theme, app, content or infrastructure change solve it more safely. If you cannot answer those with something specific, the remaining five are premature.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "What requirement is blocked today, and what evidence proves it?",
-                            "Can a theme, app, content or infrastructure change solve it more safely?",
-                            "Which system is the source of truth for products, content, customers, orders, payments and search?",
-                            "Which platform capabilities are available through the chosen APIs?",
-                            "Who owns security, releases, incident response and API upgrades?",
-                            "What are the baseline, acceptance profiles, rollback plan and business guardrails?",
-                            "What is the three-year cost using current vendor quotes and internal effort?",
-                        ]}
-                    />
-
-                    <BlogHeader id="our-approach">PandaCodeGen&apos;s approach</BlogHeader>
-                    <BlogText>
-                        We begin with a <Link href="/free-audit" className="text-cognac hover:underline">free fit audit</Link> (share your website URL and email) and only recommend a custom storefront when the documented
-                        requirements justify it. <Link href="/work/panda-patches" className={linkClass}>Panda Patches</Link> is
-                        owned by a PandaCodeGen co-founder and can be described as a
-                        first-party architecture example, but this article does not claim unverified speed, conversion
-                        or revenue results for it. Client accounts can remain under client control, reusable internal
-                        tools remain PandaCodeGen property, and third-party components retain their licenses according
-                        to the signed terms.
-                    </BlogText>
-                    <BlogText>
-                        A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. Refund is tied to
-                        failure to deliver the signed scope. Where the accepted project terms record it, Starter includes 15 calendar days of launch defect support; Growth and Scale include 30. Performance acceptance applies only to the named pages,
-                        profiles, environment, repeated runs, exclusions and remedy in the contract.
+                        You keep paying for the commerce platform, and add a storefront on top: the build, replacements for theme apps, sometimes hosting, and upkeep. On Shopify the headless pieces themselves add little, because Hydrogen is free and Oxygen hosting is included in its paid plans. <Link href="/blog/shopify-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Our Shopify guide</Link> prices each line. If you host it elsewhere, see <Link href="/blog/nextjs-hosting-zero-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what Next.js hosting costs</Link>.
                     </BlogText>
 
                     <h3 id="our-tiers" className="mb-3 mt-8 text-xl font-bold text-charcoal">What we charge for this work</h3>
@@ -606,6 +356,22 @@ export default function WhatIsHeadlessCommercePage() {
                         project past a standard tier are set out in the{" "}
                         <Link href="/blog/website-rebuild-cost-2026" className={linkClass}>rebuild scoping guide</Link>.
                     </BlogText>
+
+                    <BlogHeader id="seo">Will going headless hurt your SEO?</BlogHeader>
+                    <BlogText>
+                        It can if pages move or stop showing their content to search engines. Keep the same product and collection addresses where you can, and redirect the ones that change. Make sure each page&apos;s text, price and stock are in the page itself, not only loaded by a script afterwards. Then test product options, filters and sold-out items. Our guide to <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">migrations and SEO</Link> lists the checks.
+                    </BlogText>
+
+                    <BlogHeader id="decision">Questions to answer before you decide</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>What can&apos;t your store do today, and how do you know it costs you sales?</li>
+                        <li>Could a theme change, an app or a repair solve it?</li>
+                        <li>Which system will hold products, content, customers and orders?</li>
+                        <li>Can the storefront reach everything you need through the APIs?</li>
+                        <li>Who will update it, test it and fix it at night?</li>
+                        <li>How will you go back if the launch goes wrong?</li>
+                        <li>What will it cost over three years, including upkeep?</li>
+                    </ul>
 
                     {postFAQs.length > 0 && (
                         <>
@@ -624,11 +390,12 @@ export default function WhatIsHeadlessCommercePage() {
                         ))}
                     </ul>
 
+
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Find out whether headless is justified</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            We will compare repair, theme, headless and full-platform options against the same
-                            requirements, operating model and acceptance evidence.
+                            Tell us what the store has to do. We&apos;ll compare a repair, a better theme and a headless
+                            build against that list, and tell you which one we&apos;d pay for.
                         </p>
                         <QuoteModalButton cta="headless_commerce_fit_audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us about your site <ArrowRight className="h-4 w-4" />

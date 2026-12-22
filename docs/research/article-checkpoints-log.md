@@ -1529,3 +1529,18 @@ Search Console, 90 days to 19 Dec 2026; seodata US volumes.
 - Tothbot review before the edits and a final read after. Not applied: publishing invoices as proof; notes on labels that only ran together in pasted text.
 - Vercel says Flat Rate CDN stops covering ISR Writes events from 20 January 2027. Meaning unclear, left off the page; recheck then.
 - Watch: indexing after the push, then 5 Jan and 19 Jan 2027.
+
+## 2026-12-23 plugin security, slow WooCommerce, headless commerce, Shopify app costs (titles and H1s frozen)
+
+Search Console, 28 to 90 days to 19 Dec 2026; seodata US volumes.
+
+| Post | Searches seen | Main change |
+|---|---|---|
+| wordpress-plugin-security-2026 | queries hidden; 1,779 impressions in 28 days (wordpress plugin security 720 a month) | What to do this week, Am I affected table, WP Rocket (CVE-2026-125812), WordPress and PHP version-share dataset, December PHP fixes; about 1,700 words shorter |
+| woocommerce-too-slow | checkout slow 180 at 49, add to cart slow 126 at 33 | Start with the part that's slow table; add to cart, checkout and admin sections; test store kept |
+| what-is-headless-commerce | headless commerce 1,084 at 33.4 (1,600 a month) | Plain definition, benefit and cost table, shorter; Medusa licence corrected; two quotes removed |
+| shopify-app-costs-real-monthly-bill | shopify mobile app pricing 240 at 34, development cost 87 at 58 | Prices and calculator first, mobile and custom app cost factors, one section on cutting the bill replacing eight audit steps; FAQs 13 to 10 |
+
+- New dataset: docs/research/datasets/wordpress-version-share-2026-12 (WordPress.org stats, 22 Dec 2026).
+- Tothbot review before and a final read after. Not applied: publishing invoices or clients' patch times as proof; re-running the 44-store test now (possible in January).
+- Watch: 5 Jan and 19 Jan 2027.

@@ -2,14 +2,14 @@ import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { Activity, Database, Gauge, ShoppingCart, Wrench } from "@/components/ui/EditorialIcons";
+import { Database, Wrench } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import ArticleContents from "@/components/blog/ArticleContents";
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-25",
-        modifiedTime: "2026-12-07",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/woocommerce-too-slow")],
@@ -80,7 +80,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath(`/blog/${postId}`),
             datePublished: "2026-03-25",
-            dateModified: "2026-12-07",
+            dateModified: "2026-12-22",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -95,8 +95,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "WooCommerce performance",
             keywords: ["WooCommerce slow", "WooCommerce add to cart slow", "WooCommerce checkout slow", "WooCommerce backend slow", "speed up WooCommerce", "WooCommerce Core Web Vitals", "headless WooCommerce"],
-            wordCount: 4941,
-            timeRequired: "PT25M",
+            wordCount: 3600,
+            timeRequired: "PT14M",
             inLanguage: "en-US",
             about: [
                 { "@type": "Thing", name: "WooCommerce", sameAs: ["https://en.wikipedia.org/wiki/WooCommerce", "https://woocommerce.com"] },
@@ -116,7 +116,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-03-25",
-            dateModified: "2026-12-07",
+            dateModified: "2026-12-22",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -153,15 +153,13 @@ export default function WooCommerceTooSlowPage() {
                             WooCommerce Too Slow? <span className="italic text-cognac">Diagnose Before You Rebuild</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            WooCommerce is usually slow for a reason you can name and locate: every uncached page is
-                            assembled per request by PHP and the database, WooCommerce loads cart-refreshing JavaScript
-                            on every page that shows the mini-cart, which many themes put in the header of every page, and cart, checkout and account pages can&apos;t be
-                            full-page cached because they hold customer state. Extensions, media and hosting then add
-                            to whichever of those is already hurting. Find which layer is responsible on your store
-                            before buying another plugin or committing to a new architecture.
+                            A slow WooCommerce store usually has one or two causes you can find. Checkout, add to cart, the
+                            admin area and the shop pages each slow down for different reasons, so start with the part
+                            that&apos;s slow. Check order storage, shipping Debug mode and extra carts first. In our test
+                            store, saving every order twice and leaving Debug mode on each added a quarter of a second or more.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            The original August 2, 2026 analysis draws on Google and WooCommerce documentation. The add to cart and checkout sections were rechecked against WooCommerce&apos;s docs and source code on October 4, 2026. On December 7, 2026 we timed cart and checkout requests on a test store: <a href="#test-store" className={inlineLinkClass}>see what we measured</a>.
+                            Requirements and caching rules re-read on WooCommerce&apos;s own pages in December 2026. The add to cart and checkout details come from its docs and source code, read on October 4, 2026, and we timed the requests on a test store on December 7, 2026: <a href="#test-store" className={inlineLinkClass}>see what we measured</a>.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -173,204 +171,41 @@ export default function WooCommerceTooSlowPage() {
                         name="Hassan Jamal"
                         role="Co-founder and Lead Engineer"
                         postId="woocommerce-too-slow" published="2026-03-25"
-                        readTime="17 min read"
+                        readTime="14 min read"
                         bio="Hassan is PandaCodeGen's co-founder and lead engineer. He audits WooCommerce stores layer by layer, from field data down to the database, and rebuilds storefronts as custom Next.js when the measurement supports it."
                         linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                     />
 
-                    <div className="my-10">
-                        <PageSpeedAnimation />
-                    </div>
 
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
-                        <BlogList
-                            items={[
-                                "There's no defensible universal PageSpeed range for WooCommerce stores. Test this store, its pages and its real users.",
-                                "Use Chrome UX Report field data for user experience and controlled lab runs for diagnosis. They answer different questions.",
-                                "Cache public pages where safe, but keep customer-specific cart, checkout and account data dynamic.",
-                                "Repair hosting, queries, extensions, assets and transaction flows before deciding that WooCommerce itself must be replaced.",
-                                "Choose headless or a full migration only when the business case and operating model justify the added system boundaries.",
-                            ]}
-                        />
-                    </section>
-
-                    <h2 className="mt-12 mb-3 text-2xl font-bold text-charcoal">Four kinds of evidence, and what each one settles</h2>
-                    <p className="mb-2 leading-relaxed text-stone-700">
-                        A WooCommerce speed argument usually stalls because two people are holding different evidence.
-                        Field data tells you what real customers experienced and can&apos;t tell you why. A lab trace
-                        tells you why and can&apos;t tell you how common it is. Backend measurement is the only thing
-                        that sees server time, and commerce timing is the only thing that sees whether the order got
-                        placed. Collect all four before deciding anything.
-                    </p>
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: Activity, title: "Field", body: "Real-user Core Web Vitals by page type, device and geography." },
-                            { icon: Gauge, title: "Lab", body: "Repeatable traces, requests, JavaScript, images and rendering." },
-                            { icon: Database, title: "Backend", body: "Server time, PHP workers, queries, cache and external calls." },
-                            { icon: ShoppingCart, title: "Commerce", body: "Add to cart, shipping, tax, payment and order creation." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-11 w-11 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <ArticleContents />
-                    <BlogHeader id="score">Does WooCommerce have a typical PageSpeed score?</BlogHeader>
+                    <BlogHeader id="start-here">Start with the part that&apos;s slow</BlogHeader>
                     <BlogText>
-                        No reliable platform-wide score applies to every WooCommerce store. <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> is a controlled
-                        lab test, and its score changes with the tested URL, device profile, network, CPU, content and
-                        run conditions. PageSpeed Insights may also show Chrome UX Report field data collected from real
-                        users. Record which dataset you&apos;re discussing.
-                    </BlogText>
-                    <InsightBox variant="warning" label="A common reporting error">
-                        A Lighthouse score of 90 or above is Lighthouse&apos;s own good-score band. It isn&apos;t a Google
-                        ranking threshold. Core Web Vitals are used by Google&apos;s ranking systems, but relevance and
-                        many other signals count too, and a passing result doesn&apos;t guarantee rankings or revenue. For what each
-                        metric measures, see{" "}
-                        <Link href="/blog/core-web-vitals-explained" className={inlineLinkClass}>Core Web Vitals explained</Link>,
-                        and for the relationship between the two,{" "}
-                        <Link href="/blog/how-website-speed-affects-seo" className={inlineLinkClass}>how site speed relates to search performance</Link>.
-                    </InsightBox>
-
-                    <BlogHeader id="baseline">Build a useful baseline</BlogHeader>
-                    <BlogText>
-                        Test a real example of each: home, a category, a product, search, the cart, checkout and the account area.
-                        Segment field data where enough traffic exists. For lab work, keep the same URL, device profile,
-                        network, test region, consent state, account state and data set. Run each case multiple times and
-                        keep the median plus the raw results. Note releases, promotions and traffic spikes that could
-                        distort comparisons. If you haven&apos;t narrowed the problem to a layer yet,{" "}
-                        <Link href="/blog/how-to-speed-up-your-website" className={inlineLinkClass}>our walkthrough for tracing a slow-loading site</Link>{" "}
-                        is the wider starting point.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Core Web Vitals field status and metric distributions",
-                            "Server response time and cache status for public and dynamic requests",
-                            "Largest image and font payloads, render-blocking assets and long JavaScript tasks",
-                            "Slow database queries, repeated option loads and remote API calls",
-                            "PHP worker, CPU, memory, database and object-cache saturation",
-                            "Cart, checkout, payment, webhook and order-processing duration",
-                            "Errors, timeouts and performance changes by template, device and geography",
-                        ]}
-                    />
-
-                    <BlogHeader id="causes">Eight common causes of a slow WooCommerce store</BlogHeader>
-                    <BlogText>
-                        Slowness on a WooCommerce store almost always traces to one of eight layers: hosting, caching,
-                        extensions, the theme or builder, media, the database, third-party scripts, or background
-                        operations. Work down the table and gather the evidence in the right-hand column before changing
-                        anything, because each layer produces a different symptom and the wrong fix costs you time
-                        without moving the number.
+                        Find your row, try the first check, then read that section. Each of these has a different cause, so one plugin rarely fixes them all.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[980px] border-collapse text-left text-sm">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Layer</th><th className="p-4">What to inspect</th><th className="p-4">Evidence before changing it</th></tr>
+                                <tr><th scope="col" className="p-4">What&apos;s slow</th><th scope="col" className="p-4">Usual cause</th><th scope="col" className="p-4">Check this first</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Hosting</td><td className="p-4">Workers, CPU, memory, storage, database latency and region</td><td className="p-4">Resource graphs, queueing and server traces</td></tr>
-                                <tr><td className="p-4 font-bold">Caching</td><td className="p-4">Page, object, browser and CDN cache behavior</td><td className="p-4">Cache headers, hit rates and bypass reasons</td></tr>
-                                <tr><td className="p-4 font-bold">Extensions</td><td className="p-4">Queries, hooks, assets, scheduled work and remote calls</td><td className="p-4">Profile with controlled enable and disable tests</td></tr>
-                                <tr><td className="p-4 font-bold">Theme and builder</td><td className="p-4">DOM size, CSS, JavaScript, fonts and template work</td><td className="p-4">Coverage, trace and rendered comparison</td></tr>
-                                <tr><td className="p-4 font-bold">Media</td><td className="p-4">Dimensions, formats, variants, eager loading and CDN delivery</td><td className="p-4">Request waterfall and visual quality checks</td></tr>
-                                <tr><td className="p-4 font-bold">Database</td><td className="p-4">Slow queries, indexes, autoloaded data, sessions and table growth</td><td className="p-4">Query logs, explain plans and table inventory</td></tr>
-                                <tr><td className="p-4 font-bold">Third parties</td><td className="p-4">Analytics, ads, chat, reviews, search and payment scripts</td><td className="p-4">Consent-state waterfall and failure simulation</td></tr>
-                                <tr><td className="p-4 font-bold">Operations</td><td className="p-4">Cron, imports, feeds, backups, scans and concurrent admin work</td><td className="p-4">Job timing, locks, queues and resource overlap</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#checkout" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Checkout</a></th><td className="p-4 align-top">Shipping, tax, payment or fraud services answering slowly, or every order being saved twice</td><td className="p-4 align-top">Is shipping Debug mode off, and is order compatibility mode off?</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#add-to-cart" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Add to cart</a></th><td className="p-4 align-top">Each click waits for the server, and plugins add work to it</td><td className="p-4 align-top">Is there more than one mini-cart on the page?</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#admin" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">The admin area</a></th><td className="p-4 align-top">Old order storage, leftover plugin settings, background jobs</td><td className="p-4 align-top">Is High-Performance Order Storage on?</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#causes" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shop and product pages</a></th><td className="p-4 align-top">Pages not cached, large photos, too many scripts</td><td className="p-4 align-top">Does the page load fast on a second visit while signed out?</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Everything, all day</th><td className="p-4 align-top">A server that&apos;s too small or out of date</td><td className="p-4 align-top">Does your host meet <a href="https://woocommerce.com/document/server-requirements/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WooCommerce&apos;s requirements</a>?</td></tr>
                             </tbody>
                         </table>
                     </div>
-
-                    <BlogQuote>
-                        Every uncached page is assembled per request. That&apos;s the mechanism, not a general complaint about the platform.
-                    </BlogQuote>
-
-                    <BlogHeader id="fix-ladder">How to speed up WooCommerce: a measured fix ladder</BlogHeader>
                     <BlogText>
-                        Fix a WooCommerce store from the bottom of the stack upward: environment first, then caching,
-                        then assets, then the code that runs on each request. The order counts, because a tuning
-                        change made on an under-provisioned server or an unsupported PHP version measures nothing.
-                        Change one variable at a time and retest the same pages and the same transaction flows after
-                        each step.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Back up the store and reproduce the issue in a production-like test environment.",
-                            "Check the environment against WooCommerce's own recommendations first: PHP 8.3 or greater, MySQL 8.0 or greater (or MariaDB 10.6 or greater), and a WordPress memory limit of 256 MB or greater. A store below these is being slowed by its environment before any tuning starts.",
-                            "Fix errors, unsupported runtime versions, failed jobs and resource exhaustion.",
-                            "Set up caching properly, and make sure the cart, checkout and account pages are never cached.",
-                            "Optimize the largest images, fonts, CSS and JavaScript found in the trace.",
-                            "Profile expensive queries, hooks, extension code and remote requests.",
-                            "Reduce or replace a component only after an isolated test shows its effect.",
-                            "Retest the same pages and transaction flows, then monitor real users after release.",
-                        ]}
-                    />
-                    <BlogText>
-                        A faster home page isn&apos;t enough if search, product variations or checkout stop working
-                        correctly. Performance work is complete only when functional acceptance still passes. The generic version of this ladder, with the frontend steps
-                        expanded, is in{" "}
-                        <Link href="/blog/how-to-speed-up-your-website" className={inlineLinkClass}>our guide to speeding up a website</Link>.
+                        In <a href="#test-store" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our own test store</a>, saving every order twice added about 330 ms to each order, and shipping Debug mode nearly doubled the wait for a slow shipping rate. Both are settings you can change in a minute, once you&apos;ve checked it&apos;s safe. If you have a developer or a host who helps you, send them your row from the table and ask them to time it with <a href="#time-it" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the steps below</a>.
                     </BlogText>
 
-                    <BlogHeader id="mechanisms">Two mechanisms to understand before you buy a plugin</BlogHeader>
-                    <BlogText>
-                        Most WooCommerce speed advice skips the mechanism and jumps to a product recommendation. These two
-                        explain much of what a real audit finds, and knowing them changes which fix you reach for.
-                    </BlogText>
-
-                    <h3 className="mt-6 text-xl font-bold text-charcoal">Cart fragments load wherever the mini-cart renders</h3>
-                    <BlogText>
-                        WooCommerce used to enqueue the cart-fragments script on every page route. That changed in
-                        WooCommerce 7.8, released June 2023: the script now loads only where the Cart Widget is
-                        rendered, where a third-party script declares it as a dependency, or where it is explicitly
-                        enqueued in code. The catch is how often one of those is true. Storefront and many commercial
-                        themes hardcode the mini-cart into the header template, so it renders everywhere and the script
-                        comes with it. Where that happens, an AJAX request to refresh cart state fires on your homepage,
-                        About page and contact page, and because the response varies per visitor, page caching
-                        doesn&apos;t remove it. Check your own store instead of assuming either way: load a page that
-                        has no cart on it and look for <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-cart-fragments</code> in the network panel. If it&apos;s there,
-                        WooCommerce publishes a filter to scope it to shop pages, and the mini-cart block avoids the API
-                        altogether. The same compounding pattern across the wider plugin set is covered
-                        in{" "}
-                        <Link href="/blog/how-to-fix-slow-wordpress" className={inlineLinkClass}>how plugins accumulate into a page-weight problem</Link>.
-                    </BlogText>
-
-                    <h3 className="mt-6 text-xl font-bold text-charcoal">WooCommerce doesn&apos;t modernize your images for you</h3>
-                    <BlogText>
-                        WooCommerce generates cropped thumbnails, and WordPress core has emitted
-                        <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">srcset</code> and <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">sizes</code> markup since version 4.4, so responsive
-                        candidates do exist. What neither does is convert uploads to WebP or AVIF, or enforce an upload
-                        size limit. Upload a full-resolution DSLR product photo and the largest candidate mobile
-                        browsers can pick is still very close to it.
-                        Google reports WebP lossy images as 25 to 34% smaller than comparable JPEG at equivalent SSIM quality index, and without that qualifier the number means little: it&apos;s a saving at matched quality, not a free one. AVIF is typically smaller
-                        again. On a product page carrying eight unoptimized photos, that difference is the gap between a
-                        page that renders quickly on mobile data and one that doesn&apos;t.
-                    </BlogText>
-
-                    <BlogHeader id="cache">Why cart, checkout and account need different caching rules</BlogHeader>
-                    <BlogText>
-                        WooCommerce&apos;s caching guide says Cart, Checkout and My Account should stay dynamic because
-                        they contain customer and session-specific information. That doesn&apos;t mean these journeys
-                        can&apos;t be improved. It means a full-page cache must not serve one customer&apos;s state to another.
-                        Optimize application work, database access, object caching, APIs and frontend behavior, and
-                        keep every result correct.
-                    </BlogText>
+                    <ArticleContents />
 
                     <BlogHeader id="add-to-cart">Why is WooCommerce add to cart slow?</BlogHeader>
                     <BlogText>
-                        WooCommerce add to cart is slow because the click isn&apos;t a local update. It&apos;s a server round trip that runs
-                        WordPress, resolves the product, checks stock and pricing, writes the cart to the session, and
-                        then hands back a fragment for the mini-cart to redraw. In a browser network panel a classic store
-                        shows the add as <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax=add_to_cart</code>, and its response already carries the
-                        updated mini-cart. A block-based store uses the Store API instead and posts to <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">/wc/store/v1/cart/add-item</code>,
-                        which returns the whole cart. Either way it&apos;s a full server round trip where the shopper expects an instant update. On a variable
-                        product it also has to match the chosen variation. Because the response differs per visitor it can&apos;t be served from a
-                        page cache, so it lands on PHP every time, competing for the same workers as everything else on
-                        the site. Any extension hooked into the add-to-cart action, such as bundles, add-ons,
-                        subscriptions or upsell logic, runs inside that same request.
+                        Because every click waits for the server. WordPress starts up, finds the product, checks stock and price, saves the cart and sends back the updated mini-cart. That answer is different for each shopper, so it can&apos;t be cached. Check for a second mini-cart first, then time the request. Bundles, add-ons, subscriptions and upsell plugins all add their own work to the same click.</BlogText>
+                    <BlogText>
+                        In your browser&apos;s Network panel, a classic store shows the click as <code className="rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax=add_to_cart</code>. A store built with blocks sends it to <code className="rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">/wc/store/v1/cart/add-item</code> and gets the whole cart back.
                     </BlogText>
                     <BlogText>
                         Which request you see depends on where the button is. On shop and category pages, the
@@ -379,7 +214,7 @@ export default function WooCommerceTooSlowPage() {
                         On a single product page in a classic theme, the default template submits the product form
                         instead, so the shopper waits for the whole product page to be rebuilt on the server. If
                         &ldquo;Redirect to the cart page after successful addition&rdquo; is ticked under{" "}
-                        <strong>WooCommerce &rarr; Settings &rarr; Products</strong>, they wait for the cart page as
+                        <strong>WooCommerce, Settings, Products</strong>, they wait for the cart page as
                         well. Both settings were read from{" "}
                         <a href="https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/admin/settings/class-wc-settings-products.php" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>WooCommerce&apos;s source code</a>{" "}
                         on October 4, 2026.
@@ -389,9 +224,9 @@ export default function WooCommerceTooSlowPage() {
                     </BlogText>
                     <BlogList
                         items={[
-                            "Separate click responsiveness from the network request and UI update.",
-                            "Inspect variation logic, stock checks, pricing rules, bundles and add-on extensions.",
-                            "Trace Store API or AJAX requests, database queries and remote dependencies.",
+                            "Find out where the delay is: the button reacting, the server replying, or the page updating.",
+                            "Try a simple product and one with options. If only the second is slow, look at variations, pricing rules, bundles and add-ons.",
+                            "Time the request itself with the steps below, and look for database queries or outside services that take most of it.",
                             "Check for more than one mini-cart on the page. A theme cart, a slide-out cart plugin and a page-builder cart widget each add their own HTML to the add-to-cart response. In our test store a second cart made that response about 3.6 times bigger but added little server time, so check what each cart plugin does on top.",
                             "Check whether analytics or personalization duplicates work after the action.",
                             "Test guest and signed-in states, simple and variable products, and an empty and populated cart.",
@@ -400,21 +235,17 @@ export default function WooCommerceTooSlowPage() {
 
                     <BlogHeader id="checkout">Why is WooCommerce checkout slow?</BlogHeader>
                     <BlogText>
-                        WooCommerce checkout is the slowest page in most stores because it&apos;s the one page that can never be
-                        full-page cached. WooCommerce&apos;s own caching guidance is explicit that Cart, Checkout and My
-                        Account must stay dynamic, since they carry customer and session-specific data. So every load
-                        runs the full stack: it holds customer state, calculates shipping and tax, and checks stock.
-                        Separate the three stages before you optimise, because they cost different things. The initial
-                        load builds the form and the totals. Changing an address or a shipping method fires a
-                        recalculation over AJAX, and that is where a slow checkout usually reveals itself, since a
-                        shopper triggers it several times. Only when they press Place Order does WooCommerce contact
-                        the payment provider and write the order. Every extension hooked into any of those adds its
-                        work to the same request, and a slow payment or fraud service becomes your slow checkout.
+                        Because checkout is worked out fresh for every shopper, and it often has to wait for other companies. WooCommerce&apos;s caching guide says the cart, checkout and account pages must never be cached, so the server does the full job each time. There are three separate waits, and each has its own cause:</BlogText>
+                    <BlogList items={[
+                        "Opening the page. The server builds the form, the totals and the payment options.",
+                        "Changing the address or shipping method. Shipping and tax are worked out again, and shoppers do this several times. A slow carrier service shows up here.",
+                        "Pressing Place Order. WooCommerce contacts the payment provider and saves the order. A slow payment or fraud check shows up here.",
+                    ]} />
+                    <BlogText>
+                        Plugins that hook into any of those steps add their time to it.
                     </BlogText>
                     <BlogText>
-                        Test each supported country, shipping method, tax path and payment method. Inspect address
-                        changes, repeated recalculation, payment-provider latency, fraud services, webhooks and order
-                        hooks. Simulate third-party slowness and failure, not only the happy path.
+                        Test each country, shipping method and payment method you offer, because one of them can be slow while the rest are fine.
                     </BlogText>
                     <BlogText>
                         The recalculation request looks different depending on which checkout you run. Since WooCommerce
@@ -461,7 +292,7 @@ export default function WooCommerceTooSlowPage() {
                     <h3 id="time-cart-and-checkout" className="mt-10 mb-4 text-2xl font-bold text-charcoal">How to time a slow add to cart or checkout</h3>
                     <div data-speakable="true">
                         <BlogText>
-                            Time the request, not the page. Add to cart and checkout feel slow because of one or two
+                            Time the click, not the whole page. Add to cart and checkout feel slow because of one or two
                             server round trips, and a PageSpeed run of the checkout page measures neither of them. Five
                             steps find which request is slow and what it&apos;s waiting on.
                         </BlogText>
@@ -575,7 +406,7 @@ export default function WooCommerceTooSlowPage() {
                         each order to HPOS. It sat between the two HPOS results; the test shows that, not why.
                     </BlogText>
                     <BlogText>
-                        <strong>Debug mode doubled the cost of a slow shipping rate.</strong> The carrier rate here is
+                        <strong>Debug mode nearly doubled the cost of a slow shipping rate.</strong> The carrier rate here is
                         simulated: a shipping method that waits 250 ms, standing in for a live carrier call. With Debug
                         mode off, sending the same address again reused WooCommerce&apos;s rate cache and skipped the
                         wait. With Debug mode on, every recalculation took about 500 ms longer than flat rate alone, and
@@ -589,176 +420,134 @@ export default function WooCommerceTooSlowPage() {
                         than HTML.
                     </BlogText>
 
+
                     <BlogHeader id="admin">Why is the WooCommerce backend (wp-admin) slow?</BlogHeader>
                     <BlogText>
-                        A slow WooCommerce admin is a different problem from a slow storefront, and it usually comes from the
-                        database, not the frontend. Two causes account for most of it: options in
-                        <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wp_options</code>
-                        set to autoload, which are read on every request and accumulate as extensions come and
-                        go; and order storage, because before High-Performance Order Storage every order lived in the
-                        same table as posts, so the Orders screen slowed down as the store grew. Background work such as
-                        scheduled actions, imports and feeds competes for the same resources and makes both worse.
+                        Usually because of the database. A slow admin area is a separate problem from a slow shop, and a caching plugin won&apos;t fix it. Check these four in order:
                     </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Order storage.</strong> Older stores save orders alongside pages and blog posts, so the Orders screen slows down as you grow. High-Performance Order Storage (HPOS) gives orders their own tables. Look under WooCommerce, Settings, Advanced, Features.</li>
+                        <li><strong>Compatibility mode.</strong> This setting saves each order twice, in the old place and the new one, until you switch it off. It&apos;s there for the move to HPOS, so keep it on while you test and turn it off when every plugin supports the new storage.</li>
+                        <li><strong>Settings loaded on every page.</strong> Some plugins make WordPress load their settings on every page, from the <code className="rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wp_options</code> table, and removed plugins often leave theirs behind. Ask your developer to list the largest ones.</li>
+                        <li><strong>Background jobs.</strong> Imports, product feeds, backups and scheduled actions compete with your staff for the same server. Look under WooCommerce, Status, Scheduled Actions, and move heavy jobs to the night.</li>
+                    </ol>
                     <BlogText>
-                        Separate back-office performance from storefront performance. Review order-list queries,
-                        analytics, scheduled actions, imports, search, extension dashboards and database size. Record
-                        whether High-Performance Order Storage is active, whether compatibility synchronization is
-                        running and whether every critical extension declares compatibility. Much of this overlaps with
-                        the underlying WordPress install, which{" "}
-                        <Link href="/blog/how-to-fix-slow-wordpress" className={inlineLinkClass}>our evidence-led method for fixing a slow WordPress site</Link>{" "}
-                        covers layer by layer.
+                        Our guide to <Link href="/blog/how-to-fix-slow-wordpress" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">fixing a slow WordPress site</Link> covers the parts that aren&apos;t specific to WooCommerce.
                     </BlogText>
 
-                    <BlogHeader id="hpos">What HPOS can and can&apos;t prove</BlogHeader>
+                    <BlogHeader id="hpos">What HPOS fixes and what it doesn&apos;t</BlogHeader>
                     <BlogText>
-                        High-Performance Order Storage uses dedicated order tables and indexes. WooCommerce enables it by
-                        default for new installations from version 8.2, and on an existing store you turn it on at
-                        <strong> WooCommerce &rarr; Settings &rarr; Advanced &rarr; Features</strong>. Compatibility mode
-                        keeps the legacy post tables in sync while you transition, which is the safe way to move but also
-                        means you&apos;re writing orders twice until you turn it off. It can improve order-data operations, but it
-                        isn&apos;t a universal storefront cure and no fixed speedup applies to every store. The double write
-                        does have a cost you can measure: <a href="#test-store" className={inlineLinkClass}>in our test store</a> it added about
-                        330 ms to each order placed. Test on a
-                        production-like copy, verify extension compatibility, synchronize and reconcile data, exercise
-                        every payment path and keep a rollback plan.
+                        HPOS speeds up work on orders. It won&apos;t make your product pages load faster. WooCommerce has turned it on for new stores since version 8.2, so an older store may still be on the old storage.
+                    </BlogText>
+                    <BlogText>
+                        Before you switch, try it on a copy of the store. Check that every plugin says it supports HPOS, place an order with each payment method, and keep a way back.
                     </BlogText>
 
-                    <BlogHeader id="security">Performance and security maintenance overlap</BlogHeader>
+                    <BlogHeader id="causes">Why are my shop and product pages slow? Eight places to look</BlogHeader>
                     <BlogText>
-                        Unsupported extensions, abandoned code and uncontrolled updates can create both reliability and
-                        security risk. Keep an inventory of WordPress, WooCommerce, theme, extensions and custom code.
-                        Remove unused components after confirming dependencies, test updates in staging, use
-                        least-privilege access, protect backups and monitor logs. A smaller dependency set can reduce
-                        work, but no architecture has zero third-party or security risk. We looked at how that exposure
-                        is changing in{" "}
-                        <Link href="/blog/wordpress-ai-security-risk-2026" className={inlineLinkClass}>our review of WordPress security risk in 2026</Link>.
-                    </BlogText>
-
-                    <BlogHeader id="business">Measure business effect without invented revenue math</BlogHeader>
-                    <BlogText>
-                        Define the affected journey and compare performance cohorts in your own analytics. Watch product
-                        discovery, add-to-cart, checkout start, payment success, errors and support contacts. Control for
-                        campaign, price, stock, device, geography and seasonality where possible. Faster pages can
-                        improve experience, but a public benchmark doesn&apos;t prove the conversion or revenue result
-                        for this store.
-                    </BlogText>
-                    <BlogText>
-                        If the funnel numbers point somewhere other than performance, diagnose that instead of optimising
-                        further. Our companion guide to{" "}
-                        <Link href="/blog/woocommerce-low-conversion-rate" className={inlineLinkClass}>a low WooCommerce conversion rate</Link>{" "}
-                        works through the four stages separately, because a drop between product view and add to cart
-                        isn&apos;t a speed problem and won&apos;t respond to a speed fix.
-                    </BlogText>
-
-                    <BlogHeader id="options">Repair, headless WooCommerce or replace?</BlogHeader>
-                    <BlogText>
-                        Repair WooCommerce when the measurement points at things you can change and the platform still
-                        does what the business needs. Go headless when the back office is working and the storefront
-                        is the thing holding you back, accepting that you now run two systems and whatever sits between them.
-                        Replace WooCommerce only when the core workflows, the data model or the scale no longer fit,
-                        because that&apos;s the option that costs a data migration and a retraining exercise on top of the
-                        build.
+                        Most slow stores we&apos;d check come down to one or two of these eight areas. Look at the evidence
+                        in the right-hand column before you change anything, because the wrong fix costs time and
+                        leaves the store just as slow.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[980px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Option</th><th className="p-4">Potential fit</th><th className="p-4">Main tradeoff to test</th></tr>
+                                <tr><th className="p-4">Layer</th><th className="p-4">What to inspect</th><th className="p-4">Evidence before changing it</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Optimize WooCommerce</td><td className="p-4">Capabilities fit and measured bottlenecks are repairable</td><td className="p-4">Ongoing platform and extension operations</td></tr>
-                                <tr><td className="p-4 font-bold">Headless WooCommerce</td><td className="p-4">Woo back office stays while a separate storefront solves defined needs</td><td className="p-4">Preview, cache invalidation, search, cart, checkout and two-system ownership</td></tr>
-                                <tr><td className="p-4 font-bold">Replace WooCommerce</td><td className="p-4">Core workflows, scale, data model or operations no longer fit</td><td className="p-4">Data migration, feature parity, retraining, cutover and support</td></tr>
+                                <tr><td className="p-4 font-bold">Hosting</td><td className="p-4">Workers, CPU, memory, storage, database latency and region</td><td className="p-4">Resource graphs, queueing and server traces</td></tr>
+                                <tr><td className="p-4 font-bold">Caching</td><td className="p-4">Page, object, browser and CDN cache behavior</td><td className="p-4">Cache headers, hit rates and bypass reasons</td></tr>
+                                <tr><td className="p-4 font-bold">Extensions</td><td className="p-4">Queries, hooks, assets, scheduled work and remote calls</td><td className="p-4">Profile with controlled enable and disable tests</td></tr>
+                                <tr><td className="p-4 font-bold">Theme and builder</td><td className="p-4">DOM size, CSS, JavaScript, fonts and template work</td><td className="p-4">Coverage, trace and rendered comparison</td></tr>
+                                <tr><td className="p-4 font-bold">Media</td><td className="p-4">Dimensions, formats, variants, eager loading and CDN delivery</td><td className="p-4">Request waterfall and visual quality checks</td></tr>
+                                <tr><td className="p-4 font-bold">Database</td><td className="p-4">Slow queries, indexes, autoloaded data, sessions and table growth</td><td className="p-4">Query logs, explain plans and table inventory</td></tr>
+                                <tr><td className="p-4 font-bold">Third parties</td><td className="p-4">Analytics, ads, chat, reviews, search and payment scripts</td><td className="p-4">Consent-state waterfall and failure simulation</td></tr>
+                                <tr><td className="p-4 font-bold">Operations</td><td className="p-4">Cron, imports, feeds, backups, scans and concurrent admin work</td><td className="p-4">Job timing, locks, queues and resource overlap</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <BlogText>
+                        Two of them are easy to miss.
+                    </BlogText>
+                    <BlogText>
+                        <strong>The cart script.</strong> Many themes put a small cart in the header of every page. Where they do, WooCommerce also loads a script that asks the server for the latest cart, even on your About page, and page caching can&apos;t remove that request. Open a page with no cart on it, look in your browser&apos;s Network panel for <code className="rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-cart-fragments</code>, and if it&apos;s there ask your developer to limit it to shop pages. Since WooCommerce 7.8 it only loads where a cart is shown or another plugin asks for it.
+                    </BlogText>
+                    <BlogText>
+                        <strong>Product photos.</strong> WooCommerce makes smaller copies of each photo, but it doesn&apos;t limit the size of what you upload or convert it to a lighter format. Google measured <a href="https://developers.google.com/speed/webp/docs/webp_study" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WebP photos</a> at 25 to 34% smaller than JPEG at matched quality, so convert and resize before you upload, or use a plugin or CDN that does it.
+                    </BlogText>
+
+
+                    <BlogHeader id="fix-ladder">How to fix a slow WooCommerce store, in order</BlogHeader>
+                    <BlogText>
+                        Start at the server and work up, and change one thing at a time so you know what helped.
+                    </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Back up the store and make a staging copy.</li>
+                        <li>Check the server: WooCommerce recommends PHP 8.3 or newer, MySQL 8.0 or MariaDB 10.6 or newer, and a 256 MB memory limit.</li>
+                        <li>Fix errors and failed background jobs.</li>
+                        <li>Set up page caching, and make sure the cart, checkout and account pages are never cached. <a href="https://developer.woocommerce.com/docs/best-practices/performance/configuring-caching-plugins/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WooCommerce&apos;s caching guide</a> lists what to exclude.</li>
+                        <li>Shrink the largest images, then remove scripts you don&apos;t use.</li>
+                        <li>Switch plugins off one at a time on staging, and time the slow request after each one.</li>
+                        <li>Test search, product options, checkout and emails again before you go live.</li>
+                    </ol>
+                    <BlogText>
+                        A faster home page is no use if checkout breaks. Our guide to <Link href="/blog/how-to-speed-up-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">speeding up a website</Link> covers the page-level steps in more detail.
+                    </BlogText>
+
+                    <BlogHeader id="score">What PageSpeed score should a WooCommerce store get?</BlogHeader>
+                    <BlogText>
+                        There&apos;s no standard score for WooCommerce. A <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse score</Link> of 90 or more is the tool&apos;s &quot;good&quot; band, and it isn&apos;t a Google ranking rule. Use it to find causes, and use the real-visitor figures in PageSpeed Insights to see whether shoppers feel the problem.
+                    </BlogText>
+                    <BlogText>
+                        The score also misses the slowest moments in a store, because it never clicks Add to cart or places an order. Time those yourself with <a href="#time-cart-and-checkout" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the five steps above</a>. See <Link href="/blog/core-web-vitals-explained" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Core Web Vitals explained</Link> for what each figure means, and <Link href="/blog/how-website-speed-affects-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how speed affects search</Link> for how much Google cares.
+                    </BlogText>
+
+                    <div className="my-10">
+                        <PageSpeedAnimation />
+                    </div>
+
+                    <BlogHeader id="options">Repair it, change the front end, or replace it?</BlogHeader>
+                    <BlogText>
+                        Repair first. The fixes on this page usually cost less than a new store, and they show you whether the platform is really the problem.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">Choose it when</th><th scope="col" className="p-4">What it costs you</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Repair WooCommerce</th><td className="p-4 align-top">The slow part is something you can change, and the store does what you need</td><td className="p-4 align-top">You keep looking after plugins and updates</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Keep WooCommerce, build a new front end (headless)</th><td className="p-4 align-top">The admin works well, but the shop pages can&apos;t be made fast enough</td><td className="p-4 align-top">Two systems to run. A slow checkout or database stays slow</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Replace WooCommerce</th><td className="p-4 align-top">Daily work no longer fits it, or repairs have been tried and little changed</td><td className="p-4 align-top">Moving products, customers and orders, and retraining staff</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Each row has its own write-up:{" "}
-                        <Link href="/blog/what-is-headless-commerce" className={inlineLinkClass}>what headless commerce means</Link>{" "}
-                        for the middle option, and{" "}
-                        <Link href="/blog/woocommerce-vs-custom-website" className={inlineLinkClass}>WooCommerce compared with a custom build</Link>{" "}
-                        for the third.
+                        Stay and repair if your catalog is small and still changing, if you rely on WooCommerce plugins with no equivalent elsewhere, or if nobody will look after a custom site. Consider moving if real-visitor figures stay poor on phones after repairs, or if nobody can say what would break when a plugin is removed.
+                    </BlogText>
+                    <BlogText>
+                        Read <Link href="/blog/what-is-headless-commerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what headless commerce means</Link>, <Link href="/blog/woocommerce-vs-custom-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WooCommerce compared with a custom build</Link> or <Link href="/blog/woocommerce-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a WooCommerce migration costs</Link> for the option you&apos;re weighing. If the store is quick but few people buy, start with <Link href="/blog/woocommerce-low-conversion-rate" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">low WooCommerce conversion rates</Link> instead.
                     </BlogText>
 
-                    <BlogHeader id="self-check">Signals that point each way</BlogHeader>
+                    <BlogHeader id="provider">What to ask before you pay someone to speed it up</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>What will you measure before you change anything, and can I see it?</li>
+                        <li>Which pages, phones and checkout steps will you test?</li>
+                        <li>How will you tell the server, the database, plugins and outside services apart?</li>
+                        <li>What has to be fast, and still work, before I sign it off?</li>
+                        <li>How do we undo a change that goes wrong?</li>
+                        <li>Who looks after the hosting and updates afterwards?</li>
+                    </ul>
                     <BlogText>
-                        None of these is a threshold that decides for you, and none of them replaces the measurement work
-                        above. They&apos;re the patterns we see most often on either side of the decision, offered so you can
-                        place your own store before you spend anything. If the signals point toward moving,{" "}
-                        <Link href="/blog/woocommerce-migration-cost" className={inlineLinkClass}>our WooCommerce migration cost breakdown</Link>{" "}
-                        sets out what drives the scope.
-                    </BlogText>
-                    <div className="my-6 grid gap-4 md:grid-cols-2">
-                        <div className="rounded-2xl border border-cognac/30 bg-cognac/5 p-6">
-                            <p className="text-xs font-bold uppercase tracking-[0.16em] text-cognac">Points toward a rebuild</p>
-                            <ul className="mt-4 space-y-2 text-sm leading-6 text-stone-700">
-                                <li>Mobile field data sits well below your desktop data and the gap persists across templates.</li>
-                                <li>A long plugin list where several overlap, and nobody can say what would break if one were removed.</li>
-                                <li>Mobile is a big part of your sessions, so the weakest experience is also the most common one.</li>
-                                <li>Your own analytics show the drop-off concentrating on the slowest templates, not spread evenly.</li>
-                                <li>Repairs have already been attempted and the retest moved little.</li>
-                            </ul>
-                        </div>
-                        <div className="rounded-2xl border border-stone-300 bg-white p-6">
-                            <p className="text-xs font-bold uppercase tracking-[0.16em] text-stone-500">Points toward staying and repairing</p>
-                            <ul className="mt-4 space-y-2 text-sm leading-6 text-stone-700">
-                                <li>A small, young catalog where the operating model is still changing month to month.</li>
-                                <li>Dependence on WooCommerce-specific extensions with no API equivalent on the target stack.</li>
-                                <li>No technical support available after launch, in-house or contracted.</li>
-                                <li>The measured bottleneck is one oversized asset, one slow third party or one hosting tier.</li>
-                                <li>The team relies on visual theme editing and nobody is prepared to give that up.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <BlogHeader id="headless">When headless is the wrong answer</BlogHeader>
-                    <BlogText>
-                        Headless adds APIs, deployment boundaries, content preview, cache invalidation and distributed
-                        debugging. It may be poor value for a simple catalog, a team dependent on visual theme editing,
-                        or a store whose measured bottleneck is an unoptimized backend or payment integration that would
-                        remain. Don&apos;t choose it just to get a Lighthouse screenshot.
+                        Our answers are on the <Link href="/services/woocommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WooCommerce service page</Link>, and you can see finished work in our <Link href="/work" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">case studies</Link>.
                     </BlogText>
 
-                    <BlogHeader id="future">Agentic commerce and protocol claims</BlogHeader>
+                    <BlogHeader id="terms">What we charge</BlogHeader>
                     <BlogText>
-                        Commerce APIs and agent-facing protocols are evolving. Treat roadmap announcements,
-                        experimental features and third-party connectors as changeable integration inputs. Verify the
-                        current WooCommerce documentation, authentication model, permissions, data handling and support
-                        status during discovery. Don&apos;t migrate because a speculative feature is sold as inevitable.
+                        Our websites start at $1,500, $3,500 and $5,000, paid 30 percent at the start and 70 percent at launch, and there&apos;s no minimum project size. You own the code at the end. Where we agree a speed target, your quote names the pages and the score, and each page has to pass three times on phone and desktop. It&apos;s a test score, so it doesn&apos;t guarantee rankings or sales. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> lists what each package includes.
                     </BlogText>
 
-                    <BlogHeader id="provider">What to ask a WooCommerce performance provider</BlogHeader>
-                    <BlogText>
-                        Six questions separate an evidence-based engagement from a promise. The first two decide the rest: what baseline evidence gets captured before any change, and which pages, devices, account states and transaction flows count as the test surface. Without those written down, there is nothing to hold the result against afterwards.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Which field and lab evidence will be captured before changes?",
-                            "Which pages, which devices, logged in or out, and which checkout steps will be tested?",
-                            "How will server, database, extension and third-party time be separated?",
-                            "What has to work, load fast and be accessible before you sign it off?",
-                            "Which changes are reversible, and what are the release and rollback triggers?",
-                            "Who owns hosting, code, provider accounts, monitoring and post-launch support?",
-                        ]}
-                    />
-                    <BlogText>
-                        Our answers to those questions are set out on the{" "}
-                        <Link href="/services/woocommerce" className={inlineLinkClass}>WooCommerce service page</Link>, with the
-                        wider storefront work described under{" "}
-                        <Link href="/services/ecommerce" className={inlineLinkClass}>ecommerce development</Link> and finished
-                        examples in our{" "}
-                        <Link href="/work" className={inlineLinkClass}>project case studies</Link>.
-                    </BlogText>
-
-                    <BlogHeader id="terms">PandaCodeGen terms and performance acceptance</BlogHeader>
-                    <BlogText>
-                        PandaCodeGen&apos;s published tiers start at $1,500, $3,500 and $5,000, with custom
-                        scope where needed. There&apos;s no minimum project size, and you own the code at the end. A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed.
-                        Package discussions may start with 15 calendar days of launch defect support on Starter and 30 on Growth and Scale; support applies only where the accepted project terms record it.
-                        A 90-plus score means the pages named in your quote, tested on phone and desktop, passing three
-                        times each. That is a test-bench score. It is not
-                        a ranking or conversion guarantee. The tiers and what each one includes are listed on the{" "}
-                        <Link href="/pricing" className={inlineLinkClass}>pricing page</Link>.
-                    </BlogText>
 
                     <MoveOffer platform="WooCommerce" />
                     {postFAQs.length > 0 && (

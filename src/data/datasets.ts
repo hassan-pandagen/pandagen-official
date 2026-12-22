@@ -71,6 +71,18 @@ export const datasets: DatasetEntry[] = [
         keywords: ["EmDash", "WordPress migration", "Cloudflare"],
     },
     {
+        folder: "wordpress-version-share-2026-12",
+        posts: ["wordpress-plugin-security-2026"],
+        name: "WordPress core and PHP versions in use (22 December 2026)",
+        description: "Share of WordPress sites by core version and PHP version, taken from WordPress.org's public statistics API two weeks after WordPress 7.2, with the share running a PHP branch that no longer gets security support. Includes the collection script.",
+        collected: "2026-12-22",
+        variableMeasured: "Percentage of reporting sites on each WordPress and PHP version",
+        measurementTechnique: "WordPress.org stats API, grouped by php.net support status",
+        file: "dataset.json",
+        format: "application/json",
+        keywords: ["WordPress versions", "PHP versions", "WordPress security"],
+    },
+    {
         folder: "headless-vs-theme-stores",
         posts: ["what-is-headless-commerce"],
         name: "Headless storefronts vs Shopify theme stores: 44 live stores (8 December 2026)",
