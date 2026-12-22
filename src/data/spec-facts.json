@@ -833,9 +833,9 @@
     "emdash-current-version": {
       "vendor": "EmDash",
       "label": "Current EmDash release",
-      "value": "1.7.1",
-      "qualifier": "published to npm on 7 December 2026 (1.2.0 was 6 October); 1.0 was released on 28 September 2026 as emdash@1.0.1. An earlier emdash 1.0.0 on npm (27 April 2026) is deprecated and is not the 1.0 release",
-      "verifiedAt": "2026-12-08",
+      "value": "1.8.0",
+      "qualifier": "published to npm on 14 December 2026 (1.7.1 was 7 December, 1.2.0 was 6 October); 1.0 was released on 28 September 2026 as emdash@1.0.1. An earlier emdash 1.0.0 on npm (27 April 2026) is deprecated and is not the 1.0 release",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 30,
       "source": "https://www.npmjs.com/package/emdash"
     },
@@ -853,15 +853,15 @@
       "label": "Plugin sandbox CPU time limit",
       "value": "50 ms",
       "qualifier": "enforced on Cloudflare Workers by the Worker Loader; not enforced on Node.js",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-23",
       "source": "https://docs.emdashcms.com/deployment/plugin-sandbox"
     },
     "emdash-sandbox-subrequest-limit": {
       "vendor": "EmDash",
       "label": "Plugin sandbox subrequest limit",
-      "value": "10",
-      "qualifier": "enforced on Cloudflare Workers by the Worker Loader; not enforced on Node.js",
-      "verifiedAt": "2026-10-04",
+      "value": "30",
+      "qualifier": "10 when read on 4 October 2026; enforced on Cloudflare Workers by the Worker Loader; not enforced on Node.js",
+      "verifiedAt": "2026-12-23",
       "source": "https://docs.emdashcms.com/deployment/plugin-sandbox"
     },
     "emdash-sandbox-wall-time": {
@@ -869,7 +869,7 @@
       "label": "Plugin sandbox wall time limit",
       "value": "30 s",
       "qualifier": "enforced on both Cloudflare Workers and Node.js",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-23",
       "source": "https://docs.emdashcms.com/deployment/plugin-sandbox"
     },
     "emdash-sandbox-cloudflare-plan": {
@@ -877,15 +877,15 @@
       "label": "Plan needed for the plugin sandbox on Cloudflare",
       "value": "Workers Paid",
       "qualifier": "Dynamic Workers need the Workers Paid plan; new projects deploy on the Workers free plan unless sandboxed plugins are enabled. On Node.js the sandbox needs only the workerd package",
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-23",
       "source": "https://docs.emdashcms.com/deployment/plugin-sandbox"
     },
     "emdash-registry-plugin-count": {
       "vendor": "EmDash",
       "label": "Plugins listed in the EmDash plugin registry",
-      "value": "383",
-      "qualifier": "distinct plugin pages across the registry's search results, counted 8 December 2026. On 4 October 2026 the listing page showed 38 entries, one of them a test entry, all free",
-      "verifiedAt": "2026-12-08",
+      "value": "433",
+      "qualifier": "the count shown on the registry's all-plugins page, read 23 December 2026. On 8 December 2026 we counted 383 plugin pages across its search results. On 4 October 2026 the listing page showed 38 entries, one of them a test entry, all free",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 30,
       "source": "https://plugins.emdashcms.com/"
     },

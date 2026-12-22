@@ -17,3 +17,7 @@
     two groups, so the groups aren't matched for size.
 - Not a random sample of the web, and too small to generalise. The blog post names no site.
 - "n/a" means Lighthouse marked the audit not applicable (for llms.txt, no file was scored).
+- Corrected 23 Dec 2026: `summary.csv` first counted a check as passed only at a score of exactly 1.
+  Lighthouse shows 0.9 and above as passed (`PASS_THRESHOLD` in its source), so layout shift was
+  under-counted: 26 of 30 passed, not 21. Every scored check: 11 of 30, not 9. `run.mjs` is fixed
+  and `summary.csv` rebuilt from the same `raw.json`.

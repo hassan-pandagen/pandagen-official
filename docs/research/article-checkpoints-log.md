@@ -1544,3 +1544,13 @@ Search Console, 28 to 90 days to 19 Dec 2026; seodata US volumes.
 - New dataset: docs/research/datasets/wordpress-version-share-2026-12 (WordPress.org stats, 22 Dec 2026).
 - Tothbot review before and a final read after. Not applied: publishing invoices or clients' patch times as proof; re-running the 44-store test now (possible in January).
 - Watch: 5 Jan and 19 Jan 2027.
+
+## 2026-12-23: headless Shopify, EmDash, WordPress AI security, Agentic Browsing
+
+- **shopify-headless** (278 impressions, position 38.8 in 28 days to 21 Dec): about 3,850 to 2,350 words. Cost table kept; cost factors, after-launch costs, Oxygen/Plus, going back to a theme and SEO steps answer the queries directly. Oxygen hosting re-read 23 Dec.
+- **cloudflare-emdash-wordpress-replacement** (169, 38.4): about 5,500 to 2,400 words. EmDash vs WordPress table, pricing, plain should-you-move section. Facts re-read 23 Dec (1.8.0, 433 registry plugins, 30-call limit; "five minor releases" was wrong, it is eight).
+- **wordpress-ai-security-risk-2026** (116, 26.2): about 3,600 to 1,850 words. Risk table, seven steps, 16 AI Engine advisories refreshed to 10 Dec. Corrected a line that said the missing-permission flaws only affected logged-in users.
+- **agentic-browsing-pagespeed-score** (119, 42.3): 13 to 8 minutes. The 30-site test was rerun on 22 Dec on Lighthouse 13.9.0 (`agentic-30-sites-2026-12`).
+- **Correction in our own data:** the 30 Nov summary counted a check as passed only at a score of exactly 1. Lighthouse's pass mark is 0.9. Layout shift failures were 4, not 9; sites passing every scored check were 11, not 9. The script, summary.csv and README are fixed and the page says so. "Most sites are scored on three" was also wrong: 15 of 30 were scored on two.
+- Not applied from outside review: rerunning the EmDash import on our own WordPress sites, monthly price and advisory history, publishing invoices or client patch times.
+- Titles and H1s unchanged. Check back 6 and 20 January 2027.

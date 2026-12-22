@@ -31,9 +31,9 @@ def kind(v):
     cwe = [c.get("name") or "" for c in (v.get("impact") or {}).get("cwe") or []]
     text = (" ".join(cwe) or " ".join(s.get("description") or "" for s in v.get("source") or [])).lower()
     for k in ("cross-site request forgery", "cross-site scripting", "basic xss", "missing authorization",
-              "path traversal", "upload"):
+              "path traversal", "upload", "exposure of sensitive information"):
         if k in text:
-            return {"basic xss": "cross-site scripting", "upload": "file upload"}.get(k, k)
+            return {"basic xss": "cross-site scripting", "upload": "file upload", "exposure of sensitive information": "information exposure"}.get(k, k)
     return "other"
 
 new = sorted((v for v in vulns if published(v) >= SINCE), key=published)

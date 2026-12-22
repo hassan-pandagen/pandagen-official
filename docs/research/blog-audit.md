@@ -24,7 +24,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 | 10 | wix-too-slow | Done 7 Dec, live 9 Dec (title, 59-site data section) |
 | 11 | gohighlevel-website-speed | Done 7 Dec, live 9 Dec |
 | 12 | what-is-headless-commerce | Done 8 Dec, live 9 Dec (platforms table, IDC buyer profile, 44-store measured table and CSV) |
-| 13 | cloudflare-emdash-wordpress-replacement | Done 8 Dec, live 9 Dec (import wording, dates, stable wording); tracker row early Jan |
+| 13 | cloudflare-emdash-wordpress-replacement | Done 8 Dec, live 9 Dec (import wording, dates, stable wording); rewritten 23 Dec with a new tracker row |
 | 14 | wordpress-plugin-security-2026 | Done 9 Dec, live 9 Dec (evergreen guide, checklist, 7-row incident log, facts to 8 Dec) |
 | 15 | nextjs-hosting-zero-cost | Done 9 Dec, live 9 Dec (terms quote as the Hobby rule, one title, 13 FAQs, our own Vercel bill, build-minute table, surprise-bill section); add Elastic build numbers after the ~10 Jan 2027 invoice |
 | extra | gohighlevel-keep-crm-replace-website | Done 8 Dec, live 9 Dec (HighLevel handoff test data); not in the original 15 |
@@ -40,7 +40,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 **Batch 2 (picked 10 Dec, Search Console 8 Sep to 7 Dec, buyer pages first).** Done marks the posts reworked, with their commits in article-checkpoints-log.md.
 1. pagepro-alternatives: left as is (automated impressions), recheck 23 Dec
 2. leaving-webflow-2026: done 11 Dec
-3. wordpress-ai-security-risk-2026: done 11 Dec
+3. wordpress-ai-security-risk-2026: done 11 Dec; shortened and re-read 23 Dec
 4. will-migrating-hurt-my-seo: done 10 Dec
 5. squarespace-migration-cost: done 11 Dec
 6. best-website-builder-for-gohighlevel-agencies: done 11 Dec
@@ -48,7 +48,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 8. webflow-migration-cost: done 12 Dec (both directions; owns "webflow migration cost")
 9. top-custom-web-development-agencies-usa-2026: done 12 Dec (shortlist + alternatives, 8 entries rechecked)
 10. meta-conversions-api-setup-cost: done 13 Dec (consultant-first, Meta facts reread, 6 FAQs)
-11. shopify-headless: done 14 Dec
+11. shopify-headless: done 14 Dec; shortened and re-read 23 Dec
 12. elementor-kills-seo: done 18 Dec (30-site dataset, six-check table, retitled to "Elementor SEO")
 13. webflow-user-accounts-sunset-date-2026: done 18 Dec (retitled "Discontinued: How to Replace Memberships", facts from Webflow's 25 Nov article, reconciliation worksheet)
 14. how-to-fix-slow-wordpress: done 16 Dec

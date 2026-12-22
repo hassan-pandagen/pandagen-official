@@ -29,7 +29,7 @@ for (let i = 0; i < sites.length; i += 5) {
 }
 out.sort((a, b) => a.group.localeCompare(b.group) || a.url.localeCompare(b.url));
 fs.writeFileSync(path.join(dir, 'raw.json'), JSON.stringify({ runDate: new Date().toISOString(), strategy: 'mobile', source: 'PageSpeed Insights API v5, category=agentic-browsing', results: out }, null, 2));
-const pass = a => a && a.mode !== 'notApplicable' && a.score === 1;
+const pass = a => a && a.mode !== 'notApplicable' && a.score >= 0.9; // Lighthouse shows 0.9 and above as passed
 const rows = ['group,platform,ok,lighthouse,category_score,accessibility_tree,layout_shift,llms_txt,ard'];
 for (const r of out) { const A = r.audits || {}; const f = id => !A[id] ? '' : A[id].mode === 'notApplicable' ? 'n/a' : pass(A[id]) ? 'pass' : 'fail';
   rows.push([r.group, r.platform, r.ok, r.lighthouseVersion || '', r.categoryScore ?? '', f('agent-accessibility-tree'), f('cumulative-layout-shift'), f('llms-txt'), f('ard-schema')].join(',')); }

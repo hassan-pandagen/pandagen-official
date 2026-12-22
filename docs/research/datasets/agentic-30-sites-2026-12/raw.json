@@ -1,0 +1,2352 @@
+{
+  "runDate": "2026-12-22T19:12:41.240Z",
+  "strategy": "mobile",
+  "source": "PageSpeed Insights API v5, category=agentic-browsing",
+  "results": [
+    {
+      "group": "builder",
+      "platform": "Squarespace",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:46.017Z",
+      "categoryScore": 1,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 0,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-01"
+    },
+    {
+      "group": "builder",
+      "platform": "Squarespace",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:21.960Z",
+      "categoryScore": 0.98,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 0.96,
+          "mode": "numeric",
+          "display": "0.071",
+          "numeric": 0.07117887254658636,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-02"
+    },
+    {
+      "group": "builder",
+      "platform": "Squarespace",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:22.034Z",
+      "categoryScore": 1,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.035",
+          "numeric": 0.03536009700517396,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-03"
+    },
+    {
+      "group": "builder",
+      "platform": "Webflow",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:22.165Z",
+      "categoryScore": 0.5,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.001",
+          "numeric": 0.001261847614689034,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-04"
+    },
+    {
+      "group": "builder",
+      "platform": "Wix",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:56.279Z",
+      "categoryScore": 0.73,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.031",
+          "numeric": 0.03088848884100895,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": 0.9,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": 4
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-05"
+    },
+    {
+      "group": "builder",
+      "platform": "Webflow",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:21.538Z",
+      "categoryScore": 1,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 0,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-06"
+    },
+    {
+      "group": "builder",
+      "platform": "Wix",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:46.088Z",
+      "categoryScore": 0.97,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 0.98,
+          "mode": "numeric",
+          "display": "0.058",
+          "numeric": 0.05765318870544434,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": 0.9,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": 5
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-07"
+    },
+    {
+      "group": "builder",
+      "platform": "Webflow",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:32.282Z",
+      "categoryScore": 0.5,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 0,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-08"
+    },
+    {
+      "group": "builder",
+      "platform": "Wix",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:46.044Z",
+      "categoryScore": 0.73,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.003",
+          "numeric": 0.003421001434326172,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": 0.9,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": 4
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-09"
+    },
+    {
+      "group": "builder",
+      "platform": "Wix",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:45.845Z",
+      "categoryScore": 0.98,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.013",
+          "numeric": 0.0134659423828125,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": 0.9,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": 4
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-10"
+    },
+    {
+      "group": "framework",
+      "platform": "Next.js",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:50.026Z",
+      "categoryScore": 0.94,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 0.82,
+          "mode": "numeric",
+          "display": "0.128",
+          "numeric": 0.12784689013758455,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-11"
+    },
+    {
+      "group": "framework",
+      "platform": "Next.js",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:50.327Z",
+      "categoryScore": 0.5,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 0,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-12"
+    },
+    {
+      "group": "framework",
+      "platform": "Next.js",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:12:02.214Z",
+      "categoryScore": 1,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 0,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-13"
+    },
+    {
+      "group": "framework",
+      "platform": "Next.js",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:49.856Z",
+      "categoryScore": 1,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.006",
+          "numeric": 0.00597739089006193,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-14"
+    },
+    {
+      "group": "framework",
+      "platform": "Next.js",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:50.274Z",
+      "categoryScore": 1,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 0,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-15"
+    },
+    {
+      "group": "framework",
+      "platform": "Next.js",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:12:02.202Z",
+      "categoryScore": 1,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.004",
+          "numeric": 0.003507896457998993,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-16"
+    },
+    {
+      "group": "framework",
+      "platform": "Next.js",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:11:49.566Z",
+      "categoryScore": 0.97,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 0.93,
+          "mode": "numeric",
+          "display": "0.087",
+          "numeric": 0.08715004440557612,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [
+        "The page may not be loading as expected because your test URL ([url removed]) was redirected to [url removed] Try testing the second URL directly."
+      ],
+      "site": "site-17"
+    },
+    {
+      "group": "framework",
+      "platform": "Nuxt",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:12:02.143Z",
+      "categoryScore": 0.5,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.005",
+          "numeric": 0.004866746218624277,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-18"
+    },
+    {
+      "group": "framework",
+      "platform": "Next.js",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:12:03.083Z",
+      "categoryScore": 0.02,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 0.03,
+          "mode": "numeric",
+          "display": "0.927",
+          "numeric": 0.9272591409414882,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-19"
+    },
+    {
+      "group": "framework",
+      "platform": "Astro",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:12:02.513Z",
+      "categoryScore": 0.67,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.004",
+          "numeric": 0.004239047697357411,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [
+        "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+      ],
+      "site": "site-20"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:01.334Z",
+      "categoryScore": 0.39,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 0.77,
+          "mode": "numeric",
+          "display": "0.147",
+          "numeric": 0.1470750124629314,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-21"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:01.513Z",
+      "categoryScore": 0.67,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 0,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-22"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:09:20.162Z",
+      "categoryScore": 0.67,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 0.0003806026823350262,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-23"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:09:20.473Z",
+      "categoryScore": 1,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 1,
+          "mode": "binary",
+          "display": "All audits passed",
+          "numeric": null,
+          "title": "Accessibility tree is well-formed",
+          "items": null
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.001",
+          "numeric": 0.0009184834001809535,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-24"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:09:19.964Z",
+      "categoryScore": 0.67,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 0.0004239238572836791,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-25"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:00.994Z",
+      "categoryScore": 0.38,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 0.76,
+          "mode": "numeric",
+          "display": "0.148",
+          "numeric": 0.1477605919436235,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-26"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:09:20.508Z",
+      "categoryScore": 0.5,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0.002",
+          "numeric": 0.002283813632493951,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-27"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:00.465Z",
+      "categoryScore": 0.33,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 1,
+          "mode": "numeric",
+          "display": "0",
+          "numeric": 1.410821195051889e-05,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt does not follow recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-28"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:09:20.137Z",
+      "categoryScore": 0,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 0,
+          "mode": "numeric",
+          "display": "1.817",
+          "numeric": 1.816505946967276,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt does not follow recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is invalid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-29"
+    },
+    {
+      "group": "wordpress",
+      "platform": "WordPress",
+      "ok": true,
+      "error": null,
+      "lighthouseVersion": "13.9.0",
+      "fetchTime": "2026-12-22T19:10:01.282Z",
+      "categoryScore": 0.65,
+      "auditRefs": [
+        "agent-accessibility-tree",
+        "webmcp-form-coverage",
+        "webmcp-registered-tools",
+        "webmcp-schema-validity",
+        "cumulative-layout-shift",
+        "llms-txt",
+        "ard-schema"
+      ],
+      "audits": {
+        "agent-accessibility-tree": {
+          "score": 0,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "Accessibility tree is not well-formed",
+          "items": 1
+        },
+        "cumulative-layout-shift": {
+          "score": 0.96,
+          "mode": "numeric",
+          "display": "0.07",
+          "numeric": 0.07032358443976267,
+          "title": "Cumulative Layout Shift",
+          "items": 1
+        },
+        "llms-txt": {
+          "score": 1,
+          "mode": "binary",
+          "display": null,
+          "numeric": null,
+          "title": "llms.txt follows recommendations",
+          "items": null
+        },
+        "ard-schema": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "ARD manifest is valid",
+          "items": null
+        },
+        "webmcp-form-coverage": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP form coverage",
+          "items": null
+        },
+        "webmcp-registered-tools": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP tools registered",
+          "items": null
+        },
+        "webmcp-schema-validity": {
+          "score": null,
+          "mode": "notApplicable",
+          "display": null,
+          "numeric": null,
+          "title": "WebMCP schemas are valid",
+          "items": null
+        }
+      },
+      "runWarnings": [],
+      "site": "site-30"
+    }
+  ],
+  "note": "Third-party URLs removed before publishing. Site numbers match the 30 November 2026 set."
+}

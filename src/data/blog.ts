@@ -396,25 +396,25 @@ export const blogPosts: BlogPost[] = [
     cardStat: "3/3",
     cardStatLabel: "Scored checks in the reviewed snapshot",
     title: "Lighthouse Agentic Browsing Score: 0 of 3 Explained",
-    excerpt: "What Lighthouse's Agentic Browsing score checks, what 0 of 3 means, how to fix each of the three checks, and what the score can't tell you. Rechecked on Lighthouse 13.8.0.",
+    excerpt: "What Lighthouse's Agentic Browsing score checks, what 0 of 3 means, how to fix each check, and how 30 live sites scored in December 2026.",
     category: "AEO",
-    readTime: "13 min",
+    readTime: "8 min",
     date: "Jun 19",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "aicommerce",
-    lastModified: "2026-12-15",
+    lastModified: "2026-12-23",
     faqs: [
-      { question: "My PageSpeed report says Agentic Browsing 0 of 3. What does that mean?", answer: "It means none of the three checks Lighthouse scores for most sites passed on that page: the accessibility tree, layout shift and llms.txt. It isn't a verdict on whether assistants can read your site. The checks run per page, so test your main service or product page, not just the home page." },
-      { question: "What is Agentic Browsing in Google PageSpeed Insights?", answer: "It's an experimental Lighthouse category, documented by the Chrome team, that checks whether software agents can read and use a page. Most sites are scored on three checks: the accessibility tree, layout stability and an llms.txt file. It reports a pass ratio, such as 2 of 3, not a 0-to-100 score. PageSpeed Insights ran it on Lighthouse 13.8.0 on 15 December 2026." },
-      { question: "Is Agentic Browsing a Google ranking factor?", answer: "Chrome doesn't describe it as one. Its documentation calls the category experimental and says the aim is to gather data and give actionable signals rather than a definitive ranking. Fix it because the accessibility work helps real visitors and supported agents, not to move your Google position." },
-      { question: "How do I fix a failing Agentic Browsing score?", answer: "Open the category and read which check failed. Fix the accessibility tree with real buttons and links, labelled form fields and named controls. Fix layout shift by reserving space for images and embeds. Fix llms.txt by correcting or publishing the file. The WebMCP and ARD audits usually show not applicable and don't count." },
-      { question: "Can I pass Agentic Browsing without a rebuild?", answer: "Often, yes. Accessible names, form labels and reserved space for images are content or template fixes on most sites. A rebuild is worth it only when your platform blocks those fixes, for example a builder that generates controls you can't edit. Fix the failing elements first, then decide." },
-      { question: "Does a low Agentic Browsing score mean ChatGPT cannot read my site?", answer: "No. Agentic Browsing is a Lighthouse category that checks three things on one page. It says nothing about what ChatGPT, Claude or Perplexity can fetch, and none of them publish a comparable score. A site can fail every check and still be quoted by an assistant, or pass them all and never be mentioned." },
-      { question: "Why does my WebMCP check show 'Not Applicable' or 'Unscored'?", answer: "Because WebMCP audits only run for sites registered in Chrome's WebMCP origin trial, and the category needs Chrome 150 or later. Most sites haven't registered, so the audits show not applicable and drop out of the count." },
-      { question: "Does AI actually read my llms.txt file?", answer: "Some systems fetch it, Google says it doesn't use it for Search, and nobody publishes reliable figures for the rest. Publish one if you like, and check your own server logs for requests to it." },
-      { question: "How often should I re-run the Agentic Browsing report?", answer: "After every release that changes your templates, and monthly otherwise. The category is experimental and Lighthouse changes it between versions: 13.5.0 added an audit in September 2026, 13.6.0 changed it in October, and PageSpeed Insights was on 13.8.0 by 15 December. Note the date and Lighthouse version each time so results stay comparable." },
+      { question: "My PageSpeed report says Agentic Browsing 0 of 3. What does that mean?", answer: "The page failed all three checks it was scored on: the accessibility tree, layout shift and llms.txt. It isn't a verdict on whether assistants can read your site. Each page has its own score, so test your main service or product page too, not just the home page." },
+      { question: "What is Agentic Browsing in Google PageSpeed Insights?", answer: "It's an experimental set of Lighthouse checks for whether software acting for a person can read and use a page. It shows as a fraction, such as 2 of 3, not a score out of 100. The main checks are the accessibility tree, layout shift and llms.txt." },
+      { question: "Why is my score out of 2 or 4, not 3?", answer: "Lighthouse skips checks that don't apply. With no llms.txt file you're usually scored out of two. With an ARD file as well as llms.txt you're scored out of four. In our December 2026 test of 30 sites, 15 were scored on two checks, 10 on three and 5 on four." },
+      { question: "Is Agentic Browsing a Google ranking factor?", answer: "Chrome doesn't describe it as one. Its documentation calls the category experimental. Fix it because clear buttons, labels and a steady layout help real visitors, not to move your Google position." },
+      { question: "How do I fix a failing Agentic Browsing score?", answer: "Open the category and see which check failed. For the accessibility tree, use real buttons and links and label every form field. For layout shift, set image sizes and reserve space for banners. For llms.txt, correct the file's format. WebMCP and ARD checks that show not applicable don't count." },
+      { question: "Can I pass Agentic Browsing without a rebuild?", answer: "Often, yes. Button names, form labels and image sizes are settings or template fixes on most sites. A rebuild is worth it only when your platform blocks those fixes, for example a builder that makes controls you can't edit." },
+      { question: "Does a low Agentic Browsing score mean ChatGPT cannot read my site?", answer: "No. The score comes from a few checks on one page. It says nothing about what ChatGPT, Claude or Perplexity can fetch. A page can fail every check and still be quoted by an assistant, or pass them all and never be mentioned." },
+      { question: "Why does my WebMCP check show 'Not Applicable' or 'Unscored'?", answer: "Because your site doesn't use WebMCP, which is still a Chrome trial that sites have to register for. That's normal, and it doesn't lower your score." },
+      { question: "How often should I re-run the Agentic Browsing report?", answer: "After any change to your templates, and monthly otherwise. Google changes the checks between versions, so note the date and the Lighthouse version. PageSpeed Insights ran version 13.9.0 on 23 December 2026." }
     ]
   },
   {
@@ -1471,30 +1471,28 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "cloudflare-emdash-wordpress-replacement",
-    cardStat: "1.7.1",
-    cardStatLabel: "current release, 7 Dec 2026",
+    cardStat: "1.8.0",
+    cardStatLabel: "current release, 14 Dec 2026",
     title: "Is Cloudflare EmDash a WordPress Replacement?",
-    excerpt: "Yes for a pilot, not yet as a universal replacement. EmDash is stable and at 1.7.1, runs only inside Astro, and has a young plugin registry. What to check before you move.",
+    excerpt: "What EmDash is, how it compares with WordPress, what it costs, and what a test migration lost. For most small businesses, it's not a replacement yet.",
     category: "WordPress",
-    readTime: "23 min",
+    readTime: "9 min",
     date: "Apr 4",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'plugins',
-    lastModified: "2026-12-08",
+    lastModified: "2026-12-23",
     faqs: [
-      { question: "What survives when you move a WordPress site to EmDash?", answer: "In our test on December 8, 2026, EmDash 1.7.1's command-line importer carried over all 79 posts and pages, all 37 media files and all 363 category and tag assignments from WordPress's theme test export. It did not carry the 33 comments, the 70 menu items or the page nesting, turned the password-protected post into a draft, and left 193 links pointing at the old address. EmDash's docs say the admin import rewrites URLs and the Exporter plugin brings comments and menus." },
-      { question: "What is Cloudflare EmDash?", answer: `EmDash is an open-source content management system announced by Cloudflare on April 1, 2026. Cloudflare describes it as the spiritual successor to WordPress. It is a TypeScript CMS that runs inside an Astro site, with an admin panel, structured content, authentication, media, sandboxed plugins, WordPress import, and Cloudflare or Node.js hosting. Version 1.0 shipped on ${spec("emdash-1-0-release-date").value} and Cloudflare now calls it stable; the current release is ${spec("emdash-current-version").value}.` },
-      { question: "Is Cloudflare EmDash an April Fools joke?", answer: `No. Cloudflare announced it on April 1, 2026, which is why people wondered, but it shipped a stable 1.0 on ${spec("emdash-1-0-release-date").value} and five minor releases since; the current one is ${spec("emdash-current-version").value}. On 8 December 2026 its GitHub repository had 14,770 stars and npm recorded 629,994 downloads in 30 days.` },
-      { question: "Is EmDash production ready, or still beta?", answer: `It is out of beta. EmDash 1.0 shipped on ${spec("emdash-1-0-release-date").value}, and Cloudflare calls it ready to power a production website. From 1.0, breaking changes ship only in a new major version, and the current release is ${spec("emdash-current-version").value}. Stable software is not the same as a mature ecosystem: the plugin registry listed ${spec("emdash-registry-plugin-count").value} plugins on 8 December 2026. Production readiness is a property of a specific system and operating plan, not of the CMS, so pilot it against your hardest integration before setting a launch date.` },
-      { question: "Does EmDash have any plugins yet?", answer: `Yes. The official registry at plugins.emdashcms.com, built on AT Protocol, listed ${spec("emdash-registry-plugin-count").value} plugins in its search results on 8 December 2026, up from 38 on 4 October, covering things like forms, SEO, analytics and email. Each plugin runs sandboxed with declared permissions. It is still a small fraction of WordPress's plugin directory, which remains the biggest practical difference between them.` },
-      { question: "Does EmDash work with Next.js?", answer: "No. EmDash runs inside an Astro application, so the CMS and the website are one deployed app, not a content service a Next.js front end can call, and we found no Next.js integration in its documentation on 4 October 2026 or in its release notes up to 1.7.1 on 8 December 2026. Cloudflare's Next.js release that week was a separate product, Vinext 1.0, which runs existing Next.js apps on Vite so they can deploy to the Workers free plan, Netlify or AWS Lambda. A Next.js site that needs a CMS pairs with a headless one such as Sanity instead." },
-      { question: "Is EmDash a complete WordPress replacement in 2026?", answer: `Not as a universal one-for-one replacement. EmDash reached 1.0 in September 2026 and has a solid feature set, but its extension and support ecosystem is eight months old. Compare the exact content model, editorial workflow, integrations, permissions, operations, and recovery requirements before treating it as a production replacement.` },
-      { question: "Is WordPress dead in 2026?", answer: "No. Cloudflare's launch of EmDash expands the available CMS choices, but it does not prove that WordPress is dead or that every WordPress site should migrate. Google also did not announce a WordPress penalty in its March 2026 core update. Keep, remediate, or replace WordPress according to documented business, security, performance, editorial, and operating requirements." },
-      { question: "Will moving from WordPress to EmDash or Next.js preserve SEO rankings?", answer: "Moving WordPress to EmDash, or anywhere else, changes technical search signals and needs a mapped destination for every old URL. EmDash publishes a WordPress import path, but importing content is not the same as preserving addresses. Treat the URL map as a separate deliverable from the content migration, and test the redirects before cutover rather than after." },
-      { question: "Is EmDash free to host, and how much does a WordPress migration cost?", answer: `EmDash is MIT-licensed, so the software costs nothing, and new projects deploy on the Cloudflare Workers free plan. Usage beyond the free allowances is billed, and turning on sandboxed plugins on Cloudflare needs the ${spec("emdash-sandbox-cloudflare-plan").value} plan. On Node.js you pay for whatever server runs it. Migration cost depends on your WordPress site, not on EmDash, and our tiers start at $1,500, $3,500 and $5,000.` },
-      { question: "Does EmDash have a page builder or a theme marketplace?", answer: `No drag-and-drop page builder, and no theme switcher in the admin. Editors can add and reorder blocks that a developer has defined and edit text in place, but a theme is a whole Astro project chosen at the start, sold or shared outside the admin. For most WordPress owners that is the deciding fact, not anything about the architecture. If the people who maintain your site currently work by moving sections around and swapping themes, migrating does not fail on infrastructure, it fails the first time somebody needs to change a layout and finds the job now belongs to a developer. Answer that staffing question before running a technical pilot, not after.` },
+      { question: "What is Cloudflare EmDash?", answer: "EmDash is a free, open-source content management system that Cloudflare released on April 1, 2026 and describes as the spiritual successor to WordPress. It has an admin area, media library, user roles and plugins, and it runs inside a website built with Astro. Version 1.0 came out on September 28, 2026." },
+      { question: "Is EmDash a replacement for WordPress?", answer: "For some sites. It suits a team with a developer who works in Astro. It doesn't suit an owner who relies on a page builder, bought themes or specialist WordPress plugins, because EmDash has no page builder or theme switcher and far fewer plugins." },
+      { question: "How much does EmDash cost?", answer: "The software is free under the MIT licence. New projects can run on Cloudflare's free Workers plan within its limits. Sandboxed plugins on Cloudflare need the Workers Paid plan, from $5 a month plus any extra use. On your own server, you pay for the server. Building or moving the site is a separate cost." },
+      { question: "What survives when you move a WordPress site to EmDash?", answer: "In our test on December 8, 2026, EmDash 1.7.1's command-line importer kept all 79 posts and pages, all 37 media files and all 363 category and tag links. It didn't keep the 33 comments, the 70 menu items or the page nesting, and 193 links still pointed at the old address. EmDash's docs say its Exporter plugin brings comments and menus across." },
+      { question: "Is EmDash production ready?", answer: "Cloudflare says so, and runs its own blog on it. The software has been stable since 1.0, but the plugins and the pool of people who know it are still young. Try it on a small site first." },
+      { question: "Does EmDash work with Next.js?", answer: "No. EmDash runs inside an Astro site, so the admin and the website are one app. A Next.js site needs a separate content system, such as Sanity or Payload." },
+      { question: "Does EmDash have a page builder or themes?", answer: "No drag-and-drop page builder and no theme switcher. Editors can add and reorder blocks that a developer has set up, and edit text in place. Changing the design means a developer edits the Astro project." },
+      { question: "Is EmDash an April Fools joke?", answer: "No. It was announced on April 1, 2026, which is why people wondered, but it reached a stable 1.0 on September 28 and has kept shipping releases since." },
+      { question: "Will moving from WordPress to EmDash hurt my Google rankings?", answer: "It can cause a temporary dip while Google reads the new site. Every old address needs a permanent redirect to the right new page, and the content that brings visitors should move across unchanged." }
     ]
   },
   {
@@ -2051,47 +2049,26 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "wordpress-ai-security-risk-2026",
-    cardStat: "Dated",
-    cardStatLabel: "Version, configuration and advisory conditions matter",
+    cardStat: "16",
+    cardStatLabel: "AI Engine flaws published 9 Oct to 10 Dec 2026, all fixed",
     title: "WordPress AI Plugin Security in 2026: AI Engine Advisory Guide",
-    excerpt: "A dated, evidence-led guide to AI Engine and WordPress MCP advisories, affected configurations, patching, token rotation, permissions, privacy, logging and incident response.",
+    excerpt: "How to connect AI to WordPress safely: what to turn off, which access to give it, what gets sent to the AI company, and the 16 AI Engine flaws fixed since October 2026.",
     category: "WordPress",
-    readTime: "12 min",
+    readTime: "8 min",
     date: "Jun 23",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'security',
-    lastModified: "2026-12-11",
+    lastModified: "2026-12-23",
     faqs: [
-      {
-        question: "Is it safe to connect AI to WordPress?",
-        answer: "Yes, if you keep the AI plugin updated, switch on only the AI and MCP features you use, and give AI tools the lowest role that does the job. AI Engine had 15 security advisories published between 9 October and 5 December 2026, all fixed by version 3.9.8, and the most common flaw was a missing permission check. Rotate any token an advisory says could have leaked, and log what AI tools do on the site."
-      },
-      {
-        question: "What is the latest AI Engine vulnerability?",
-        answer: "The newest advisories, published on 5 December 2026, covered cross-site scripting and a missing permission check, fixed in AI Engine 3.9.6 and 3.9.8. Version 4.0.0, released 10 December 2026, includes every published fix. Check your installed version in Plugins, then update and test before touching the live site."
-      },
-      {
-        question: "Does connecting AI to WordPress send my content to the AI provider?",
-        answer: "Usually, yes. Prompts, page content, documents and anything visitors type into an AI chatbot are sent to the model provider you connect, under that provider's retention terms. List what leaves the site and who receives it, and don't send confidential or personal data just because a plugin makes the connection easy."
-      },
-      {
-        question: "What was the WordPress AI Engine plugin vulnerability?",
-        answer: "CVE-2025-11749 affected AI Engine 3.1.3 and earlier when No-Auth URL was enabled, a setting Wordfence reported was disabled by default. The public REST index could expose a bearer token. Wordfence named 3.1.4 as patched and advised rotating a token that may already have been exposed."
-      },
-      {
-        question: "Did the AI Engine advisory mean 100,000 sites were hacked?",
-        answer: "No. WordPress.org's 100,000-plus figure was the plugin's active-installation band when Wordfence reported the flaw, not a count of exposed or compromised sites. The listing showed 90,000-plus on 11 December 2026. Applicability depends on version and configuration, while compromise requires site-specific evidence."
-      },
-      {
-        question: "What are WordPress Abilities and the MCP Adapter?",
-        answer: "The Abilities API lets WordPress functionality be registered in a standardized form. The official MCP Adapter can expose selected abilities as tools to AI clients. Each exposed action still needs appropriate authentication, authorization, validation, logging and a business need."
-      },
-      {
-        question: "Should I use WordPress for sites that handle sensitive data?",
-        answer: "The decision depends on required capabilities, data classification, regulatory duties and the team's ability to maintain the full stack. WordPress and custom systems both require dependency, access, secret, logging, backup and incident controls. Do not assume either architecture is automatically secure."
-      }
+      { question: "Is it safe to connect AI to WordPress?", answer: "Yes, if you keep the AI plugin updated, turn on only the features you use and give the AI the lowest level of access that does the job. A chatbot that only answers questions carries less risk than an AI that can edit pages or manage users." },
+      { question: "What is the latest AI Engine vulnerability?", answer: "As of December 23, 2026, the newest published flaw was CVE-2026-141386, dated December 10. It let someone with an editor login read and delete files in the site's OpenAI account. Version 3.9.9 fixed it, and the current version was 4.0.4." },
+      { question: "How do I secure WordPress when using AI automation?", answer: "List what's connected, update the plugin, turn off features you don't use, give the AI its own low-level login, protect its keys with a spending limit, have a person approve anything important, and check the activity log." },
+      { question: "Do I need a WordPress AI security plugin?", answer: "Not as a first step. A security plugin may block some known attacks and warn you about old versions, but it can't fix an AI connection that has too much access. Set the permissions and keys properly first." },
+      { question: "Does connecting AI to WordPress send my content to the AI company?", answer: "Usually, yes. Questions, page text, documents and anything visitors type into a chatbot go to the AI company you connect, under its own terms. Find out how long it keeps them, and don't send private customer data unless you've checked the rules." },
+      { question: "Were 100,000 WordPress sites hacked through AI Engine?", answer: "No. That was the number of sites with the plugin installed when the flaw was reported in 2025. The serious risk needed a setting called No-Auth URL, which was off by default." },
+      { question: "What is MCP in WordPress?", answer: "MCP lets outside AI apps connect to other software. In WordPress, that means an AI app can read or change parts of your site. Turn it on only if you use it, and limit what it can do." }
     ]
   },
   {
@@ -2099,29 +2076,25 @@ export const blogPosts: BlogPost[] = [
     cardStat: "$0",
     cardStatLabel: "Extra for Oxygen hosting on any paid Shopify plan",
     title: "Headless Shopify Cost in 2026: Plans, Hosting and Build",
-    excerpt: "What headless Shopify costs in 2026, line by line: your plan, Hydrogen and Oxygen at no extra charge, the build, apps and the upkeep most quotes leave out.",
+    excerpt: "Shopify charges nothing extra for going headless. What the build and upkeep cost, what moves the price, and when a theme is the better choice.",
     category: "Shopify",
-    readTime: "17 min",
+    readTime: "9 min",
     date: "Feb 15",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'speed',
-    lastModified: "2026-12-14",
+    lastModified: "2026-12-23",
     faqs: [
-      // Cost FAQs added 3 Oct 2026; every vendor figure comes from spec-facts.json.
-      // 14 Dec 2026: the cost question now asks about the build, and three cost questions were added from the post's Search Console queries.
-      { question: "How much does it cost to build a headless Shopify store?", answer: `The build is quoted to your scope. PandaCodeGen's starts at its $5,000 Scale tier, and a store with its own content system, search, customer accounts and migration is quoted after a scoping call. We publish no market price band. On top of the build you pay your Shopify plan: as of ${asOf("shopify-plan-basic")}, Shopify's US plans are Basic ${spec("shopify-plan-basic").value}, Grow ${spec("shopify-plan-grow").value}, Advanced ${spec("shopify-plan-advanced").value} and Plus from ${spec("shopify-plan-plus").value}. Hydrogen, Oxygen hosting and the Headless channel add nothing to that bill.` },
-      { question: "What are the cost factors of headless Shopify?", answer: `Four things decide the cost: the build, replacing the storefront apps that drew on your theme, the upkeep, and API upgrades. Shopify releases ${spec("shopify-api-version-support").value}, so plan for at least one upgrade a year.` },
-      { question: "What does headless Shopify cost per month after launch?", answer: `Your Shopify plan, hosting and the time someone spends on upkeep. Oxygen hosting adds no charge on paid plans. Outside Oxygen, Vercel Pro starts at ${spec("vercel-pro-price").value} plus usage. Upkeep time depends on your store, so we don't put a figure on it.` },
-      { question: "How much does going headless with Shopify cost compared with a theme?", answer: "A theme costs less. A headless storefront adds a build, app replacements and yearly upkeep that a theme doesn't have. Go headless only when a named requirement can't be met in a theme." },
-      { question: "Do you need Shopify Plus to go headless?", answer: `No. Shopify offers Oxygen hosting at no extra charge on Starter, Basic, Grow, Advanced, Plus, and Pause and build, and the Headless channel is ${spec("shopify-headless-channel-price").value}. Plus, from ${spec("shopify-plan-plus").value}, is a decision about sales volume and features, not a condition of going headless.` },
-      { question: "Is Shopify Oxygen hosting free?", answer: `On paid plans, yes. Shopify offers Oxygen at no extra charge on Starter, Basic, Grow, Advanced, Plus, and Pause and build, and not on Agentic plans (read ${asOf("shopify-oxygen-hosting")}).` },
-      { question: "How often does a headless Shopify store need upgrades?", answer: `Shopify releases ${spec("shopify-api-version-support").value}, so a headless storefront needs at least one API upgrade a year, on top of framework and security updates. Put that in the maintenance budget before launch.` },
-      { question: "What is headless Shopify?", answer: "Headless Shopify uses Shopify as the commerce back end while a separate storefront controls rendering and customer experience through supported APIs. The team also assumes more responsibility for frontend delivery, integrations, analytics, SEO, security and maintenance." },
-      { question: "How much faster is headless Shopify than a theme?", answer: "There is no universal speed difference. A headless build can support strong performance, but outcomes depend on rendering, caching, media, JavaScript, third parties, data access and implementation quality. Compare representative routes using the same recorded conditions." },
-      { question: "Is headless Shopify worth the investment?", answer: "It can be when you need a customer experience or business connection that is difficult to build into your Shopify theme. Compare those benefits with the extra development, hosting and support costs. If improving the theme solves the problem, that may be the better investment." },
-      { question: "Can I still use Shopify apps with headless?", answer: "Compatibility is app-specific. Inventory or operational apps might continue to work through Shopify, while storefront widgets can require an API, headless component or replacement. Test every required workflow, data flow, checkout dependency and analytics event before migration." }
+      { question: "How much does headless Shopify cost?", answer: "Shopify adds no charge for going headless. You pay for your normal plan (Basic is $39 a month, US price, December 2026), the build and the yearly upkeep. Our builds start at $5,000. A store with its own content editor, search, customer accounts and migration usually costs more and is quoted in writing." },
+      { question: "What are the cost factors of headless Shopify?", answer: "The number of page types, which apps have to be connected again, whether you need a separate content editor, how many countries and languages you sell in, how many old addresses need redirects, and how custom the design is. After launch, add upkeep." },
+      { question: "What does headless Shopify cost per month after launch?", answer: "Your Shopify plan, your apps, hosting and upkeep. Shopify's Oxygen hosting adds no charge on paid plans. If you host on Vercel instead, Vercel Pro starts at $20 a month plus usage. Ask your developer for a yearly upkeep price." },
+      { question: "Do you need Shopify Plus to go headless?", answer: "No. Oxygen hosting is included on Starter, Basic, Grow, Advanced, Plus, and Pause and build, and the Headless channel is free. Plus starts at $2,300 a month and is a separate decision." },
+      { question: "Is Shopify Oxygen hosting free?", answer: "On paid plans, yes. Shopify's docs say it's available at no extra charge. It isn't available on Agentic plans. Read December 23, 2026." },
+      { question: "Is headless Shopify faster than a theme?", answer: "Not by default. In our test of 44 live stores, 36 had data from real shoppers, and loading times were about the same on headless and theme stores." },
+      { question: "Is headless Shopify worth it?", answer: "For most stores, no. It can be worth it when a theme can't do something your sales depend on and you have someone to look after the store after launch." },
+      { question: "Can I still use Shopify apps with a headless store?", answer: "Some of them. Apps that work behind the scenes usually keep working. Apps that show something in your theme, such as reviews or upsell boxes, need a headless version, a custom connection or a replacement." },
+      { question: "Can I move from headless back to a normal Shopify theme?", answer: "Yes. Products, orders and customers stay in Shopify. The work is redirecting addresses that differ, installing the theme versions of your apps, moving content back and resetting tracking." }
     ]
   },
   {
