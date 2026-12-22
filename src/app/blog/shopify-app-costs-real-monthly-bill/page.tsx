@@ -164,7 +164,6 @@ const articleSchema = {
                 "Plan prices for 15 Shopify apps, usage and overage charges, Shopify's third-party gateway fee, yearly billing where published, warnings when a plan is outgrown or a price is a starting price",
             provider: { "@id": "https://www.pandacodegen.com/#organization" },
             isPartOf: { "@id": `${canonicalUrl}#webpage` },
-            dateModified: "2026-12-05",
         },
         {
             "@type": "FAQPage",

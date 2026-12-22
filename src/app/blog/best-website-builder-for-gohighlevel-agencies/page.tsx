@@ -310,7 +310,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                         <li>Who fixes the connection next year, and what does it cost?</li>
                     </ol>
                     <BlogText>
-                        Get the answers in writing. We do this work too, and <Link href="/services/gohighlevel" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our HighLevel service page</Link> says what&apos;s included. If you want sites built under your agency&apos;s name, see <Link href="/for-agencies" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we work with agencies</Link>.
+                        Get the answers in writing. We do this work too, and <Link href="/services/gohighlevel" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our HighLevel service page</Link> says what&apos;s included. If you want sites built under your agency&apos;s name, see <Link href="/partners" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we work with agencies</Link>.
                     </BlogText>
 
                     {/* CTA */}
