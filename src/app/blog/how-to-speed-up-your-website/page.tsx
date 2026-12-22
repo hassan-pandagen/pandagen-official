@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import ArticleContents from "@/components/blog/ArticleContents";
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-30",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/how-to-speed-up-your-website")],
@@ -58,6 +58,10 @@ const sources = [
     { name: "Google Search Central: Core Web Vitals", url: "https://developers.google.com/search/docs/appearance/core-web-vitals" },
     { name: "Chrome: Lighthouse performance scoring", url: "https://developer.chrome.com/docs/lighthouse/performance/performance-scoring" },
     { name: "web.dev: field data and lab data", url: "https://web.dev/articles/lab-and-field-data-differences" },
+    { name: "PageSpeed Insights: about the data", url: "https://developers.google.com/speed/docs/insights/v5/about" },
+    { name: "Chrome: Lighthouse overview", url: "https://developer.chrome.com/docs/lighthouse/overview" },
+    { name: "web.dev: optimize Largest Contentful Paint", url: "https://web.dev/articles/optimize-lcp" },
+    { name: "web.dev: HTTP cache", url: "https://web.dev/articles/http-cache" },
     { name: "Chrome UX Report methodology", url: "https://developer.chrome.com/docs/crux/methodology" },
 ];
 
@@ -70,7 +74,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-04-30",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-22",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -86,7 +90,7 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Performance",
             inLanguage: "en-US",
-            timeRequired: "PT14M",
+            timeRequired: "PT12M",
             about: [
                 { "@type": "Thing", name: "Web performance", sameAs: ["https://en.wikipedia.org/wiki/Web_performance"] },
                 { "@type": "Thing", name: "Core Web Vitals" },
@@ -104,7 +108,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-04-30",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-22",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -137,12 +141,12 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                         </h1>
                         <p className="mt-5 text-base leading-7"><Link href="/free-audit" className="underline underline-offset-4">Want us to check your page? Run a free website audit.</Link></p>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Pick one page that feels slow. Find out where the wait happens, make one useful change,
-                            then test that same page again. This guide shows you how to do it without guessing from
-                            a platform name or one score.
+                            To speed up your website, pick one page that feels slow, find where the wait happens, make
+                            one useful change, then test that same page again. Fixing the slowest part first improves
+                            the page sooner than working down a list of tips, and the second test shows whether it worked.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Last reviewed October 8, 2026, including the Core Web Vitals thresholds on web.dev. Sources and testing notes are linked throughout.
+                            Last reviewed December 22, 2026, against Google&apos;s PageSpeed Insights, Lighthouse and web.dev documentation. We re-tested this page the same day.
                         </p>
                         </div>
                         <div data-article-hero-screen data-website-example>
@@ -152,30 +156,23 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                         </div>
                     </header>
 
-                    {preview ? <div data-article-byline className="flex items-center gap-3"><Image src="/team/hassan.png" alt="Hassan Jamal" width={56} height={56} className="h-14 w-14 object-cover" /><p><Link href="/about/hassan" className="font-semibold underline underline-offset-4">Hassan Jamal</Link><span className="block text-sm">Co-founder and Lead Engineer · April 30, 2026 · 14 min read</span></p></div> : <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="how-to-speed-up-your-website" published="2026-04-30" readTime="14 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />}
+                    {preview ? <div data-article-byline className="flex items-center gap-3"><Image src="/team/hassan.png" alt="Hassan Jamal" width={56} height={56} className="h-14 w-14 object-cover" /><p><Link href="/about/hassan" className="font-semibold underline underline-offset-4">Hassan Jamal</Link><span className="block text-sm">Co-founder and Lead Engineer · April 30, 2026 · 12 min read</span></p></div> : <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="how-to-speed-up-your-website" published="2026-04-30" readTime="12 min read" linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />}
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">Key takeaways</h2>
                         <BlogList
                             items={[
                                 "Pick one page that feels slow, find where the wait happens, make one useful change, then test that same page again.",
                                 "When PageSpeed Insights field data and the lab score disagree, start with the field data, because it describes what real visitors experienced.",
-                                "Google's good thresholds are Largest Contentful Paint at or under 2.5 seconds, Interaction to Next Paint at or under 200 milliseconds and Cumulative Layout Shift at or under 0.1, judged at the 75th percentile of visits.",
-                                "A Lighthouse performance score is a weighted summary of lab metrics, not a fourth vital and not a ranking cutoff.",
-                                "Measure time to first byte before blaming hosting: on this page an 81 ms first byte against a 1,952 ms DOMContentLoaded pointed to work after the server responded.",
+                                "Measure the server's response time before you pay for new hosting. If the first byte arrives quickly, the delay comes later and a new host won't fix it.",
                             ]}
                         />
                     </section>
                     <BlogHeader id="where-to-start">Start with the page that feels slow</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            You do not need to work through all twelve checks. Choose one page that matters to your
-                            visitors, get a result for that page, and start with the part causing the wait.
-                        </BlogText>
-                        <BlogText>
-                            Name what feels slow before you test it. A blank first screen, a hero image that arrives
-                            late, a menu that ignores a tap and a form that freezes after you submit it are different
-                            problems, and each needs different evidence and a different fix. One homepage score
-                            can&apos;t stand for every visitor, page, device and interaction.
+                            You improve website speed by testing one page that matters to your visitors and fixing the
+                            part causing the wait. You don&apos;t need all twelve checks. Name what feels slow first,
+                            because a blank screen and a frozen form need different fixes.
                         </BlogText>
 
                         <ArticleContents initiallyOpen={false} />
@@ -183,8 +180,9 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                         <BlogText>
                             <strong>If you do not have a result yet:</strong> run{" "}
                             <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">PageSpeed Insights</a>{" "}
-                            on one specific URL. The top panel shows real Chrome visits when enough data exists; this
-                            is called field data. The score below comes from one simulated load, called a lab test.
+                            on one specific URL. The top panel is field data from the Chrome User Experience Report
+                            (CrUX), Google&apos;s record of real Chrome visits over the previous 28 days. The score
+                            below comes from one simulated load, called a lab test.
                             If the two disagree, start with what real visitors experienced, then use the lab details
                             to investigate the cause.
                         </BlogText>
@@ -204,11 +202,11 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                                 </thead>
                                 <tbody>
                                     {[
-                                        ["Below 50", "There is room to improve, but the score alone will not tell you what caused the delay. Open the details for this page.", "Steps 5 to 10"],
-                                        ["50 to 89", "Some changes may help. Start with the issues affecting this page.", "Steps 5 to 10"],
-                                        ["90 or above", "This test looks good. Check whether real visitors and important actions have the same experience.", "Steps 2 and 9"],
-                                        ["Not enough visitor data", "There were not enough visits for a reliable real visitor view. Repeat the test and use your own monitoring if you have it.", "Step 2"],
-                                        ["Fast for you, slow for visitors", "Their phone, connection, location or page may differ from yours. Compare those conditions first.", "Steps 1 and 2"],
+                                        ["Below 50", "There is room to improve, but the score alone will not tell you what caused the delay. Open the details for this page.", "Checks 5 to 10"],
+                                        ["50 to 89", "Some changes may help. Start with the issues affecting this page.", "Checks 5 to 10"],
+                                        ["90 or above", "This test looks good. Check whether real visitors and important actions have the same experience.", "Checks 2 and 9"],
+                                        ["Not enough visitor data", "Google does not have enough Chrome visits to this page. It may show figures for your whole site instead, so check which one you are reading.", "Check 2"],
+                                        ["Fast for you, slow for visitors", "Their phone, connection, location or page may differ from yours. Compare those conditions first.", "Checks 1 and 2"],
                                     ].map(([where, means, start]) => (
                                         <tr key={where} className="border-t border-stone-200 align-top">
                                             <td className="px-4 py-3 font-semibold text-charcoal">{where}</td>
@@ -221,180 +219,137 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                         </div>
 
                         <BlogText>
-                            The standard advice list, the one you have already read a dozen times, is not wrong. Compress
-                            images to WebP or AVIF. Minify CSS and JavaScript. Put a CDN in front of static assets.
-                            Enable caching. Defer non-critical scripts. Cut redirect chains. Every item on it is real
-                            work that helps some sites.
-                        </BlogText>
-
-                        <BlogText>
-                            The problem is the order. That list is sorted by how easy each item is to write down, not by
-                            how much time it will give you back. Minification saves kilobytes on a site whose actual
-                            problem is a 2MB hero image. A CDN does nothing for a page that is slow because it runs 400ms
-                            of JavaScript before it renders. Running the list top to bottom means doing five things that
-                            change nothing before reaching the one that mattered.
+                            You&apos;ve probably read the usual website speed optimization tips: compress images to WebP
+                            or AVIF, minify CSS and JavaScript, enable caching, defer non-critical scripts, and use a
+                            content delivery network (CDN) such as Cloudflare, which keeps copies of your files closer
+                            to visitors. All of it can help. None of it tells you which one your page needs. Minifying
+                            files saves a few kilobytes on a page whose real problem is a 2 MB hero image.
                         </BlogText>
 
                         <InsightBox variant="warning">
-                            Two items on that list get blamed by name before anyone measures them. <strong>Shared
-                            hosting</strong> and <strong>plugins</strong> are both real causes of slow sites and neither
-                            is a diagnosis on its own. Measure TTFB by template and by region before you conclude hosting
-                            is the constraint, and measure what each plugin actually adds to the critical path before you
-                            remove it. Moving host or deleting plugins on suspicion is how sites get slower and lose
-                            functionality in the same afternoon.
+                            <strong>Shared hosting</strong> and <strong>plugins</strong> often get the blame before
+                            anyone measures them. Check the server&apos;s response time before you move host, and
+                            compare the page with a plugin on and off, on a staging copy, before you remove it. Make one
+                            change at a time and retest the page, its forms and its checkout after each one, so if
+                            something breaks you know what to undo.
                         </InsightBox>
                     </div>
 
-                    <BlogHeader id="worked-example">A worked example, measured on this page</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Rather than describe the method, here is a run of it against this article, so you can see
-                            what the numbers look like and what they do and do not settle. <strong>Measured August 2,
-                            2026, headless Chromium 150.0.0.0 on Windows 11, one run, unthrottled connection, no CPU
-                            throttling, cold cache, from a single location.</strong> Those conditions are the whole
-                            point: change any of them and the numbers change, which is why one lab run is a diagnostic
-                            and never a verdict.
-                        </BlogText>
-                    </div>
-                    {preview && <p className="mb-2 text-xs text-stone-500 sm:hidden">Swipe the table sideways to see every column.</p>}
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <BlogHeader id="why-slow">Why is my website slow?</BlogHeader>
+                    <BlogText>
+                        A website is slow when one part of the page keeps the rest waiting: the server, a large image, a
+                        script or an outside service. What you see on screen narrows it down. Find your symptom
+                        here and go to that check first.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Symptoms of a slow website and the check to start with">
                         <table className="w-full min-w-[560px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Measurement</th><th className="p-4">Value</th><th className="p-4">What it tells you</th></tr>
+                                <tr><th scope="col" className="p-4">What you see</th><th scope="col" className="p-4">Likely cause</th><th scope="col" className="p-4">Start at</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Time to first byte (TTFB)</td><td className="p-4">81 ms</td><td className="p-4">The server responded quickly. Whatever is slow here, it is not the origin</td></tr>
-                                <tr><td className="p-4 font-bold">DOMContentLoaded</td><td className="p-4">1,952 ms</td><td className="p-4">Nearly two seconds after an 81 ms first byte. The delay is entirely in what happens after the response arrives</td></tr>
-                                <tr><td className="p-4 font-bold">HTML over the wire</td><td className="p-4">58.8 KB</td><td className="p-4">Compressed. Uncompressed it is 644 KB, so compression is doing an 11x reduction</td></tr>
-                                <tr><td className="p-4 font-bold">Total requests</td><td className="p-4">33</td><td className="p-4">Count alone means little; what they weigh is the useful number</td></tr>
-                                <tr><td className="p-4 font-bold">Total transferred</td><td className="p-4">427 KB</td><td className="p-4">Everything the browser fetched to render an article</td></tr>
-                                <tr><td className="p-4 font-bold">JavaScript</td><td className="p-4">235 KB across 13 files</td><td className="p-4"><strong>55% of everything transferred, on a page that is mostly text</strong></td></tr>
-                                <tr><td className="p-4 font-bold">CSS</td><td className="p-4">93 KB across 3 files</td><td className="p-4">The second largest category</td></tr>
+                                <tr><td className="p-4 font-bold">Blank screen for a second or more</td><td className="p-4">Slow server response, redirects, or scripts and styles that block the page</td><td className="p-4"><a href="#origin-time" className="text-cognac hover:underline">Check 4</a>, then <a href="#javascript-long-tasks" className="text-cognac hover:underline">check 8</a></td></tr>
+                                <tr><td className="p-4 font-bold">Text appears, main image arrives late</td><td className="p-4">The image is too large, or the browser finds it late</td><td className="p-4"><a href="#lcp-element" className="text-cognac hover:underline">Checks 5</a> and <a href="#images-video" className="text-cognac hover:underline">6</a></td></tr>
+                                <tr><td className="p-4 font-bold">Page looks ready but taps do nothing</td><td className="p-4">JavaScript is keeping the phone busy</td><td className="p-4"><a href="#javascript-long-tasks" className="text-cognac hover:underline">Check 8</a>, then <a href="#third-parties" className="text-cognac hover:underline">check 10</a></td></tr>
+                                <tr><td className="p-4 font-bold">Page jumps while you read</td><td className="p-4">Images, banners or fonts load without reserved space</td><td className="p-4"><a href="#stabilize-layout" className="text-cognac hover:underline">Check 9</a></td></tr>
+                                <tr><td className="p-4 font-bold">Fast the second time, slow the first</td><td className="p-4">Your browser is reusing files a new visitor has to download</td><td className="p-4"><a href="#fast-for-you" className="text-cognac hover:underline">Read this</a>, then <a href="#cache-cdn" className="text-cognac hover:underline">check 11</a></td></tr>
+                                <tr><td className="p-4 font-bold">Only product, cart or booking pages are slow</td><td className="p-4">That page has its own scripts, database work or outside services</td><td className="p-4"><a href="#confirm-route" className="text-cognac hover:underline">Check 1</a></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <BlogHeader id="worked-example">A worked example, measured on this page</BlogHeader>
+                    <BlogText>
+                        We ran this page through PageSpeed Insights on December 22, 2026: three mobile runs and three desktop
+                        runs with Lighthouse 13.9.0. The table shows the middle result of each three. It scored 98 on
+                        mobile, and the main content appeared after 1.7 seconds on Google&apos;s simulated phone.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="PageSpeed Insights results for this page on December 22, 2026">
+                        <table className="w-full min-w-[600px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Measurement</th><th scope="col" className="p-4">Mobile</th><th scope="col" className="p-4">Desktop</th><th scope="col" className="p-4">What it tells you</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Performance score</td><td className="p-4">98</td><td className="p-4">100</td><td className="p-4">A lab score from a simulated visit</td></tr>
+                                <tr><td className="p-4 font-bold">Largest Contentful Paint (LCP)</td><td className="p-4">1.7 s</td><td className="p-4">0.6 s</td><td className="p-4">When the main content appeared. Google&apos;s good threshold is 2.5 s</td></tr>
+                                <tr><td className="p-4 font-bold">Total Blocking Time</td><td className="p-4">66 ms</td><td className="p-4">19 ms</td><td className="p-4">How long scripts kept the page from responding while it loaded</td></tr>
+                                <tr><td className="p-4 font-bold">Cumulative Layout Shift</td><td className="p-4">0</td><td className="p-4">0.005</td><td className="p-4">How much the page moved while loading</td></tr>
+                                <tr><td className="p-4 font-bold">Total transferred</td><td className="p-4">819 KB</td><td className="p-4">877 KB</td><td className="p-4">Everything the browser downloaded</td></tr>
+                                <tr><td className="p-4 font-bold">JavaScript</td><td className="p-4">331 KB</td><td className="p-4">355 KB</td><td className="p-4">About 40% of the download, on a page that is mostly text</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Read the first two rows together. An 81 ms first byte against a 1,952 ms DOMContentLoaded
-                        points to work after the server responds. Faster hosting would not address the main delay here. Check the same
-                        two timings on your own site before paying for a hosting change.
+                        The score hides something we&apos;d want to know. In August we measured this page in our own Chrome
+                        setup at 427 KB, with 235 KB of JavaScript. The two setups differ, so the figures aren&apos;t an
+                        exact before and after, but the page looks heavier than it was. Lighthouse also estimates that 78 KB of
+                        the JavaScript isn&apos;t used on this page. It&apos;s fast enough today, and that script is
+                        where we&apos;d look first if the next test came back slower.
                     </BlogText>
                     <BlogText>
-                        The JavaScript row is the uncomfortable one and it stays in. <strong>On an article that is largely
-                        text, JavaScript is 55% of what we ship.</strong> That is not a disaster and the page still
-                        renders its content in the initial HTML, but it is more than a text page needs, and publishing
-                        a speed guide does not exempt us from the finding. If you run the same check and see the same
-                        shape, the honest next step is the same for you as for us: find out what each of those files is
-                        for, and whether the ones that are not needed for first render can be deferred or dropped.
+                        That&apos;s the decision to make on your own page. If LCP is above 2.5 seconds, find out what is
+                        holding it up. If it&apos;s already good, write the numbers down and spend your time elsewhere.
+                        Our{" "}
+                        <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/speed-guide-pagespeed-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">six results and the script</a>{" "}
+                        are published so you can rerun the test.
                     </BlogText>
-                    <BlogText>
-                        <BlogHighlight>Weight and readability are two different problems, and only one of them decides
-                        whether a machine can read you.</BlogHighlight> A page can be heavy with JavaScript and still
-                        serve every word of its content in the first response. A page can also be light and serve an
-                        empty <code>&lt;div&gt;</code>. The question that matters for search engines and AI assistants
-                        is not how much JavaScript you ship, it is whether your actual sentences are in the HTML before
-                        any of it runs.
-                    </BlogText>
-                    <BlogText>
-                        So we measured this page the way a crawler sees it. Requesting it as GPTBot on 13 September 2026
-                        returned <strong>716,835 bytes of HTML uncompressed</strong>, of which{" "}
-                        <strong>64.1% is inline script, 23.3% inline CSS, 9.1% markup and 3.5% readable text</strong>,
-                        about 4,081 words in 24.8 KB. Before you read that as bloat, here is what it actually
-                        is. Most of that script is the React Server Component payload Next.js inlines so the browser can
-                        hydrate without a second request, and it contains a serialised copy of the same sentences that
-                        are already in the HTML. The content is genuinely in the document twice, by design. Compression
-                        collapses the duplication almost entirely: the same page leaves our server at{" "}
-                        <strong>roughly 60 to 80 KB</strong>, a reduction of about ten times. The uncompressed ratio is
-                        a useful thing to understand and a bad thing to optimise against.
-                    </BlogText>
-                    <BlogText>
-                        The raw-response check passed: every sentence in this article, including the uncomfortable one
-                        above, is present before client-side JavaScript executes. That is one useful crawlability check,
-                        and it takes one command. Fetch your page with a named user agent using{" "}
-                        <code>curl -A &quot;GPTBot&quot; https://yoursite.com/</code> and search the output for a
-                        sentence only a human reader would see. If it is there, that crawler can receive the text in
-                        the initial response and the JavaScript weight remains a separate performance question. If it
-                        is missing, investigate rendering and crawler access with the tools for the search or assistant
-                        you care about; this curl check alone does not prove what every crawler renders. We wrote up
-                        what that failure can look like in{" "}
-                        <Link href="/blog/lovable-site-not-showing-on-google" className="text-cognac hover:underline">why AI-built sites are invisible</Link>.
-                    </BlogText>
-                    <InsightBox variant="warning" label="What this run does not show">
-                        Two things, and they matter more than the numbers above. <strong>Largest Contentful Paint was
-                        not captured in this run</strong>, so nothing here tells you when the main content actually
-                        appeared, which is the metric a visitor experiences. And a single unthrottled run from one
-                        machine on a fast connection is not what your visitors have. Field data from Search Console at
-                        the 75th percentile is the only thing that describes them. Treat everything above as a way to
-                        find the constraint, never as a score.
+                    <InsightBox variant="warning" label="What this test does not show">
+                        These are simulated visits. Google had no field data for this page on the day, so we can&apos;t say
+                        what real visitors experienced. Field data in PageSpeed Insights or Search Console is the better
+                        view of your visitors when you have it.
                     </InsightBox>
                     <BlogText>
-                        You can reproduce this in your own browser without installing anything. Open the page, open
-                        developer tools, and in the console read{" "}
-                        <code>performance.getEntriesByType(&apos;navigation&apos;)[0]</code> for the timing rows and{" "}
-                        <code>performance.getEntriesByType(&apos;resource&apos;)</code> for the per-file weights. Group
-                        the second one by <code>initiatorType</code> and you have the table above for any site you can
-                        load, including your competitors&apos;.
+                        Speed is a separate question from whether search engines can read the page. If your text only appears
+                        after JavaScript runs, a faster server won&apos;t fix that. We cover it in{" "}
+                        <Link href="/blog/lovable-site-not-showing-on-google" className="text-cognac hover:underline">why a site built with AI tools may not show on Google</Link>.
                     </BlogText>
 
                     <BlogQuote>
                         The platform label never diagnoses the problem. Following the request from DNS to render does.
                     </BlogQuote>
 
-                    <BlogHeader id="confirm-route">1. Confirm the route and template</BlogHeader>
+                    <BlogHeader id="confirm-route">1. Confirm the page and template</BlogHeader>
                     <BlogText>
-                        Test representative templates and states: home, long content, search, product, collection, form,
-                        cart, account and error. A homepage result cannot prove a page with different content, scripts
-                        or interaction. Record the release and page state with the baseline. If you are still working
-                        out the symptom, read{" "}
-                        <a href="#fast-for-you" className="text-cognac hover:underline">why a site can seem fast to you and slow to everyone else</a>{" "}
-                        and come back to this list.
+                        Test the page people complain about, then one page of each other type: home, article, product or
+                        service, form, cart and account. Each type loads different images and scripts, so a fast
+                        homepage doesn&apos;t mean a fast checkout. Write down the address, date and result, so you have
+                        something to compare with after the fix.
                     </BlogText>
 
                     <BlogHeader id="field-vs-lab">2. Separate field and lab data</BlogHeader>
                     <BlogText>
-                        Google&apos;s <a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">PageSpeed Insights</a> can show eligible Chrome User Experience Report data and a Lighthouse lab
-                        run. Field data describes real-user distributions; the lab result is a simulated diagnostic.
-                        Use both for their intended purpose and state when URL data is unavailable and origin data is
-                        substituted. Our{" "}
+                        Use field data to decide whether real visitors have a problem, and lab data to find the cause. In{" "}
+                        <a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">PageSpeed Insights</a>,
+                        field data covers the previous 28 days of real Chrome visits, and the lab test simulates a
+                        mid-range phone on a mobile network. If your page has too little data, Google shows figures for
+                        your whole site, so check the label before you read them as this page&apos;s result.
+                    </BlogText>
+                    <BlogText>
+                        Google&apos;s good thresholds are LCP at or under 2.5 seconds, Interaction to Next Paint (INP) at or
+                        under 200 milliseconds and Cumulative Layout Shift (CLS) at or under 0.1, each judged at the{" "}
+                        <a href="https://web.dev/articles/defining-core-web-vitals-thresholds" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">75th percentile of visits</a>.
+                        Once a page meets all three, you can stop tuning it. Our{" "}
                         <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">Core Web Vitals explainer</Link>{" "}
-                        covers what each field metric measures, and{" "}
-                        <Link href="/blog/how-to-achieve-100-pagespeed" className="text-cognac hover:underline">our PageSpeed testing method</Link>{" "}
-                        shows how we record lab runs.
-                    </BlogText>
-                    <BlogText>
-                        Google <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">publishes a good threshold</a> for each Core Web Vital: Largest Contentful Paint at or under
-                        2.5 seconds, Interaction to Next Paint at or under 200 milliseconds, and Cumulative Layout Shift
-                        at or under 0.1. Those are the numbers to design an acceptance test around. A <a href="https://developer.chrome.com/docs/lighthouse/performance/performance-scoring" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Lighthouse
-                        performance score</a> is a weighted summary of lab metrics, not a fourth vital and not a ranking
-                        cutoff.
-                    </BlogText>
-                    <BlogText>
-                        Google&apos;s{" "}
-                        <a href="https://web.dev/articles/defining-core-web-vitals-thresholds" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">threshold article on web.dev</a>,
-                        checked October 8, 2026, also sets where poor begins: above 4 seconds for LCP, above 500
-                        milliseconds for INP and above 0.25 for CLS. Every one of those lines is judged at the 75th
-                        percentile of visits.
+                        covers what each one measures, and the{" "}
+                        <Link href="/blog/how-to-achieve-100-pagespeed" className="text-cognac hover:underline">100 PageSpeed guide</Link>{" "}
+                        covers the score.
                     </BlogText>
 
                     <BlogHeader id="fast-for-you">Why it seems fast to you and slow to everyone else</BlogHeader>
                     <BlogText>
-                        This is usually where an owner starts doubting the report. You open your own site on a good
-                        phone, on your own network, with the images already in your browser cache from the last time
-                        you looked. Someone arriving for the first time on a mid-range Android over mobile data
-                        downloads all of it from scratch. Those are two different page loads, and only one of them is
-                        being measured.
+                        Your browser has already saved your site&apos;s images and files, and you&apos;re probably on a good
+                        phone and a good connection. A first-time visitor on a mid-range Android over mobile data
+                        downloads everything from scratch. To see what they see, open the page in a private window with
+                        mobile throttling switched on in Chrome DevTools.
                     </BlogText>
                     <BlogText>
-                        The 75th percentile settles the argument. Your site isn&apos;t graded on its average visit;
-                        it&apos;s graded at roughly the slowest quarter of visits, which is why a site can feel fine every
-                        time you check it and still be assessed as poor. To see what your visitors see, test on a
-                        throttled mobile profile with an empty cache. When your impression and the field data
-                        disagree, the field data is the one describing your customers.
+                        Google&apos;s 75th percentile adds to the gap: a page passes only when at least three quarters of its
+                        visits meet the threshold. Your own quick visits don&apos;t cancel out the slow ones.
                     </BlogText>
 
                     <BlogHeader id="which-tool">Which tool answers which question</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            These five tools answer different questions. Start with the problem you are trying to locate, then choose the tool that measures it.
+                            Start with PageSpeed Insights, because it shows field and lab data for one page without installing anything. Move to another tool when you have a question it can&apos;t answer.
                         </BlogText>
                     </div>
                     <BlogList
@@ -407,158 +362,163 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                         ]}
                     />
                     <BlogText>
-                        Throttle to a mid-range mobile profile when you test. Script that runs in tens of milliseconds on
-                        a development laptop can take several times longer on a mid-range Android device, and the mobile
-                        result is the one that matches how most visitors arrive.
+                        PageSpeed Insights needs a public address, so it can&apos;t test a site on localhost or behind a
+                        password. Use Lighthouse inside Chrome DevTools for that. Google&apos;s{" "}
+                        <a href="https://developer.chrome.com/docs/lighthouse/overview" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Lighthouse documentation</a>{" "}
+                        says the DevTools version can test local sites and pages that need a login. Test the live page
+                        again after launch, because your own computer has no real network delay.
                     </BlogText>
 
                     <BlogHeader id="trace-connection">3. Trace DNS, redirects and connection setup</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Everything in this step happens before your own code runs, which is why no amount of front-end work will shorten it. The browser has to resolve the hostname, follow any redirects, negotiate TLS and open a connection before the first byte of your document exists. Three checks cover the whole stage.
-                        </BlogText>
-                    </div>
+                    <BlogText>
+                        Remove redirects and slow lookups first if the wait happens before the page starts loading. The browser
+                        has to find your server, follow any redirects and open a secure connection before it receives
+                        anything, so no work on images or scripts will shorten this part.
+                    </BlogText>
                     <BlogList
                         items={[
-                            "Remove accidental redirect chains and verify canonical host and protocol behavior.",
-                            "Inspect DNS, TLS, connection reuse, compression and geographic delivery.",
-                            "Do not remove required authentication, locale or campaign behavior merely to shorten a trace.",
+                            "Look for redirect chains, such as http to https to www. Each hop is another round trip.",
+                            "Point menus, ads and email links at the final address, so visitors reach the page sooner.",
+                            "Keep redirects that do a job, such as sign-in, language or campaign tracking.",
                         ]}
                     />
+
+                    <BlogHeader id="origin-time">4. Measure how long your server takes to respond</BlogHeader>
                     <BlogText>
-                        Every redirect in a chain is a fresh request and response before the browser has any content to
-                        work with, and browser caching of static assets does nothing to shorten it. Point internal
-                        navigation, campaign URLs and email links at the final destination rather than relying on a hop.
+                        Time to first byte (TTFB) sets the floor for everything after it, because the browser can&apos;t start
+                        until the page&apos;s HTML begins to arrive. If the first byte is slow, front-end work won&apos;t
+                        help until the server, the cache or the network path is fixed.
+                    </BlogText>
+                    <BlogText>
+                        In Chrome DevTools, open the Network panel, click the first request and read &ldquo;Waiting for server
+                        response&rdquo;. Test twice, because the first visit after a cache clears is often slower. If the
+                        number is small on both, leave your hosting alone and go to the next check. A new host can&apos;t
+                        shrink a large image or remove a script.
                     </BlogText>
 
-                    <BlogHeader id="origin-time">4. Profile document and origin time</BlogHeader>
+                    <BlogHeader id="lcp-element">5. Find the element that holds up the page</BlogHeader>
                     <BlogText>
-                        Inspect cache status, CDN, origin compute, database, upstream APIs and errors. A host change helps
-                        only when the current origin or network path is the constraint. It cannot remove oversized
-                        images or main-thread JavaScript, and no list price predicts the page result.
+                        Largest Contentful Paint (LCP) usually measures your hero image or main heading. PageSpeed Insights
+                        names the element in its diagnostics. If it&apos;s an image, make sure it isn&apos;t lazy-loaded
+                        and give it <code>fetchpriority=&quot;high&quot;</code>. If it&apos;s text, look at your fonts and
+                        at styles that block the page.
                     </BlogText>
                     <BlogText>
-                        Time to first byte (TTFB) sets the floor for everything after it. Nothing you do in the browser starts
-                        until the document response arrives, so measure it directly with a request trace or a timed
-                        request from the command line before you rewrite front-end code. Compare a cold cache with a
-                        warm one, and a request from near the origin with one from a region your visitors actually use.
-                        If the document response is the slow part, the fix is in the server, the cache or the network
-                        path, not in image formats.
-                    </BlogText>
-
-                    <BlogHeader id="lcp-element">5. Identify the real LCP element</BlogHeader>
-                    <BlogText>
-                        Use the trace to find the LCP resource and its delay components. Ensure it is discoverable,
-                        prioritized appropriately and not accidentally lazy-loaded. If the element is text, inspect
-                        fonts and render-blocking styles rather than optimizing an unrelated image.
+                        Google&apos;s{" "}
+                        <a href="https://web.dev/articles/optimize-lcp" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">LCP guide</a>{" "}
+                        says never to lazy-load the LCP image, because that always delays it. Many image plugins
+                        lazy-load everything by default, so check your settings.
                     </BlogText>
 
                     <BlogHeader id="images-video">6. Right-size images and video</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Most image weight on a slow page is dimensions nobody sees, because a file sized for a large desktop display costs a phone visitor the full download whatever slot it lands in. Serving dimensions close to the rendered size is the largest saving available in this step, and it changes nothing about how the page looks.
+                            Serve images close to the size they appear on screen. A photo sized for a large desktop display costs a phone visitor the full download even in a small slot. Resizing it is often the biggest saving in this step, and visitors won&apos;t see a difference.
                         </BlogText>
                     </div>
                     <BlogList
                         items={[
-                            "Serve dimensions close to the rendered slot with responsive candidates.",
-                            "Choose an efficient format and quality that preserves the approved visual requirement.",
-                            "Lazy-load offscreen media, not the above-the-fold LCP resource.",
-                            "Use posters, user-triggered loads or lighter delivery for video and heavy embeds where acceptable.",
-                            "Reserve dimensions to prevent layout shifts.",
+                            "Provide several sizes of each image, so the browser can pick the right one.",
+                            "Use WebP or AVIF, and compare the result with the original by eye.",
+                            "Lazy-load images further down the page, but not the main one at the top.",
+                            "For video, show a still image and load the player when someone presses play.",
                         ]}
                     />
 
-                    <BlogHeader id="css-fonts">7. Audit CSS and fonts</BlogHeader>
+                    <BlogHeader id="css-fonts">7. Trim CSS and fonts</BlogHeader>
                     <BlogText>
-                        Remove unused style sources carefully, reduce render-blocking work, consolidate where it helps,
-                        and verify component states. Limit font families and weights, use appropriate subsets and
-                        loading behavior, and test fallback-to-final layout. “Minify everything” is not a complete
-                        strategy and can make debugging or caching worse if applied blindly.
+                        Cut the styles and font files the page doesn&apos;t use, so text can appear sooner. Keep to one or two
+                        font families and only the weights you use. Set fonts to show a fallback while they load
+                        (<code>font-display: swap</code>), then check the text doesn&apos;t jump when the real font
+                        arrives. Test menus and forms after removing any CSS, because they break most easily.
                     </BlogText>
 
                     <BlogHeader id="javascript-long-tasks">8. Reduce JavaScript and long tasks</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            JavaScript charges the visitor twice, once to download it and once to parse and execute it, and on a mid-range phone the second charge is usually the larger. That is why deleting a small file can beat compressing a large image. The work here is finding the code that ships to this route and is not needed by it.
-                        </BlogText>
-                    </div>
+                    <BlogText>
+                        Find the scripts this page loads and doesn&apos;t need, then remove or delay them. A visitor pays for
+                        JavaScript twice, once to download it and again while the phone runs it. That&apos;s why
+                        deleting a small script can help more than compressing a large image.
+                    </BlogText>
                     <BlogList
                         items={[
-                            "Use coverage and traces to identify unused and expensive code.",
-                            "Split non-critical work and avoid shipping admin or feature code to routes that do not use it.",
-                            "Keep event handlers small and yield during long processing.",
-                            "Test real menus, forms, filters, cart actions and modals for interaction delay.",
+                            "Open the Coverage panel in Chrome DevTools to see how much of each script the page uses.",
+                            "Load booking, chat, map and review widgets only on the pages that use them.",
+                            "Tap through your real menus, forms, filters and cart on a phone, and note anything that lags.",
                         ]}
                     />
                     <BlogText>
-                        A render-blocking script is one the browser must fetch, parse and execute before it can paint,
-                        which is what produces the blank screen at the start of a slow load. Add defer to scripts whose
-                        execution order still matters, since deferred scripts run in document order after parsing. Add
-                        async only where a script is genuinely independent of the rest of the page and of other scripts.
-                        Non-critical widgets can wait for a real user signal such as a click or a scroll into view
-                        rather than loading with the document.
+                        Scripts in the page head can hold back everything below them, which is one cause of a blank first
+                        screen. Adding <code>defer</code> lets the page appear while the script downloads, and deferred
+                        scripts still run in order. Use <code>async</code> only for a script that doesn&apos;t depend on
+                        any other. Ask your developer to test forms and tracking after the change.
                     </BlogText>
 
-                    <BlogHeader id="stabilize-layout">9. Stabilize layout</BlogHeader>
+                    <BlogHeader id="stabilize-layout">9. Stop the page from jumping</BlogHeader>
                     <BlogText>
-                        Reserve media and embed space, keep validation messages predictable, avoid inserting late
-                        banners above content, and verify consent, font, ad and personalization states. Exercise loading,
-                        success and error paths instead of reading CLS from one clean page load.
+                        Reserve space for anything that loads late, so visitors don&apos;t tap the wrong button. Give images,
+                        videos and embeds a width and height, and don&apos;t insert banners above text people are
+                        already reading. Check the cookie notice, form errors and success messages too, since a single
+                        clean page load won&apos;t trigger them.
                     </BlogText>
 
-                    <BlogHeader id="third-parties">10. Govern third parties and consent</BlogHeader>
+                    <BlogHeader id="third-parties">10. Review outside scripts</BlogHeader>
                     <BlogText>
-                        Inventory analytics, ads, chat, heatmaps, video, maps, reviews, calendars, experimentation and
-                        tag-manager loads. Record purpose, owner, consent category, transfer, load condition, cost and
-                        failure behavior. Remove or defer only when product and compliance requirements permit it.
+                        List every outside service the page loads and remove the ones nobody uses. Common ones are Google Tag
+                        Manager, Google Analytics 4, a Meta Pixel, chat, heatmaps, maps, reviews and booking calendars.
+                        For each one, write down who needs it and what happens if it fails to load.
+                    </BlogText>
+                    <BlogText>
+                        Old tags often stay in Google Tag Manager after a campaign or supplier has gone. Ask whoever runs your
+                        ads before you remove anything, and keep what your cookie consent setup depends on.
                     </BlogText>
 
                     <BlogHeader id="cache-cdn">11. Verify cache and CDN behavior</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Check more than how fast a saved page loads. What happens on the first visit, after a price changes, or when a customer signs in? Decide which pages and information can be stored temporarily, and test that visitors still receive the right version.
+                            Caching lets returning visitors and nearby servers reuse files, so pages load faster without rebuilding them each time. Test the first visit as well as the second, then check that price changes appear and that signed-in customers see their own information.
                         </BlogText>
                     </div>
                     <BlogList
                         items={[
-                            "Define what can be cached and for how long by route and user state.",
-                            "Test saved pages, first visits and outdated copies. Confirm that changes to content or stock replace the old information.",
-                            "Keep private, cart, account and personalized data out of shared caches.",
-                            "Test cold and warm conditions and document which state the acceptance method uses.",
+                            "Keep carts, accounts and personal details out of any cache shared between visitors.",
+                            "Change a price or a line of text and confirm visitors see the new version.",
+                            "Test once with an empty cache and once with a full one, and note which result you're reading.",
                         ]}
                     />
                     <BlogText>
-                        The usual working convention is a long cache lifetime on fingerprinted static assets, where the
-                        filename changes whenever the contents do, and a short one on HTML, which has to be able to
-                        change without waiting for a cache to expire. That split is what lets a returning visitor reuse
-                        almost everything while still seeing today&apos;s content. It only holds if your build actually
-                        fingerprints those filenames, so check that before extending any lifetime.
+                        The setting to ask your developer or host about is the <code>Cache-Control</code> header.{" "}
+                        <a href="https://web.dev/articles/http-cache" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Google&apos;s guidance</a>{" "}
+                        is one year for files whose name changes whenever their contents do, and{" "}
+                        <code>no-cache</code> for anything the browser should check with the server first, which suits
+                        most HTML pages. Don&apos;t set a long lifetime on files that keep the same name, or visitors
+                        can be stuck with the old version.
                     </BlogText>
 
                     <BlogHeader id="release-controls">12. Add release and regression controls</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Record a baseline and repeat the same test after each release. These four checks show whether a later release has slowed the site.
+                            Save today&apos;s results and repeat the same test after each update, so you notice when a new plugin, theme or campaign tag slows the site down.
                         </BlogText>
                     </div>
                     <BlogList
                         items={[
-                            "Repeat the agreed pages and profiles three times and retain reports.",
-                            "Record release version, tool version, environment, exclusions and known variance.",
-                            "Test responsive behavior, keyboard use, forms, integrations, analytics and consent.",
-                            "Monitor real-user distributions and business journeys after release.",
+                            "Test the same pages three times and compare the middle result.",
+                            "Write down the date, the tool version and what changed.",
+                            "Check forms, checkout, tracking and cookie consent as well as the score.",
+                            "Look at the Core Web Vitals report in Search Console a month later.",
                         ]}
                     />
 
-                    <InsightBox variant="warning" label="No platform score ceiling">
-                        WordPress, Shopify, Wix, Squarespace, Webflow and Next.js do not have one universal mobile score.
-                        Implementation, content, integrations, visitors and test conditions vary. A custom framework
-                        offers different controls, not an automatic 90+ result.
-                    </InsightBox>
+                    <BlogHeader id="first-steps">What should you do first?</BlogHeader>
+                    <BlogList
+                        items={[
+                            "Today: run PageSpeed Insights on the page that matters most and write down the LCP and what it blames.",
+                            "This week: fix the largest item it names, or send the report to whoever looks after your site.",
+                            "After the change: test the same page three times, then check field data once 28 days have passed.",
+                        ]}
+                    />
                     <BlogText>
-                        The constraints you actually measure do differ by platform, so we keep route-level diagnostics
-                        for{" "}
+                        If you know your platform, go straight to its guide:{" "}
                         <Link href="/blog/how-to-fix-slow-wordpress" className="text-cognac hover:underline">slow WordPress sites</Link>,{" "}
                         <Link href="/blog/shopify-store-speed-optimization" className="text-cognac hover:underline">Shopify storefronts</Link>,{" "}
                         <Link href="/blog/woocommerce-too-slow" className="text-cognac hover:underline">WooCommerce stores</Link>,{" "}
@@ -570,45 +530,50 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                     <BlogHeader id="optimize-or-rebuild">When to optimize and when to rebuild</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Optimize unless the platform itself is blocking a requirement you have already accepted, which is a narrower condition than most rebuild conversations assume. The measured constraint decides this, not the age of the site and not a dislike of the current editor. Three positions cover almost every case.
+                            Repair first. Optimize unless the platform itself blocks
+                            something you need. Your test results decide this, and the age of the site or a dislike of its
+                            editor doesn&apos;t.
                         </BlogText>
                     </div>
                     <BlogList
                         items={[
-                            "Optimize when measured constraints are controllable and the current editor, commerce and integration model still fits.",
-                            "Rebuild within the platform when the current theme or template is the primary constraint and platform operations remain valuable.",
-                            "Migrate when accepted performance, security, ownership, integration or operating requirements remain blocked and a comparable total-cost model supports replacement.",
+                            "Optimize when the slow part is something you can change, such as images, scripts or caching, and the current site still suits you.",
+                            "Rebuild on the same platform when the theme or template is the slow part and you're happy with how you run the site.",
+                            "Migrate when the platform blocks something you need and the full cost over a few years supports moving.",
                         ]}
                     />
                     <BlogText>
-                        If a rebuild is on the table, put the performance target in the written scope rather than in the
-                        sales conversation. Ours is a handover target of 90 or better on mobile and desktop Lighthouse
-                        for the representative pages named in that scope, evidenced by three recorded runs per page and
-                        profile before handover. It is a lab acceptance target for delivered work. It is not a promise
-                        about rankings, traffic or revenue, because nobody controls those. Planning tiers start at
-                        $1,500 for Starter, $3,500 for Growth and $5,000 for Scale.
+                        If you do rebuild, get the speed target in writing. PandaCodeGen&apos;s handover target is 90 or
+                        better in mobile and desktop Lighthouse for the pages named in the scope, shown with three
+                        recorded runs per page. For example,{" "}
+                        <Link href="/work/a-step-above-medical" className="text-cognac hover:underline">A Step Above Medical&apos;s</Link>{" "}
+                        old home page scored 62 on a phone test on October 17, 2026, and the rebuilt one scored 99 on
+                        December 13 (one run each). That is a lab result. We don&apos;t promise rankings, traffic or
+                        revenue from it.
                     </BlogText>
                     <BlogText>
-                        If replacement is the answer, the cost drivers are set out in our{" "}
-                        <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline">website migration cost breakdown</Link>, and the
-                        scope of the work itself sits on the{" "}
-                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline">WordPress migration</Link> and{" "}
-                        <Link href="/services/ecommerce" className="text-cognac hover:underline">storefront engineering</Link> pages.
+                        We quote repairs to their own scope. New websites start at $1,500 for up to 7 pages, $3,500 for
+                        Growth and $5,000 for Scale, paid 30% to start and 70% at delivery. If we fail to deliver the
+                        signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business
+                        days. You don&apos;t have to move hosting or take a monthly plan to have a site repaired.
                     </BlogText>
                     <BlogText>
-                        Google uses Core Web Vitals in broader ranking systems but does not publish a Lighthouse ranking
-                        cutoff. Do not promise ranking recovery, a conversion multiplier, or payback from speed alone.
-                        Measure property-level search and funnel outcomes with a change log and limitations. What the
-                        evidence does and does not support is covered in{" "}
-                        <Link href="/blog/how-website-speed-affects-seo" className="text-cognac hover:underline">how website speed affects SEO</Link>.
+                        Our{" "}
+                        <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline">website migration cost breakdown</Link>{" "}
+                        covers what changes the price of a move, and{" "}
+                        <Link href="/blog/how-website-speed-affects-seo" className="text-cognac hover:underline">how website speed affects SEO</Link>{" "}
+                        covers what speed can and can&apos;t do for your rankings.
                     </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
-                        <h2 className="mb-3 font-serif text-3xl">Bring us the route that feels slow</h2>
+                        <h2 className="mb-3 font-serif text-3xl">Send us the page that feels slow</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            We will baseline representative routes, isolate the slow layer and tell you whether a
-                            focused fix, a larger rebuild or no development work is justified.
+                            Run the{" "}
+                            <Link href="/free-audit" className="font-semibold underline underline-offset-4">free website audit</Link>{" "}
+                            for a report on screen, or ask us there for a written review of up to three public pages.
+                            We&apos;ll email up to three prioritized recommendations within 24 hours, and tell you if you
+                            don&apos;t need a developer.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">
                             Book a 15-min call <ArrowRight className="h-4 w-4" />
