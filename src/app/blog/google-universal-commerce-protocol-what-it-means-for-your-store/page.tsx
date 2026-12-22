@@ -1,19 +1,18 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { CheckCircle2, CircleDollarSign, PackageCheck, RadioTower } from "@/components/ui/EditorialIcons";
+import { CheckCircle2 } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
-const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
 
 const postId = "google-universal-commerce-protocol-what-it-means-for-your-store";
 const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
@@ -42,7 +41,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-02-21",
-        modifiedTime: "2026-10-29",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/google-universal-commerce-protocol-what-it-means-for-your-store")],
@@ -55,14 +54,14 @@ const sources = [
     { name: "Google: Merchant Center UCP integration hub rollout", url: "https://developers.google.com/merchant/ucp/guides/merchant-center/overview" },
     { name: "Google: direct API integration", url: "https://developers.google.com/merchant/ucp/guides/overview" },
     { name: "Google: UCP FAQ", url: "https://developers.google.com/merchant/ucp/faq" },
-    { name: "Google: request authentication and mTLS", url: "https://developers.google.com/merchant/ucp/guides/overview/authentication" },
+    { name: "Google: UCP checkout expansion, 10 December 2026", url: "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/" },
+    { name: "Shopify Help Center: selling in Google AI Mode and Gemini", url: "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google" },
+    { name: "WooCommerce 11.4 announcement", url: "https://woocommerce.com/posts/woocommerce-11-4/" },
+    { name: "WooCommerce: agentic commerce and payments, 19 November 2026", url: "https://woocommerce.com/posts/agentic-commerce-payments/" },
+    { name: "BigCommerce: Google agentic checkout", url: "https://www.bigcommerce.com/articles/ecommerce/google-agentic-checkout/" },
     {
         name: "Universal Commerce Protocol specification and releases",
         url: "https://github.com/Universal-Commerce-Protocol/ucp",
-    },
-    {
-        name: "Google: 2026 NRF announcement",
-        url: "https://blog.google/company-news/inside-google/message-ceo/nrf-2026-remarks/",
     },
 ];
 
@@ -76,7 +75,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/google-universal-commerce-protocol-what-it-means-for-your-store"),
             description,
             datePublished: "2026-02-21",
-            dateModified: "2026-10-29",
+            dateModified: "2026-12-22",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -97,8 +96,7 @@ const articleSchema = {
                 { "@type": "Thing", name: "Communication protocol", sameAs: ["https://en.wikipedia.org/wiki/Communication_protocol"] },
                 { "@type": "Organization", name: "Google", sameAs: ["https://en.wikipedia.org/wiki/Google"] },
             ],
-            wordCount: 2354,
-            timeRequired: "PT12M",
+            timeRequired: "PT8M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
         },
@@ -143,17 +141,14 @@ export default function UniversalCommerceProtocolGuide() {
                             Google Universal Commerce Protocol: <span className="italic text-cognac">What Is Live, Limited, and Next</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            UCP is a real open commerce standard, and Google has documented a path toward buying
-                            directly inside AI Mode and Gemini. That is not the same as it being available to you.
-                            Access today still depends on your platform, your country, your payment provider, what you
-                            sell, and whether Google has approved you.
+                            Google&apos;s Universal Commerce Protocol (UCP) lets shoppers buy, or start a purchase, from
+                            your store through AI assistants. On Shopify it&apos;s already set up, and WooCommerce added it in December 2026. Buying
+                            inside Google itself is still limited to select merchants, so most owners
+                            on those two platforms have a short list of checks to do and no rebuild.
                         </p>
-                        {/* 8 Oct 2026: this note said Universal Cart "launched in May 2026" across Search, Gemini, YouTube and Gmail, and that checkout was limited to US merchants with expansion undated. Google's 19 May 2026 post announced Universal Cart rolling out on Search and the Gemini app in the US first, with YouTube and Gmail to follow. Google's Merchant Center help (answer 16837055) now covers products in the US, Canada and Australia, still for select merchants, and Google's 19 May post names the UK as later. */}
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 29, 2026. Google&apos;s checkout eligibility page covers participating products
-                            in the US, Canada and Australia. Its separate Merchant Center integration hub is rolling out
-                            in the US, with Australia and Canada to follow. These are different rollout scopes;
-                            check the integration path available in your own account.
+                            Checked 22 December 2026 against the official Google, Shopify, WooCommerce and BigCommerce
+                            pages linked below. Access changes often, so confirm it in your own account.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -165,282 +160,169 @@ export default function UniversalCommerceProtocolGuide() {
                         name="Hassan Jamal"
                         role="Co-founder and Lead Engineer"
                         postId="google-universal-commerce-protocol-what-it-means-for-your-store" published="2026-02-21"
-                        readTime="12 min read"
+                        readTime="8 min read"
                         bio="Hassan evaluates commerce protocols, integrations and migration readiness."
                     />
 
                     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">Status as of October 29, 2026</h2>
+                        <h2 className="mb-4 text-2xl font-bold text-charcoal">UCP status for small merchants, 22 December 2026</h2>
                         <p className="mb-4 leading-relaxed text-stone-700">
-                            The protocol is published; access to Google&apos;s checkout experience still requires eligibility. Those two facts
-                            get collapsed in most coverage, and the difference is what decides whether any of this is
-                            actionable for your store this quarter. Five points, read from the open UCP repository and
-                            from Google&apos;s merchant guide, FAQ and integration hub documentation, checked October 29, 2026.
+                            The standard is live, but buying inside Google is still limited to select merchants. Your
+                            platform may already support UCP without giving you Google checkout, so check the two
+                            separately.
                         </p>
                         <BlogList
                             items={[
-                                "UCP is an open-source protocol. The specification is published, there are working examples, and it ships in versioned releases.",
-                                "Google says UCP adoption can enable agentic actions on AI Mode in Search and Gemini, starting with direct buying.",
-                                "Google limits checkout to select merchants and offers an interest form. Merchants without the integration hub are directed to the direct API path; approval is still required.",
-                                // 8 Oct 2026: said embedded checkout was for "specific approved merchants". Google's embedded checkout guide now presents it as the path for products whose checkout logic the native API can't support; approval applies to every integration (guides/overview).
-                                "Google documents native checkout, plus an embedded path for products whose checkout logic the native API can't handle. Every integration still needs Google's approval before it goes live.",
-                                "You can still be blocked by any one of these: the state of your Merchant Center data, whether your payment provider supports it, whether you are eligible, which country you sell from, and what you sell.",
+                                "Google checkout covers eligible products in the US, Canada and Australia, for participating merchants. Google decides who gets it.",
+                                "UCP checkout in YouTube Ads has been generally available in the US since Google's 10 December announcement.",
+                                "You stay the seller of record, so the sale, the customer and the returns are still yours.",
+                                "Google says its native integration doesn't affect how your products rank in listings.",
                             ]}
                         />
                     </section>
 
-                    <h2 className="mt-12 mb-3 text-2xl font-bold text-charcoal">The three phases UCP defines</h2>
-                    <p className="mb-2 leading-relaxed text-stone-700">
-                        The protocol splits an agent-driven purchase into three phases, and knowing which one a claim
-                        refers to prevents most of the confusion around it. Discovery is a merchant advertising what it
-                        can do. Checkout is the money moving. Order is everything after, which is the phase most
-                        coverage skips and the one that generates the support tickets.
-                    </p>
-                    <div className="my-8 grid gap-4 sm:grid-cols-3">
-                        {[
-                            { icon: RadioTower, title: "Discover", body: "A merchant declares supported capabilities and service endpoints." },
-                            { icon: CircleDollarSign, title: "Checkout", body: "Supported parties exchange checkout and payment information under the chosen flow." },
-                            { icon: PackageCheck, title: "Order", body: "Order lifecycle updates can be represented through defined capabilities and events." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-11 w-11 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
-                    </div>
-
-                    <BlogHeader>What UCP is</BlogHeader>
+                    <BlogHeader id="platforms">What does your platform already do, and what&apos;s left for you?</BlogHeader>
                     <BlogText>
-                        The open UCP project describes a common language for platforms, businesses, payment service
-                        providers, and credential providers. Its architecture separates capabilities such as checkout,
-                        identity linking and order handling from extensions and transport methods. The project documents
-                        REST, Model Context Protocol and Agent-to-Agent as possible service transports.
+                        Shopify stores have UCP switched on by default, and WooCommerce added it in version 11.4 in
+                        December. BigCommerce is in early access. On a custom store, someone has to build it. We read each
+                        company&apos;s own page on 22 December 2026.
                     </BlogText>
-                    <BlogText>
-                        Being able to connect does not mean anyone will send you traffic. Standing up an MCP endpoint does
-                        not put your store in front of Google, ChatGPT, Bing or any other agent. Each of them decides
-                        for itself who gets in, who gets found, who qualifies, what is safe to show, how it ranks, how
-                        it looks, and what the commercial terms are.
-                    </BlogText>
-
-                    <BlogHeader id="ucp-vs-mcp-vs-ap2">UCP, MCP, A2A and AP2 are four different things</BlogHeader>
-                    <BlogText>
-                        These arrive together in the same announcements and get used interchangeably, which is why two
-                        of the most common questions on this topic are what separates UCP from MCP and what separates
-                        UCP from AP2. They sit at different layers and none of them replaces another.
-                    </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[36rem] border-collapse text-sm">
-                            <caption className="sr-only">
-                                How the Universal Commerce Protocol relates to the Model Context Protocol,
-                                Agent-to-Agent and the Agent Payments Protocol.
-                            </caption>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="UCP support by ecommerce platform">
+                        <table className="w-full min-w-[680px] text-left text-sm">
                             <thead>
-                                <tr className="bg-stone-100 text-left">
-                                    <th scope="col" className="px-4 py-3 font-bold text-charcoal">Protocol</th>
-                                    <th scope="col" className="px-4 py-3 font-bold text-charcoal">Answers the question</th>
-                                    <th scope="col" className="px-4 py-3 font-bold text-charcoal">Layer</th>
+                                <tr className="border-b border-stone-300">
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">Platform</th>
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">Already done for you</th>
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">Left for you to do</th>
+                                    <th scope="col" className="p-3 font-semibold text-charcoal">Where the shopper pays</th>
                                 </tr>
                             </thead>
-                            <tbody>
-                                {[
-                                    ["UCP", "What is this product, what is in the cart, how does an order get placed and handled?", "The commerce vocabulary"],
-                                    ["MCP", "How does a model reach a tool or data source at all?", "One of the transports UCP can travel over"],
-                                    ["A2A", "How do two agents coordinate with each other?", "Also listed as a possible transport"],
-                                    ["AP2", "How does an agent prove it is authorised to pay?", "Payment authorisation, alongside rather than inside UCP"],
-                                ].map(([p, q, layer]) => (
-                                    <tr key={p} className="border-t border-stone-200 align-top">
-                                        <td className="px-4 py-3 font-bold text-charcoal">{p}</td>
-                                        <td className="px-4 py-3 text-stone-600">{q}</td>
-                                        <td className="px-4 py-3 text-stone-600">{layer}</td>
-                                    </tr>
-                                ))}
+                            <tbody className="align-top text-stone-600">
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">Shopify</td><td className="p-3"><a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>UCP is set up by default</a> on every store.</td><td className="p-3">Link Google Merchant Center, complete your store policies and accept the terms.</td><td className="p-3">In Google if the shopper has access. Otherwise on your store.</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">WooCommerce 11.4</td><td className="p-3">AI assistants can <a href="https://woocommerce.com/posts/woocommerce-11-4/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>search, build a cart, apply coupons and start checkout</a>.</td><td className="p-3">Update, then check the AI shopping setting. It&apos;s on for new stores, and existing stores keep the setting they had.</td><td className="p-3">On your store. Buying inside Google is a separate small pilot.</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">BigCommerce</td><td className="p-3"><a href="https://www.bigcommerce.com/articles/ecommerce/google-agentic-checkout/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Early access</a> for select US merchants, as of its October article.</td><td className="p-3">Ask BigCommerce whether your store can join.</td><td className="p-3">In Google, for approved stores.</td></tr>
+                                <tr><td className="p-3 font-semibold">Custom store</td><td className="p-3">Nothing, unless a developer has added it.</td><td className="p-3">Build and maintain the integration, use a payment provider that can process Google&apos;s tokens, and get Google&apos;s approval.</td><td className="p-3">Depends on what you build.</td></tr>
                             </tbody>
                         </table>
                     </div>
+
+                    <BlogHeader id="check">How do you check whether your store has UCP?</BlogHeader>
                     <BlogText>
-                        The practical consequence is that <strong>&ldquo;we support MCP&rdquo; and &ldquo;we are UCP
-                        ready&rdquo; are not the same claim.</strong> MCP is a pipe. UCP is what you say down it. A
-                        vendor telling you an MCP endpoint makes your catalogue agent-ready has described the
-                        connection and skipped the part where your product data, availability, pricing and checkout
-                        have to be expressed in a form an agent can act on. When someone quotes you for this work, ask
-                        which of the four they mean and what they are delivering in each.
+                        Your store publishes a UCP profile if yourstore.com/.well-known/ucp shows a page of code that
+                        starts with &ldquo;ucp&rdquo; and a version date. The profile tells AI assistants what your
+                        store supports. A &ldquo;not found&rdquo; page means there isn&apos;t one at that address.
+                    </BlogText>
+                    <BlogText>
+                        {/* First-party check, 22 Dec 2026: docs/research/datasets/ucp-profile-check-2026-12 */}
+                        We tried it on 12 well-known online retailers on 22 December 2026, picking ones we expected to
+                        be on Shopify. Nine returned a profile, two returned &ldquo;not found&rdquo; and one blocked our
+                        request. All nine were served by Shopify. We couldn&apos;t confirm that the two without a
+                        profile use it. This shows what 12 stores returned, not how common UCP is, and a profile
+                        doesn&apos;t mean Google checkout is active, because that needs the account steps below.
                     </BlogText>
 
-                    <BlogHeader>What Google documents, as read on October 29, 2026</BlogHeader>
+                    <BlogHeader id="shopify">How do you turn on Google checkout in Shopify?</BlogHeader>
                     <BlogText>
-                        Google has published merchant guides, an FAQ and an integration hub covering UCP,
-                        and five things in them decide whether this is relevant to you. The most consequential is the
-                        liability one: in the integration model Google describes, you stay Merchant of Record. The rest
-                        set out which surfaces are in scope, which checkout paths exist, what Merchant Center has to
-                        contain, and which capabilities are gated behind approval. Every item below was read from those
-                        documents during the October 29, 2026 review, and the access position in particular can change without notice.
+                        You turn it on by linking your Google Merchant Center account. In Shopify admin, go to Sales
+                        channels, then Agentic, choose Google AI Mode and Gemini, and click Link account. Shopify
+                        charges no extra fee for it, only your normal payment processing. It&apos;s optional: you can leave
+                        it off and keep every sale on your own checkout. Before you link the account, check these:
                     </BlogText>
                     <BlogList
                         items={[
-                            "Google positions UCP for agentic actions across AI Mode in Google Search and Gemini, beginning with direct buying.",
-                            "The merchant remains Merchant of Record in Google's described integration model. That is a tax and liability position, not a technical detail, so confirm it against the current guide and your own advisers before you build against it.",
-                            // 8 Oct 2026: said native was "the default" and embedded was for "specific approved merchants". Google's current guides list native and embedded as integration paths and describe embedded as the route for products needing logic (customizations, for example) the native API can't support.
-                            "Google describes a native checkout integration and an embedded checkout option for products whose checkout needs logic, such as customizations, that the native API can't support.",
-                            "The FAQ says Merchant Center remains central and product feeds, brand assets, return policies and business contact information must be complete and current.",
-                            "The Merchant Center hub lets participating merchants configure and test integrations. Product checkout eligibility and access still need to be confirmed for the specific account.",
+                            "Your store can be in any country, but the buyers must be in the US, Canada or Australia.",
+                            "Your terms of service, privacy policy and refund policy must be filled in, you must accept Shopify's agentic storefront terms, and your products must be eligible for Shopify Catalog.",
+                            "Subscription-only products, bundles, customizable products and B2B-only products can't be bought this way. Local delivery and pickup aren't supported.",
+                            "Shoppers who don't have access yet can still find your products. They're sent to your store to pay.",
+                            "If you change your mind, open the channel settings and turn Agentic checkout off. Your products stay visible.",
                         ]}
                     />
-                    <InsightBox variant="warning" label="Availability is not universal">
-                        Announced is not documented. Documented is not approved. And approved is not generally available.
-                        Before you promise anyone a launch date, check your own merchant account, your country, the
-                        products involved, the surface it runs on, your payment provider, and what Google's
-                        instructions say today.
+
+                    <BlogHeader id="woocommerce">What changed in WooCommerce 11.4?</BlogHeader>
+                    <BlogText>
+                        WooCommerce 11.4 lets AI assistants shop your store through UCP. They can find products, fill a
+                        cart, apply a coupon and start checkout, but they can&apos;t pay. The shopper follows a link to
+                        your store, reviews the order and pays there.
+                    </BlogText>
+                    <BlogText>
+                        The setting is under WooCommerce, Settings, AI tools, AI shopping. Try the update on a staging
+                        copy first and place a test order there, so a problem with your checkout or a plugin never
+                        reaches a customer. Buying inside Google is different: WooCommerce said in November it was{" "}
+                        <a href="https://woocommerce.com/posts/agentic-commerce-payments/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>piloting that with a small group of stores</a>,
+                        and Google said on 10 December that{" "}
+                        <a href="https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>more would join soon</a>{" "}
+                        without giving a date.
+                    </BlogText>
+
+                    <BlogHeader id="what-is-ucp">What is the Universal Commerce Protocol?</BlogHeader>
+                    <BlogText>
+                        The Universal Commerce Protocol (UCP) is an open standard that lets AI assistants and online
+                        stores exchange product, cart, checkout and order details in the same format. Google uses it for
+                        buying in AI Mode and Gemini. The{" "}
+                        <a href="https://github.com/Universal-Commerce-Protocol/ucp" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>specification is public</a>,
+                        and other companies can use it too.
+                    </BlogText>
+                    <BlogText>
+                        You&apos;ll also see MCP, the Model Context Protocol. It&apos;s a general way for AI tools to
+                        connect to other software, and UCP can run over it. If a supplier says your store
+                        &ldquo;supports MCP&rdquo;, that doesn&apos;t mean it can take a UCP order. Ask them to show you
+                        the profile page from the check above.
+                    </BlogText>
+
+                    <BlogHeader id="without-visiting">Can someone buy without visiting your website?</BlogHeader>
+                    <BlogText>
+                        Yes, if your store and the product are eligible and the shopper has access. They pay with Google
+                        Pay inside Google, and the order goes to your store. Everyone else is sent to your website, so
+                        your product pages and checkout still have to work well.
+                    </BlogText>
+                    <BlogText>
+                        This can confuse your reports. A sale completed inside Google may never show as a visit in your
+                        analytics, while the order still arrives. If visits fall and orders don&apos;t, compare the two
+                        before you decide that demand has dropped.
+                    </BlogText>
+
+                    <BlogHeader id="what-to-do">What should you do now?</BlogHeader>
+                    <BlogText>
+                        Get your product data and Merchant Center account right first. Google&apos;s own guidance says
+                        feeds, return policies and contact details must be complete and current, and accurate product
+                        data helps shoppers on your site as well. Work in this order:
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Take your best-selling products. Check that the price, stock, options and shipping cost shown match what checkout charges.",
+                            "Open Merchant Center and clear any product errors, missing policies or unverified business details.",
+                            "Find your platform in the table and do its one or two remaining steps.",
+                            "Before you switch on buying inside Google, work out how a refund, a cancellation and an out-of-stock order would be handled, and who replies to the customer.",
+                            "Once it's on, compare orders, refunds and fees with your payment records for the first month. Don't assume a rise or fall came from UCP if you also changed ads or prices.",
+                        ]}
+                    />
+
+                    <InsightBox variant="warning" label="No one can promise sales from UCP">
+                        We found no published figure for the extra sales a store gets from UCP, and no deadline for
+                        adopting it. If someone quotes you either, ask for the source.
                     </InsightBox>
 
-                    <BlogQuote>
-                        A documented path is not the same as an available one.
-                    </BlogQuote>
-
-                    <BlogHeader>Can someone buy without visiting the merchant website?</BlogHeader>
+                    <BlogHeader id="rebuild">Do you need to rebuild your website for UCP?</BlogHeader>
                     <BlogText>
-                        Google&apos;s documented UCP direction includes checkout in Google surfaces, so a qualifying
-                        transaction may not require the normal merchant-site journey. But it is inaccurate to say this
-                        already applies to every shopper or store, or that the website receives no visit in every flow.
-                        Some flows embed the purchase, some fall back to your site, and sign-in, policy, support and
-                        after-sale steps can each behave differently.
+                        No, not if you&apos;re on Shopify or WooCommerce, because the platform supplies the
+                        UCP side and you do the steps in the table. On
+                        BigCommerce, ask whether your store can join the early access. UCP alone
+                        isn&apos;t a good reason to change platform on any other store either. Fix product data,
+                        policies and checkout problems first, since you&apos;d need those right on a new site too.
                     </BlogText>
                     <BlogText>
-                        Your website still does the work it always did. It is where people find you directly, where the
-                        brand lives, where you explain things, where your policies and accounts sit, where support
-                        happens, and where shoppers land when the other route fails. Being UCP-ready adds a place to
-                        sell. It does not retire the site.
-                    </BlogText>
-
-                    <BlogHeader>Platform readiness cannot be reduced to a ranking</BlogHeader>
-                    <BlogText>
-                        Shopify, WooCommerce, custom storefronts and other platforms have different official
-                        integrations, partner paths and implementation options that can change quickly. Co-development
-                        or protocol compatibility does not mean a one-click setting exists for every merchant. A custom stack gives you control over how it is
-                        built, and hands you the security, conformance, payment, monitoring and upgrade work that comes
-                        with it.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Check the platform vendor's current UCP statement and the exact merchant account, edition and country.",
-                            "Confirm Google access, Merchant Center eligibility, required feeds and policy status.",
-                            "Confirm the payment service provider can support the required token and transaction flow.",
-                            "Write down what will not work: which products, promotions, tax cases, shipping options, sign-in situations, returns, subscriptions and account states fall outside it.",
-                            "Price all of it: building it, proving it conforms, whatever your vendors charge, running it, having someone review the security, and keeping up as the protocol changes.",
-                        ]}
-                    />
-                    <BlogText>
-                        Platform-specific reading helps before that check:{" "}
-                        <Link href="/blog/what-is-headless-commerce" className={sourceLinkClass}>what headless commerce means for a store owner</Link>,{" "}
-                        <Link href="/blog/shopify-headless" className={sourceLinkClass}>how a headless Shopify architecture is put together</Link>, and{" "}
-                        <Link href="/blog/woocommerce-too-slow" className={sourceLinkClass}>where WooCommerce stores tend to need attention</Link>. Our{" "}
-                        <Link href="/services/ecommerce" className={sourceLinkClass}>store engineering service</Link>{" "}
-                        page covers the custom-stack version of the same work.
+                        A custom store is the exception, because the integration has to be written, tested and
+                        maintained. Google says merchants outside its Merchant Center UCP integration hub should use its{" "}
+                        <a href="https://developers.google.com/merchant/ucp/guides/overview" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>direct API route</a>.
+                        The hub is rolling out in the US first, with Canada and Australia to follow early in 2027.
+                        Fund that work only after you know Google will accept your store. If you&apos;re already
+                        weighing up a move, compare{" "}
+                        <Link href="/blog/shopify-vs-custom-website" className={sourceLinkClass}>Shopify with a custom store</Link>,
+                        see <Link href="/blog/website-rebuild-cost-2026" className={sourceLinkClass}>what a rebuild costs</Link>, or read{" "}
+                        <Link href="/blog/what-is-headless-commerce" className={sourceLinkClass}>what headless commerce means</Link>.
                     </BlogText>
 
-                    <BlogHeader>A merchant readiness audit</BlogHeader>
-                    <BlogText>
-                        Eight domains have to hold up before anyone can claim a store is UCP-ready, and this is an
-                        inventory rather than a sequence. Most of it is work you should already be able to evidence:
-                        catalog accuracy, Merchant Center standing, checkout correctness, payment lifecycle, identity,
-                        order handling, request security and data privacy. If a domain below has no owner today, that
-                        gap exists whether or not UCP ever reaches you.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Catalog: do your product IDs stay stable, are variants right, are price and availability current, are the images and descriptions there, and how quickly do changes show up.",
-                            "Merchant Center: are your feeds clean, is your business identity verified, are brand assets and policies in place, can Google reach you, and is the account in good standing.",
-                            "Checkout: how carts behave, how discounts apply, how tax and shipping are worked out, which currency, whether stock is held while someone pays, whether the total is right, and when a cart expires.",
-                            "Payments: whether your provider is supported, how tokens move, what happens when a payment is authorized, when it fails, when it captures, when you refund, when a customer disputes it, and whether the numbers match at the end.",
-                            "Identity: what a guest can do versus someone with a linked account, what each is allowed to do, how someone gets back into a locked account, how an account is deleted, and making sure nobody has more access than they need.",
-                            "Orders: confirming them, canceling them, shipping them, tracking them, taking returns, issuing refunds, and who answers the customer when something goes wrong.",
-                            "Security: proving each request is genuine, stopping the same one being replayed, making sure a repeat does not charge twice, checking what was sent, limiting how often, logging it, storing secrets properly, and knowing what to do when something breaks.",
-                            "Privacy: why you hold each thing, what you tell people, what they can choose, who else sees it, which fields travel, which countries are involved, how long you keep it, who can read it, and how it gets deleted.",
-                        ]}
-                    />
-                    <BlogText>
-                        Most of that list is catalog and operations work rather than front-end work. The{" "}
-                        <Link href="/work/panda-patches" className={sourceLinkClass}>Panda Patches store build</Link>{" "}
-                        shows how we handle catalog, checkout and order data on a shop we operate ourselves, and{" "}
-                        <Link href="/services/woocommerce" className={sourceLinkClass}>our WooCommerce engineering page</Link>{" "}
-                        covers the equivalent work on that platform.
-                    </BlogText>
-
-                    <BlogHeader>Where to start</BlogHeader>
-                    <BlogText>
-                        The audit above is the full picture. If it is more than a small team can take on at once, the
-                        first five moves below are useful regardless of when or whether access arrives, because each one
-                        improves the store you already run.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Work through your top-selling products first. Check that titles carry the attributes a buyer would specify, that price and availability match what checkout will actually charge, and that specifications, shipping terms and images are complete and current.",
-                            "Check the Merchant Center account itself: feed status, diagnostics, business identity, policies and contact details. Incomplete or stale account data limits what any Google surface can do with the catalog.",
-                            "Establish what your current platform and payment provider actually support today, from their own documentation, and what would need building or buying rather than switching on.",
-                            "Fix the measurable problems on the storefront you already have. Speed, reliability and correct structured data serve human buyers now and remain relevant to any agent-driven surface later.",
-                            "Keep spending on your own site. It is where you win customers, build the brand, publish your policies, handle support, hold accounts, and catch people when the third-party route fails. None of that moves across.",
-                        ]}
-                    />
-                    <BlogText>
-                        None of those steps depends on eligibility, an announcement date or a rebuild, which is what
-                        makes them safe to start before the access picture is settled.
-                    </BlogText>
-
-                    <BlogHeader>Discovery and request verification</BlogHeader>
-                    <BlogText>
-                        The open standard uses a well-known profile to declare capabilities. Google&apos;s current
-                        authentication guide describes mutual TLS (mTLS) and request verification. Its FAQ also
-                        references OAuth bearer tokens or secure signatures supplied for machine-to-machine authentication.
-                        Follow the requirements for your integration path. A User-Agent string alone does not authenticate
-                        a caller, and Google says its requests cannot be restricted to a single origin country.
-                        Validate credentials, rotate secrets and reject unexpected capabilities and payloads.
-                    </BlogText>
-
-                    <BlogHeader>Measure business impact without inventing it</BlogHeader>
-                    <BlogText>
-                        There is no published universal UCP conversion lift, cart-abandonment reduction, traffic loss,
-                        revenue gain, recommendation advantage or adoption deadline that can be applied to a store.
-                        Measure the stages separately: who was eligible, who saw you, who started a checkout, who
-                        finished one, who cancelled, who returned, who was refunded, what the fees took, and what was
-                        left. Compare a defined period and cohort while
-                        documenting campaigns, product mix, seasonality and other releases.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Define the merchant system of record and order identity across Google, payment provider and commerce backend.",
-                            "Use documented channel markers and reporting contexts where available.",
-                            "Reconcile the money and the order state, not just the events Google says it drove.",
-                            "Say what the integration covered, when you checked, what it could not do, and how sure you are. Do not assume it caused whatever happened next.",
-                        ]}
-                    />
-                    <BlogText>
-                        Two references on the measurement side of a storefront:{" "}
-                        <Link href="/blog/shopify-store-speed-optimization" className={sourceLinkClass}>how store speed is measured and improved</Link>{" "}
-                        and{" "}
-                        <Link href="/blog/core-web-vitals-explained" className={sourceLinkClass}>Core Web Vitals explained</Link>{" "}
-                        for the difference between lab and field data.
-                    </BlogText>
-
-                    <BlogHeader>Do you need to rebuild the website for UCP?</BlogHeader>
-                    <BlogText>
-                        Not by default. Improve catalog, Merchant Center, policy, payment and operational data first.
-                        Only change platform when the one you have genuinely cannot meet the UCP, performance, security,
-                        content, ownership or integration requirements you have agreed, and the total cost still
-                        favors replacing it. A headless CMS, Next.js, structured data or an MCP endpoint alone does not guarantee
-                        eligibility, discovery, recommendation or a sale.
-                    </BlogText>
-                    <BlogText>
-                        If replacement does come onto the table, cost the whole thing before deciding:{" "}
-                        <Link href="/blog/website-rebuild-cost-2026" className={sourceLinkClass}>what a store rebuild involves</Link>{" "}
-                        and{" "}
-                        <Link href="/blog/shopify-vs-custom-website" className={sourceLinkClass}>how a hosted store compares with a custom build</Link>{" "}
-                        set out the trade-offs. A{" "}
-                        <Link href="/contact" className={sourceLinkClass}>scoping conversation</Link>{" "}
-                        turns that into a plan for the specific catalog and payment setup.
-                    </BlogText>
-
-                    <BlogHeader>Primary sources</BlogHeader>
+                    <BlogHeader id="sources">Sources</BlogHeader>
                     <ul className="my-6 list-disc space-y-3 pl-6 text-stone-700">
                         {sources.map((source) => (
                             <li key={source.url}>
@@ -451,14 +333,17 @@ export default function UniversalCommerceProtocolGuide() {
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
-                        <h2 className="mb-3 font-serif text-3xl">Get your commerce readiness plan</h2>
+                        <h2 className="mb-3 font-serif text-3xl">Are your product pages ready?</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            We go through your catalog, Merchant Center, checkout, payments, orders, policies and security
-                            first. Only then do we tell you whether to configure, integrate or migrate.
+                            Send us up to three product pages and a founder will review them for free, with up to three
+                            recommendations by email within 24 hours. If you need a fix, we quote that job on its own. You
+                            can see the kind of store we build in the{" "}
+                            <Link href="/work/panda-patches" className="font-semibold text-white underline underline-offset-4">Panda Patches project</Link>,
+                            which our co-founder owns.
                         </p>
-                        <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">
-                            Book a 15-min call <ArrowRight className="h-4 w-4" />
-                        </CalModalButton>
+                        <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">
+                            Get a free page review <ArrowRight className="h-4 w-4" />
+                        </Link>
                     </section>
 
                     {postFAQs.length > 0 && <BlogFaq faqs={postFAQs} />}

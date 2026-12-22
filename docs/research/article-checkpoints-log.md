@@ -1464,3 +1464,13 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Held: full versus short file test with ten questions (needs the owner's OK for paid API use); 30-day log count of requests to both files.
 - Second opinion on the edited page (tothbot, 22 Dec, main text pasted, tables and FAQs summarised): small fixes first. Applied: what the 97% covers, "harmless" removed, bot names in the Ahrefs box, what to do with an auto-made file. Its wording for the coding-tools line had no source, so the line now cites Ahrefs. Links it asked to restore were already on the page.
 - Watch: 5 Jan and 19 Jan 2027.
+
+## 2026-12-22 google-universal-commerce-protocol-what-it-means-for-your-store (rebuilt from the tothbot review; title and H1 frozen)
+
+- Before (last 90 days): 36 impressions, 0 clicks, position 23.9, US 4. Queries: google universal commerce protocol 4 at 85.2; ucp status small merchants 2 at 42.5. Crawled, currently not indexed (last crawl 11 Dec). seodata has no US volume for the six UCP terms tried.
+- Checked 22 Dec on official pages: Google Merchant Center help, UCP FAQ, integration hub overview and 10 Dec post; Shopify Help Center; WooCommerce 11.4 post, release notes and 19 Nov payments post; BigCommerce's October article.
+- Our own check: /.well-known/ucp on 12 retailers, 9 returned a profile, 2 returned 404, 1 blocked (docs/research/datasets/ucp-profile-check-2026-12).
+- Changed: rebuilt around "what does my platform already do, and what's left for me". Added a status block, platform table, self-check, Shopify steps and off switch, WooCommerce 11.4, five steps in order. Cut the three phases, the UCP/MCP/A2A/AP2 table, the eight-domain audit, request verification and the headless CMS FAQ. All nine FAQs rewritten. About 3,090 words to about 2,000. Main button is now the free page review.
+- Rounds 3 and 4 ran on the rebuilt text (Pro model), so they also served as the second opinion. Applied: test limits stated, "no rebuild" limited to Shopify and WooCommerce, BigCommerce in the rebuild answer, checkout is optional, staging-test reason, year made clear. Kept: "generally available" and "more would join soon" (both in Google's 10 Dec post), Google Pay (Google help page).
+- Recheck: UCP access by platform in late January 2027, because the Canada and Australia hub rollout is due early in 2027.
+- Watch: indexing after the push, then 5 Jan and 19 Jan 2027.

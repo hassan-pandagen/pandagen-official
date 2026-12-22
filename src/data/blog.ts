@@ -2004,54 +2004,54 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "google-universal-commerce-protocol-what-it-means-for-your-store",
-    cardStat: "Waitlist",
-    cardStatLabel: "Google access and merchant approval are not universal",
+    cardStat: "Shopify: on",
+    cardStatLabel: "UCP is set up by default. Google checkout still needs approval",
     title: "Google Universal Commerce Protocol: Store Readiness in 2026",
     excerpt: "What UCP is, what Google currently documents for direct buying, what remains access-dependent and how merchants can prepare.",
     category: "E-Commerce",
-    readTime: "12 min",
+    readTime: "8 min",
     date: "Feb 21",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: 'aicommerce',
-    lastModified: "2026-10-29",
+    lastModified: "2026-12-22",
     faqs: [
       {
         question: "What is Google's Universal Commerce Protocol (UCP)?",
-        answer: "UCP is an open commerce standard for declaring and exchanging capabilities among platforms, merchants, payment service providers and credential providers. Google documents UCP for agentic actions in AI Mode and Gemini, but each platform controls its own access and implementation."
+        answer: "UCP is an open standard that lets AI assistants and online stores exchange product, cart, checkout and order details in the same format. Google uses it for buying in AI Mode and Gemini. The specification is public, so other companies can use it as well."
       },
       {
-        question: "Can customers really buy from my store without visiting my website?",
-        answer: "Google's UCP guide describes direct buying in Google surfaces and native or embedded checkout paths. Availability depends on merchant access, approval, product, country, surface, payment provider and current requirements, so it is not accurate to promise this for every store or shopper."
+        question: "Do I need to do anything for UCP if I'm on Shopify?",
+        answer: "Shopify sets up UCP on every store by default. To let shoppers buy inside Google, link your Google Merchant Center account in the Agentic sales channel, complete your store policies and accept the terms. Buyers must be in the US, Canada or Australia, and some products, such as bundles and subscription-only items, aren't eligible."
       },
       {
-        question: "Which e-commerce platforms are ready for Google UCP?",
-        answer: "Do not use a universal platform ranking. Check each vendor's current official statement, the merchant's edition and country, Google access, Merchant Center eligibility, payment-provider support and unsupported checkout states. Custom implementation adds control and also adds conformance, security and maintenance work."
+        question: "Does WooCommerce support UCP?",
+        answer: "Yes, from version 11.4, released in December 2026. AI assistants can search your products, build a cart, apply coupons and start checkout, and the shopper pays on your store. It's on for new stores, and existing stores keep the setting they had. Buying inside Google is a separate pilot with a small group of stores."
       },
       {
-        question: "Will I lose sales if customers buy without visiting my website?",
-        answer: "There is no universal sales, conversion, abandonment or traffic outcome. Reconcile eligible impressions, checkouts, orders, cancellations, returns, refunds, fees and contribution margin under a defined period and cohort. The website remains relevant for direct journeys, brand, content, policies, support and fallback."
+        question: "Can customers buy from my store without visiting my website?",
+        answer: "Yes, but only if your store and the product are eligible and the shopper has access to checkout inside Google. Google still limits this to select merchants. Shoppers without access are sent to your website to pay, so your own checkout still matters."
       },
       {
-        question: "When should I start preparing for Google UCP?",
-        answer: "Start with low-regret readiness: accurate catalog and Merchant Center data, current policies, stable order IDs, payment and refund reconciliation, secure integrations and clear ownership. Join or evaluate Google's current access path before funding speculative implementation. No adoption date or recommendation advantage is guaranteed."
+        question: "Does UCP cost anything?",
+        answer: "UCP costs nothing extra on Shopify, only normal payment processing. We found no fee stated on Google's or WooCommerce's pages on 22 December 2026. A custom store still pays to build, test and maintain the integration."
       },
       {
-        question: "What is a Headless CMS and why does it matter for Google UCP?",
-        answer: "A headless CMS separates content management from presentation, but UCP readiness depends on commerce capabilities, Merchant Center, checkout, payments, orders, policies and security. A CMS or framework does not guarantee Google access, discovery, eligibility or recommendation."
+        question: "Will UCP improve my Google ranking?",
+        answer: "No. Google's UCP FAQ says its native integration doesn't influence how your offers rank in product listings. Accurate product data, clear policies and a working checkout are worth fixing for shoppers whether or not you use UCP."
       },
       {
-        question: "How is Google UCP different from Google Shopping?",
-        answer: "Merchant Center remains central to Google's documented UCP model, while UCP adds standardized agentic commerce and checkout capabilities. Exact presentation and transaction paths depend on the current Google surface, merchant eligibility and integration; do not assume every listing or ad becomes a UCP checkout."
+        question: "Who handles the customer when a sale happens inside Google?",
+        answer: "You do. Google says you remain the seller of record and keep the customer relationship and data. Before you switch it on, decide how refunds, cancellations and out-of-stock orders will be handled and who replies to the customer."
       },
       {
-        question: "What happens to my website traffic when customers buy through Google AI?",
-        answer: "Measure orders and sessions separately; neither an order increase nor a traffic decrease is guaranteed. If a purchase completes inside Google's surface, the session may never reach your analytics while the order still arrives. That is why store owners misread this as a traffic collapse. Reconcile order counts against sessions before concluding anything about demand."
+        question: "How is UCP different from Google Shopping?",
+        answer: "A Google Shopping listing shows your product and links to your website. UCP lets an eligible shopper complete the purchase inside Google. Both rely on Google Merchant Center, and having a Shopping listing doesn't mean the product can be bought through UCP."
       },
       {
-        question: "How much does it cost to make my store UCP-ready?",
-        answer: "Cost depends on existing catalog and Merchant Center quality, access, platform and payment-provider support, checkout and order gaps, security review, conformance, monitoring and ongoing protocol maintenance. Scope the verified gap first; a full website migration is not automatically required."
+        question: "When should I start preparing for UCP?",
+        answer: "Start now with the work that helps either way: correct prices and stock, complete policies and a Merchant Center account without errors. We found no deadline for adopting UCP. On a custom store, confirm that Google will accept your store before you pay for an integration."
       }
     ]
   },
