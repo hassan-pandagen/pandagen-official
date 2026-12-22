@@ -1,4 +1,4 @@
-import { pressSummary } from "./editorial-coverage";
+import { interviewSummary, pressSummary } from "./editorial-coverage";
 // ─────────────────────────────────────────────────────────────────────────────
 // llms.txt, generated from the same data the site renders from
 // ─────────────────────────────────────────────────────────────────────────────
@@ -153,6 +153,7 @@ const PEOPLE_AND_POLICIES = `## People
 
 - [Hassan Jamal, Co-founder and Lead Engineer](${BASE}/about/hassan). Public code: https://github.com/hassan-pandagen
 - Press: ${pressSummary}
+- Interview: ${interviewSummary}
 - [Imran Raza Ladhani, Co-founder and Head of Marketing](${BASE}/about/imran)
 
 ## Policies

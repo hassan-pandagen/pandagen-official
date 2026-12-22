@@ -1,4 +1,4 @@
-import { pressSummary } from "./editorial-coverage";
+import { interviewSummary, pressSummary } from "./editorial-coverage";
 /**
  * Single source of truth for every machine-readable company fact.
  *
@@ -339,6 +339,7 @@ export const PROJECT_PRACTICES: readonly Fact[] = [
 /** Governance, disclosure and how claims are handled. */
 export const GOVERNANCE: readonly Fact[] = [
     { label: 'Press', value: pressSummary },
+    { label: 'Interview', value: interviewSummary },
     { label: 'Evidence policy', value: 'Project results are published with the relationship, date, measurement method and stated limitations. We distinguish work for independent clients from projects for businesses our founders own.' },
     // ADDED 19 Aug 2026 after a vendor emailed asking what our placement fees are
     // for /blog/which-website-builders-can-go-headless. Stating the policy once,

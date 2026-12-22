@@ -44,3 +44,6 @@ export const editorialCoverage = [
 export const pressSummary = editorialCoverage
   .map(({ publication, dateLabel, title, url }) => `${publication} quoted Hassan Jamal on ${dateLabel} in "${title}" (${url}).`)
   .join(" ");
+
+// Kept apart from editorialCoverage: this interview sits on our own Goodfirms profile, so it is not a press quote.
+export const interviewSummary = "Goodfirms interviewed Hassan Jamal, Co-founder and Lead Engineer, in December 2026. He explains how the Panda Patches CRM was built with the people who use it, why software projects struggle and how PandaCodeGen works with clients. The interview was unpaid and is on our Goodfirms company profile: https://www.goodfirms.co/company/panda-code-gen#interview";

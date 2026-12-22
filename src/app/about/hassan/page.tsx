@@ -156,7 +156,7 @@ export default function HassanProfilePage() {
             <blockquote className="mt-4 max-w-3xl font-serif text-xl leading-relaxed">
               &ldquo;I think too many businesses assume they need a bigger team to grow. Sometimes the existing team is spending hours managing spreadsheets, updating records, and doing repetitive administrative work.&rdquo;
             </blockquote>
-            <p className="mt-4 max-w-3xl text-sm leading-relaxed">Hassan talks about building the Panda Patches CRM with the people who use it, why projects struggle, and how he works with clients. The interview is on our Goodfirms company profile.</p>
+            <p className="mt-4 max-w-3xl text-sm leading-relaxed">Hassan talks about building the Panda Patches CRM with the people who use it, why projects struggle, and how he works with clients. The interview was unpaid and is on our Goodfirms company profile.</p>
             <a href="https://www.goodfirms.co/company/panda-code-gen#interview" className="mt-4 inline-block text-sm font-semibold text-cognac underline underline-offset-4">Read the interview on Goodfirms</a>
           </div>
         </div>
