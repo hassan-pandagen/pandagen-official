@@ -156,7 +156,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                             <span className="font-serif italic text-cognac">GoHighLevel Agencies</span> in 2026
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
-                            For most GoHighLevel agencies, it&apos;s the builder you already have. It&apos;s included in every plan,
+                            For most agencies on GoHighLevel (also called HighLevel), it&apos;s the builder you already have. It&apos;s included in every plan,
                             and forms, calendars and workflows connect on their own. Move a client only for a clear
                             reason. Duda suits sites you manage under your own brand, Webflow suits design-led sites, and
                             a custom site suits pages no builder can make. Below are the prices, what 50 client sites
@@ -188,18 +188,22 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                                 <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">Best for</th><th scope="col" className="p-4">Price</th><th scope="col" className="p-4">If the client leaves</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>HighLevel&apos;s own builder</strong></th><td className="p-4 align-top">Funnels and simple sites</td><td className="p-4 align-top">Included in the $97, $297 and $497 a month plans</td><td className="p-4 align-top">The site stays inside HighLevel. We found no way to export it as files</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>HighLevel&apos;s own builder</strong></th><td className="p-4 align-top">Funnels (short chains of pages that lead to a booking or sale) and simple sites</td><td className="p-4 align-top">Included in the $97, $297 and $497 a month plans</td><td className="p-4 align-top">The site stays inside HighLevel. We found no way to export it as files</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Duda</strong></th><td className="p-4 align-top">Sites you run for clients, with your logo on the tools</td><td className="p-4 align-top">$199 a month for White Label with 4 sites, then from $17 a site</td><td className="p-4 align-top">You can transfer a site to another Duda user</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Simvoly</strong></th><td className="p-4 align-top">Reselling a builder as your own product</td><td className="p-4 align-top">From $69 a month, plus from $8 for each paying client</td><td className="p-4 align-top">Its terms say ending the agreement may delete client content</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>SiteSwan</strong></th><td className="p-4 align-top">Simple sites for local businesses</td><td className="p-4 align-top">A flat monthly fee, not shown on its page</td><td className="p-4 align-top">Sites go offline and must be rebuilt</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Webflow</strong></th><td className="p-4 align-top">Sites where the design matters most</td><td className="p-4 align-top">$25 or $39 a month per site, plus Webflow&apos;s separate team fee</td><td className="p-4 align-top">You can export the pages, but not the working content system</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>SiteSwan</strong></th><td className="p-4 align-top">Simple sites for local businesses</td><td className="p-4 align-top">A flat monthly fee, not shown on its page</td><td className="p-4 align-top">Sites go offline when you cancel, though it can sometimes move them to another reseller</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Webflow</strong></th><td className="p-4 align-top">Sites where the design matters most</td><td className="p-4 align-top">$25 (Basic) or $39 (Premium) a month per site, plus Webflow&apos;s separate team fee</td><td className="p-4 align-top">You can export the pages, but not the working content system</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>WordPress</strong></th><td className="p-4 align-top">Content-heavy sites</td><td className="p-4 align-top">From $10 a month per site hosted by HighLevel</td><td className="p-4 align-top">The whole site can move to another host</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom Next.js</strong></th><td className="p-4 align-top">Pages no builder can make</td><td className="p-4 align-top">Ours start at $1,500 per site, plus hosting</td><td className="p-4 align-top">The client owns the code and accounts once they&apos;ve paid in full</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom Next.js</strong></th><td className="p-4 align-top">Pages written in code, which no builder can make</td><td className="p-4 align-top">Ours start at $1,500 per site, plus hosting</td><td className="p-4 align-top">The client owns the code and accounts once they&apos;ve paid in full</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
                         Prices are from the vendors&apos; own pages, read on December 23, 2026. They&apos;re for paying month to month; most vendors charge less if you pay yearly. We build custom sites and WordPress sites, so we have an interest in the last two rows.
+                    </BlogText>
+
+                    <BlogText>
+                        <strong>Own the business, not the agency?</strong> Your agency chooses the builder, so ask it <a href="#exit-terms" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what happens to your site if you leave</a> and whose name the domain is in. If you want us to look after a site we build, our Website Care & SEO Plan starts at $500 a month, with hosting included.
                     </BlogText>
 
                     <BlogHeader id="verdict">Which one should your agency pick?</BlogHeader>
@@ -217,6 +221,9 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     </BlogText>
 
                     <BlogHeader id="cost-50-client-sites">What do 50 client sites cost a month?</BlogHeader>
+                    <BlogText>
+                        At month-to-month list prices, 50 client sites cost $297 on HighLevel&apos;s own builder, $981 on Duda White Label and $1,950 on Webflow Premium before its team fee. For one site, use the prices in the first table.
+                    </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
@@ -229,7 +236,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">Simvoly, clients on its Premium plan</th><td className="p-4 align-top">$497, plus $15 for each of 50 clients</td><td className="p-4 align-top"><strong>$1,247</strong></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Webflow Basic</th><td className="p-4 align-top">$25 for each site, before Webflow&apos;s team fee</td><td className="p-4 align-top"><strong>$1,250</strong></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Duda White Label</th><td className="p-4 align-top">$199 with 4 sites, plus $17 for each of 46 more</td><td className="p-4 align-top"><strong>$981</strong></td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">WordPress hosted by HighLevel</th><td className="p-4 align-top">$297, plus $497 for unlimited sites</td><td className="p-4 align-top"><strong>$794</strong></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">WordPress hosted by HighLevel</th><td className="p-4 align-top">$297, plus $497 for its WordPress hosting plan with unlimited sites</td><td className="p-4 align-top"><strong>$794</strong></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Webflow Premium</th><td className="p-4 align-top">$39 for each site, before Webflow&apos;s team fee</td><td className="p-4 align-top"><strong>$1,950</strong></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">SiteSwan Pro</th><td className="p-4 align-top">Covers up to 100 sites</td><td className="p-4 align-top">Ask SiteSwan</td></tr>
                             </tbody>
@@ -248,12 +255,13 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <BlogHeader id="ghl-native-limitations">What should agencies use when the HighLevel builder feels too limited?</BlogHeader>
                     <BlogText>
-                        Check these before you move anyone:
+                        Fix the page first if you can. Check these before you move anyone:
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>Is it the builder or the template?</strong> HighLevel pages accept custom code, so many design limits can be solved.</li>
                         <li><strong>Is it slow because of what&apos;s on the page?</strong> Large images, videos and chat widgets are common causes. Try <Link href="/blog/gohighlevel-website-speed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">these speed fixes</Link> first.</li>
                         <li><strong>Does Google see the right page?</strong> Check the title, the redirects and the sitemap.</li>
+<li><strong>Can an AI assistant read it?</strong> Open the page&apos;s source code and search for your prices and services. Many AI tools read only that text, so anything a script adds later can be missed.</li>
                     </ol>
                     <BlogText>
                         If a page still fails after that, move that client, not all of them.
@@ -265,7 +273,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <BlogHeader id="keep-crm">Can you keep HighLevel and use another website?</BlogHeader>
                     <BlogText>
-                        Yes. Every option here can send leads into HighLevel through a form, an embed or a direct connection. <Link href="/blog/gohighlevel-keep-crm-replace-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How to keep the CRM and replace the website</Link> explains the steps. In our tests, a lead usually reached HighLevel&apos;s workflows within seconds.
+                        Yes. Any of these should be able to send leads into HighLevel through a form, an embed or a direct connection, so test each one. <Link href="/blog/gohighlevel-keep-crm-replace-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How to keep the CRM and replace the website</Link> explains the steps. In <a href="/blog/gohighlevel-keep-crm-replace-website#handoff-test" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our tests on one trial account</a>, a lead usually reached HighLevel&apos;s workflows within seconds.
                     </BlogText>
                     <BlogText>
                         Test each client&apos;s workflows after the move. A workflow that starts on a HighLevel form won&apos;t start if the new site creates the contact another way.
@@ -273,7 +281,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
 
                     <BlogHeader id="exit-terms">What happens to client sites when you leave?</BlogHeader>
                     <BlogText>
-                        Tell clients this before they sign. We read each vendor&apos;s terms.
+                        It depends on the builder. WordPress and custom sites can move to another host, HighLevel accounts can&apos;t be transferred, and SiteSwan sites go offline. Tell clients this before they sign.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -303,7 +311,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Can I see a live site you connected to HighLevel?</li>
-                        <li>Where will the access code be kept? It should be on the server, never in the page.</li>
+                        <li>Where will the access token be kept? It should be on the server, never in the page.</li>
                         <li>Will you send test leads through every form and workflow before launch?</li>
                         <li>What happens to a lead if HighLevel is down?</li>
                         <li>Whose name are the domain, hosting and code in?</li>
@@ -317,8 +325,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     <div className="my-12 p-6 md:p-8 bg-charcoal text-white rounded-2xl text-center">
                         <h3 className="text-2xl md:text-3xl font-bold text-white mb-3">Got one client the builder can&apos;t handle?</h3>
                         <p className="text-stone-300 mb-6 max-w-xl mx-auto">
-                            Show us the page. We&apos;ll tell you whether to fix it in HighLevel or rebuild it. Rebuilds start at
-                            $1,500, with a fixed price in writing.
+                            Send us the page address and what the builder won&apos;t let you do. We&apos;ll tell you whether to fix it in HighLevel or rebuild it. Rebuilds start at $1,500 and a site of up to seven pages takes 1 to 2 weeks, with a fixed price in writing.
                         </p>
                         <CalModalButton>
                             Book a 15-min call <ArrowRight className="w-4 h-4" />

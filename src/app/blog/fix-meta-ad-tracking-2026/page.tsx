@@ -189,13 +189,10 @@ export default function MetaAdTrackingGuide() {
                             Meta Ad Tracking Not Working? <span className="italic text-cognac">Find Where Your Sales Go Missing</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Your ads may be fine. If Meta shows fewer sales than your store, part of the gap is
-                            customers who declined tracking, and nothing should bring those back. Other sales are lost for technical reasons, such as
-                            an ad blocker, or a checkout page that no longer runs your code. You can fix those. Start with
-                            the list of causes below, then run the 30-minute test.
+                            Your ads may be fine. Meta often misses sales because a customer declined tracking, an ad blocker stopped the Pixel (Meta&apos;s tracking code on your site), or your checkout page no longer runs that code. You can&apos;t bring back the customers who declined, and you shouldn&apos;t try. You can fix most of the technical causes. Find yours in the list below, then run the 30-minute test.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Shopify, WebKit and Meta developer pages read on December 23, 2026.
+                            Shopify, WebKit, Apple and Meta pages read on December 23, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -230,21 +227,25 @@ export default function MetaAdTrackingGuide() {
                         </table>
                     </div>
 
+                    <BlogText>
+                        Not on Shopify? The Shopify row won&apos;t apply, but the rest will. Run the test below and check the Pixel ID first.
+                    </BlogText>
+
                     <BlogHeader id="compare">First, are sales down or just the reports?</BlogHeader>
                     <BlogText>
                         Open your store report next to Ads Manager. Pick a finished week in the same time zone, and count paid orders after refunds.
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li><strong>Orders are steady and only Meta dropped:</strong> the tracking is the problem. Keep reading.</li>
+                        <li><strong>Orders are steady and only Meta dropped:</strong> the tracking is the problem. Run the test below.</li>
                         <li><strong>Orders dropped too:</strong> look at the ads, the offer and the checkout first. Tracking won&apos;t fix those.</li>
                     </ul>
                     <BlogText>
-                        The two numbers will never match exactly. Your store counts every order. Meta counts only the sales it can link to an ad, within the number of days your ad account allows between the click and the sale. Watch the gap from week to week instead. A sudden jump after a website change is the warning sign.
+                        The two numbers will never match exactly. Your store counts every order. Meta counts only the sales it can link to an ad, within your reporting window: the number of days your ad account allows between the click and the sale. Watch the gap from week to week instead. A sudden jump after a website change is the warning sign.
                     </BlogText>
 
                     <BlogHeader id="test">Test your Meta Pixel in 30 minutes</BlogHeader>
                     <BlogText>
-                        The Meta Pixel is the tool many people still call the Facebook Pixel. You need Events Manager, which is in the menu of Meta Business Suite, and the free Meta Pixel Helper extension for Chrome.
+                        The Meta Pixel is the tool many people still call the Facebook Pixel. You need Events Manager, which is in the menu of Meta Business Suite, and the free Meta Pixel Helper extension for Chrome. If an agency runs your ads, ask it for access. The Pixel and the ad account should belong to your business, not the agency.
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Open your site with Pixel Helper on. Check that it finds one Pixel, and that the ID matches the one in Events Manager.</li>
@@ -262,20 +263,24 @@ export default function MetaAdTrackingGuide() {
                         <strong>If the purchase appears but the ad gets no credit,</strong> the Pixel works. The sale may fall outside your reporting window, or it may belong to another channel.
                     </BlogText>
 
+                    <BlogText>
+                        <strong>Stuck on a step?</strong> Send us a screenshot of Test Events and the list of conversions in your ad account through our <Link href="/contact" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">contact page</Link>. We&apos;ll tell you what looks wrong.
+                    </BlogText>
+
                     <BlogHeader id="why">Why the Pixel misses sales</BlogHeader>
                     <BlogText>
-                        The Pixel runs on your customer&apos;s device, so their settings decide whether it works.
+                        The Pixel runs on your customer&apos;s device, so their settings affect what it can record.
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>iPhone privacy prompts.</strong> <a href="https://developer.apple.com/app-store/user-privacy-and-data-use/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Apple</a> requires apps to ask before they track people across other companies&apos; apps and websites.</li>
                         <li><strong>Safari&apos;s limits.</strong> Safari blocks tracking cookies from other sites. It also <a href="https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">deletes data that scripts saved</a> after seven days of use without a visit to your site. Someone who clicks an ad and buys two weeks later may look like a new visitor.</li>
-                        <li><strong>Ad blockers.</strong> They stop the Pixel before it sends anything.</li>
-                        <li><strong>Cookie banners.</strong> The Pixel waits until the visitor agrees.</li>
+                        <li><strong>Ad blockers.</strong> They can stop the Pixel before it sends anything.</li>
+                        <li><strong>Cookie banners.</strong> If yours is set to hold the Pixel, nothing is sent until the visitor agrees. Ask a lawyer which rules apply where your customers live.</li>
                     </ul>
 
                     <BlogHeader id="shopify">Is your Shopify sale missing from Meta?</BlogHeader>
                     <BlogText>
-                        If you added tracking code to Shopify&apos;s order status page yourself, check it first. Shopify <a href="https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation/order-status" target="_blank" rel="noopener noreferrer" className="text-cognac underline">switched off that kind of script</a> on August 28, 2025 for Plus stores and on August 26, 2026 for everyone else.
+                        Quite likely, if you or a developer pasted tracking code into the order status page (the page a customer sees after paying). Check that first. Shopify <a href="https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation/order-status" target="_blank" rel="noopener noreferrer" className="text-cognac underline">switched off that kind of script</a> on August 28, 2025 for Plus stores and on August 26, 2026 for everyone else.
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Use Shopify&apos;s own Facebook and Instagram connection instead of pasted code.</li>
@@ -289,7 +294,7 @@ export default function MetaAdTrackingGuide() {
                         Yes, for technical losses. Meta calls it the Conversions API: your store or website tells Meta about the sale directly, so an ad blocker on the customer&apos;s device can&apos;t block that copy. It doesn&apos;t bring back people who declined tracking, and it isn&apos;t a way around consent. <a href="https://www.facebook.com/legal/terms/businesstools" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Meta&apos;s rules</a> cover the Pixel and the Conversions API.
                     </BlogText>
                     <BlogText>
-                        <strong>Try the free route first.</strong> Meta <a href="https://www.facebook.com/business/news/pixel-conversionsapi-updates" target="_blank" rel="noopener noreferrer" className="text-cognac underline">announced a one-click setup</a> in April 2026 that it says needs no technical skill and costs nothing. Run the 30-minute test afterward to see which events it covers. If it isn&apos;t enough, see <Link href="/blog/meta-conversions-api-setup-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a custom setup involves and costs</Link>.
+                        <strong>Try the free route first.</strong> Meta <a href="https://www.facebook.com/business/news/pixel-conversionsapi-updates" target="_blank" rel="noopener noreferrer" className="text-cognac underline">announced a one-click setup</a> in April 2026 that it says needs no technical skill and costs nothing. Run the 30-minute test afterward to see which events (actions such as a purchase or a booking) it covers. The free setup may not be enough if customers pay on a link or page you don&apos;t control. For that, see <Link href="/blog/meta-conversions-api-setup-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a custom setup involves and costs</Link>.
                     </BlogText>
                     <h3 id="double-counting" className="mt-8 mb-3 text-xl font-bold text-charcoal">How to stop double counting</h3>
                     <BlogText>
@@ -297,7 +302,7 @@ export default function MetaAdTrackingGuide() {
                     </BlogText>
                     <h3 id="restricted" className="mt-8 mb-3 text-xl font-bold text-charcoal">Health and finance advertisers</h3>
                     <BlogText>
-                        Name each goal after what the customer did, not their health or money situation, such as &quot;Booking completed&quot;. Since September 2, 2025, <a href="https://developers.facebook.com/docs/marketing-api/reference/custom-conversion/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Meta flags custom conversions</a> that suggest a health condition or someone&apos;s finances, and flagged ones can&apos;t be used in campaigns.
+                        Name each goal after what the customer did, not their health or money situation, such as &quot;Booking completed&quot;. Since September 2, 2025, Meta says it <a href="https://developers.facebook.com/docs/marketing-api/reference/custom-conversion/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">flags custom conversions</a> (goals you define yourself) that suggest a health condition or someone&apos;s finances, and that flagged ones can&apos;t be used in campaigns.
                     </BlogText>
 
                     <BlogHeader id="brief">What to ask your developer for</BlogHeader>
@@ -321,7 +326,7 @@ export default function MetaAdTrackingGuide() {
                         A Step Above Medical teaches phlebotomy and IV therapy classes. We rebuilt its website and booking system, and checked its Google Ads account too. This was Google, not Meta, but any ad platform can have the same fault.
                     </BlogText>
                     <BlogText>
-                        The old campaigns counted one conversion: a view of the homepage. There were 559 in the month before launch, and none was a booking. So Google went looking for cheap homepage visits. Now each paid registration is sent to Google Ads from the server, and refunds are adjusted automatically. The <Link href="/work/a-step-above-medical" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">case study</Link> has the full story.
+                        The old campaigns counted one conversion (the action an ad is meant to produce): a view of the homepage. There were 559 in the month before launch, and none was a booking. So Google went looking for cheap homepage visits. Now each paid registration is sent to Google Ads from the server, and refunds are adjusted automatically. The <Link href="/work/a-step-above-medical" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">case study</Link> has the full story.
                     </BlogText>
                     <BlogText>
                         Check your own account for this. Open the campaign settings and read what counts as a conversion. If it isn&apos;t a sale, a booking or a real enquiry, fix that before anything else.

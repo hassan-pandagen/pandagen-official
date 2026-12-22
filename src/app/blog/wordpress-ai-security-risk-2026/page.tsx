@@ -160,8 +160,7 @@ export default function WordPressAiSecurityRiskPage() {
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Yes, if you keep the AI plugin updated, turn on only the features you use, and give the AI
-                            the lowest level of access that does the job. The risk is real: researchers published 16 security flaws in the AI Engine plugin between October 9 and December 10, 2026. Version 3.9.9 or later
-                            has all the fixes.
+                            the lowest level of access that does the job. The risk is real: researchers published 16 security flaws in the AI Engine plugin between October 9 and December 10, 2026. AI Engine adds chatbots and AI tools to WordPress. To check yours, open Plugins, find AI Engine and update it to the current version. 3.9.9 is the oldest version with all 16 fixes.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Security records and plugin version read December 23, 2026.
@@ -176,7 +175,7 @@ export default function WordPressAiSecurityRiskPage() {
 
                     <BlogHeader id="how-risky">How risky is the AI you&apos;ve connected?</BlogHeader>
                     <BlogText>
-                        It depends on what the AI is allowed to do. A chatbot that only answers questions can say something wrong. An AI that can edit posts, read orders or manage users can do real damage if someone tricks it or steals its access.
+                        The risk grows with what the AI is allowed to do. A chatbot that only answers questions can say something wrong. An AI that can edit posts, read orders or manage users can do real damage if someone tricks it or steals its access.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -188,25 +187,32 @@ export default function WordPressAiSecurityRiskPage() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">Answer visitors in a chat box</th><td className="p-4 align-top">It repeats something it shouldn&apos;t, or runs up your AI bill</td><td className="p-4 align-top">Give it public information only, and set a spending limit</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Edit posts or pages</th><td className="p-4 align-top">Bad content goes live</td><td className="p-4 align-top">Drafts only, with a person who publishes</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Read orders or customers</th><td className="p-4 align-top">Personal data leaks</td><td className="p-4 align-top">Avoid it unless you need it, and limit which records it can see</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Add users, plugins or code</th><td className="p-4 align-top">Someone takes over the site</td><td className="p-4 align-top">Don&apos;t allow it on the live site</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Add users, plugins or code</th><td className="p-4 align-top">Someone takes over the site</td><td className="p-4 align-top">We wouldn&apos;t allow it on the live site</td></tr>
                             </tbody>
                         </table>
                     </div>
 
                     <BlogHeader id="secure-wordpress-ai">How to secure WordPress when you use AI</BlogHeader>
+                    <BlogText>
+                        Seven steps cover it, and most owners can do them without a developer.
+                    </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li><strong>List what&apos;s connected.</strong> Write down each AI plugin, its version, which features are on, and which AI accounts it uses.</li>
+                        <li><strong>List what&apos;s connected.</strong> Write down each AI plugin, its version, which features are on, and which AI accounts it uses. If yours isn&apos;t AI Engine, look its version up in a free database of known flaws. Our plugin security guide below lists three.</li>
                         <li><strong>Update the plugin.</strong> In WordPress, open Plugins. If you use AI Engine and it&apos;s below 3.9.9, update it today. If you don&apos;t use it, delete it. Test on a copy of the site first if you can. If you think someone has already broken in, read <a href="#incident" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the section on that</a> before you update.</li>
-                        <li><strong>Turn off what you don&apos;t use.</strong> That includes MCP, which lets outside AI apps control parts of your site, and any public access setting.</li>
-                        <li><strong>Give the AI its own login with the lowest role that works.</strong> Don&apos;t connect it through your administrator account.</li>
-                        <li><strong>Protect the keys.</strong> Use a separate key for the website, set a monthly spending limit with the AI company, and replace the key if it may have leaked or someone leaves.</li>
-                        <li><strong>Keep a person in charge.</strong> Have someone approve anything that publishes, deletes, refunds or emails customers.</li>
+                        <li><strong>Turn off what you don&apos;t use.</strong> That includes MCP, which lets outside AI apps read or change parts of your site, and any public access setting.</li>
+                        <li><strong>Give the AI its own login with the lowest role that works. A role sets what a login may do.</strong> Don&apos;t connect it through your administrator account.</li>
+                        <li><strong>Protect the keys.</strong> A key is the secret that lets the plugin use your AI account. Use a separate key for the website, set a monthly spending limit in your AI company&apos;s account settings, and replace the key if it may have leaked or someone leaves.</li>
+                        <li><strong>Keep a person in charge.</strong> Have you, your developer or your care plan supplier approve anything that publishes, deletes, refunds or emails customers.</li>
                         <li><strong>Check the activity log.</strong> Look for new administrators, changed plugins and unusual AI bills.</li>
                     </ol>
 
+                    <BlogText>
+                        Want someone else to check? <Link href="/contact" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Send us your plugin list</Link> with versions, and say which AI accounts they use. We&apos;ll tell you what to turn off and what to update.
+                    </BlogText>
+
                     <BlogHeader id="advisories">AI Engine security flaws in 2026</BlogHeader>
                     <BlogText>
-                        AI Engine adds chatbots and AI tools to WordPress, and had more than 90,000 active installs on 23 December. Between 9 October and 10 December 2026, 16 security flaws in it were published. All 16 are fixed in version 3.9.9 or later. The current version on 23 December was 4.0.4.
+                        Researchers published 16 security flaws in AI Engine between 9 October and 10 December 2026. Version 3.9.9 or later fixes all 16. The plugin had more than 90,000 active installs on 23 December. The current version on 23 December was 4.0.4.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -216,7 +222,7 @@ export default function WordPressAiSecurityRiskPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">No proper check on who may do something</th><td className="p-4 align-top">7</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Attackers could add harmful scripts to pages</th><td className="p-4 align-top">5</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Tricking a logged-in user into an action (the highest score, 8.8 out of 10, fixed in 3.8.9)</th><td className="p-4 align-top">1</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Tricking a logged-in user into an action (the most severe, scored 8.8 out of 10, fixed in 3.8.9)</th><td className="p-4 align-top">1</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Reaching files outside the allowed folder</th><td className="p-4 align-top">1</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Uploading files that should be blocked</th><td className="p-4 align-top">1</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Letting someone see information in the site&apos;s AI account</th><td className="p-4 align-top">1</td></tr>
@@ -231,7 +237,7 @@ export default function WordPressAiSecurityRiskPage() {
                     </BlogText>
                     <h3 id="older-advisories" className="mt-8 mb-3 text-xl font-bold text-charcoal">Older AI Engine flaws to know about</h3>
                     <BlogText>
-                        All five are fixed in version 3.5.0 or later. If you ran an older version with these settings on, updating isn&apos;t enough: replace the access tokens and check your user list too.
+                        All five are fixed in version 3.5.0 or later. If the No-Auth URL setting was on, updating isn&apos;t enough: replace the access token and check your user list too. A CVE number is the public ID of a flaw.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
@@ -278,7 +284,7 @@ export default function WordPressAiSecurityRiskPage() {
 
                     <BlogHeader id="security-plugin">Do you need an AI security plugin?</BlogHeader>
                     <BlogText>
-                        A security plugin can help, but it can&apos;t make a badly set up AI connection safe. It may block some known attacks and tell you when a plugin is out of date. It won&apos;t know that your chatbot has more access than it needs, or that a key was pasted into a support ticket.
+                        A security plugin can help, but it can&apos;t make a badly set up AI connection safe. A database lists known flaws, and a security plugin watches your own site. It may block some known attacks and tell you when a plugin is out of date. It won&apos;t know that your chatbot has more access than it needs, or that a key was pasted into a support ticket.
                     </BlogText>
                     <BlogText>
                         Do the seven steps above first. Then add a security plugin for alerts, if you don&apos;t already have one. Our <Link href="/blog/wordpress-plugin-security-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">plugin security guide</Link> shows how to check every plugin you run, including that one.
@@ -314,12 +320,12 @@ export default function WordPressAiSecurityRiskPage() {
                         <li>Check for administrators you don&apos;t recognise, changed files and scheduled tasks you didn&apos;t add.</li>
                         <li>Restore from a backup made before the first sign of trouble. The newest backup may already carry the infection.</li>
                         <li>Update everything, then change every password and key.</li>
-                        <li>Get professional help if customer data may be involved. You may have to tell people by law.</li>
+                        <li>Get professional help if customer data may be involved. Ask a lawyer whether you have to tell anyone.</li>
                     </ol>
 
                     <BlogHeader id="architecture">Does this mean WordPress is unsafe?</BlogHeader>
                     <BlogText>
-                        No. Any website that connects to AI needs the same care, including a custom one. What matters is how much the AI can reach and who keeps the site updated. We build both WordPress and custom sites, and sell moves off WordPress, so weigh our view with that in mind.
+                        Not by itself. Any website that connects to AI needs the same care, including a custom one. What matters is how much the AI can reach and who keeps the site updated. We build both WordPress and custom sites, and sell moves off WordPress, so weigh our view with that in mind.
                     </BlogText>
                     <BlogText>
                         Moving makes sense when your site needs tighter control than plugins allow, not because of one fixed flaw. <Link href="/blog/wordpress-vs-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress compared with Next.js</Link> covers the differences, and our <Link href="/services/wordpress" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress developers</Link> can fix and look after the site you have. If you&apos;re not sure who holds your logins and keys, start with <Link href="/blog/do-you-own-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">do you own your website</Link>.

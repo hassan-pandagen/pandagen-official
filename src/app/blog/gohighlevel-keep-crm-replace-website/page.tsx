@@ -143,8 +143,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                             Keep Your GoHighLevel CRM. <span className="italic text-cognac">Replace Just the Website.</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Yes, you can keep GoHighLevel and replace only the website. Your contacts, workflows,
-                            calendars and pipeline stay where they are. The new site sends each lead into HighLevel, and
+                            Yes, you can keep GoHighLevel (also called HighLevel) as your CRM, the system that stores your contacts and deals, and replace only the website. Your workflows, calendars and pipeline stay where they are too. The new site sends each lead into HighLevel, and
                             in our tests that usually took seconds. It&apos;s worth doing when the current site costs you
                             leads and someone will look after the connection.
                         </p>
@@ -181,10 +180,13 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         </table>
                     </div>
                     <BlogText>
-                        Your team keeps working in HighLevel. The new site can be built in WordPress, Webflow or Next.js. The connection works the same way for all three.
+                        Your team keeps working in HighLevel. The new site can be built in WordPress, Webflow or Next.js, and each can send leads to HighLevel. Workflows that start on HighLevel&apos;s own form need <a href="#lead-path" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">a new trigger</a>, and it helps to know <a href="#what-breaks" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what can break after launch</a>.
                     </BlogText>
 
                     <BlogHeader id="worth-it">Is it worth replacing the website?</BlogHeader>
+                    <BlogText>
+                        Yes, if the site costs you customers and the cheaper speed fixes haven&apos;t worked. If most of your work comes from referrals, probably not.
+                    </BlogText>
                     <BlogText>
                         <strong>Keep HighLevel&apos;s own site if</strong> most work comes from referrals, the account is new, or nobody will look after a connection. First try <Link href="/blog/gohighlevel-website-speed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the speed fixes inside HighLevel</Link>. They&apos;re cheaper than a new site.
                     </BlogText>
@@ -202,24 +204,27 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     </BlogText>
 
                     <BlogHeader id="lead-path">How does a form on the new site reach HighLevel?</BlogHeader>
+                    <BlogText>
+                        Your website&apos;s server sends each lead to HighLevel, and HighLevel then creates or updates the contact and starts your workflow. It takes four steps:
+                    </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Someone fills in the form on your new site.</li>
                         <li>A small program behind your website checks the details and blocks spam.</li>
-                        <li>The server sends the lead to HighLevel using a private access code.</li>
+                        <li>The server sends the lead to HighLevel using a private access token.</li>
                         <li>HighLevel creates or updates the contact, and your workflow starts.</li>
                     </ol>
                     <BlogText>
-                        The access code stays on the server. If it&apos;s in the page&apos;s code, anyone can copy it. HighLevel calls it a Private Integration Token, and you choose what it can do when you create it. The old API keys belong to a version HighLevel has retired, so ignore tutorials that ask for one.
+                        The access token stays on the server. If it&apos;s in the page&apos;s code, anyone can copy it. HighLevel calls it a Private Integration Token. Create it in your own HighLevel account, and give it only the access the site needs. HighLevel says the version its old API keys belong to <a href="https://marketplace.gohighlevel.com/docs/Authorization/PrivateIntegrationsToken" target="_blank" rel="noopener noreferrer" className="text-cognac underline">has reached end of life</a>, so ignore tutorials that ask for one.
                     </BlogText>
                     <BlogText>
                         Also send the page address and the ad campaign with each lead. Then HighLevel can still show where it came from.
                     </BlogText>
                     <BlogText>
-                        <strong>Test every workflow before launch.</strong> A workflow only starts if its trigger still happens. If yours starts on &quot;form submitted&quot; in HighLevel&apos;s own form, a contact created by the new site won&apos;t start it. Change the trigger, or you&apos;ll lose follow-ups without noticing.
+                        <strong>Test every workflow before launch.</strong> A workflow only starts if its trigger (the event that sets it off) still happens. If yours starts on &quot;form submitted&quot; in HighLevel&apos;s own form, a contact created by the new site won&apos;t start it. Change the trigger, or you&apos;ll lose follow-ups without noticing.
                     </BlogText>
                     <h3 id="php" className="mt-8 mb-3 text-xl font-bold text-charcoal">Can you connect with PHP or WordPress?</h3>
                     <BlogText>
-                        Yes. HighLevel has an <a href="https://marketplace.gohighlevel.com/docs/sdk/php/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">official PHP library</a>, so a WordPress or other PHP site can send leads from its own server. If you don&apos;t have a developer, you can embed HighLevel&apos;s form in the page, but you get less control over speed and design.
+                        Yes. HighLevel has an <a href="https://marketplace.gohighlevel.com/docs/sdk/php/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">official PHP library</a>, so a WordPress or other PHP site can send leads from its own server. If you don&apos;t have a developer, you can embed HighLevel&apos;s form, which means pasting a piece of code that shows it inside your page, but you get less control over speed and design.
                     </BlogText>
 
                     <BlogHeader id="handoff-test">How fast does a lead reach HighLevel? We tested it</BlogHeader>
@@ -238,7 +243,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                                 <tr><td className="p-4 font-bold">Lead saved through the API</td><td className="p-4">60</td><td className="p-4">Median 0.73 s, slowest 2.0 s</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow adds a tag</td><td className="p-4">60</td><td className="p-4">Median 2.8 s, slowest 8.3 s</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow updates a contact field</td><td className="p-4">60</td><td className="p-4">Median 4.2 s; one run took 115 s</td></tr>
-                                <tr><td className="p-4 font-bold">Workflow creates the pipeline opportunity</td><td className="p-4">60</td><td className="p-4">Median 6.8 s; one run took 119 s</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow creates the deal (HighLevel calls it an opportunity)</td><td className="p-4">60</td><td className="p-4">Median 6.8 s; one run took 119 s</td></tr>
                                 <tr><td className="p-4 font-bold">A second workflow, triggered by the first</td><td className="p-4">60</td><td className="p-4">Median 4.4 s, slowest 19 s</td></tr>
                                 <tr><td className="p-4 font-bold">50 leads sent at once, in two waves of 25</td><td className="p-4">50</td><td className="p-4">Workflow finished in a median 3.9 s in both waves, slowest 8.5 s</td></tr>
                                 <tr><td className="p-4 font-bold">Same email sent twice, 5 seconds apart</td><td className="p-4">60</td><td className="p-4">One contact and one opportunity every time; the first name from the second submission replaced the first one (the only field we changed)</td></tr>
@@ -248,7 +253,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                                 <tr><td className="p-4 font-bold">Invalid email, or no email and no phone</td><td className="p-4">10</td><td className="p-4">Rejected every time (errors 422 and 400); a 300-character first name was accepted in full</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow wait step of 5 minutes</td><td className="p-4">59 of 60</td><td className="p-4">Median 303 s, never early, latest 347 s (one call was lost while we restarted our test server)</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow wait step of 1 hour</td><td className="p-4">60</td><td className="p-4">Median 3,603 s, never early, latest 3,606 s</td></tr>
-                                <tr><td className="p-4 font-bold">Workflow webhook to a server that returns an error</td><td className="p-4">10</td><td className="p-4">5 attempts, at about 0 s, 5, 15, 30 and 50 minutes, then no more</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow webhook (an automatic message to another system) to a server that returns an error</td><td className="p-4">10</td><td className="p-4">5 attempts, at about 0 s, 5, 15, 30 and 50 minutes, then no more</td></tr>
                                 <tr><td className="p-4 font-bold">Two bookings for the same calendar slot at the same moment</td><td className="p-4">60 pairs</td><td className="p-4">Exactly one accepted every time (one confirmation webhook was lost in the same restart)</td></tr>
                             </tbody>
                         </table>
@@ -267,15 +272,18 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader id="calendars">Can you keep using HighLevel calendars?</BlogHeader>
                     <BlogText>
-                        Yes. Embed HighLevel&apos;s calendar in the new page. HighLevel handles the time zones, cancellations and double bookings. A custom booking screen can look better, but then you have to look after all of that. For most businesses the embed is the right choice. Check how it looks on a phone first.
+                        Yes. Embed HighLevel&apos;s calendar in the new page, and time zones, cancellations and double bookings stay HighLevel&apos;s job. Double bookings held in our test; we didn&apos;t test the other two. A custom booking screen can look better, but then you have to look after all of that. We&apos;d use the embed for most businesses. Check how it looks on a phone first.
                     </BlogText>
 
                     <BlogHeader id="what-breaks">What can break after launch?</BlogHeader>
+                    <BlogText>
+                        Five things: HighLevel being briefly unavailable, an expired access token, too many requests at once, rejected messages and your own server being down. All five can be watched for.
+                    </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>HighLevel is briefly unavailable.</strong> The site should save the lead, try again and alert someone.</li>
-                        <li><strong>An access code expires or is deleted.</strong> Have someone send a test lead every week.</li>
-                        <li><strong>Too many requests at once.</strong> The <a href="https://marketplace.gohighlevel.com/docs/other/rate-limits" target="_blank" rel="noopener noreferrer" className="text-cognac underline">default limit</a> is 100 requests every 10 seconds, but it can be lower. Our trial account&apos;s was 25.</li>
-                        <li><strong>Messages from HighLevel are rejected.</strong> If HighLevel sends updates back to your site, it stamps each one so your site knows it&apos;s real. HighLevel&apos;s guide says <a href="https://marketplace.gohighlevel.com/docs/webhook/WebhookIntegrationGuide/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">the key behind that stamp changed on December 21, 2026</a>. If those updates stopped that day, ask your developer to add the new key.</li>
+                        <li><strong>An access token expires or is deleted.</strong> Have someone send a test lead every week.</li>
+                        <li><strong>Too many requests at once.</strong> The <a href="https://marketplace.gohighlevel.com/docs/other/rate-limits" target="_blank" rel="noopener noreferrer" className="text-cognac underline">default limit</a> is 100 requests every 10 seconds, but it can be lower. Our trial account&apos;s was 25 requests in the same time.</li>
+                        <li><strong>Messages from HighLevel are rejected.</strong> If HighLevel sends updates back to your site, it stamps each one so your site knows it&apos;s real. HighLevel&apos;s guide says <a href="https://marketplace.gohighlevel.com/docs/webhook/WebhookIntegrationGuide/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">the key behind that stamp changes on December 21, 2026</a>, and we read that page on December 23. If those updates stopped that day, ask your developer to add the new key.</li>
                         <li><strong>Your server is down when an update arrives.</strong> <a href="https://marketplace.gohighlevel.com/docs/webhook/WebhookIntegrationGuide/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel retries</a> app updates up to 12 times. In our test, an update sent by a workflow was tried 5 times over about 50 minutes, then dropped.</li>
                     </ul>
                     <BlogText>
@@ -288,6 +296,9 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     </BlogText>
 
                     <BlogHeader id="switch">How to switch over safely</BlogHeader>
+                    <BlogText>
+                        Build and test the new site on a private address, then point your domain at it. The old site stays up until you do.
+                    </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>List every page, form, calendar and workflow on the current site.</li>
                         <li>Build the new site on a private address.</li>
@@ -297,12 +308,16 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         <li>Check real leads every day for the first two weeks.</li>
                     </ol>
                     <BlogText>
-                        Keep the old HighLevel pages until you&apos;re sure. Then going back only means pointing the domain at them again.
+                        Keep the old HighLevel pages until you&apos;re sure. Then going back means pointing the domain at them again and removing the new redirects.
                     </BlogText>
 
                     <BlogHeader id="cost">What does it cost?</BlogHeader>
                     <BlogText>
-                        Our price starts at $1,500 for a small site with one form that sends leads into HighLevel. More pages, forms and connections add to it, and the price is fixed in writing before we start. You keep paying HighLevel for your plan. Hosting is included with our maintenance or SEO plan. See <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our prices</Link> or <Link href="/services/gohighlevel" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our HighLevel service</Link>.
+                        Our price starts at $1,500 for a small site of up to seven pages with one form that sends leads into HighLevel. That size takes 1 to 2 weeks. More pages, forms and connections add to it, and the price is fixed in writing before we start. You pay 30% to start and 70% at the end, and the code and accounts are yours once you&apos;ve paid in full. See <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our prices</Link> or <Link href="/services/gohighlevel" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our HighLevel service</Link>.
+                    </BlogText>
+
+                    <BlogText>
+                        You keep paying HighLevel for your plan. If you want us to look after the site and the connection, our Website Care & SEO Plan starts at $500 a month, with hosting included. Otherwise your own developer can do it. If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days.
                     </BlogText>
 
                     <BlogHeader>Primary sources</BlogHeader>
@@ -318,7 +333,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Not sure if you need a new site?</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            Send us your site and tell us which HighLevel workflows matter. We&apos;ll tell you whether to fix
+                            Send us your site address, a list of the workflows you use and your calendar links. We&apos;ll tell you whether to fix
                             what you have or replace it, and what a replacement would cost.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">

@@ -141,9 +141,7 @@ export default function ShopifyStockySunsetPage() {
                             Shopify Stocky Sunset: <span className="italic text-cognac">What to Do Now, and What to Use Instead</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Shopify has finished sunsetting Stocky, its inventory app. It stopped managing stock on August 31, 2026,
-                            and you can&apos;t reinstall it. If yours still opens, copy your suppliers and export your purchase
-                            orders and stock counts today, because Shopify only promised read-only access until November 29. Then
+                            Export your Stocky data today if it still opens. Shopify has finished sunsetting Stocky, its app for purchase orders, stock counts and supplier records. It stopped managing stock on August 31, 2026, and Shopify only promised read-only access, where you can look but not change anything, until November 29. Copy your suppliers and export your purchase orders and stock counts first. Then
                             move to the inventory tools built into Shopify, or to another inventory app if those miss
                             something you need.
                         </p>
@@ -173,10 +171,13 @@ export default function ShopifyStockySunsetPage() {
                         </table>
                     </div>
                     <BlogText>
-                        So your access could end any day. If you&apos;ve already moved everything, you have nothing left to do.
+                        So your access could end any day. This applies to you if you ever used Stocky for ordering, receiving or counting. If you&apos;ve already moved everything, you have nothing left to do.
                     </BlogText>
 
                     <BlogHeader id="sequence">What should you do first?</BlogHeader>
+                    <BlogText>
+                        Save your suppliers, purchase orders and stock counts before anything else.
+                    </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>Don&apos;t uninstall Stocky.</strong> You can&apos;t get it back from the App Store, and <a href="https://help.shopify.com/en/manual/sell-in-person/shopify-pos/inventory-management/stocky" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify warns</a> that your data might not be retrievable.</li>
                         <li><strong>Open Stocky and see if it still loads.</strong> If it doesn&apos;t, or you&apos;ve uninstalled it, contact Shopify Support now.</li>
@@ -186,7 +187,7 @@ export default function ShopifyStockySunsetPage() {
                         <li><strong>List what was on order on August 31.</strong> Note what has arrived, and enter the rest as new purchase orders in Shopify.</li>
                     </ol>
                     <BlogText>
-                        Do this before you choose a replacement. The exports are for your own records, because Shopify can&apos;t import old purchase orders. Nobody can recover supplier records you lose.
+                        Do this before you choose a replacement. The exports are for your own records, because Shopify can&apos;t import old purchase orders. If you lose the supplier records, you&apos;d have to rebuild them from emails and invoices.
                     </BlogText>
 
                     <BlogHeader id="migrate">How to migrate from Stocky to Shopify</BlogHeader>
@@ -202,6 +203,13 @@ export default function ShopifyStockySunsetPage() {
                         <li><strong>Train your team and pick a switch date.</strong> Compare the system with the shelves every day for the first two weeks.</li>
                     </ol>
 
+                    <BlogText>
+                        After your first real count, check a product page as a shopper. Shopify sends price and stock to <Link href="/blog/shopify-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AI shopping channels</Link> as well as your storefront, so a wrong count shows up in both.
+                    </BlogText>
+                    <BlogText>
+                        Don&apos;t want to do the move yourself? <Link href="/contact" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Send us your Stocky exports, supplier list and the tools connected to it</Link>, and we&apos;ll quote only what Shopify doesn&apos;t cover.
+                    </BlogText>
+
                     <BlogHeader id="what-stops">What Shopify can and can&apos;t do in place of Stocky</BlogHeader>
                     <BlogText>
                         Shopify puts its inventory tools in the admin, so there&apos;s no extra app to buy. They cover transfers, purchase orders, stock counts and adjustments. The gaps below come from <a href="https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify&apos;s own guide</a>, read on December 23, 2026.
@@ -212,21 +220,24 @@ export default function ShopifyStockySunsetPage() {
                                 <tr><th scope="col" className="p-4">Job</th><th scope="col" className="p-4">In Shopify now</th><th scope="col" className="p-4">What&apos;s missing</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold">Purchase orders</th><td className="p-4 align-top">Create, receive and export them</td><td className="p-4 align-top">You can&apos;t email one from Shopify, merge two, or import old ones from Stocky. Download a PDF and send it yourself</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Purchase orders</th><td className="p-4 align-top">Create, receive and export them (a purchase order is your order to a supplier)</td><td className="p-4 align-top">You can&apos;t email one from Shopify, merge two, or import old ones from Stocky. Download a PDF and send it yourself</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Suppliers</th><td className="p-4 align-top">Keep records and add them to purchase orders</td><td className="p-4 align-top">Each product has room for one supplier. To record more suppliers, pack sizes or lead times, you add extra fields</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">True cost of stock</th><td className="p-4 align-top">One fixed cost per item</td><td className="p-4 align-top">Shipping and duty aren&apos;t spread across items, and costs aren&apos;t averaged. Shopify says to use an app for that</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Stock counts</th><td className="p-4 align-top">Full counts in the admin; quick checks of up to 1,000 items in Shopify POS</td><td className="p-4 align-top">To scan items with the Shopify POS app during a full count, you need the POS Pro plan</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Stock counts</th><td className="p-4 align-top">Full counts in the admin; quick checks of up to 1,000 items in Shopify POS</td><td className="p-4 align-top">To scan items with the Shopify POS app during a full count, you need the POS Pro plan, $89 a month per location in the US</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Transfers</th><td className="p-4 align-top">Send, split and receive between locations</td><td className="p-4 align-top">It doesn&apos;t track moves between shelves inside one location</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Reordering</th><td className="p-4 align-top">Shopify&apos;s built-in AI assistant, Sidekick, suggests what to order and drafts the purchase order</td><td className="p-4 align-top">There&apos;s no low-stock and top-up level per item without extra setup</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Spend by supplier</th><td className="p-4 align-top">Export the data</td><td className="p-4 align-top">There&apos;s no ready-made report</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Connected software</th><td className="p-4 align-top">Connected apps can view purchase orders</td><td className="p-4 align-top">They can&apos;t create or change them yet</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Connected software</th><td className="p-4 align-top">Connected apps can view purchase orders</td><td className="p-4 align-top">As of December 23, 2026, they can&apos;t create or change them</td></tr>
                             </tbody>
                         </table>
                     </div>
 
                     <BlogHeader id="replacement">Which Stocky replacement should you choose?</BlogHeader>
+                    <BlogText>
+                        Start with Shopify&apos;s own inventory tools. Move to an app only if one of the gaps above affects you.
+                    </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li><strong>Shopify&apos;s own tools</strong> if the gaps above don&apos;t affect you. Most small stores should start here, because there&apos;s nothing to buy.</li>
+                        <li><strong>Shopify&apos;s own tools</strong> if the gaps above don&apos;t affect you. In our view most small stores should start here, because most jobs need nothing extra.</li>
                         <li><strong>An inventory app</strong> if you need shipping and duty in your costs, several suppliers per product, or strict counting approval. Test it on your own products before you pay for a year.</li>
                         <li><strong>A small custom tool</strong> if you&apos;ve tested both and one job still doesn&apos;t fit. Our <Link href="/blog/build-vs-buy-software-2026-cost-comparison" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">build or buy worksheet</Link> helps you compare the cost.</li>
                     </ul>
@@ -236,7 +247,7 @@ export default function ShopifyStockySunsetPage() {
 
                     <BlogHeader id="read-only">How long will Stocky stay read-only?</BlogHeader>
                     <BlogText>
-                        Shopify hasn&apos;t said. We check its migration page and log the wording here. On December 5 and again on December 23, 2026, it promised read-only access for &quot;at least 90 days&quot; after August 31, with no end date.
+                        Shopify hasn&apos;t given an end date. On December 5 and again on December 23, 2026, its migration page promised read-only access for &quot;at least 90 days&quot; after August 31, with no end date.
                     </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
