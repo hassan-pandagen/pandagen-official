@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-19",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/website-rebuild-cost-2026")],
@@ -70,7 +70,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/website-rebuild-cost-2026"),
             description,
             datePublished: "2026-04-19",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -135,7 +135,7 @@ export default function WebsiteRebuildCostPage() {
                             Website Rebuild Cost: <span className="italic text-cognac">What It Costs and When It&apos;s Worth It</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A website rebuild costs from $1,500 with us for up to 7 pages, $3,500 for 8 to 20 pages,
+                            A website rebuild costs from $1,500 with us for up to 7 pages, from $3,500 for 8 to 20 pages,
                             and from $5,000 for larger systems. It&apos;s worth paying for when the current site costs you
                             enquiries, bookings or staff time and both the platform and the structure need to change. If
                             only one of them does, a migration or a redesign costs less.
@@ -157,7 +157,7 @@ export default function WebsiteRebuildCostPage() {
                         <BlogList
                             items={[
                                 "Our rebuilds start from $1,500 (Starter, up to 7 pages), from $3,500 (Growth, 8 to 20 pages) and from $5,000 (Scale). Sites with booking, payments and a customer or staff portal start at $10,000.",
-                                "You pay 30 percent at the start and 70 percent at launch. Projects from $10,000 with bookings or a portal are paid 30, 40 and 30 percent.",
+                                "You pay 30 percent at the start and 70 percent when the work is delivered. Projects from $10,000 with bookings or a portal are paid 30, 40 and 30 percent.",
                                 "After launch, our Website Care & SEO Plan starts at $500 a month and includes hosting. You can also run the site yourself.",
                                 "It costs more when you need new content, online booking, accounts, data moved from an old system or compliance work.",
                                 "Don't compare a rebuild quote with a redesign or a like-for-like migration: they price different work.",
@@ -183,7 +183,7 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="cost-by-tier">How much does a website rebuild cost in 2026?</BlogHeader>
                     <BlogText>
-                        A website rebuild costs from $1,500 with us for up to 7 pages, $3,500 for 8 to 20 pages and
+                        A website rebuild costs from $1,500 with us for up to 7 pages, from $3,500 for 8 to 20 pages and
                         from $5,000 for larger systems. These are our own prices, not a market average. We don&apos;t
                         publish a market-wide range, because one band would average brochure sites, stores and
                         regulated systems together. Write the scope first, then ask two or three providers to quote it.
@@ -293,7 +293,10 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="rebuild-vs-redesign-vs-migration">Rebuild vs redesign vs migration</BlogHeader>
                     <BlogText>
-                        A redesign changes the look and keeps the platform. A migration moves the platform and keeps the structure. A rebuild changes both. Two questions tell you which one you need. First, is the platform itself the problem? Second, has the business outgrown what the site says and how it is organized? If only the first is true, that is a migration. If both are true, that is a rebuild. If neither is true and only the look has gone stale, that is a redesign, and it usually costs less because the platform stays.
+                        A redesign changes the look and keeps the platform. A migration moves the platform and keeps the structure. A rebuild changes both. Two questions tell you which one you need. First, is the platform itself the problem? Second, has the business outgrown what the site says and how it is organized?
+                    </BlogText>
+                    <BlogText>
+                        If only the first is true, that is a migration. If both are true, that is a rebuild. If neither is true and only the look has gone stale, that is a redesign, and it usually costs less because the platform stays.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[880px] border-collapse text-left text-sm">
@@ -321,26 +324,29 @@ export default function WebsiteRebuildCostPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-4 font-bold">The platform is the problem</td><td className="p-4">Migration: move it and keep it recognizable</td><td className="p-4">Rebuild: new platform, new structure, new design</td></tr>
-                                <tr><td className="p-4 font-bold">The platform is fine</td><td className="p-4">Redesign, if only the look has gone stale</td><td className="p-4">Restructure and redesign on the platform you have</td></tr>
+                                <tr><td className="p-4 font-bold">The platform is fine</td><td className="p-4">Redesign, if only the look has gone stale</td><td className="p-4">Redesign with new pages and menus, on the platform you have</td></tr>
                             </tbody>
                         </table>
                     </div>
 
                     <BlogHeader id="cost-drivers">Seven line items that drive rebuild cost</BlogHeader>
                     <BlogText>
-                        Seven things drive the price: research and structure, design, content, the build and its integrations, commerce and accounts, accessibility and speed testing, and launch and support. So two rebuild quotes for the same page count can sit a long way apart and both be honest. The
+                        Seven things drive the price: research and structure, design, content, the build and its integrations, commerce and accounts, accessibility and speed testing, and launch and support. So two rebuild quotes for the same page count can sit a long way apart and both be honest.
+                    </BlogText>
+                    <BlogText>
+                        The
                         difference usually sits in these seven line items. Ask any provider to point at the ones
                         driving their number, and ask what each would look like if it were scoped smaller.
                     </BlogText>
                     <BlogList
                         items={[
                             "Research, positioning, information architecture and measurement. This is the line a rebuild has and a migration does not: deciding which pages should exist, how they connect and what the site should say now. If a quote jumps from discovery straight to development, the provider is reusing your old structure by default.",
-                            "Brand application, UX, responsive UI and design-system depth. Reusing an approved design is the cheapest path. A light refresh sits above it. A full design system with type scale, tokens and component states is a separate body of work that happens before development starts.",
+                            "Brand application, UX, responsive UI and design-system depth. Reusing an approved design is the cheapest path. A light refresh sits above it. A full design system, a written rulebook for fonts, colours and buttons, is a separate body of work that happens before development starts.",
                             "Copywriting, content migration, media and data cleanup. Migrating existing copy and writing new copy are different jobs, and deciding which pages get merged, split or cut, a content audit, is a third. Missing photography, source files and messy exports all land here.",
                             "Frontend, backend, CMS, search, forms and integrations. A hard-coded static build is the smallest scope. A structured CMS adds a content model and editor training. Each CRM, email, analytics, chat or payment integration adds its own build, test and failure-handling work.",
-                            "Commerce, membership, applications and complex business workflows. Anything with accounts, permissions, transactions or state costs more than a page that only renders content, and it carries more acceptance testing.",
+                            "Commerce, membership, applications and complex business workflows. Anything where customers log in, see different things or place orders costs more than a page that only shows text and pictures, and it takes more testing.",
                             "Accessibility, security, privacy, SEO, analytics and performance acceptance. Building to a performance and accessibility target from day one affects decisions from the first layout. Adding it after launch means reopening finished work.",
-                            "Project governance, launch, rollback, handoff, support and maintenance. Number of approvers, review cycles, environments, training and what happens in the first weeks after launch all sit in this line.",
+                            "Who approves what, launch day, a way back if the switch fails, handover, support and maintenance. Number of approvers, review cycles, environments, training and what happens in the first weeks after launch all sit in this line.",
                         ]}
                     />
 
@@ -467,7 +473,7 @@ export default function WebsiteRebuildCostPage() {
                     </BlogText>
                     <BlogText>
                         Check the redirects on a staging site before launch. Google&apos;s site-move guide also covers
-                        internal links, canonicals, sitemaps and monitoring. Search engines still control rankings and
+                        links between your pages, which version of a page Google should list, sitemaps and checking the results. Search engines still control rankings and
                         timing, so no agency can guarantee them. Our detailed answer on{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className={linkClass}>search visibility during a migration</Link>{" "}
                         sets out the controls worth insisting on in the scope.
@@ -597,7 +603,10 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="pandacodegen-pricing">How we price a rebuild</BlogHeader>
                     <BlogText>
-                        Our price is fixed in writing before we start. Website projects are paid 30 percent when we start and 70 percent on delivery. Larger booking and portal projects are paid 30, 40 and 30 percent. If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
+                        Our price is fixed in writing before we start. Website projects are paid 30 percent when we start and 70 percent on delivery. Larger booking and portal projects are paid 30, 40 and 30 percent.
+                    </BlogText>
+                    <BlogText>
+                        If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
                         it. The code, domain and hosting are yours once you&apos;ve paid in full. Starter includes 15 days of free support
                         after launch, and Growth and Scale include 30. Work beyond the standard tiers is scoped through
                         our <Link href="/services/custom-engineering" className={linkClass}>custom engineering service</Link>.

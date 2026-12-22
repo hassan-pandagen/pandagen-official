@@ -106,7 +106,7 @@ export default function Page() {
       ["Vercel", "Pro", vercelPro.value.replace(" a month", ""), `One developer seat, $20 of usage credit, ${vercelCdn.value.replace(" a month", "")}`],
       ["Total", "", "$45", ""],
     ]} />
-    <p>If the site serves more than 1 million requests a month, Vercel&apos;s next tier, up to 10 million, adds $20, which makes the total $65. That tier belongs to Vercel&apos;s Flat Rate CDN, which is on by default for Pro teams created since {flatRateGa.value}. Teams older than that keep on-demand billing unless they switch: {onDemand.value}.</p>
+    <p>If the site serves more than 1 million requests a month, Vercel&apos;s next tier, up to 10 million, adds $20, which makes the total $65. That tier belongs to Vercel&apos;s Flat Rate CDN (a fixed price for page requests), which is on by default for Pro teams created since {flatRateGa.value}. Teams older than that keep on-demand billing unless they switch: {onDemand.value}.</p>
     <h3>Stage 3: a growing app</h3>
     <p>Example: three developers, 100,000 monthly users, a 30 GB database, 200 GB of files and 1 TB of data transfer.</p>
     <GuideTable caption="A growing app, per month" headers={["Service", "What drives the cost", "Monthly cost"]} rows={[
@@ -127,16 +127,16 @@ export default function Page() {
     <h3>On Supabase</h3>
     <GuideTable caption="Supabase charges beyond the Pro plan" headers={["Charge", "Price", "When it bites"]} rows={[
       ["Larger server", "$15, $60 or $110 a month, up from the $10 one included", "When the database slows under load"],
-      ["Every extra project", "Its own server charge, from $10 a month", "A private test copy of your app"],
+      ["Every extra project", "Its own server charge, from $10 a month", "You add a separate copy of the database for testing"],
       ["Point-in-time recovery", pitr.value, "When you need to put the data back to a chosen minute"],
       ["Data transfer (egress)", "$0.09 per GB above 250 GB, or $0.03 per GB of cached transfer above its own 250 GB", "Apps that serve large files or video"],
       ["Logins (Auth)", mau.value.replace("per monthly active user", "each"), "Consumer apps with many logins"],
       ["Custom domain", customDomain.value, "Using your own address for the backend"],
     ]} />
-    <p>Supabase Pro has a <a href={spendCap.source} target="_blank" rel="noopener noreferrer">spend cap</a> that&apos;s on by default. When you pass a quota, that feature stops until the next billing cycle and you aren&apos;t charged extra. The cap doesn&apos;t cover compute, branching compute, point-in-time recovery or custom domains, among other add-ons.</p>
+    <p>Supabase Pro has a <a href={spendCap.source} target="_blank" rel="noopener noreferrer">spend cap</a> that&apos;s on by default. When you pass a quota, that feature stops until the next billing cycle and you aren&apos;t charged extra. The cap doesn&apos;t cover everything. The server itself, test copies of your database, recovery to a chosen minute and custom domains are among the extras charged on top.</p>
     <h3>On Vercel</h3>
     <GuideTable caption="Vercel charges beyond the Pro plan" headers={["Charge", "Price", "When it bites"]} rows={[
-      ["Extra developer seats", seat.value, "A seat is one person who can deploy code"],
+      ["Extra developer seats", seat.value, "A second person needs to publish code changes"],
       ["Request tiers", "$20, $100 or $300 a month", "10, 50 or 150 million requests"],
       ["Server functions", functions.value.replace("from ", "From ").replace("hour of Active CPU", "CPU hour").replace("invocations", "calls"), "Pages that do heavy work on every visit"],
       ["Image resizing", `${images.value.replace("from ", "From ")} images`, "Photo-heavy sites and shops"],
@@ -198,7 +198,7 @@ export default function Page() {
     {/* 18 Nov 2026, owner: Supabase Pro $25; Sanity and Resend free; hosting is Vercel Pro ($20),
         included in the client's maintenance and SEO plan with us; domain and email are the client's
         own. The plan's fee is not published (never publish client fees). */}
-    <p>A Step Above Medical&apos;s system runs for about $45 a month: Supabase Pro at $25 and Vercel Pro hosting at $20. The hosting is on our Vercel account and included in their maintenance and SEO plan with us, so they pay Supabase directly and not Vercel. The Sanity editor and Resend email are on their free plans. They pay for their domain and email separately, to their own providers.</p>
+    <p>A Step Above Medical&apos;s system runs for about $45 a month: Supabase Pro at $25 and Vercel Pro hosting at $20. The hosting is on our Vercel account and included in their maintenance and SEO plan with us, so they pay Supabase directly and not Vercel. If that plan ends, we move the site to a Vercel account in their name. The Sanity editor and Resend email are on their free plans. They pay for their domain and email separately, to their own providers.</p>
     <p>The same test applies to any small business app:</p>
     <BlogList items={[
       "How many people will log in each month?",

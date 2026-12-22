@@ -45,6 +45,7 @@ export default function Page() {
   const src = (href: string, label: string) => <a href={href} target="_blank" rel="noopener noreferrer">{label}</a>;
   const fact = (factId: string, label: string) => src(spec(factId).source, label);
   const checked = asOf("joincpr-price");
+  const volumes = [25, 100, 200, 400];
   const toc: [string, string][] = [
     ["what-is", "What class registration software is"],
     ["features", "Features to look for"],
@@ -60,6 +61,7 @@ export default function Page() {
     ["which-fits", "Which one fits your school"],
     ["data", "Data, payments and compliance"],
     ["by-role", "What to weigh by role"],
+    ["by-volume", "Cost at 25, 100, 200 and 400 registrations"],
     ["three-years", "Comparing the cost over three years"],
     ["custom-build", "What a custom build involves"],
     ["before-you-sign", "What to ask before you sign"],
@@ -182,7 +184,7 @@ export default function Page() {
       ["Enrollware", "AHA, Red Cross and HSI training centers", "Courses outside CPR and first aid", `${money(usd("enrollware-pricing"))} to ${money(usd("enrollware-pricing", 3))} a month by registrations`, "AHA, Red Cross and HSI eCards", "Not listed"],
       ["ClassByte", "CPR centers that sell to employers", "Schools that need accounting sync today", `${money(usd("classbyte-price"))} a month`, "Issues student cards", "Listed as coming soon"],
       ["CourseStorm", "Continuing education and community programs", "High-volume schools, given the per-registration fee", `${money(usd("coursestorm-pricing"))} to ${money(usd("coursestorm-pricing", 3))} a month + $${usd("coursestorm-pricing", 4)} a registration`, "Not listed", "Not listed"],
-      ["Regpack", "Programs that need payment plans and accounting sync", "Small schools, given the annual commitment", `${money(usd("regpack-pricing"))} or ${money(usd("regpack-pricing", 1))} a month, billed annually`, "Not listed", "QuickBooks"],
+      ["Regpack", "Programs that need payment plans and accounting sync", "Small schools, given the annual commitment", `${money(usd("regpack-pricing"))} or ${money(usd("regpack-pricing", 1))} a month, billed annually`, "Not listed", "QuickBooks, Xero and Sage"],
       ["Bookwhen", "Low-cost group and course bookings", "Certification and accounting", `Free for free events, then ${money(usd("bookwhen-pricing"))} to ${money(usd("bookwhen-pricing", 2))} a month`, "Not listed", "Not listed"],
       ["Acuity Scheduling", "Recurring group classes alongside appointments", "Certification and employer bookings", `${money(usd("acuity-pricing"))} to ${money(usd("acuity-pricing", 5))} a month`, "Not listed", "QuickBooks customer list and payments"],
       ["Custom booking system (PandaCodeGen)", "Schools whose booking, certificates and accounts span several tools", "One course type, one location, standard cards", `From ${systemPrice}, quoted in writing`, "Your own template, after approval", "QuickBooks sync when needed"],
@@ -208,7 +210,7 @@ export default function Page() {
 
     <h3 id="joincpr">JoinCPR</h3>
     <p>JoinCPR is a low-cost, single-plan class registration tool built for CPR, first aid and BLS training businesses. {fact("joincpr-audience", "Its home page")} describes it as {spec("joincpr-audience").value}.</p>
-    <p>Everything is on one plan, so there&apos;s no tier to outgrow. It is open about its limits: {fact("joincpr-cards", "its certification page")} says the certifying body issues its own cards and JoinCPR doesn&apos;t submit rosters to their systems, and {fact("joincpr-integrations", "its integrations page")} says it has no public API, Zapier integration or outbound webhooks.</p>
+    <p>Everything is on one plan, so there&apos;s no tier to outgrow. It is open about its limits: {fact("joincpr-cards", "its certification page")} says the certifying body issues its own cards and JoinCPR doesn&apos;t submit rosters to their systems, and {fact("joincpr-integrations", "its integrations page")} says it can&apos;t send your data to other software automatically (no public API, Zapier link or webhooks).</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={["Online registration for individuals and groups", "An embeddable booking widget for your own website", "Corporate training requests, private classes and a client portal", "Email reminders, with texts for students who opt in", "Stripe or Square payments into your own account"]} />
     <p><strong>Pricing:</strong> {spec("joincpr-price").value}; {spec("joincpr-price").qualifier} ({fact("joincpr-price", "JoinCPR pricing")}, checked {asOf("joincpr-price")}).</p>
@@ -229,7 +231,7 @@ export default function Page() {
     <h3 id="classbyte">ClassByte</h3>
     <p>ClassByte is a single-price, CPR-focused training center management system built for centers that also sell training to employers. Its pricing page lists a corporate customer portal and custom-branded student registration pages.</p>
     <p><strong>Top features:</strong></p>
-    <BlogList items={["Student card and eCard issuing", "Branded hosted registration pages and HTML snippets for your site", "Stripe or Authorize.net payments", "A corporate customer portal", "Class reminders to instructors and expiring-certification notices"]} />
+    <BlogList items={["Student card and eCard issuing", "Booking pages with your branding, and short code to paste into your own site", "Stripe or Authorize.net payments", "A corporate customer portal", "Class reminders to instructors and expiring-certification notices"]} />
     <p><strong>Pricing:</strong> {spec("classbyte-price").value} ({fact("classbyte-price", "ClassByte pricing")}, checked {asOf("classbyte-price")}). Some third-party listings show an older, lower price, so use the vendor&apos;s page.</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-classbyte").value} ({fact("g2-classbyte", "G2")}); Capterra, {spec("capterra-classbyte").value} ({fact("capterra-classbyte", "Capterra")}). Checked {asOf("g2-classbyte")}.</p>
     <p><strong>Best for:</strong> CPR training centers with corporate clients.</p>
@@ -247,7 +249,7 @@ export default function Page() {
     <h3 id="regpack">Regpack</h3>
     <p>Regpack is a registration and payments platform built for programs, camps and courses, with payment plans and accounting integrations. {fact("regpack-quickbooks", "Its home page")} lists {spec("regpack-quickbooks").value}, and registration runs on your own website.</p>
     <p><strong>Top features:</strong></p>
-    <BlogList items={["Autopay, payment plans, retries on declined cards and reconciliation", "Group registration and onboarding forms", "Native QuickBooks, Xero and Sage sync", "Automated payment and deadline reminders", "Attendance on the Expanding plan"]} />
+    <BlogList items={["Automatic payments, installment plans, a second try when a card is declined, and matching payments to bookings", "Group registration and onboarding forms", "Native QuickBooks, Xero and Sage sync", "Automated payment and deadline reminders", "Attendance on the Expanding plan"]} />
     <p><strong>Pricing:</strong> {spec("regpack-pricing").value} ({fact("regpack-pricing", "Regpack pricing")}, checked {asOf("regpack-pricing")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-regpack").value} ({fact("g2-regpack", "G2")}); Capterra, {spec("capterra-regpack").value} ({fact("capterra-regpack", "Capterra")}). Checked {asOf("g2-regpack")}.</p>
     <p><strong>Best for:</strong> larger programs that take payment plans and want accounting sync from day one.</p>
@@ -311,7 +313,7 @@ export default function Page() {
     <p>A solo CPR instructor fits CPR Enroll Standard or JoinCPR. A busy CPR center fits Enrollware, ClassByte or CPR Enroll Unlimited+. A catalog of classes fits CourseStorm or Bookwhen. We measure size in registrations a month, because that&apos;s how several vendors price. The suggestions below follow each tool&apos;s published plans, checked in {checked}.</p>
     <GuideTable caption={`Class registration tools by school size, from pricing checked ${checked}`} headers={["School size", "Tools that fit the published plans", "Why"]} rows={[
       ["Solo CPR instructor", "CPR Enroll Standard, JoinCPR", `The lowest base prices: ${money(usd("cprenroll-pricing"))} a month plus a per-enrollment fee, or ${money(usd("joincpr-price"))} flat`],
-      ["Small CPR school, up to 100 registrations a month", "JoinCPR, CPR Enroll, Enrollware entry tier", `Unlimited instructors on JoinCPR and CPR Enroll; Enrollware from ${money(usd("enrollware-pricing"))} adds AHA, Red Cross and HSI eCard integration`],
+      ["Small CPR school, up to 100 registrations a month", "JoinCPR, CPR Enroll, Enrollware entry tier", `JoinCPR has no student limit; Enrollware from ${money(usd("enrollware-pricing"))} adds AHA, Red Cross and HSI eCard integration`],
       ["Busy CPR center, 100 to 200 or more a month", "Enrollware, ClassByte, CPR Enroll Unlimited+", `Flat or tiered pricing that doesn't grow with each student: ${money(usd("classbyte-price"))} (ClassByte), ${money(usd("cprenroll-pricing", 2))} (CPR Enroll Unlimited+), ${money(usd("enrollware-pricing", 1))} to ${money(usd("enrollware-pricing", 3))} (Enrollware)`],
       ["Continuing education catalog", "CourseStorm, Bookwhen", "Catalog pages and group or family tickets; check certificates with the vendor"],
       ["Several programs with payment plans", "Regpack", "Payment plans and native QuickBooks, Xero and Sage sync, billed annually"],
@@ -334,7 +336,10 @@ export default function Page() {
     <p>Plenty of schools don&apos;t need to replace anything. If your registration tool works and the weak point is a slow or confusing website, rebuild the website and link each class to the tool&apos;s booking page. You keep your records and certificates, and students find the right class faster.</p>
 
     <h2 id="data">Data, payments and compliance</h2>
-    <p>Every tool in this guide takes card payments through a processor such as Stripe, Square or PayPal, so card numbers stay with the processor. Course registrations are student records, such as names, contact details, attendance and card numbers. They usually aren&apos;t patient records. If your students are children, ask who books, who signs the terms and who gets the messages. If you also collect health information, such as vaccination records or medical forms, ask each vendor how it stores that data and whether it will sign the agreements your compliance advisor requires.</p>
+    <p>Every tool in this guide takes card payments through a processor such as Stripe, Square or PayPal, so card numbers stay with the processor. Course registrations are student records, such as names, contact details, attendance and card numbers. Whether they count as anything more is a question for your compliance advisor. If your students are children, ask who books, who signs the terms and who gets the messages.
+    </p>
+    <p>
+        If you also collect health information, such as vaccination records or medical forms, ask each vendor how it stores that data and whether it will sign the agreements your compliance advisor requires.</p>
 
     <h2 id="by-role">What to weigh by role</h2>
     <BlogList items={[
@@ -343,6 +348,17 @@ export default function Page() {
       <><strong>Instructors:</strong> how attendance is marked on the day and how fast certificates or cards reach students afterwards.</>,
       <><strong>Whoever runs your ads:</strong> whether the booking happens on your own site, so your ads account can count a paid booking as a conversion.</>,
     ]} />
+
+    <h2 id="by-volume">What each tool costs at 25, 100, 200 and 400 registrations a month</h2>
+    <p>At 25 registrations a month, a flat {money(usd("joincpr-price"))} plan is the cheapest of the five. Tools that charge per registration cost several times more once you pass 200. These are our sums from the prices checked in {checked}, before card processing.</p>
+    <GuideTable caption={`Monthly cost by number of registrations, from published prices checked ${checked}`} headers={["Tool and plan", ...volumes.map(n => `${n} a month`)]} rows={[
+      ["JoinCPR", ...volumes.map(() => money(usd("joincpr-price")))],
+      ["CPR Enroll Standard, school pays the $2 fee", ...volumes.map(n => money(usd("cprenroll-pricing") + n * usd("cprenroll-pricing", 1)))],
+      ["Enrollware", ...volumes.map(n => money(usd("enrollware-pricing", n <= 100 ? 0 : n <= 200 ? 1 : 2)))],
+      ["ClassByte", ...volumes.map(() => money(usd("classbyte-price")))],
+      ["CourseStorm Starter, paid yearly", ...volumes.map(n => money(Math.round(usd("coursestorm-pricing") + n * usd("coursestorm-pricing", 4))))],
+    ]} />
+    <p>CPR Enroll&apos;s Unlimited+ plan is {money(usd("cprenroll-pricing", 2))} a month at any volume. On Standard, the school can pass the $2 fee to students. Price isn&apos;t the whole choice: only some of these tools issue cards, as the comparison table above shows.</p>
 
     <h2 id="three-years">Comparing the cost over three years</h2>
     <p>Add up three years on each side, and count staff time. The arithmetic below uses the published prices checked in {checked}, before card processing.</p>
@@ -363,7 +379,7 @@ export default function Page() {
     <p>A custom booking system is a fixed-price project, agreed in writing before work starts. Our larger builds take {buildWeeks.toLowerCase()} once the scope is agreed, and website and business system builds start at {systemPrice}.
     </p>
     <p>
-        After launch, the database, content editor and Google accounts sit in your name. Ongoing care is optional: our Website Care &amp; SEO Plan, from {carePlan}, covers hosting, maintenance, fixes and support. Without a plan, the site runs on hosting in your own name.</p>
+        The code and accounts, including the database, the content editor and Google, are yours once you&apos;ve paid in full. Ongoing care is optional: our Website Care &amp; SEO Plan, from {carePlan}, covers hosting, maintenance, fixes and support. Without a plan, the site runs on hosting in your own name.</p>
     <p>The questions to settle before a build are the same as for software: how your current students, upcoming classes and past certificates move across, who does that work, and what happens when you want a change later.</p>
 
     <h2 id="before-you-sign">What to ask before you sign</h2>

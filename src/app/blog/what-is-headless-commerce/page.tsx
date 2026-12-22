@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-14",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/what-is-headless-commerce")],
@@ -78,7 +78,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-14",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -115,7 +115,7 @@ const articleSchema = {
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             datePublished: "2026-03-14",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             inLanguage: "en-US",
         },
         {
@@ -269,14 +269,14 @@ export default function WhatIsHeadlessCommercePage() {
                                 <tr><th className="p-4">Measure</th><th className="p-4">Headless (20 stores)</th><th className="p-4">Theme (24 stores)</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Real-user LCP, home page</td><td className="p-4">1.48 s (16 stores with data)</td><td className="p-4">1.45 s (20 stores with data)</td></tr>
+                                <tr><td className="p-4 font-bold">Time for the main part of the home page to show, for real visitors (LCP)</td><td className="p-4">1.48 s (16 stores with data)</td><td className="p-4">1.45 s (20 stores with data)</td></tr>
                                 <tr><td className="p-4 font-bold">Home pages within 2.5 s for real users</td><td className="p-4">16 of 16 with data</td><td className="p-4">19 of 20 with data</td></tr>
                                 <tr><td className="p-4 font-bold">Lighthouse score, home / product</td><td className="p-4">62.5 / 62</td><td className="p-4">72.5 / 65.5</td></tr>
                                 <tr><td className="p-4 font-bold">Lab LCP, home / product</td><td className="p-4">3.5 s / 3.9 s</td><td className="p-4">4.2 s / 4.6 s</td></tr>
                                 <tr><td className="p-4 font-bold">Store&apos;s own JavaScript, home / product</td><td className="p-4">696 KB / 721 KB</td><td className="p-4">439 KB / 477 KB</td></tr>
                                 <tr><td className="p-4 font-bold">Third-party JavaScript, home / product</td><td className="p-4">1,067 KB / 1,056 KB</td><td className="p-4">959 KB / 1,072 KB</td></tr>
                                 <tr><td className="p-4 font-bold">Page weight, home / product</td><td className="p-4">4.8 MB / 3.3 MB</td><td className="p-4">4.8 MB / 4.5 MB</td></tr>
-                                <tr><td className="p-4 font-bold">Product details search engines can read straight away (JSON-LD in the first HTML)</td><td className="p-4">16 of 20</td><td className="p-4">20 of 24</td></tr>
+                                <tr><td className="p-4 font-bold">Product name, price and stock readable by search engines as soon as the page loads (JSON-LD)</td><td className="p-4">16 of 20</td><td className="p-4">20 of 24</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -318,8 +318,8 @@ export default function WhatIsHeadlessCommercePage() {
                                 <tr><th className="p-4">Platform</th><th className="p-4">Who runs the backend</th><th className="p-4">How the storefront connects</th><th className="p-4">What the storefront can reach</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Shopify</td><td className="p-4">Shopify (hosted), including checkout and payments</td><td className="p-4">Storefront API, with Hydrogen (React) or your own stack</td><td className="p-4">Storefront API covers products, collections, prices by country or customer, and carts; check customer accounts, checkout and app extensions before you agree a price</td></tr>
-                                <tr><td className="p-4 font-bold">BigCommerce</td><td className="p-4">BigCommerce (hosted), including checkout and payments</td><td className="p-4">REST and GraphQL Storefront APIs</td><td className="p-4">IDC (June 2024): about 100% of functionality through REST, about 40% through GraphQL. BigCommerce&apos;s docs say the GraphQL Storefront API is read-only for products, and payment handling and storefront tokens need REST</td></tr>
+                                <tr><td className="p-4 font-bold">Shopify</td><td className="p-4">Shopify (hosted), including checkout and payments</td><td className="p-4">Storefront API, with Hydrogen (React) or your own stack</td><td className="p-4">Storefront API covers products, collections, prices by country or customer, and carts; ask whether customer logins, checkout and your apps will work with the new storefront before you agree a price</td></tr>
+                                <tr><td className="p-4 font-bold">BigCommerce</td><td className="p-4">BigCommerce (hosted), including checkout and payments</td><td className="p-4">REST and GraphQL Storefront APIs</td><td className="p-4">IDC (June 2024): one connection type (REST) reaches about 100% of features, the other (GraphQL) about 40%, so ask which one your storefront needs. BigCommerce&apos;s docs say the GraphQL Storefront API is read-only for products, and payment handling and storefront tokens need REST</td></tr>
                                 <tr><td className="p-4 font-bold">Medusa</td><td className="p-4">You: a Node.js application, database and providers</td><td className="p-4">Medusa&apos;s own Store API, often with a Next.js storefront</td><td className="p-4">You own the server, so a missing route is code you write rather than a vendor limit</td></tr>
                             </tbody>
                         </table>
@@ -329,7 +329,7 @@ export default function WhatIsHeadlessCommercePage() {
                         <strong>Shopify.</strong> Your storefront reads products, search and the cart from the Storefront API and then <a href="https://shopify.dev/docs/storefronts/headless/bring-your-own-stack" target="_blank" rel="noopener noreferrer" className="text-cognac underline">hands shoppers to Shopify&apos;s checkout</a>. A second API handles customer sign-in and order history. You can use Hydrogen, Shopify&apos;s own toolkit, or any other framework. Our <Link href="/blog/shopify-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">headless Shopify guide</Link> covers the plans, the costs and the choice between them.
                     </BlogText>
                     <BlogText>
-                        <strong>Medusa.</strong> There&apos;s no license fee for the main software, which is under the MIT open-source license. Some enterprise features now need <a href="https://github.com/medusajs/medusa/blob/develop/ENTERPRISE-LICENSE.md" target="_blank" rel="noopener noreferrer" className="text-cognac underline">a paid agreement</a>, so check that the ones you need are in the free part. You also pay for hosting and a database, and someone has to patch it, back it up and answer when checkout breaks at night.
+                        <strong>Medusa.</strong> There&apos;s no license fee for the main software, which is under <a href="https://github.com/medusajs/medusa/blob/develop/LICENSE" target="_blank" rel="noopener noreferrer" className="text-cognac underline">the MIT open-source license</a>. Some enterprise features now need <a href="https://github.com/medusajs/medusa/blob/develop/ENTERPRISE-LICENSE.md" target="_blank" rel="noopener noreferrer" className="text-cognac underline">a paid agreement</a>, so check that the ones you need are in the free part. You also pay for hosting and a database, and someone has to patch it, back it up and answer when checkout breaks at night.
                     </BlogText>
                     <BlogText>
                         If you&apos;re on a website builder, check <Link href="/blog/which-website-builders-can-go-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">which builders can go headless</Link> first.
@@ -353,7 +353,7 @@ export default function WhatIsHeadlessCommercePage() {
 
                     <h3 id="our-tiers" className="mb-3 mt-8 text-xl font-bold text-charcoal">What we charge for this work</h3>
                                         <BlogText>
-                        We quote headless stores individually, and they usually cost more than our $1,500, $3,500 and $5,000 website packages. Tell us which parts of your store you want to keep and how customers search, sign in and pay. 
+                        We quote headless stores individually, and they usually cost more than our website packages, which start at $1,500, $3,500 and $5,000. Tell us which parts of your store you want to keep and how customers search, sign in and pay. 
                                         </BlogText>
                                         <BlogText>
                                             See the{" "}
@@ -369,7 +369,10 @@ export default function WhatIsHeadlessCommercePage() {
 
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Can AI shopping assistants still find your products?</h3>
                     <BlogText>
-                        On Shopify, yes. Shopify&apos;s docs say <a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify Catalog is the main way</a> AI shopping channels get your product data, and your products qualify if you publish them to the <a href="https://help.shopify.com/en/manual/shopify-catalog/requirements" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Online Store, Hydrogen or Headless channel</a> (read December 23, 2026). AI crawlers may also read your pages directly, so keep each product&apos;s name, price and stock the same in Shopify and on the storefront. In our test, 16 of 20 headless stores had product details search engines could read straight away, against 20 of 24 theme stores.
+                        On Shopify, yes, if your products are published to the right sales channels. Shopify&apos;s docs say <a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify Catalog is the main way</a> AI shopping channels get your product data, and your products qualify if you publish them to the <a href="https://help.shopify.com/en/manual/shopify-catalog/requirements" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Online Store, Hydrogen or Headless channel</a> (read December 23, 2026). AI crawlers may also read your pages directly, so keep each product&apos;s name, price and stock the same in Shopify and on the storefront.
+                    </BlogText>
+                    <BlogText>
+                        In our test, 16 of 20 headless stores had product details search engines could read straight away, against 20 of 24 theme stores.
                     </BlogText>
 
                     <BlogHeader id="decision">Questions to answer before you decide</BlogHeader>

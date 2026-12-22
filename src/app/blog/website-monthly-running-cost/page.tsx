@@ -60,7 +60,7 @@ export default function Page() {
       />
     </section>
     <h2 id="by-type">What does a website cost per month by type?</h2>
-    <p>A small business website costs roughly $12 to $45 a month to run before any care plan, whichever way you build it. What changes is who does the updates and what happens when you outgrow the plan.</p>
+    <p>Most small business websites cost roughly $12 to $45 a month to run before any care plan. Paid plugins and apps are extra. What changes is who does the updates and what happens when you outgrow the plan.</p>
     <GuideTable caption="Website running costs per month by type, before tax" headers={["Type of site", "Monthly cost", "What to know"]} rows={[
       [<a key="s" href={squarespace.source}>Squarespace</a>, "$12 (Basic) or $17 (Core) paid yearly; $19 or $27 paid monthly", "Hosting included. Basic adds a 2% store fee"],
       [<a key="w" href={wix.source}>Wix</a>, "$17 (Light), $29 (Core) or $39 (Business), paid yearly", "Hosting included. Light doesn't take payments"],
@@ -84,12 +84,12 @@ export default function Page() {
     ]} />
     <p>That&apos;s about $20 a month for the website and editor, and about $45 with a database. Each plan includes usage allowances, and going over them costs extra. Vercel Pro, for example, includes {vercelCdn.value} on teams created since September 2026. Check your own traffic against the allowances on <a href={vercelPro.source}>Vercel</a>, <a href={sanityFree.source}>Sanity</a>, <a href={resendFree.source}>Resend</a> and <a href={supabasePro.source}>Supabase</a> before launch.</p>
     <h2>What the under-$50 example assumes</h2>
-    <p>This is a starting figure, and your bill can go higher. It assumes one Vercel deploying seat, one Supabase project on Micro compute covered by its included compute credit, and Sanity and Resend usage within their free allowances. A deploying seat is one person who can publish code changes. Extra deploying seats, larger compute, paid editor seats, email volume and add-ons change the total. Domain renewal, taxes, maintenance, inboxes at your own domain and a separate file-backup service are outside this example. Resend sends the emails from your forms. It isn&apos;t an inbox.</p>
+    <p>This is a starting figure, and your bill can go higher. It assumes one Vercel deploying seat, one Supabase project on its smallest database server, which the plan&apos;s credit pays for, and Sanity and Resend usage within their free allowances. A deploying seat is one person who can publish code changes. Extra deploying seats, larger compute, paid editor seats, email volume and add-ons change the total. Domain renewal, taxes, maintenance, inboxes at your own domain and a separate file-backup service are outside this example. Resend sends the emails from your forms. It isn&apos;t an inbox.</p>
     <p>Backups need a plan of their own. Supabase Pro&apos;s included daily backups cover the database, <a href="https://supabase.com/docs/guides/platform/backups">not files uploaded to Storage</a>. Agree where copies of uploaded files live, how long they are retained and who tests restoring them before treating the hosting bill as the complete operating cost.</p>
-    <p>Some database connections need a fixed network address, called a dedicated IPv4 address. Supabase&apos;s optional <a href={supabaseIpv4.source}>IPv4 add-on</a> adds {supabaseIpv4.value}, {supabaseIpv4.qualifier}.
+    <p>Some tools can only reach your database at a fixed address, called a dedicated IPv4 address. Supabase&apos;s optional <a href={supabaseIpv4.source}>IPv4 add-on</a> adds {supabaseIpv4.value}, {supabaseIpv4.qualifier}.
     </p>
     <p>
-        That makes the Pro plus IPv4 baseline about $29 per month, or about $49 including a separate Vercel Pro subscription. See <Link href="/blog/supabase-vercel-cost">how Supabase and Vercel costs rise with usage</Link> for examples of larger compute, extra projects and traffic. When hosting is included in your maintenance package, count that cost once.</p>
+        That makes Supabase Pro with the add-on about $29 per month, or about $49 including a separate Vercel Pro subscription. See <Link href="/blog/supabase-vercel-cost">how Supabase and Vercel costs rise with usage</Link> for examples of larger compute, extra projects and traffic. When hosting is included in your maintenance package, count that cost once.</p>
     <h2>Why not host on Vercel&apos;s free plan?</h2>
     <p>Vercel&apos;s Hobby plan is {vercelHobby.value}, but only {vercelHobby.qualifier}. A business website is commercial, so it goes on Pro. Our guide to <Link href="/blog/nextjs-hosting-zero-cost">hosting Next.js for free</Link> explains what the free plans allow and when you outgrow them.</p>
     <h2>What do WordPress hosts charge after the first term?</h2>
@@ -100,7 +100,7 @@ export default function Page() {
       ["Hostinger Premium", hoIntro.value, hoRenewal.value, hoIntro.qualifier ?? "", asOf("hostinger-premium-intro")],
     ]} />
     <p>To compare hosts fairly, put the renewal prices side by side and note how long you have to commit to get the first-term rate. These are the hosts&apos; own published prices, and promotions change often, so check <a href={sgIntro.source}>SiteGround</a>, <a href={bhIntro.source}>Bluehost</a> and <a href={hoIntro.source}>Hostinger</a> before you buy. On our maintenance or SEO package, hosting is included, so there is no separate hosting renewal to plan for.</p>
-    <p>Thanks to Randy Hilliard, whose <a href="https://bestreviewguide.co/renewal-price-shock-index-2026/">Renewal Price Shock Index</a> on BestReviewGuide.co pointed us to this gap. His index tracks intro and renewal prices across 29 plans and says openly that the tools it covers are affiliate partners. We checked every hosting price in that table on the host&apos;s own page.</p>
+    <p>Thanks to Randy Hilliard, whose <a href="https://bestreviewguide.co/renewal-price-shock-index-2026/">Renewal Price Shock Index</a> on BestReviewGuide.co pointed us to this gap. His index tracks intro and renewal prices across 29 plans and says openly that the tools it covers are affiliate partners. We checked every price in our own table on the host&apos;s own page.</p>
     <h2>Why we start on Supabase&apos;s free plan</h2>
     <p>We build on Supabase&apos;s Free plan and switch to Pro when the project goes live, so you don&apos;t pay for the database during the build. The Free plan is {supabaseFree.value}, with {supabaseFree.qualifier}.
     </p>
@@ -122,10 +122,10 @@ export default function Page() {
     <p>We fix the build price once you agree the written scope. We price extra features separately and start them only after you approve in writing. Maintenance and advertising management have their own agreed scope and fee. The advertising budget pays for ad placements and is separate from the management fee. Provider subscriptions and usage charges should also be listed separately, with hosting identified as included when it is part of the package.</p>
     <p>For <Link href="/work/a-step-above-medical">A Step Above Medical</Link>, we checked what the proposed stack already included before recommending additional subscriptions. Hassan discussed that budgeting decision in his <a href="https://techbullion.com/16-keys-to-successful-resource-allocation-in-software-projects/">TechBullion contribution on software resource allocation</a>. We run the same check when we scope a <Link href="/services/training-business-websites">training business booking system</Link>.</p>
     <h2 id="pay-monthly">Can you pay for a website monthly?</h2>
-    <p>Yes. Running costs are monthly, and on larger projects you can spread the build too. For a website we take 30 percent to start and 70 percent at launch. Booking systems and portals from $10,000 are paid 30, 40 and 30 percent.
+    <p>Yes. Running costs are monthly, and on larger projects you can spread the build too. For a website we normally take 30 percent to start and 70 percent when the work is delivered. Booking systems and portals from $10,000 are paid 30, 40 and 30 percent.
     </p>
     <p>
-        On projects from $5,000 you can pay 30 percent to start, 20 percent before launch and the other 50 percent in up to six monthly payments after launch, with no interest or extra fee. We hand over the code and hosting project when the last payment is made.</p>
+        On projects from $5,000 you can choose installments instead: 30 percent to start, 20 percent before launch and the other 50 percent in up to six monthly payments after launch, with no interest or extra fee. The code and accounts are yours once the last payment is made.</p>
     <p>If you want one monthly bill after launch, our <Link href="/services/website-maintenance">Website Care & SEO Plan</Link> starts at $500 a month. Hosting is included with our maintenance or SEO plan, so the $20 Vercel line above is already inside it.</p>
     <h2>What isn&apos;t in the monthly bill</h2>
     <p>These are the vendor bills only. Building the site is a separate, one-time cost, covered in <Link href="/blog/how-much-does-a-website-cost">how much a website costs</Link>, and maintenance, SEO and new features are priced separately again. Paid tools you add later, such as a booking system, have their own plans.</p>

@@ -48,7 +48,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-27",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath(`/blog/${postId}`)],
@@ -67,7 +67,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath(`/blog/${postId}`),
             datePublished: "2026-08-27T00:00:00-05:00",
-            dateModified: "2026-12-22T00:00:00-05:00",
+            dateModified: "2026-12-23T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -179,7 +179,7 @@ export default function WordPressPluginSecurity2026Page() {
 
                     <BlogHeader id="am-i-affected">Am I affected?</BlogHeader>
                     <BlogText>
-                        Check these four first, because attackers went after all of them in 2026. A plugin is an add-on that gives your site a feature, such as forms or SEO, and each one has its own author and updates.
+                        Check these four first, because each had a serious flaw or a poisoned download in 2026. A plugin is an add-on that gives your site a feature, such as forms or SEO, and each one has its own author and updates.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -290,7 +290,7 @@ export default function WordPressPluginSecurity2026Page() {
                         </table>
                     </div>
                     <BlogText>
-                        Our reading: a site updated once a month would have stayed open for weeks after each of these fixes. Two cases don&apos;t fit. The paid editions of the miniOrange plugin had no public warning, so a careful owner had nothing to act on. And Rank Math&apos;s own update carried the malware.
+                        Our reading: a site updated once a month could stay open for up to a month after a fix. Two cases don&apos;t fit. The paid editions of the miniOrange plugin had no public warning, so a careful owner had nothing to act on. And Rank Math&apos;s own update carried the malware.
                     </BlogText>
                     <BlogText>
                         An attempt isn&apos;t a break-in, the first real attack may be earlier than the first one reported, and no source we read says how many sites were compromised. The log covers the incidents this page tracked from July to December 2026, not every WordPress flaw that year.
@@ -361,11 +361,11 @@ export default function WordPressPluginSecurity2026Page() {
                     </BlogText>
                     <BlogList
                         items={[
-                            "Obtained an affected copy during the download window and activated it at any time, then or later: Rank Math says to treat the site as compromised. Updating to 3.0.124 alone doesn't complete recovery. Its recommended route is to restore the files and database from a backup made before 15 October at 20:02 UTC, run a security scan, change every password, database credential, API key and set of WordPress salts the site could reach, then install 3.0.124 from your Rank Math account.",
+                            "Obtained an affected copy during the download window and activated it at any time, then or later: Rank Math says to treat the site as compromised. Updating to 3.0.124 alone doesn't complete recovery. Its recommended route is to restore the files and database from a backup made before 15 October at 20:02 UTC, run a security scan, change every password and key the site could reach (including the database login and the secret keys, called salts, in its settings file), then install 3.0.124 from your Rank Math account.",
                             "Installed but never activated: delete the plugin folder, install 3.0.124 from your Rank Math account and run a security scan.",
                             "Downloaded but never installed: Rank Math says there is no sign of compromise from this incident alone.",
-                            "Cleaning by hand instead of restoring: the order matters, because the malware rebuilds its backdoor when someone visits the site. Rank Math says to delete the whole rank-math-pro folder, remove any wp_options entries matching the malicious keys it lists, and block outgoing connections to rank1cdn.com where your host or firewall allows, before looking for anything else. Its procedure then covers other files, accounts, cron jobs and the server, credential changes, and checks that the site stays clean.",
-                            "Signs Rank Math lists: administrator accounts named wpsupport_ followed by random characters or using @wp-mail.net addresses, a fake core file at wp-includes/class-wp-cache-util.php, .htaccess rules that run .cache files as PHP, a system cron entry tagged #ms6v46, and connections to rank1cdn.com.",
+                            "Cleaning by hand instead of restoring: the order matters, because the malware rebuilds its backdoor when someone visits the site. Rank Math says to delete the whole rank-math-pro folder, remove the database settings it lists (a job for your developer), and block outgoing connections to rank1cdn.com where your host or firewall allows, before looking for anything else. Its procedure then covers other files, accounts, cron jobs and the server, credential changes, and checks that the site stays clean.",
+                            "Signs Rank Math lists: administrator accounts named wpsupport_ followed by random characters or using @wp-mail.net addresses, and, for your host to check, a fake core file at wp-includes/class-wp-cache-util.php, .htaccess rules that run .cache files as PHP, a system cron entry tagged #ms6v46, and connections to rank1cdn.com.",
                             "Rank Math says it never sends login or download links by email. Get 3.0.124 by going to rankmath.com yourself, and treat any unsolicited password-reset or download email about this incident as suspect.",
                         ]}
                     />
@@ -412,14 +412,13 @@ export default function WordPressPluginSecurity2026Page() {
                     </BlogText>
                     <BlogText>
                         Because the flaws are in PHP and not in a plugin, they apply to any site whose
-                        server runs an unpatched version, WordPress or not. PHP names Apache&apos;s mod_php setup as the
-                        highest-risk configuration.
+                        server runs an unpatched version, WordPress or not. PHP says one way of running it on Apache servers, called mod_php, is the most at risk. Ask your host if that&apos;s yours.
                     </BlogText>
                     <BlogText>
                         The{" "}
                         <a href="https://www.nsw.gov.au/ministerial-releases/update-on-php-response" target="_blank" rel="noopener noreferrer" className={sourceLink}>NSW Government said</a>{" "}
                         on 22 October that it had temporarily taken some of its websites offline while patches were
-                        applied, and that no agency had reported an information breach. Attackers have tried, and the attempts Sophos saw failed.
+                        applied, and that no agency had reported an information breach. 
                     </BlogText>
                     <BlogText>
                         On 22 October,{" "}
@@ -507,7 +506,10 @@ export default function WordPressPluginSecurity2026Page() {
                             <Link href="/free-audit" className="font-semibold text-orange-300 underline underline-offset-4">
                                 free technical audit
                             </Link>{" "}
-                            scans a URL and reports what it finds, with no signup. It is not a vulnerability scan and it
+                            scans a URL and reports what it finds, with no signup.
+                        </p>
+                        <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
+                            It is not a vulnerability scan and it
                             will not tell you which plugin editions you run, so if security is the question, the honest
                             next step is a look at the actual install rather than a score.
                         </p>

@@ -300,7 +300,10 @@ export default function CloudflareEmDashPage() {
                         </table>
                     </div>
                     <BlogText>
-                        Cloudflare bills for the traffic and computing you use, so a quiet site can be cheap to run. The move costs more than the hosting. Plugins to replace, menus to rebuild and addresses to redirect push that quote up. The old site can stay live until the new one is tested. Afterwards you need someone to install updates and change layouts, so ask for that price too. <Link href="/blog/wordpress-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">What a WordPress migration costs</Link> explains what decides that price. Our own websites start from $1,500 for up to 7 pages, at a fixed price in writing.
+                        Cloudflare bills for the traffic and computing you use, so a quiet site can be cheap to run. The move costs more than the hosting. Plugins to replace, menus to rebuild and addresses to redirect push that quote up. The old site can stay live until the new one is tested.
+                    </BlogText>
+                    <BlogText>
+                        Afterwards you need someone to install updates and change layouts, so ask for that price too. <Link href="/blog/wordpress-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">What a WordPress migration costs</Link> explains what decides that price. Our own websites start from $1,500 for up to 7 pages, at a fixed price in writing.
                     </BlogText>
 
                     <BlogHeader id="should-you-move">Should you move from WordPress?</BlogHeader>
@@ -334,7 +337,10 @@ export default function CloudflareEmDashPage() {
                                 The content came across; the structure around it (comments, menus, page nesting) didn&apos;t. On
                                 December 8, 2026 we converted WordPress&apos;s own theme test export, the file theme reviewers
                                 use because it holds the awkward cases, with EmDash 1.7.1&apos;s command-line importer (a tool a developer runs by typing commands) on its
-                                default settings. All 79 posts and pages, all 37 media files and all 363 category and tag
+                                default settings.
+                            </BlogText>
+                            <BlogText>
+                                All 79 posts and pages, all 37 media files and all 363 category and tag
                                 assignments arrived. The 33 comments, the 70 menu items and the page nesting did not.
                             </BlogText>
                         </div>

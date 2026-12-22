@@ -891,7 +891,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Is it safe to hire a cheap web developer?", answer: "Yes, when the quote is specific. A low price isn't the risk; a vague quote is. A safe quote lists the pages and features, the revision rounds, the support period and the monthly running costs. Send every developer the same brief, and walk away from guaranteed rankings or most of the money upfront." },
       { question: "Is a $500 website worth it?", answer: "It can be, for a small job with a clear scope. In the 12 Fiverr listings we read on 1 December 2026, 11 of the cheapest packages were a single page. In 6 of the 7 regular listings, $500 or less bought at least 5 pages; the seventh offered 4 to 5. Ask what $500 covers on your quote: pages, hosting in your name, revisions, support and monthly costs." },
       { question: "How do I check a web developer's portfolio?", answer: "Ask for three live sites and which part the developer built on each. Open them on your phone, test a form, and run them through PageSpeed Insights. Ask for one built over a year ago: if it's still fast and working, the developer builds things that last." },
-      { question: "Who owns the code when the site is finished?", answer: "You should own the code, the domain and the hosting, and the quote should say so. Register the domain at a registrar you log in to and keep hosting in your name or written into the handover. With us, all of it is yours at handover. Third-party themes and plugins stay under their own licences, so ask whose name each is in." },
+      { question: "Who owns the code when the site is finished?", answer: "You should own the code, the domain and the hosting, and the quote should say so. Register the domain at a registrar you log in to and keep hosting in your name or written into the handover. With us, all of it is yours once you've paid in full. Third-party themes and plugins stay under their own licences, so ask whose name each is in." },
       { question: "What happens if my web developer disappears mid-project?", answer: "If your developer disappears, you can recover only what's in your name. Keep the domain, hosting and an admin login in your own accounts from day one, and pay in stages tied to finished work. Then a new developer can pick up the site instead of starting again." },
       { question: "How do I take over a site from a developer who left?", answer: "Start with the accounts, not the code. Check who holds the domain and, if it's you, ask the registrar for the transfer code. Get into the hosting, take a backup and change every password. Then ask a new developer to audit what's installed, who has access and whose name each licence is in, before anyone changes the site." },
       { question: "How much deposit should I pay a web developer?", answer: "Pay a deposit that covers the start of the work, not the finished site. The rest should fall due only when you can open and check what you're paying for. We charge 30 percent when we start and 70 percent on delivery, so most of the money comes after you can see the finished site." },
@@ -1079,7 +1079,7 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: 'cost',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "How much does a website rebuild cost?", answer: "A website rebuild costs from $1,500 with us for up to 7 pages (Starter), from $3,500 for 8 to 20 pages (Growth) and from $5,000 for larger systems (Scale). It costs more when the strategy, content, applications, data or compliance work grows. The final price is fixed in a signed scope before work starts." },
       { question: "What's the difference between a website rebuild, a redesign and a migration?", answer: "A redesign changes how the site looks and works but keeps the platform. A migration moves the site to a new platform and keeps most of the structure. A rebuild does both: a new platform plus a reworked structure, design or content system. That's why it usually costs the most of the three." },
@@ -1088,10 +1088,10 @@ export const blogPosts: BlogPost[] = [
       { question: "Will I lose my content when I rebuild my website?", answer: "You shouldn't, if a content audit comes first. List every page and decide whether it stays, merges, moves or goes, then check each kept page on the new site before launch. Keep a full export or backup of the old site until the new one is checked, so nothing is lost by accident." },
       { question: "Will I lose my Google rankings when I rebuild my website?", answer: "You can, because a rebuild often changes the templates, URLs and copy at once. Settle the content first, so you can tell what caused any drop. Give every old URL a planned outcome: keep it, redirect it to the closest relevant page, or retire it on purpose. Then watch Search Console after launch." },
       { question: "What happens to my old website while the new one is built?", answer: "Your old site stays live and unchanged until the new one is ready. The only change customers see is the final switch, when the domain points to the new site. Plan that for a quiet time of day or week, and keep the old site available until the new one is checked." },
-      { question: "Who owns the website when the rebuild is finished?", answer: "You should. The domain, hosting, code and content editor should be in your name and handed over at the end, so you're never relying on a developer's account. With us, all of it is yours at handover. Check that the contract says so before you sign." },
+      { question: "Who owns the website when the rebuild is finished?", answer: "You should. The domain, hosting, code and content editor should be in your name and handed over at the end, so you're never relying on a developer's account. With us, all of it is yours once you've paid in full. Check that the contract says so before you sign." },
       { question: "What if the rebuild goes over budget?", answer: "A fixed-price rebuild shouldn't go over budget for the agreed scope. What raises the cost is new work added during the build, such as extra pages or features. Ask for those to be quoted in writing and approved by you before work starts. That's how we handle changes." },
       { question: "Can I rebuild my website myself?", answer: "You can rebuild a small site yourself on a website builder if you can redo the structure, rewrite the content, set up redirects for changed addresses and test every form. The cost is your time and the risk to your search traffic. Hire help when bookings, payments or rankings depend on the site." },
-      { question: "Is it worth rebuilding a website for under $10,000?", answer: "It can be, when the scope is clear. A site without bookings, payments or a portal fits our published tiers, from $1,500 to $5,000 and up. Judge it by what the current site costs you in lost enquiries, staff time and separate tools, and by what the new one will do. Larger applications need a custom scope." },
+      { question: "Is it worth rebuilding a website for under $10,000?", answer: "It can be, when the scope is clear. A site without bookings, payments or a portal fits our published tiers, which start at $1,500, $3,500 and $5,000. Judge it by what the current site costs you in lost enquiries, staff time and separate tools, and by what the new one will do. Larger applications need a custom scope." },
       { question: "How do I know if my rebuild quote is fair?", answer: "Compare quotes line by line on the same scope: strategy, structure, design, content, build, migration, integrations, testing, launch, ownership and support. A higher quote may simply include more work. Call it padded only when you can show the same work priced lower elsewhere." },
       { question: "How often should I rebuild my website?", answer: "There's no set cycle. Rebuild when both the platform and the structure stop meeting what the business needs, and a repair, redesign or migration alone won't fix it. Base the decision on evidence, such as lost enquiries or manual work, not on the site's age." },
       { question: "What platform is cheapest to rebuild on?", answer: "No platform is cheapest for everyone. Compare quotes for the same requirements across build, hosting, licences, maintenance and your own time, over three years. A free or low-cost plan may not allow commercial use or the features you need. Check the terms before you choose." },
@@ -1590,7 +1590,7 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'speed',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "Why is my WooCommerce store slow?", answer: "Usually one or two things: a server that's too small, pages that aren't cached, large photos, too many plugins, or a slow outside service such as shipping or payment. Work out which part is slow first (checkout, add to cart, admin or shop pages), because each has a different cause." },
       { question: "Why is WooCommerce checkout slow?", answer: "Checkout can't be cached, so the server works it out fresh for every shopper. Changing an address or shipping method makes it work out shipping and tax again, and placing the order waits for the payment provider. Check that shipping Debug mode is off, then time each request in your browser's Network panel to see which one is slow." },
@@ -1720,7 +1720,7 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: 'cost',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "How much do Shopify apps cost per month?", answer: "From nothing to a few hundred dollars a month per app. Entry prices on December 5, 2026: Gorgias Starter $10, Judge.me Awesome $15, Smile Essential $15, Okendo $19 for up to 200 orders, PageFly Builder from $24, Vitals Starter $29.99, Loox Convert $49.99, and Recharge Starter $149 plus 1.5% and 20 cents per transaction. Some apps, such as Attentive, don't publish a price." },
       { question: "How do I calculate my Shopify app bill?", answer: "List every app you pay for and its plan, then add the usage charges: percentages of subscription sales, per-transaction fees, extra tickets, order blocks and per-message rates. The calculator on this page does the sum from prices checked on December 5, 2026. Compare the total with your real Shopify bill and card statements." },
@@ -2017,7 +2017,7 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'security',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "Is WordPress secure?", answer: "Yes, if you keep it and its plugins updated. WordPress itself is patched often, and its security releases install themselves on sites that allow automatic background updates. Most of the risk sits in plugins that haven't been updated. In five 2026 incidents with a reported attack date, attacks began 0 to 24 days after the fix or warning, and within six days in four of them." },
       { question: "How do I check my WordPress plugins for vulnerabilities?", answer: "List every plugin with its version (Tools, Site Health, Info), and the edition for paid ones. Look each one up in the Wordfence, Patchstack or WPScan database. Then update, delete plugins you don't use, and keep a backup you have restored once. A clean result only means nobody has reported a flaw in that database." },
@@ -2027,7 +2027,7 @@ export const blogPosts: BlogPost[] = [
       { question: "If my plugin is patched, why did my site still get attacked?", answer: "A fix only protects sites that have installed it, and it doesn't undo a break-in that came first. Check for PHP files you don't recognise in your uploads folder and administrator accounts you didn't create." },
       { question: "Is WordPress less secure than a custom-coded site?", answer: "Not by itself. Any software gets flaws, and what protects you is how fast the fix reaches your site. Many plugins from different authors mean more to watch. A custom site has its own parts to watch: Next.js, which we build on, also needed an urgent fix in August 2026." },
       { question: "Why did vulnerability scanners report vulnerable WordPress sites as safe?", answer: "The miniOrange login plugin comes in seven editions with separate version numbers, and the public warnings covered only the free one. Until 18 August 2026 no vulnerability database listed the six paid editions, so scanners reported them as clean." },
-      { question: "How fast should a critical vulnerability be patched?", answer: "The same day if you can, and within a few days at most. In four of the five dated 2026 incidents we logged, attacks began within six days of the fix, and Elementor Pro was attacked the day its fix came out." },
+      { question: "How fast should a critical vulnerability be patched?", answer: "As soon as you can, ideally the same day. In four of the five dated 2026 incidents we logged, attacks began within six days of the fix, and Elementor Pro was attacked the day its fix came out." },
       { question: "What should I do if I run the miniOrange SAML plugin?", answer: "Check your edition as well as your version. On the free edition, run 5.4.7 or later. On a paid edition, compare your version with the list miniOrange supplied on 18 August 2026 and upload the fix by hand if the dashboard offers nothing. Then look for administrator accounts and logins you don't recognise." }
     ]
   },
@@ -2306,7 +2306,7 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: 'sales',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "What is headless commerce in simple terms?", answer: "The shop your customers see is one application, and your products, carts and orders run on another system, such as Shopify. APIs pass information between the two. You can design the front however you like, but you also have to look after it." },
       { question: "What are the benefits of headless commerce?", answer: "Design freedom, one set of products across a website, an app and shop screens, a separate editor for content, and more control over how pages load. Each one has a cost, mainly a second application to update, test and pay for." },

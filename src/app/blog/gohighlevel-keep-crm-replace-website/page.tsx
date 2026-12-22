@@ -313,7 +313,10 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader id="cost">What does it cost?</BlogHeader>
                     <BlogText>
-                        Our price starts at $1,500 for a small site of up to seven pages with one form that sends leads into HighLevel. That size takes 1 to 2 weeks. More pages, forms and connections add to it, and the price is fixed in writing before we start. You pay 30% to start and 70% at the end, and the code and accounts are yours once you&apos;ve paid in full. See <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our prices</Link> or <Link href="/services/gohighlevel" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our HighLevel service</Link>.
+                        Our price starts at $1,500 for a small site of up to seven pages with one form that sends leads into HighLevel. That size takes 1 to 2 weeks. More pages, forms and connections add to it, and the price is fixed in writing before we start.
+                    </BlogText>
+                    <BlogText>
+                        You pay 30% to start and 70% at the end, and the code and accounts are yours once you&apos;ve paid in full. See <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our prices</Link> or <Link href="/services/gohighlevel" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our HighLevel service</Link>.
                     </BlogText>
 
                     <BlogText>

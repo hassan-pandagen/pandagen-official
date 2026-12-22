@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-25",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/woocommerce-too-slow")],
@@ -80,7 +80,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath(`/blog/${postId}`),
             datePublished: "2026-03-25",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -116,7 +116,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-03-25",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -155,7 +155,7 @@ export default function WooCommerceTooSlowPage() {
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             A slow WooCommerce store usually has one or two causes you can find. Checkout, add to cart, the
                             admin area and the shop pages each slow down for different reasons, so start with the part
-                            that&apos;s slow. Check order storage, shipping Debug mode and extra carts first. In our test
+                            that&apos;s slow. Check order storage and shipping Debug mode first. In our test
                             store, saving every order twice and leaving Debug mode on each added a quarter of a second or more.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
@@ -196,7 +196,10 @@ export default function WooCommerceTooSlowPage() {
                         </table>
                     </div>
                     <BlogText>
-                        In <a href="#test-store" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our own test store</a>, saving every order twice added about 330 ms to each order, and shipping Debug mode nearly doubled the wait for a slow shipping rate. Both are quick settings to change, but try them on a staging copy (a private test copy of your store) first. Back up first, change one setting, then time it again. In our experience <a href="#options" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">repairing the store</a> comes before replacing it. Ask your host about the last row, and a developer about the other four. Send them your row from the table and ask them to time it with <a href="#time-it" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the steps below</a>.
+                        In <a href="#test-store" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our own test store</a>, saving every order twice added about 330 ms to each order, and shipping Debug mode nearly doubled the wait for a slow shipping rate. Both are quick settings to change, but try them on a staging copy (a private test copy of your store) first. Back up first, change one setting, then time it again. In our experience <a href="#options" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">repairing the store</a> comes before replacing it.
+                    </BlogText>
+                    <BlogText>
+                        Ask your host about the last row, and a developer about the other four. Send them your row from the table and ask them to time it with <a href="#time-it" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the steps below</a>.
                     </BlogText>
 
                     <ArticleContents />
@@ -339,7 +342,10 @@ export default function WooCommerceTooSlowPage() {
 
                     <BlogHeader id="test-store">What we measured on a WooCommerce test store</BlogHeader>
                     <BlogText>
-                        In our test store, saving every order twice added about 330 ms to a one-item order, and shipping Debug mode nearly doubled the wait for a slow shipping rate. We built the store on December 7, 2026 and timed the requests above, changing one setting at a time. It ran WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.3, MariaDB 10.11 and the
+                        In our test store, saving every order twice added about 330 ms to a one-item order, and shipping Debug mode nearly doubled the wait for a slow shipping rate.
+                    </BlogText>
+                    <BlogText>
+                        We built the store on December 7, 2026 and timed the requests above, changing one setting at a time. It ran WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.3, MariaDB 10.11 and the
                         Storefront theme in Docker on one laptop, with a guest buyer paying by Cash on delivery.
                     </BlogText>
                     <BlogText>
@@ -466,8 +472,8 @@ export default function WooCommerceTooSlowPage() {
                                 <tr><th className="p-4">Layer</th><th className="p-4">What to inspect</th><th className="p-4">Evidence before changing it</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Hosting</td><td className="p-4">Workers, CPU, memory, storage, database latency and region</td><td className="p-4">Resource graphs, queueing and server traces</td></tr>
-                                <tr><td className="p-4 font-bold">Caching</td><td className="p-4">Saved copies of pages, database results (object cache) and files, in the browser and on a CDN</td><td className="p-4">Cache headers, hit rates and bypass reasons</td></tr>
+                                <tr><td className="p-4 font-bold">Hosting</td><td className="p-4">How many visitors the server handles at once, how much power and memory it has, and how far it is from your customers</td><td className="p-4">Resource graphs, queueing and server traces</td></tr>
+                                <tr><td className="p-4 font-bold">Caching</td><td className="p-4">Saved copies of pages, database results (object cache) and files, in the browser and on a CDN</td><td className="p-4">Whether pages come from a saved copy, and why some don&apos;t</td></tr>
                                 <tr><td className="p-4 font-bold">Extensions</td><td className="p-4">Queries, hooks, assets, scheduled work and remote calls</td><td className="p-4">Profile with controlled enable and disable tests</td></tr>
                                 <tr><td className="p-4 font-bold">Theme and builder</td><td className="p-4">Number of page elements (DOM size), CSS, JavaScript, fonts and template work</td><td className="p-4">Coverage, trace and rendered comparison</td></tr>
                                 <tr><td className="p-4 font-bold">Media</td><td className="p-4">Dimensions, formats, variants, eager loading and CDN delivery</td><td className="p-4">Request waterfall and visual quality checks</td></tr>
@@ -479,7 +485,7 @@ export default function WooCommerceTooSlowPage() {
                     </div>
 
                     <BlogText>
-                        Two of them are easy to miss.
+                        Two more things are easy to miss.
                     </BlogText>
                     <BlogText>
                         <strong>The cart script.</strong> Many themes put a small cart in the header of every page. Where they do, WooCommerce also loads a script that asks the server for the latest cart, even on your About page, and page caching can&apos;t remove that request.
@@ -568,7 +574,7 @@ export default function WooCommerceTooSlowPage() {
 
                     <BlogHeader id="terms">What we charge</BlogHeader>
                     <BlogText>
-                        Our websites start at $1,500, $3,500 and $5,000, paid 30 percent at the start and 70 percent at launch, and there&apos;s no minimum project size. The code and accounts are yours once you&apos;ve paid in full. Not sure which row you&apos;re in? Send us your address for a free written check before you pay for any work.
+                        Our websites start at $1,500, $3,500 and $5,000, paid 30 percent at the start and 70 percent when the work is delivered. A smaller repair is quoted on its own; there&apos;s no minimum project size. The code and accounts are yours once you&apos;ve paid in full. Not sure which row you&apos;re in? Send us your address for a free written check before you pay for any work.
                     </BlogText>
                     <BlogText>
                         Where we agree a speed target, your quote names the pages and the score, and each page has to pass three times on phone and desktop. It&apos;s a test score, so it doesn&apos;t guarantee rankings or sales. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> lists what each package includes.

@@ -144,7 +144,7 @@ export const stackGuidePosts: StackGuidePost[] = [
   },
   {
     ...byline, id: "website-monthly-running-cost", title: "How Much Does a Website Cost per Month? Our Stack Runs Under $50",
-    date: "Oct 8", published: "2026-10-08", lastModified: "2026-12-22", eyebrow: "Pricing / Monthly running costs",
+    date: "Oct 8", published: "2026-10-08", lastModified: "2026-12-23", eyebrow: "Pricing / Monthly running costs",
     excerpt: `A custom website with a content editor costs about $20 a month to run on our stack, or about $45 with a database and sign-in. Prices as of ${asOf("vercel-pro-price")}.`,
     category: "Pricing", readTime: "8 min", illustrationType: "hosting", cardStat: "$45", cardStatLabel: "A month for hosting, editor, email and database",
     faqs: [
@@ -191,7 +191,7 @@ export const stackGuidePosts: StackGuidePost[] = [
     // 19 Nov 2026, Imran: a technical piece, so Hassan is the author and Imran the reviewer.
     ...byline, reviewer: "Imran", id: "supabase-vercel-cost", title: "Supabase and Vercel: What They Cost as You Grow, and When to Choose Something Else",
     metaTitle: "Supabase and Vercel Pricing 2026: What You Pay as You Grow",
-    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-22", eyebrow: "Pricing / Supabase and Vercel costs",
+    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-23", eyebrow: "Pricing / Supabase and Vercel costs",
     excerpt: "Supabase Pro is $25 a month and Vercel Pro $20. Compare Free, Pro and Team limits, work out your bill in the calculator and see what to move first.",
     category: "Pricing", readTime: "10 min", illustrationType: "hosting", cardStat: "$45", cardStatLabel: "A month for a small live app on Supabase and Vercel",
     faqs: [
@@ -200,7 +200,7 @@ export const stackGuidePosts: StackGuidePost[] = [
       { question: "Is Supabase free for a real business?", answer: `No, treat the Free plan as a place to build. It pauses a project after one week without activity and stops at a 500 MB database. A live business app should budget ${supabasePro.value.replace("from ", "")} for Pro.` },
       { question: "Can I run a business site on Vercel's free plan?", answer: `No. Vercel limits Hobby to personal, non-commercial use, so a business site needs Pro at ${vercelPro.value}. Our guide "Is Vercel free?" explains what Hobby allows.` },
       { question: "What's the cheapest way to host a Next.js app?", answer: "Cloudflare Workers from $5 a month, or a server you rent and manage yourself from $4 a month at DigitalOcean. The saving is real only if someone on the team can maintain it." },
-      { question: "Will I be locked in to Supabase?", answer: "The database is standard Postgres and the software is open source, so you can export your data or host it yourself. Logins, file storage and security rules take the most work to move." },
+      { question: "Will I be locked in to Supabase?", answer: "The database is Postgres, which many other companies also host, and Supabase's code is public, so you can export your data or host it yourself. Logins, file storage and security rules take the most work to move." },
       { question: "When does it stop making sense?", answer: "When a year of savings would pay for the move and for whoever looks after the new setup. Get a quote for the move, then compare it with twelve months of the difference. At about $45 a month there is little to save." },
     ],
   },
@@ -212,7 +212,7 @@ export const stackGuidePosts: StackGuidePost[] = [
     metaTitle: "Class Registration Software: 8 Tools Compared",
     // 3 Dec 2026, owner: Discover-graded title used for link previews only; H1 and title tag unchanged.
     socialTitle: "Which Class Registration Software Issues CPR Cards? 8 Tools Checked",
-    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-22", eyebrow: "Booking / Training schools",
+    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-23", eyebrow: "Booking / Training schools",
     excerpt: "Compare eight class registration tools with a custom booking system. See vendor prices, how fees work and which features training schools should test.",
     category: "Guide", readTime: "19 min", illustrationType: "cost", cardStat: "9 options", cardStatLabel: "Eight tools and a custom build, prices checked on each vendor's site",
     faqs: [

@@ -361,7 +361,10 @@ export default function AgenticBrowsingPage() {
                         A Step Above Medical went from 1 of 2 on its old WordPress site to 3 of 3 after a rebuild. The PageSpeed Insights mobile report from 19 November 2026 shows Agentic
                         Browsing at 3/3, with Performance 94, Accessibility 100, Best Practices 100 and SEO 100. Real-user
                         Core Web Vitals for the site passed: Largest Contentful Paint 1.7 s, Interaction to Next Paint
-                        70 ms and Cumulative Layout Shift 0. The home page passed all three checks again on
+                        70 ms and Cumulative Layout Shift 0.
+                    </BlogText>
+                    <BlogText>
+                        The home page passed all three checks again on
                         23 December 2026 (Lighthouse 13.9.0). The screenshot below is the 19 November report.
                     </BlogText>
                     <BlogText>
@@ -400,7 +403,10 @@ export default function AgenticBrowsingPage() {
                         WebMCP is a proposed browser feature that lets a site offer ready-made actions to an AI assistant, such as "book a class", so it doesn&apos;t have to guess from the page. It&apos;s still a trial: sites have to register with Chrome to use it. If you haven&apos;t, PageSpeed skips the three WebMCP checks and your score doesn&apos;t drop.
                     </BlogText>
                     <BlogText>
-                        Most sites can leave it for now. If you have a booking or quote form, it&apos;s worth one question to your developer: Chrome lets a plain HTML form become a tool <a href="https://developer.chrome.com/docs/ai/webmcp/declarative-api" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">by adding a name and a description to it</a> (read 23 December 2026). If a plugin builds the form, ask its maker. It isn&apos;t the same as the Model Context Protocol (MCP), which connects AI apps to outside tools. Our <Link href="/blog/aeo-web-performance-glossary" className="text-cognac hover:underline font-medium">AEO and web performance glossary</Link> defines the other terms used here.
+                        Most sites can leave it for now. If you have a booking or quote form, it&apos;s worth one question to your developer: Chrome lets a plain HTML form become a tool <a href="https://developer.chrome.com/docs/ai/webmcp/declarative-api" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">by adding a name and a description to it</a> (read 23 December 2026). If a plugin builds the form, ask its maker.
+                    </BlogText>
+                    <BlogText>
+                        It isn&apos;t the same as the Model Context Protocol (MCP), which connects AI apps to outside tools. Our <Link href="/blog/aeo-web-performance-glossary" className="text-cognac hover:underline font-medium">AEO and web performance glossary</Link> defines the other terms used here.
                     </BlogText>
 
                     <div className="my-6 rounded-r-xl border-l-4 border-cognac bg-stone-50 p-6">
