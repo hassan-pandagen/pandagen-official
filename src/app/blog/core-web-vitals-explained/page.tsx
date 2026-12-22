@@ -1,19 +1,18 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { Activity, CheckCircle2, Gauge, MousePointerClick } from "@/components/ui/EditorialIcons";
+
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
-const PageSpeedAnimation = dynamicImport(() => import("@/components/blog/PageSpeedAnimation"));
 const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
 
 const postId = "core-web-vitals-explained";
@@ -43,7 +42,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-06",
-        modifiedTime: "2026-10-29",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/core-web-vitals-explained")],
@@ -65,7 +64,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/core-web-vitals-explained"),
             datePublished: "2026-05-06",
-            dateModified: "2026-10-29",
+            dateModified: "2026-12-22",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -85,8 +84,8 @@ const articleSchema = {
                 { "@type": "Thing", name: "Website migration", sameAs: ["https://en.wikipedia.org/wiki/Data_migration"] },
                 { "@type": "Thing", name: "Search engine optimization", sameAs: ["https://en.wikipedia.org/wiki/Search_engine_optimization"] },
             ],
-            wordCount: 2189,
-            timeRequired: "PT11M",
+            wordCount: 1150,
+            timeRequired: "PT6M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             keywords: ["Core Web Vitals", "LCP", "INP", "CLS", "PageSpeed Insights"],
             citation: [
@@ -123,8 +122,6 @@ const articleSchema = {
     ],
 };
 
-const sourceLinkClass = "font-medium text-cognac underline underline-offset-4 hover:text-charcoal";
-const inlineLinkClass = "font-medium text-cognac hover:underline";
 
 export default function CoreWebVitalsExplainedPage() {
     return (
@@ -151,13 +148,13 @@ export default function CoreWebVitalsExplainedPage() {
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
                             Core Web Vitals Explained: A <span className="italic text-cognac">2026 Business Guide</span>
                         </h1>
-                        <p className="text-lg leading-relaxed text-stone-600">
-                            Make the main content load promptly, controls respond quickly and the page stay still while
-                            people use it. LCP, INP and CLS measure those three jobs. Our recommendation: fix the
-                            problems real visitors encounter before chasing a perfect lab score.
+                        <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
+                            Core Web Vitals are three Google measurements of how a page feels to real visitors: how fast the main content
+                            appears (LCP), how quickly the page reacts (INP) and whether things jump around (CLS). Good means 2.5 seconds,
+                            200 milliseconds and 0.1. Google uses them in ranking, but a pass doesn&apos;t guarantee a better position.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Reviewed October 29, 2026 against current Google Search Central, Search Console, and web.dev guidance.
+                            Checked December 22, 2026 against Google&apos;s own guidance.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -170,349 +167,122 @@ export default function CoreWebVitalsExplainedPage() {
                         role="Co-founder and Lead Engineer"
                         bio="Hassan leads PandaCodeGen's engineering work on performance-sensitive website migrations and custom builds."
                         postId="core-web-vitals-explained" published="2026-05-06"
-                        readTime="11 min read"
+                        readTime="6 min read"
                     />
 
+
+                    <BlogHeader id="start-here">Failed Core Web Vitals? Start here</BlogHeader>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Open <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">PageSpeed Insights</a>, enter the page address and read the top section, &quot;Discover what your real users are experiencing&quot;.</li>
+                        <li>Check whether it says <strong>This URL</strong> or <strong>Origin</strong>. Origin means the result covers your whole site, so the page you tested may not be the one with the problem.</li>
+                        <li>See which of the three measurements is red or orange, on mobile first.</li>
+                        <li>Use the table below to find the likely cause, and fix one thing.</li>
+                        <li>Wait. The report covers the last 28 days, so old visits keep counting for weeks. <a href="#still-failing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Already fixed it and still failing?</a></li>
+                    </ol>
                     <BlogText>
-                        Two people on Reddit in 2026, in their own words: a site owner whose clicks stalled at the bottom of page one, and an SEO asking whether chasing Core Web Vitals is worth it for a small site. Each quote links to the original thread so you can read the full discussion.
+                        If there&apos;s no real-visitor section, Google doesn&apos;t have enough Chrome visits to show for that page. That isn&apos;t a fail.
                     </BlogText>
 
-                    <BlogQuote>
-                        Total impressions: ~57,000{" "}<br />Total clicks: ~1,270{" "}<br />Average CTR: 2.2%{" "}<br />Average position: 8.6{" "}<br />…{" "}<br />Clicks are stuck at ~40/day despite high impressions{" "}<br />CTR dropped from ~14% (brand queries only) to ~1.2% as non-brand impressions grew
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/Big_University_6035 · r/SEO · Apr 19, 2026 · 25 upvotes, 35 comments · <a href="https://www.reddit.com/r/SEO/comments/1sq96ph/started_a_project_site_on_march_8_50k_impressions/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <BlogQuote>
-                        My client is obsessed with CWV and I can&apos;t say I&apos;m too convinced. Yes - compress images, minify CSS/JS and try your best to remove unused JavaScript (place at the footer etc etc) - but my overall point - is the juice worth the squeeze especially in 2026? … I&apos;d rather place the Tech towards entity-relationship improvements over improving load speed for 0.002 seconds for a skinny site of 200 URLs that gets like 200 visits a day.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/concisehacker · r/TechSEO · Jun 26, 2026 · 28 upvotes, 41 comments · <a href="https://www.reddit.com/r/TechSEO/comments/1uftl8x/thoughts_about_core_web_vitals_in_2026/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <div className="my-10">
-                        <PageSpeedAnimation />
-                    </div>
-
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">The answer in one minute</h2>
-                        <BlogList
-                            items={[
-                                "Largest Contentful Paint (LCP) measures loading performance.",
-                                "Interaction to Next Paint (INP) measures responsiveness across user interactions.",
-                                "Cumulative Layout Shift (CLS) measures unexpected visual movement.",
-                                "Google recommends good field values of LCP of 2.5 seconds or less, INP of 200 milliseconds or less, and CLS of 0.1 or less, each assessed at the 75th percentile of real page loads.",
-                                "Our priority: fix slow loading, delayed interactions and layout shifts on the pages customers actually use.",
-                                "Use field data to understand real visitors and lab data to reproduce and debug specific problems.",
-                            ]}
-                        />
-                    </section>
-
-                    <BlogHeader>What the three Core Web Vitals measure</BlogHeader>
-                    <BlogText>
-                        Google describes Core Web Vitals as metrics for real-world loading performance, interactivity,
-                        and visual stability. The published thresholds are experience targets, not promises about a
-                        search position or a sale. For each metric, the goal is to meet the &quot;good&quot; threshold
-                        at the <BlogHighlight>75th percentile of page loads</BlogHighlight>, assessed separately for
-                        mobile and desktop field data.
-                    </BlogText>
-
+                    <BlogHeader id="metrics">What do LCP, INP and CLS mean?</BlogHeader>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[680px] border-collapse text-left text-sm">
+                        <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr>
-                                    <th className="p-4">Metric</th>
-                                    <th className="p-4">What it measures</th>
-                                    <th className="p-4">Good</th>
-                                    <th className="p-4">Needs improvement</th>
-                                    <th className="p-4">Poor</th>
-                                </tr>
+                                <tr><th scope="col" className="p-4">Measurement</th><th scope="col" className="p-4">In plain words</th><th scope="col" className="p-4">Good</th><th scope="col" className="p-4">Poor</th><th scope="col" className="p-4">Common causes</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr>
-                                    <td className="p-4 font-bold">LCP{" "}<br /><span className="font-normal text-stone-500">Largest Contentful Paint</span></td>
-                                    <td className="p-4">How long until the largest element in the viewport renders. Usually your hero image or headline.</td>
-                                    <td className="p-4">2.5s or less</td>
-                                    <td className="p-4">over 2.5s to 4.0s</td>
-                                    <td className="p-4">over 4.0s</td>
-                                </tr>
-                                <tr>
-                                    <td className="p-4 font-bold">INP{" "}<br /><span className="font-normal text-stone-500">Interaction to Next Paint</span></td>
-                                    <td className="p-4">How long the page takes to visibly respond to a user interaction, across the whole visit.</td>
-                                    <td className="p-4">200ms or less</td>
-                                    <td className="p-4">over 200ms to 500ms</td>
-                                    <td className="p-4">over 500ms</td>
-                                </tr>
-                                <tr>
-                                    <td className="p-4 font-bold">CLS{" "}<br /><span className="font-normal text-stone-500">Cumulative Layout Shift</span></td>
-                                    <td className="p-4">The largest burst of unexpected layout shifts across the page&apos;s lifecycle, including after initial load.</td>
-                                    <td className="p-4">0.1 or less</td>
-                                    <td className="p-4">over 0.1 to 0.25</td>
-                                    <td className="p-4">over 0.25</td>
-                                </tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">LCP, Largest Contentful Paint</th><td className="p-4 align-top">How long until the biggest image or block of text appears</td><td className="p-4 align-top">2.5 seconds or less</td><td className="p-4 align-top">Over 4 seconds</td><td className="p-4 align-top">Slow hosting, a huge or late-loading main image, scripts that hold up the page</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">INP, Interaction to Next Paint</th><td className="p-4 align-top">How long the page takes to react when someone taps, clicks or types</td><td className="p-4 align-top">200 ms or less</td><td className="p-4 align-top">Over 500 ms</td><td className="p-4 align-top">Too much JavaScript: chat, tracking, popups, heavy themes</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">CLS, Cumulative Layout Shift</th><td className="p-4 align-top">How much the page jumps while someone is using it</td><td className="p-4 align-top">0.1 or less</td><td className="p-4 align-top">Over 0.25</td><td className="p-4 align-top">Images with no set size, banners that push content down, late-loading fonts</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Thresholds are Google&apos;s published values; see the primary sources at the end of this article.
-                        You are assessed at the 75th percentile of real page loads, separately for mobile and desktop, so
-                        a page can pass in a lab test and still fail in the field. When all three have enough data, each must be good to pass. PageSpeed Insights makes an
-                        exception when INP has too few samples: good LCP and CLS can still produce a pass.
-                        If LCP or CLS lacks enough data, it cannot make an assessment. Missing data is not a failure.
+                        Anything between good and poor is marked &quot;needs improvement&quot;. To pass, at least 75% of visits must be good, counted separately for mobile and desktop. <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google explains the 75% rule here</a>. INP replaced an older measurement, First Input Delay, in March 2024, so skip any guide that still talks about FID.
                     </BlogText>
 
-                    <div className="my-8 grid gap-4">
-                        {[
-                            {
-                                icon: Gauge,
-                                metric: "LCP",
-                                name: "Largest Contentful Paint",
-                                target: "Good: 2.5 seconds or less",
-                                meaning: "How long it takes the largest image or text block in the viewport to render. Common contributors include slow server response, late-discovered hero media, render-blocking resources, and client-side rendering.",
-                            },
-                            {
-                                icon: MousePointerClick,
-                                metric: "INP",
-                                name: "Interaction to Next Paint",
-                                target: "Good: 200 milliseconds or less",
-                                meaning: "How responsive the page is across a visitor's interactions. Long main-thread tasks, excessive JavaScript, expensive event handlers, and complex rendering can delay feedback.",
-                            },
-                            {
-                                icon: Activity,
-                                metric: "CLS",
-                                name: "Cumulative Layout Shift",
-                                target: "Good: 0.1 or less",
-                                meaning: "How much content moves unexpectedly while a visitor uses the page. Images without reserved dimensions, injected banners, late font changes, and dynamic content are common causes.",
-                            },
-                        ].map(({ icon: Icon, metric, name, target, meaning }) => (
-                            <div key={metric} className="rounded-xl border border-stone-200 bg-stone-50 p-6">
-                                <div className="mb-3 flex items-center gap-3">
-                                    <Icon className="h-10 w-10 shrink-0 text-cognac" />
-                                    <h3 className="text-xl font-bold text-charcoal">
-                                        {metric}: {name}
-                                    </h3>
-                                </div>
-                                <p className="mb-2 font-semibold text-cognac">{target}</p>
-                                <p className="leading-relaxed text-stone-700">{meaning}</p>
-                            </div>
-                        ))}
-                    </div>
-
+                    <BlogHeader id="field-and-lab">Why do two tests give different answers?</BlogHeader>
                     <BlogText>
-                        FCP, TBT, Speed Index, and TTFB may also appear in performance tools, but they are not the
-                        three Core Web Vitals. They can still help diagnosis. For example, Total Blocking Time is a
-                        useful lab signal for main-thread work, but it is not a substitute for field INP. Our{" "}
-                        <Link href="/blog/how-to-achieve-100-pagespeed" className={inlineLinkClass}>guide to improving a PageSpeed score</Link>{" "}
-                        walks through those lab diagnostics in the order the tooling reports them.
+                        PageSpeed Insights shows two things on one page. The top part comes from real Chrome visitors, a data set Google calls the Chrome User Experience Report, or CrUX. The score out of 100 comes from Lighthouse, Google&apos;s testing tool, which loads the page once on a simulated slow phone.
                     </BlogText>
-
-                    <BlogHeader>Field data and lab data answer different questions</BlogHeader>
                     <BlogText>
-                        PageSpeed Insights can show two kinds of evidence. Chrome User Experience Report data describes
-                        eligible real-user experiences over a rolling period. Lighthouse runs a controlled lab test
-                        with a particular device and network profile. A route may look good in one view and poor in
-                        the other because the visitor population, geography, cache state, device, consent state,
-                        third-party scripts, and test timing differ.
+                        Core Web Vitals use the first one. The score doesn&apos;t count towards a pass.
                     </BlogText>
-
-                    <div className="my-8 overflow-hidden rounded-xl border border-stone-200">
-                        <div className="grid bg-stone-100 text-sm font-bold text-charcoal sm:grid-cols-3">
-                            <div className="p-4">Evidence</div>
-                            <div className="p-4">Best use</div>
-                            <div className="p-4">Important limit</div>
-                        </div>
-                        {[
-                            ["CrUX field data", "Understand eligible Chrome users over time", "May be unavailable or aggregated when a URL lacks enough data"],
-                            ["Your own RUM", "Segment actual visitors, routes, releases, and journeys", "Requires sound collection, consent, definitions, and QA"],
-                            ["Lighthouse lab data", "Reproduce and debug a controlled page state", "One run is not a population or a business outcome"],
-                            ["Search Console CWV report", "Find groups of URLs with similar field issues", "Grouped status does not identify every implementation cause"],
-                        ].map(([evidence, use, limit]) => (
-                            <div key={evidence} className="grid border-t border-stone-200 text-sm sm:grid-cols-3">
-                                <div className="p-4 font-semibold text-charcoal">{evidence}</div>
-                                <div className="p-4 text-stone-700">{use}</div>
-                                <div className="p-4 text-stone-700">{limit}</div>
-                            </div>
-                        ))}
-                    </div>
-
+                    <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">How far apart can they be? We checked 26 stores</h3>
                     <BlogText>
-                        If PageSpeed Insights says there is not enough real-user data, do not relabel the Lighthouse
-                        score as a field result. Record the exact URL, the test time, the device profile, the consent state and the release you tested. Repeat lab tests to reduce one-run noise, then add real-user monitoring if
-                        the decision warrants it.
+                        In December 2026 we tested the home pages of 42 live Shopify stores on the Dawn and Horizon themes, three times each on mobile. &quot;Failed&quot; below means the main content took longer than 2.5 seconds to appear. Google had real-visitor data for 26 of those pages.
                     </BlogText>
-
-                    <BlogQuote>
-                        Field data and lab data answer different questions. Comparing them like they answer the same one is the most common mistake here.
-                    </BlogQuote>
-
-                    <BlogHeader id="still-relevant">Are Core Web Vitals still relevant in 2026?</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Yes, and less powerfully than most SEO advice implies. Google still publishes them, still
-                            reports them in Search Console, and still describes good page experience as helpful for
-                            Search. What it has never published is a weighting, and its own guidance says there is no
-                            single page-experience signal and that relevance remains important.
-                        </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Main content within 2.5 seconds?</th><th scope="col" className="p-4">Stores</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Failed the lab test</th><td className="p-4 align-top">22 of 26</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Passed with real visitors</th><td className="p-4 align-top">24 of 26</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Failed the lab test but passed with real visitors</strong></th><td className="p-4 align-top"><strong>20 of 26</strong></td></tr>
+                            </tbody>
+                        </table>
                     </div>
                     <BlogText>
-                        Our recommendation is to fix poor field results on important pages first. A slow checkout or
-                        a button that moves under someone's finger deserves attention. Once those pages perform well
-                        for real visitors, weigh the next speed improvement against better content, navigation and
-                        clearer buying information. Chasing a perfect lab score should earn its place in that queue.
-                    </BlogText>
-                    <BlogText>
-                        Two things have genuinely changed since the metrics launched, and both argue for treating them
-                        as live rather than settled. <strong>INP replaced First Input Delay in March 2024</strong>, so
-                        a guide still using FID as the current Core Web Vital is out of date. And the
-                        set is explicitly versioned: Google has changed the metrics before and has said it will again,
-                        which is a reason to re-read the thresholds each year rather than to memorise them once.
+                        The middle result was 3.8 seconds in the lab and 1.4 seconds for real visitors. These are established stores on two Shopify themes, so your site may look different. The point is simple: if you only looked at the lab result, you could spend money fixing something your customers don&apos;t feel. Use real-visitor data to decide whether there&apos;s a problem, and the lab test to find its cause.
                     </BlogText>
 
-                    <BlogHeader>What Core Web Vitals mean for SEO</BlogHeader>
+                    <BlogHeader id="seo">Do Core Web Vitals affect SEO?</BlogHeader>
                     <BlogText>
-                        Google uses Core Web Vitals in its ranking systems alongside other signals. Treat them as part
-                        of a useful, relevant page: the answer has to satisfy the search, and the page has to work well
-                        when someone arrives. A passing score alone does not secure a top position.
+                        Yes. Google says Core Web Vitals are <a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className="text-cognac underline">used by its ranking systems</a>. It also says good results don&apos;t guarantee a top position, and it has never said how much they count.
                     </BlogText>
                     <BlogText>
-                        To evaluate a search effect, annotate releases and compare Search Console performance by page,
-                        query, country, and device. Check crawling, indexing, content, links, demand, seasonality, and
-                        algorithm updates alongside performance. Even then, an uncontrolled before-and-after
-                        comparison shows association more readily than causation.
-                    </BlogText>
-                    <BlogText>
-                        <Link href="/blog/how-website-speed-affects-seo" className={inlineLinkClass}>How website speed affects SEO</Link>{" "}
-                        goes further into what that relationship does and does not support, and{" "}
-                        <Link href="/blog/why-competitor-outranks-you" className={inlineLinkClass}>why a competitor outranks you</Link>{" "}
-                        covers the other factors to rule out before attributing a gap to performance.
+                        So fix poor results on pages that matter, then go back to improving the content. If two pages answer a question equally well, speed may help. It won&apos;t rescue a page that doesn&apos;t answer the question. <Link href="/blog/how-website-speed-affects-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How website speed affects SEO</Link> goes further.
                     </BlogText>
 
-                    <BlogHeader>What Core Web Vitals mean for revenue</BlogHeader>
+                    <BlogHeader id="still-relevant">Should a small site worry about them?</BlogHeader>
                     <BlogText>
-                        Faster and more responsive experiences can support visitor journeys, and published case studies
-                        can provide hypotheses. They are not a universal conversion formula. A percentage reported by
-                        one retailer cannot be multiplied by another company&apos;s revenue without matching traffic
-                        quality, funnel, device mix, market, implementation, and measurement design.
+                        Only about the pages that bring in customers. Fix red results where people buy, book or get in touch. A slow booking page can cost you customers whatever it does for Google. If those pages are already good, moving from 2.1 to 1.8 seconds is, in our view, rarely the best use of your week.
                     </BlogText>
                     <BlogText>
-                        Build a property-specific business case instead:
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Choose the affected journey: landing page to lead, product view to checkout, or another defined funnel.",
-                            "Record sessions, conversion definitions, order or lead value, margin, and device mix for a dated baseline.",
-                            "Segment performance by route, device, geography, and visitor state instead of relying on a site-wide average.",
-                            "Track releases and concurrent marketing, pricing, content, and checkout changes.",
-                            "Compare the result after enough data accumulates and report uncertainty, not just the most favorable number.",
-                        ]}
-                    />
-                    <BlogText>
-                        This method can reveal whether poor experience is concentrated in a commercially important
-                        path. It can also show that another problem, such as weak intent match or checkout friction,
-                        deserves priority. Both are useful outcomes.
+                        There&apos;s no reliable figure for how much money better scores bring in. Compare your own enquiries or sales for a few weeks before and after a fix, and remember that ads, prices and seasons change too.
                     </BlogText>
 
-                    <BlogHeader>Why a site can fail after an optimization</BlogHeader>
-                    <BlogText>
-                        A performance project may improve a lab score without immediately changing the field
-                        assessment. Field data needs new eligible visits to replace older observations. The affected
-                        URL group may also include templates or states the team did not test. Consent tools, chat,
-                        advertising tags, personalization, apps, plugins, and experiments can change the experience
-                        after the initial page load.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Confirm whether the failing evidence is URL-level or origin-level field data.",
-                            "Reproduce the problem on the affected template, device class, and consent state.",
-                            "Identify the actual LCP element, slow interaction, or layout-shift source.",
-                            "Test production behavior, including third parties and logged-in or cart states where relevant.",
-                            "Ship the smallest safe fix, monitor errors, and wait for the relevant field window before declaring success.",
-                        ]}
-                    />
-                    <BlogText>
-                        For a worked example of that sequence on one platform, see{" "}
-                        <Link href="/blog/how-to-fix-slow-wordpress" className={inlineLinkClass}>the evidence-led method for fixing a slow WordPress site</Link>.
-                    </BlogText>
-
-                    <BlogHeader>Does the website platform set a fixed ceiling?</BlogHeader>
-                    <BlogText>
-                        No credible audit should assign Wix, Squarespace, WordPress, Shopify, Webflow, GoHighLevel, or
-                        Next.js one universal PageSpeed range. Sites on the same platform can differ because their
-                        templates, media, apps, plugins, scripts, data, infrastructure, and visitor populations differ.
-                        A custom build can provide more control, but it can also perform poorly when implemented or
-                        operated badly.
-                    </BlogText>
-                    <BlogText>
-                        What each platform does give you is a recognizable set of places to look first. We keep a
-                        diagnostic guide per platform:{" "}
-                        <Link href="/blog/wix-too-slow" className={inlineLinkClass}>diagnosing a slow Wix site</Link>,{" "}
-                        <Link href="/blog/squarespace-too-slow" className={inlineLinkClass}>diagnosing a slow Squarespace site</Link>,{" "}
-                        <Link href="/blog/woocommerce-too-slow" className={inlineLinkClass}>diagnosing WooCommerce performance</Link>,{" "}
-                        <Link href="/blog/shopify-dawn-theme-slow" className={inlineLinkClass}>diagnosing a slow Dawn theme</Link>,{" "}
-                        <Link href="/blog/divi-theme-slow" className={inlineLinkClass}>how the Divi theme affects page speed</Link> and{" "}
-                        <Link href="/blog/gohighlevel-website-speed" className={inlineLinkClass}>GoHighLevel website speed</Link>.
-                    </BlogText>
-                    <BlogText>
-                        Optimize in place when the important problems are removable at acceptable cost. Consider a
-                        migration when the current system prevents required changes, the recurring workaround cost is
-                        material, or the business also needs a safer content model, clearer ownership, or deeper
-                        integration. The decision should follow a route and dependency audit, not a generic score table.
-                        Our <Link href="/services/wordpress-migration" className={inlineLinkClass}>WordPress migration service</Link>{" "}
-                        sets out what that audit covers when the outcome is a move, and the{" "}
-                        <Link href="/pricing" className={inlineLinkClass}>pricing page</Link> lists what each tier includes.
-                    </BlogText>
-
-                    <BlogHeader>A defensible performance acceptance test</BlogHeader>
-                    <BlogText>
-                        PandaCodeGen targets 90 or higher Lighthouse performance when the accepted proposal names the
-                        representative pages, mobile and desktop profiles, test environment, and remedy. We use three
-                        passing runs per agreed page and profile before handoff. That is a delivery test, not a promise
-                        that field Core Web Vitals, rankings, or revenue will move by a fixed amount.
-                    </BlogText>
-                    <div className="my-8 rounded-xl border border-stone-200 bg-stone-50 p-6">
-                        <h3 className="mb-4 text-xl font-bold text-charcoal">Put these details in the SOW</h3>
-                        <BlogList
-                            items={[
-                                "The exact representative URLs and page states.",
-                                "Mobile and desktop profiles plus the tool and version.",
-                                "Consent, authentication, test data, geography, and third-party conditions.",
-                                "The number of runs and how the accepted result is calculated.",
-                                "Exclusions, monitoring period, defect remedy, and change-control process.",
-                            ]}
-                        />
+                    <BlogHeader id="still-failing">You fixed it and it still fails. Why?</BlogHeader>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Check</th><th scope="col" className="p-4">What to do</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Has it been 28 days?</th><td className="p-4 align-top">Wait until the old visits have dropped out</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Is the result for the page or the whole site?</th><td className="p-4 align-top">If it&apos;s Origin, look for slower pages elsewhere</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Did you test on your own phone and Wi-Fi?</th><td className="p-4 align-top">Your visitors may have slower ones. Test on mobile data</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Is the cookie banner or chat still loading?</th><td className="p-4 align-top">Test as a first-time visitor in a private window</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Did you fix the right part?</th><td className="p-4 align-top">PageSpeed Insights names the element behind LCP. Check that it changed</td></tr>
+                            </tbody>
+                        </table>
                     </div>
-
-                    <BlogHeader>Primary sources used for this guide</BlogHeader>
                     <BlogText>
-                        These links are the controlling references for the definitions and thresholds in this article:
+                        Search Console&apos;s <a href="https://support.google.com/webmasters/answer/9205520" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Core Web Vitals report</a> groups similar pages together, so one slow template can mark many pages as failing. Fix the template once.
                     </BlogText>
-                    <ul className="my-6 list-disc space-y-3 pl-6 text-stone-700">
-                        <li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Google Search Central: Core Web Vitals and search results</a></li>
-                        <li><a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Google Search Central: page experience guidance</a></li>
-                        <li><a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Google: PageSpeed assessment, missing INP data and the 28-day window</a></li>
-                        <li><a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>web.dev: Web Vitals definitions and measurement</a></li>
-                        <li><a href="https://web.dev/articles/lab-and-field-data-differences" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>web.dev: why lab and field data differ</a></li>
-                        <li><a href="https://support.google.com/webmasters/answer/9205520" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Google Search Console: Core Web Vitals report</a></li>
-                    </ul>
+                    <BlogText>
+                        If nothing has moved after a full 28 days, run the lab test again on the same page. If the lab result improved and the real one didn&apos;t, look at what only real visitors get: ads, chat, consent banners and slower phones.
+                    </BlogText>
 
-                    <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
-                        <h2 className="mb-3 font-serif text-3xl">Book a call with the founders</h2>
-                        <p className="mb-6 leading-relaxed text-stone-300">
-                            We will review representative routes, field and lab evidence, third-party dependencies,
-                            search-sensitive URLs, and operating constraints. You will get a scoped recommendation to
-                            optimize, migrate, or leave the current platform in place.
+                    <BlogHeader id="platform">Do you need a new website to pass?</BlogHeader>
+                    <BlogText>
+                        Usually not. Start with the main image, unused apps and plugins, and third-party scripts. <Link href="/blog/how-to-speed-up-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How to speed up your website</Link> gives the order we use, and there are separate guides for <Link href="/blog/how-to-fix-slow-wordpress" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress</Link>, <Link href="/blog/shopify-store-speed-optimization" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify</Link> and <Link href="/blog/wix-too-slow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wix</Link>.
+                    </BlogText>
+                    <BlogText>
+                        A rebuild makes sense when the theme or platform won&apos;t let you remove what&apos;s slow, and you have other reasons to change as well. Our <Link href="/services/wordpress-migration" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration page</Link> explains how we decide.
+                    </BlogText>
+
+                    <div className="mt-14 rounded-2xl bg-charcoal p-8 text-white">
+                        <h2 className="mb-3 font-serif text-3xl">Not sure what&apos;s slowing your page?</h2>
+                        <p className="mb-6 text-stone-300">
+                            Run the free audit on the page that matters most. It shows the main problems on screen, or you can ask a
+                            founder to review up to three public pages by email.
                         </p>
-                        <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white transition-colors hover:bg-cognac/90">
-                            Book a 15-min call <ArrowRight className="h-4 w-4" />
-                        </CalModalButton>
-                    </section>
-
-                    <section className="my-10">
-                        <h2 className="mb-3 text-xl font-bold text-charcoal">Related reading</h2>
-                        <p className="leading-relaxed text-stone-700">
-                            For the practical follow-on work, read{" "}
-                            <Link href="/blog/how-to-speed-up-your-website" className={inlineLinkClass}>how to speed up a website</Link>,
-                            which starts by finding the part of the page that causes the wait.
-                        </p>
-                    </section>
+                        <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal transition-colors hover:bg-stone-100">
+                            Check a page free <ArrowRight className="h-4 w-4" />
+                        </Link>
+                    </div>
 
                     {postFAQs.length > 0 && <BlogFaq faqs={postFAQs} />}
                     <TopicUpLink postId={postId} />

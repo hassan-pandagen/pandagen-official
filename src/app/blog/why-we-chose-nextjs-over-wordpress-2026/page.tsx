@@ -1,14 +1,14 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { Blocks, Database, Gauge, ShieldCheck } from "@/components/ui/EditorialIcons";
+
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-04",
-        modifiedTime: "2026-10-29",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/why-we-chose-nextjs-over-wordpress-2026")],
@@ -70,7 +70,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/why-we-chose-nextjs-over-wordpress-2026"),
             description,
             datePublished: "2026-03-04",
-            dateModified: "2026-10-29",
+            dateModified: "2026-12-22",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -90,7 +90,7 @@ const articleSchema = {
                 { "@type": "Thing", name: "Content management system", sameAs: ["https://en.wikipedia.org/wiki/Content_management_system"] },
                 { "@type": "Thing", name: "Website migration", sameAs: ["https://en.wikipedia.org/wiki/Data_migration"] },
             ],
-            timeRequired: "PT9M",
+            timeRequired: "PT7M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: sources.map((source) => ({ "@type": "CreativeWork", ...source })),
         },
@@ -133,251 +133,120 @@ export default function WhyWeChooseNextJsPage() {
                             Why We Choose Next.js <span className="italic text-cognac">for Some WordPress Migrations</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            PandaCodeGen builds Next.js websites and migrates existing sites onto them. We choose
-                            Next.js when a client needs a deliberately engineered presentation layer and can own its
-                            operating model. We do not treat WordPress as automatically slow, insecure or wrong.
+                            We choose Next.js when a site has to do something WordPress and its plugins struggle with, or
+                            when it still breaks after a proper repair. We suggest staying on WordPress when your team likes the editor
+                            and the site does its job. WordPress is a ready-made system for managing a website. Next.js is a
+                            toolkit developers use to build one, usually with a separate editor added.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Reviewed against current primary documentation on October 8, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">
+                            Checked December 22, 2026. We build on both, so either answer can be right for you.
+                        </p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="why-we-chose-nextjs-over-wordpress-2026" />
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="why-we-chose-nextjs-over-wordpress-2026" published="2026-03-04" readTime="9 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="why-we-chose-nextjs-over-wordpress-2026" published="2026-03-04" readTime="7 min read" />
 
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">The honest reason</h2>
-                        <p className="mb-4 leading-relaxed text-stone-700">
-                            We moved for engineering control over how pages are rendered and delivered, not because
-                            WordPress is bad at what it does. That distinction matters, because the second framing
-                            would make this a recommendation and the first makes it a fit decision. Four things
-                            followed from it, and each one cost us something in exchange. A build here starts at $1,500 at a fixed price, has no minimum project size, and the code is yours at the end.
-                        </p>
-                        <BlogList
-                            items={[
-                                "Next.js gives our engineering team explicit rendering, caching, component and integration choices.",
-                                "WordPress gives a team a familiar editor and a broad managed ecosystem, which is a real advantage when nobody wants to learn a new publishing workflow.",
-                                "Neither platform guarantees performance, security, SEO, low cost or ownership by itself.",
-                                "We recommend migration only when measured requirements remain blocked after realistic WordPress repairs.",
-                            ]}
-                        />
-                    </section>
 
-                    <div className="my-8 grid gap-4 sm:grid-cols-4">
-                        {[
-                            { icon: Gauge, title: "Delivery", body: "Rendering and caching chosen per route and data need." },
-                            { icon: Database, title: "Editing", body: "A governed CMS selected for the content workflow." },
-                            { icon: ShieldCheck, title: "Security", body: "A smaller intentional surface, still requiring updates." },
-                            { icon: Blocks, title: "Ownership", body: "Repository, accounts, data and licenses defined in writing." },
-                        ].map(({ icon: Icon, title: cardTitle, body }) => (
-                            <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                <Icon className="mb-3 h-11 w-11 text-cognac" />
-                                <h3 className="mb-2 font-bold text-charcoal">{cardTitle}</h3>
-                                <p className="text-sm leading-relaxed text-stone-600">{body}</p>
-                            </div>
-                        ))}
+                    <BlogHeader id="compare">WordPress or Next.js: side by side</BlogHeader>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4"></th><th scope="col" className="p-4">WordPress</th><th scope="col" className="p-4">Next.js with an editor</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Editing pages</th><td className="p-4 align-top">Familiar, with layouts you can change yourself</td><td className="p-4 align-top">You edit set fields. New layouts may need a developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Adding a feature</th><td className="p-4 align-top">Install a plugin, often the same day</td><td className="p-4 align-top">A developer builds or connects it</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Speed</th><td className="p-4 align-top">Depends on theme, plugins and hosting</td><td className="p-4 align-top">Depends on how well it&apos;s built. The developer chooses what each page loads</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Updates</th><td className="p-4 align-top">WordPress, theme and plugins, often every month</td><td className="p-4 align-top">Framework and packages, done by a developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Security</th><td className="p-4 align-top">More plugins mean more to keep patched</td><td className="p-4 align-top">No plugins on the site, but logins, code and hosting still need protecting</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Finding help</th><td className="p-4 align-top">Easy. Many people know it</td><td className="p-4 align-top">You need someone who knows Next.js</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Cost</th><td className="p-4 align-top">Lower to start. Plugins and upkeep add up</td><td className="p-4 align-top">More to build. Often few monthly bills</td></tr>
+                            </tbody>
+                        </table>
                     </div>
-
-                    <BlogHeader id="what-changed">What changed our platform decision</BlogHeader>
                     <BlogText>
-                        Our choice came from recurring requirements: tighter control over rendered output, reusable
-                        design systems, route-specific data loading, integration work and a cleaner handoff for
-                        revenue-generating sites. That is our delivery preference, not proof that every WordPress
-                        property should migrate. We do not attribute any single client&apos;s ranking movement or
-                        hosting bill to the platform on its own, because a rebuild usually changes content, structure
-                        and hosting at the same time and no one of those can be isolated after the fact. The
-                        feature-by-feature comparison behind that preference is in{" "}
-                        <Link href="/blog/wordpress-vs-nextjs" className="text-cognac hover:underline">WordPress compared with Next.js</Link>.
+                        Neither is faster, safer or better for Google just because of its name. The <Link href="/blog/wordpress-vs-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">full WordPress and Next.js comparison</Link> goes through each row.
                     </BlogText>
 
-                    <BlogHeader id="performance">Speed depends on the build, not the platform name</BlogHeader>
+                    <BlogHeader id="when-wordpress-fits">Stay on WordPress if</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Your team publishes often and knows the editor.</li>
+                        <li>Someone reliable already handles updates and backups.</li>
+                        <li>The site is fast enough, or a repair would make it so. Start with <Link href="/blog/how-to-fix-slow-wordpress" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how to fix a slow WordPress site</Link>.</li>
+                        <li>The plugins you use do exactly what you need.</li>
+                        <li>You need a fix this month, not a project.</li>
+                    </ul>
                     <BlogText>
-                        Next.js supports server and client components plus multiple caching and revalidation patterns.
-                        Those tools can help an experienced team send less work and control data freshness. They can
-                        also be implemented poorly. WordPress speed comes down to the hosting, the caching, the theme, the plugins,
-                        content, media, database work and third parties. Measure representative routes with field data
-                        where available and repeated lab tests before naming the cause. Our method for the WordPress
-                        side is in{" "}
-                        <Link href="/blog/how-to-fix-slow-wordpress" className="text-cognac hover:underline">diagnosing a slow WordPress site</Link>, and
-                        the metrics themselves are explained in{" "}
-                        <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline">Core Web Vitals explained</Link>.
-                    </BlogText>
-                    <InsightBox variant="info" label="Why there are no platform score ranges here">
-                        We do not publish a <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> score range for either platform. A score belongs to a specific
-                        page, build, hosting setup and test condition rather than to the platform name, so a range
-                        quoted without that context tells you nothing about what your own site would score. Test your
-                        representative routes yourself and compare them against themselves over time. Our agreed pages are tested against a 90+ Lighthouse handover target on phone and desktop,
-                        with three recorded runs under the conditions in the written scope. It is a lab target, not a field-performance or ranking guarantee.
-                    </InsightBox>
-
-                    <BlogQuote>
-                        We choose Next.js when a client needs a deliberately engineered presentation layer, and can own what that requires afterward.
-                    </BlogQuote>
-
-                    <BlogHeader id="hosting">Hosting and lifecycle cost</BlogHeader>
-                    <BlogText>
-                        Build the comparison from current invoices and equivalent requirements. WordPress cost can
-                        include hosting, backups, security, premium extensions, maintenance and support. A Next.js
-                        system can include build, runtime, bandwidth, image processing, database, CMS, email, monitoring
-                        and engineering. Vercel&apos;s Hobby plan is intended for personal, non-commercial use under its
-                        current terms, so it is not a universal free-business-hosting promise. We set out a full
-                        input-by-input model in{" "}
-                        <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="text-cognac hover:underline">the three-year platform cost comparison</Link>, and
-                        our own tiers sit on the{" "}
-                        <Link href="/pricing" className="text-cognac hover:underline">pricing page</Link>.
+                        We build and repair WordPress sites too, so this isn&apos;t a consolation prize. In our judgment, one or two of these is often reason enough to stay.
                     </BlogText>
 
-                    <BlogHeader id="security">Plugins, packages and security</BlogHeader>
+                    <BlogHeader id="when-nextjs-fits">Consider Next.js if</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>You need bookings, quotes, accounts or tools that no plugin handles well.</li>
+                        <li>Updates keep breaking the site, even after someone has cleaned it up.</li>
+                        <li>You run several sites or apps from the same content.</li>
+                        <li>Speed matters to your ads or sales, and the theme and plugins can&apos;t be trimmed any further.</li>
+                        <li>You have a developer, or a care plan, to look after it.</li>
+                    </ul>
                     <BlogText>
-                        A current example is{' '}
-                        <a href="https://wordpress.org/news/2026/10/wordpress-7-1-4/" className="text-cognac hover:underline">WordPress 7.1.4, released on 28 October 2026</a>:
-                        its security fixes concern core, not just plugins. Our Next.js and Sanity builds remove the
-                        WordPress runtime from that site, while framework packages, CMS integrations and access controls
-                        remain our maintenance responsibility. See the{' '}
-                        <Link href="/blog/wordpress-plugin-security-2026#wordpress-7-1-4" className="text-cognac hover:underline">dated update and patching checklist</Link>.
-                    </BlogText>
-                    <BlogText>
-                        Moving off WordPress relocated our dependency risk rather than removing it. Our{" "}
-                        <Link href="/blog/wordpress-ai-security-risk-2026" className="text-cognac hover:underline">review of WordPress AI plugin security</Link>{" "}
-                        works through the runtime side of that, and it applies the same standard to the stack we run
-                        now: a custom build still carries packages, a build pipeline and service providers, and
-                        somebody still has to own patching. How fast that patch lands matters as much as whether one
-                        exists, which{" "}
-                        <Link href="/blog/wordpress-plugin-security-2026" className="text-cognac hover:underline">our account of a 2026 WordPress plugin flaw</Link>{" "}
-                        measures on both stacks.
-                    </BlogText>
-                    <BlogText>
-                        WordPress advises keeping software current, limiting access, using trusted sources, backups and
-                        defense in depth. Plugin risk depends on the installed software, versions, configuration and
-                        maintenance. A Next.js application still uses framework and package dependencies, provider
-                        services, secrets and custom code. Our goal is a smaller, intentional dependency and privilege
-                        surface, not a vulnerability-free or maintenance-free system. The same inventory has a
-                        performance dimension, which we cover in{" "}
-                        <Link href="/blog/how-to-fix-slow-wordpress" className="text-cognac hover:underline">how plugins affect front-end performance</Link>.
+                        We&apos;d put the last one first. A custom site without someone to maintain it becomes a problem later.
                     </BlogText>
 
+                    <BlogHeader id="trade-offs">What we gave up by leaving WordPress</BlogHeader>
                     <BlogText>
-                        One argument gets made in our favour that we will not use, because on our own stack it is not
-                        true. You will read that a Next.js site has <strong>no exposed database and no admin URL to
-                        attack</strong>: no <code className="rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">/wp-admin</code>{" "}
-                        to brute-force. The first half is fair: there is no PHP plugin runtime and no database sitting
-                        behind the web tier where a plugin can reach it.
+                        Next.js lets us decide what each page loads, so a visitor doesn&apos;t download code for features that page doesn&apos;t use. It cost us some things too:
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Quick plugins.</strong> A feature that took ten minutes to install can take a day to build.</li>
+                        <li><strong>Layout freedom for editors.</strong> Clients change text, photos and prices easily, but a new kind of section is usually our job.</li>
+                        <li><strong>A large pool of helpers.</strong> Fewer people can step in at short notice, so clear handover notes matter more.</li>
+                        <li><strong>One login.</strong> Hosting, code and content sit in separate accounts.</li>
+                    </ul>
+                    <BlogText>
+                        For the sites we rebuild, we think that&apos;s a fair trade. For a blog or a simple company site, it often isn&apos;t.
                     </BlogText>
                     <BlogText>
-                        The second half is wrong for any site with a CMS, which is most of them. We run Sanity, so
-                        there is an admin: it is Sanity Studio, reached with real credentials, and it holds the content
-                        for the site. There are also API tokens, a Git repository, a deploy pipeline that can push code
-                        to production, and a hosting account. <strong>The attack surface moved. It did not
-                        disappear</strong>, and in some ways it got more interesting, because a leaked deploy token is
-                        a worse afternoon than a leaked editor password. If someone selling you a rebuild tells you the
-                        new site cannot be attacked, they are describing a diagram rather than a system, and the
-                        honest question to ask them is where the admin went, not whether it exists.
-                    </BlogText>
-
-                    <BlogHeader id="editing">Will editors miss WordPress?</BlogHeader>
-                    <BlogText>
-                        Some will, especially when their workflow depends on WordPress themes, blocks and plugins.
-                        Others prefer a structured CMS with constrained fields and preview. Sanity&apos;s current Visual
-                        Editing documentation supports live preview and direct editing from the rendered page. The
-                        correct choice depends on roles, approvals, localization, media, publishing volume, preview,
-                        portability and training.
+                        If you later leave us, you aren&apos;t starting again. The accounts are yours, the custom work is yours once it&apos;s paid for, and any developer who knows Next.js can take it over.
                     </BlogText>
 
-                    <BlogHeader id="ownership">Ownership is a contract question</BlogHeader>
+                    <BlogHeader id="security">Is Next.js more secure?</BlogHeader>
                     <BlogText>
-                        A framework does not decide who owns deliverables. Our standard position is that client content
-                        remains client property; custom deliverables transfer after full payment under the signed
-                        agreement; PandaCodeGen retains reusable tools and pre-existing code; and third-party
-                        components keep their original licenses. Client-controlled domains, repositories, hosting and
-                        business accounts can be established when agreed. We walk through what to check in your own
-                        arrangement in{" "}
-                        <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline">do you own your website</Link>.
+                        It removes some risks and leaves others. There are no WordPress plugins to patch, which is where many WordPress problems start. But the admin area hasn&apos;t gone away. It&apos;s now the content editor, the code repository (where the site&apos;s code is stored) and the hosting account, and each needs strong passwords and two-step sign-in. A leaked hosting key can be more serious than one editor&apos;s password.
+                    </BlogText>
+                    <BlogText>
+                        Be wary of anyone who says a custom site can&apos;t be hacked. Ask them who applies updates and how quickly. Our <Link href="/blog/wordpress-plugin-security-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress plugin security report</Link> shows why speed matters.
                     </BlogText>
 
-                    <BlogHeader id="first-party-example">What we can say about MyCustomPatches</BlogHeader>
+                    <BlogHeader id="hosting">What does each cost over time?</BlogHeader>
                     <BlogText>
-                        {/* 8 Oct 2026: "We do not hold a dated record of that confirmation" reversed. case-study-facts.json holds the delivery figure as an owner-approved project record dated 21 July 2026, the same underclaim fixed on /services on 15 Sep. */}
-                        The owner of MyCustomPatches, an independent client, confirmed on July 21, 2026 that the move took about 22 days. The project included 13 templates, quote forms and artwork uploads. You can see how we kept the old site running while we tested its replacement on the{" "}
-                        <Link href="/work/mycustompatches" className="text-cognac hover:underline">MyCustomPatches project page</Link>.
+                        With WordPress, count hosting, paid plugins, updates and repairs. With Next.js, count the build, hosting, the content editor and a developer&apos;s time. A small Next.js site we build usually runs on Vercel Pro at about $20 a month, in the client&apos;s own account, before the domain. The <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">three-year cost comparison</Link> puts both side by side.
+                    </BlogText>
+                    <BlogText>
+                        Our websites start at $1,500 on either one. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> has the details, and <Link href="/blog/wordpress-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration cost</Link> covers moving an existing site.
                     </BlogText>
 
-                    <BlogHeader id="when-wordpress-fits">When WordPress is still the right choice</BlogHeader>
+                    <BlogHeader id="first-party-example">What a real move looked like</BlogHeader>
                     <BlogText>
-                        Five conditions, and any one of them is usually enough to stay. The strongest is the third: an organization with reliable WordPress operations and someone who owns updates already has the thing most migrations are really bought to fix. Adding engineering responsibility without enough business value in return is not an upgrade.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "The team relies on mature WordPress editing, theme or extension workflows.",
-                            "Once repaired, the site you have is fast enough, secure enough, and connects to what it needs to.",
-                            "The organization has reliable WordPress operations and update ownership.",
-                            "A custom application would add engineering responsibility without enough business value.",
-                            "The budget or deadline supports a focused improvement but not a controlled migration.",
-                        ]}
-                    />
-
-                    <BlogHeader id="when-nextjs-fits">When we consider Next.js</BlogHeader>
-                    <BlogText>
-                        Consider, not recommend. These five conditions describe requirements that survived realistic repair, not preferences about tooling. The last one is the gate that decides most engagements: the client has to be able to own the target providers, the maintenance, the security and the release process afterwards.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "The design system and rendered output need deliberate engineering control.",
-                            "Integrations or application behavior exceed the current theme and extension model.",
-                            "A separate structured content workflow fits the editors and governance.",
-                            "The site is still slow or still breaking after you have genuinely tried to fix it.",
-                            "The client can own the target providers, maintenance, security and release process.",
-                        ]}
-                    />
-                    <BlogText>
-                        Requirements in the second line usually become{" "}
-                        <Link href="/services/custom-engineering" className="text-cognac hover:underline">custom engineering</Link>{" "}
-                        rather than another extension. If someone else will build it,{" "}
-                        <Link href="/blog/top-nextjs-agencies-2026" className="text-cognac hover:underline">our disclosed list of Next.js agencies</Link>{" "}
-                        sets out what to verify. For the broader replacement question, see{" "}
-                        <Link href="/blog/cloudflare-emdash-wordpress-replacement" className="text-cognac hover:underline">how Cloudflare&apos;s EmDash compares as a WordPress replacement</Link>.
+                        MyCustomPatches, an independent client, moved from WordPress to Next.js in about 22 days. The job had 13 page templates, quote forms and customer artwork uploads. The old site stayed live while the new one was tested. A larger site or slower feedback would take longer. The <Link href="/work/mycustompatches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">project page</Link> shows what we built.
                     </BlogText>
 
-                    <BlogHeader id="seo">What happens to SEO during migration?</BlogHeader>
+                    <BlogHeader id="seo">Will you lose Google rankings if you switch?</BlogHeader>
                     <BlogText>
-                        A platform move can create search risk when URLs, rendered content, status codes, internal links,
-                        canonicals, metadata or crawl controls change. Google recommends careful planning, relevant
-                        redirects, updated links and canonicals, sitemaps and monitoring. Keep valuable URLs stable
-                        where practical and preserve a rollback path. No agency controls crawling, indexing, rankings,
-                        traffic or recovery timing. We answer the question people usually ask next in{" "}
-                        <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline">will migrating hurt my SEO</Link>.
+                        Possibly, and no one can promise otherwise. Keep page addresses the same or redirect each old one to its new page, and bring the useful content across. Then watch Search Console page by page for several weeks, so you can tell a brief dip from a lasting drop. <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Will migrating hurt my SEO?</Link> explains each step, and <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how to migrate WordPress to Next.js</Link> is the technical version. If you&apos;d like us to do it, see our <Link href="/services/wordpress-migration" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration service</Link>.
                     </BlogText>
 
-                    <BlogHeader id="process">Our migration process</BlogHeader>
+                    <BlogHeader>How to decide this week</BlogHeader>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Write down the three things your site does badly.</li>
+                        <li>Ask a WordPress developer whether each can be fixed, and for how much.</li>
+                        <li>If two or more can&apos;t, ask for a rebuild quote with the same list.</li>
+                        <li>Compare the total over three years, including upkeep.</li>
+                    </ol>
                     <BlogText>
-                        Six steps, and the first two happen before anyone writes code. Inventory everything the current site contains, then define the target architecture, the content workflow, the ownership and the acceptance evidence. Building while the current site stays live is what makes the rollback in step five real rather than theoretical.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "List every URL, template, piece of content, data set, form, account and integration.",
-                            "Define target architecture, content workflow, ownership and acceptance evidence.",
-                            "Build and validate the replacement while the current site remains available.",
-                            "Test redirects, rendered output, analytics, consent, accessibility, security and performance.",
-                            "Launch with monitoring, rollback conditions and named owners.",
-                            "Complete handoff and contract-defined launch defect support.",
-                        ]}
-                    />
-                    <BlogText>
-                        That sequence is what our{" "}
-                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline">WordPress migration service</Link>{" "}
-                        is built around, and the step-by-step technical version is in{" "}
-                        <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="text-cognac hover:underline">how to migrate WordPress to Next.js</Link>.
-                    </BlogText>
-
-                    <BlogHeader id="offer">PandaCodeGen offer and terms</BlogHeader>
-                    <BlogText>
-                        We start with a <Link href="/free-audit" className="text-cognac hover:underline">free fit audit</Link> (share your website URL and email) and prepare an SEO-safe migration plan when migration is
-                        justified. PandaCodeGen planning tiers start at $1,500 Starter, $3,500 Growth and Scale
-                        from $5,000. A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed. Refund
-                        is tied to failure to deliver the signed scope. Starter includes 15 calendar days of launch
-                        defect support; Growth and Scale include 30. The inputs behind a migration figure are broken
-                        down in{" "}
-                        <Link href="/blog/wordpress-migration-cost" className="text-cognac hover:underline">WordPress migration cost</Link>.
+                        You should end up with two prices for the same problems, which is a far better basis than a debate about platforms. After full payment the custom work we build is yours, and <Link href="/blog/do-you-own-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our ownership guide</Link> explains what to ask other developers.
                     </BlogText>
 
                     {postFAQs.length > 0 && (
@@ -398,10 +267,9 @@ export default function WhyWeChooseNextJsPage() {
                     </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <h2 className="mb-3 font-serif text-3xl">Decide from your requirements, not platform slogans</h2>
+                        <h2 className="mb-3 font-serif text-3xl">Not sure which way to go?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            We will compare WordPress repair and Next.js migration against the same routes, workflows,
-                            costs, risks and acceptance evidence.
+                            Tell us the three things your site does badly. We&apos;ll say whether we&apos;d repair WordPress or rebuild, and why.
                         </p>
                         <QuoteModalButton cta="why_nextjs_wordpress_fit_audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us about your site <ArrowRight className="h-4 w-4" />

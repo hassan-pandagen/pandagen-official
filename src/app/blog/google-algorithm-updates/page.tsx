@@ -6,7 +6,7 @@ import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { GOOGLE_UPDATES, UPDATE_STATS, REGISTER_START, REGISTER_UPDATED, inProgressUpdate, longDate } from "@/data/google-updates";
@@ -48,6 +48,8 @@ const updatesByYear = GOOGLE_UPDATES.reduce<Record<string, typeof GOOGLE_UPDATES
     (acc[year] ||= []).push(u);
     return acc;
 }, {});
+// The twelve months before the register's last check. Every one of these has an end date unless it is still rolling out.
+const recentUpdates = GOOGLE_UPDATES.filter(u => u.start >= "2025-12-11");
 const years = Object.keys(updatesByYear).sort((a, b) => Number(b) - Number(a));
 
 export const metadata: Metadata = {
@@ -74,7 +76,7 @@ export const metadata: Metadata = {
         description: `Every ranking update on Google's Search Status Dashboard, with start dates and rollout lengths. The median core update takes ${UPDATE_STATS.medianCoreDays} days to finish rolling out.`,
         type: "article",
         publishedTime: "2026-04-09T00:00:00-05:00",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/google-algorithm-updates",
         images: [ogImageForPath("/blog/google-algorithm-updates")],
@@ -96,7 +98,7 @@ const articleSchema = {
             "description": `A dated register of all ${UPDATE_STATS.total} ranking updates Google has confirmed since ${REGISTER_START}, transcribed from the Search Status Dashboard, with an evidence-led method for diagnosing whether an update affected your site.`,
             "image": ogImageUrlForPath("/blog/google-algorithm-updates"),
             "datePublished": "2026-04-09T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-22T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -136,8 +138,8 @@ const articleSchema = {
             "description": `Every ranking update listed on Google's Search Status Dashboard from ${REGISTER_START} onward, with the update name, rollout start date and Google's stated rollout duration. ${GOOGLE_UPDATES.length} entries.`,
             "creator": { "@id": "https://www.pandacodegen.com/#organization" },
             "isBasedOn": DASHBOARD_URL,
-            "dateModified": "2026-10-08",
-            "temporalCoverage": "2021-11-03/2026-10-08",
+            "dateModified": "2026-12-22",
+            "temporalCoverage": "2021-11-03/2026-12-22",
             "variableMeasured": ["Update name", "Rollout start date", "Rollout duration"],
             "license": "https://creativecommons.org/licenses/by/4.0/",
         },
@@ -150,7 +152,7 @@ const articleSchema = {
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "primaryImageOfPage": { "@type": "ImageObject", "url": ogImageUrlForPath("/blog/google-algorithm-updates") },
             "datePublished": "2026-04-09T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-22T00:00:00-05:00",
             "breadcrumb": { "@id": "https://www.pandacodegen.com/blog/google-algorithm-updates#breadcrumb" },
             "inLanguage": "en-US",
         },
@@ -184,16 +186,15 @@ export default function GoogleAlgorithmUpdatesPage() {
                         </h1>
 
                         <p className="text-xl text-stone-600 mb-6 leading-relaxed">
-                            Google has confirmed {UPDATE_STATS.total} ranking updates since {REGISTER_START}, {UPDATE_STATS.coreCount} of them core updates. {inProgressUpdate ? (
-                                <>The most recent is the {inProgressUpdate.name}, which started {formatStart(inProgressUpdate.start)} and is still rolling out. The last one to finish was the {UPDATE_STATS.latest.name}, which started {formatStart(UPDATE_STATS.latest.start)} and took {UPDATE_STATS.latest.duration} to roll out.</>
-                            ) : (
-                                <>The most recent is the {UPDATE_STATS.latest.name}, which started {formatStart(UPDATE_STATS.latest.start)} and took {UPDATE_STATS.latest.duration} to roll out.</>
-                            )} Below is the full dated register, taken from Google&apos;s own dashboard, and the method for working out whether any of it touched your site. The sites PandaCodeGen builds to pass these checks start at $1,500 at a fixed price, with no minimum project size, and you own the code.
+                            {inProgressUpdate && (
+                                <>The latest Google update is the {inProgressUpdate.name}. It started on {longDate(inProgressUpdate.start)} and was still rolling out when we checked on {REGISTER_UPDATED}. </>
+                            )}
+                            Google has confirmed {UPDATE_STATS.total} ranking updates since {REGISTER_START}, {UPDATE_STATS.coreCount} of them core updates. Find the date your traffic changed in the table below, then use the checks after it to see whether Google or something on your own site was the cause.
                         </p>
 
                         <BlogAuthor
                             postId="google-algorithm-updates" published="2026-04-09"
-                            readTime="15 min read"
+                            readTime="7 min read"
                             bio="Hassan is PandaCodeGen's co-founder and Lead Engineer. He does the speed testing and the technical SEO, and runs migrations with the before-and-after numbers written down."
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
@@ -204,56 +205,103 @@ export default function GoogleAlgorithmUpdatesPage() {
                         </div>
                     </div>
 
-                    <div className="bg-stone-50 border border-stone-200 rounded-lg p-6 mb-8 md:mb-12" data-speakable="true">
-                        <h2 className="font-bold text-charcoal mb-4 text-base">Executive Summary</h2>
-                        <BlogList items={[
-                            `Google's Search Status Dashboard lists ${UPDATE_STATS.total} confirmed ranking updates from ${REGISTER_START} to now: ${UPDATE_STATS.coreCount} core updates, ${UPDATE_STATS.spamCount} spam updates, and the rest split across reviews, helpful content, Discover and page experience.`,
-                            `Core updates do not roll out quickly. The median takes ${UPDATE_STATS.medianCoreDays} days to finish, the shortest in the record took ${UPDATE_STATS.shortestCore.duration} and the longest took ${UPDATE_STATS.longestCore.duration}. Judging your traffic before the rollout completes measures a half-applied update.`,
-                            "Google does not publish per-update ranking factors. It announces a name, a start date and a completion date. Any article telling you what a specific core update 'targeted' is inferring, not reporting.",
-                            "A traffic change should be segmented by page, query, device, country and search type, then compared against indexing, field performance, analytics, release and server data before anyone assigns a cause.",
-                        ]} />
+
+                    <BlogHeader id="find-your-date">Which update matches your drop?</BlogHeader>
+                    <BlogText>
+                        These are the updates from the past twelve months. If your traffic fell between a start and end date, that update is a possible cause. Dates are US Pacific time, from Google&apos;s own <a href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer" className="text-cognac underline">Search Status Dashboard</a>.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Updates in the past twelve months">
+                        <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Update</th><th scope="col" className="p-4">Type</th><th scope="col" className="p-4">Started</th><th scope="col" className="p-4">Finished</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                {recentUpdates.map(u => (
+                                    <tr key={u.name}>
+                                        <th scope="row" className="p-4 font-bold">{u.name}</th>
+                                        <td className="p-4">{KIND_LABEL[u.kind]}</td>
+                                        <td className="p-4">{longDate(u.start)}</td>
+                                        <td className="p-4">{u.end ? longDate(u.end) : "Still rolling out"}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
                     </div>
+                    <BlogText>
+                        Late 2026 is crowded. The November core update finished on November 24, the day the December one started. A spam update ran inside the December rollout, and the January 2027 core update began two days before December&apos;s ended. If your traffic moved in that stretch, you can&apos;t honestly pin it on one of them.
+                    </BlogText>
 
-                    <div className="space-y-8">
-                        <BlogText>
-                            Most coverage of a Google update is written within 48 hours of it starting, which is the one point at which nobody can know what it did. The useful artefact is duller and more durable: a dated list of what Google actually confirmed, and a repeatable way to check your own site against it.
-                        </BlogText>
+                    <BlogHeader>Core update or spam update?</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Core update:</strong> Google changes how it judges all pages, so some rise and others fall. A drop doesn&apos;t mean you broke a rule. Compare your page with the ones now above it and ask which answers the search better.</li>
+                        <li><strong>Spam update:</strong> Google gets better at catching sites that break its <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener noreferrer" className="text-cognac underline">spam policies</a>. Check those policies against anything you did in bulk, such as bought links or hundreds of near-identical pages.</li>
+                    </ul>
+                    <BlogText>
+                        No update in the list below is about a website builder such as WordPress, Shopify or Wix, so don&apos;t switch platform because of one.
+                    </BlogText>
 
-                        <BlogText>
-                            Everything in the table below is transcribed from the <a href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">Google Search Status Dashboard</a>, which is Google&apos;s own record of confirmed ranking updates. Names, start dates and rollout durations are Google&apos;s, not our summary of press coverage. <BlogHighlight>Last verified against the dashboard on {REGISTER_UPDATED}.</BlogHighlight>
-                        </BlogText>
+                    <BlogHeader>What to do this week</BlogHeader>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Write down the date the drop started and anything you changed around then: a new theme, a plugin, a redesign, a tracking change.</li>
+                        <li>In Search Console, open the Page indexing report, Manual actions and Security issues. A block or a penalty there explains more than any update.</li>
+                        <li>Check that the drop is real. If Search Console clicks held steady and only your analytics fell, look at your tracking first.</li>
+                        <li>If an update is still rolling out, leave the site alone and wait. Google advises waiting at least a full week after it finishes before you compare.</li>
+                    </ol>
 
-                        <BlogHeader>Every Google Algorithm Update Google Has Confirmed</BlogHeader>
+                    <BlogHeader id="diagnose">How to tell whether an update hit you</BlogHeader>
+                    <BlogText>
+                        Compare one week before the update started with one week after it finished, in Search Console&apos;s Performance report. <a href="https://developers.google.com/search/docs/appearance/core-updates" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google&apos;s core update guidance</a> recommends the same method. If your business is seasonal, compare with the same weeks last year too.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">What you see</th><th scope="col" className="p-4">What it suggests</th><th scope="col" className="p-4">Look at next</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Many pages lose position in the same week as an update</th><td className="p-4 align-top">The update is a fair suspect</td><td className="p-4 align-top">The pages now ranking above yours</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">One group of pages drops</th><td className="p-4 align-top">A content or template problem</td><td className="p-4 align-top">What changed on those pages</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Only mobile drops</th><td className="p-4 align-top">A layout, speed or mobile problem</td><td className="p-4 align-top">The affected template on a phone</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Impressions hold but clicks fall</th><td className="p-4 align-top">Your result looks less attractive, or Google shows more above it</td><td className="p-4 align-top">Titles, and the live results page</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Pages disappear from Google</th><td className="p-4 align-top">An indexing problem, not an update</td><td className="p-4 align-top"><a href="https://support.google.com/webmasters/answer/9012289" target="_blank" rel="noopener noreferrer" className="text-cognac underline">URL Inspection</a> on those addresses</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Impressions fall but position holds</th><td className="p-4 align-top">Fewer people are searching</td><td className="p-4 align-top">Google Trends, and last year&apos;s numbers</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        Matching dates make an update a suspect. They don&apos;t prove it, because a release of your own or a stronger competitor can land in the same week. Our guide to <Link href="/blog/why-competitor-outranks-you" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">why a competitor outranks you</Link> helps with the last one.
+                    </BlogText>
 
-                        {/* Renders only while Google's dashboard still shows a rollout as
-                            ongoing. It disappears on its own once the entry gains a duration,
-                            so there is no stale "currently rolling out" banner to clean up
-                            later. The register table below always carries the same row. */}
-                        {inProgressUpdate && (
-                            <InsightBox label="Rolling out right now">
-                                Google started the <strong>{inProgressUpdate.name}</strong> on{" "}
-                                {longDate(inProgressUpdate.start)} and its dashboard still shows the rollout as
-                                ongoing.{" "}
-                                {inProgressUpdate.expectedRollout && (
-                                    <>Google says the rollout may take {inProgressUpdate.expectedRollout} to complete. </>
-                                )}
-                                It applies globally and to all languages.{" "}
-                                <strong>
-                                    A spam update is not a core update, and the response differs.
-                                </strong>{" "}
-                                A core update calls for a look at content quality. A spam update calls for checking
-                                whether you breach a specific published policy, and most sites breach none of them.
-                                Do not diagnose anything from a rollout that has not finished; note the start date
-                                and wait for it to complete, then a further week.
-                            </InsightBox>
-                        )}
+                    <BlogHeader>How to respond without making it worse</BlogHeader>
+                    <BlogText>
+                        Fix what the evidence points to, and change one group of pages at a time so you can see what helped. Google warns against quick fixes such as removing a page element because someone said it was bad for SEO.
+                    </BlogText>
+                    <BlogText>
+                        Some improvements show up within days, but Google says it can take several months for its systems to notice a site has got better, and that no change guarantees a result. So plan a review date instead of a recovery date.
+                    </BlogText>
+                    <BlogText>
+                        Don&apos;t rebuild the whole site because of an update alone. Moving can cause its own losses if redirects are missed, as we explain in <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">will migrating hurt my SEO</Link>. A rebuild makes sense when the same faults keep coming back and the current site can&apos;t be fixed. That&apos;s when our <Link href="/services/wordpress-migration" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration</Link> or <Link href="/services/custom-engineering" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">custom work</Link> is worth a look.
+                    </BlogText>
 
-                        {/* 8 Oct 2026: this used to say Google "began publishing this history" in November 2021. The dashboard's incident pages for the November 2021 spam update and the September 2022 core and product reviews updates show they were posted on 22 Mar 2023, so the record reaches back to November 2021 but wasn't published then. */}
-                        <BlogText>
-                            Google&apos;s history on the dashboard goes back to {REGISTER_START}. Updates before that date were announced through blog posts and social accounts rather than a structured record, so they are not included here. Two entries are labelled &ldquo;ranking issue&rdquo; rather than an update, which is how Google logs a bug it later corrected.
-                        </BlogText>
+                    <BlogHeader>Is site speed part of these updates?</BlogHeader>
+                    <BlogText>
+                        No announced update has come with a speed limit or a PageSpeed score to reach. Google&apos;s <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Core Web Vitals</a> are part of how it judges page experience, and it says good scores don&apos;t guarantee a high position. Fix a slow site for your visitors, and don&apos;t expect it to undo a core update. <Link href="/blog/how-website-speed-affects-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How website speed affects SEO</Link> covers the evidence. If your WordPress site slowed down at the same time as the drop, use <Link href="/blog/wordpress-traffic-drop-speed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">this WordPress traffic drop guide</Link>.
+                    </BlogText>
 
-                        <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <BlogHeader>How long do core updates take?</BlogHeader>
+                    <BlogText>
+                        Across the finished core updates in the list, the middle value is <strong>{UPDATE_STATS.medianCoreDays} days</strong>. The shortest was the {UPDATE_STATS.shortestCore.name} at {UPDATE_STATS.shortestCore.duration}, and the longest was the {UPDATE_STATS.longestCore.name} at {UPDATE_STATS.longestCore.duration}. None has finished in under six days, so articles naming winners and losers in the first few days are describing an unfinished change. Spam updates vary more, from under a day to 29 days.
+                    </BlogText>
+
+                    <BlogHeader>Google updates in July, August and September 2022</BlogHeader>
+                    <BlogText>
+                        Four updates ran in that stretch: the July 2022 product reviews update (from July 27), the August 2022 helpful content update (from August 25), the September 2022 core update (from September 12) and the September 2022 product reviews update (from September 20). The last two overlapped. Their rollout times are in the full list below.
+                    </BlogText>
+
+                    <BlogHeader id="dataset">Every confirmed Google update since 2021</BlogHeader>
+                    <BlogText>
+                        The names, dates and rollout times are Google&apos;s. Its dashboard history starts in {REGISTER_START}, so earlier updates aren&apos;t here. &quot;Ranking issue&quot; is Google&apos;s label for a fault it later fixed. We last checked the list on {REGISTER_UPDATED}.
+                    </BlogText>
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                             <table className="w-full min-w-[34rem] border-collapse text-sm">
                                 <caption className="sr-only">
                                     Confirmed Google Search ranking updates from {REGISTER_START} onward, with rollout start dates and durations, as recorded on the Google Search Status Dashboard.
@@ -290,236 +338,19 @@ export default function GoogleAlgorithmUpdatesPage() {
                             </table>
                         </div>
 
-                        <BlogHeader>What the Rollout Data Actually Shows</BlogHeader>
-
-                    <BlogQuote>
-                        The most-read coverage of a rollout is written in its first 48 hours, the one point at which nobody can know what it actually did.
-                    </BlogQuote>
-
-
-                        <BlogText>
-                            The durations are the part of this record almost nobody reads, and they change how you should respond. Across the {UPDATE_STATS.coreCount} core updates Google has dated, the median rollout is <BlogHighlight>{UPDATE_STATS.medianCoreDays} days</BlogHighlight>. The shortest was the {UPDATE_STATS.shortestCore.name} at {UPDATE_STATS.shortestCore.duration}. The longest was the {UPDATE_STATS.longestCore.name}, which ran for {UPDATE_STATS.longestCore.duration}.
-                        </BlogText>
-
-                        <BlogText>
-                            No core update in the register has ever completed in under six days. That single fact invalidates most of what gets written in the first week of one. If you compare last week to this week while a core update is halfway through rolling out, you are measuring an unfinished change against a moving baseline, and the number you get will not survive the rollout completing.
-                        </BlogText>
-
-                        <BlogList items={[
-                            `Wait for Google to mark the rollout complete, then wait a further full week before comparing. On a median core update that is roughly three weeks from the announcement.`,
-                            `Spam updates move faster: the ${UPDATE_STATS.latest.name} finished in ${UPDATE_STATS.latest.duration}, and the March 2026 spam update in 19 hours 30 minutes. A same-week diagnosis is more defensible there.`,
-                            // 8 Oct 2026: this said two core updates overlapped (March 2024, December 2024). The dashboard shows the December 2024 core update ended 18 Dec and the spam update began 19 Dec, so they never overlapped. Four core updates did share a window with another announced update.
-                            "Four core updates have overlapped with another announced update in the same window (September 2022, October 2023, November 2023 and March 2024). When that happens, attributing a change to one of them is guesswork.",
-                            "Google publishes a name, a start, and an end. It does not publish what the update weighted, which pages it favoured, or a recovery timeline.",
-                        ]} />
-
-                        <InsightBox variant="warning">
-                            Google has never announced a per-update ranking threshold: no LCP cutoff attached to a named core update, no <Link href="/blog/agentic-browsing-pagespeed-score" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">PageSpeed score</Link> requirement, no platform penalty, and no stated percentage of sites that lost rankings. Claims of that shape are inferred from third-party rank trackers and should not be used to diagnose a site or justify a rebuild.
-                        </InsightBox>
-
-                        <BlogHeader>What Google Confirms, and What It Leaves Unsaid</BlogHeader>
-
-                        <BlogText>
-                            Google&apos;s <a href="https://developers.google.com/search/docs/appearance/core-updates" target="_blank" rel="noopener noreferrer" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">core-update guidance</a> explains that core updates are broad changes intended to improve how Search presents helpful and reliable results. They do not target one website, one page, or one content management system.
-                        </BlogText>
-
-                        <BlogText>
-                            Google also explains that a page moving down is not automatically a penalty or proof that the page is bad. Search results change as systems, content, user expectations and the open web change. A competitor may now satisfy the query better. A page can also lose clicks with little position movement if demand or the appearance of the results page changes.
-                        </BlogText>
-
-                        <BlogText>
-                            It is not enough to notice that traffic moved during a rollout window and declare a cause. A core update, a technical release, a crawl problem, changing search demand, a competitor&apos;s stronger page, a tracking fault, or normal volatility can overlap. <BlogHighlight>Timing creates a hypothesis, not proof.</BlogHighlight>
-                        </BlogText>
-
-                        <BlogHeader>Do Google&apos;s Updates Set a Speed Threshold?</BlogHeader>
-
-                        <BlogText>
-                            No update in the register has come with a new speed threshold. Google&apos;s current <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener noreferrer" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">Core Web Vitals guidance</a> defines a good user experience as LCP at 2.5 seconds or better, INP at 200 milliseconds or better, and CLS at 0.1 or better. Those numbers have not moved with any named core update.
-                        </BlogText>
-
-                        <BlogText>
-                            These are field-performance thresholds, not a statement that every page beyond one number loses rankings. Search Console&apos;s Core Web Vitals report uses anonymized real-user data, evaluates the 75th percentile over the latest 28 days, and groups similar URLs. A one-time Lighthouse run and a Search Console URL group answer different questions. Our <Link href="/blog/core-web-vitals-explained" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">guide to Core Web Vitals</Link> explains which metric answers which question.
-                        </BlogText>
-
-                        <BlogText>
-                            A PageSpeed score is useful for finding lab-test opportunities, but Google has never published a score of 70, 90, or 100 as a ranking cutoff. Google&apos;s <a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">page-experience documentation</a> says good Core Web Vitals can contribute to Search success, while also stating that good report scores do not guarantee top rankings. Relevance and helpfulness still matter.
-                        </BlogText>
-
-                        <BlogText>
-                            That distinction protects both SEO decisions and development budgets. Improve a slow or unstable experience because visitors benefit and because page experience is relevant. Do not promise that moving one metric across a line will reverse a core-update loss. The evidence and its limits are laid out in <Link href="/blog/how-website-speed-affects-seo" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">how website speed affects SEO</Link>, and the testing method in our <Link href="/blog/how-to-achieve-100-pagespeed" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">repeatable PageSpeed process</Link>.
-                        </BlogText>
-
-                        <BlogHeader>Why Slow Sites May Still Lose Visibility</BlogHeader>
-
-                        <BlogText>
-                            Rejecting a false speed threshold does not mean performance is unimportant. Google recommends good Core Web Vitals, and slow pages can create real operational disadvantages. Visitors may abandon a page before its content becomes useful, interaction delays can obstruct navigation or forms, and layout shifts can cause mistakes. Those problems can reduce the value of traffic even when rankings remain unchanged.
-                        </BlogText>
-
-                        <BlogText>
-                            Performance can also interact with other technical conditions. Unavailable servers, blocked resources, unstable rendering, excessive client-side work, or a broken mobile experience may affect crawling, rendering, accessibility and conversion. Those are specific defects to test. Our <Link href="/blog/how-to-speed-up-your-website" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">twelve checks for a slow website</Link> cover how to isolate each one. They are not evidence that Google applied a universal slow-site penalty.
-                        </BlogText>
-
-                        <BlogText>
-                            Think in layers. Search visibility depends on whether Google can discover, crawl, render, index, understand and select the page for a query. The visitor then has to load, understand, trust and act on it. Speed influences parts of that journey, but it cannot compensate for the wrong search intent, duplicate pages, an accidental noindex, weak information, or an offer that does not match the user.
-                        </BlogText>
-
-                        <BlogList items={[
-                            "A slow page with uniquely helpful information may still rank because relevance remains important.",
-                            "A fast page can still lose visibility when it does not satisfy the query or cannot be indexed correctly.",
-                            "A ranking change and a conversion change can happen together, but each needs its own measurement.",
-                            "Improving real-user performance is valuable even when no ranking recovery can be promised.",
-                        ]} />
-
-                        <BlogHeader>How to Separate an Algorithm Update From a Problem You Caused</BlogHeader>
-
-                        {/* 8 Oct 2026: the wait-a-week advice was credited to Google's traffic-drop page. It's on the core-updates page; the traffic-drop page covers seasonality and year-over-year comparison. */}
-                        <BlogText>
-                            Start with a controlled comparison, not a site-wide rewrite. Google&apos;s <a href="https://developers.google.com/search/docs/appearance/core-updates" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">core-update guidance</a> recommends waiting at least a full week after the rollout has finished, then comparing that week with a week before the rollout started. Its <a href="https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">traffic-drop guidance</a> adds: keep seasonality in mind, and use a year-over-year comparison when the business has enough history.
-                        </BlogText>
-
-                        <BlogText>
-                            In Search Console&apos;s Performance report, compare clicks, impressions, click-through rate and average position. Then segment the change by page, query, device, country and search type. A site-wide position loss across many established queries looks different from a mobile-only click decline on a few templates. If impressions are steady while clicks fall, inspect titles, snippets, result features and demand before blaming performance.
-                        </BlogText>
-
-                        <BlogText>
-                            Next, check whether Google could access and index the affected pages. Review the Page indexing report, Crawl stats, Manual Actions and Security Issues. Use <a href="https://support.google.com/webmasters/answer/9012289" target="_blank" rel="noopener noreferrer" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">URL Inspection</a> on representative winners and losers to compare crawl status, the indexed version, canonicals, rendered output and live availability.
-                        </BlogText>
-
-                        <BlogText>
-                            Only then overlay performance. Compare the mobile and desktop Core Web Vitals URL groups, CrUX field data, and representative PageSpeed or Lighthouse tests. Check whether the affected pages actually became slower before the visibility change. If poor LCP existed for months while rankings fell only on one content cluster, speed alone is a weak explanation. If a release caused field metrics, errors and conversions to worsen on the same template, performance becomes a stronger lead.
-                        </BlogText>
-
-                        <BlogText>
-                            Finally, compare Search Console with analytics and business outcomes. Google notes that Search Console clicks and Analytics sessions are calculated differently, so they will not match exactly. Use them together to understand discovery before the visit and behavior after the visit. Separate a visibility loss from a tracking break, landing-page engagement problem, or conversion issue. Where a rival page moved up instead, our <Link href="/blog/why-competitor-outranks-you" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">competitor ranking gap analysis</Link> sets out the seven evidence groups to compare.
-                        </BlogText>
-
-                        <div className="grid md:grid-cols-2 gap-4 my-10">
-                            {[
-                                ["Search change", "Clicks, impressions, queries, pages, devices, countries, search types, and position moved during or after the rollout."],
-                                ["Technical change", "Indexing, crawl, canonical, server, security, structured-data, or rendering signals changed for the affected URLs."],
-                                ["Performance change", "Real-user LCP, INP, or CLS worsened for the same device and template before the traffic or conversion change."],
-                                ["Demand or result change", "Google Trends, impressions, CTR, competitors, or result features show that the market or search page changed."],
-                            ].map(([title, detail]) => (
-                                <div key={title} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
-                                    <h3 className="font-bold text-charcoal mb-2">{title}</h3>
-                                    <p className="text-sm leading-relaxed text-stone-600">{detail}</p>
-                                </div>
-                            ))}
-                        </div>
-
-                        <InsightBox variant="info">
-                            A useful diagnosis states what changed, where it changed, when it changed, which evidence supports the hypothesis, which alternatives were checked, and what remains unknown. If the evidence cannot isolate a cause, say so before changing the site.
-                        </InsightBox>
-
-                        <BlogHeader>How to Track Google Updates Without Chasing Rumours</BlogHeader>
-
-                        <BlogText>
-                            A business does not need to follow every SEO rumour, but it should maintain awareness of official Google changes. Google continually updates its systems, including smaller changes that are never individually announced and will never appear in the table above. Monitoring does not prevent every traffic loss. It gives you context, protects the baseline, and reduces the chance that your own release is confused with an external update.
-                        </BlogText>
-
-                        <BlogText>
-                            Keep the <a href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">Search Status Dashboard</a> and <a href="https://developers.google.com/search/updates" target="_blank" rel="noopener noreferrer" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">Search documentation updates</a> in a simple monitoring routine. Review Search Console messages, Page indexing, performance, security and Core Web Vitals on an agreed cadence. Record major site releases, migrations, template changes, content updates, consent changes, analytics changes and outages.
-                        </BlogText>
-
-                        <BlogText>
-                            Search Console supports <a href="https://support.google.com/webmasters/answer/16530728" target="_blank" rel="noopener noreferrer" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">custom annotations</a> in Performance charts. Add concise notes for important releases and fixes without including personal information. Keep a longer internal change log with the deployment ID, affected templates, owner, expected effect, rollback path and validation result.
-                        </BlogText>
-
-                        <BlogList items={[
-                            "Weekly: review official ranking updates, Search Console messages, and unusual click or indexing changes.",
-                            "Monthly: compare important page groups, queries, devices, conversions, Core Web Vitals, and crawl health.",
-                            "At every release: annotate the date, affected routes, measurement plan, and rollback decision.",
-                            "After an announced update: preserve the baseline, wait for the rollout to finish, and analyze the right comparison window.",
-                            "Before a large response: require page-level evidence and test the smallest reversible change first.",
-                        ]} />
-
-                        <BlogText>
-                            This is how you avoid getting hurt by an update in two different ways. The first risk is losing visibility because a genuine content, technical, or experience weakness was ignored. The second is damaging a healthy site by reacting to an unverified theory. A monitoring and change-control habit helps with both.
-                        </BlogText>
-
-                        <BlogHeader>Do Not Blame WordPress, Shopify, or Another Platform Without Testing</BlogHeader>
-
-                        <BlogText>
-                            Google has never stated that an update targeted WordPress, Shopify, Webflow, Wix, or any framework. Platform names are not a diagnosis. Hosting, themes, apps, plugins, media, fonts, consent tools, analytics, third-party scripts, caching, rendering strategy and editorial decisions can produce very different results on the same platform.
-                        </BlogText>
-
-                        <BlogText>
-                            Test representative templates and actual user journeys. A WordPress site with disciplined engineering can provide good Core Web Vitals. A custom Next.js site can be slow when it ships oversized media, excessive JavaScript, or uncontrolled third-party tags. Modern architecture creates options, not automatic rankings.
-                        </BlogText>
-
-                        <BlogText>
-                            Start from the diagnostic for the stack in front of you: <Link href="/blog/how-to-fix-slow-wordpress" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">fixing a slow WordPress site</Link>, <Link href="/blog/wix-too-slow" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">testing a slow Wix site</Link>, <Link href="/blog/is-squarespace-bad-for-seo" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">auditing Squarespace for SEO</Link>, or <Link href="/blog/shopify-dawn-theme-slow" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">diagnosing a Shopify Dawn theme</Link>.
-                        </BlogText>
-
-                        <BlogText>
-                            Fixing the site you have is usually the first move, when it can do the job without becoming a maintenance burden. Moving becomes reasonable when the problems you have written down repeatedly block performance, security, content operations, integration, ownership or growth goals. The migration still needs a complete URL inventory, redirect decisions, metadata parity, analytics validation, staged crawl, cutover plan and rollback path. The search side of that is covered in <Link href="/blog/will-migrating-hurt-my-seo" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">what a migration does to search visibility</Link>, and delivery under <Link href="/services/wordpress-migration" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">our migration service</Link> and <Link href="/services/custom-engineering" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">custom engineering</Link>.
-                        </BlogText>
-
-                        <BlogHeader>What to Change After a Confirmed Traffic Drop</BlogHeader>
-
-                        <BlogText>
-                            Match the remedy to the evidence. Fix technical access when pages cannot be crawled or indexed. Improve the affected content when the query intent, accuracy, usefulness or trust context is weak. Improve performance when field and lab data identify a real user-experience problem. Address snippets when impressions hold but CTR declines. Repair analytics when Search Console and session data diverge after a measurement release. For a WordPress property where the drop followed a speed regression, our <Link href="/blog/wordpress-traffic-drop-speed" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">WordPress traffic drop walkthrough</Link> follows the same order.
-                        </BlogText>
-
-                        <BlogText>
-                            Google advises against radical quick fixes when a page is already performing well. Make sustainable improvements for users, release them in controlled groups, and record what changed. Do not change content, templates, internal links, navigation, schema and hosting at the same time if you expect to learn which change helped.
-                        </BlogText>
-
-                        <BlogText>
-                            There is no universal core update recovery time. Google&apos;s <a href="https://developers.google.com/search/docs/appearance/core-updates" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">core-update guidance</a> says some effects can appear within days, while broader reassessment can take several months. It also states that no improvement guarantees a visible ranking effect. Use a review schedule and decision gates, not a promised recovery date.
-                        </BlogText>
-
-                        <div className="my-8 md:my-10 p-6 bg-stone-50 border border-stone-200 rounded-2xl text-center">
-                            <p className="font-bold text-charcoal mb-2">Need to separate a Google update from a site problem?</p>
-                            <p className="text-stone-600 mb-4 text-sm">We can review the rollout window, affected queries and pages, indexing, Core Web Vitals, analytics, releases, and the evidence behind each hypothesis before recommending a fix.</p>
-                            <CalModalButton className="inline-flex items-center gap-2 px-6 py-3 bg-charcoal text-white font-bold rounded-full text-sm hover:bg-stone-800 transition-all">
-                                Get an evidence-led audit <ArrowRight className="w-4 h-4" />
-                            </CalModalButton>
-                        </div>
-
-                        <BlogHeader>A 30-Day Monitoring Plan, Counted From Your Own Release</BlogHeader>
-
-                        <BlogText>
-                            In the first week after your own release, preserve exports from Search Console and analytics, record the official rollout dates, and list every relevant internal change. Build a page-by-query comparison for the pages with the largest click or position differences. Inspect representative URLs and rule out manual actions, security issues, indexation problems, server errors, robots directives and canonical mistakes.
-                        </BlogText>
-
-                        <BlogText>
-                            In the second week, compare mobile and desktop field performance by template. Reproduce problems with lab tools, then trace them to images, fonts, JavaScript, rendering, server response, layouts or third-party code. Separately review search intent, competing results, content accuracy, authorship and the usefulness of each affected page.
-                        </BlogText>
-
-                        <BlogText>
-                            In weeks three and four, prioritize changes by confidence, user impact and reversibility. Release small groups when possible. Validate indexing and rendering, monitor errors and conversions, and document the outcome. Continue watching Search Console, but avoid interpreting daily noise as a verdict.
-                        </BlogText>
-
-                        <BlogText>
-                            The result should be a decision log, not a dramatic headline: confirmed observations, rejected explanations, open questions, chosen changes, owners, validation dates and rollback conditions. That record becomes the baseline for the next Google algorithm update and the next website release.
-                        </BlogText>
-
-                        <BlogText>
-                            If the log points at a rebuild rather than a repair, scope tiers are on the <Link href="/pricing" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">pricing page</Link> and finished projects on the <Link href="/work" className="text-charcoal underline underline-offset-2 hover:text-stone-600 transition-colors">work page</Link>.
-                        </BlogText>
-                    </div>
-
-                    <div className="bg-stone-50 border border-stone-200 rounded-lg p-8 mt-8 md:mt-16 text-center">
-                        <h2 className="text-2xl font-bold mb-4">Build a Search Monitoring Plan Before the Next Update</h2>
-                        <p className="text-stone-600 mb-6">
-                            We will go through Search Console, your indexing, your speed scores, your analytics, what you shipped and when, and which pages and searches actually moved. You get the evidence, what it cannot tell you, and what to do next instead of a guaranteed ranking claim.
+                    <BlogHeader>How to keep track from now on</BlogHeader>
+                    <BlogText>
+                        Check the dashboard once a week, or when traffic moves. Add a note to your Search Console chart each time you release something big; <a href="https://support.google.com/webmasters/answer/16530728" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google explains how</a>. A year later, that note is often what tells you whether the update or your own change came first.
+                    </BlogText>
+                    <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
+                        <h2 className="mb-3 font-serif text-3xl">Not sure if it was Google or your site?</h2>
+                        <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
+                            Bring your Search Console to a 15-minute call. We&apos;ll look at the dates, the pages that dropped and
+                            what changed on your site, and tell you what the evidence can and can&apos;t show.
                         </p>
-                        <CalModalButton className="inline-flex items-center gap-2 px-8 py-4 bg-charcoal text-white font-bold rounded-full hover:bg-stone-800 transition-all">
-                            Get your diagnostic plan <ArrowRight className="w-5 h-5" />
+                        <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
+                            Book a 15-minute review <ArrowRight className="h-4 w-4" />
                         </CalModalButton>
-                    </div>
-
-                    <section className="mt-10 mb-10">
-                        <h2 className="text-2xl font-bold text-stone-900 mb-4">Key Takeaways</h2>
-                        <ol className="list-decimal list-inside space-y-2 text-stone-700 leading-relaxed">
-                            <li><strong>Use the register, not the commentary:</strong> Google has confirmed {UPDATE_STATS.total} ranking updates since {REGISTER_START}, and the dashboard is the only source that dates them.</li>
-                            <li><strong>Rollouts are slow:</strong> the median core update takes {UPDATE_STATS.medianCoreDays} days and none has finished in under six, so first-week verdicts measure an unfinished change.</li>
-                            <li><strong>Google names updates, not factors:</strong> no announced update has ever carried an LCP cutoff, a PageSpeed requirement, or a platform penalty.</li>
-                            <li><strong>Keep performance in context:</strong> good Core Web Vitals support user experience and can contribute to Search success, but they do not guarantee rankings.</li>
-                            <li><strong>Diagnose by segment:</strong> compare pages, queries, devices, countries, search types, indexing, field performance, analytics, releases and demand.</li>
-                            <li><strong>Change only what the evidence supports:</strong> use controlled, reversible improvements and never promise a fixed recovery date.</li>
-                        </ol>
                     </section>
 
                     {updateFAQs.length > 0 && <BlogFaq faqs={updateFAQs} />}

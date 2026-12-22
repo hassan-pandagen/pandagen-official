@@ -6,7 +6,7 @@ import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogHighlight, BlogAuthor, StatCard } from "@/components/ui/BlogStyles";
+import { BlogHighlight, BlogAuthor, BlogHeader, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { finding } from "@/data/research-facts";
@@ -72,13 +72,13 @@ const countIn = (group: string) => TERMS.filter((t) => t.group === group).length
 // cards, written to stand alone if a machine lifts one without its context.
 const DEFS: Record<string, string> = {
     "wcag":
-        "The Web Content Accessibility Guidelines, published by the World Wide Web Consortium through its Web Accessibility Initiative. WCAG is the reference nearly every accessibility law, procurement rule and audit points at, but it is a technical standard rather than a law in itself.",
+        "The Web Content Accessibility Guidelines, published by the World Wide Web Consortium through its Web Accessibility Initiative. Many accessibility laws, contracts and audits refer to WCAG, but it is a technical standard, not a law in itself.",
     "pour":
         "The four principles WCAG is organised under: content must be Perceivable, Operable, Understandable and Robust. Every success criterion sits under one of them, which makes POUR a useful way to reason about a failure that has no obvious rule attached.",
     "success-criterion":
         "A single testable requirement in WCAG, written as a pass or fail statement rather than a technique. WCAG deliberately does not tell you how to satisfy a criterion, because the right technique differs by platform and would date faster than the standard.",
     "conformance-levels":
-        "WCAG success criteria are graded A, AA or AAA. Level A is the minimum, AA is what almost every law and procurement rule actually requires, and AAA is not expected to be met in full across an entire site. Anyone quoting you for AAA conformance sitewide should be asked why.",
+        "WCAG success criteria are graded A, AA or AAA. Level A is the minimum, AA is the usual target in laws and contracts, and AAA is not expected to be met in full across an entire site. Anyone quoting you for AAA conformance sitewide should be asked why.",
     "wcag-22":
         "The current WCAG 2 version, a W3C Recommendation since October 2023. It added nine success criteria, mostly covering focus visibility, dragging alternatives, target size and reducing cognitive load in authentication, and it obsoleted the old 4.1.1 Parsing criterion.",
     "vpat":
@@ -91,11 +91,11 @@ const DEFS: Record<string, string> = {
     "screen-reader":
         "Software that converts a page into speech or braille and lets someone navigate it by heading, landmark, link or form control. Screen readers read the accessibility tree, not the visual layout, which is why a page that looks organised can still be incoherent to one.",
     "accessibility-tree":
-        "A structure the browser computes from the DOM, describing each element's role, name, state and value, and exposes to assistive technology through platform APIs. It is also increasingly what automated agents read a page through, so its quality now affects more than screen reader users.",
+        "A structure the browser computes from the DOM, describing each element's role, name, state and value, and exposes to assistive technology through platform APIs.",
     "keyboard-navigation":
         "Operating a page using only the keyboard, moving between interactive elements with Tab. Focus order should follow the meaning of the page. Anything you can do with a mouse should be doable without one, and a keyboard trap that cannot be left without a mouse is a failure at level A.",
     "focus-visible":
-        "The visible indicator showing which element currently has keyboard focus. Removing the default outline without providing a replacement makes a page unusable by keyboard, which is why the CSS declaration that hides it is one of the most damaging one-line changes in front-end development.",
+        "The visible indicator showing which element currently has keyboard focus. Removing the default outline without providing a replacement makes a page unusable by keyboard, because the user can no longer see where they are.",
     "skip-link":
         "A link, usually the first focusable element on a page, that jumps past repeated navigation straight to the main content. It exists so a keyboard or screen reader user does not tab through the same forty links on every page of a site.",
     "reduced-motion":
@@ -125,7 +125,7 @@ const DEFS: Record<string, string> = {
     "automated-testing":
         "Running a tool that inspects rendered markup and reports detectable failures. It is fast, repeatable and the only practical way to measure a large number of pages, and it detects a subset of WCAG failures. A page with no detected errors is not necessarily conformant.",
     "manual-testing":
-        "Checking the things a machine cannot judge: whether alternative text is accurate, whether reading order makes sense, whether an error message explains how to recover, and whether the page can actually be completed by keyboard or with a screen reader. Most real accessibility barriers are found this way.",
+        "Checking the things a machine cannot judge: whether alternative text is accurate, whether reading order makes sense, whether an error message explains how to recover, and whether the page can actually be completed by keyboard or with a screen reader. It finds barriers that automated tools miss.",
     "wave-axe":
         "Two widely used automated engines. WAVE is published by WebAIM and is the tool behind the annual WebAIM Million study. axe-core is published by Deque and is embedded in many other products, including the accessibility category in Chrome's Lighthouse. Different engines flag different things, so a score is tied to the tool that produced it.",
     // 8 Oct 2026: no Google page we could find says "a perfect score does not mean
@@ -243,7 +243,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-13",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/web-accessibility-glossary")],
@@ -261,7 +261,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/web-accessibility-glossary"),
             datePublished: "2026-08-13T00:00:00-05:00",
-            dateModified: "2026-10-08T00:00:00-05:00",
+            dateModified: "2026-12-22T00:00:00-05:00",
             citation: [
                 "https://www.w3.org/TR/WCAG22/",
                 "https://www.w3.org/WAI/standards-guidelines/wcag/",
@@ -283,8 +283,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Accessibility",
             inLanguage: "en-US",
-            wordCount: 4671,
-            timeRequired: "PT23M",
+            wordCount: 4500,
+            timeRequired: "PT22M",
             about: [
                 { "@type": "Thing", name: "Web accessibility", sameAs: ["https://en.wikipedia.org/wiki/Web_accessibility"] },
                 { "@type": "Thing", name: "Web Content Accessibility Guidelines", sameAs: ["https://www.w3.org/TR/WCAG22/"] },
@@ -325,7 +325,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             datePublished: "2026-08-13T00:00:00-05:00",
-            dateModified: "2026-10-08T00:00:00-05:00",
+            dateModified: "2026-12-22T00:00:00-05:00",
             inLanguage: "en-US",
         },
     ],
@@ -353,13 +353,12 @@ export default function WebAccessibilityGlossaryPage() {
                                 <span className="font-serif italic text-cognac">Glossary</span>
                             </h1>
                             <p className="mb-6 max-w-2xl text-lg leading-relaxed text-stone-500 md:text-xl">
-                                Accessibility gets sold with acronyms. WCAG, AA, VPAT, ARIA, axe, overlay. This defines{" "}
-                                {TERMS.length} of them in plain English, says what each one does and does not prove, and
-                                gives you the question to ask the person putting it in a quote.
+                                Plain-English meanings for {TERMS.length} accessibility terms you&apos;ll meet in audits, quotes and contracts, with
+                                an example of each and what to ask your developer or agency.
                             </p>
                             <BlogAuthor
                                 postId="web-accessibility-glossary" published="2026-08-13"
-                                readTime="23 min read"
+                                readTime="22 min read"
                                 bio="Hassan builds custom Next.js sites and writes the engineering guides on this site."
                                 linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                             />
@@ -370,23 +369,42 @@ export default function WebAccessibilityGlossaryPage() {
                             </div>
                         </div>
 
-                        {/* Answer-first intro, extractable */}
-                        <div className="relative mb-12 overflow-hidden rounded-2xl bg-charcoal p-7 text-white md:p-9" data-speakable="true">
-                            <div className="pointer-events-none absolute -right-6 -top-8 select-none font-serif text-[9rem] leading-none text-white/5">&rdquo;</div>
-                            <p className="relative text-lg leading-relaxed md:text-xl">
-                                Three things are worth knowing before any of the definitions. WCAG is a technical
-                                standard, not a law, and level AA is what nearly every law actually points at.
-                                Automated testing detects a subset of failures, so a clean scan is not conformance.
-                                And the failures that dominate real sites are not exotic: contrast, alternative text
-                                and form labels account for most of what any tool will find on yours.
-                            </p>
-                        </div>
+                        <p className="mb-8 text-lg leading-relaxed text-stone-700" data-speakable="true">
+                            An accessible website can be used by people with disabilities, including people who can&apos;t see the screen or
+                            use a mouse. WCAG is the technical standard most rules refer to, and level AA is the usual target.
+                            Free tools find some problems, but a clean scan doesn&apos;t prove a site is accessible.
+                        </p>
 
-                        <div className="mb-10 grid grid-cols-3 gap-3 md:gap-4">
-                            <StatCard stat={finding("wcag-failure-rate-2026").value} label="of top million home pages had detected WCAG failures in 2026" />
-                            <StatCard stat="83.9%" label="had low contrast text, the single most common failure" />
-                            <StatCard stat="96%" label="of all detected errors came from just six failure types" />
-                        </div>
+                    <BlogHeader id="start-here">Start with these four checks</BlogHeader>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Check</th><th scope="col" className="p-4">How to do it in a few minutes</th><th scope="col" className="p-4">What to ask your agency</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#contrast-ratio" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Contrast</a></th><td className="p-4 align-top">Look at your lightest grey text on a phone in daylight, then scan the page with <a href="https://wave.webaim.org/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WAVE</a></td><td className="p-4 align-top">&quot;What&apos;s the contrast ratio of our body text and buttons?&quot;</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#alt-text" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Alternative text</a></th><td className="p-4 align-top">Read the image descriptions WAVE lists. Do they say what the picture is for?</td><td className="p-4 align-top">&quot;Who writes our alt text?&quot;</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#form-label" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Form labels</a></th><td className="p-4 align-top">Start typing in each field. Is the label still visible?</td><td className="p-4 align-top">&quot;Does every field have a visible label?&quot;</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#keyboard-navigation" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Keyboard use</a></th><td className="p-4 align-top">Put the mouse away and press Tab through your main form</td><td className="p-4 align-top">&quot;Can you show me a booking or order without a mouse?&quot;</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        The first three are also among the most common failures. In WebAIM&apos;s scan of one million home pages in February 2026, 83.9% had low-contrast text, 53.1% were missing alternative text and 51% had form fields without labels. The <Link href="/blog/web-accessibility-statistics-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">2026 accessibility figures</Link> have the full table.
+                    </BlogText>
+
+                    <BlogHeader id="law">Does the law require your website to be accessible?</BlogHeader>
+                    <BlogText>
+                        Often yes, but which rule applies depends on where you are and what kind of organisation you run. For the United States:
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Businesses open to the public:</strong> the Justice Department says the Americans with Disabilities Act (ADA) covers what they offer online. <a href="https://www.ada.gov/resources/web-guidance/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Its guidance</a> doesn&apos;t name one technical standard they must follow.</li>
+                        <li><strong>State and local governments:</strong> a separate 2024 rule names WCAG 2.1 level AA. After an extension, the deadlines are April 26, 2027 for areas with 50,000 or more people, and April 26, 2028 for smaller ones and special districts.</li>
+                        <li><strong>Federal agencies and their suppliers:</strong> <a href="#en-301-549" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Section 508</a> applies.</li>
+                    </ul>
+                    <BlogText>
+                        If you&apos;re worried about a complaint, run the four checks above, fix what you find and write down the dates. Then ask a lawyer about your own case.
+                    </BlogText>
 
                         {/* Jump nav */}
                         <nav aria-label="Glossary terms" className="mb-16 rounded-2xl border border-stone-200 bg-white p-6 shadow-xs md:p-7">
@@ -434,16 +452,15 @@ export default function WebAccessibilityGlossaryPage() {
                                     WCAG is the Web Content Accessibility Guidelines, published by the World Wide Web
                                     Consortium through its Web Accessibility Initiative.
                                 </BlogHighlight>{" "}
-                                It is the reference that nearly every accessibility law, procurement rule and audit
-                                points at, which is why it feels like a law. It is not one. It is a technical standard
+                                Many accessibility laws, contracts and audits refer to it, so it can feel like a law. It isn&apos;t one. It is a technical standard
                                 that laws choose to adopt, and the adopting law decides which version, which level and
                                 who it applies to. Read it at{" "}
                                 <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="nofollow noopener noreferrer" className={specLink}>
                                     w3.org/TR/WCAG22
                                 </a>
                                 . <BlogHighlight>Why it matters:</BlogHighlight> the distinction is the difference
-                                between a scoped engineering target and an unbounded promise. Vendors who blur it tend
-                                to sell the unbounded version.
+                                between a scoped engineering target and an unbounded promise. Ask any
+                                supplier which version and level they&apos;ll test against.
                             </Term>
 
                             <Term
@@ -520,15 +537,14 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     Success criteria are graded A, AA or AAA, and the levels are cumulative.
                                 </BlogHighlight>{" "}
-                                Level A is the floor. Level AA is the practical target and is what almost every law and
+                                Level A is the floor. Level AA is the usual target, and it&apos;s the level many laws and{" "}
                                 {/* 8 Oct 2026: WCAG 2.2 section 5.2.1 Note 2 says it "is not recommended that Level AAA
                                     conformance be required as a general policy for entire sites", not that AAA "is not required". */}
-                                procurement rule actually points at. Level AAA is an enhancement that the W3C recommends
+                                contracts name. Level AAA is an enhancement that the W3C recommends
                                 against requiring as a general policy for entire sites, because it is not possible to
                                 satisfy for all content.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> AAA in a sales document is usually either
-                                a misunderstanding or a way to justify a larger number. AA on named templates, with
-                                evidence, is what a real engagement looks like.
+                                <BlogHighlight>Why it matters:</BlogHighlight> if a quote promises AAA everywhere, ask for the list of criteria. Level AA on
+                                named pages, with test results, is easier to check.
                             </Term>
 
                             <Term
@@ -604,9 +620,8 @@ export default function WebAccessibilityGlossaryPage() {
                                     comparable role for United States federal procurement.
                                 </BlogHighlight>{" "}
                                 Both exist so that a buyer can put a testable requirement into a contract instead of the
-                                word accessible. Which one applies to you, from what date, and with what consequences,
-                                is a legal question with a jurisdiction-specific answer, and we do not publish dates for
-                                it here because a wrong date on this page would be worse than no date.{" "}
+                                word accessible. Which one applies to you, and from when, is a question for a lawyer. The{" "}
+                                <a href="#law" className={specLink}>law section above</a> covers the main US rules.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> the engineering work is the same either
                                 way. The paperwork, the deadline and the liability are not, and that part is not ours to
                                 answer.
@@ -653,8 +668,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 ask={
                                     <>
                                         &ldquo;Has anyone actually navigated our checkout with a screen reader, and can
-                                        I see the recording?&rdquo; This is the single highest-value question in the
-                                        list, and it is very rarely answered yes.
+                                        I see the recording?&rdquo; A recording shows you more than any score.
                                     </>
                                 }
                             >
@@ -673,8 +687,6 @@ export default function WebAccessibilityGlossaryPage() {
                             <Term
                                 id="accessibility-tree"
                                 name="Accessibility tree"
-                                href="/blog/agentic-browsing-pagespeed-score"
-                                hrefLabel="Why agents read the same tree"
                                 example={
                                     <>
                                         Chrome DevTools shows it: open the Elements panel, select a node, then look at
@@ -684,17 +696,14 @@ export default function WebAccessibilityGlossaryPage() {
                                 }
                             >
                                 <BlogHighlight>
-                                    The accessibility tree is a structure the browser computes from the DOM, describing
+                                    The accessibility tree is a structure the browser computes from the DOM (its own map of everything on the page), describing
                                     each element&apos;s role, name, state and value, and exposes to assistive technology
                                     through platform APIs.
                                 </BlogHighlight>{" "}
                                 It is the actual interface between your markup and every assistive tool, which makes it
                                 the thing worth debugging when something is announced wrongly.{" "}
-                                <BlogHighlight>Why it matters, and this part is new:</BlogHighlight> the accessibility
-                                tree is increasingly how automated agents read a page too. Chrome&apos;s experimental
-                                Lighthouse agentic browsing checks include accessibility-tree quality directly. Work
-                                that was framed for years as serving a minority of users is now also the work that
-                                decides whether an AI agent can complete a task on your site.
+                                <BlogHighlight>Why it matters:</BlogHighlight> if a button has no name here, a screen
+                                reader user hears &ldquo;button&rdquo; and nothing else.
                             </Term>
 
                             <Term
@@ -720,10 +729,8 @@ export default function WebAccessibilityGlossaryPage() {
                                 </BlogHighlight>{" "}
                                 The order should follow the meaning of the page rather than the source order left over
                                 from a CSS layout decision. Anything achievable with a mouse should be achievable
-                                without one, and a keyboard trap that cannot be escaped without a mouse is a failure at
-                                the lowest conformance level.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> this is the test that needs no tool, no
-                                budget and no specialist, and it finds things no automated scan reports.
+                                without one, and a keyboard trap that you can&apos;t leave without a mouse fails WCAG 2.1.2, level A.{" "}
+                                <BlogHighlight>Why it matters:</BlogHighlight> it&apos;s free, it takes minutes, and it finds problems that scans miss.
                             </Term>
 
                             <Term
@@ -732,9 +739,8 @@ export default function WebAccessibilityGlossaryPage() {
                                 example={
                                     <>
                                         The CSS declaration <code className="rounded bg-stone-100 px-1 py-0.5 text-[13px]">outline: none</code>{" "}
-                                        applied to interactive elements, with nothing put in its place, is probably the
-                                        most damaging single line in front-end development. It is usually added because
-                                        a designer disliked the default ring.
+                                        applied to interactive elements, with nothing put in its place, leaves keyboard users unable to see where they are.
+                                        It&apos;s often added because someone disliked the default ring.
                                     </>
                                 }
                             >
@@ -767,8 +773,7 @@ export default function WebAccessibilityGlossaryPage() {
                                     past repeated navigation straight to the main content.
                                 </BlogHighlight>{" "}
                                 It exists so a keyboard or screen reader user does not tab through the same forty
-                                navigation links on every page of your site. Bypassing repeated blocks is a level A
-                                requirement, and a skip link is the simplest way to satisfy it.{" "}
+                                navigation links on every page of your site. Bypassing repeated blocks is WCAG 2.4.1, a level A requirement, and a skip link is the simplest way to satisfy it.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> it costs one element and it is the
                                 clearest signal in the markup that somebody thought about this at all.
                             </Term>
@@ -792,7 +797,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 }
                             >
                                 <BlogHighlight>
-                                    prefers-reduced-motion is a CSS media feature that reports whether someone has asked
+                                    prefers-reduced-motion is a CSS media feature, a setting your page&apos;s styles can read, that reports whether someone has asked
                                     their operating system to minimise animation.
                                 </BlogHighlight>{" "}
                                 Respecting it matters because motion causes nausea, dizziness and migraine for people
@@ -809,7 +814,7 @@ export default function WebAccessibilityGlossaryPage() {
 
                         <div className="mb-6 rounded-2xl border border-stone-200 bg-white p-6 shadow-xs md:p-7">
                             <p className="text-[15px] leading-relaxed text-stone-600 md:text-base">
-                                These seven are grouped together because they are not exotic.{" "}
+                                These seven terms cover the everyday failures.{" "}
                                 {finding("top-failure-types-2026").statement}. Every term in this section is one of
                                 those, or sits directly alongside them. See{" "}
                                 <Link href="/blog/web-accessibility-statistics-2026" className="font-medium text-cognac hover:underline">
@@ -826,8 +831,8 @@ export default function WebAccessibilityGlossaryPage() {
                                 example={
                                     <>
                                         Light grey text on white reads as tasteful restraint in a design tool on a
-                                        calibrated monitor, and as nothing at all on a phone held outdoors. That is why
-                                        it is the most common failure on the web by a wide margin.
+                                        calibrated monitor, and as nothing at all on a phone held outdoors. It is
+                                        the most common failure in WebAIM&apos;s 2026 scan.
                                     </>
                                 }
                                 ask={
@@ -844,11 +849,10 @@ export default function WebAccessibilityGlossaryPage() {
                                 </BlogHighlight>{" "}
                                 WCAG at level AA asks for at least 4.5:1 for normal-size text and 3:1 for large text,
                                 with 3:1 also applying to interface components and meaningful graphics. It appeared on{" "}
-                                83.9% of home pages in the 2026 WebAIM Million, making it the single most common
-                                detected failure.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it is a hex value. The most widespread
-                                accessibility failure on the web is fixable by changing a colour, which tells you
-                                something about how much of this problem is really a design-review problem.
+                                83.9% of home pages in the 2026 WebAIM Million, making it the most common
+                                failure that scan detected.{" "}
+                                <BlogHighlight>Why it matters:</BlogHighlight> many contrast failures can be fixed by choosing a darker or lighter colour. If the
+                                text sits on a photo or a gradient, the background may need to change too.
                             </Term>
 
                             <Term
@@ -865,8 +869,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 ask={
                                     <>
                                         &ldquo;Who writes our alt text, and against what rule?&rdquo; If the answer is
-                                        that a plugin generates it, you have an attribute-present problem rather than an
-                                        alternative-text solution.
+                                        that a plugin generates it, you have a description that may be wrong. Someone still needs to check it.
                                     </>
                                 }
                             >
@@ -900,8 +903,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 </BlogHighlight>{" "}
                                 It disappears the moment somebody types, it is frequently rendered in grey too light to
                                 read, and it is not reliably announced. Missing form input labels appeared on 51% of
-                                home pages in the 2026 data, which is remarkable given how many of those home pages
-                                carry only a search box or a newsletter signup.{" "}
+                                home pages in the 2026 data.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> visible labels help everyone. This is one
                                 of the places where the accessible version and the higher-converting version are the
                                 same version.
@@ -924,9 +926,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 This is not a style preference; it follows directly from how people navigate. Pulling up
                                 a list of links is a standard screen reader behaviour, and it strips every link of its
                                 surrounding context by design.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> descriptive link text also happens to be
-                                what search engines and answer engines use to understand what you are linking to, so
-                                this one pays twice.
+                                <BlogHighlight>Why it matters:</BlogHighlight> clear link text also tells search engines what the linked page is about.
                             </Term>
 
                             <Term
@@ -964,7 +964,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 ask={
                                     <>
                                         &ldquo;Do our headings describe the content under them, or were they picked for
-                                        size?&rdquo; The honest answer on most sites is the second one.
+                                        size?&rdquo; Pick any page and read only its headings. They should tell you what the page covers.
                                     </>
                                 }
                             >
@@ -977,8 +977,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>skipping a heading level is not itself a WCAG AA failure</BlogHighlight>,
                                 despite how often it is reported as one. The genuine problems are headings that are
                                 missing, inaccurate, or used purely as styling.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> when an audit leads with skipped heading
-                                levels, it is usually a tool export being presented as an assessment.
+                                <BlogHighlight>Why it matters:</BlogHighlight> if an audit reports a skipped level as a failure, ask which WCAG criterion it breaks.
                             </Term>
 
                             <Term
@@ -998,9 +997,8 @@ export default function WebAccessibilityGlossaryPage() {
                                 </BlogHighlight>{" "}
                                 Without it a screen reader may apply the wrong pronunciation rules to otherwise perfect
                                 content. It is a level A requirement and it is a single attribute.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it is the cheapest item on this entire
-                                page, and it is genuinely missing on a great many sites, including multilingual ones
-                                where it matters most.
+                                <BlogHighlight>Why it matters:</BlogHighlight> it takes one attribute to fix, and it was missing on 13.5% of home pages in
+                                WebAIM&apos;s 2026 scan. The rule is WCAG 3.1.1, level A.
                             </Term>
                         </div>
 
@@ -1077,9 +1075,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 Native elements map to them automatically: header becomes banner, nav becomes
                                 navigation, main becomes main, footer becomes contentinfo, aside becomes complementary.
                                 No extra attributes are needed if the right elements are used.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> this is the second time on this page that
-                                the correct answer is simply to use the element that already exists, and it will not be
-                                the last.
+                                <BlogHighlight>Why it matters:</BlogHighlight> landmarks let people skip straight to the part they came for.
                             </Term>
 
                             <Term
@@ -1110,8 +1106,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 name="Manual testing"
                                 example={
                                     <>
-                                        Turn on a screen reader and try to complete your own checkout. Most teams stop
-                                        within two minutes, because they have found the problem and it is large.
+                                        Turn on a screen reader and try to complete your own checkout. Write down the first point where you get stuck. That&apos;s your first fix.
                                     </>
                                 }
                                 ask={
@@ -1126,11 +1121,10 @@ export default function WebAccessibilityGlossaryPage() {
                                     accurate, whether reading order makes sense, whether an error message explains how
                                     to recover, whether the task can actually be completed.
                                 </BlogHighlight>{" "}
-                                It is slower and it does not scale, and it is where the real barriers are found. Testing
+                                It&apos;s slower, and it finds barriers that scans miss. Testing
                                 with people who use assistive technology daily is better still, and different in kind
                                 from a developer trying a screen reader for an afternoon.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> the gap between a passing scan and a
-                                usable site is entirely made of things only this finds.
+                                <BlogHighlight>Why it matters:</BlogHighlight> a page can pass a scan and still be impossible to use.
                             </Term>
 
                             <Term
@@ -1158,8 +1152,6 @@ export default function WebAccessibilityGlossaryPage() {
                             <Term
                                 id="lighthouse-a11y"
                                 name="The Lighthouse accessibility score"
-                                href="/blog/core-web-vitals-explained"
-                                hrefLabel="The same discipline applied to performance scores"
                                 example={
                                     <>
                                         A page scoring 100 in Lighthouse can still be impossible to complete with a
@@ -1183,9 +1175,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 Lighthouse&apos;s own report says automatic detection can only detect a subset of
                                 issues and does not guarantee the accessibility of your web app, so a perfect score is
                                 not proof the page is accessible.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it is a useful smoke test and a bad
-                                acceptance criterion, which is the same thing this site says about the performance
-                                score sitting next to it.
+                                <BlogHighlight>Why it matters:</BlogHighlight> it&apos;s a quick first check. Don&apos;t accept it as proof that the work is done.
                             </Term>
 
                             <Term
@@ -1217,17 +1207,12 @@ export default function WebAccessibilityGlossaryPage() {
                         <section className="my-14 rounded-2xl bg-charcoal p-8 text-white">
                             <h2 className="mb-3 font-serif text-3xl">Where does your own site sit?</h2>
                             <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                                Definitions are the easy half. Our{" "}
-                                <Link href="/free-audit" className="font-semibold text-orange-300 underline underline-offset-4">
-                                    free technical audit
-                                </Link>{" "}
-                                scans a URL you give it and reports what it finds, with no signup and no diagnosis
-                                invented to sell you something. If you would rather a person walked through it with
-                                you, that offer stands too.
+                                The free audit checks a page you choose and shows the result on screen. You can also ask a founder to
+                                review up to three public pages by email.
                             </p>
-                            <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
-                                Book a 15-minute review <ArrowRight className="h-4 w-4" />
-                            </CalModalButton>
+                            <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
+                                Check a page free <ArrowRight className="h-4 w-4" />
+                            </Link>
                         </section>
 
                         <BlogFaq faqs={postFAQs} heading="Frequently asked questions" />

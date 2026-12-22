@@ -193,9 +193,9 @@ export default function WordPressMigrationCostPage() {
                     <InsightBox variant="info" label="Why this page publishes only our own tiers">
                         The prices above are ours. We do not publish a market-wide range for a WordPress migration,
                         because ranges like that mix unlike project types, scopes, regions and levels of finish, and a
-                        figure stated without a defined sample and scope is not something a buyer can plan against. The
-                        published averages you will find elsewhere mostly average a free host transfer together with a
-                        full platform rebuild, which is why they spread so widely. Establish which
+                        figure stated without a defined sample and scope is not something a buyer can plan against. When you
+                        see an average elsewhere, check whether it mixes free host transfers with full platform
+                        rebuilds. Establish which
                         job you are buying first, then use our tiers as a starting point and let the accepted written
                         terms set the final price, included work, sign-off checks and how we correct problems.
                     </InsightBox>
@@ -270,7 +270,7 @@ export default function WordPressMigrationCostPage() {
                             Between a free host transfer and a paid rebuild sits the option most cost articles list and
                             then drop: moving the site yourself with a migration plugin. For a standard WordPress site
                             going to another WordPress host, that route works and costs almost
-                            nothing. It is the right answer more often than an agency will tell you. What nobody tells
+                            nothing. We think it&apos;s the right answer for many simple sites. What nobody tells
                             you is where it stops working, which is the part worth knowing before you start at ten at
                             night.
                         </BlogText>
@@ -278,10 +278,10 @@ export default function WordPressMigrationCostPage() {
                     <BlogText>
                         Four conditions are where the plugin route breaks. A database large
                         enough that the export times out on shared hosting, which usually shows up as a partial
-                        archive rather than an error. Serialized data in the options table, where a find-and-replace
+                        archive rather than an error. Serialized data in the options table (settings stored as one packed string that breaks if its length changes), where a find-and-replace
                         on the old domain silently corrupts anything the plugin did not unserialize first. Custom
                         tables written by a plugin that the migration tool does not know to carry, which is common with
-                        membership, booking and form-entry plugins. And anything multisite, where the mapping between
+                        membership, booking and form-entry plugins. And anything multisite (several sites sharing one WordPress install), where the mapping between
                         sites and their uploads is the thing that breaks rather than the content.
                     </BlogText>
                     <BlogText>
@@ -294,7 +294,7 @@ export default function WordPressMigrationCostPage() {
 
                     <BlogHeader id="pages">Price the templates, not the page count</BlogHeader>
                     <BlogText>
-                        One template can produce hundreds of consistent posts, while ten manually composed pages may
+                        Price the systems that make the pages. One template can produce hundreds of consistent posts, while ten manually composed pages may
                         contain ten distinct layouts and behaviors. Group URLs by template, content model and journey.
                         Record page-builder components, shortcodes, reusable blocks, custom post types, taxonomies,
                         forms and conditional behavior. Price the systems that generate the pages, not only the URL total, so a large blog on one
@@ -335,7 +335,7 @@ export default function WordPressMigrationCostPage() {
                         items={[
                             "Every existing web address forwarded to its new page, including archive pages, tag and category pages, image pages and campaign links. Pointing everything at the homepage is not forwarding, it is losing them.",
                             "Content migration with reconciliation, not just an export. Counts checked, fields mapped, relationships preserved, media re-linked and exceptions reported.",
-                            "Page-builder layouts rebuilt as templates. Elementor, Divi, WPBakery and similar store layout as their own markup and shortcodes, so what comes out of a WordPress export is not something a different architecture can render. In the inventories we&apos;ve run, those pages had to be rebuilt, and someone has to price that.",
+                            "Page-builder layouts rebuilt as templates. Elementor, Divi, WPBakery and similar store layout as their own markup and shortcodes, so what comes out of a WordPress export is not something a different architecture can render. In the inventories we've run, those pages had to be rebuilt, and someone has to price that.",
                             "Form handling end to end: submission, validation, spam protection, notification delivery, storage and whatever CRM or email tool currently receives the data.",
                             "The editorial experience after launch. Which CMS, which fields, who can publish, how preview and scheduling work. A site nobody can update is a problem you discover in week three.",
                             "Your analytics and cookie consent keep working, so your history still lines up and nothing quietly stops tracking on launch day.",
@@ -494,15 +494,14 @@ export default function WordPressMigrationCostPage() {
                     />
                     <InsightBox variant="info" label="How we handle this">
                         We run the diagnosis before recommending a rebuild, and if the evidence points at repair we say so.
-                        That costs us the project sometimes. It costs considerably more to deliver a migration a client
-                        did not need and cannot operate, and it is the kind of thing that shows up in the reference call
-                        two years later.
+                        You get the cause and our recommendation in writing, so you can take them to another developer
+                        if you prefer.
                     </InsightBox>
 
                     <BlogHeader id="cutover">Cutover and rollback</BlogHeader>
                     <BlogText>
-                        Build and test while the source remains available as the plan permits. Before launch, lower DNS
-                        timing where appropriate, freeze or reconcile writes, back up relevant systems, verify
+                        Build and test while the source remains available as the plan permits. Before launch, shorten the DNS
+                        timing where appropriate (so the domain switches over faster), freeze or reconcile writes, back up relevant systems, verify
                         redirects, forms and analytics, name the decision-maker and define rollback triggers. Universal
                         zero interruption is not promised.
                     </BlogText>
@@ -518,7 +517,7 @@ export default function WordPressMigrationCostPage() {
                     <BlogHeader id="payment">Payment, refund and support</BlogHeader>
                     <BlogText>
                         A common payment schedule is 30% to start and 70% on delivery. We can agree on another schedule in writing.{" "}
-                        {SIGNED_SCOPE_REFUND} Your bank or payment provider handles settlement, which can take up to 10 to 12 business days.
+                        {SIGNED_SCOPE_REFUND} Your bank or payment provider handles settlement, which can take 10 to 12 business days.
                         Your contract covers changes of mind, exceptions and work in progress. Package discussions may start with 15
                         calendar days of launch defect support on Starter and 30 on Growth and Scale, and support
                         applies only when the accepted project terms record it.
@@ -543,16 +542,15 @@ export default function WordPressMigrationCostPage() {
 
                     <BlogHeader id="worth-it">Is migration financially worth it?</BlogHeader>
                     <BlogText>
-                        Compare the target with a maintain-and-optimize WordPress option. Use current invoices, internal
+                        It depends on your own numbers. Compare the cost of moving with the cost of keeping and tuning WordPress. Use current invoices, internal
                         work, planned changes, target provider cost and migration cost. Keep hypothetical traffic and
                         revenue outside the base case unless dated first-party evidence and an attribution method
                         support them. No universal revenue threshold or payback period applies. For the longer view,{" "}
                         <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className={inlineLinkClass}>the three-year cost comparison of WordPress and custom code</Link>{" "}
                         models both columns, and{" "}
                         <Link href="/blog/wordpress-vs-nextjs" className={inlineLinkClass}>the WordPress and Next.js platform comparison</Link>{" "}
-                        covers the capability differences behind them. We ran the same arithmetic on our own site and
-                        published the working in{" "}
-                        <Link href="/blog/why-we-chose-nextjs-over-wordpress-2026" className={inlineLinkClass}>why we moved off WordPress ourselves</Link>.
+                        covers the capability differences behind them. We also list what we gave up by building on Next.js in{" "}
+                        <Link href="/blog/why-we-chose-nextjs-over-wordpress-2026" className={inlineLinkClass}>why we chose Next.js over WordPress</Link>.
                     </BlogText>
 
                     {postFAQs.length > 0 && (

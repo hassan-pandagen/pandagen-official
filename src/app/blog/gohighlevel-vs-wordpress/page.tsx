@@ -323,15 +323,15 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogText>
                         There are two other routes. You can copy a form&apos;s or calendar&apos;s embed code from HighLevel and
                         paste it into a Custom HTML block. Or you can keep your WordPress form plugin and add HighLevel&apos;s
-                        External Tracking script, which HighLevel says captures submissions from Gravity Forms, WPForms and
+                        External Tracking script (a short piece of code pasted into your site), which HighLevel says captures submissions from Gravity Forms, WPForms and
                         Contact Form 7, along with page views and UTM parameters. Its limit is written in the same article:
                         &ldquo;Forms embedded via iframes or third-party widgets are not supported.&rdquo;
                     </BlogText>
                     <BlogText>
                         One thing to read before you install. On December 22, 2026, WordPress.org showed the LeadConnector
                         plugin with 20,000+ active installations, tested up to WordPress 7.1.5, and a rating of 2.3 out of
-                        5 from 23 reviews. That&apos;s still too few reviews to judge the plugin by, but it&apos;s enough to
-                        justify a test on a staging copy before it touches a live site: submit each form and calendar once,
+                        5 from 23 reviews. That&apos;s a low rating from a small number of people, so test the plugin on a
+                        staging copy (a private duplicate of your site) before it touches the live one: submit each form and calendar once,
                         check the contact appears in HighLevel with its source, and check its workflow fired. If your site
                         runs on HighLevel&apos;s own WordPress hosting, HighLevel says the plugin is &ldquo;automatically
                         installed and configured for you.&rdquo;
@@ -340,8 +340,8 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogHeader id="tracking">Which one tracks leads and ad clicks more reliably?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            HighLevel&apos;s builder has the shorter path to lead attribution, so you can see which ad
-                            produced which lead. HighLevel says its forms, surveys, calendars, chat widgets and order forms
+                            HighLevel&apos;s builder has the shorter path, because its own forms record which ad
+                            brought each lead. HighLevel says its forms, surveys, calendars, chat widgets and order forms
                             capture attribution when a contact completes them, and every contact stores both a first and a
                             latest attribution. On WordPress, HighLevel documents the same capture for leads that come
                             through a HighLevel form or a form that External Tracking supports.
@@ -357,7 +357,7 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogText>
                         There&apos;s also a difference in how scripts load. HighLevel says the head and body tracking codes
                         in its builder &ldquo;are injected on the client side (browser), so they won&apos;t appear inside the
-                        &lt;head&gt; tag in the source code.&rdquo; Google Tag Manager works with that, according to the same
+                        &lt;head&gt; tag in the source code.&rdquo; In plain terms, they load after the page arrives. Google Tag Manager works with that, according to the same
                         article. If a tool or a partner needs to find a tag in the page source, open View Source and check
                         it&apos;s there before you rely on it. On WordPress, the tag sits wherever your theme or tag manager
                         writes it.
@@ -416,8 +416,8 @@ export default function GoHighLevelVsWordPressPage() {
                         crawlers that don&apos;t run JavaScript need. Check your own pages the same way with View Source.
                     </BlogText>
                     <BlogText>
-                        These controls don&apos;t decide rankings by themselves. A HighLevel site with useful, specific pages can outrank a
-                        WordPress site with thin ones. The controls matter when you&apos;re publishing a lot: dozens of
+                        These controls don&apos;t decide rankings by themselves. We&apos;d still expect useful, specific pages on HighLevel to do better than
+                        thin ones on WordPress. The controls matter when you&apos;re publishing a lot: dozens of
                         location pages, a long-running blog, or a migration with hundreds of old URLs to redirect.
                     </BlogText>
 

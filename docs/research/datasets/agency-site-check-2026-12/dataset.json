@@ -1,0 +1,100 @@
+[
+ {
+  "site": "site 1",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "site 2",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "site 3",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": true,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "site 4",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "site 5",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "site 6",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": true,
+  "figure_on_that_page": false,
+  "linked_a_work_page": false
+ },
+ {
+  "site": "site 7",
+  "home_status": 403,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": false
+ },
+ {
+  "site": "site 8",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "site 9",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": true,
+  "figure_on_that_page": true,
+  "linked_a_work_page": false
+ },
+ {
+  "site": "site 10",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "site 11",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "site 12",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "site 13",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": false,
+  "figure_on_that_page": false,
+  "linked_a_work_page": true
+ },
+ {
+  "site": "our own site (control)",
+  "home_status": 200,
+  "linked_a_page_matching_pricing": true,
+  "figure_on_that_page": true,
+  "linked_a_work_page": true
+ }
+]

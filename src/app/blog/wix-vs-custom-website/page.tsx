@@ -223,7 +223,7 @@ export default function WixVsCustomWebsitePage() {
                     <BlogText>
                         Wix is good for a small business whose needs fit its plan: one subscription
                         covers the editor, hosting and business apps, and non-technical staff can run it. It&apos;s a
-                        weaker fit when you need to own the site outright or connect it to systems Wix doesn&apos;t support.
+                        weaker fit when you want to be able to move the working site to another host, or connect it to systems Wix doesn&apos;t support.
                     </BlogText>
                     <p className="mb-2 font-bold text-charcoal">Pros</p>
                     <BlogList

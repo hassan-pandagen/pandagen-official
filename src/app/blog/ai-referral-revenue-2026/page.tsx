@@ -7,16 +7,11 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogQuote, BlogText, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogHighlight, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { asOf } from "@/data/spec-facts";
-import {
-    rows, aiRows, aiOrders, aiRevenue, totalOrders, totalRevenue, aiShareOfAll,
-    siteAov, aov, row, usd, pct, chatgptVsGoogleAds,
-    trueZeroes, provenance, window_, corroboration, outlier,
-    monthly, monthlyAiAverage, monthlyAiRange, monthShare, studyReadOnLabel,
-} from "@/data/ai-referral-facts";
+import { rows, aiRows, aiOrders, aiRevenue, totalOrders, totalRevenue, aiShareOfAll, siteAov, aov, row, usd, pct, chatgptVsGoogleAds, trueZeroes, provenance, window_, corroboration, monthly, monthlyAiAverage, monthlyAiRange, monthShare, studyReadOnLabel } from "@/data/ai-referral-facts";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
@@ -51,7 +46,7 @@ export const metadata: Metadata = {
     ],
     openGraph: {
         title, description, type: "article",
-        publishedTime: "2026-08-18", modifiedTime: "2026-11-21",
+        publishedTime: "2026-08-18", modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"], url: canonicalUrl,
         images: [ogImageForPath("/blog/ai-referral-revenue-2026")],
     },
@@ -68,7 +63,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/ai-referral-revenue-2026"),
             datePublished: "2026-08-18T00:00:00-05:00",
-            dateModified: "2026-11-21T00:00:00-05:00",
+            dateModified: "2026-12-22T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -83,8 +78,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Research",
             inLanguage: "en-US",
-            wordCount: 2035,
-            timeRequired: "PT11M",
+            wordCount: 1550,
+            timeRequired: "PT7M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             about: [
                 { "@type": "Thing", name: "ChatGPT", sameAs: ["https://en.wikipedia.org/wiki/ChatGPT"] },
@@ -137,15 +132,17 @@ export default function AiReferralRevenuePage() {
                             <span className="italic text-cognac">{chatgptVsGoogleAds}x</span>, March to August 2026
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Over {window_.label}, a store we operate took {totalOrders} orders worth{" "}
-                            {usd(totalRevenue)}. ChatGPT accounted for {usd(chatgpt.revenueUsd)} of it and Google Ads
-                            for {usd(googleAds.revenueUsd)}. AI assistants together produced {aiOrders} orders and{" "}
-                            {usd(aiRevenue)}, which is {aiShareOfAll} of all revenue.
+                            Yes, AI assistants can bring in real orders. Over {window_.label}, a store we operate
+                            recorded {usd(chatgpt.revenueUsd)} from ChatGPT and {usd(googleAds.revenueUsd)} from Google Ads. All
+                            AI assistants together brought {aiOrders} orders worth {usd(aiRevenue)}, or {aiShareOfAll} of
+                            revenue. Normal Google search still earned far more, at {usd(row("Google").revenueUsd)}, and Google
+                            Ads had only {googleAds.orders} orders, so the comparison is with a small ad budget.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             {provenance.business} is {provenance.relationship.charAt(0).toLowerCase()}
                             {provenance.relationship.slice(1)} We publish the relationship because it changes how you
-                            should read the numbers. Figures read on {window_.verifiedAt}.
+                            should read the numbers. The headline and tables use the figures read on {window_.verifiedAt}. Read again on 19 November 2026,
+                            after some orders had their source corrected, the gap was 6.3 times instead of {chatgptVsGoogleAds}.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -153,36 +150,23 @@ export default function AiReferralRevenuePage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="ai-referral-revenue-2026" published="2026-08-18" readTime="11 min" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="ai-referral-revenue-2026" published="2026-08-18" readTime="7 min" />
 
-                    <BlogHeader>How we recorded AI discovery</BlogHeader>
-                    <BlogText>
-                        <BlogHighlight>Referrer-only attribution can miss AI-assisted discovery.</BlogHighlight>{" "}
-                        Referrers and campaign parameters vary by link and client. A later direct visit or brand search
-                        may not retain the earlier AI interaction. This dataset cannot measure how often that happens
-                        elsewhere, so missing attribution alone does not prove a large hidden AI audience.
-                    </BlogText>
-                    <BlogText>
-                        {provenance.business} records surviving referrer signals and customers&apos; answers to
-                        &ldquo;How did you find us?&rdquo; in its quote and CRM workflow. Those inputs feed the
-                        recorded source value used for these orders. A customer-declared discovery source is useful
-                        evidence, but it is not the same as a captured referral click.
-                    </BlogText>
-                    <InsightBox label="A practical tracking step">
-                        Add a discovery question to your enquiry form and keep the answer alongside any captured
-                        referrer or campaign signal. Review the records over a stated period. Missing referral data
-                        alone does not show whether a customer first encountered the business in an AI answer.
-                    </InsightBox>
 
-                    <BlogQuote>
-                        These figures describe recorded discovery sources for one store, not how much AI traffic
-                        other businesses receive.
-                    </BlogQuote>
+                    <BlogHeader id="track">How to track AI sales in your own business</BlogHeader>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Add &quot;How did you find us?&quot; to your enquiry or checkout form, with ChatGPT and other AI assistants as choices.</li>
+                        <li>Save the answer on the order, next to the referring site your analytics recorded. The two won&apos;t always agree, and it helps to see both.</li>
+                        <li>Review it after a quarter. One large order can swing a small channel by several points in a single month.</li>
+                    </ol>
+                    <BlogText>
+                        You need the question because analytics alone misses people. Someone can read about you in ChatGPT, then search your name the next day, and your report will say Google. {provenance.business} records both the referring site and the customer&apos;s own answer, and the figures here use that combined record.
+                    </BlogText>
 
                     <BlogHeader>Revenue by source, {window_.label}</BlogHeader>
                     <BlogText>
-                        Every row Panda Patches recorded, including the ones that produced nothing. Sorted by revenue.
-                        AI assistants are marked so you can find them without hunting.
+                        The ten largest sources, sorted by revenue, with everything else added up in one row. AI assistants
+                        are highlighted.
                     </BlogText>
                     <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200">
                         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
@@ -198,7 +182,7 @@ export default function AiReferralRevenuePage() {
                                 </tr>
                             </thead>
                             <tbody>
-                                {rows.map((r) => {
+                                {rows.slice(0, 10).map((r) => {
                                     const isAi = r.kind === "ai-assistant";
                                     return (
                                         <tr key={r.source} className={`border-t border-stone-200 ${isAi ? "bg-cognac/5" : ""}`}>
@@ -212,6 +196,12 @@ export default function AiReferralRevenuePage() {
                                         </tr>
                                     );
                                 })}
+                                <tr className="border-t border-stone-200">
+                                    <th scope="row" className="px-4 py-2.5 font-medium text-charcoal">{rows.length - 10} other sources</th>
+                                    <td className="px-4 py-2.5 text-right tabular-nums text-stone-600">{rows.slice(10).reduce((n, r) => n + r.orders, 0)}</td>
+                                    <td className="px-4 py-2.5 text-right tabular-nums text-stone-600">{usd(rows.slice(10).reduce((n, r) => n + r.revenueUsd, 0))}</td>
+                                    <td className="px-4 py-2.5 text-right tabular-nums text-stone-600">{pct(rows.slice(10).reduce((n, r) => n + r.revenueUsd, 0), totalRevenue)}</td>
+                                </tr>
                                 <tr className="border-t-2 border-stone-300 bg-stone-50 font-bold">
                                     <th scope="row" className="px-4 py-3 text-charcoal">Total</th>
                                     <td className="px-4 py-3 text-right tabular-nums text-charcoal">{totalOrders}</td>
@@ -222,7 +212,7 @@ export default function AiReferralRevenuePage() {
                         </table>
                     </div>
                     <BlogText>
-                        {window_.note}
+                        AI assistants&apos; share is {usd(aiRevenue)} divided by {usd(totalRevenue)}, which is {aiShareOfAll}. &quot;Other&quot; is four orders whose source wasn&apos;t classified. Both totals leave out Web Checkout (48 orders, $10,295.11), because the store treats it as a way to complete an order and not as a source of customers.
                     </BlogText>
                     {/* 19 Nov 2026: dated re-read note; the headline keeps the 18 Aug reading. */}
                     <BlogText>
@@ -230,69 +220,6 @@ export default function AiReferralRevenuePage() {
                         the customer&apos;s earlier quote, chat or order: one order in this window (9 August, $114) moved
                         from Direct to Google Ads. On that reading Google Ads is 6 orders and $1,847.35, and ChatGPT
                         out-earned it by 6.3&times;.
-                    </BlogText>
-
-                    <BlogHeader>What each AI assistant produced</BlogHeader>
-                    <BlogText>
-                        <BlogHighlight>ChatGPT did the volume, but it is not the whole picture.</BlogHighlight> Six
-                        assistants appear separately, including Google AI Overview, which most analytics setups cannot
-                        distinguish from ordinary Google organic traffic at all.
-                    </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200">
-                        <table className="w-full min-w-[30rem] border-collapse text-left text-sm">
-                            <caption className="sr-only">Orders, revenue and average order value by AI assistant</caption>
-                            <thead className="bg-stone-100 text-charcoal">
-                                <tr>
-                                    <th scope="col" className="px-4 py-3 font-bold">Assistant</th>
-                                    <th scope="col" className="px-4 py-3 text-right font-bold">Orders</th>
-                                    <th scope="col" className="px-4 py-3 text-right font-bold">Revenue</th>
-                                    <th scope="col" className="px-4 py-3 text-right font-bold">Avg order</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                {aiRows.map((r) => (
-                                    <tr key={r.source} className="border-t border-stone-200">
-                                        <th scope="row" className="px-4 py-2.5 font-medium text-charcoal">{r.source}</th>
-                                        <td className="px-4 py-2.5 text-right tabular-nums text-stone-600">{r.orders}</td>
-                                        <td className="px-4 py-2.5 text-right tabular-nums text-stone-600">{usd(r.revenueUsd)}</td>
-                                        <td className="px-4 py-2.5 text-right tabular-nums text-stone-600">{usd(aov(r.source))}</td>
-                                    </tr>
-                                ))}
-                            </tbody>
-                        </table>
-                    </div>
-                    <BlogText>
-                        The average order across the whole store is {usd(siteAov)}. ChatGPT sits below that at{" "}
-                        {usd(aov("ChatGPT"))}, so it brings more orders of smaller size. Claude sits well above it at{" "}
-                        {usd(aov("Claude"))}. <BlogHighlight>That Claude figure rests on {row("Claude").orders} orders and proves nothing.</BlogHighlight>{" "}
-                        It is here because leaving it out would be selective, not because four orders support a
-                        conclusion. Treat it as a thing to watch, not a finding.
-                    </BlogText>
-
-                    <BlogHeader>The channels that produced nothing</BlogHeader>
-                    <BlogText>
-                        {trueZeroes.join(", ")} each recorded zero orders and zero revenue across the whole window.
-                        Those are real zeroes, published as zeroes.
-                    </BlogText>
-                    <BlogText>
-                        We include them because a table showing only the sources that worked is an advertisement. The
-                        useful version shows what was tried and did not pay, which for this store is the entire
-                        short-form video category over six months.
-                    </BlogText>
-
-                    <BlogHeader>Separate Google AI visibility evidence</BlogHeader>
-                    <BlogText>
-                        <BlogHighlight>Google reports visibility, not the source of these orders.</BlogHighlight>{" "}
-                        {corroboration.instrument} for the same property recorded{" "}
-                        {Number(corroboration.totalImpressions).toLocaleString("en-US")} impressions over{" "}
-                        {corroboration.window}, rising from roughly {corroboration.dailyLow} a day in mid-May to{" "}
-                        {corroboration.dailyHigh} on {corroboration.dailyHighDate}.
-                    </BlogText>
-                    <BlogText>
-                        The store&apos;s referrer and customer-declared records describe attributed orders and revenue.
-                        Google&apos;s report describes appearances in its own AI search features. These are separate
-                        measurements: the impressions do not verify ChatGPT order attribution, the revenue ratio or
-                        the effect of any particular website change. {corroboration.limitation}
                     </BlogText>
 
                     <BlogHeader>Month by month since the study</BlogHeader>
@@ -351,46 +278,59 @@ export default function AiReferralRevenuePage() {
                         an AI answer, not a visit or an order, and this window is later than the one reported above.
                     </BlogText>
 
-                    <BlogHeader>What a customer actually typed</BlogHeader>
                     <BlogText>
-                        One customer explained where she had come from without being asked. She had gone to ChatGPT and
-                        asked for <BlogHighlight>patch companies with no or low minimums</BlogHighlight>, and the store
-                        came up.
-                    </BlogText>
-                    <BlogText>
-                        The query is the useful part. She did not search the category, she searched a constraint. Nobody
-                        wins that phrasing by publishing a page about custom patches; you win it by stating your
-                        minimum order quantity somewhere a model can read it. Every product decision the business had
-                        already made and never written down plainly is a query like that one going to a competitor.
-                        We are quoting her anonymously because permission to use her name is hers to give and had not
-                        been given when this was published.
+                        Not everything worked. {trueZeroes.join(", ")} each recorded no orders in the study window.
                     </BlogText>
 
-                    <BlogHeader>How this compares to a larger study of brands</BlogHeader>
+                    <BlogHeader>What each AI assistant produced</BlogHeader>
                     <BlogText>
-                        <BlogHighlight>A 94-brand study found the same thing about order value that a single store found here.</BlogHighlight>{" "}
-                        Visibility Labs analysed twelve months of Google Analytics data from 94 seven and eight-figure
-                        ecommerce brands across 2025, comparing 9.46 million non-branded organic sessions against
-                        135,000 ChatGPT referral sessions. ChatGPT traffic converted at 1.81% versus 1.39% for
-                        non-branded organic, but its average order value was{" "}
-                        <a href="https://searchengineland.com/chatgpt-vs-non-branded-organic-search-conversions-470321" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">
-                            $204 against $238 for organic
-                        </a>
-                        , a 14.3% gap, leaving revenue per session 10.3% higher rather than 31%.
+                        <BlogHighlight>ChatGPT did the volume, but it is not the whole picture.</BlogHighlight> Six
+                        assistants appear separately, including Google AI Overview, which most analytics setups cannot
+                        distinguish from ordinary Google organic traffic at all.
+                    </BlogText>
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200">
+                        <table className="w-full min-w-[30rem] border-collapse text-left text-sm">
+                            <caption className="sr-only">Orders, revenue and average order value by AI assistant</caption>
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr>
+                                    <th scope="col" className="px-4 py-3 font-bold">Assistant</th>
+                                    <th scope="col" className="px-4 py-3 text-right font-bold">Orders</th>
+                                    <th scope="col" className="px-4 py-3 text-right font-bold">Revenue</th>
+                                    <th scope="col" className="px-4 py-3 text-right font-bold">Avg order</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {aiRows.map((r) => (
+                                    <tr key={r.source} className="border-t border-stone-200">
+                                        <th scope="row" className="px-4 py-2.5 font-medium text-charcoal">{r.source}</th>
+                                        <td className="px-4 py-2.5 text-right tabular-nums text-stone-600">{r.orders}</td>
+                                        <td className="px-4 py-2.5 text-right tabular-nums text-stone-600">{usd(r.revenueUsd)}</td>
+                                        <td className="px-4 py-2.5 text-right tabular-nums text-stone-600">{usd(aov(r.source))}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        The average order across the whole store is {usd(siteAov)}. ChatGPT sits below that at{" "}
+                        {usd(aov("ChatGPT"))}, so it brings more orders of smaller size. Claude sits well above it at{" "}
+                        {usd(aov("Claude"))}. <BlogHighlight>That Claude figure rests on {row("Claude").orders} orders and proves nothing.</BlogHighlight>{" "}
+                        It is here because leaving it out would be selective, not because four orders support a
+                        conclusion. Treat it as a thing to watch, not a finding.
+                    </BlogText>
+
+
+                    <BlogHeader>Why customers find a store through ChatGPT</BlogHeader>
+                    <BlogText>
+                        One customer told the store how she found it. She had asked ChatGPT for <strong>patch companies with no or low minimums</strong>, and its name came up. We quote her without her name because she hasn&apos;t given permission to use it.
                     </BlogText>
                     <BlogText>
-                        Our single store shows the same direction on the part that overlaps. ChatGPT&apos;s average
-                        order here is {usd(aov("ChatGPT"))} against a site average of {usd(siteAov)}. Two samples with
-                        nothing in common, one of 94 brands and one of {totalOrders} orders, both finding that AI
-                        assistants send smaller orders than the channel they are compared against. That is worth more
-                        than either finding alone, and it is the reason the AOV column is on this page at all.
+                        She searched for a condition, not a category. If your site never states your minimum order, turnaround time, materials or service area, an assistant has nothing to match with a question like hers. Writing those down plainly is a sensible first step. Our <Link href="/blog/aeo-playbook-built-into-every-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AEO playbook</Link> covers the rest, and <Link href="/blog/agentic-browsing-pagespeed-score" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">agentic browsing</Link> explains what an assistant must be able to load.
                     </BlogText>
+
+                    <BlogHeader>Are AI orders smaller?</BlogHeader>
                     <BlogText>
-                        <BlogHighlight>This dataset records revenue by individual assistant.</BlogHighlight>{" "}
-                        The cited study compares ChatGPT with organic search. Our store&apos;s records also separate
-                        Claude, Perplexity and Google AI Overview where a referral signal or customer-declared
-                        discovery identifies them. That provides detail for this business; the classification depends
-                        on the information recorded, and it does not establish that equivalent datasets exist nowhere else.
+                        They were here. ChatGPT&apos;s average order was {usd(aov("ChatGPT"))}, against {usd(siteAov)} across the store. A study of 94 ecommerce brands by Visibility Labs points the same way: <a href="https://searchengineland.com/chatgpt-vs-non-branded-organic-search-conversions-470321" target="_blank" rel="noopener noreferrer" className="text-cognac underline">$204 for ChatGPT visitors against $238</a> for ordinary Google search visitors in 2025. Those visitors bought slightly more often, at 1.81% against 1.39%. The two compare against different things, so read them as pointing in the same direction and nothing more.
                     </BlogText>
 
                     <BlogHeader>Do visitors from AI tools convert better?</BlogHeader>
@@ -416,61 +356,19 @@ export default function AiReferralRevenuePage() {
                         move budget.
                     </BlogText>
 
-                    <BlogHeader>What this does not establish</BlogHeader>
-                    <BlogText>
-                        <BlogHighlight>This is one business, in one vertical, over one window.</BlogHighlight>{" "}
-                        {provenance.limitation} A store selling custom patches to people who need small runs is close
-                        to an ideal case for an assistant that answers constraint-shaped questions. Your category may
-                        behave nothing like it.
-                    </BlogText>
-                    <div className="my-8 grid gap-5 md:grid-cols-2">
-                        <div className="rounded-2xl border border-stone-200 bg-stone-50 p-6">
-                            <p className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-stone-500">What the data supports</p>
-                            <ul className="space-y-2.5 text-sm leading-relaxed text-stone-700">
-                                <li>Revenue attributed to each AI assistant across one store and one six-month window</li>
-                                <li>That ChatGPT out-earned Google Ads here by {chatgptVsGoogleAds}x, from the same table and the same window. Read that with the denominator in view: Google Ads is {row('Google Ad').orders} orders and {usd(row('Google Ad').revenueUsd)} in this window, so the ratio rests on a very small paid-ads base and one more order would move it</li>
-                                <li>That average order value from AI assistants sits below the site average, which a 94-brand study found independently</li>
-                                <li>That referrer-only tracking undercounts AI referrals, which is why these figures are not zero</li>
-                            </ul>
-                        </div>
-                        <div className="rounded-2xl border border-cognac/20 bg-cognac/5 p-6">
-                            <p className="mb-4 text-xs font-bold uppercase tracking-[0.16em] text-cognac">What it cannot tell you</p>
-                            <ul className="space-y-2.5 text-sm leading-relaxed text-stone-700">
-                                <li>Lead-to-order conversion. The lead and order records do not share a window and repeat orders inherit the original source, which produced a rate above 100% for two sources</li>
-                                <li>Anything about your category. One business, one vertical, one window</li>
-                                <li>That AI beat search. It did not. Google organic is {usd(row('Google').revenueUsd)} across {row('Google').orders} orders in this same table, several times ChatGPT&apos;s {usd(row('ChatGPT').revenueUsd)}. The headline compares ChatGPT with paid ads only, because that is the line with an invoice attached</li>
-                                <li>A clean average. {outlier.note}</li>
-                                <li>Exact attribution. Someone who used ChatGPT and then searched Google may report either one</li>
-                            </ul>
-                        </div>
-                    </div>
 
-                    <BlogHeader>What we would do with this if it were your business</BlogHeader>
-                    <BlogText>
-                        Add the how-did-you-hear question to your enquiry form today. It is the cheapest change on this
-                        list and without it none of the rest is visible. Then wait a quarter before drawing any
-                        conclusion, because a single large order will swing a small channel&apos;s share by several
-                        points.
-                    </BlogText>
-                    <BlogText>
-                        Then write down the constraints you already satisfy. Minimum order quantity, turnaround,
-                        materials, what you will not do. Those are the terms the questions are shaped around, and most
-                        businesses keep them in a salesperson&apos;s head. Our{" "}
-                        <Link href="/blog/aeo-playbook-built-into-every-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">
-                            answer engine playbook
-                        </Link>{" "}
-                        covers the structural side, and{" "}
-                        <Link href="/blog/agentic-browsing-pagespeed-score" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">
-                            agentic browsing
-                        </Link>{" "}
-                        covers what an assistant has to be able to load before any of it counts.
-                    </BlogText>
+                    <BlogHeader>What these numbers can&apos;t tell you</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Whether your business will see the same.</strong> This is one store, in one trade, over one period. People ordering small runs of custom patches often search by condition, which suits an AI assistant.</li>
+                        <li><strong>That AI beat search.</strong> It didn&apos;t. Google search brought {usd(row("Google").revenueUsd)} from {row("Google").orders} orders in the same window. The headline compares ChatGPT with paid ads only.</li>
+                        <li><strong>How many AI visitors became customers.</strong> The store&apos;s enquiry and order records cover different periods, so we don&apos;t publish a rate.</li>
+                        <li><strong>The exact source of every order.</strong> Someone who used ChatGPT and then Google might name either.</li>
+                    </ul>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Can your site tell you this?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Most cannot, and the gap is usually one form field and a place to put the answer rather
-                            than a new analytics platform. Our{" "}
+                            Open your last ten orders or enquiries. If you can&apos;t see how each person found you, you probably need one form field and a place to store the answer. Our{" "}
                             <Link href="/services/custom-engineering" className="font-semibold text-orange-300 underline underline-offset-4">
                                 custom engineering work
                             </Link>{" "}
@@ -491,9 +389,7 @@ export default function AiReferralRevenuePage() {
                     </BlogText>
                     <BlogText>
                         The underlying figures live in a single data file in this site&apos;s repository, and every
-                        percentage on this page is computed from it at build time rather than typed into a sentence. If
-                        a row and a total ever disagree, the build fails rather than publishing two numbers that
-                        contradict each other.
+                        percentage in the source and monthly tables is calculated from it, so the rows and totals match.
                     </BlogText>
 
                     <TopicUpLink postId={postId} />

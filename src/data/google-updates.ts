@@ -4,6 +4,7 @@
  * Source of truth, and the ONLY acceptable source for this file:
  *   https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history
  *
+ * Re-read 22 Dec 2026: September spam closed, November core, December core and December spam added, January 2027 core in progress, end dates added.
  * Transcribed 8 Aug 2026, re-read 19 Aug 2026, re-read 13 Sep 2026 (the August spam update had completed at 2 days, 16 hours; it was still showing as rolling out), re-read 4 Oct 2026 (added the September 2026 spam update: started 24 Sep 2026 at 09:15 US/Pacific, incident XhUDXP7A67iHCD2kmbVu, the history table shows no duration and the incident JSON has no end time, so it is still rolling out; Google's note says it "may take up to two weeks to complete"). Names, start dates and durations are copied verbatim
  * from Google's own history table -- not from SEO news coverage, which routinely
  * reports rollout dates that Google never stated. If you update this file, read
@@ -20,6 +21,8 @@ export interface GoogleUpdate {
     name: string;
     /** ISO date of the rollout start, as recorded by Google. */
     start: string;
+    /** ISO date Google closed the rollout, US Pacific, from the dashboard's incidents.json. Absent while in progress. */
+    end?: string;
     /** Google's own duration string, verbatim. */
     duration: string;
     /** `duration` as decimal days, for computation only. */
@@ -43,16 +46,20 @@ export interface GoogleUpdate {
 
 export const GOOGLE_UPDATES: readonly GoogleUpdate[] = [
     // 2026
-    { name: 'September 2026 spam update', start: '2026-09-24', duration: 'still rolling out', days: 0, kind: 'spam', inProgress: true, expectedRollout: 'up to two weeks' },
-    { name: 'August 2026 spam update', start: '2026-08-18', duration: '2 days, 16 hours', days: 2 + 16 / 24, kind: 'spam' },
-    { name: 'June 2026 spam update', start: '2026-06-24', duration: '2 days, 1 hour', days: 2 + 1 / 24, kind: 'spam' },
-    { name: 'May 2026 core update', start: '2026-05-21', duration: '11 days, 21 hours', days: 11 + 21 / 24, kind: 'core' },
-    { name: 'March 2026 core update', start: '2026-03-27', duration: '12 days, 4 hours', days: 12 + 4 / 24, kind: 'core' },
-    { name: 'March 2026 spam update', start: '2026-03-24', duration: '19 hours, 30 minutes', days: 19.5 / 24, kind: 'spam' },
-    { name: 'February 2026 Discover update', start: '2026-02-05', duration: '21 days, 17 hours', days: 21 + 17 / 24, kind: 'discover' },
+    { name: 'January 2027 core update', start: '2026-12-16', duration: 'still rolling out', days: 0, kind: 'core', inProgress: true },
+    { name: 'December 2026 spam update', start: '2026-12-08', end: '2026-12-09', duration: '1 day, 4 hours', days: 1 + 4 / 24, kind: 'spam' },
+    { name: 'December 2026 core update', start: '2026-11-24', end: '2026-12-18', duration: '23 days, 19 hours', days: 23 + 19 / 24, kind: 'core' },
+    { name: 'November 2026 core update', start: '2026-11-10', end: '2026-11-24', duration: '13 days, 20 hours', days: 13 + 20 / 24, kind: 'core' },
+    { name: 'September 2026 spam update', start: '2026-09-24', end: '2026-10-08', duration: '13 days, 16 hours', days: 13 + 16 / 24, kind: 'spam' },
+    { name: 'August 2026 spam update', start: '2026-08-18', end: '2026-08-21', duration: '2 days, 16 hours', days: 2 + 16 / 24, kind: 'spam' },
+    { name: 'June 2026 spam update', start: '2026-06-24', end: '2026-06-26', duration: '2 days, 1 hour', days: 2 + 1 / 24, kind: 'spam' },
+    { name: 'May 2026 core update', start: '2026-05-21', end: '2026-06-02', duration: '11 days, 21 hours', days: 11 + 21 / 24, kind: 'core' },
+    { name: 'March 2026 core update', start: '2026-03-27', end: '2026-04-08', duration: '12 days, 4 hours', days: 12 + 4 / 24, kind: 'core' },
+    { name: 'March 2026 spam update', start: '2026-03-24', end: '2026-03-25', duration: '19 hours, 30 minutes', days: 19.5 / 24, kind: 'spam' },
+    { name: 'February 2026 Discover update', start: '2026-02-05', end: '2026-02-27', duration: '21 days, 17 hours', days: 21 + 17 / 24, kind: 'discover' },
 
     // 2025
-    { name: 'December 2025 core update', start: '2025-12-11', duration: '18 days, 2 hours', days: 18 + 2 / 24, kind: 'core' },
+    { name: 'December 2025 core update', start: '2025-12-11', end: '2025-12-29', duration: '18 days, 2 hours', days: 18 + 2 / 24, kind: 'core' },
     { name: 'August 2025 spam update', start: '2025-08-26', duration: '26 days, 15 hours', days: 26 + 15 / 24, kind: 'spam' },
     { name: 'June 2025 core update', start: '2025-06-30', duration: '16 days, 18 hours', days: 16 + 18 / 24, kind: 'core' },
     { name: 'March 2025 core update', start: '2025-03-13', duration: '13 days, 21 hours', days: 13 + 21 / 24, kind: 'core' },
@@ -99,7 +106,7 @@ export const GOOGLE_UPDATES: readonly GoogleUpdate[] = [
 
 /** The dashboard's own earliest entry, so the page can state its coverage window. */
 export const REGISTER_START = 'November 2021';
-export const REGISTER_UPDATED = '8 October 2026';
+export const REGISTER_UPDATED = 'December 22, 2026';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
@@ -115,7 +122,8 @@ function median(values: number[]): number {
     return sorted.length % 2 === 0 ? (sorted[mid - 1] + sorted[mid]) / 2 : sorted[mid];
 }
 
-const coreUpdates = GOOGLE_UPDATES.filter(u => u.kind === 'core');
+// Finished rollouts only: an in-progress core update has days: 0 and would become the "shortest".
+const coreUpdates = GOOGLE_UPDATES.filter(u => u.kind === 'core' && !u.inProgress);
 
 /**
  * Figures the page quotes. Computed rather than hardcoded so a transcription fix
@@ -123,7 +131,7 @@ const coreUpdates = GOOGLE_UPDATES.filter(u => u.kind === 'core');
  */
 export const UPDATE_STATS = {
     total: GOOGLE_UPDATES.filter(u => u.kind !== 'issue').length,
-    coreCount: coreUpdates.length,
+    coreCount: GOOGLE_UPDATES.filter(u => u.kind === 'core').length,
     spamCount: GOOGLE_UPDATES.filter(u => u.kind === 'spam').length,
     medianCoreDays: Math.round(median(coreUpdates.map(u => u.days)) * 10) / 10,
     shortestCore: coreUpdates.reduce((a, b) => (a.days < b.days ? a : b)),

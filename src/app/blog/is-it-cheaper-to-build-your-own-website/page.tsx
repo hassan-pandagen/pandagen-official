@@ -6,10 +6,10 @@ import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogHeader, BlogText, BlogList, BlogAuthor } from "@/components/ui/BlogStyles";
+import { BlogHeader, BlogText, BlogAuthor } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
-import { COMMERCIAL } from "@/data/company-facts";
+
 import type { Metadata } from "next";
 
 export const dynamic = "force-static";
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: TITLE, description: DESC, type: "article",
         publishedTime: "2026-09-13T00:00:00-05:00",
-        modifiedTime: "2026-10-08T00:00:00+05:00",
+        modifiedTime: "2026-12-22T00:00:00+05:00",
         authors: ["Hassan Jamal"], url: CANONICAL, images: [ogImageForPath(URL_PATH)],
     },
     twitter: { card: "summary_large_image", title: TITLE, description: DESC },
@@ -42,7 +42,7 @@ const articleSchema = {
         {
             "@type": "Article", "@id": `${CANONICAL}#article`,
             "headline": TITLE, "description": DESC, "image": ogImageUrlForPath(URL_PATH),
-            "datePublished": "2026-09-13T00:00:00-05:00", "dateModified": "2026-10-08T00:00:00+05:00",
+            "datePublished": "2026-09-13T00:00:00-05:00", "dateModified": "2026-12-22T00:00:00+05:00",
             "author": {
                 "@type": "Person", "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
                 "name": "Hassan Jamal", "url": "https://www.pandacodegen.com/about/hassan",
@@ -61,28 +61,12 @@ const articleSchema = {
         {
             "@type": "WebPage", "@id": `${CANONICAL}#webpage`, "url": CANONICAL,
             "name": TITLE, "description": DESC, "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
-            "datePublished": "2026-09-13T00:00:00-05:00", "dateModified": "2026-10-08T00:00:00+05:00", "inLanguage": "en-US",
+            "datePublished": "2026-09-13T00:00:00-05:00", "dateModified": "2026-12-22T00:00:00+05:00", "inLanguage": "en-US",
         },
     ],
 };
 
 // Shared labels keep the server-rendered contents and section headings aligned.
-const sections = {
-    options: "DIY website builder vs hiring a developer: what are you buying?",
-    prices: "How much does it cost to build a website yourself?",
-    example: "A one-year and three-year website cost comparison",
-    ongoing: "What does a website cost to run after launch?",
-    diy: "When building your own website makes sense",
-    hire: "When is it worth paying someone to build your website?",
-    ai: "Do AI website builders change the cost?",
-    quote: "What should a website quote include?",
-} as const;
-const contents = [
-    ["options", sections.options], ["what-it-costs", sections.prices], ["cost-example", sections.example],
-    ["four-things", sections.ongoing], ["build-it-yourself", sections.diy],
-    ["stops-being-cheaper", sections.hire], ["builders", sections.ai], ["compare-quotes", sections.quote],
-    ["faq-heading", "Frequently asked questions"],
-];
 const linkClass = "font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac";
 const cellClass = "p-4 text-left align-top border-b border-stone-200";
 
@@ -106,11 +90,11 @@ export default function IsItCheaperPage() {
                         <span className="font-serif italic text-cognac">DIY vs Hiring</span>
                     </h1>
                     <p className="text-lg text-stone-600 leading-relaxed mb-6">
-                        Yes, building it yourself usually costs less in upfront cash. It can also be the right choice
-                        for a real business. The decision changes with the features you need, the time you can give it,
-                        and who will look after it once it is live.
+                        Yes, in cash. In our example below, building it yourself on a website builder costs $380 in the first
+                        year. Hiring someone to set it up costs $1,500 more and saves you 32 hours. So in that example,
+                        hiring wins once an hour of your time is worth more than about $47.
                     </p>
-                    <BlogAuthor postId="is-it-cheaper-to-build-your-own-website" published="2026-09-13" readTime="10 min read"
+                    <BlogAuthor postId="is-it-cheaper-to-build-your-own-website" published="2026-09-13" readTime="6 min read"
                         bio="Hassan builds websites, online stores and custom software at PandaCodeGen. We sell development services; this comparison includes situations where DIY is the better fit."
                         linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/" />
                       </div>
@@ -118,58 +102,52 @@ export default function IsItCheaperPage() {
                     <BlogCoverFigure id="is-it-cheaper-to-build-your-own-website" />
                       </div>
                     </div>
-                    <p className="mt-3 text-sm text-stone-500">Updated <time dateTime="2026-10-08">October 8, 2026</time> · Prices and sources checked on that date.</p>
+                    <p className="mt-3 text-sm text-stone-500">Updated <time dateTime="2026-12-22">December 22, 2026</time> · Prices and sources checked on that date.</p>
                 </div>
             </section>
             <section className="px-4 md:px-6 pb-20">
                 <article className="max-w-3xl mx-auto bg-white rounded-2xl border border-stone-200 shadow-xs px-5 py-8 sm:px-8 md:px-12">
-                    <aside aria-label="Short answer" className="mb-8 p-5 bg-stone-50 border border-stone-200 rounded-2xl">
-                        <p className="font-bold text-charcoal mb-3">The short answer</p>
-                        <ul className="list-disc pl-5 space-y-3 text-stone-700 leading-relaxed">
-                            <li><strong>Choose DIY</strong> when an existing template and built-in features fit, and you have time to write, build and check the site.</li>
-                            <li><strong>Hire focused help</strong> when the platform fits but you need better design, copy, setup or an integration. You may not need a custom rebuild.</li>
-                            <li><strong>Consider custom development</strong> when a specific requirement cannot be met sensibly with the existing tools. Compare the build and ongoing costs against that requirement.</li>
-                        </ul>
-                    </aside>
-                    <nav aria-label="Article contents" className="mb-10 rounded-xl border border-stone-200 p-5">
-                        <p className="font-semibold text-charcoal mb-3">On this page</p>
-                        <ol className="list-decimal pl-5 space-y-2 text-sm leading-relaxed">
-                            {contents.map(([id, label]) => <li key={id}><a href={`#${id}`} className={linkClass}>{label}</a></li>)}
-                        </ol>
-                    </nav>
 
-                    <BlogHeader id="options">{sections.options}</BlogHeader>
-                    <BlogText>A website builder is a tool. A designer or developer is someone doing work for you. You can hire someone to build on Wix, Squarespace, Shopify or WordPress, so these are not two mutually exclusive choices.</BlogText>
-                    <div className="overflow-x-auto rounded-xl border border-stone-200 mb-8" tabIndex={0} role="region" aria-label="Website building options comparison">
-                        <table className="w-full text-sm leading-relaxed">
-                            <caption className="sr-only">Compare DIY, professional setup and custom development</caption>
-                            <thead className="bg-stone-50"><tr><th scope="col" className={cellClass}>Approach</th><th scope="col" className={cellClass}>You pay for</th><th scope="col" className={cellClass}>Work still left with you</th></tr></thead>
-                            <tbody>
-                                <tr><th scope="row" className={cellClass}>DIY builder</th><td className={cellClass}>The plan, domain and any extras you select.</td><td className={cellClass}>Content, setup, checking the result and ongoing edits.</td></tr>
-                                <tr><th scope="row" className={cellClass}>Professional setup on a builder</th><td className={cellClass}>A defined service plus the platform bills.</td><td className={cellClass}>Your brief, approvals and anything excluded from the quote.</td></tr>
-                                <tr><th scope="row" className={cellClass}>Custom website</th><td className={cellClass}>Agreed design and engineering, hosting and connected services.</td><td className={cellClass}>Your brief, approvals and an operating plan after handover.</td></tr>
+                    <BlogHeader id="options">Which option fits you?</BlogHeader>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Your situation</th><th scope="col" className="p-4">Best place to start</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">You&apos;re testing an idea or have more time than money</th><td className="p-4 align-top">Build it yourself</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">You need a few pages and a contact form, and enjoy this kind of work</th><td className="p-4 align-top">Build it yourself</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">You like the builder but the site looks wrong or something won&apos;t connect</th><td className="p-4 align-top">Pay for that one job</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">You&apos;re busy with paying customers and need it live soon</th><td className="p-4 align-top">Hire someone</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">You need online bookings, customer logins or several connected systems</th><td className="p-4 align-top">Hire someone, or use a specialist booking tool</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">You sell a few products with ordinary shipping</th><td className="p-4 align-top">A store builder such as Shopify</td></tr>
                             </tbody>
                         </table>
                     </div>
-                    <BlogText>Hiring someone does not automatically include copywriting, unlimited revisions, SEO work or lifetime maintenance. A DIY platform may already include hosting, security updates and support. Write down the same requirements before comparing the prices.</BlogText>
+                    <BlogText>
+                        These aren&apos;t opposites. Plenty of owners write the text, build the first version and then pay someone to finish it.
+                    </BlogText>
 
-                    <BlogHeader id="what-it-costs">{sections.prices}</BlogHeader>
-                    <BlogText>Start with the plan that supports your actual site. A free plan can be enough to try an idea. A business domain, payments, booking features or additional storage may require a paid plan or an extra service.</BlogText>
-                    <div className="rounded-xl border border-stone-200 p-5 mb-8 text-stone-700 leading-relaxed space-y-4">
-                        <p><strong>Two published subscription examples, checked October 8, 2026:</strong></p>
-                        <p><a href="https://wordpress.com/pricing/?currency=USD" className={linkClass}>WordPress.com Personal</a> lists a US-dollar reference price of <strong>$4/month billed annually</strong>: $48 for the first year of the plan, which then auto-renews at $5/month ($60 a year). Hosting is included; an eligible domain is included for the first year. Domain renewal and services outside the plan need their own budget. This is hosted WordPress.com, not a quote for a self-hosted WordPress site.</p>
-                        <p><a href="https://www.wix.com/blog/how-much-is-a-wix-website" className={linkClass}>Wix&apos;s published US pricing guide</a> lists <strong>Light at $17/month on annual billing</strong>: $204 for a year. It includes hosting and an eligible first-year domain. Light does not include accepting payments; compare a suitable higher plan if you need that.</p>
-                        <p className="text-sm">These are plan prices, not completed-website quotes or equivalent feature bundles. Country, currency, tax, promotions and billing term can change the checkout total. Check both the first payment and renewal price before buying.</p>
-                    </div>
-                    <BlogText>For an online store, use the plan that includes the checkout, shipping and product features you need. <a href="https://www.shopify.com/pricing" className={linkClass}>Shopify&apos;s pricing page</a> separates subscriptions from payment-related fees and add-ons. Payment processing can also apply to a custom store; it does not disappear when you hire a developer.</BlogText>
-                    <BlogText>For self-hosted WordPress, budget for hosting and a domain, then the themes, plugins and support you actually choose. Avoid adding a separate hosting bill to a hosted-builder comparison when hosting is already included.</BlogText>
+                    <BlogHeader id="what-it-costs">What does it cost to build your own website?</BlogHeader>
+                    <BlogText>
+                        Two published prices, checked on December 22, 2026:
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>WordPress.com Personal</strong> is <a href="https://wordpress.com/pricing/?currency=USD" target="_blank" rel="noopener noreferrer" className="text-cognac underline">$4 a month, paid yearly</a>. That&apos;s $48 for the first year, then $60 a year. Hosting is included, and so is a domain for the first year.</li>
+                        <li><strong>Wix Light</strong> is <a href="https://www.wix.com/blog/how-much-is-a-wix-website" target="_blank" rel="noopener noreferrer" className="text-cognac underline">$17 a month, paid yearly</a>, or $204 a year. It doesn&apos;t take payments, so a store or paid booking needs a higher plan.</li>
+                    </ul>
+                    <BlogText>
+                        Look at the renewal price as well as the first bill. Then add what your site needs: the domain after year one, business email, a booking app, or card fees if you sell. If you choose WordPress on your own hosting, you pay for hosting and any premium themes or plugins separately.
+                    </BlogText>
 
-                    <BlogHeader id="cost-example">{sections.example}</BlogHeader>
-                    <BlogText>Here is a worked example for a small brochure site with an enquiry form. Both options use the same platform and features. The hired option is professional setup on that platform, not a custom build. <strong>Every input below is an illustration, not a market average or a PandaCodeGen quote.</strong></BlogText>
-                    <ul className="list-disc pl-6 mb-6 space-y-2 text-stone-700 leading-relaxed">
-                        <li>Platform: $20/month; optional tools: $10/month; domain: $20/year, in both options.</li>
-                        <li>DIY: 40 setup hours. Hired: a $1,500 setup fee and 8 owner hours for the brief, content and approvals.</li>
-                        <li>Both: 1 owner hour/month after launch, valued at $25/hour. No paid maintenance or later redesign assumed.</li>
+                    <BlogHeader id="cost-example">A worked example: DIY or hiring</BlogHeader>
+                    <BlogText>
+                        Take a small site with an enquiry form. Both owners use the same builder, and one pays someone $1,500 to set it up. <strong>These are example numbers, not averages.</strong> The 40 hours for doing it yourself is our assumption, so replace it with your own.
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Both pay $20 a month for the builder, $10 for extra tools and $20 a year for the domain.</li>
+                        <li>Building it yourself takes 40 hours. Hiring takes 8 hours of your time for the brief, text and approvals.</li>
+                        <li>Both spend an hour a month on updates. Your time is worth $25 an hour.</li>
                     </ul>
                     <div className="overflow-x-auto rounded-xl border border-stone-200 mb-6" tabIndex={0} role="region" aria-label="Illustrative website costs at one and three years">
                         <table className="w-full text-sm leading-relaxed tabular-nums">
@@ -185,62 +163,59 @@ export default function IsItCheaperPage() {
                             </tbody>
                         </table>
                     </div>
-                    <BlogText><strong>DIY is cheaper in this example, including owner time.</strong> Hiring saves 32 setup hours for an extra $1,500. That is $46.88 per hour saved, rounded. At a higher value for your time, or with more DIY hours, hiring could become the cheaper overall choice. It still needs more cash upfront.</BlogText>
-                    <p className="text-sm text-stone-600 mb-8 leading-relaxed">Cash calculation: setup fee + months × (platform + tools) + years × domain. Time value: (setup hours + monthly hours × months) × hourly value. Taxes, payment fees, content purchases, paid maintenance and future price changes are excluded; add them where relevant. Opportunity cost is not an invoice or guaranteed lost earnings.</p>
-                    <div id="hidden-cost" className="rounded-xl bg-stone-50 border border-stone-200 p-5 mb-8">
-                        <h3 className="text-xl font-bold text-charcoal mb-3">Use your own time honestly</h3>
-                        <p className="text-stone-700 leading-relaxed">If you enjoy building and have spare time, your time cost may be low. If it replaces paid work or delays a needed launch, it matters more. Count the briefing and review time in the hired option too. Do not invent lost sales to make one option win.</p>
-                    </div>
+                    <BlogText>
+                        Doing it yourself wins here, even after counting your time. Hiring saves 32 hours for $1,500, which is $46.88 an hour. That&apos;s the break-even point: if an hour of your time earns more than that, hiring costs you less overall. If the build takes you 80 hours instead of 40, the break-even falls to about $21.
+                    </BlogText>
+                    <BlogText>
+                        Taxes, card fees and later price rises aren&apos;t included.
+                    </BlogText>
 
-                    <BlogHeader id="four-things">{sections.ongoing}</BlogHeader>
-                    <BlogText>The recurring bill depends on your setup, not just who built it. Some costs start during the build. For each option, check these four areas:</BlogText>
-                    <BlogList items={[
-                        <><strong>Platform, hosting and renewals.</strong> Record the billing term, domain renewal, mailbox cost and usage limits. A first-year discount is not the next year&apos;s bill.</>,
-                        <><strong>Connected services.</strong> Include bookings, email, CRM, paid plugins and payment fees where needed. Some features are bundled; count each cost once.</>,
-                        <><strong>Content and changes.</strong> Decide who edits pages, adds products and checks information. Include training or paid assistance if the editor is unfamiliar.</>,
-                        <><strong>Maintenance and support.</strong> Ask who handles platform updates, custom code, failed integrations and recovery. Provider support and an ongoing developer engagement cover different work.</>,
-                    ]} />
-                    <BlogText>A build fee does not remove these responsibilities. Neither does a monthly retainer automatically cover every request. Ask what is included, who receives failure alerts and how work outside the agreement is priced.</BlogText>
+                    <BlogHeader id="four-things">What will it cost after launch?</BlogHeader>
+                    <BlogText>
+                        In the example above, the plan, tools and domain come to $380 a year whoever builds it. Someone also has to look after:
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>The plan or hosting, and the domain.</strong> First-year discounts end.</li>
+                        <li><strong>Connected tools,</strong> such as bookings, email and payments.</li>
+                        <li><strong>Changes</strong> to prices, photos and pages.</li>
+                        <li><strong>Repairs</strong> when something breaks. A builder&apos;s support team looks after the platform, not your page design.</li>
+                    </ul>
+                    <BlogText>
+                        A small custom site we build usually runs on Vercel Pro at about $20 a month, plus the domain. The <Link href="/blog/how-much-does-a-website-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">website cost guide</Link> has a full first-year table.
+                    </BlogText>
 
-                    <BlogHeader id="build-it-yourself">{sections.diy}</BlogHeader>
-                    <BlogText>A local service business can take enquiries through a builder. A small shop can sell through a hosted commerce platform. Having customers is not, by itself, a reason to commission custom software.</BlogText>
-                    <BlogList items={[
-                        "A template and supported features cover the pages, forms or products you need.",
-                        "You can prepare the content, learn the editor and check the main customer journeys.",
-                        "You have a realistic launch date and someone responsible for updates and support.",
-                    ]} />
-                    <BlogText>You can also split the work: write and enter the content yourself, then pay for a defined design or technical task. Before replacing an existing site, price a targeted repair. A new platform is not necessary for every problem.</BlogText>
+                    <BlogHeader id="build-it-yourself">When should you build it yourself?</BlogHeader>
+                    <BlogText>
+                        Build it yourself if a ready-made template covers what you need, you can write the text, and you have a few free weekends. Having real customers isn&apos;t a reason to hire. A simple builder site that brings in enquiries is doing its job.
+                    </BlogText>
+                    <BlogText>
+                        Before you launch, send a test enquiry and check that it reaches you. Then open every page on your phone. If you take payments, run a test order.
+                    </BlogText>
 
-                    <BlogHeader id="stops-being-cheaper">{sections.hire}</BlogHeader>
-                    <BlogText>Paying for help makes sense when the work needs skills you do not have, or when doing it yourself takes more time than you can spare. The useful question is which work to buy.</BlogText>
-                    <BlogList items={[
-                        <><strong>Design or content help:</strong> the platform works, but visitors struggle to understand the offer or complete a task.</>,
-                        <><strong>Technical help:</strong> a booking, payment or CRM connection needs configuration, testing or repair.</>,
-                        <><strong>Custom development:</strong> a documented workflow, integration or editing requirement cannot be met reasonably with the available platform features.</>,
-                    ]} />
-                    <BlogText>If you already have a website, compare retaining it, improving it and rebuilding it as separate scopes. Our <Link href="/blog/website-redesign-cost" className={linkClass}>website redesign cost guide</Link> covers the inventory and launch work a replacement can add. Preserving URLs and existing content needs planning, whichever supplier you choose.</BlogText>
+                    <BlogHeader id="stops-being-cheaper">When is it worth paying someone?</BlogHeader>
+                    <BlogText>
+                        Pay for help when you&apos;ve been &quot;nearly finished&quot; for a month, when visitors arrive but don&apos;t get in touch, or when something has to connect to your other systems. Buy the smallest job that solves it. A few hours of design or setup help can be enough. If you&apos;re stuck halfway, keep your text, photos and domain. They carry over even if the design has to be redone.
+                    </BlogText>
+                    <BlogText>
+                        If you already have a site, compare fixing it with replacing it. Our <Link href="/blog/website-redesign-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">redesign cost guide</Link> helps with that.
+                    </BlogText>
 
-                    <BlogHeader id="builders">{sections.ai}</BlogHeader>
-                    <BlogText>AI can reduce the work involved in a first draft, layout or code change. That can make DIY more affordable. Its value depends on whether the result fits your requirements and how much editing, testing and paid usage you need.</BlogText>
-                    <BlogText>The tools also do more than generate a page. For example, <a href="https://docs.lovable.dev/features/project-monitoring" className={linkClass}>Lovable documents scheduled project monitoring</a>, with plan, configuration and usage conditions. It would be wrong to say no AI builder checks a site after launch.</BlogText>
-                    <BlogText>For the cost comparison, check the generation allowance, hosting or cloud usage, connected services and ongoing support. If you export the code, confirm what else is required to run it elsewhere. Exporting source code does not transfer a database, paid account or deployment automatically.</BlogText>
-                    <BlogText>Before launch, complete a test enquiry and confirm it reaches the intended person. Test checkout using the payment provider&apos;s test environment. Check the mobile layout, editable content and intended public pages. Budget for fixing anything those checks uncover, whether you or a professional built it. Our <Link href="/blog/ai-built-website-checklist" className={linkClass}>AI-built website checklist</Link> sets out those eight checks in full.</BlogText>
+                    <BlogHeader id="builders">Do AI website builders make it cheaper?</BlogHeader>
+                    <BlogText>
+                        They can cut the time it takes to get a first version. You still have to check the text, test the forms and fix what&apos;s wrong, and many charge by usage. Check what hosting costs and whether you can take the code with you. Our <Link href="/blog/ai-built-website-checklist" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AI-built website checklist</Link> covers what to test before launch.
+                    </BlogText>
 
-                    <BlogHeader id="compare-quotes">{sections.quote}</BlogHeader>
-                    <BlogText>Give each supplier the same list of pages, features and responsibilities. Then compare:</BlogText>
-                    <BlogList items={[
-                        "Deliverables: pages, templates, forms, integrations, content entry and revision rounds.",
-                        "Launch and handover: domain work, tests, editor training, account access and documentation.",
-                        "After launch: recurring bills, defect support, maintenance scope, ownership and the price of further changes.",
-                    ]} />
-                    <BlogText>Ownership depends on the contract and the tools used. Ask who controls the domain, accounts, content and any custom source code, and which third-party licences remain necessary. Our <Link href="/blog/do-you-own-your-website" className={linkClass}>website ownership guide</Link> explains the questions to settle before paying.</BlogText>
-                    <div className="rounded-xl border border-stone-200 p-5 mb-8 space-y-4 text-stone-700 leading-relaxed">
-                        <h3 className="text-xl font-bold text-charcoal">Where PandaCodeGen fits</h3>
-                        <p><strong>Our Starter offer:</strong> {COMMERCIAL.find(fact => fact.label === "Starter")?.value}</p>
-                        <p>We build new websites and small online stores, and redesign or migrate existing ones. Scope and price are agreed before work starts. The starting price is not a quote for every site or an ongoing maintenance fee.</p>
-                        <p>{COMMERCIAL.find(fact => fact.label === "Hosting")?.value}</p>
-                        <p>Ongoing support is optional and quoted separately. For the full scope and terms, see <Link href="/pricing" className={linkClass}>our website pricing</Link> and <Link href="/work" className={linkClass}>completed projects</Link>.</p>
-                    </div>
+                    <BlogHeader id="compare-quotes">If you do hire, what should the quote say?</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>The pages, features and number of revision rounds.</li>
+                        <li>Who writes the text and adds the photos.</li>
+                        <li>What you&apos;ll pay each month after launch, and to whom.</li>
+                        <li>Who fixes faults, and for how long.</li>
+                        <li>Which accounts, files and rights are yours at the end. <Link href="/blog/do-you-own-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Do you own your website?</Link> explains what to ask.</li>
+                    </ul>
+                    <BlogText>
+                        The $1,500 in our example is a setup fee on a builder. For a custom site of up to 7 pages, our price also starts at $1,500, paid 30% to start and 70% on delivery. You pay for hosting in an account in your own name, unless you take our maintenance or SEO plan, which includes hosting. Our <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">prices</Link> list each size, and <Link href="/work" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our work</Link> shows finished sites.
+                    </BlogText>
 
                     <span id="faq" />
                     <BlogFaq faqs={postFAQs} />
@@ -251,8 +226,7 @@ export default function IsItCheaperPage() {
                             Ask a founder about your site <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                         </Link>
                     </section>
-                    {/* 8 Oct 2026: the WordPress.com Personal line said "$48 for a year of the plan". WordPress.com's pricing page shows $4/month as the first-term yearly price, auto-renewing at $5/month, so $48 was only the first year. */}
-                    <p className="text-sm text-stone-500 leading-relaxed">Rechecked October 8, 2026: prices confirmed, and the WordPress.com renewal price added. Updated September 17, 2026. This revision replaces the earlier blanket distinction between hobby and business sites with a scoped cost comparison, updates pricing language, and removes unrelated AI-readability and revenue figures. The cost example is illustrative. Sources are linked beside the relevant claims. <Link href="/editorial-policy" className={linkClass}>How we publish and correct information</Link>.</p>
+                    <p className="text-sm text-stone-500 leading-relaxed">Prices checked December 22, 2026. The cost example is ours, and the sources are linked beside each price. <Link href="/editorial-policy" className={linkClass}>How we publish and correct information</Link>.</p>
                     <div className="mt-12 pt-8 border-t border-stone-200"><TopicUpLink postId={postId} /></div>
                     <RelatedPosts currentPostId={postId} />
                 </article>

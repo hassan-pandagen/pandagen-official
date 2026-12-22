@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { periods, platforms, source, latest, peak, first, fallFromPeak, groupShare, flatFor, year } from "@/data/market-share";
@@ -22,8 +22,6 @@ const canonicalUrl = "https://www.pandacodegen.com/blog/cms-market-share-2026";
 // Every figure is computed from market-share.json. Nothing here is typed by
 // hand, so appending next year's reading updates the prose along with the table.
 const wp = { now: latest("WordPress"), top: peak("WordPress"), off: fallFromPeak("WordPress") };
-const selfHostedLost = Number((groupShare("self-hosted", 0) - groupShare("self-hosted")).toFixed(1));
-const buildersGained = Number((groupShare("hosted-builder") - groupShare("hosted-builder", 0)).toFixed(1));
 
 // 8 Oct 2026: the newest column is a dated reading, so the prose names its month
 // instead of calling it "today", and Webflow's flat run is counted from the data.
@@ -61,7 +59,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-15",
-        modifiedTime: "2026-10-26",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/cms-market-share-2026")],
@@ -79,7 +77,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/cms-market-share-2026"),
             datePublished: "2026-08-15T00:00:00-05:00",
-            dateModified: "2026-10-26T00:00:00-05:00",
+            dateModified: "2026-12-22T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -94,8 +92,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Research",
             inLanguage: "en-US",
-            wordCount: 1750,
-            timeRequired: "PT9M",
+            wordCount: 1050,
+            timeRequired: "PT5M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             citation: [{ "@type": "CreativeWork", name: source.study, url: source.url }],
             about: [
@@ -141,8 +139,17 @@ const articleSchema = {
 // The columns worth showing. The full series lives in market-share.json.
 // 8 Oct 2026: the last column follows the newest reading in the JSON instead of
 // being typed, so appending a reading can't leave the table on an old one.
-const SHOWN = ["2015-01", "2018-01", "2021-01", "2024-01", periods[periods.length - 1]];
+const SHOWN = ["2015-01", "2018-01", "2022-01", "2024-01", "2026-01", periods[periods.length - 1]];
 const shownIdx = SHOWN.map((p) => periods.indexOf(p));
+
+// Change in points between the January 2022 peak and the newest reading.
+const at2022 = periods.indexOf("2022-01");
+const since2022 = (name: string) => {
+    const from = platforms.find((p) => p.name === name)?.series[at2022] ?? 0;
+    return Number((latest(name).value - from).toFixed(1));
+};
+const buildersSince2022 = Number((groupShare("hosted-builder") - groupShare("hosted-builder", at2022)).toFixed(1));
+const signed = (n: number) => `${n > 0 ? "+" : "-"}${Math.abs(n)}`;
 
 export default function CmsMarketShare2026Page() {
     return (
@@ -165,15 +172,12 @@ export default function CmsMarketShare2026Page() {
                             <span className="italic text-cognac">WordPress peaked in {year(wp.top.period)}</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            {/* 8 Oct 2026: "today" and "three readings" replaced with values read from the data. */}
-                            WordPress reached {wp.top.value}% of measured sites in {year(wp.top.period)} and sits at{" "}
-                            {wp.now.value}% in the {nowReading} reading, {wp.off} points below its own high. The share it lost did not go
-                            where most people assume, and the platform most often described as the future has not moved
-                            in {webflowFlatWord} readings. Where custom code is the answer, PandaCodeGen builds it from $1,500 at a fixed price, has no minimum project size, and hands you code you own.
+                            WordPress runs {wp.now.value}% of websites that use a known content management system (CMS), the software people use to edit a site, according to W3Techs on
+                            22 December 2026. That&apos;s {wp.off} points below its {year(wp.top.period)} peak of {wp.top.value}%. Measured against all websites,
+                            including those with no CMS detected, WordPress is at 37.6%. Shopify is second with {latest("Shopify").value}% of known-CMS sites.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Figures read from the source table on {source.verifiedAt}. Method and limits are stated in
-                            full at the end, because a market-share number without them is decoration.
+                            Source: W3Techs, read December 22, 2026. Every other column is the reading for 1 January of that year.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -187,12 +191,27 @@ export default function CmsMarketShare2026Page() {
                         bio="Hassan migrates production websites off these platforms, and writes the engineering guides on this site."
                     />
 
-                    <BlogHeader>The numbers</BlogHeader>
+
+                    <BlogHeader id="which-figure">Which figure should you quote?</BlogHeader>
                     <BlogText>
-                        Every platform above 0.8% of measured sites, at four-year intervals plus the current reading.
-                        A dash means the platform was not in the source&apos;s table for that year.
+                        Two WordPress numbers are both correct, and people mix them up all the time.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Question</th><th scope="col" className="p-4">WordPress</th><th scope="col" className="p-4">What&apos;s being counted</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">What share of the CMS market?</th><td className="p-4 align-top">{wp.now.value}%</td><td className="p-4 align-top">Websites where W3Techs can identify the CMS</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">What share of all websites?</th><td className="p-4 align-top">37.6%</td><td className="p-4 align-top">Every website in the survey, including 34.3% with no CMS detected</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        <strong>Ready to quote:</strong> &quot;WordPress is used by 57.3% of websites with a known CMS, and 37.6% of all websites (W3Techs, 22 December 2026).&quot; The rest of this page uses the first measure, which W3Techs calls market share. The <a href="https://w3techs.com/technologies/overview/content_management" target="_blank" rel="noopener noreferrer" className="text-cognac underline">daily figures</a> are on its site, so check them before you publish.
                     </BlogText>
 
+                    <BlogHeader id="by-year">CMS market share by year, 2015 to 2026</BlogHeader>
                     <div className="mb-10 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="CMS market share by year">
                         <table className="w-full text-left text-sm">
                             <caption className="sr-only">
@@ -204,7 +223,7 @@ export default function CmsMarketShare2026Page() {
                                     <th scope="col" className="px-4 py-3 font-bold text-charcoal">Platform</th>
                                     {SHOWN.map((p) => (
                                         <th key={p} scope="col" className="px-4 py-3 text-right font-bold text-charcoal">
-                                            {year(p)}
+                                            {p.startsWith("2026") ? readingName(p).replace("January", "Jan").replace("December", "Dec") : year(p)}
                                         </th>
                                     ))}
                                 </tr>
@@ -230,190 +249,80 @@ export default function CmsMarketShare2026Page() {
                             </tbody>
                         </table>
                     </div>
-
-                    <BlogQuote>
-                        WordPress's losses did not go where most people assume.
-                    </BlogQuote>
-
-                    <BlogHeader>What actually moved</BlogHeader>
                     <BlogText>
-                        <BlogHighlight>
-                            Self-hosted platforms lost {selfHostedLost} points of share since 2015. Hosted site
-                            builders gained {buildersGained}.
-                        </BlogHighlight>{" "}
-                        That is close enough to a straight transfer that it is worth sitting with. The market did not
-                        grow a new category so much as move an existing one across a line, from software you install to
-                        software somebody else runs.
-                    </BlogText>
-                    <BlogText>
-                        Within the self-hosted group, though, the losses are not evenly spread, and this is where the
-                        common story goes wrong.
+                        One newcomer isn&apos;t in the table because it has no history: Lovable, the AI website builder, appears for the first time with 0.9%, level with Drupal. We&apos;ve also left out Adobe and Google&apos;s systems. W3Techs only shows them from 2023, starting at a high figure, which looks more like a change in how it groups products than real growth.
                     </BlogText>
 
-                    <BlogHeader>WordPress did not lose to the builders. Joomla and Drupal did</BlogHeader>
+                    <BlogHeader id="wordpress">Is WordPress losing market share?</BlogHeader>
                     <BlogText>
-                        Joomla went from {first("Joomla").value}% to {latest("Joomla").value}%. Drupal went from{" "}
-                        {first("Drupal").value}% to {latest("Drupal").value}%. Both lost about four fifths of their
-                        share, and both were falling steadily through the years when WordPress was still climbing.
+                        Yes. It rose from {first("WordPress").value}% in 2015 to {wp.top.value}% in January 2022, and every reading we hold since then is lower. At {wp.now.value}%, it&apos;s now below every column in the table, including 2015.
                     </BlogText>
                     <BlogText>
-                        WordPress spent that period taking share, not losing it: {first("WordPress").value}% in 2015 up
-                        to {wp.top.value}% by {year(wp.top.period)}. It consolidated the self-hosted market first, and
-                        only then began to give ground. Its {wp.now.value}% in {nowReading} is its lowest reading since 2017,
-                        which is a real decline, and it is also still more than three times the entire hosted-builder
-                        category combined.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>Both things are true at once</BlogHighlight>, and most coverage picks one. If
-                        you want to argue WordPress is finished, the last four readings support you. If you want to
-                        argue it dominates, the absolute number supports you. The honest version is that it is a
-                        declining incumbent with an enormous lead.
+                        It&apos;s still far ahead. WordPress has more than six times the share of Shopify, and about four times the hosted builders in our table put together. Losing share also isn&apos;t the same as losing websites, because the total number can grow.
                     </BlogText>
 
-                    {/* 8 Oct 2026: the reading count comes from the data. It said "three" while the data held two. */}
-                    <BlogHeader>Webflow has not moved in {webflowFlatWord} readings</BlogHeader>
+                    <BlogHeader id="where-it-went">Where did the share go?</BlogHeader>
                     <BlogText>
-                        This one is worth naming plainly because we sell migrations off <Link href="/services/webflow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Webflow</Link> and the number does not
-                        flatter that business. Webflow entered the table in {year(first("Webflow").period)} at{" "}
-                        {first("Webflow").value}% and reached {latest("Webflow").value}%. It has now recorded the same
-                        figure in {webflowFlatWord} consecutive readings.
+                        Since January 2022, mostly to hosted site builders (Wix, Squarespace and similar, where the company runs the hosting) and to Shopify. Before that, WordPress was the one gaining.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">January 2022 to December 2026</th><th scope="col" className="p-4">Change in points</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">WordPress</th><td className="p-4 align-top">{signed(since2022("WordPress"))}</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Joomla and Drupal together</th><td className="p-4 align-top">{signed(Number((since2022("Joomla") + since2022("Drupal")).toFixed(1)))}</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Hosted builders: Wix, Squarespace, Webflow, Tilda, Duda, GoDaddy</th><td className="p-4 align-top">{signed(buildersSince2022)}</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Shopify</th><td className="p-4 align-top">{signed(since2022("Shopify"))}</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        Before 2022, WordPress was growing while Joomla and Drupal shrank. Joomla fell from {first("Joomla").value}% in 2015 to {latest("Joomla").value}% today, and Drupal from {first("Drupal").value}% to {latest("Drupal").value}%. Since 2022, WordPress has fallen too, and the builders and Shopify have gained. About half of the builders&apos; gain is Wix, up {since2022("Wix")} points.
                     </BlogText>
                     <BlogText>
-                        For a platform that occupies as much space in design conversation as Webflow does, sitting at{" "}
-                        {latest("Webflow").value}% of measured sites is a smaller footprint than its reputation
-                        suggests. Tilda, which is barely discussed in English-language design circles, is at exactly the
-                        same {latest("Tilda").value}%. Duda is at {latest("Duda").value}%. The share is far more spread
-                        across small builders than the discourse implies.
-                    </BlogText>
-                    <BlogText>
-                        Two honest readings of a flat line: the platform has found its ceiling in this measure, or the
-                        measure is missing where its growth is happening. The survey measures detectable CMS usage
-                        across existing websites, not new projects or customer segments. We cannot distinguish
-                        those explanations from this series alone.
-                    </BlogText>
-
-                    <BlogHeader>Shopify is the outlier</BlogHeader>
-                    <BlogText>
-                        <Link href="/services/ecommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify</Link> went from {first("Shopify").value}% to {latest("Shopify").value}%, and it is the only
-                        platform here that grew by more than a factor of ten while already being large. It also has the
-                        one visible setback in the table, falling from 6.6% to 5.7% between 2022 and 2023, which lines
-                        up with the end of the pandemic ecommerce surge. It has grown every year since.
+                        These are changes in share. They don&apos;t prove that particular sites moved from WordPress to Wix. A new shop opening on Wix has the same effect.
                     </BlogText>
 
-                    <BlogHeader>One year in this series behaves oddly, and we are not going to hide it</BlogHeader>
+                    <BlogHeader id="webflow-shopify">Webflow and Shopify</BlogHeader>
                     <BlogText>
-                        Between the 2018 and 2019 readings, several platforms move by noticeably more than they do in
-                        the years either side. Squarespace gains 1.1 points, against 0.4 the year before and 0.1 the
-                        year after. Wix gains 0.9 against 0.3 and 0.5. In the other direction, Drupal loses 1.1 against
-                        0.2 and 0.5, and Joomla loses 1.1 against 0.7 and 0.8.
+                        <strong>Webflow</strong> has read {latest("Webflow").value}% in each of the last {webflowFlatWord} readings we hold, all during 2026. That&apos;s smaller than its reputation among designers suggests, and level with Tilda. If you&apos;re choosing it, see <Link href="/services/webflow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we build on Webflow</Link>.
                     </BlogText>
                     <BlogText>
-                        <BlogHighlight>2019 is also the first year Webflow and Tilda appear in the table at all.</BlogHighlight>{" "}
-                        A year in which new platforms become visible, hosted builders jump, and self-hosted platforms
-                        drop harder than usual is more consistent with a change in what the survey can detect than with
-                        a single unusual year in the market.
-                    </BlogText>
-                    <BlogText>
-                        We cannot prove that from the outside, so we are not asserting it. What we will say is that if
-                        you use this series, treat 2019 as a possible discontinuity and prefer comparisons that do not
-                        straddle it. The 2022 peak and the decline since sit entirely on one side of that line, which
-                        is part of why we lead with them.
+                        <strong>Shopify</strong> went from {first("Shopify").value}% in 2015 to {latest("Shopify").value}%. It dipped once, from 6.6% in 2022 to 5.7% in 2023, and has gone up in every yearly figure since. See our <Link href="/services/ecommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">ecommerce page</Link> if you&apos;re choosing a store platform.
                     </BlogText>
 
-                    <BlogHeader>How to actually use a market-share number</BlogHeader>
+                    <BlogHeader id="choosing">Should market share decide which CMS you choose?</BlogHeader>
                     <BlogText>
-                        Three uses this data is good for, and one it is routinely misused for.
+                        No, but it can help with one worry: finding someone to look after your site later. We&apos;d expect a widely used system to have more people who know it. With a small or shrinking one, ask who would take over if your developer left.
                     </BlogText>
                     <BlogText>
-                        <BlogHighlight>It is good for hiring and continuity risk.</BlogHighlight> A platform at 1.0%
-                        and falling has a shrinking pool of people who can maintain what you built. Drupal at{" "}
-                        {latest("Drupal").value}% is a different staffing proposition than Drupal at{" "}
-                        {first("Drupal").value}%, regardless of the software&apos;s quality, which has not declined by
-                        four fifths.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>It is good for reading vendor claims.</BlogHighlight> When a platform describes
-                        itself as the fastest growing, this is where you check the shape of that claim. Growth from a
-                        small base looks dramatic in percentage terms and modest in points, and both framings appear in
-                        the same table above.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>It is good for timing a conversation, not making a decision.</BlogHighlight> An
-                        incumbent that has declined for four consecutive readings is a reasonable prompt to review your
-                        own position. It is not a reason to move.
-                    </BlogText>
-                    <BlogText>
-                        The misuse is treating it as a quality signal. Share measures adoption, and adoption follows
-                        distribution, price, marketing and switching cost at least as much as it follows engineering.
-                        Nothing in this table tells you whether a platform is well built.
+                        Share won&apos;t tell you whether a system suits your team or what it costs to run. For that, compare <Link href="/blog/wordpress-vs-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress and Next.js</Link> or <Link href="/blog/webflow-vs-wordpress" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress and Webflow</Link>, and read <Link href="/blog/website-portability" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what each platform lets you take with you</Link>.
                     </BlogText>
 
-                    <BlogHeader>The question this data does not answer</BlogHeader>
+                    <BlogHeader id="method">How these figures are measured, and their limits</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>W3Techs looks for signs of a CMS in public web pages. If a site hides them, it&apos;s counted as having none.</li>
+                        <li>The figures cover websites that exist. They don&apos;t show what new websites are being built with, so a change in habits takes years to show up.</li>
+                        <li>The method can change. In 2019 several platforms jumped or dropped at once, and Webflow and Tilda appeared for the first time. Be careful with comparisons that cross that year. The fall since 2022 doesn&apos;t.</li>
+                    </ul>
                     <BlogText>
-                        Every figure here counts sites that exist. Nobody publishes what share of{" "}
-                        <em>new</em> builds each platform wins, which is the number that would actually tell you where
-                        the market is going rather than where it has been. The gap is not an oversight, it is hard: you
-                        would need a defensible way to identify newly launched sites at scale and re-run it on a fixed
-                        cadence.
-                    </BlogText>
-                    <BlogText>
-                        We flag it because it is the honest limit of this article. A twelve-year series of existing
-                        sites is a genuinely useful thing to have and it is a lagging picture by construction. Anyone
-                        telling you what the market will do next is not getting it from here.
-                    </BlogText>
-
-                    <BlogHeader>What this cannot tell you</BlogHeader>
-                    <BlogText>
-                        {source.limitation}
-                    </BlogText>
-                    <BlogText>
-                        {source.currency}
-                    </BlogText>
-                    <BlogText>
-                        The trap worth naming: <BlogHighlight>share of existing sites is not share of new builds.</BlogHighlight>{" "}
-                        A platform that every new project chose from tomorrow would still take years to show up here,
-                        because the denominator is full of sites built long ago that nobody has touched. Decline in
-                        this table is a lagging indicator, and so is growth.
-                    </BlogText>
-                    <BlogText>
-                        It also says nothing about whether any of these platforms is right for you. A 59% share is not
-                        an argument for WordPress and a 1.2% share is not an argument against Webflow. Those decisions
-                        turn on your content model, your team, your integrations and what you are willing to run, and
-                        none of that is in a percentage.
-                    </BlogText>
-
-                    <BlogHeader>Method and source</BlogHeader>
-                    <BlogText>
-                        Data from{" "}
-                        <a href={source.url} target="_blank" rel="nofollow noopener noreferrer" className="font-medium text-cognac underline underline-offset-4 hover:text-charcoal">
-                            {source.study}
-                        </a>{" "}
-                        by {source.publisher}, read on {source.verifiedAt}. {source.method}
-                        {" "}The <a href={source.methodologyUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-cognac underline underline-offset-4 hover:text-charcoal">survey methodology</a>
-                        {" "}was checked separately on {source.methodologyCheckedAt}; the historical figures have not been refreshed.
-                    </BlogText>
-                    <BlogText>
-                        We parsed the source&apos;s table cells rather than its page text, because the flattened text
-                        loses the empty cells and our first pass silently placed two platforms in the wrong decade
-                        because of it. Two rows the source shows from 2023 with no earlier history are excluded here: a
-                        series that begins mid-way at a high value is far more likely a reclassification than real
-                        adoption, and we would rather drop it than narrate a taxonomy change as a market movement.
+                        We took the yearly figures from <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-cognac underline">W3Techs&apos; trend table</a> and add a reading when we check it. Its <a href="https://w3techs.com/technologies" target="_blank" rel="noopener noreferrer" className="text-cognac underline">survey method</a> explains which sites count.
                     </BlogText>
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Deciding whether to move off one of these?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Market share is the wrong input for that decision. What your own site costs to run, what
-                            you can export, and what breaks if you move are the right ones. Our{" "}
+                            Start with what your site costs to run and what keeps breaking. The free audit checks a page on screen, and our{" "}
                             <Link href="/services/wordpress-migration" className="font-semibold text-orange-300 underline underline-offset-4">
-                                WordPress migration service
+                                WordPress migration page
                             </Link>{" "}
-                            starts with that assessment, and several of our guides exist to talk people out of a
-                            migration they do not need.
+                            explains when we&apos;d repair a site and when we&apos;d move it.
                         </p>
-                        <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
-                            Book a 15-minute review <ArrowRight className="h-4 w-4" />
-                        </CalModalButton>
+                        <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
+                            Check a page free <ArrowRight className="h-4 w-4" />
+                        </Link>
                     </section>
 
                     <BlogFaq faqs={postFAQs} heading="Frequently asked questions" />

@@ -5,7 +5,7 @@
 // Client components must receive blog data via props from a server-component parent.
 import 'server-only';
 import { stackGuidePosts } from './stack-guides';
-import { UPDATE_STATS, REGISTER_START, inProgressUpdate, longDate } from './google-updates';
+import { UPDATE_STATS, REGISTER_START, inProgressUpdate, longDate, REGISTER_UPDATED } from './google-updates';
 import { COMMERCIAL, POST_LAUNCH_SUPPORT, SIGNED_SCOPE_REFUND } from './company-facts';
 import { asOf, spec } from './spec-facts';
 import { finding } from './research-facts';
@@ -164,26 +164,25 @@ export const blogPosts: BlogPost[] = [
     },
     {
       id: "is-it-cheaper-to-build-your-own-website",
-      cardStat: "DIY or hire?",
-      cardStatLabel: "compare cash spending, owner time and ongoing costs",
+      cardStat: "$47 an hour",
+      cardStatLabel: "Break-even in our DIY or hire example",
       title: "Is It Cheaper to Build Your Own Website? DIY vs Hiring",
-      excerpt: "Compare DIY website costs with hiring a developer: subscriptions, owner time, a one- and three-year example, and when paying for help makes sense.",
+      excerpt: "Building your own website costs less cash, but how much is your time worth? A worked example with a break-even point, current plan prices, and which option fits your situation.",
       category: "Pricing",
-      readTime: "10 min",
+      readTime: "6 min",
       date: "Sep 13",
       author: "Hassan",
       role: "Co-founder, Lead Engineer",
       featured: false,
       illustrationType: "cost",
-      lastModified: "2026-10-08",
+      lastModified: "2026-12-22",
       faqs: [
-        { question: "Is it cheaper to build your own website or hire someone?", answer: "DIY usually reduces upfront cash spending when a template and supported features fit. Include subscriptions, extras and your time, then compare them with a written quote for the same scope. Hiring can save work, but still takes your briefing and review time. Neither option is always cheaper over the life of the site." },
-        { question: "What is the cheapest way to build a small-business website?", answer: "Start with the smallest plan that covers your actual requirements, prepare your content and use the included features before buying extras. Check the domain and plan renewal prices. A free plan can help you test an idea, but may not include your own domain or the payment and booking features you need." },
-        { question: "Can I build a business website myself without coding?", answer: "Yes, if a builder's templates and supported features cover the job. Budget time for writing, setup, mobile checks and testing enquiries or orders. You can hire someone for one difficult task without commissioning a whole custom website." },
-        { question: "Is $1,500 a good price for a website?", answer: `It depends on the scope, revisions, handover and support. PandaCodeGen's Starter offer is: ${COMMERCIAL.find(fact => fact.label === 'Starter')?.value ?? ''} Compare the written deliverables and ongoing bills, not just the starting price. Hosting is included on our maintenance or SEO packages if you want it, and otherwise agreed per client; maintenance is separately scoped and quoted.` },
-        { question: "Are AI website builders cheaper than hiring a developer?", answer: "They can lower the cost of creating and editing a site, but the subscription is only part of the total. Include hosting or cloud usage, connected services, your checking time and any paid help. Some tools provide testing and monitoring; verify the features and limits of your chosen plan." },
-        { question: "How much does a website cost per month after it is built?", answer: "Add the actual platform or hosting charge, domain renewal spread over the year, email, paid tools, usage or payment fees, and any agreed maintenance. Avoid charging hosting twice when it is included in a builder plan. There is no single monthly total that fits a brochure site, an online store and a custom application." },
-        { question: "Do I own my website if I pay someone to build it?", answer: "Check the contract for control of the domain, content, accounts and custom source code. Third-party platform software, plugins and assets can remain licensed rather than owned. PandaCodeGen transfers or creates the custom source, design files, CMS models, documentation and production accounts under client control at handover." },
+      { question: "Is it cheaper to build your own website or hire someone?", answer: "Building it yourself costs less cash. In our example it saves $1,500 but takes 32 more hours, so hiring only becomes cheaper if your time is worth more than about $47 an hour. If the build takes you longer than 40 hours, that figure drops." },
+      { question: "How much does it cost to build a website yourself?", answer: "WordPress.com's Personal plan is $48 for the first year and Wix Light is $204 a year, checked on December 22, 2026. Add business email, any paid apps and the domain renewal. Taking payments usually needs a higher plan." },
+      { question: "How long does it take to build your own website?", answer: "Our cost example assumes 40 hours for a small site, which includes learning the builder, writing the text and testing. It's an assumption, not a measured average. Having your text and photos ready before you start saves the most time." },
+      { question: "Can I start with a builder and hire someone later?", answer: "Yes, and it's often a sensible order. You learn what customers ask for before you pay for custom work. Keep the domain in your own account and save copies of your text and photos, because moving off a builder usually means rebuilding the pages." },
+      { question: "Are AI website builders cheaper than hiring a developer?", answer: "They can be for a simple site you're able to check yourself. Include the plan, extra usage charges, hosting and your time for testing. Have a developer check it if the site handles logins, payments or private customer details." },
+      { question: "Is a free website good enough for a business?", answer: "It's fine for trying an idea. Free plans often show the builder's branding, don't let you use your own domain or limit business use. Once customers rely on the site, a low-cost paid plan is usually worth it." }
       ],
     },
     {
@@ -347,24 +346,25 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "woocommerce-migration-cost",
-    cardStat: "4 tiers",
-    cardStatLabel: "Price catalog, records, payments and storefront",
+    cardStat: "From $1,500",
+    cardStatLabel: "For a rebuilt store. Moving only the data can cost far less",
     title: "WooCommerce Migration Cost in 2026: Data, Scope and Tiers",
-    excerpt: "Price a WooCommerce migration from products, customers, orders, payments, subscriptions, extensions, content, SEO, acceptance, cutover and operating responsibility.",
+    excerpt: "What a WooCommerce migration costs, from a cheap data transfer to a full rebuild: WooCommerce to Shopify, Magento to WooCommerce, what raises the price, and five things to check before you ask for a quote.",
     category: "WooCommerce",
-    readTime: "13 min",
+    readTime: "8 min",
     date: "May 8",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: "cost",
-    lastModified: "2026-10-09",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "How much does it cost to migrate off WooCommerce to a custom site?", answer: "PandaCodeGen planning tiers start at $1,500 Starter, $3,500 Growth and $5,000 Scale. Stores with subscriptions, sensitive data or complex connections may need a separate quote. We confirm the price after listing what must move, what must work and how we will test it." },
-      { question: "Will I lose my SEO rankings during the migration?", answer: "Product and category URLs carry the revenue, so map those first and in full, including variations, out-of-stock items and paginated archives. Keep the product structured data matching what is visible on the page. Search engines control indexing and recovery timing, so the measurable goal is that nothing 404s and nothing loses its structured data, not a promised ranking." },
-      { question: "Is it cheaper to optimize WooCommerce instead of migrating?", answer: "It can be. First find what is slowing the store down and price those fixes. Compare that with a replacement covering the same products, checkout and staff tasks, including hosting, updates and support." },
-      { question: "Why can WooCommerce migration quotes differ so much?", answer: "Quotes can include different catalog, customer, order, subscription, payment, extension, design, compliance, testing, governance and support work. Normalize the statements of work before judging whether two prices cover the same result." },
-      { question: "How long does the migration take and will my store go down?", answer: "Timeline and interruption risk depend on data volume, extensions, payment paths, integrations, review and cutover design. Test migrations, final data delta, transaction checks, rollback triggers and any permitted write freeze belong in the accepted plan. Universal zero interruption is not promised." },
+      { question: "How much does a WooCommerce migration cost?", answer: "Moving only the data can cost under $100 with an import tool, depending on how many records you have. Rebuilding the store costs far more. Our own projects start at $1,500 for a small store, $3,500 for a larger one and $5,000 for big catalogues or several connected systems. Subscriptions are quoted separately." },
+      { question: "How much does it cost to move from WooCommerce to Shopify?", answer: "Shopify's Store Migration app is free and moves products and customers. LitExtension, which also moves orders, started at $19 a project when we checked on December 22, 2026. The bigger costs are the theme, apps that replace your plugins, redirects and testing. Our store projects start at $1,500." },
+      { question: "How much does a Magento to WooCommerce migration cost?", answer: "It's usually priced as a rebuild, because Magento themes and extensions don't run on WooCommerce. The data can be imported, but each Magento feature needs a replacement or a decision to drop it. Product options, custom fields and customer groups affect the price most, so get a quote based on a list of them." },
+      { question: "Can I migrate a WooCommerce store myself?", answer: "Yes, if you have simple products, one payment provider and no subscriptions. Use an import tool on a test store first, then compare the number of products, customers and orders. Get help if you have subscriptions, bookings, custom fields or a lot of search traffic to protect." },
+      { question: "Will my store be offline during the migration?", answer: "The old store can keep selling while the new one is built and tested. A short pause may be needed at the switch so the last orders copy across cleanly. Agree the time and length beforehand. No one can promise zero interruption." },
+      { question: "Do I need to move all my old orders?", answer: "No. Many stores can move active customers and recent orders, then keep older orders in a read-only archive. That cuts the work and the cost. Check with your accountant how long you need to keep records, and make sure staff can still look up an old order." }
     ]
   },
   {
@@ -561,40 +561,22 @@ export const blogPosts: BlogPost[] = [
     cardStat: "8 controls",
     cardStatLabel: "rights, accounts, data, access, and handover",
     title: "Do You Own Your Website? A Contract and Control Checklist",
-    excerpt: "Check copyright, licenses, source access, domain, hosting, repository, business accounts, data, payment, and handover terms before onboarding.",
+    excerpt: "Paying for a website doesn't always mean you own the code, the domain or the accounts. A ten-minute check, the contract word to look for, and what to do if your agreement says nothing.",
     category: "Guide",
-    readTime: "12 min",
+    readTime: "7 min",
     date: "Jun 3",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "code",
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-22",
     faqs: [
-      {
-        question: "Do I own my website if an agency builds it?",
-        answer: "Payment alone does not answer every ownership question. The agreement should identify custom deliverables, copyright assignment or license, transfer timing, agency pre-existing materials, third-party licenses, source access, accounts, data, and handover. U.S. work-made-for-hire and transfer rules are fact-specific, so qualified counsel should review the actual contract."
-      },
-      {
-        question: "What do I need to control to operate and move my website?",
-        answer: "Document custom deliverables, source and repository access, domain and DNS, hosting and infrastructure, CMS, data, analytics, email, commerce, CRM, advertising, billing, recovery, vendor contacts, licenses, documentation, and deployment or restore procedures. Use company-controlled ownership and individual least-privilege roles where practical."
-      },
-      {
-        question: "What happens to my website if my developer disappears or we stop working together?",
-        answer: "The result depends on account ownership, credentials, billing, licenses, documentation, support, and the exit clauses. A resilient handover lets the client or replacement provider deploy, restore, edit, change DNS, contact vendors, and rotate access. Test those tasks before the engagement ends instead of assuming repository access is enough."
-      },
-      {
-        question: "Can I edit my website myself, or do I have to pay the developer for every change?",
-        answer: "Editing rights depend on the selected CMS, roles, content model, training, and contract. Ask which fields and content types are editable, who can publish, which structural changes require code, and what support or new work costs. Do not assume every custom build includes the same editor experience."
-      },
-      {
-        question: "Does receiving the source code mean I own everything?",
-        answer: "No. A repository can contain client-owned materials, paid custom deliverables, agency pre-existing tools, and third-party components under separate licenses. The contract should state which rights transfer, which items are licensed, which remain excluded, what branch and documentation are delivered, and whether another provider can operate the project."
-      },
-      {
-        question: "How does PandaCodeGen handle ownership?",
-        answer: "The client keeps its content, data, brand assets, and client-controlled accounts. Rights in paid custom deliverables and repository transfer follow the accepted terms, normally after full payment. PandaCodeGen retains reusable internal tools, templates, methods, and pre-existing code, while third-party components retain their original licenses. The SOW names account ownership, access, billing, handover, and exit duties."
-      }
+      { question: "Do I own my website if I paid for it?", answer: "You own the content you supplied, but payment alone doesn't normally transfer the copyright in the code. In the US, a transfer generally has to be in writing and signed. Check your contract for the word assignment, and check whose name is on the domain and hosting accounts." },
+      { question: "Do I own my website code?", answer: "You own it if an employee wrote it as part of their job, or if the developer signed the copyright over to you. If a freelancer or agency built it and the contract says nothing, don't assume it's yours. Ask for a signed assignment and a copy of the files." },
+      { question: "Who owns the domain name of my website?", answer: "The person or company listed as the registrant, whoever paid for it. Sign in to the registrar and check the name, the recovery email and the renewal card. If your developer registered it, ask them to move it to an account in your business name." },
+      { question: "What if my web developer disappears?", answer: "Secure the domain first, by contacting the registrar with proof that the business is yours. Then contact the hosting company, save copies of all public pages and download any exports you can reach. Without the domain you can't point visitors to a replacement site." },
+      { question: "Can I move my Wix or Squarespace website to another host?", answer: "You can move your domain and much of your content, but not the working site. The design and features run only on that platform, so moving usually means rebuilding the pages somewhere else. Check the platform's export page before you decide." },
+      { question: "What does work made for hire mean for a website?", answer: "It's a rule in US copyright law that can make the client the owner from the start. For outside contractors it needs a signed agreement and work that fits a listed category, and website code isn't named there. That's why a signed assignment is the safer wording. Ask a lawyer about your contract." }
     ]
   },
     {
@@ -705,30 +687,25 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "aeo-playbook-built-into-every-website",
-    cardStat: "AEO controls",
-    cardStatLabel: "for crawlability, evidence, structure, and measurement",
+    cardStat: "11 steps",
+    cardStatLabel: "to make your site easier for AI tools to read and quote",
     title: "AEO Playbook: Improve Eligibility for AI Search Citations",
-    excerpt: "An evidence-led AEO playbook for crawlability, useful content, structured data, measurement, and AI-search eligibility without citation guarantees.",
+    excerpt: "Eleven steps that make your website easier for ChatGPT and Google's AI answers to read and quote, who should do each one, how to measure it, and a monthly plan for agencies.",
     category: "AEO",
-    readTime: "20 min",
+    readTime: "8 min",
     date: "May 18",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "code",
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "How long does it take to get cited by AI engines on a new website?", answer: "There is no reliable fixed timeline. Providers independently control crawling, inclusion, recommendation, and citation. Track provider reports, referrals, and dated manual observations separately, and do not infer a citation from ordinary Search Console impressions or zero clicks." },
-      { question: "What is an AI-info page and why does it matter?", answer: "An AI-info page is a governed reference page for public company facts such as services, pricing approach, contact methods, coverage, evidence labels, and limitations. It can reduce factual drift across a site, but it is not a provider requirement or citation guarantee." },
-      { question: "Do I need to wait for Google to rank before AI engines cite me?", answer: "No universal provider rule requires a page to rank in Google first. Discovery and selection differ by product and can involve direct crawlers, search partners, licensed data, or other systems. Make the page public, useful, crawlable, attributable, and current; allow the relevant user agents where desired; then measure referrals and server logs without treating eligibility as a citation guarantee." },
-      { question: "What is the difference between SEO and AEO?", answer: "SEO covers discovery and presentation in search results. AEO is a working term for improving the clarity, eligibility, and measurability of information used by answer systems. The foundations overlap: crawlability, useful original content, clear entities, and good page experience. Provider weights and outcomes are not guaranteed." },
-      { question: "Will AEO replace SEO?", answer: "No. The labels overlap, but search discovery still depends on crawlability, indexing, relevance, usefulness, links, entities, and page experience. AEO adds explicit attention to answer extraction, attribution, structured facts, provider access, and AI referral measurement. Treat it as an additional operating layer, not a reason to abandon technical SEO or useful content." },
-      { question: "What does the AEO setup cost and who does it?", answer: "Price the actual work: crawler and indexation checks, content and entity governance, source review, structured data, accessibility, analytics, consent, testing, and ongoing updates. It may be a focused audit, an optimization scope, or part of a migration. PandaCodeGen's published tiers are planning anchors only; the accepted proposal names the owners, deliverables, evidence, support, and price." },
-      { question: "Can you add AEO controls to my existing website without rebuilding it?", answer: "Often. The right approach depends on the current rendering, CMS, templates, crawler access, content quality, structured data, governance, and measurement setup. Audit the existing site first; a migration is justified only when the current platform or implementation prevents the agreed requirements." },
-      { question: "How do I get my business recommended by ChatGPT?", answer: "Nobody can make that happen, and any agency that says otherwise is selling something. What you can do is be the source worth quoting: answer the question directly in the first two sentences, publish a fact the other sources do not have, and put a date and a method on it. That is a bet on being useful, not a mechanism, and no one controls the outcome." },
-      { question: "What does it take for ChatGPT to recommend a website?", answer: "Something to say that its other sources do not say. Systems differ in how they retrieve and select sources; repeating existing coverage alone provides no assurance of selection. A dated first-hand observation, a primary-source correction, or a number you computed and showed your working for gives it a reason to reach for your page rather than the four that agree with each other." },
-      { question: "How do I optimize my website to appear in AI search answers?", answer: "Answer-first paragraphs, real headings and lists rather than styled divs, entities named explicitly instead of a vague noun like the platform, and facts stated where they can be lifted out of context. Then give it something to lift that is yours. Structure makes a page extractable; only original content makes it worth extracting, and no amount of markup substitutes for the second part." },
-      { question: "What is AI search optimization (AEO) and how does it work?", answer: "AEO is a working term for making public information crawlable, clear, useful, attributable, and measurable across answer systems. Provider behavior varies and changes. Structured data and concise answers can improve clarity, but no technique guarantees crawling, inclusion, ranking, recommendation, or citation." }
+      { question: "What is an AEO playbook?", answer: "An AEO playbook is a list of jobs that make a website easier for AI tools such as ChatGPT and Google's AI answers to read, understand and quote. It covers crawler access, clear answers, first-hand facts, consistent company details, mentions on other sites and monthly measurement. It improves your chances but can't guarantee a mention." },
+      { question: "How long does AEO take to work?", answer: "There's no fixed time. Technical fixes can be made in days, but each AI tool decides when to read your pages again and whether to use them. Record the answers to ten buyer questions before you start, repeat them monthly and judge the pattern over several months." },
+      { question: "Will AEO replace SEO?", answer: "No. Google says the usual search basics still apply to its AI features, so most of the work is shared. AEO adds a few habits: answers that make sense on their own, access for AI crawlers, and checking what assistants actually say about you." },
+      { question: "How do I get my business recommended by ChatGPT?", answer: "Make sure its crawlers can read your site, state plainly what you do, for whom, where and at what price, and earn reviews and mentions on other sites. Publish the conditions buyers ask about, such as minimum order or turnaround time. You can't pay to be placed inside an answer, and nobody can guarantee it." },
+      { question: "Can I add AEO to my existing website without rebuilding it?", answer: "Usually, yes. Most of the work is writing, facts and crawler settings, which you can change on almost any platform. A rebuild only makes sense if your pages are blank without JavaScript, or your platform won't let you fix access or content." },
+      { question: "What does an AEO service cost?", answer: "It depends on how many pages and questions it covers. Our own AI SEO plan starts at $500 a month and includes testing ten buyer questions, improving pages and reporting what changed. Ask any provider what they do each month, and avoid anyone who guarantees citations." }
     ]
   },
   {
@@ -736,47 +713,44 @@ export const blogPosts: BlogPost[] = [
     cardStat: "7",
     cardStatLabel: "Buyer questions before signing",
     title: "Website Developer Agency: Services, Costs and Selection in 2026",
-    excerpt: "A source-led guide to agency services, scope, pricing, accessibility, security, ownership, performance acceptance and provider selection.",
+    excerpt: "What a web development agency does, the process step by step, what it costs, how to check one before you hire it, and seven questions to ask before you sign.",
     category: "Agency",
-    readTime: "13 min",
+    readTime: "7 min",
     date: "May 12",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: "code",
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "Is web development dead because of AI?", answer: "No. AI can assist research, coding and testing, but the buyer still needs accountable requirements, architecture, security, accessibility, privacy, integration, validation and ownership decisions. Evaluate the named team and its evidence rather than assuming tool use guarantees speed or quality." },
-      { question: "What is the 3 second rule in website design?", answer: "It is a planning heuristic, not a universal abandonment point or Google requirement. Use your own real-user and funnel evidence. Google publishes Core Web Vitals thresholds for field experience, but passing them does not guarantee rankings, conversion or revenue." },
-      { question: "Can a website developer agency preserve existing SEO rankings during migration?", answer: "Ask the agency to show you the URL map before work starts, not after launch. That single document is where migration SEO is won or lost, and an agency that cannot produce one has not scoped the job. Rankings and recovery timing stay with the search engines; what a vendor can be held to is that every old address resolves and every template renders its content in HTML." },
-      { question: "How is a website developer agency different from a web design company?", answer: "Labels overlap. Compare the actual scope and assigned team across research, UX, visual design, content, frontend, backend, integrations, accessibility, security, SEO, analytics, QA, launch and operations. Platform choice alone does not establish quality, performance or ownership." },
-      { question: "What should I ask a website developer agency before signing?", answer: "Ask who performs the work, what routes and features are included, how acceptance is evidenced, which costs and dependencies are excluded, who owns code and accounts, and how changes, launch, rollback, support, termination and remedies work. Put the answers in the signed scope." }
+      { question: "What is a web development agency?", answer: "A web development agency is a company that designs, builds, launches and supports websites for other businesses. It brings several skills together, such as design, code, content and testing, and one company is answerable for the result. A freelancer usually covers one or two of those skills." },
+      { question: "What's the difference between a web design agency and a web development agency?", answer: "A design agency focuses on how the site looks and reads. A development agency focuses on how it's built and what it connects to. Many companies do both, so ignore the label. Ask who will do the design, the code, the content and the testing on your project." },
+      { question: "Will I lose my Google rankings if an agency rebuilds my site?", answer: "You can, if page addresses change without redirects or useful pages disappear. Ask to see the list that maps every old address to its new one before work starts. No agency can promise rankings, but it can promise that old links still work and your content is still there." },
+      { question: "Do I still need a web developer now that AI can build websites?", answer: "For a simple site, an AI builder may be enough. You still need someone when the site takes payments or bookings, holds customer data or has to replace a site that already brings in business. The code may be quicker to write, but somebody has to check it and answer for it." },
+      { question: "What should I prepare before contacting a web agency?", answer: "Write one page: what your business does, what the site must do, the pages you need, a few sites you like, your budget and your deadline. Note who will supply the text and photos. Send the same page to every agency so you can compare the quotes." }
     ]
   },
   {
     id: "how-much-does-a-website-cost",
     cardStat: "$1,500+",
-    cardStatLabel: "PandaCodeGen Starter planning anchor",
+    cardStatLabel: "Our starting price for up to 7 pages",
     title: "How Much Does a Website Cost in 2026? A Scope-First Guide",
-    excerpt: "Calculate website cost from a comparable scope, current vendor quotes, delivery, operations and exit, with our published starting tiers.",
+    excerpt: "What a website costs in the first year and each year after: our published prices, a full cost breakdown, monthly costs, what cheap quotes leave out and how to spend less.",
     category: "Pricing",
-    readTime: "17 min",
+    readTime: "8 min",
     date: "May 12",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: "cost",
-    lastModified: "2026-10-20",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "Can I build a website for free?", answer: "Some vendors offer no-cost or trial plans, but eligibility, branding, domains, features, usage and commercial terms differ. Infrastructure, domain, email, apps, payment, content, maintenance and internal time can still cost money. Check the current official plan and do not assume a personal free tier fits commercial use." },
-      { question: "How much does a one-page website cost?", answer: "Price the actual copy, design states, form or payment flow, analytics, consent, accessibility, responsive behavior, integrations, QA, launch and support. PandaCodeGen's Starter planning anchor begins at $1,500, but the accepted scope determines whether a one-page project fits." },
-      { question: "How long does it take to build a website?", answer: "Weeks rather than months for most marketing sites, and the schedule is set by approvals and content far more than by build effort. The useful question is not how long the build takes but how long your side needs to supply copy, images and sign-off, because that is the part that stretches. Ask any vendor which decisions they need from you and by when." },
-      { question: "Is DIY cheaper than hiring a professional?", answer: "DIY may reduce cash spend but adds internal time, learning, implementation, QA, maintenance and risk. Compare the same features and time horizon using current vendor quotes and a realistic value for internal work. Neither option is universally cheaper." },
-      { question: "How much does it cost to redesign an existing website?", answer: "A redesign quote depends on the current platform, unique templates and states, UX and visual scope, content, accessibility, responsive coverage, integrations and review rounds. If URLs, CMS, hosting or architecture also change, include migration and cutover work instead of comparing it with a visual-only redesign." },
-      { question: "What is the true cost of a slow or cheap website?", answer: "Calculate total cost from the build, current and target hosting, platform and service fees, maintenance, support, internal time, change requests, and exit risk. Measure business impact with your own field performance and funnel data. Do not apply a universal bounce, advertising, ranking, revenue, or payback percentage." },
-      { question: "Is $1,500 a good price for a website?", answer: "It is a fair price for a small site with a genuinely bounded scope: a few templates, content you supply, no migration of an existing set of URLs, and no integrations beyond a form and analytics. That is what PandaCodeGen's Starter tier covers. The same number is a warning sign once the brief includes a store, logins, a CRM connection, or moving an existing set of pages without losing their addresses. Ask the vendor which of testing, redirect mapping, accessibility and account handover sits inside the number." },
-      { question: "How much does a website cost per month?", answer: "The monthly cost is rarely one line. It combines hosting or platform fees, per-seat charges for tools and business email, apps and extensions, payment processing, analytics and monitoring, and the internal hours spent publishing and maintaining. Per-seat pricing is the most commonly underestimated part, because a price quoted per user multiplies by the number of people who need access. Build the figure from current vendor quotes for your own country, billing term and expected usage rather than assuming a single number." },
-      { question: "Why is owning a website so expensive?", answer: "Much of the price pays for design, development, moving content, testing, accessibility work, training and handover. Ongoing bills cover hosting, subscriptions and maintenance. Costs become harder to control when the features, revision rounds and checks before sign-off have not been agreed in writing." }
+      { question: "How much does a website cost for a small business?", answer: "Our small business websites start at $1,500 for up to 7 pages and $3,500 for 8 to 20 pages. A website builder costs less in cash, because you pay a monthly plan and do the work yourself. Add hosting, a domain, business email and updates to either option before you compare." },
+      { question: "How much does a website cost per month?", answer: "A small site we build typically costs about $20 a month to host, plus the yearly domain renewal. Email is charged per person, and a site with logins or bookings needs a database, from $25 a month. Stores often pay more because of apps and payment fees." },
+      { question: "How much does a one-page website cost?", answer: "With us, a landing page added to a website you already have starts at $500, using your own design and text. A separate one-page website starts at $1,500, because it also needs its own setup, hosting, testing and handover." },
+      { question: "How much does an online store cost?", answer: "A small store with a short catalogue and a standard checkout can start at our $1,500 price. Large catalogues, subscriptions, several languages or connected stock systems start at $5,000. Payment fees and any paid apps come on top." },
+      { question: "Why do website quotes vary so much?", answer: "Because they often describe different jobs. One may include writing, moving old pages, testing and support, while another covers only the design and build. Send every company the same one-page description and ask for a list of what isn't included." },
+      { question: "How long does it take to build a website?", answer: "Our builds take about 1 to 2 weeks for up to 7 pages, 2 to 4 weeks for 8 to 20 pages, and 3 to 6 weeks for larger sites. Late text, photos and feedback are the usual reasons a project runs over." }
     ]
   },
   {
@@ -1164,21 +1138,21 @@ export const blogPosts: BlogPost[] = [
     cardStat: "6 platforms",
     cardStatLabel: "Content, commerce and API limits compared",
     title: "Which Website Builders Can Actually Go Headless in 2026",
-    excerpt: "Compare Shopify, WooCommerce, Wix, Webflow, Squarespace and GoHighLevel by content APIs, checkout, authentication and the limits to test before choosing a custom frontend.",
+    excerpt: "Compare Shopify, WooCommerce, Wix, Webflow, GoHighLevel and Squarespace: which can send content or a shop to a site you build, what access each API needs, and when headless isn't worth it.",
     category: "Research",
-    readTime: "10 min",
+    readTime: "7 min",
     date: "Aug 18",
     author: "Hassan",
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'code',
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "Can you use Squarespace headless?", answer: "No. Squarespace publishes nine APIs and every one of them is back-office: Analytics, Contacts, Discounts, Inventory, Orders, Products, Profiles, Transactions and Webhook Subscriptions. There is no API that returns page or blog content, and no storefront or checkout API, so there is nothing to render a custom front end from. The word headless does not appear on the Squarespace developer portal. Checked 8 October 2026." },
-      { question: "Is Wix Headless free?", answer: "Wix Headless is free to start. Wix states that a premium plan is required to unlock payments, in-depth analytics and custom domains, so a real commercial site will need one. The free tier is enough to build and evaluate against your own content. Checked 8 October 2026." },
-      { question: "Can Webflow be used headless?", answer: "Not in the usual sense, and Webflow appears to have chosen a different direction on purpose. The Data API reads CMS collection items, but the larger developer surface moves the other way: DevLink exports Webflow components as React into your codebase and brings your own React components into Webflow, and Webflow Cloud deploys your Next.js, Astro, React, Vue or Svelte application onto Webflow infrastructure. So rather than taking Webflow content out to your host, you bring your code to theirs." },
-      { question: "Does WooCommerce have a headless API?", answer: "Yes, and it takes two of them. The REST API at /wp-json/wc/v3/ is authenticated and administrative, covering products, orders, customers and reports, with no cart or checkout endpoints at all. The Store API at /wp-json/wc/store/v1/ is unauthenticated and customer-facing, and it is the one carrying cart, checkout and product browsing. A headless WooCommerce storefront uses both, which is the detail most guides omit." },
-      { question: "Which website builder is best for going headless?", answer: "Shopify, if you are selling. Its Storefront API is GraphQL only and returns pages, blogs and articles alongside products, collections, cart and checkout, so one API serves both the shop and the surrounding content site. WooCommerce is the most open but needs two APIs and your own hosting. Wix is the surprise, with genuine coverage across eCommerce, bookings, events, memberships, CMS and blog under one auth model." }
+      { question: "Can you use Squarespace headless?", answer: "No. Squarespace's documented APIs cover things like orders, inventory, products and contacts. None of them returns page or blog content, and there's no cart or checkout API, so a custom front end would have nothing to show or sell. Replacing the front end means moving off Squarespace. Checked December 22, 2026." },
+      { question: "Is Wix Headless free?", answer: "Wix Headless is free to start, which is enough to build and test. Wix says you need a premium plan for payments, in-depth analytics and a custom domain, so a live shop will have to pay for one. Checked December 22, 2026." },
+      { question: "Can Webflow be used as a headless CMS?", answer: "Yes, for content. Webflow's Content Delivery API returns CMS items that another website or app can display. We found no cart or checkout API in its documentation, so it doesn't work for a headless shop. Webflow Cloud goes the other way and hosts your own app next to your Webflow site." },
+      { question: "Does WooCommerce have a headless API?", answer: "Yes. The Store API covers products, cart and checkout, and a shopper's browser can use it without logging in. Blog posts and pages come from the WordPress REST API. The separate WooCommerce REST API is for managing orders and products, and it has no cart or checkout." },
+      { question: "Which website builder is best for going headless?", answer: "Shopify suits most shops, because one API returns products, cart, pages and blog posts and Shopify keeps running the checkout. Choose WooCommerce if you want full control and have someone to run the server. Choose Wix if you also need bookings or events. For content without a shop, Webflow works too." }
     ]
   },
   {
@@ -1186,25 +1160,22 @@ export const blogPosts: BlogPost[] = [
     cardStat: "54%",
     cardStatLabel: "of all AI impressions landed on one page",
     title: "AI Visibility Tracking: What 77 Pages and 6,700 AI Impressions Showed",
-    excerpt: "Measure AI search visibility through citations, brand mentions, visits and enquiries, with a practical business checklist and our 77-page research example.",
+    excerpt: "Check for free whether AI assistants name your business: five questions, three tries each. Plus what Google and Bing reports cover, and what 77 of our own pages showed.",
     category: "Research",
-    readTime: "19 min",
+    readTime: "7 min",
     date: "Aug 28",
     author: "Hassan",
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'aicommerce',
-    lastModified: "2026-11-11",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "How can a business measure its AI search visibility?", answer: "Track citations, business mentions, website visits and enquiries or sales separately. Use Bing AI Performance for its supported citation activity, repeat a saved set of buyer questions to check mentions, and review identifiable referral visits and key events in GA4. Compare equal periods with the same filters. A citation is not a visit or a customer." },
-      { question: "What does a 51 to 100 range in Bing Top Opportunity Queries mean?", answer: "It is an approximate citation range for an opportunity query where other sites appear and yours does not. It is not your own citation count or monthly search volume. Use it to identify a relevant question to answer, not to forecast traffic or sales." },
-      { question: "Will AI-info pages or llms.txt guarantee that my business gets cited?", answer: "No. Public company facts and a linked content guide can make information easier to find and check, but they do not guarantee inclusion. Google says its AI search features need no special AI file or schema. Useful public pages, accessible content and evidence remain the foundation." },
-      { question: "Can simpler wording cause AI citations to stop?", answer: "A rewrite can change what a page answers, particularly if it removes specific facts. A drop at the same time does not prove the edit caused it. Check report dates and filters, indexing and crawler access, and preserve useful evidence while explaining it in everyday language." },
-      { question: "Does an AI impression mean my brand was named in the answer?", answer: "No, and this is the most common misreading of the report. An impression records that your URL was shown as a source in an AI experience. It does not record whether the generated answer text used your company name, described you accurately, or recommended you. Presence as a citation and presence in the prose are two different things, and Search Console only measures the first." },
-      { question: "How evenly is AI visibility spread across a website?", answer: "On our own site, not evenly at all. Across 77 pages carrying any AI impressions between 18 May and 13 August 2026, one page accounted for 3,627 of 6,700 total impressions, or 54 percent. The top three pages held 66 percent and the top ten held 87 percent. Thirty-one pages, two fifths of the set, sat on five impressions or fewer and contributed 1.2 percent of the total between them." },
-      { question: "Does AI visibility follow ordinary search rankings?", answer: "Our analysis does not compare ranking positions. It compares AI impressions against ordinary search clicks across 76 pages, with a Spearman correlation of 0.79 between those two measures. The exceptions are the interesting part: one page drew 383 AI impressions against a single ordinary click, and another drew 116 AI impressions against none at all." },
-      { question: "Why does the Search Console query report show fewer clicks than the pages report?", answer: "Because Google anonymises queries that too few people searched, and the export is capped at 1,000 rows. In our 25 August 2026 export the pages report totalled 243 clicks while the query report showed 48. The query file omits much of the property total. CTR for returned query rows is still valid when clicks and impressions have the same scope and filters; do not combine a partial numerator with a property-wide denominator." },
-      { question: "Can this Search Console research tell me which prompts triggered an AI answer?", answer: "No. Our AI export from 19 August 2026 contained page-level impressions without a prompt dimension. Testing your own buyer questions creates a separate sample; it does not recover the original questions behind that historical report." }
+      { question: "How can a business measure its AI search visibility?", answer: "Track four things separately: mentions of your name, links to your pages, visits, and enquiries or sales. Ask assistants your customers' questions for the first, use Bing and Google reports for the second, and Google Analytics and your own sales records for the rest." },
+      { question: "How do I know if ChatGPT mentions my business?", answer: "Ask it. Write five questions a customer would ask, leave your business name out, and run each one three times in new chats. Note whether you were named, linked and described correctly. No free report shows this for you." },
+      { question: "Does a citation mean AI recommended my business?", answer: "No. A citation means your page was used as a source. The answer may name a competitor or nobody at all. The only way to know is to read the answer." },
+      { question: "Does Google Search Console show AI Overviews?", answer: "Yes, but mixed in. Google counts AI Overviews and AI Mode inside your normal search totals. Some accounts also have a separate AI report. Neither one shows what the answer said about you." },
+      { question: "Do I need to pay for an AI visibility tool?", answer: "Not to begin with. You can test five questions by hand each month and use the free Bing and Google reports. A paid tool saves time when you want to track many questions, assistants or countries on a schedule." },
+      { question: "Will an llms.txt file get my business cited?", answer: "There's no guarantee. Google says its AI search features don't need any special file. A clear page that says what you do, who it's for and what it costs is a better use of your time." }
     ]
   },
   {
@@ -1214,42 +1185,43 @@ export const blogPosts: BlogPost[] = [
     title: "ChatGPT Out-Earned Our Google Ads by 6.7x, March to August 2026",
     excerpt: "First-party data from a founder-affiliated store. 760 orders, $271,620.61, and recorded revenue attributed to ChatGPT, Claude, Perplexity, Gemini and Google AI Overview.",
     category: "Research",
-    readTime: "11 min",
+    readTime: "7 min",
     date: "Aug 18",
     author: "Hassan",
     role: "Lead Engineer",
     featured: true,
     illustrationType: 'aicommerce',
-    lastModified: "2026-11-21",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "Do AI assistants like ChatGPT actually generate sales?", answer: "This store recorded sales attributed to AI discovery using captured referrers and customer-declared sources. Across 1 March to 18 August 2026, a store we operate recorded 63 orders worth $16,783.76 attributed to AI assistants, out of 760 orders and $271,620.61 total. That is 6.2% of all revenue, or 9.2% of acquisition revenue once repeat orders are excluded. Recorded revenue attributed to ChatGPT was $11,614.78. This is one business in one vertical, so it is evidence that it happens, not a benchmark for your business." },
-      { question: "Why do most businesses report almost no AI traffic?", answer: "Referrer-only tracking can miss AI-assisted discovery. Links and clients can carry referrers or campaign parameters, while later direct visits and brand searches may lose that context. This does not establish the size of an unmeasured audience. A business measuring referrer alone will see close to zero and conclude AI sends no traffic. We capture referrer where it survives and ask the customer where it does not, which is the only reason these numbers are not zero." },
-      { question: "How much revenue did ChatGPT generate compared to Google Ads?", answer: "ChatGPT produced $11,614.78 from 51 orders. Google Ads produced $1,733.35 from 5 orders. That is 6.7 times more revenue from ChatGPT, from a channel with no ad spend attached to it, over the same six-month window in the same store." },
-      { question: "Which AI assistant sends the most valuable customers?", answer: "By volume, ChatGPT, with 51 of the 63 AI-attributed orders. By order value, Claude, at an average order value of $630.00 against a site average of $357.40. That Claude figure rests on four orders, which is far too small a sample to rely on, and it is reported here with the sample size attached rather than as a finding." },
-      { question: "Do AI referrals have a lower average order value?", answer: "Yes, on the evidence available. In this store ChatGPT's average order was $227.74 against a site average of $357.40. Visibility Labs found the same direction at much larger scale, analysing 94 seven and eight-figure ecommerce brands across 2025: ChatGPT average order value of $204 against $238 for non-branded organic, a 14.3% gap. In that study ChatGPT still produced more revenue per session, 10.3% more, because it converted better. Two independent samples agreeing on the direction is stronger than either on its own." },
-      { question: "Is there independent confirmation of this, or just your own tracking?", answer: "Not independent confirmation of the revenue. Google Search Console's Generative AI features report for the same property recorded 48,900 impressions over three months to 18 August 2026, rising from roughly 400 a day in mid-May to 1,121 on 12 August. That is a separate record of visibility in Google's AI surfaces, not clicks, orders or revenue, so it does not verify which assistant a customer used or the revenue attributed to it." }
+      { question: "Do AI assistants like ChatGPT actually generate sales?", answer: "They did for this store. Between March 1 and August 18, 2026, Panda Patches recorded 63 orders worth $16,783.76 from AI assistants, out of 760 orders and $271,620.61 in total. That's 6.2% of revenue. It's one store in one trade, so it shows this can happen, not what your business should expect." },
+      { question: "How much revenue did ChatGPT generate compared to Google Ads?", answer: "ChatGPT brought $11,614.78 from 51 orders, and Google Ads brought $1,733.35 from 5 orders, a gap of 6.7 times. When we read the records again on November 19, 2026, one order had moved to Google Ads and the gap was 6.3 times. The ad budget was small, so don't read it as a verdict on Google Ads." },
+      { question: "Why does my analytics show almost no AI traffic?", answer: "Analytics records the site someone came from, and that's often lost. A person can read about you in ChatGPT, then search your name later, and the visit shows up as Google or direct. Add a How did you find us question to your form and compare the answers with your analytics." },
+      { question: "Which AI assistant sends the most sales?", answer: "ChatGPT, by a wide margin in this store: 51 of the 63 AI orders. Claude's average order was higher, at $630 against a store average of $357.40, but that comes from only four orders, which is too few to draw a conclusion from." },
+      { question: "Do customers from ChatGPT spend less per order?", answer: "They did here. ChatGPT's average order was $227.74 against $357.40 across the store. A Visibility Labs study of 94 ecommerce brands also found smaller orders, $204 against $238 for ordinary Google search visitors in 2025, although those visitors bought slightly more often." },
+      { question: "Has anyone checked these figures independently?", answer: "No. They come from the store's own order records, and our co-founder owns the store. We publish that relationship, the dates we read the records and the later corrections so you can judge the figures yourself." }
     ]
   },
   {
     id: "cms-market-share-2026",
-    cardStat: "65.2% → 58.6%",
-    cardStatLabel: "WordPress share, 2022 peak to October 2026",
+    cardStat: "57.3%",
+    cardStatLabel: "WordPress share of known-CMS sites, December 2026",
     title: "CMS Market Share 2015 to 2026: WordPress Peaked in 2022",
-    excerpt: "Twelve years of measured CMS market share. WordPress peaked at 65.2% in 2022 and is at 58.6% in the October 2026 reading, self-hosted platforms lost 13.3 points while hosted builders gained 12.9, and Webflow has not moved in three readings.",
+    excerpt: "WordPress is at 57.3% of websites with a known CMS and 37.6% of all websites (December 2026). Yearly figures since 2015, where the share went after 2022, and which number to quote.",
     category: "Research",
-    readTime: "9 min",
+    readTime: "5 min",
     date: "Aug 15",
     author: "Hassan",
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'traffic',
-    lastModified: "2026-10-26",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "What is WordPress's market share in 2026?", answer: "WordPress is at 58.6% of surveyed websites with an identified CMS in W3Techs' 7 October 2026 reading. That is its lowest reading since 2017 and 6.6 points below its peak of 65.2% in January 2022." },
-      { question: "Is WordPress losing market share?", answer: "Yes, and it has been since 2022. WordPress rose from 60.7% in 2015 to a peak of 65.2% in January 2022, then declined in every subsequent yearly reading to 58.6%. It remains more than three times the size of the entire hosted site-builder category combined, so it is a declining incumbent with a very large lead rather than a collapsing one." },
-      { question: "Who took WordPress's market share?", answer: "Mostly nobody, because the losses in the self-hosted category were concentrated elsewhere. Joomla fell from 8.6% to 1.6% and Drupal from 5.1% to 0.9%, each losing about four fifths of their share. Across the period self-hosted platforms lost 13.3 points and hosted site builders gained 12.9, which is close to a straight transfer." },
-      { question: "What is Webflow's market share?", answer: "Webflow is at 1.2% of measured sites and has recorded the same figure in three consecutive readings. Tilda is at the same 1.2% and Duda at 1.1%, so the builder share is more spread across small platforms than design-industry discussion suggests." },
-      { question: "Does market share tell you which CMS to choose?", answer: "No. Share of existing sites is a lagging indicator, because the denominator is full of sites built years ago that nobody has touched, so a platform every new project chose from tomorrow would take years to show up. Platform choice turns on your content model, team, integrations and what you are willing to operate." }
+      { question: "What is WordPress's market share in 2026?", answer: "WordPress is on 57.3% of websites with a known CMS and 37.6% of all websites, according to W3Techs on December 22, 2026. The first figure leaves out sites where no CMS could be detected, which is why it's higher." },
+      { question: "Is WordPress losing market share?", answer: "Yes. It peaked at 65.2% in January 2022 and was at 57.3% on December 22, 2026, a fall of 7.9 points. It's still by far the largest, with more than six times Shopify's share." },
+      { question: "Which platforms are gaining share from WordPress?", answer: "Since January 2022, Wix has gained 3.3 points and Shopify 1.9, and the six hosted builders in our table gained 6.7 points together. The figures show changes in share, so they don't prove that sites moved from WordPress." },
+      { question: "What is Webflow's market share?", answer: "Webflow is on 1.2% of websites with a known CMS, the same as Tilda. It was 1.2% at every reading we took during 2026. That compares with 6.2% for Wix and 3.6% for Squarespace." },
+      { question: "What is the second most popular CMS?", answer: "Shopify, with 8.5% of websites that have a known CMS on December 22, 2026. Wix is third with 6.2% and Squarespace fourth with 3.6%. All of them are a long way behind WordPress." },
+      { question: "Does market share tell you which CMS to choose?", answer: "No. It shows how many existing sites use a system, not whether it suits you. It can help you judge how easy it will be to find someone to maintain your site. Compare running costs, editing and what you can take with you first." }
     ]
   },
   {
@@ -1257,23 +1229,22 @@ export const blogPosts: BlogPost[] = [
     cardStat: "29",
     cardStatLabel: "accessibility terms defined, with what each does not prove",
     title: "Web Accessibility Glossary: 29 Terms Defined (2026)",
-    excerpt: "Plain-English definitions of the accessibility terms in audits, quotes and procurement forms, what each one doesn't prove, and what to ask the seller.",
+    excerpt: "Plain-English meanings for 29 accessibility terms, four checks you can do in minutes, what the US rules say, and what to ask your developer or agency.",
     category: "Accessibility",
-    readTime: "23 min",
+    readTime: "22 min",
     date: "Aug 13",
     author: "Hassan",
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'code',
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "What does WCAG AA mean?", answer: "WCAG success criteria are graded A, AA and AAA, and the levels are cumulative. Level A is the minimum, level AA is the practical target that almost every accessibility law and procurement rule points at, and level AAA is an enhancement the W3C recommends against requiring as a general policy for whole sites because some content cannot satisfy it." },
-      { question: "Is WCAG a law?", answer: "No. WCAG is a technical standard published by the World Wide Web Consortium. It feels like a law because nearly every accessibility law, procurement rule and audit points at it, but the adopting law decides which version, which conformance level and who it applies to." },
-      { question: "Does a perfect Lighthouse accessibility score mean my site is accessible?", answer: "No. The Lighthouse accessibility score is a weighted result from a set of automated axe-core checks, and Lighthouse's own report says automatic detection can only detect a subset of issues and does not guarantee accessibility, so a perfect score is not proof the page is accessible. Automated checks cover only what can be automated, so the score is a useful smoke test and a poor acceptance criterion." },
-      { question: "Is a placeholder the same as a form label?", answer: "No. A placeholder disappears the moment someone types, is often rendered in grey too light to read, and is not reliably announced by assistive technology. A visible label programmatically associated with the input is the accessible version, and it also helps every other user of the form." },
-      { question: "Do accessibility overlays make a website compliant?", answer: "An overlay is a third-party script that tries to correct problems in the browser after the page loads. It sits on top of markup it did not author, so it does not change the contrast ratio a designer chose or write the alternative text nobody wrote. Those remain decisions about your own content." },
-      { question: "Is skipping a heading level a WCAG failure?", answer: "Not in itself at level AA, despite how often it is reported as one. The genuine problems are headings that are missing, inaccurate, or applied for visual size rather than structure. An audit that leads with skipped heading levels is usually a tool export being presented as an assessment." },
-      { question: "What is a VPAT?", answer: "A Voluntary Product Accessibility Template is the form a vendor completes to describe how their product meets accessibility standards, and the completed document is an Accessibility Conformance Report. It is useful because it forces specific claims criterion by criterion, but it is self-reported, so it evidences a claim rather than an independent test." }
+      { question: "What does WCAG AA mean?", answer: "WCAG has three levels: A, AA and AAA. AA includes everything in A plus more, such as readable contrast. It's the usual target in laws and contracts. W3C, which publishes WCAG, doesn't recommend requiring AAA for whole websites." },
+      { question: "Is WCAG a law?", answer: "No. It's a technical standard published by the World Wide Web Consortium. A law or contract can require it, and then that law decides which version, which level and who it applies to. Ask a lawyer which rules cover your business." },
+      { question: "Does a perfect Lighthouse accessibility score mean my site is accessible?", answer: "No. The score comes from automated checks, which find only some problems. A page can score 100 and still be impossible to use with a keyboard. Test your main form by hand as well." },
+      { question: "Is a placeholder the same as a form label?", answer: "No. A placeholder is the grey text inside a field, and it disappears when someone starts typing. A label stays visible beside the field and is connected to it, so screen readers can announce it." },
+      { question: "Do accessibility overlays make a website compliant?", answer: "Don't rely on one for that. An overlay is a script that tries to change the page after it loads. It doesn't fix the underlying page, choose better colours for your brand or know what your images mean. Ask which of your failures it removes, one by one." },
+      { question: "What is a VPAT?", answer: "It's a form that a supplier fills in to say how its product meets accessibility standards. The finished document is called an Accessibility Conformance Report. The supplier usually writes it, so ask who tested the product, when and against which version." }
     ]
   },
   {
@@ -1281,45 +1252,45 @@ export const blogPosts: BlogPost[] = [
     cardStat: "95.9%",
     cardStatLabel: "of top million home pages failed automated WCAG testing",
     title: "Web Accessibility Statistics 2026: What the Data Actually Shows",
-    excerpt: "The web got measurably less accessible in 2026, ending six years of improvement. What the measured data says about failure types, platforms and legal exposure, and what it cannot tell you.",
+    excerpt: "The 2026 web accessibility figures in one table, with sources and dates: failure rates, common errors, results by platform, court filings and what a scan of our own site found.",
     category: "Accessibility",
-    readTime: "11 min",
+    readTime: "6 min",
     date: "Aug 13",
     author: "Hassan",
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'traffic',
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "What percentage of websites are accessible?", answer: "In the 2026 WebAIM Million, 95.9% of the top one million home pages had detected WCAG 2 failures, up from 94.8% in 2025. That is automated testing of home pages only, so it detects a subset of failures and a page with no detected errors is not necessarily conformant." },
-      { question: "Is web accessibility getting better or worse?", answer: "It got worse in 2026. The 95.9% failure rate reversed six consecutive years of small improvements. Average page element counts rose 14.3% in the same year, so growing page complexity is the likeliest mechanism rather than a decline in effort." },
-      { question: "What are the most common accessibility errors?", answer: "Six failure types accounted for 96% of all detected errors in the 2026 WebAIM Million. Low contrast text appeared on 83.9% of home pages, missing alternative text on 53.1% and missing form input labels on 51%. These are also among the cheapest failures to fix." },
-      { question: "Which CMS or platform has the fewest accessibility errors?", answer: "In the 2026 WebAIM Million, Squarespace home pages averaged 33.0 detected errors and Wix 33.3, both better than WordPress at 52.8 and Drupal at 41.2. Shopify averaged 75.1, well above the sample average. These figures are association rather than causation, because platform choice correlates with site age, budget and builder skill, none of which were controlled for." },
-      { question: "How many website accessibility lawsuits are filed each year?", answer: "Federal district courts recorded 9,718 civil filings under the nature-of-suit code ADA-Other in the twelve months ending 30 September 2025, up from 9,030. That code is broader than web accessibility and counts filings rather than judgments, so it is an indicator of volume and not legal advice about any specific business." },
-      { question: "Does passing an automated accessibility test mean my site is compliant?", answer: "No. Automated testing detects a subset of WCAG failures. A page can pass every automated check and still be unusable with a screen reader, because judgements like whether alternative text is accurate or whether a reading order makes sense cannot be made by a machine." }
+      { question: "What percentage of websites are accessible?", answer: "Nobody knows the true figure. In February 2026, 95.9% of the top one million home pages had at least one failure that software could detect. The other 4.1% aren't proven accessible, because automated tools miss many problems and the scan covered home pages only." },
+      { question: "Is web accessibility getting better or worse?", answer: "It got slightly worse in 2026. The share of home pages with detected failures rose from 94.8% to 95.9%, after six years of small improvements. The average number of errors rose from 51 to 56.1 a page." },
+      { question: "What are the most common accessibility errors?", answer: "Low-contrast text is the most common, on 83.9% of home pages in 2026. Missing alternative text was on 53.1% and missing form labels on 51%. Six types of error made up 96% of everything WebAIM detected." },
+      { question: "Which website platform has the fewest accessibility errors?", answer: "Among the platforms we compared, Squarespace averaged 33.0 detected errors per home page and Wix 33.3 in the 2026 WebAIM Million. WordPress averaged 52.8 and Shopify 75.1. These are group averages, so switching platform won't fix a site by itself." },
+      { question: "How many website accessibility lawsuits are filed each year?", answer: "There's no official count. US federal courts recorded 9,718 filings under ADA-Other in the 12 months to September 30, 2025, but that category covers much more than websites and leaves out state courts." },
+      { question: "Does passing an accessibility test mean my site is compliant?", answer: "No. Software finds only some failures. A page can pass and still be impossible to use with a keyboard or screen reader. You also need manual testing, and a lawyer is the right person to ask about legal requirements." }
     ]
   },
   {
     id: "core-web-vitals-explained",
-    cardStat: "3",
-    cardStatLabel: "Field metrics evaluated at the 75th percentile",
+    cardStat: "20 of 26",
+    cardStatLabel: "Stores that failed LCP in the lab but passed with real visitors",
     title: "Core Web Vitals Explained: A 2026 Business Guide",
-    excerpt: "What LCP, INP, and CLS measure, how field and lab data differ, and how to investigate business impact without inventing a ranking or revenue number.",
+    excerpt: "LCP, INP and CLS in plain words: what a good score is, what to do first if you failed, whether they affect rankings, and why 20 of 26 stores we tested failed the lab but passed with real visitors.",
     category: "SEO",
-    readTime: "11 min",
+    readTime: "6 min",
     date: "May 6",
     author: "Hassan",
     role: "Lead Engineer",
     featured: true,
     illustrationType: 'speed',
-    lastModified: "2026-10-29",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "What are Core Web Vitals in plain English?", answer: "Core Web Vitals are three field metrics for real-user loading performance, responsiveness, and visual stability: LCP, INP, and CLS. They help identify experience problems but do not calculate a guaranteed ranking, conversion, or revenue outcome." },
-      { question: "Why do Core Web Vitals matter for my business?", answer: "They measure parts of the experience visitors receive and contribute to Google's broader page-experience systems. Their commercial importance depends on the affected routes, audience, funnel, and first-party data. A pass does not guarantee rankings or revenue." },
-      { question: "How do I check my Core Web Vitals scores?", answer: "Use PageSpeed Insights and the Search Console Core Web Vitals report for available CrUX field data. Use Lighthouse and browser performance tools to reproduce and debug issues. Record URL, device, network, consent, page state, tool version, and test date so results are comparable." },
-      { question: "What are good Core Web Vitals scores?", answer: "Google's good field thresholds are LCP within 2.5 seconds, INP of 200 milliseconds or less, and CLS of 0.1 or less, evaluated at the 75th percentile separately for mobile and desktop. When all three have enough data, each must be good to pass. PageSpeed can pass on good LCP and CLS alone if INP has insufficient samples; missing LCP or CLS prevents assessment. A pass does not guarantee rankings or revenue." },
-      { question: "Why is my website failing Core Web Vitals even after optimization?", answer: "Field data reflects a rolling population rather than one new lab run. Older visits, untested templates, mobile devices, third-party scripts, consent states, apps, plugins, or insufficient URL-level data may explain the difference. Verify the evidence source and reproduce the affected route before choosing the next fix." },
-      { question: "How much can improving Core Web Vitals increase revenue?", answer: "There is no universal percentage. Measure the site's dated funnel, traffic quality, device mix, conversion definition, value, margins, releases, and concurrent changes. Published case studies can inform a hypothesis, but they are not a forecast for another property." }
+      { question: "What are Core Web Vitals in plain English?", answer: "They're three measurements of how a page feels to real visitors: how fast the main content appears (LCP), how quickly it reacts to a tap or click (INP), and whether things jump around (CLS). Google collects them from Chrome users." },
+      { question: "What is a good Core Web Vitals score?", answer: "Good is 2.5 seconds or less for LCP, 200 milliseconds or less for INP and 0.1 or less for CLS. At least 75% of visits must meet each one, counted separately for mobile and desktop." },
+      { question: "How do I check my Core Web Vitals?", answer: "Enter your page in PageSpeed Insights and read the real-user section at the top, not just the score out of 100. For the whole site, use the Core Web Vitals report in Google Search Console. Both are free." },
+      { question: "Do Core Web Vitals affect Google rankings?", answer: "Yes, Google says its ranking systems use them. It hasn't said how much they count, and good results don't guarantee a higher position. Useful content that answers the search still matters." },
+      { question: "Why am I still failing after fixing my website?", answer: "The report covers the last 28 days, so older slow visits still count. Also check whether the result is for one page or the whole site, and whether cookie banners, chat or other scripts still slow the page for first-time visitors." },
+      { question: "Do I need a PageSpeed score of 100 to pass?", answer: "No. The score comes from a lab test, and Core Web Vitals use real-visitor data. In our December 2026 test of 26 Shopify home pages, 20 missed the 2.5-second LCP mark in the lab but met it with real visitors." }
     ]
   },
   {
@@ -1531,22 +1502,22 @@ export const blogPosts: BlogPost[] = [
     cardStat: `${UPDATE_STATS.total}`,
     cardStatLabel: "Confirmed updates since 2021",
     title: "Google Algorithm Updates: Every Confirmed Update Since 2021",
-    excerpt: `Google has confirmed ${UPDATE_STATS.total} ranking updates since ${REGISTER_START}, ${UPDATE_STATS.coreCount} of them core updates. The full dated register from Google's own dashboard, plus how to tell whether one actually hit your site.`,
+    excerpt: `Google has confirmed ${UPDATE_STATS.total} ranking updates since ${REGISTER_START}. Match your traffic drop to an update by date, then check whether Google or your own site caused it.`,
     category: "SEO",
-    readTime: "15 min",
+    readTime: "7 min",
     date: "Apr 9",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'ranking',
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "What is the latest Google algorithm update?", answer: `${inProgressUpdate ? `The most recent update on Google's Search Status Dashboard is the ${inProgressUpdate.name}, which began rolling out on ${longDate(inProgressUpdate.start)} and is still rolling out${inProgressUpdate.expectedRollout ? ` (Google says it may take ${inProgressUpdate.expectedRollout})` : ''}. The last one to finish was the ${UPDATE_STATS.latest.name}, which began on ${longDate(UPDATE_STATS.latest.start)} and took ${UPDATE_STATS.latest.duration} to complete.` : `The most recent update on Google's Search Status Dashboard is the ${UPDATE_STATS.latest.name}, which began rolling out on ${longDate(UPDATE_STATS.latest.start)} and took ${UPDATE_STATS.latest.duration} to complete.`} The most recent core update is the ${UPDATE_STATS.latestCore.name}, which started ${longDate(UPDATE_STATS.latestCore.start)} and ran for ${UPDATE_STATS.latestCore.duration}. Google announces a name, a start date and a completion date for each one, and nothing about which ranking factors changed.` },
-      { question: "How long does a Google core update take to roll out?", answer: `Across the ${UPDATE_STATS.coreCount} core updates Google has dated on its Search Status Dashboard, the median rollout is ${UPDATE_STATS.medianCoreDays} days. The shortest was the ${UPDATE_STATS.shortestCore.name} at ${UPDATE_STATS.shortestCore.duration}; the longest was the ${UPDATE_STATS.longestCore.name} at ${UPDATE_STATS.longestCore.duration}. None has completed in under six days, so a traffic comparison run in the first week of a core update is measuring a half-applied change.` },
-      { question: "How do I know if a Google algorithm update hit my site?", answer: "Wait for Google to mark the rollout complete, then wait one more full week. In Search Console's Performance report, compare a post-rollout week against an equivalent pre-rollout week, then segment the difference by page, query, device, country and search type. Before concluding an update caused it, rule out the alternatives with the Page indexing report, Crawl stats, Manual Actions, Security Issues, URL Inspection on both winners and losers, and your own release log. A site-wide loss across established queries looks nothing like a mobile-only decline on two templates." },
-      { question: "How long does it take to recover from a Google core update?", answer: "There is no universal recovery period. Google's core-update guidance says some improvements may be reflected within days while broader reassessment can take several months, and it states plainly that no change guarantees a visible ranking effect. Diagnose the affected pages and queries, make sustainable improvements, release them in controlled groups so you can tell which one helped, and monitor on a schedule instead of promising a date." },
-      { question: "Does Google penalize slow websites in its algorithm updates?", answer: "No announced update has ever carried a speed penalty. Google has never attached an LCP cutoff, a PageSpeed score requirement or a stated percentage of affected slow sites to a named core update. Its current Core Web Vitals thresholds are LCP at 2.5 seconds or better, INP at 200 milliseconds or better and CLS at 0.1 or better, and those numbers have not moved with any update in the record. Google's own page-experience documentation says good scores can contribute to Search success but do not guarantee rankings." },
-      { question: "Does Google target WordPress, Shopify or Wix in its updates?", answer: "No. Google has never named a content management system in an announced update, and platform names are not a diagnosis. Performance and search visibility on any platform depend on hosting, theme, plugins or apps, media, caching, fonts, third-party scripts, rendering strategy and editorial decisions. Test representative templates with both field and lab data, then decide whether the current implementation can be optimized or whether documented, recurring constraints justify a migration." },
+      { question: "What is the latest Google algorithm update?", answer: `${inProgressUpdate ? `The latest is the ${inProgressUpdate.name}. It started on ${longDate(inProgressUpdate.start)} and was still rolling out when we last checked Google's Search Status Dashboard on ${REGISTER_UPDATED}. ` : ''}The last core update to finish was the ${UPDATE_STATS.latestCore.name}, which started on ${longDate(UPDATE_STATS.latestCore.start)} and ran for ${UPDATE_STATS.latestCore.duration}.` },
+      { question: "How long does a Google core update take to roll out?", answer: `About two weeks is typical. Across the finished core updates on Google's dashboard since ${REGISTER_START}, the middle value is ${UPDATE_STATS.medianCoreDays} days. The shortest took ${UPDATE_STATS.shortestCore.duration} and the longest took ${UPDATE_STATS.longestCore.duration}.` },
+      { question: "How do I know if a Google update hit my site?", answer: "Compare a week before the update started with a week after it finished in Search Console. If many pages lost position in that window, the update is a fair suspect. First rule out indexing problems, manual actions, tracking faults and changes you made yourself, because those can fall in the same week." },
+      { question: "How long does it take to recover from a core update?", answer: "There's no fixed time. Google says some improvements can show within days, while others take several months, and that no change guarantees a result. Improve the pages that dropped, make changes in small groups and set a date to review them." },
+      { question: "Does Google penalize slow websites in its updates?", answer: "No announced update has included a speed penalty or a PageSpeed score to reach. Core Web Vitals are part of page experience, and Google says good scores don't guarantee a high position. A slow site is still worth fixing, because it costs you visitors." },
+      { question: "What's the difference between a core update and a spam update?", answer: "A core update reassesses how useful pages are across the web, so you can drop without breaking a rule. A spam update targets sites that break Google's spam policies, such as buying links or publishing mass-produced pages. After a core update, look at your content. After a spam update, check the policies." }
     ]
   },
   {
@@ -1961,21 +1932,22 @@ export const blogPosts: BlogPost[] = [
     cardStat: "2 paths",
     cardStatLabel: "Choose WordPress or Next.js from requirements",
     title: "Why We Choose Next.js for Some WordPress Migrations in 2026",
-    excerpt: "Why PandaCodeGen uses Next.js for selected migrations, where WordPress remains a sensible fit, and how performance, editing, security, ownership and SEO are accepted without universal claims.",
+    excerpt: "When we choose Next.js, when we tell people to stay on WordPress, and what we gave up by switching. A side-by-side table, costs, security and a simple way to decide.",
     category: "WordPress",
-    readTime: "9 min",
+    readTime: "7 min",
     date: "Mar 4",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'code',
-    lastModified: "2026-10-29",
+    lastModified: "2026-12-22",
     faqs: [
-      { question: "Why does PandaCodeGen choose Next.js for some migrations?", answer: "It can provide deliberate rendering, routing, data and deployment control when those capabilities match the brief. The decision follows measurable requirements and operating ownership. It is not based on a claim that every Next.js site is fast or every WordPress site is slow." },
-      { question: "When is WordPress the better choice?", answer: "WordPress can be the better fit when its editing workflow, ecosystem and maintained extensions serve the required capabilities and the team can operate updates, security and performance. Repairing a suitable implementation may be lower risk than migrating." },
-      { question: "Can non-developers edit a Next.js website?", answer: "Yes when the build includes an appropriate CMS and tested preview, publishing and rollback workflows. The client can edit the scoped content fields, while structural changes and new integrations may require engineering." },
-      { question: "Does switching from WordPress to Next.js hurt SEO rankings?", answer: "We kept our permalink structure through the move, which is the single biggest thing you can do to make this boring. Where addresses did change we mapped each one to its closest equivalent. What we watched afterwards was the shape of the curve in Search Console by page rather than the sitewide total, because a brief dip and a slow decline look identical for the first fortnight." },
-      { question: "How long does it take to migrate from WordPress to Next.js?", answer: "Ours took weeks, not months, and the slow part was not the code. It was deciding what to keep. Rebuilding is an opportunity to drop pages that were never earning anything, and that is an editorial decision with opinions attached, so it takes longer than the engineering. Budget for the argument, not just the build." },
+      { question: "Is Next.js better than WordPress?", answer: "Not for everyone. WordPress is better when your team publishes often, likes the editor and uses standard plugins. Next.js is better when you need custom features, tight control over speed or content shared across several sites, and you have a developer to maintain it." },
+      { question: "Can I edit a Next.js website myself?", answer: "Yes, if it's built with a content editor such as Sanity. You can change text, photos, prices and posts without touching code. A new page layout or feature usually needs a developer, which is the main thing WordPress users notice." },
+      { question: "Is Next.js faster than WordPress?", answer: "It can be, because the developer controls what each page loads. A careless Next.js site can still be slow, and a well-kept WordPress site can be fast. Test your own pages before you decide the platform is the problem." },
+      { question: "Is Next.js cheaper than WordPress?", answer: "Usually not at the start, because more is built by hand. It can cost less to run if it replaces several paid plugins and frequent repairs. Compare the total over three years, including developer time." },
+      { question: "Will I lose my Google rankings if I move from WordPress to Next.js?", answer: "You might see some movement, and nobody can promise otherwise. Keep page addresses the same where you can, redirect the ones that change, bring the useful content across and watch Search Console after launch." },
+      { question: "How long does it take to move from WordPress to Next.js?", answer: "It depends on the number of page types and features. One client project with 13 templates, quote forms and artwork uploads took about 22 days. Small sites can take 1 to 2 weeks, and large ones more than a month." }
     ]
   },
   {
@@ -2182,35 +2154,24 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "shopify-plus-still-slow",
-    cardStat: "Route-level",
-    cardStatLabel: "Enterprise performance diagnostic",
+    cardStat: "23 of 42",
+    cardStatLabel: "Tested product pages where outside scripts outweighed the store's own",
     title: "Shopify Plus Speed Problems: An Enterprise Diagnostic",
-    excerpt: "Measure Shopify Plus by route, device, release, apps, media, third parties and theme code before choosing optimization, re-theme work or headless.",
+    excerpt: "Why a Shopify Plus store can still be slow, how to find the app or script responsible without touching your live theme, and when headless is worth considering.",
     category: "Shopify",
-    readTime: "10 min",
+    readTime: "6 min",
     date: "Feb 6",
     author: "Hassan",
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'cost',
-    lastModified: "2026-10-08",
+    lastModified: "2026-12-22",
     faqs: [
-      {
-        question: "Why is my Shopify Plus store still slow?",
-        answer: "A Plus plan does not identify the route-level cause. Use Shopify's real-user LCP, INP and CLS reports, controlled lab traces and release history to inspect media, theme code, apps, analytics and other third parties before choosing a remedy."
-      },
-      {
-        question: "Is Shopify Plus worth its current price?",
-        answer: "Use Shopify's localized current price, your signed commercial terms and the business value of the required B2B, checkout, headless, retail, international and operational capabilities. Performance must be evaluated separately; there is no universal ROI threshold."
-      },
-      {
-        question: "How can I make my Shopify store faster?",
-        answer: "Prioritize affected routes and real-user segments, then correct the measured media, JavaScript, app, tag or theme bottleneck. Validate repeated lab tests, real-user Core Web Vitals, checkout behavior, accessibility, analytics and errors."
-      },
-      {
-        question: "What is headless Shopify?",
-        answer: "Headless Shopify separates the customer-facing storefront from Shopify's commerce back end. Shopify supports Hydrogen and Storefront API clients, but the implementation team owns more frontend delivery, integration, analytics, SEO, security and maintenance work."
-      }
+      { question: "Why is my Shopify Plus store still slow?", answer: "Usually because of app scripts, tracking tags, large images or theme code. The Plus plan adds features but doesn't change how heavy your pages are. Find the slowest page type in Shopify's web performance reports, then switch off one app embed at a time in a duplicate theme to see which one costs the most." },
+      { question: "Does upgrading to Shopify Plus make my store faster?", answer: "Not by itself. The same theme with the same apps and images still sends the same code to your customers. Choose Plus for features such as B2B, checkout customisation or more stores. Treat speed as a separate job on your theme and apps." },
+      { question: "How do I find which app is slowing down my Shopify store?", answer: "Duplicate your theme, open App embeds in the copy and test a product page three times through the preview link. Switch off one app embed, run the same three tests and compare. Repeat for each app. Don't uninstall an app to test it, because that affects your live store immediately." },
+      { question: "Will headless make Shopify Plus faster?", answer: "It can, but it isn't guaranteed. Headless replaces the theme, while reviews, chat and tracking scripts usually come back on the new site. It also adds a codebase to maintain. Fix the apps and images first, and go headless when you need something a theme can't do." },
+      { question: "How long after a fix does Shopify's speed report change?", answer: "Shopify says the data can be delayed by up to 36 hours, and the report covers up to 90 days. Run a lab test such as PageSpeed Insights right after the change to check it worked, then watch the real-visitor report over the next few weeks." }
     ]
   },
   {

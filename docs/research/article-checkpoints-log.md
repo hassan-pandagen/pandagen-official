@@ -1474,3 +1474,38 @@ Checks: tsc clean, unicode guard pass, pricing FAQ schema 10/10, assistant and c
 - Rounds 3 and 4 ran on the rebuilt text (Pro model), so they also served as the second opinion. Applied: test limits stated, "no rebuild" limited to Shopify and WooCommerce, BigCommerce in the rebuild answer, checkout is optional, staging-test reason, year made clear. Kept: "generally available" and "more would join soon" (both in Google's 10 Dec post), Google Pay (Google help page).
 - Recheck: UCP access by platform in late January 2027, because the Canada and Australia hub rollout is due early in 2027.
 - Watch: indexing after the push, then 5 Jan and 19 Jan 2027.
+
+## 2026-12-22 last 16 posts of the queue (posts 18 to 33; titles and H1s frozen)
+
+Each post had a full tothbot review on the old text, a rewrite, and a final read by tothbot on the new text. Search Console window: 20 Sep to 19 Dec 2026, 0 clicks on all 16. seodata US volumes: core web vitals 3,600; how much does a website cost 2,400; google algorithm updates 1,600; answer engine optimization 880; cms market share 110; website developer agency, web accessibility statistics and nextjs vs wordpress 30 each. No volume returned for the main terms tried on 18, 19, 23, 24, 25, 27, 30 and 33.
+
+| # | Post | Impressions, position (US) | Last crawl | Main change |
+|---|---|---|---|---|
+| 18 | which-website-builders-can-go-headless | 40, 5.5 (2) | 19 Aug | API table; plain-request test of public sites |
+| 19 | shopify-plus-still-slow | 37, 7.9 | 19 Sep | Own data: outside scripts outweighed store code on 23 of 42 product pages |
+| 20 | website-developer-agency | 27, 30.9 (6) | 24 Oct | New data set agency-site-check-2026-12: 12 of 13 loaded, 1 linked a priced page |
+| 21 | aeo-playbook-built-into-every-website | 27, 14.6 (20) | 24 Oct | Eleven-step table |
+| 22 | google-algorithm-updates | 22, 38.3 (2) | 15 Dec | "Which update matches your drop" table |
+| 23 | ai-referral-revenue-2026 | 17, 34.5 | 21 Dec | Both dated readings on the first screen |
+| 24 | woocommerce-migration-cost | 15, 17.5 | 24 Oct | Data move separated from rebuild |
+| 25 | web-accessibility-glossary | 16, 10.3 | 17 Aug | Four checks, US law section |
+| 26 | how-much-does-a-website-cost | 21, 20.7 (7) | 15 Dec | First-year breakdown first |
+| 27 | do-you-own-your-website | 12, 12.4 | 24 Oct | "Check what you own" table |
+| 28 | web-accessibility-statistics-2026 | 8, 6.6 | 8 Dec | Key-figures table, own August scan |
+| 29 | why-we-chose-nextjs-over-wordpress-2026 | 7, 11.6 | 29 Oct | Side by side, what we gave up |
+| 30 | is-it-cheaper-to-build-your-own-website | 4, 8.5 | 15 Sep | Break-even hourly value |
+| 31 | core-web-vitals-explained | 4, 34.5 | 29 Oct | Own data: 20 of 26 stores failed the lab test and passed with real visitors |
+| 32 | cms-market-share-2026 | 4, 5.0 | 30 Nov | W3Techs reading of 22 Dec, change since 2022 |
+| 33 | ai-search-visibility-tracking | 3, 8.7 (1) | 8 Dec | Free test first, linked-not-named section |
+
+- Checked 22 Dec: Google Search Status Dashboard, W3Techs, WebAIM Million 2026, ADA.gov, WCAG 2.2, Shopify Help, Wix and WordPress.com prices ($4, renews at $5), LitExtension, WooCommerce API docs.
+- Final read, applied: answer-first openings, plain explanations of technical terms, opinions labelled as ours, unsupported lines cut, a next step for legal worry (25, 28), a refusing developer (27), an app vendor who blames the theme (19), leaving us (29) and a stuck DIY build (30).
+- Final read, not applied: merging glossary terms (the title promises 29); sources it couldn't see because links don't show in pasted text; author bios kept; new proof lines we have no dated evidence for; its ten-question assistant test for 33 (not run).
+- Posts still dated October: Microsoft 365 and Webflow Starter figures on 26, labelled as such on the page.
+- Watch: indexing after the push, then 5 Jan and 19 Jan 2027.
+
+### Second read of three earlier posts (same day)
+
+- gohighlevel-vs-wordpress: 2.3 plugin rating now described as low; attribution answer first; two plain explanations.
+- lovable-site-not-showing-on-google: "do this first" in the opening; ownership wording matches our terms.
+- wordpress-migration-cost: fixed `&apos;` showing as text in a list; claims about agencies and published averages softened; pointer to the Next.js post corrected, because that post no longer holds the cost arithmetic.

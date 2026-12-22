@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { finding } from "@/data/research-facts";
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-13",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/web-accessibility-statistics-2026")],
@@ -73,7 +73,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/web-accessibility-statistics-2026"),
             datePublished: "2026-08-13",
-            dateModified: "2026-10-08",
+            dateModified: "2026-12-22",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -93,8 +93,8 @@ const articleSchema = {
                 { "@type": "Thing", name: "Web Content Accessibility Guidelines", sameAs: ["https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines"] },
                 { "@type": "Thing", name: "Americans with Disabilities Act of 1990", sameAs: ["https://en.wikipedia.org/wiki/Americans_with_Disabilities_Act_of_1990"] },
             ],
-            wordCount: 2112,
-            timeRequired: "PT11M",
+            wordCount: 1250,
+            timeRequired: "PT6M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             keywords: ["web accessibility statistics", "WCAG", "WebAIM Million", "ADA", "accessibility errors"],
             // Citations generated from the same data the body renders, so the
@@ -150,13 +150,12 @@ export default function WebAccessibilityStatistics2026Page() {
                             <span className="italic text-cognac">what the data actually shows</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            The web got measurably less accessible in 2026, ending six consecutive years of small
-                            improvements. This is what the measured data says about how sites fail, whether the platform
-                            matters, and where the legal exposure sits, along with the parts the data cannot settle. The sites PandaCodeGen builds to pass these checks start at $1,500 at a fixed price, with no minimum project size, and you own the code.
+                            In February 2026, 95.9% of the top one million home pages had at least one accessibility failure
+                            that software could detect, up from 94.8% in 2025. The average page had 56.1 errors. Low-contrast text was the most
+                            common, on 83.9% of pages. These figures come from the WebAIM Million, a yearly automated scan.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Figures verified against their sources on 8 October 2026. Each one is stated with the method
-                            behind it, because an accessibility percentage without a method is not a measurement.
+                            Checked against the sources on December 22, 2026. The scan covers home pages only and can&apos;t find every barrier.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -170,247 +169,133 @@ export default function WebAccessibilityStatistics2026Page() {
                         bio="Hassan builds and migrates production websites, and writes the engineering guides on this site."
                     />
 
-                    <BlogHeader>The headline number, and the part that matters more</BlogHeader>
+
+                    <BlogHeader id="key-statistics">Key accessibility statistics for 2026</BlogHeader>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Statistic</th><th scope="col" className="p-4">Figure</th><th scope="col" className="p-4">Sample and date</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Home pages with a detected failure of the accessibility guidelines (WCAG)</th><td className="p-4 align-top">95.9% (94.8% in 2025)</td><td className="p-4 align-top">Top 1,000,000 home pages, February 2026</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Average detected errors per home page</th><td className="p-4 align-top">56.1 (51 in 2025)</td><td className="p-4 align-top">Same scan</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Low-contrast text</th><td className="p-4 align-top">83.9% of home pages</td><td className="p-4 align-top">Same scan</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Images missing alternative text</th><td className="p-4 align-top">53.1%</td><td className="p-4 align-top">Same scan</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Form fields missing a label</th><td className="p-4 align-top">51%</td><td className="p-4 align-top">Same scan</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Empty links</th><td className="p-4 align-top">46.3%</td><td className="p-4 align-top">Same scan</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Empty buttons</th><td className="p-4 align-top">30.6%</td><td className="p-4 align-top">Same scan</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">No page language set</th><td className="p-4 align-top">13.5%</td><td className="p-4 align-top">Same scan</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">US federal cases filed under &quot;ADA-Other&quot;</th><td className="p-4 align-top">9,718 (9,030 the year before)</td><td className="p-4 align-top">12 months to September 30, 2025. Covers far more than websites</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
                     <BlogText>
-                        <BlogHighlight>{finding("wcag-failure-rate-2026").statement}.</BlogHighlight> In total,{" "}
-                        {finding("errors-per-page-2026").statement}.
+                        Everything except the last row is from <a href="https://webaim.org/projects/million/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WebAIM&apos;s 2026 report</a>, which was last updated on March 30, 2026. The court figure is from the <a href="https://www.uscourts.gov/data-news/data-tables/2025/09/30/judicial-business/c-2" target="_blank" rel="noopener noreferrer" className="text-cognac underline">federal courts&apos; Table C-2</a>. WCAG stands for Web Content Accessibility Guidelines, the standard most rules refer to.
                     </BlogText>
                     <BlogText>
-                        The percentage is not the interesting part. It has sat above 94% every year the study has run, and
-                        a number that high stops carrying information. {finding("wcag-failure-rate-2026").note}
-                    </BlogText>
-                    {/* 8 Oct 2026: said element counts rose 22.5% in a year. The WebAIM Million 2026 says 14.3% (to 1,437 elements per home page); 22.5% isn't the 2026 figure. */}
-                    <BlogText>
-                        Home pages also got more complex. Average page element counts rose 14.3% in a single year, which
-                        is the likeliest mechanism: more elements means more places for a failure to occur, and the
-                        failure rate rose alongside the complexity rather than independently of it.
-                    </BlogText>
-                    <BlogText>
-                        That is worth sitting with, because it is not a story about anyone getting lazier. Home pages in
-                        2026 carry more third-party embeds, more consent tooling, more chat widgets and more marketing
-                        components than they did a year earlier. Every one of those is markup a site owner did not write
-                        and often cannot edit. A team can improve everything under its own control and still watch its
-                        error count rise, because the growth is happening in the parts of the page it does not own.
+                        <strong>To quote the main figure accurately:</strong> &quot;95.9% of the top one million home pages had automatically detectable WCAG 2 failures in February 2026, according to WebAIM.&quot; Don&apos;t shorten it to &quot;96% of websites are inaccessible&quot;. The scan didn&apos;t cover whole websites, and it didn&apos;t include people.
                     </BlogText>
 
-                    <BlogHeader>What actually fails, and why that is good news</BlogHeader>
-
-                    <BlogQuote>
-                        Low contrast text is checkable in seconds and fixable by changing a hex code. It still appears on 83.9% of home pages.
-                    </BlogQuote>
-
+                    <BlogHeader id="trend">Is web accessibility getting better or worse?</BlogHeader>
                     <BlogText>
-                        {finding("top-failure-types-2026").statement}.
-                    </BlogText>
-                    <BlogText>
-                        {finding("top-failure-types-2026").note} Take the three largest in turn.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>Low contrast text is a colour value.</BlogHighlight> <Link href="/blog/web-accessibility-glossary" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WCAG 2 at level AA</Link> asks for a
-                        contrast ratio of at least 4.5:1 between normal-size text and its background, and 3:1 for large
-                        text. Browser developer tools report the ratio for any element you inspect, so this is checkable
-                        in seconds and fixable by changing a hex code. It appears on 83.9% of home pages mostly because
-                        light grey on white reads as tasteful in a design tool and unreadable on a phone in daylight.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>Missing alternative text is a sentence somebody writes.</BlogHighlight> The fix
-                        is not automatic: an image that carries meaning needs text describing what it conveys, and an
-                        image that is purely decorative needs an empty alt attribute so a screen reader skips it. Both
-                        are a judgement, which is exactly why a machine can tell you the attribute is absent but cannot
-                        tell you whether the one that is there is any good.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>Missing form labels are an attribute.</BlogHighlight> A placeholder is not a
-                        label. It disappears the moment someone types, it is often too low-contrast to read, and it is
-                        not reliably announced. A visible label bound to the input is the fix, and it makes the form
-                        easier for everyone rather than only for people using assistive technology.
-                    </BlogText>
-                    <BlogText>
-                        None of these require an architectural change, a replatform, or a specialist retainer. Together
-                        with three others they account for 96% of what automated testing detects.{" "}
-                        <BlogHighlight>That reframes the problem.</BlogHighlight> The common failures are not hard
-                        engineering problems. They are decisions nobody made, on pages nobody checked.
+                        It got worse in 2026, after six years of small improvements. The share of home pages with an error rose from 94.8% to 95.9%. The average number of errors rose by about 10%, from 51 to 56.1 a page. Home pages also grew by 14.3%, to 1,437 elements each. More parts on a page give more chances for something to go wrong, although the scan can&apos;t prove that&apos;s the reason.
                     </BlogText>
 
-                    <BlogHeader>Does the platform matter?</BlogHeader>
+                    <BlogHeader id="common-failures">What fails most often?</BlogHeader>
                     <BlogText>
-                        Somewhat, and not in the direction a web studio would find convenient.{" "}
-                        {finding("cms-errors-2026").statement}.
+                        Six types of error made up 96% of everything detected. They&apos;re the six WebAIM rows in the table, from low contrast to missing page language. Many can be fixed without rebuilding the site:
                     </BlogText>
-                    <BlogText>
-                        Squarespace and Wix scored better than WordPress. The likely reason is the same constraint that
-                        frustrates people who outgrow those platforms: a hosted builder decides your markup, and markup
-                        you cannot edit is markup you cannot break. If you are never going to change anything
-                        structural, that limitation is working in your favour. The same trade shows up in search,
-                        which{" "}
-                        <Link href="/blog/is-squarespace-bad-for-seo" className="text-cognac hover:underline">our review of whether Squarespace is bad for SEO</Link>{" "}
-                        works through.
-                    </BlogText>
-                    <BlogText>
-                        The framework breakdown runs the other way. {finding("framework-errors-2026").statement}. And
-                        in commerce the gap is wider still. {finding("ecommerce-errors-2026").statement}.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>Read all of that carefully.</BlogHighlight>{" "}
-                        {finding("cms-errors-2026").limitation} A newer framework attracts newer sites built by
-                        better-resourced teams, and that alone would produce the same pattern. These figures describe
-                        populations of sites. They are not evidence that any particular agency, including this one,
-                        builds accessible websites.
-                    </BlogText>
-
-                    <BlogHeader>The legal picture, stated carefully</BlogHeader>
-                    <BlogText>
-                        {finding("ada-federal-filings-fy2025").statement}.
-                    </BlogText>
-                    <BlogText>
-                        {finding("ada-federal-filings-fy2025").note} We are engineers, not lawyers. What we can tell you
-                        is what the court statistics count and what they do not, and{" "}
-                        {finding("ada-federal-filings-fy2025").limitation} If your exposure is a real question for your
-                        business, that is a conversation for a lawyer in your jurisdiction, not for a web studio&apos;s blog.
-                    </BlogText>
-                    <BlogText>
-                        What we will say is that the vendor version of this statistic is usually presented without either
-                        caveat. A figure in the high thousands, attached to the word lawsuits, attached to a product
-                        page, is a sales instrument rather than a measurement. The number is real. What it counts is
-                        narrower than the sentence around it usually implies, and you are entitled to know which is
-                        which before anyone quotes you for a fix.
-                    </BlogText>
-
-                    <BlogHeader>What to do with this, in order</BlogHeader>
-                    <BlogText>
-                        The same order we use for performance work, for the same reason: measure the site you actually
-                        have before deciding what to change about it.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Run an automated check on your own most important pages, not just the home page. Home pages are the least representative page on most sites, and every figure in this article is home-page data.",
-                            "Fix contrast, alternative text and form labels first. They are the most common failures in the data and the cheapest to change, whatever platform you are on.",
-                            "Test with a keyboard. Tab through a form and a navigation menu without touching the mouse. This takes two minutes and catches things no automated tool reports.",
-                            "Only then consider whether anything structural needs to change. Most sites in this data do not have an architecture problem, they have an unchecked-pages problem.",
-                        ]}
-                    />
-
-                    <BlogText>
-                        One thing worth naming, because it comes up in every quote: an overlay widget that promises
-                        instant compliance is not the same as fixing the page. It sits on top of markup it did not
-                        author and tries to correct it at runtime. Whatever you think of the category, an overlay does
-                        not change the contrast ratio your designer chose or write the alternative text nobody wrote.
-                        Those remain your decisions, on your pages.
-                    </BlogText>
-
-                    <BlogHeader>What this data cannot tell you</BlogHeader>
-                    <BlogText>
-                        Every figure above comes from automated testing, and{" "}
-                        {finding("wcag-failure-rate-2026").limitation} A page can pass every automated check and still be
-                        unusable with a screen reader, because the things that matter most, such as whether alternative
-                        text is accurate or whether a reading order makes sense, cannot be judged by a machine.
-                    </BlogText>
-                    <BlogText>
-                        It also cannot tell you about your site. This is a million home pages, sampled once, in February
-                        2026. It establishes what is normal across the web. It establishes nothing at all about the pages
-                        your customers actually use.
-                    </BlogText>
-                    <BlogText>
-                        The home-page-only sampling matters more than it sounds. A home page is usually the most designed
-                        and least functional page on a site. The pages where accessibility failures actually cost someone
-                        something are checkouts, booking forms, account settings and search results, and none of those
-                        are in this data. The reasonable inference is that the figures here are a floor rather than a
-                        ceiling, but that is an inference, and we are labelling it as one.
-                    </BlogText>
-                    <BlogText>
-                        And it cannot tell you about people. Every number on this page counts machine-detectable defects
-                        in markup. Not one of them counts a person who gave up on a form. That measurement exists, but
-                        it is made by watching people use your site, and no million-page scan is a substitute for it.
-                    </BlogText>
-
-                    <BlogHeader>So we measured our own site</BlogHeader>
-                    <BlogText>
-                        Writing the paragraphs above put us in an awkward position. This article argues that low
-                        contrast is the most common failure on the web, that it is a hex value, and that the reason it
-                        is everywhere is that nobody checked. It would be reasonable for you to ask whether we had.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>We had not.</BlogHighlight> We scanned all 134 pages of this site with axe-core
-                        on 14 August 2026 and found 740 detected violation nodes across 70 of them. The home page alone
-                        carried 15 contrast failures. Three rules accounted for everything: 388 contrast, 329 links in
-                        body text distinguished by colour alone, and 23 scrollable tables that could not be reached
-                        with a keyboard.
-                    </BlogText>
-                    <BlogText>
-                        Almost all of it came from a handful of decisions rather than a hundred mistakes. One neutral
-                        token measured 4.39:1 against our page background, failing by 0.11 in 57 places. Inline links
-                        were cognac and only underlined on hover, which is one CSS rule and 329 of the nodes. The
-                        accent colour worked on white and failed on charcoal, and no single value could fix both:
-                        clearing 4.5:1 against white caps relative luminance at 0.183, and clearing it against our dark
-                        panels needs at least 0.233. That one needed a surface-aware token rather than a find and
-                        replace, which we learned by trying the find and replace first and adding 51 new failures.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>The recorded 18 August 2026 scan reported zero detected violations across 138 pages</BlogHighlight>,
-                        following three consecutive clean runs. That is a historical result for the version tested,
-                        not a current certification of the October redesign. The scanner reads the sitemap; the new
-                        release needs its own automated and manual accessibility checks.
-                    </BlogText>
-                    <BlogText>
-                        Two things that number is not. It is not comparable to the 95.9% above, because that study uses
-                        WAVE and we used axe-core, and comparing counts across tools is a measurement error rather than
-                        a result. And zero detected violations is not conformance, for the same reason it is not
-                        conformance for anybody else on this page. It means that scan detected none of the issues covered by its rules on those pages at that time.
-                    </BlogText>
-                    <BlogText>
-                        We are publishing the before number because the 95.9% figure includes sites built by people who
-                        know all of this. We were one of them. The useful part of that historical result is
-                        that finding out took one afternoon and a free tool, on a site nobody had ever scanned.
-                    </BlogText>
-
-                    <BlogHeader>Sources</BlogHeader>
-                    <BlogText>
-                        Every figure in this article, with its method and the date we verified it:
-                    </BlogText>
-                    <ul className="mb-10 space-y-4 text-sm leading-7 text-stone-600">
-                        {[...new Set(CITED.map((id) => finding(id).source))].map((url) => {
-                            const f = CITED.map((id) => finding(id)).find((x) => x.source === url)!;
-                            return (
-                                <li key={url}>
-                                    <a href={url} target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>
-                                        {f.study}
-                                    </a>{" "}
-                                    , {f.publisher}. Published {f.publishedYear}. Verified {f.verifiedAt}. {f.method}
-                                </li>
-                            );
-                        })}
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Low contrast.</strong> Ordinary text needs a ratio of at least 4.5 to 1 against its background. Pick a darker grey and check it in your browser&apos;s developer tools.</li>
+                        <li><strong>Missing alternative text.</strong> Describe what the image tells the reader. If it&apos;s only decoration, give it an empty description (<code>alt=&quot;&quot;</code>) so screen readers skip it.</li>
+                        <li><strong>Missing form labels.</strong> Put a visible label beside each field. Grey text inside the box disappears when someone starts typing.</li>
                     </ul>
+                    <BlogText>
+                        The <Link href="/blog/web-accessibility-glossary" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">accessibility glossary</Link> explains each term and what to ask your developer.
+                    </BlogText>
 
-                    <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
-                        <h2 className="mb-3 font-serif text-3xl">Find out where your own site stands</h2>
-                        <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Every number here describes other people&apos;s websites. Our{" "}
-                            <Link href="/free-audit" className="font-semibold text-orange-300 underline underline-offset-4">
-                                free technical audit
-                            </Link>{" "}
-                            scans a URL you give it and reports what it finds, with no signup. If you would rather have a
-                            person look at it, the same offer applies.
+                    <BlogHeader id="platforms">Which website platforms have the fewest errors?</BlogHeader>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Platform</th><th scope="col" className="p-4">Average detected errors</th><th scope="col" className="p-4">Home pages sampled</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Squarespace</th><td className="p-4 align-top">33.0</td><td className="p-4 align-top">2,669</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Wix</th><td className="p-4 align-top">33.3</td><td className="p-4 align-top">3,183</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Next.js</th><td className="p-4 align-top">40.9</td><td className="p-4 align-top">23,863</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Drupal</th><td className="p-4 align-top">41.2</td><td className="p-4 align-top">18,222</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">WordPress</th><td className="p-4 align-top">52.8</td><td className="p-4 align-top">252,302</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Shopify</th><td className="p-4 align-top">75.1</td><td className="p-4 align-top">42,516</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>All home pages</strong></th><td className="p-4 align-top"><strong>56.1</strong></td><td className="p-4 align-top">1,000,000</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        In this scan, Squarespace and Wix home pages had the fewest detected errors and Shopify had the most. That describes the sites scanned. It doesn&apos;t prove the platform caused the errors, so check your own site whatever it&apos;s built on.
+                    </BlogText>
+                    <BlogText>
+                        These are averages for different groups of sites. They don&apos;t show that changing platform would fix yours, and they say nothing about whether a particular agency builds accessible sites.
+                    </BlogText>
+
+                    <BlogHeader id="lawsuits">How many website accessibility lawsuits are there?</BlogHeader>
+                    <BlogText>
+                        There isn&apos;t an official count. The nearest federal figure is 9,718 cases filed in the 12 months to September 30, 2025 under a category called ADA-Other, which also includes matters that have nothing to do with websites. ADA stands for the Americans with Disabilities Act. It doesn&apos;t include cases in state courts, and a filing isn&apos;t a ruling.
+                    </BlogText>
+                    <BlogText>
+                        Private companies publish higher or narrower counts using their own methods. If you see one, check what it counts before you repeat it. If you&apos;re worried about your own risk, run the checks below, fix what you find, note the dates and ask a lawyer.
+                    </BlogText>
+
+                    <BlogHeader id="our-site">What we found on our own site</BlogHeader>
+                    <BlogText>
+                        We ran axe-core, a free testing tool, on all 134 pages of this website on August 14, 2026. It found 740 problems on 70 pages:
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Problem</th><th scope="col" className="p-4">Count</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Low contrast</th><td className="p-4 align-top">388</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Links in text marked only by colour</th><td className="p-4 align-top">329</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Scrolling tables you couldn&apos;t reach with a keyboard</th><td className="p-4 align-top">23</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        A few shared styles caused most of them. One grey just missed the contrast rule in 57 places, and one link style caused all 329 link problems. After we fixed those, a scan on August 18 detected no problems on 138 pages, because we&apos;d published four more by then.
+                    </BlogText>
+                    <BlogText>
+                        We redesigned the site in October, so that result describes the August version. And a clean scan doesn&apos;t prove a site is accessible, for us or anyone else. Our count can&apos;t be compared with WebAIM&apos;s either, because the two tools use different rules.
+                    </BlogText>
+                    <BlogText>
+                        The useful lesson for a site owner is that hundreds of errors can come from two or three decisions. Find the shared style first.
+                    </BlogText>
+
+                    <BlogHeader id="check">How to check your own website</BlogHeader>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Scan a few important pages with <a href="https://wave.webaim.org/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WAVE</a>, which is free. Include a form or checkout, because the study only looked at home pages.</li>
+                        <li>Fix contrast, alternative text and form labels first.</li>
+                        <li>Put the mouse away and press Tab through your main form. You should always see where you are, and be able to finish.</li>
+                        <li>Ask someone who uses a screen reader to try your most important task. Software can&apos;t tell you whether your wording makes sense.</li>
+                    </ol>
+                    <BlogText>
+                        An add-on that promises instant compliance doesn&apos;t replace these steps. It can&apos;t choose a readable colour for your brand or know what a photo is meant to say.
+                    </BlogText>
+
+                    <div className="mt-14 rounded-2xl bg-charcoal p-8 text-white">
+                        <h2 className="mb-3 font-serif text-3xl">Want us to look at your site?</h2>
+                        <p className="mb-6 text-stone-300">
+                            The free audit checks a page you choose and shows the result on screen. You can also ask a founder to
+                            review up to three public pages by email.
                         </p>
-                        <CalModalButton
-                            className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100"
-                        >
-                            Book a 15-minute review <ArrowRight className="h-4 w-4" />
-                        </CalModalButton>
-                    </section>
+                        <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal transition-colors hover:bg-stone-100">
+                            Check a page free <ArrowRight className="h-4 w-4" />
+                        </Link>
+                    </div>
 
                     <BlogFaq faqs={postFAQs} heading="Frequently asked questions" />
 
-                    <BlogText>
-                        Related reading:{" "}
-                        <Link href="/blog/wordpress-vs-nextjs" className={inlineLinkClass}>
-                            WordPress vs Next.js
-                        </Link>{" "}
-                        covers the same CMS and framework data in the context of a platform decision, and{" "}
-                        <Link href="/blog/core-web-vitals-explained" className={inlineLinkClass}>
-                            Core Web Vitals explained
-                        </Link>{" "}
-                        applies the same measure-before-you-change discipline to performance.
-                    </BlogText>
 
                     <TopicUpLink postId={postId} />
 

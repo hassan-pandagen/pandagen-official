@@ -156,12 +156,13 @@ export default function LovableSiteNotShowingPage() {
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             On current Lovable, an empty page for crawlers is usually not your problem. Apps created
-                            from May 13, 2026 use TanStack Start and return server-rendered HTML, and older React and
-                            Vite projects are pre-rendered on request for verified search and AI crawlers. That leaves
+                            from May 13, 2026 use TanStack Start and return finished pages from the server, and older React and
+                            Vite projects are pre-rendered (built in advance) for verified search and AI crawlers. That leaves
                             the duller explanations, which are also the fixable ones: the project was never publicly
                             published, you&apos;re checking a lovable.app address that can&apos;t be indexed instead of
-                            your custom domain, or the page is indexed and simply isn&apos;t ranking. Work through them in
-                            that order before anyone quotes you for a rebuild.
+                            your custom domain, or the page is indexed and simply isn&apos;t ranking. So do this first:
+                            publish the project, use your own domain, then run that address through URL Inspection in Search Console.
+                            Do all three before anyone quotes you for a rebuild.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Published July 12, 2026. Re-checked against current Lovable, Google, Chrome, OpenAI,
@@ -228,7 +229,7 @@ export default function LovableSiteNotShowingPage() {
                     <BlogList
                         items={[
                             "View source, not Inspect. On the live page press Ctrl+U, then Ctrl+F for your main headline, so you see what the server sent, not what JavaScript built. Inspect shows the page after JavaScript has run, which is the one view that can't answer this question.",
-                            "Fetch it as an ordinary client. Run the curl below and read what comes back. On an older React or Vite project you will see the single-page app shell: a near-empty body whose only real element is a mount point, usually <div id=\"root\"></div>, with your content nowhere in the response. That exact string is what to search the output for.",
+                            "Fetch it as an ordinary client. Run the curl below and read what comes back. On an older React or Vite project you will see the single-page app shell, a blank page that only fills in after its scripts run: a near-empty body whose only real element is a mount point, usually <div id=\"root\"></div>, with your content nowhere in the response. That exact string is what to search the output for.",
                             "Ask Google what it actually received. Search Console, URL Inspection, then View crawled page. This is the authoritative answer for Google and it beats every third-party scanner.",
                             "Pull the Agentic Browsing checks in PageSpeed Insights. The category is experimental, needs Chrome 150 or later, and reports a ratio of checks passed rather than a score out of 100.",
                         ]}
@@ -333,10 +334,9 @@ export default function LovableSiteNotShowingPage() {
 
                     <BlogHeader>Step 3: inspect what Google fetched</BlogHeader>
                     <BlogText>
-                        Use Search Console URL Inspection for the exact canonical URL. Review index status, the
+                        URL Inspection in Search Console shows what Googlebot actually received. Enter the exact address you want indexed. Review index status, the
                         user-declared and Google-selected canonical, crawl state and the crawled page. Test the live
-                        URL when appropriate. This is the record of what Googlebot actually received, which a
-                        third-party scanner or a normal curl request can&apos;t give you. If the status reads
+                        URL when appropriate. A third-party scanner or a normal curl request can&apos;t give you this. If the status reads
                         &ldquo;Crawled - currently not indexed&rdquo; or &ldquo;Discovered - currently not
                         indexed&rdquo;, Google knows the page and hasn&apos;t indexed it, which points to Steps 4 and 5
                         rather than to rendering.
@@ -516,8 +516,8 @@ export default function LovableSiteNotShowingPage() {
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             We will verify the live Lovable deployment, Search Console evidence and current product
                             controls first. If a rebuild is justified, the plan names routes, integrations, acceptance
-                            tests, ownership, launch controls and support. Our builds are a fixed price from $1,500, with
-                            no minimum project size, and you own the code at the end.
+                            tests, ownership, launch controls and support. Our builds are a fixed price from $1,500, and
+                            the custom work is yours once it&apos;s paid for.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-bold text-white transition hover:bg-cognac/90">
                             Book a 15-min call <ArrowRight className="h-5 w-5" />

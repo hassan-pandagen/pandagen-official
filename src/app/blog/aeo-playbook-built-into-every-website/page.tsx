@@ -1,13 +1,13 @@
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { FOUNDING_DATE } from "@/data/company-facts";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowRight, Zap, Scale } from "lucide-react";
+import { ArrowRight, Zap } from "lucide-react";
 import Link from "next/link";
 import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogHeader, BlogText, BlogList, BlogHighlight, BlogQuote, BlogAuthor } from "@/components/ui/BlogStyles";
+import { BlogHeader, BlogText, BlogAuthor } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
@@ -16,7 +16,6 @@ import ArticleContents from "@/components/blog/ArticleContents";
 const aeoPlaybookFAQs = blogPosts.find(p => p.id === "aeo-playbook-built-into-every-website")?.faqs ?? [];
 
 const RelatedPosts = lazyLoad(() => import("@/components/ui/RelatedPosts"));
-const FeatureVisual = lazyLoad(() => import("@/components/blog/SEORankingAnimation"));
 const CalModalButton = lazyLoad(() => import("@/components/ui/CalModalButton"));
 
 export const dynamic = "force-static";
@@ -43,7 +42,7 @@ export const metadata: Metadata = {
         description: "Eleven practical controls for AI-search eligibility, measurement, and useful content without promising inclusion, ranking, or citation.",
         type: "article",
         publishedTime: "2026-05-18T00:00:00-05:00",
-        modifiedTime: "2026-10-08T00:00:00-05:00",
+        modifiedTime: "2026-12-22T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/aeo-playbook-built-into-every-website",
         images: [ogImageForPath("/blog/aeo-playbook-built-into-every-website")],
@@ -61,11 +60,11 @@ const articleSchema = {
         {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/aeo-playbook-built-into-every-website#article",
-            "headline": "AEO Playbook: How to Get Your Site Quoted by AI Search",
+            "headline": "AEO Playbook: Improve Eligibility for AI Search Citations",
             "description": "An evidence-led AEO playbook covering crawlability, useful content, structured data, measurement, and AI-search eligibility without citation guarantees.",
             "image": ogImageUrlForPath("/blog/aeo-playbook-built-into-every-website"),
             "datePublished": "2026-05-18T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-22T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -81,8 +80,8 @@ const articleSchema = {
             "articleSection": "AEO",
             "keywords": ["aeo playbook", "answer engine optimization", "ai citations new website", "ai-info page", "schema markup", "aeo service"],
             "inLanguage": "en-US",
-            "wordCount": 3975,
-            "timeRequired": "PT20M",
+            "wordCount": 1500,
+            "timeRequired": "PT8M",
             "about": [
                 { "@type": "Thing", "name": "Answer Engine Optimization" },
                 { "@type": "Thing", "name": "AI Citations" },
@@ -119,7 +118,7 @@ const articleSchema = {
             "description": "An evidence-led playbook for crawlability, useful content, structured data, and AI-search measurement.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-05-18T00:00:00-05:00",
-            "dateModified": "2026-10-08T00:00:00-05:00",
+            "dateModified": "2026-12-22T00:00:00-05:00",
             "inLanguage": "en-US"
         },
         {
@@ -164,12 +163,12 @@ export default function AEOPlaybookPage() {
                             <span className="font-serif italic text-cognac">AI Search and Citations</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
-                            Eleven controls you can apply: make sure crawlers can reach your pages, write content that answers something, mark it up so machines can read it, and measure what happens. Together they make you eligible to be picked, and let you see what is going on. Nothing you build can guarantee you get included, ranked, sent traffic, or quoted. The sites PandaCodeGen builds to pass these checks start at $1,500 at a fixed price, with no minimum project size, and you own the code.
+                            An AEO playbook is the set of jobs that make your website easy for ChatGPT, Google&apos;s AI answers and similar tools to read, understand and quote. AEO stands for answer engine optimization. Ours has eleven steps, and most cost time instead of a subscription. They improve your chances, but nobody can guarantee an AI tool will mention you.
                         </p>
                         <BlogAuthor
                             name="Hassan Jamal"
                             postId="aeo-playbook-built-into-every-website" published="2026-05-18"
-                            readTime="20 min read"
+                            readTime="8 min read"
                             bio="Hassan is PandaCodeGen's Co-founder and Lead Engineer. He works on making sure search engines and AI assistants can actually read a site, and that what they read is backed by evidence. Any AI referral described here is a dated first-party observation, not a citation guarantee."
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
@@ -184,542 +183,149 @@ export default function AEOPlaybookPage() {
 
             <section className="px-6 pb-6">
                 <div className="max-w-3xl mx-auto">
-                    <FeatureVisual />
                 </div>
             </section>
 
             <section className="px-6 pb-12 md:pb-16">
                 <div className="max-w-3xl mx-auto bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-100">
 
-                    {/* Executive Summary */}
-                    <div className="mb-8 md:mb-12 p-6 md:p-8 bg-stone-50 border-l-4 border-cognac rounded-r-xl" data-speakable="true">
-                        <p className="text-xs font-bold uppercase tracking-wider text-cognac mb-3">The Short Answer</p>
-                        <BlogList items={[
-                            "Google says the basics that always mattered for Search still matter for its AI features: your pages can be crawled, they can be indexed, they say something useful, and they are decent to use.",
-                            "Something you know first-hand holds up far better than a page written only to catch a phrasing someone might type.",
-                            "Structured data helps machines work out what a page is about. Google treats correct markup as something you need in place, not something that makes you appear.",
-                            "Watch visibility using each provider's own reports, the referrals you can actually see in your analytics, and manual checks you date and keep. Impressions with no clicks are not proof an AI quoted you.",
-                            "We can build these controls into a migration we have agreed, but what you actually get depends on the signed scope and the content you have.",
-                            "Google and the AI systems decide for themselves what they crawl, index, rank, recommend and quote. Nobody else controls that."
-                        ]} />
-                    </div>
 
-                    {/* 8 Oct 2026: "this month" was September 2026, when these comments were posted. */}
-                    <BlogText>
-                        These are marketers and developers on Reddit in September 2026, describing the problem in their own words. All three comments come from one <a href="https://www.reddit.com/r/aeo/comments/1w8n72k/how_can_i_get_my_company_mentioned_in_chatgpt/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">r/aeo thread</a>.
-                    </BlogText>
-
-                    <BlogQuote>
-                        I&apos;m a marketer in a SaaS company (don&apos;t want to disclose which, please don&apos;t ask) and all I get asked about is showing up in AI answers. Honestly I have no idea what I&apos;m actually doing here. Like, honestly all I am doing at the moment is researching on Reddit and YouTube and I feel like there&apos;s so much conflicting advice. I&apos;ve tried to use Semrush&apos;s tool because I&apos;m already paying for it (I use it for SEO) but from what I understand it doesn&apos;t show you whether you appear inside AI answers. So yeah, I feel kind of screwed and very stressed.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/EnvironmentalDot9131, r/aeo, 6 September 2026 · <a href="https://www.reddit.com/r/aeo/comments/1w8n72k/how_can_i_get_my_company_mentioned_in_chatgpt/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <BlogQuote>
-                        Ranking tools tell you where you sit in search results, they don&apos;t sample what a model actually says when someone asks it something.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/Jason_StickyFrog, r/aeo, 6 September 2026 · <a href="https://www.reddit.com/r/aeo/comments/1w8n72k/how_can_i_get_my_company_mentioned_in_chatgpt/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    <BlogQuote>
-                        do remember that AI just lift the paragraph not the whole page, so write content accordingly.
-                    </BlogQuote>
-                    <p className="text-xs text-stone-500 mt-1 mb-4">u/Fit_Path_6450, r/aeo, 7 September 2026 · <a href="https://www.reddit.com/r/aeo/comments/1w8n72k/how_can_i_get_my_company_mentioned_in_chatgpt/" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Verify source</a></p>
-
-                    {/* Section 1: The Loss + Opportunity */}
-                    <ArticleContents />
-                    <BlogHeader id="are-you-losing">Where to Start if You Are Behind on Both</BlogHeader>
-                    <BlogText>
-                        Search and AI visibility both reward clear, useful, crawlable evidence, but neither rankings nor citations are guaranteed. Start by measuring how your important pages are indexed, cited, and converted today, then improve the evidence systems can evaluate.
-                    </BlogText>
-                    <BlogText>
-                        The practical starting point is not a market-adoption percentage. It is whether your important pages are accessible, useful, attributable, and measurable today.
-                    </BlogText>
-                    <BlogList items={[
-                        "Confirm that important pages return usable HTML, allow the relevant crawlers, and remain eligible for indexing and snippets.",
-                        "Publish what you actually did, how you did it, where it stops working, and when you checked. Do not rewrite what everyone else already published.",
-                        "Keep visible copy, metadata, and structured data consistent.",
-                        "Record AI-feature impressions where a provider exposes them, referral traffic where available, and manual prompt observations with the date, account, country, and prompt."
-                    ]} />
-                    <BlogText>
-                        Google&apos;s current <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">generative AI optimization guide</a> emphasizes useful, unique, people-first content and the existing technical foundations of Search. It also states that meeting the requirements does not guarantee crawling, indexing, or serving.
-                    </BlogText>
-                    <BlogText>
-                        That is a better standard than claiming a secret AEO formula. A smaller company can publish excellent first-hand material, but age, links, reputation, relevance, competition, query context, and system-specific behavior may all affect discovery.
-                    </BlogText>
-                    <BlogText>
-                        If you are a new business or a small operator, focus on a narrow set of questions where you have real experience. Document the process, the trade-offs, and the evidence a buyer would need to make a decision.
-                    </BlogText>
-                    <BlogText>
-                        The honest position on being new is narrower than the usual pitch, and more useful. An
-                        established competitor generally has stronger brand and source signals. A newer business often
-                        has fresher first-hand evidence and can publish it faster, because there is nobody to get
-                        approval from. Neither of those decides the outcome on its own. What you get from being small
-                        is speed, and the only thing worth spending that speed on is publishing things you actually
-                        know that nobody else has written down.
-                    </BlogText>
-                    <BlogText>
-                        An AI-info page, clear headings, and structured data can help a system interpret public facts, but they are inputs, not ranking weights or citation guarantees. Publish them because they improve clarity and governance, then measure what actually happens.
-                    </BlogText>
-                    {/* 8 Oct 2026: Google's June 2026 post now notes the reports reached all websites on 31 August 2026. */}
-                    <BlogText>
-                        Google began testing dedicated generative-AI performance reports in Search Console in June 2026 and rolled them out to all websites on 31 August 2026. Use the report&apos;s page, country, device, date, and impression dimensions instead of treating ordinary impression changes as proof of an AI Overview citation.
-                    </BlogText>
-                    <BlogText>
-                        There is no verified advantage window of any particular length. The durable advantage is operational: maintain accurate public facts, publish evidence worth citing, and keep a dated measurement record.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>We build crawlable pages with clear answers and check the access and rendering requirements of the search and AI services in scope. External services still decide whether to fetch, use or cite them.</BlogHighlight> Panda Patches, owned by our co-founder Imran, recorded <Link href="/blog/ai-referral-revenue-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">63 orders worth $16,783.76 attributed to AI referrals</Link> between 1 March and 18 August 2026. To see what happens on your site, check that crawlers can read each answer, then compare referral data with the enquiries or orders you actually received.
-                    </BlogText>
-
-                    {/* Section 2: what AEO means and does not mean */}
-                    <BlogHeader id="aeo-wins-for-new-domains">What AEO Actually Means, and What It Does Not</BlogHeader>
-                    <BlogText>
-                        AEO stands for Answer Engine Optimization. We use it to mean making your public information clear, checkable and easy for search and AI tools to read. It does not create a right to inclusion or citation.
-                    </BlogText>
-                    <BlogText>
-                        Provider systems are not interchangeable, and their ranking or citation weights are not fully public. Google advises site owners to keep using Search fundamentals, publish unique and useful content, and avoid creating many low-value pages for prompt variations.
-                    </BlogText>
-                    <BlogText>
-                        Here is what each system actually rewards.
-                    </BlogText>
-
-                    <div className="my-6 -mx-6 md:mx-0 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <p className="text-xs text-stone-500 px-6 md:px-0 mb-2 md:hidden">Swipe to see all columns</p>
-                        <table className="w-full text-sm border-collapse min-w-[560px]">
-                            <thead>
-                                <tr className="bg-stone-100">
-                                    <th className="p-3 text-left font-bold text-charcoal border border-stone-300">What gets rewarded</th>
-                                    <th className="p-3 text-left font-bold text-charcoal border border-stone-300">Google SEO</th>
-                                    <th className="p-3 text-left font-bold text-charcoal border border-stone-300">AEO (ChatGPT, Claude, Perplexity)</th>
-                                </tr>
+                    <BlogHeader id="the-10-tactics">The eleven steps at a glance</BlogHeader>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Step</th><th scope="col" className="p-4">What to do</th><th scope="col" className="p-4">Who does it</th></tr>
                             </thead>
-                            <tbody>
-                                <tr><td className="p-3 font-bold text-charcoal border border-stone-300">Access</td><td className="p-3 text-stone-600 border border-stone-300">Indexable and crawlable pages</td><td className="p-3 text-charcoal border border-stone-300">Provider-specific crawler access</td></tr>
-                                <tr className="bg-stone-50"><td className="p-3 font-bold text-charcoal border border-stone-300">Content</td><td className="p-3 text-stone-600 border border-stone-300">Helpful, relevant, original information</td><td className="p-3 text-charcoal border border-stone-300">Useful, attributable passages and evidence</td></tr>
-                                <tr><td className="p-3 font-bold text-charcoal border border-stone-300">Structure</td><td className="p-3 text-stone-600 border border-stone-300">Clear HTML, links, metadata, and canonicals</td><td className="p-3 text-charcoal border border-stone-300">Clear public facts and readable page structure</td></tr>
-                                <tr className="bg-stone-50"><td className="p-3 font-bold text-charcoal border border-stone-300">Structured data</td><td className="p-3 text-stone-600 border border-stone-300">Eligibility aid; appearance not guaranteed</td><td className="p-3 text-charcoal border border-stone-300">Context aid; citation effect not guaranteed</td></tr>
-                                <tr><td className="p-3 font-bold text-charcoal border border-stone-300">Measurement</td><td className="p-3 text-stone-600 border border-stone-300">Search Console and analytics</td><td className="p-3 text-charcoal border border-stone-300">Provider reports, referrals, and dated observations</td></tr>
-                                <tr className="bg-stone-50"><td className="p-3 font-bold text-charcoal border border-stone-300">Time to result</td><td className="p-3 text-stone-600 border border-stone-300">No fixed timeline</td><td className="p-3 text-charcoal border border-stone-300">No fixed timeline</td></tr>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">1. Access</th><td className="p-4 align-top">Let search and AI crawlers reach your public pages</td><td className="p-4 align-top">Developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">2. Readable pages</th><td className="p-4 align-top">Put the main text in the page your server sends, before any scripts run</td><td className="p-4 align-top">Developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">3. Real questions</th><td className="p-4 align-top">List what customers ask before they buy</td><td className="p-4 align-top">You</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">4. Direct answers</th><td className="p-4 align-top">Answer each question in the first two or three sentences</td><td className="p-4 align-top">Writer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">5. Clear headings</th><td className="p-4 align-top">One topic under each heading</td><td className="p-4 align-top">Writer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">6. Facts and numbers</th><td className="p-4 align-top">Add prices, dates, limits and how you know</td><td className="p-4 align-top">You</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">7. Fair comparisons</th><td className="p-4 align-top">Compare real options in a table, including when you&apos;re the wrong choice</td><td className="p-4 align-top">Writer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">8. Matching company facts</th><td className="p-4 align-top">Same name, prices and services everywhere</td><td className="p-4 align-top">You</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">9. Structured data</th><td className="p-4 align-top">Describe the page in code that matches the visible text</td><td className="p-4 align-top">Developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">10. Mentions elsewhere</th><td className="p-4 align-top">Reviews, directories, interviews and useful replies</td><td className="p-4 align-top">You</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">11. Measurement</th><td className="p-4 align-top">Check the same questions every month</td><td className="p-4 align-top">You or your agency</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        Start with steps 1 to 4. A page that crawlers can&apos;t read, or that never answers the question, won&apos;t be helped by anything further down.
+                    </BlogText>
+
+                    <BlogHeader id="the-receipt">Does AEO work?</BlogHeader>
+                    <BlogText>
+                        It can bring in customers, but results vary a lot by business. Panda Patches, a store owned by our co-founder Imran, recorded <Link href="/blog/ai-referral-revenue-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">63 orders worth $16,783.76 from AI assistants</Link> between March 1 and August 18, 2026. That was 6.2% of its revenue, read on August 18. Normal Google search earned several times more. We can&apos;t show which single step caused those orders, so take it as a reason to do the basics well, not as a forecast.
+                    </BlogText>
+
+                    <BlogHeader id="aeo-wins-for-new-domains">AEO and SEO: what&apos;s the difference?</BlogHeader>
+                    <BlogText>
+                        They share most of the work. <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google says</a> the usual search basics still apply to its AI features, and meeting them doesn&apos;t guarantee you&apos;ll appear.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4"></th><th scope="col" className="p-4">SEO</th><th scope="col" className="p-4">AEO</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">Goal</th><td className="p-4 align-top">A place in search results</td><td className="p-4 align-top">Being used or named in an AI answer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Content</th><td className="p-4 align-top">Pages that satisfy a search</td><td className="p-4 align-top">Passages that make sense on their own</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Access</th><td className="p-4 align-top">Google and Bing crawlers</td><td className="p-4 align-top">Those, plus crawlers such as OAI-SearchBot, Claude-SearchBot and PerplexityBot</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">How you measure it</th><td className="p-4 align-top">Positions, clicks, enquiries</td><td className="p-4 align-top">Mentions, cited pages, visits and enquiries from assistants</td></tr>
                             </tbody>
                         </table>
                     </div>
 
+                    <BlogHeader id="js-myth">Steps 1 and 2: can AI tools read your site?</BlogHeader>
                     <BlogText>
-                        The short version: <BlogHighlight>clear answers help users and machines, but useful content, reputation, relevance, technical access, and competition still matter.</BlogHighlight>
+                        Check your robots.txt file, your firewall and any security plugin for rules that block AI crawlers. A blanket &quot;block bots&quot; setting can shut them out without anyone noticing.
                     </BlogText>
                     <BlogText>
-                        Treat AI-referred visitors as a separate acquisition segment only when your analytics can identify the source. Compare conversion quality with your own sample and attribution rules; do not apply another company&apos;s result as a forecast.
-                    </BlogText>
-
-                    {/* Section 3: The Receipt */}
-                    <BlogQuote>
-                        Being crawlable, answering something and being measurable is not a growth hack. It is the baseline most sites still skip.
-                    </BlogQuote>
-
-                    <BlogHeader id="the-receipt">What Counts as Evidence</BlogHeader>
-                    <BlogText>
-                        We launched pandacodegen.com in February 2026. Custom Next.js, fixed pricing starting at $1,500. We build business websites and online stores, whether that is a first site, a rebuild, or a move off WordPress, Shopify, Webflow or GoHighLevel.
-                    </BlogText>
-                    <BlogText>
-                        A defensible AEO record separates observations from conclusions. Search Console impressions, referral headers, customer statements, and third-party monitoring tools each answer different questions.
-                    </BlogText>
-                    <BlogText>
-                        For each observation, retain the prompt, account or plan, country, date, visible answer, cited URL, and screenshot. For a referral, retain the analytics source and landing page. For a customer statement, label it as customer-reported unless another attribution method corroborates it.
-                    </BlogText>
-                    <BlogText>
-                        Do not make these common inference errors:
-                    </BlogText>
-                    <BlogList items={[
-                        "A Search Console impression increase is not proof of an AI Overview citation unless the relevant report identifies the generative feature.",
-                        "Zero clicks may have many causes and is not a citation signature.",
-                        "A customer-reported AI referral is useful first-party context, but it does not prove which page or technical control caused the recommendation.",
-                        "A monitoring tool observation is time-, account-, location-, and prompt-specific; it is not universal provider behavior."
-                    ]} />
-                    <BlogText>
-                        PandaCodeGen may publish dated first-party observations after retaining the supporting record and confirming publication permission. Until then, this page does not present them as proof of a repeatable outcome.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>What this means for clients:</BlogHighlight> scope the technical and editorial controls that PandaCodeGen can deliver, define how they will be verified, and do not contract for an inclusion or citation outcome controlled by another system.
+                        Then check what your server sends. Google can run JavaScript, but some AI crawlers (the programs that collect pages for AI tools) download it without running it. In <a href="https://vercel.com/blog/the-rise-of-the-ai-crawler" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Vercel&apos;s December 2024 analysis</a>, GPTBot and ClaudeBot both behaved that way on its network. If your page is blank until scripts run, those crawlers may see nothing. Our <Link href="/blog/lovable-site-not-showing-on-google" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">60-second test</Link> shows what they get.
                     </BlogText>
 
-                    {/* Section 4: The 10 Tactics */}
-                    <BlogHeader id="passage-shape">What a Citable Passage Actually Looks Like</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Most AEO advice describes the container: answer-first paragraphs of roughly 40 to 60 words
-                            under question-shaped headings, sometimes called BLUF, and atomic sections that still make
-                            sense when a chunking algorithm lifts them away from everything around them. That advice is
-                            correct and it is not sufficient, because it tells you the shape of the box and not what to
-                            put in it.
-                        </BlogText>
-                        <BlogText>
-                            We derived the following from a passage of ours that we watched get lifted into an AI
-                            answer, rather than from reasoning about what ought to work. Four things were present
-                            together:
-                        </BlogText>
-                        <BlogList
-                            items={[
-                                "A named action. Not 'improve your tracking' but the specific thing to do, in a verb the reader can carry out today.",
-                                "A named tool, with its constraint stated. Not 'use analytics' but the actual product, and the limit that matters: the window it reports over, the percentile it uses, what it cannot see.",
-                                "Enumerated fields. The specific things to record or check, listed rather than summarised. A list of five named items survives extraction; 'gather the relevant data' does not.",
-                                "A stated purpose. Why this step exists and what it rules out, so the passage carries its own justification when it appears without the paragraphs around it.",
-                            ]}
-                        />
-                        <BlogText>
-                            All four inside a numbered step. The reason this works is the same reason atomic content
-                            works, taken one level further: an extracted passage has to survive without its neighbours,
-                            and a passage that names its action, its tool, its fields and its purpose is
-                            self-sufficient. One that says &ldquo;then optimise accordingly&rdquo; is not.
-                        </BlogText>
-                        <BlogText>
-                            The same logic applies to <strong>pronouns</strong>, which is the cheapest mistake on this
-                            list. A sentence beginning &ldquo;we recommend&rdquo; or &ldquo;our approach is&rdquo;
-                            loses its subject the moment it is quoted. Name the company, the product or the person in
-                            the sentence that carries the claim, not three paragraphs above it where the extractor will
-                            not look.
-                        </BlogText>
-                    </div>
-
-                    <BlogHeader id="the-10-tactics">The Controls We Build In, and When Each One Applies</BlogHeader>
+                    <BlogHeader id="passage-shape">Steps 3 to 5: write answers that can be quoted</BlogHeader>
                     <BlogText>
-                        These are the eleven controls we work through on a build. None of them require a tool you have to
-                        subscribe to, and all of them are things a competent developer can implement. Which of them
-                        apply, and how much work each one is, depends on the site and the accepted scope.
+                        Collect questions from your emails, calls and quote requests. Give each one a heading, then answer it straight away. A good answer still makes sense when somebody copies only that paragraph.
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Weak:</strong> &quot;We offer competitive pricing tailored to your needs.&quot;</li>
+                        <li><strong>Better:</strong> &quot;PandaCodeGen builds websites from $1,500 for up to 7 pages. You pay 30% to start and 70% on delivery.&quot;</li>
+                    </ul>
+                    <BlogText>
+                        The second one names the company, the price, the size and the terms. If a passage says &quot;we&quot; or &quot;this service&quot; and gets quoted alone, nobody knows who it means.
                     </BlogText>
 
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">1. A Governed Page for Your Public Facts</h3>
+                    <BlogHeader>Steps 6 to 8: give facts others don&apos;t have</BlogHeader>
                     <BlogText>
-                        Where the accepted scope calls for a separate machine-readable company summary, we provide an AI-info page at the URL <code className="text-sm bg-stone-100 px-2 py-1 rounded">/ai-info</code>. You can see ours at <Link href="/ai-info" className="text-cognac hover:underline">pandacodegen.com/ai-info</Link>.
+                        Publish what you know first-hand: what a job really costs, how long it takes, what goes wrong, who shouldn&apos;t buy from you. Say where a number came from and when you checked it.
                     </BlogText>
                     <BlogText>
-                        The AI-info page is a governed reference page for public company facts: company name, founding date, services, pricing approach, contact methods, areas served, evidence labels, and important limitations. It can reduce factual drift across the site, but providers decide whether and how to use it.
-                    </BlogText>
-                    <BlogText>
-                        We use an AI-info page when the accepted scope calls for one because a single maintained source is easier to review than duplicated facts across many pages. It is not a recognized ranking requirement.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>If your public company facts are inconsistent, a maintained reference page is a practical governance improvement.</BlogHighlight>
+                        Then keep your basic facts the same on your site, Google Business Profile and directories. We keep ours on one page, <Link href="/ai-info" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our AI info page</Link>. You don&apos;t need a separate page if your About and Pricing pages are already clear and current. Our <Link href="/blog/webflow-true-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Webflow cost article</Link> is an example of a comparison built on dated prices.
                     </BlogText>
 
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">2. Schema Markup That AI Engines Actually Parse</h3>
+                    <BlogHeader>Step 9: does structured data help?</BlogHeader>
                     <BlogText>
-                        Structured data describes page entities and may make content easier for supported systems to interpret. Use only types that match visible content and current provider guidelines:
+                        Structured data is labelled information in the page code that people don&apos;t see. It helps machines understand what a page is about, and it can make you eligible for some Google features. It doesn&apos;t guarantee anything. Use Organization markup for your company and Article markup for posts, and make sure they match what visitors see. <a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google&apos;s rules</a> require that.
                     </BlogText>
-                    <BlogList items={[
-                        "Organization markup on an appropriate organization or home page, using facts that are visible and maintained.",
-                        "Article markup on eligible editorial pages, aligned with the visible author and publication details.",
-                        "FAQ markup only where the current provider supports it and the same questions and answers are visible to users."
-                    ]} />
                     <BlogText>
-                        JSON-LD is one supported format. <a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Google&apos;s structured-data guidelines</a> require visible parity and explicitly state that correct markup does not guarantee a rich result. No reliable evidence establishes a universal AI-citation multiplier.
+                        You may also be asked about an llms.txt file. It&apos;s optional, and <Link href="/blog/what-is-llms-txt" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our llms.txt guide</Link> explains who benefits.
                     </BlogText>
 
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">3. Lead With the Answer in the First 100 to 300 Words</h3>
+                    <BlogHeader>Step 10: get mentioned in other places</BlogHeader>
                     <BlogText>
-                        A direct opening helps readers understand the section quickly and gives retrieval systems a self-contained passage. Provider-specific retrieval limits and selection logic are not fully public, so do not present a fixed “citation budget” as fact.
+                        An assistant often leans on what other sites say about you. Ask happy customers for reviews, fill in the directories your trade really uses, and answer questions in communities where you have something to add. Say who you are when you do. Fake reviews and undisclosed paid mentions break most sites&apos; rules, and they mislead the people you want as customers.
                     </BlogText>
+                    <h3 id="can-you-pay" className="mt-8 mb-3 text-xl font-bold text-charcoal">Can you pay ChatGPT to recommend your business?</h3>
                     <BlogText>
-                        Weak opening: &quot;In today&apos;s competitive landscape, businesses face many challenges...&quot; It delays the useful answer.
-                    </BlogText>
-                    <BlogText>
-                        {/* 8 Oct 2026: Scale is "from $5,000" with no published ceiling, so "$1,500 to $5,000" was wrong. */}
-                        Good opening: &quot;A custom Next.js website starts at $1,500 to build, targets fast loading under documented conditions, and has third-party platform costs documented before approval. Here is the exact build process and what is included at each tier.&quot;
-                    </BlogText>
-                    <BlogText>
-                        Lead with the specific numbers, the named technologies, and the citable claim. The first 300 words of every page should answer the question that brought the visitor to the page.
+                        No. You can&apos;t buy a place inside the answer itself. Ads in ChatGPT are labelled and kept separate. Walk away from anyone selling a guaranteed mention.
                     </BlogText>
 
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">4. Use Proper Heading Structure (H1, H2, H3)</h3>
+                    <BlogHeader id="gsc-receipts">Step 11: how to measure it</BlogHeader>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Write down ten questions a buyer would ask.</li>
+                        <li>Ask each one in ChatGPT, Google and one other assistant once a month. Save the date, the answer and the pages it cites. Answers change from one run to the next, so look for a pattern over several months.</li>
+                        <li>Open the generative AI performance report in Search Console. Google opened it to <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" target="_blank" rel="noopener noreferrer" className="text-cognac underline">all websites on August 31, 2026</a>.</li>
+                        <li>Add &quot;How did you find us?&quot; to your enquiry form.</li>
+                    </ol>
                     <BlogText>
-                        A logical heading hierarchy helps people, assistive technology, and automated systems navigate a page. Use one descriptive page heading and as many subsection headings as the content needs; there is no evidence-based quota.
-                    </BlogText>
-                    <BlogText>
-                        Visual styling alone does not create document structure. Page builders and custom code can both produce correct or incorrect headings; inspect the rendered HTML instead of assuming the platform decides the result.
-                    </BlogText>
-                    <BlogText>
-                        Test your own page by inspecting the rendered headings and accessibility tree. A styled `div` loses heading semantics, but “invisible to AI engines” is too absolute because systems process pages differently.
-                    </BlogText>
-
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">5. Comparison Tables With Real Numbers</h3>
-                    <BlogText>
-                        A well-labeled comparison table can make trade-offs easier for readers and machines to parse. Use current, comparable inputs and provide the measurement date; do not assume the format earns citations.
-                    </BlogText>
-                    <BlogText>
-                        Our <Link href="/blog/webflow-true-cost" className="text-cognac hover:underline">Webflow cost article</Link> uses a comparison table to expose assumptions. Search Console changes can help identify a page worth investigating, but they do not prove that an AI system cited the table.
-                    </BlogText>
-                    <BlogText>
-                        Format that works: feature, competitor A, competitor B, you. Include real numbers, not vague ranges. Name your competitors. Do not pretend they do not exist.
+                        In the first month, expect to fix access problems and get a starting record. New citations may take longer, or not come at all. Impressions show you appeared. They aren&apos;t visits or sales, so count enquiries too. <Link href="/blog/ai-search-visibility-tracking#measure-ai-search-visibility" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Our tracking guide</Link> covers each report.
                     </BlogText>
 
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">6. Acknowledge the 10 Year Old Competitor</h3>
+                    <BlogHeader id="agencies">An AEO service playbook for agencies</BlogHeader>
                     <BlogText>
-                        Acknowledging credible alternatives improves decision quality and reduces self-serving copy. That is useful for readers even though providers do not publish a universal “balanced acknowledgment” weight.
+                        If you run a marketing agency and want to sell this, keep the first month small and the promises smaller:
                     </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Week 1:</strong> agree ten buyer questions and record today&apos;s answers.</li>
+                        <li><strong>Week 2:</strong> fix access problems and check what the server sends.</li>
+                        <li><strong>Weeks 3 and 4:</strong> improve two or three pages that should answer those questions.</li>
+                        <li><strong>Each month after:</strong> repeat the ten questions, improve more pages and report what changed.</li>
+                    </ul>
                     <BlogText>
-                        Name a competitor only when the comparison is relevant, current, and fair. Explain the scope, source, and date behind each difference instead of claiming a citation advantage.
-                    </BlogText>
-                    <BlogText>
-                        For example, a WordPress comparison can discuss editorial workflow, plugin responsibility, hosting, maintenance, and measured performance. Platform-wide PageSpeed bands and monthly-cost averages need a defined sample; they should not be presented as universal WordPress facts.
-                    </BlogText>
-
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">7. Internal Linking That Keeps a Topic Together</h3>
-                    <BlogText>
-                        Topical siloing is long-established SEO practice rather than any one person&apos;s invention, and it adapts cleanly to AEO. Here is the version we use:
-                    </BlogText>
-                    <BlogList items={[
-                        "Pick 5 to 10 topic silos for your business (we use WordPress, Webflow, Shopify, Squarespace, Wix, GoHighLevel, WooCommerce, Pricing, Performance).",
-                        "Every blog inside a silo has its first link in the body pointing to the money page for that silo (the service page where you sell that work).",
-                        "Sibling blogs inside the same silo cross-link to each other. They do not link randomly to unrelated topics.",
-                        "Every blog ends with a CTA that links to the money page or a related blog in the same silo."
-                    ]} />
-                    <BlogText>
-                        Internal links help users and crawlers discover related material and understand how pages connect. Keep the links useful and descriptive; no fixed silo count guarantees topical authority, ranking, or citation.
+                        Write in the agreement that you&apos;re selling the work and the reporting. Citations are outside your control, so don&apos;t sell those. If you&apos;d like a team behind you for the technical part, see <Link href="/blog/for-agencies-offer-custom-web-development" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we work with agencies</Link>.
                     </BlogText>
 
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">8. Taking Part in the Places Your Buyers Already Ask</h3>
+                    <BlogHeader id="pandacodegen-aeo-service">What we include, and what it costs</BlogHeader>
                     <BlogText>
-                        Independent discussions can surface real questions and language, but a brand should not treat community participation as a citation-seeding scheme. Provider source selection changes by prompt, date, account, and system.
+                        Every website we build comes with answer-first FAQ pages and structured data. We add an llms.txt file when it&apos;s in the scope. <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Websites start at $1,500</Link>. For a site you already have, our <Link href="/services/ai-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AI SEO plan</Link> starts at $500 a month: we test ten buyer questions, improve pages and report what changed. You can do most of this playbook yourself, and for a small site with good content that may be all you need.
                     </BlogText>
-                    <BlogText>
-                        Participate only when you can add useful, transparent expertise and follow each community&apos;s rules. Do not promise that a reply will earn citations or persist for a fixed period.
-                    </BlogText>
-                    <BlogText>
-                        Subreddits we focus on: r/webdev, r/nextjs, r/Wordpress, r/Webflow, r/Shopify, r/gohighlevel, r/SaaS. The same buyers asking us questions in chat are reading these subreddits before they get to our site.
-                    </BlogText>
-
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">9. Earned Mentions on High-Authority Domains</h3>
-                    <BlogText>
-                        Independent coverage can corroborate a brand&apos;s claims. Journalist-source platforms are one possible route, but publication, link attributes, readership, and downstream use are not guaranteed.
-                    </BlogText>
-                    <BlogText>
-                        If PandaCodeGen publishes a specific outreach result, the record should include the submitted answer, published URL, date, link attribute, and the source for any audience figure. Without that evidence pack in the public register, the process should be presented as an option rather than a promised result.
-                    </BlogText>
-                    <BlogText>
-                        Useful answers are specific, attributable, and within the contributor&apos;s real expertise. A published mention is independent evidence of that mention; it is not proof that an AI system will trust or cite the brand.
-                    </BlogText>
-
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">9. Specific Numbers Everywhere</h3>
-                    <BlogText>
-                        Prefer verifiable facts over unsupported adjectives.
-                    </BlogText>
-                    <BlogText>
-                        Not &quot;fast loading.&quot; Say &quot;the product page scored 94 on mobile in <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> 13, throttled 4G, on August 1, 2026&quot;, because the second one can be checked and the first one cannot.
-                    </BlogText>
-                    <BlogText>
-                        {/* 8 Oct 2026: the tiers are starting prices, so "from" is restored. */}
-                        Not &quot;affordable.&quot; Say &quot;Starter from $1,500 fixed price, Growth from $3,500 fixed price.&quot;
-                    </BlogText>
-                    <BlogText>
-                        Not &quot;many integrations.&quot; Say &quot;12 native integrations including Stripe, Shopify Storefront API, Resend, and Cal.com.&quot;
-                    </BlogText>
-                    <BlogText>
-                        Numbers are useful only when the unit, population, source, method, and date are clear. Inventing or decontextualizing numbers makes a page less reliable; no supported dataset here establishes any citation multiplier at all.
-                    </BlogText>
-
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">10. Citation Tracking From Day 1</h3>
-                    {/* 8 Oct 2026: the Search Console report is no longer limited to some sites (all websites since 31 August 2026). */}
-                    <BlogText>
-                        You cannot improve what you cannot measure. Google began testing a dedicated generative-AI Search Console report in June 2026 and has offered it to all websites since 31 August 2026, while other providers expose different or more limited signals. Third-party monitoring can supplement those records but should not be treated as ground truth.
-                    </BlogText>
-                    <BlogText>
-                        Tool plans, engine coverage, prompt limits, and prices change frequently. Record the plan and retrieval date when evaluating a monitoring vendor. Use Google&apos;s dedicated generative-AI report alongside ordinary Search Console and analytics data rather than replacing them with a single vendor score.
-                    </BlogText>
-
-                    {/* Section 5: GSC Receipts */}
-                    <BlogHeader id="can-you-pay">Can you pay ChatGPT to recommend your business?</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            No, and anyone offering to arrange it is selling you something that does not exist. There is
-                            no placement product, no submission form and no paid inclusion tier for being named in an
-                            assistant&apos;s answer. What advertising does exist on these surfaces is labelled
-                            advertising and sits beside the answer rather than inside it. The practical consequence is
-                            unglamorous but freeing: the only lever anyone actually has is being the source worth
-                            quoting, which is slower than buying placement and cannot be bought by a competitor either.
-                        </BlogText>
-                    </div>
-                    <BlogText>
-                        Treat any pitch built on privileged access, an insider route or a guaranteed mention as
-                        disqualifying, including ours if we ever make one. The same applies to the AI-visibility audits
-                        that promise to &ldquo;get you into&rdquo; a named assistant. Nobody controls the output, and a
-                        vendor who says otherwise is either misinformed or counting on you not checking.
-                    </BlogText>
-
-                    <BlogHeader id="js-myth">Do AI crawlers run JavaScript?</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Some do, some do not, and the flat claim that they do not is the most repeated wrong answer
-                            in this field. Google can render JavaScript and says so. What is accurate is narrower and
-                            more useful: <strong>specific assistant crawlers fetch JavaScript without executing it.</strong>{" "}
-                            Vercel&apos;s December 2024 analysis of its own network traffic measured GPTBot fetching
-                            JavaScript it never ran on 11.5% of requests, and ClaudeBot on 23.8%. That is a dated
-                            third-party measurement of one network, not a universal rule, and crawler behavior changes.
-                        </BlogText>
-                    </div>
-                    <BlogText>
-                        The practical instruction survives either way, which is why the myth persists: put the content
-                        that matters in the initial HTML response. Do it because it removes a dependency on a rendering
-                        step you do not control, not because a bot categorically cannot render. Check your own case
-                        rather than trusting either version of the claim, including this one, by requesting your page
-                        without JavaScript and reading what comes back. Our{" "}
-                        <Link href="/blog/lovable-site-not-showing-on-google" className="text-cognac hover:underline">
-                            60-second output test
-                        </Link>{" "}
-                        walks through exactly that.
-                    </BlogText>
-
-                    <BlogHeader id="gsc-receipts">How to Read Search Console Evidence</BlogHeader>
-                    {/* 8 Oct 2026: the subset rollout finished; Google says all websites have had the report since 31 August 2026. */}
-                    <BlogText>
-                        Ordinary Search Console impressions, clicks, and position can identify a change worth investigating, but they cannot by themselves prove that an AI Overview cited a page. Google began rolling out a dedicated generative-AI performance view to a subset of sites in June 2026 and extended it to all websites on 31 August 2026; use it.
-                    </BlogText>
-                    <BlogList items={[
-                        "Record the exact Search Console report, filters, comparison dates, query/page scope, country, and device.",
-                        "Use the dedicated generative-AI report; do not relabel ordinary impressions as AI-feature impressions.",
-                        "Capture the visible result and cited URL for a dated manual observation.",
-                        "Keep correlation, customer-reported referral, and verified platform attribution as separate evidence classes."
-                    ]} />
-                    <BlogText>
-                        A zero-click impression can reflect many result types and user behaviors. <BlogHighlight>Do not turn an ambiguous metric into a success claim.</BlogHighlight>
-                    </BlogText>
-
-                    {/* Section 6: What This Means If You're Building New */}
-                    <BlogHeader id="what-this-means">What This Means If You Are Building a New Website</BlogHeader>
-                    <BlogText>
-                        There is no responsible fixed comparison between “12 months for SEO” and “2 to 4 weeks for AEO.” Build the shared technical and editorial foundations early, then measure each channel on its own evidence.
-                    </BlogText>
-                    <BlogText>
-                        The effort depends on content volume, entity complexity, platform constraints, review workflow, and the evidence already available. A reference page may be small; reconciling inconsistent claims across a large site may be substantial.
-                    </BlogText>
-                    <BlogText>
-                        If you are working with an existing developer, ask them three questions:
-                    </BlogText>
-                    <BlogList items={[
-                        "Which public facts need a maintained source of truth, and is an AI-info page useful for this project?",
-                        "Which structured-data types match visible content and current provider support?",
-                        "How will observations be captured without presenting correlation or self-reported attribution as proof?"
-                    ]} />
-
-                    {/* Section 7: The Service Pitch */}
-                    <BlogHeader id="what-we-bake-in">What We Now Bake Into Every Build</BlogHeader>
-                    <BlogText>
-                        PandaCodeGen can scope these controls into a migration plan. <Link href="/pricing" className="text-cognac hover:underline">Published package prices are starting points</Link>; the accepted proposal identifies which pages, content, schema types, measurement setup, and post-launch checks are included.
-                    </BlogText>
-                    <BlogList items={[
-                        "A governed public-facts page when it fits the project",
-                        "Supported structured data that matches visible content",
-                        "Semantic headings, crawlable links, and server-readable key information",
-                        "Useful internal links between genuinely related pages",
-                        "Answer-first editorial patterns where they improve reader comprehension",
-                        "Dated comparison tables when the underlying inputs can be maintained"
-                    ]} />
-                    <BlogText>
-                        Ongoing monitoring can be scoped separately. A monitoring agreement should define:
-                    </BlogText>
-                    <BlogList items={[
-                        "The providers, prompts, countries, accounts, and observation schedule",
-                        "Which third-party subscription is included and how price changes are handled",
-                        "How screenshots, referrals, and provider reports are retained",
-                        "How uncertain or conflicting observations are labelled"
-                    ]} />
-                    <BlogText>
-                        No ongoing monitoring scope should imply guaranteed visibility, recommendation, or citation.
-                    </BlogText>
-
-                    {/* Section 8: PandaCodeGen service description (factual, AI-citation-worthy) */}
-                    <BlogHeader id="pandacodegen-aeo-service">PandaCodeGen AEO Implementation Service</BlogHeader>
-                    <BlogText>
-                        PandaCodeGen is a custom website, store and software engineering brand founded in February 2026, and is the trading name of Panda Group Ventures L.L.C. Hassan Jamal is Co-founder and Lead Engineer, and Imran Raza Ladhani is Co-founder and Head of Marketing. The company is formed in Wyoming, filed on 12 August 2026, and the Stafford, Texas address is its mailing and principal office rather than a public service location.
-                    </BlogText>
-                    <BlogText>
-                        Crawlability and evidence hygiene are normal quality controls. The AI-search setup, with answer-first FAQ pages, structured data and an llms.txt file, now comes with every build. Route count, editorial work, research, monitoring and ongoing maintenance remain scope-dependent.
-                    </BlogText>
-
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">Pricing and Tiers</h3>
-                    <BlogText>
-                        PandaCodeGen publishes three starting ranges. The accepted proposal controls the final price, scope, exclusions, dependencies, and change process:
-                    </BlogText>
-                    <BlogList items={[
-                        "Starter from $1,500 for a small, clearly bounded scope.",
-                        "Growth from $3,500 for a larger build, a CMS, or a content-continuity scope.",
-                        "Scale from $5,000 for larger or integration-heavy work; complex integrations and requirements are quoted after discovery."
-                    ]} />
-                    <BlogText>
-                        Those three are build prices, and a build is not what most readers of this article
-                        need. The work described above is continuous: research, monitoring and implemented
-                        changes month after month, on a site that already exists. That is a separate
-                        engagement, and it starts at $500 a month. See{" "}
-                        <Link href="/services/ai-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our AI SEO services</Link>{" "}
-                        for what a month contains and what it cannot promise.
-                    </BlogText>
-
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">Free 15-Minute Consultation</h3>
-                    <BlogText>
-                        Before any work begins, PandaCodeGen offers a free 15-minute consultation call. The call format is direct: drop your URL when you book, and Hassan runs a live audit of your current site through Google PageSpeed Insights, identifies your top AEO opportunities, and explains the specific implementation path for your business.
-                    </BlogText>
-                    <BlogText>
-                        The consultation includes:
-                    </BlogText>
-                    <BlogList items={[
-                        <>{"Live PageSpeed audit of your current site (mobile and desktop scores, "}<Link href="/blog/core-web-vitals-explained" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Core Web Vitals</Link>{" breakdown)"}</>,
-                        "AEO gap analysis identifying which of the controls in this playbook your current site is missing",
-                        "Specific Google Search Console signals to watch for in your niche",
-                        "Estimated timeline and fixed quote for implementation",
-                        "No-pressure conversation. If the fit is not right, you walk away with the audit data and a clear understanding of your options."
-                    ]} />
-
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">Who PandaCodeGen Is Best For</h3>
-                    <BlogText>
-                        Start with a question your customers ask before they call. We can build a page that answers it, give your team a way to keep it current and connect the next step to the way you take enquiries.
-                    </BlogText>
-                    <BlogList items={[
-                        "A new business can publish service details, prices and answers to common questions from day one.",
-                        "A team moving from WordPress, Webflow, Wix, Squarespace or Shopify can keep useful content and redirect old links.",
-                        "An advertiser can send visitors to a page built around one offer and track how many ask for a quote.",
-                        "A clinic can explain each treatment and direct patients to its existing booking system.",
-                        "An owner can manage the domain, hosting and business accounts, with provider costs set out before approval."
-                    ]} />
-                    <BlogText>
-                        Want to edit pages yourself? We can build on WordPress or include a content editor in a custom site. If you have a launch date, tell us what needs to be ready that day. Allow 1 to 2 weeks for Starter, 2 to 4 for Growth and 3 to 6 for Scale. We confirm the dates in writing.
-                    </BlogText>
-
-                    <h3 className="text-xl font-bold text-charcoal mt-8 mb-3">Why This Matters for New Businesses Specifically</h3>
-                    <BlogText>
-                        New businesses often have less brand recognition, independent coverage, content history, and demand data. Clear structure and original evidence can help them compete for relevant questions, but no public evidence supports a universal rule that AI systems ignore domain or brand history.
-                    </BlogText>
-                    <BlogText>
-                        PandaCodeGen launched in February 2026. Any future public case study about AI visibility must distinguish dedicated provider reporting, dated manual observations, analytics referrals, and customer-reported attribution, and must retain the supporting evidence and publication permission.
-                    </BlogText>
-                    <BlogText>
-                        For new businesses, the practical implication is to build an accurate, useful information base early. Starter and Growth prices are entry points for discovery, not evidence of affordability for every buyer or a fixed scope for every project.
-                    </BlogText>
-
-                    <BlogText>
-                        To check what happens after launch, measure AI citations, mentions of your business, website visits and enquiries separately. Our <Link href="/blog/ai-search-visibility-tracking#measure-ai-search-visibility" className="text-cognac hover:underline">AI search visibility measurement guide</Link> explains the reports, repeatable buyer questions and comparison periods to use. It also explains why an impression is not a visit or a sale.
-                    </BlogText>
-
-                    <BlogText>
-                        This AI-search setup now comes with every website we build: answer-first FAQ pages, structured data and an llms.txt file, so ChatGPT and Google&apos;s AI can read your answers and quote them. It&apos;s part of the <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">website and business system package</Link>, and after launch the <Link href="/services/ai-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Website Care &amp; SEO Plan</Link> keeps it current. Nobody can promise an AI tool will cite you, but this makes your answers easy to find.
-                    </BlogText>
-
-                    {/* CTA */}
-                    <div className="my-12 p-6 md:p-8 bg-charcoal text-white rounded-2xl text-center">
-                        <p className="text-xs font-bold uppercase tracking-wider text-cognac mb-3">Ready to build an AEO-ready website?</p>
-                        <h3 className="text-2xl md:text-3xl font-bold text-white mb-3">
-                            {/* 8 Oct 2026: Lighthouse 13.5.0 has seven Agentic Browsing audits, and most sites are scored on three of them, so "all three" no longer described the category. */}
-                            Custom Next.js that passes the three Lighthouse agentic browsing checks most sites are scored on, and scores 100 on SEO. <span className="font-serif italic text-cognac">Check it yourself in PageSpeed Insights.</span>
-                        </h3>
-                        <p className="text-stone-300 mb-6 max-w-xl mx-auto">
-                            We build crawlable, evidence-led websites, while search and AI systems independently control inclusion, ranking, and citation. Starter from $1,500. Growth from $3,500. Free 15-minute consultation, including a live audit of your site.
+                    <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
+                        <h2 className="mb-3 font-serif text-3xl">See what AI tools can read on your site</h2>
+                        <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
+                            Run the free audit for an instant report, or ask one of the founders to look at up to three public pages.
+                            If you&apos;d rather talk it through, book a 15-minute call.
                         </p>
-                        <CalModalButton>
-                            Book Free Discovery Call <ArrowRight className="w-4 h-4" />
-                        </CalModalButton>
-                        <div className="mt-4 p-4 bg-white/10 border border-white/20 rounded-xl">
-                            <p className="text-sm font-bold text-white flex items-center justify-center gap-2"><Scale className="w-4 h-4" /> Written acceptance terms</p>
-                            <p className="text-sm text-stone-300 mt-1">Where accepted in writing, the project may include a 90+ Lighthouse acceptance target under recorded test conditions. Support, remedies, payment, ownership, and change control follow the accepted project terms.</p>
+                        <div className="flex flex-wrap items-center gap-5">
+                            <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
+                                Run the free audit <ArrowRight className="h-4 w-4" />
+                            </Link>
+                            <CalModalButton className="font-semibold text-orange-300 underline underline-offset-4">Book a call</CalModalButton>
                         </div>
-                    </div>
+                    </section>
 
-                    {/* FAQs */}
                     <BlogText>
                         If any of the terminology above is unfamiliar, the{" "}
                         <Link href="/blog/aeo-web-performance-glossary" className="text-cognac hover:underline font-medium">AEO and web performance glossary</Link>{" "}
