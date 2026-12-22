@@ -33,7 +33,7 @@ const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 // never publish rows or issuer names.
 const title = "Website RFP Template and Example: Free Web Design RFP (Word)";
 const description =
-    "A free website RFP template with a response form and pricing schedule, a filled-in example, a scoring sheet, a sample proposal, and what 27 real website RFPs asked for.";
+    "A free website RFP template with a response form, pricing schedule, filled-in example, scoring sheet and sample proposal, plus what 27 real RFPs asked for.";
 
 export const dynamic = "force-static";
 
@@ -212,7 +212,7 @@ export default function WebsiteRfpTemplatePage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId={postId} published="2026-12-18" readTime="15 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="website-rfp-template" published="2026-12-18" readTime="15 min read" />
 
                     <section id="download" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-3 text-2xl font-bold text-charcoal">Download the website RFP template, example, scoring sheet and sample proposal</h2>

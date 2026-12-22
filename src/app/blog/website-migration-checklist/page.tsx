@@ -210,7 +210,7 @@ export default function WebsiteMigrationChecklistPage() {
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId={postId} published="2026-12-18" readTime="9 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="website-migration-checklist" published="2026-12-18" readTime="9 min read" />
 
                     <section id="download" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
                         <h2 className="mb-3 text-2xl font-bold text-charcoal">Download the checklist and the redirect map template</h2>

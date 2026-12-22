@@ -325,7 +325,7 @@ export default function WordPressVsCustomCostPage() {
                             in-house spending a couple of hours a month on the site either way.
                         </BlogText>
                         <BlogText>
-                        This scenario uses Vercel Pro for the custom site, $20 a month (checked December 3, 2026): $720 over 36 months before overages, additional paid seats or taxes. Vercel Hobby is restricted to personal, non-commercial use. That is a Vercel plan rule, not a minimum price for every custom website or hosting provider. See <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Vercel pricing</a> and its <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Hobby terms</a>.
+                        This scenario uses Vercel Pro for the custom site, $20 a month: $720 over 36 months before overages, additional paid seats or taxes. Vercel Hobby is restricted to personal, non-commercial use. That is a Vercel plan rule, not a minimum price for every custom website or hosting provider. See <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Vercel pricing</a> and its <a href="https://vercel.com/docs/plans/hobby" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Hobby terms</a>.
                     </BlogText>
 
                         <BlogText>

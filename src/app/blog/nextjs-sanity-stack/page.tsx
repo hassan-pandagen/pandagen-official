@@ -244,7 +244,7 @@ export default function NextjsSanityStackPage() {
                     <BlogText>
                         Six things rule it out more often than any feature gap: running two systems, a smaller hiring
                         pool, preview setup, languages, the Free plan&apos;s limits, and how you&apos;d leave. Check each
-                        one against your own team before you compare features. The table was checked on 18 December 2026.
+                        one against your own team before you compare features.
                     </BlogText>
                     <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
                         <table className="w-full min-w-[720px] text-left text-sm">
@@ -386,7 +386,7 @@ export default function NextjsSanityStackPage() {
                     </BlogText>
                     <BlogText>
                         <a href="https://www.ladies4jesus.com" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Ladies 4 Jesus</a>{" "}
-                        is public, so you can check it yourself. Its code, as we checked it on 18 December 2026, runs
+                        is public, so you can check it yourself. Its code, when we last checked it, ran
                         Next.js 16 on the App Router with React 19.2, Tailwind CSS 4 and Sanity v6, hosted on Vercel.
                         Sanity Studio is embedded in the site at <code>/studio</code>, so schema changes ship with the
                         site&apos;s normal deploy. Its pages refresh from Sanity every 60 seconds, so content edits reach

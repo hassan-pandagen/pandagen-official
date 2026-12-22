@@ -374,7 +374,7 @@ export default function SquarespaceVsCustomWebsitePage() {
 
                     <BlogHeader id="exports">What Squarespace&apos;s APIs and exports cover</BlogHeader>
                     <BlogText>
-                        Squarespace&apos;s API and export docs set what a move can carry. Its developer APIs are{" "}
+                        Squarespace&apos;s API and export docs set what a move can carry. It has{" "}
                         {spec("squarespace-api-scope").value} (checked {asOf("squarespace-api-scope")}). The site export
                         is {spec("squarespace-export-scope").value}, and drafts, style settings, custom CSS, and
                         product and video blocks stay behind too (checked {asOf("squarespace-export-scope")}). The

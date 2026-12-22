@@ -38,7 +38,7 @@ const checkedOn = asOf("squarespace-api-scope");
 
 const title = "Which Website Builders Can Actually Go Headless in 2026";
 const description =
-    "Checked against each platform's API docs: Shopify, WooCommerce and Wix support headless, " +
+    "Checked against each platform's docs: Shopify, WooCommerce and Wix support headless, " +
     "Webflow and GoHighLevel share content only, and Squarespace shares neither.";
 
 export const dynamic = "force-static";

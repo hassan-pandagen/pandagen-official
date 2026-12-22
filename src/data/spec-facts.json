@@ -1880,7 +1880,7 @@
       "label": "Build minutes on a Standard machine",
       "value": "$0.014 per minute on a Standard (4 vCPU) build machine",
       "qualifier": "billed per CPU minute at $0.0035; a Basic (2 vCPU) machine works out to $0.007 a minute",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://vercel.com/docs/builds/managing-builds"
     },
@@ -1890,7 +1890,7 @@
       "label": "Pausing projects at a spend limit",
       "value": "you can optionally have Vercel pause all projects when a hard limit is reached",
       "qualifier": "new Pro teams start with a $200 on-demand budget, which can be changed",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://vercel.com/pricing"
     },

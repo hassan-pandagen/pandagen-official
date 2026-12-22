@@ -61,7 +61,7 @@ Order: real search volume first (seodata US, 18 Dec), then Search Console impres
 1. [x] elementor-kills-seo (193 / 3)
 2. [x] webflow-user-accounts-sunset-date-2026 (213 / 0)
 3. [x] wordpress-vs-nextjs (193 / 1)
-4. [ ] pagepro-alternatives (471 / 0)
+4. [ ] pagepro-alternatives (471 / 0). Rechecked 22 Dec: 1 to 22 Dec had 4 impressions, all desktop (2 US, 1 UK, 1 France), 0 clicks. The two US impressions meet the title-fix rule, but titles are frozen until the January test, so decide it there.
 5. [x] nextjs-sanity-stack (260 / 3)
 6. [x] how-website-speed-affects-seo (162 / 0)
 7. [x] wordpress-traffic-drop-speed (162 / 0)

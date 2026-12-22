@@ -140,7 +140,7 @@ export default function WooCommerceMigrationCostPage() {
                             WooCommerce Migration Cost: <span className="italic text-cognac">Price the Store, Not the Pages</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Moving a WooCommerce store costs anywhere from almost nothing to many thousands of dollars, because two different jobs share the name. Copying products, customers and orders into another platform can cost under $100 with an import tool (one started at $19 when we checked in December 2026). Building the new store around that data is the expensive part. Our own store projects start at $1,500, $3,500 or $5,000 depending on size. Subscriptions and complex payments are quoted separately.
+                            Moving a WooCommerce store costs anywhere from almost nothing to many thousands of dollars, because two different jobs share the name. Copying products, customers and orders into another platform can cost under $100 with an import tool (one started at $19). Building the new store around that data is the expensive part. Our own store projects start at $1,500, $3,500 or $5,000 depending on size. Subscriptions and complex payments are quoted separately.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">Tool prices and platform documentation checked December 22, 2026.</p>
                       </div>
@@ -200,7 +200,7 @@ export default function WooCommerceMigrationCostPage() {
                     </BlogText>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Magento to WooCommerce</h3>
                     <BlogText>
-                        This is normally a rebuild with imported data. The catalogue, customers and orders can be moved, but Magento extensions and themes don&apos;t run on WooCommerce, so each feature needs a replacement or a decision to drop it. We found no Magento guide on WooCommerce&apos;s own migration pages when we checked in December 2026, so ask your developer which import method they&apos;ll use and to show you a test import before you sign. The cost depends mostly on product options, custom fields and customer groups.
+                        This is normally a rebuild with imported data. The catalogue, customers and orders can be moved, but Magento extensions and themes don&apos;t run on WooCommerce, so each feature needs a replacement or a decision to drop it. We found no Magento guide on WooCommerce&apos;s own migration pages when we checked, so ask your developer which import method they&apos;ll use and to show you a test import before you sign. The cost depends mostly on product options, custom fields and customer groups.
                     </BlogText>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Another platform to WooCommerce</h3>
                     <BlogText>

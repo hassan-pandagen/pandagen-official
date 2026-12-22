@@ -20,7 +20,7 @@ const postFAQs = blogPosts.find((post) => post.id === postId)?.faqs ?? [];
 const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "Webflow User Accounts Discontinued: How to Replace Memberships";
 const description =
-    "Webflow discontinued User Accounts (Memberships) on January 29, 2026. What to check now: logins, gates, User pages, redirects and Stripe, and how to replace memberships.";
+    "Webflow discontinued User Accounts (Memberships) on January 29, 2026. What to check now: logins, gates, redirects and Stripe, and how to replace it.";
 
 export const dynamic = "force-static";
 
@@ -196,7 +196,7 @@ export default function WebflowUserAccountsSunsetPage() {
                                 <tr><td className="p-3 font-semibold">Gates</td><td className="p-3">Existing gates may still restrict content on the published site</td><td className="p-3">Every formerly gated page, opened logged out on the live site</td></tr>
                                 <tr><td className="p-3 font-semibold">User pages</td><td className="p-3">Stay in the Pages panel; can&apos;t be deleted, only redirected</td><td className="p-3">A 301 redirect for each one (steps below)</td></tr>
                                 <tr><td className="p-3 font-semibold">Stripe</td><td className="p-3">Paid subscriptions (Webflow Ecommerce) stay in your Stripe account and subscribers keep being charged</td><td className="p-3">Each active subscriber against working access</td></tr>
-                                <tr><td className="p-3 font-semibold">APIs and webhooks</td><td className="p-3">Retired</td><td className="p-3">Every integration that read member data or received member events</td></tr>
+                                <tr><td className="p-3 font-semibold">APIs and webhooks</td><td className="p-3">No longer available</td><td className="p-3">Every integration that read member data or received member events</td></tr>
                             </tbody>
                         </table>
                     </div>

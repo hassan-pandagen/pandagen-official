@@ -369,7 +369,7 @@ export default function AiBuiltWebsiteChecklistPage() {
                             Ask a founder about your site <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                         </Link>
                     </section>
-                    <p className="text-sm text-stone-500 leading-relaxed">Method: vendor and provider documentation (rechecked 19 December 2026), this repository&apos;s form code and a dated internal operations audit. We did not run a controlled comparison across the seven builders or measure their failure rates. The check record is a reusable template, not a claim that these tests have been completed on your site. <Link href="/editorial-policy" className={linkClass}>How we publish and correct information</Link>.</p>
+                    <p className="text-sm text-stone-500 leading-relaxed">Method: vendor and provider documentation, this repository&apos;s form code and a dated internal operations audit. We did not run a controlled comparison across the seven builders or measure their failure rates. The check record is a reusable template, not a claim that these tests have been completed on your site. <Link href="/editorial-policy" className={linkClass}>How we publish and correct information</Link>.</p>
                     <div className="mt-12 pt-8 border-t border-stone-200"><TopicUpLink postId={postId} /></div>
                     <RelatedPosts currentPostId={postId} />
                 </article>

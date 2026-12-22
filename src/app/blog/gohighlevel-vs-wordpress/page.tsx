@@ -304,8 +304,7 @@ export default function GoHighLevelVsWordPressPage() {
                         </table>
                     </div>
                     <BlogText>
-                        Every row comes from the vendor&apos;s own pricing page or help center, re-checked on December 22,
-                        2026. HighLevel changes its builder often, so open the linked article before you rely on a row for
+                        Every row comes from the vendor&apos;s own pricing page or help center. HighLevel changes its builder often, so open the linked article before you rely on a row for
                         a client.
                     </BlogText>
 
@@ -565,8 +564,8 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogHeader id="cancel">What happens to a HighLevel site if you stop paying?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            A HighLevel builder site goes with the subscription. HighLevel&apos;s cancellation article,
-                            checked December 22, 2026, says that after you cancel, &ldquo;All funnels and related data will no longer be accessible,&rdquo;
+                            A HighLevel builder site goes with the subscription. HighLevel&apos;s cancellation article
+                            says that after you cancel, &ldquo;All funnels and related data will no longer be accessible,&rdquo;
                             and that it keeps cancelled account data for 90 days, during which you can reactivate. After 90
                             days the data is deleted and &ldquo;cannot be recovered.&rdquo;
                         </BlogText>
