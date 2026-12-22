@@ -290,7 +290,6 @@ export default function CustomWebsite5000Page() {
                                 <tr><th scope="col" className="p-4">What the page says</th><th scope="col" className="p-4">Pages out of 22</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold">---</th><td className="p-4 align-top">---</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">A price</th><td className="p-4 align-top">21</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Who owns the site</th><td className="p-4 align-top">9</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">How long support lasts after launch</th><td className="p-4 align-top">6</td></tr>

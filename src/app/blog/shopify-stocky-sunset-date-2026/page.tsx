@@ -141,9 +141,9 @@ export default function ShopifyStockySunsetPage() {
                             Shopify Stocky Sunset: <span className="italic text-cognac">What to Do Now, and What to Use Instead</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Shopify has shut down Stocky, its inventory app. It stopped managing stock on August 31, 2026,
+                            Shopify has finished sunsetting Stocky, its inventory app. It stopped managing stock on August 31, 2026,
                             and you can&apos;t reinstall it. If yours still opens, copy your suppliers and export your purchase
-                            orders and stock counts today, because the read-only access Shopify promised was only guaranteed until November 29. Then
+                            orders and stock counts today, because Shopify only promised read-only access until November 29. Then
                             move to the inventory tools built into Shopify, or to another inventory app if those miss
                             something you need.
                         </p>
@@ -186,7 +186,7 @@ export default function ShopifyStockySunsetPage() {
                         <li><strong>List what was on order on August 31.</strong> Note what has arrived, and enter the rest as new purchase orders in Shopify.</li>
                     </ol>
                     <BlogText>
-                        Do this before you choose a replacement. The exports are for your own records, because Shopify can&apos;t import old purchase orders. Lost supplier records can&apos;t be recovered.
+                        Do this before you choose a replacement. The exports are for your own records, because Shopify can&apos;t import old purchase orders. Nobody can recover supplier records you lose.
                     </BlogText>
 
                     <BlogHeader id="migrate">How to migrate from Stocky to Shopify</BlogHeader>
@@ -204,7 +204,7 @@ export default function ShopifyStockySunsetPage() {
 
                     <BlogHeader id="what-stops">What Shopify can and can&apos;t do in place of Stocky</BlogHeader>
                     <BlogText>
-                        Shopify&apos;s inventory tools are built into the admin, so there&apos;s no extra app to buy. They cover transfers, purchase orders, stock counts and adjustments. The gaps below come from <a href="https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify&apos;s own guide</a>, read on December 23, 2026.
+                        Shopify puts its inventory tools in the admin, so there&apos;s no extra app to buy. They cover transfers, purchase orders, stock counts and adjustments. The gaps below come from <a href="https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify&apos;s own guide</a>, read on December 23, 2026.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">

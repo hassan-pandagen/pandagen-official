@@ -179,7 +179,7 @@ export default function WooCommerceTooSlowPage() {
 
                     <BlogHeader id="start-here">Start with the part that&apos;s slow</BlogHeader>
                     <BlogText>
-                        Find your row, try the first check, then read that section. Each of these has a different cause, so one plugin rarely fixes them all.
+                        Most WooCommerce performance issues show up in one place first. Find your row, try the first check, then read that section. Each of these has a different cause, so one plugin rarely fixes them all.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -211,6 +211,8 @@ export default function WooCommerceTooSlowPage() {
                         Which request you see depends on where the button is. On shop and category pages, the
                         &ldquo;Enable AJAX add to cart buttons on archives&rdquo; setting, on by default, sends the{" "}
                         <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax=add_to_cart</code> request above.
+                    </BlogText>
+                    <BlogText>
                         On a single product page in a classic theme, the default template submits the product form
                         instead, so the shopper waits for the whole product page to be rebuilt on the server. If
                         &ldquo;Redirect to the cart page after successful addition&rdquo; is ticked under{" "}
@@ -250,12 +252,18 @@ export default function WooCommerceTooSlowPage() {
                     <BlogText>
                         The recalculation request looks different depending on which checkout you run. Since WooCommerce
                         8.3, released in November 2023, new stores get the block-based Cart and Checkout by default,
-                        while stores that updated from an earlier version kept the classic shortcode checkout. On the
+                        while stores that updated from an earlier version kept the classic shortcode checkout.
+                    </BlogText>
+                    <BlogText>
+                        On the
                         classic checkout, typing in an address field queues a{" "}
                         <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax=update_order_review</code> request
                         one second after the last keystroke, and changing the shipping method sends it straight away.
                         Each one recalculates shipping, then totals, then rebuilds the order summary and payment section
-                        on the server. On the block checkout, address changes go to the Store API&apos;s{" "}
+                        on the server.
+                    </BlogText>
+                    <BlogText>
+                        On the block checkout, address changes go to the Store API&apos;s{" "}
                         <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">cart/update-customer</code> endpoint
                         inside a batch request, a new shipping method sends another Store API request, and both return
                         the whole cart. Changing the payment method doesn&apos;t send a request on its own. Sources,
@@ -270,8 +278,11 @@ export default function WooCommerceTooSlowPage() {
                         the rates it calculates in the customer&apos;s session, keyed to the items and the destination,
                         so it recalculates only when one of those changes. A live-rate extension that asks a carrier for
                         prices makes that call during the recalculation, and the data flow guide lists courier rates
-                        and payment APIs among the data that can only come from the server. Check that shipping{" "}
-                        <strong>Debug mode</strong> is off on a live store: WooCommerce&apos;s own setting text says it
+                        and payment APIs among the data that can only come from the server.
+                    </BlogText>
+                    <BlogText>
+                        Check that shipping{" "}
+                        <strong>Debug mode</strong> is off on a live store. WooCommerce&apos;s own setting text says it
                         bypasses the shipping rate cache, so every recalculation starts from scratch. The caching and the
                         setting are both in{" "}
                         <a href="https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/class-wc-shipping.php" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>WooCommerce&apos;s shipping code</a>.
@@ -335,7 +346,10 @@ export default function WooCommerceTooSlowPage() {
                     <BlogText>
                         On December 7, 2026 we built a WooCommerce test store and timed the requests above, changing one
                         setting at a time. It ran WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.3, MariaDB 10.11 and the
-                        Storefront theme in Docker on one laptop, with a guest buyer paying by Cash on delivery. Each
+                        Storefront theme in Docker on one laptop, with a guest buyer paying by Cash on delivery.
+                    </BlogText>
+                    <BlogText>
+                        Each
                         figure is the median of 15 runs, with the fastest and slowest run in brackets. A laptop has no
                         network delay and no other traffic, so a hosted store&apos;s times will be higher. The finding
                         is the difference between settings, not the raw speed. The{" "}
@@ -401,7 +415,10 @@ export default function WooCommerceTooSlowPage() {
                         <strong>HPOS compatibility sync was the largest cost.</strong> With sync on, WooCommerce writes
                         every order to both the HPOS tables and the old posts tables, and placing an order took about
                         330 ms longer with one item and about 280 ms longer with ten. If your store moved to HPOS
-                        and sync is still on, that extra write happens on every order until you turn it off. The legacy
+                        and sync is still on, that extra write happens on every order until you turn it off.
+                    </BlogText>
+                    <BlogText>
+                        The legacy
                         row is a store that hasn&apos;t switched yet: the old posts tables are in charge and sync copies
                         each order to HPOS. It sat between the two HPOS results; the test shows that, not why.
                     </BlogText>
@@ -471,7 +488,10 @@ export default function WooCommerceTooSlowPage() {
                         Two of them are easy to miss.
                     </BlogText>
                     <BlogText>
-                        <strong>The cart script.</strong> Many themes put a small cart in the header of every page. Where they do, WooCommerce also loads a script that asks the server for the latest cart, even on your About page, and page caching can&apos;t remove that request. Open a page with no cart on it, look in your browser&apos;s Network panel for <code className="rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-cart-fragments</code>, and if it&apos;s there ask your developer to limit it to shop pages. Since WooCommerce 7.8 it only loads where a cart is shown or another plugin asks for it.
+                        <strong>The cart script.</strong> Many themes put a small cart in the header of every page. Where they do, WooCommerce also loads a script that asks the server for the latest cart, even on your About page, and page caching can&apos;t remove that request.
+                    </BlogText>
+                    <BlogText>
+                        Open a page with no cart on it, look in your browser&apos;s Network panel for <code className="rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-cart-fragments</code>, and if it&apos;s there ask your developer to limit it to shop pages. Since WooCommerce 7.8 it only loads where a cart is shown or another plugin asks for it.
                     </BlogText>
                     <BlogText>
                         <strong>Product photos.</strong> WooCommerce makes smaller copies of each photo, but it doesn&apos;t limit the size of what you upload or convert it to a lighter format. Google measured <a href="https://developers.google.com/speed/webp/docs/webp_study" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WebP photos</a> at 25 to 34% smaller than JPEG at matched quality, so convert and resize before you upload, or use a plugin or CDN that does it.
@@ -545,7 +565,10 @@ export default function WooCommerceTooSlowPage() {
 
                     <BlogHeader id="terms">What we charge</BlogHeader>
                     <BlogText>
-                        Our websites start at $1,500, $3,500 and $5,000, paid 30 percent at the start and 70 percent at launch, and there&apos;s no minimum project size. You own the code at the end. Where we agree a speed target, your quote names the pages and the score, and each page has to pass three times on phone and desktop. It&apos;s a test score, so it doesn&apos;t guarantee rankings or sales. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> lists what each package includes.
+                        Our websites start at $1,500, $3,500 and $5,000, paid 30 percent at the start and 70 percent at launch, and there&apos;s no minimum project size. You own the code at the end.
+                    </BlogText>
+                    <BlogText>
+                        Where we agree a speed target, your quote names the pages and the score, and each page has to pass three times on phone and desktop. It&apos;s a test score, so it doesn&apos;t guarantee rankings or sales. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> lists what each package includes.
                     </BlogText>
 
 

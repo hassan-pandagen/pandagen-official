@@ -169,7 +169,7 @@ export default function WhatIsHeadlessCommercePage() {
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="what-is-headless-commerce" published="2026-03-14" readTime="11 min read" />
 
 
-                    <BlogHeader id="definition">Headless commerce in plain English</BlogHeader>
+                    <BlogHeader id="definition">Headless commerce definition, in plain English</BlogHeader>
                     <BlogText>
                         Think of a shop with a front window and a stockroom. In a standard store, one company supplies both, and you choose from its window designs. In a headless store you build your own window and keep the stockroom. &quot;Headless&quot; just means the front, the &quot;head&quot;, has been taken off.
                     </BlogText>
@@ -253,6 +253,8 @@ export default function WhatIsHeadlessCommercePage() {
                         20 headless storefronts (Shopify Hydrogen or Next.js) and 24 Shopify theme stores through PageSpeed
                         Insights. Google had real-user data for the home page itself on 16 headless and 20 theme stores; for
                         those, the median Largest Contentful Paint was 1.48 seconds for headless and 1.45 seconds for themes.
+                    </BlogText>
+                    <BlogText>
                         The lab test differed: headless home pages painted faster (3.5 s against 4.2 s) but scored lower
                         (62.5 against 72.5). They also shipped more of their own JavaScript, a likely reason, since the
                         Lighthouse score counts script work as well as paint time. On product pages the score gap was
@@ -292,7 +294,10 @@ export default function WhatIsHeadlessCommercePage() {
                         What this sample can&apos;t show: the stores came from &quot;best store&quot; and &quot;built with
                         Hydrogen&quot; showcase articles, so they lean toward larger, well-funded brands. Only 22 headless
                         stores qualified out of 676 domains we checked; 20 finished testing, and the other 2 failed when
-                        PageSpeed Insights timed out or the page returned an error. It compares different stores,
+                        PageSpeed Insights timed out or the page returned an error.
+                    </p>
+                    <p className="mt-2 mb-8 text-sm leading-relaxed text-stone-600">
+                        It compares different stores,
                         not one store before and after a rebuild, and product-page real-user data was mostly whole-site, so we
                         left it out. Stores are listed by ID only. Method and scripts are in{" "}
                         <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/headless-vs-theme-stores" className={linkClass}>the dataset folder</a>, and
@@ -351,7 +356,10 @@ export default function WhatIsHeadlessCommercePage() {
 
                     <h3 id="our-tiers" className="mb-3 mt-8 text-xl font-bold text-charcoal">What we charge for this work</h3>
                                         <BlogText>
-                        We quote headless stores individually. Tell us which parts of your store you want to keep and how customers search, sign in and pay. A build that includes custom search, accounts, checkout connections and a migration usually costs more than our standard website packages. For comparison, Starter begins at $1,500, Growth at $3,500 and Scale at $5,000. See the{" "}
+                        We quote headless stores individually. Tell us which parts of your store you want to keep and how customers search, sign in and pay. A build that includes custom search, accounts, checkout connections and a migration usually costs more than our standard website packages.
+                                        </BlogText>
+                                        <BlogText>
+                                            For comparison, Starter begins at $1,500, Growth at $3,500 and Scale at $5,000. See the{" "}
                         <Link href="/pricing" className={linkClass}>pricing page</Link>, and the line items that push a
                         project past a standard tier are set out in the{" "}
                         <Link href="/blog/website-rebuild-cost-2026" className={linkClass}>rebuild scoping guide</Link>.

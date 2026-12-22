@@ -153,14 +153,16 @@ export default function WordPressPluginSecurity2026Page() {
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             WordPress core is patched often, and its security releases install themselves on sites that
                             allow automatic background updates. Most of the risk sits in plugins, and in the gap between a
-                            fix being published and a site installing it. In the 2026 incidents logged below, attacks began
+                            fix being published and a site installing it.
+                        </p>
+                        <p className="text-lg leading-relaxed text-stone-600">
+                            In the 2026 incidents logged below, attacks began
                             0 to 24 days after the fix or warning went public, and within six days in four of the five
                             with a known attack date. The latest is WP Rocket, attacked from 25 November. If you use it, update to 3.24.2 or later.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Last checked 22 December 2026: WordPress and PHP release pages, the miniOrange plugin&apos;s WordPress.org
-                            listing and the WP Rocket reports. The older incidents&apos; reports were read when they happened,
-                            between August and October 2026, and are linked in each section.
+                            listing and the WP Rocket reports. We read the older incidents&apos; reports when they happened, between August and October 2026, and each section links to them.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -315,7 +317,10 @@ export default function WordPressPluginSecurity2026Page() {
                         malware. According to{" "}
                         <a href="https://rankmath.com/kb/pro-3-0-123-security-incident/" target="_blank" rel="noopener noreferrer" className={sourceLink}>Rank Math&apos;s security advisory</a>,
                         the affected files reached users who downloaded or updated between 15 October 2026 at 20:02 UTC
-                        and 16 October at 07:12 UTC. Rank Math removed them and released a clean version, 3.0.124. The
+                        and 16 October at 07:12 UTC.
+                    </BlogText>
+                    <BlogText>
+                        Rank Math removed them and released a clean version, 3.0.124. The
                         free Rank Math SEO plugin on WordPress.org was not affected. Wordfence published{" "}
                         <a href="https://nvd.nist.gov/vuln/detail/cve-2026-111862" target="_blank" rel="noopener noreferrer" className={sourceLink}>CVE-2026-111862</a>{" "}
                         for it on 19 October, scored CVSS 9.8, and describes it as a supply-chain compromise, meaning the malware came inside the plugin download itself.
@@ -324,7 +329,10 @@ export default function WordPressPluginSecurity2026Page() {
                         This is a different failure from the summer cases. There, the risk was a published fix that
                         hadn&apos;t been applied. Here, the risk was in the package being delivered: copies obtained during
                         an eleven-hour window carried the malware. Updating promptly is still the right default; this
-                        case is about knowing what you installed and when. Version 3.0.123 had been out since 7 October, so the
+                        case is about knowing what you installed and when.
+                    </BlogText>
+                    <BlogText>
+                        Version 3.0.123 had been out since 7 October, so the
                         files appear to have been swapped after release. Rank Math hasn&apos;t said how that happened, or
                         how many sites received them beyond &ldquo;a limited number of users&rdquo;. Its{" "}
                         <a href="https://rankmath.com/changelog/" target="_blank" rel="noopener noreferrer" className={sourceLink}>changelog</a>{" "}
@@ -357,7 +365,7 @@ export default function WordPressPluginSecurity2026Page() {
 
                     <BlogHeader id="what-happened">The miniOrange login plugin: scanners said safe</BlogHeader>
                     <BlogText>
-                        This plugin lets staff sign in to WordPress with a company account (SAML single sign-on). Two flaws in it were attacked in August 2026. The main one, <a href="https://nvd.nist.gov/vuln/detail/cve-2026-15981" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CVE-2026-15981</a>, is scored 9.8 and let a stranger log in as anyone, including an administrator. The other, <a href="https://nvd.nist.gov/vuln/detail/cve-2026-61979" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CVE-2026-61979</a>, is scored 8.1 on its record, though Patchstack&apos;s article calls both 9.8.
+                        This plugin lets staff sign in to WordPress with a company account (SAML single sign-on). Attackers used two flaws in it in August 2026. The main one, <a href="https://nvd.nist.gov/vuln/detail/cve-2026-15981" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CVE-2026-15981</a>, is scored 9.8 and let a stranger log in as anyone, including an administrator. The other, <a href="https://nvd.nist.gov/vuln/detail/cve-2026-61979" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CVE-2026-61979</a>, is scored 8.1 on its record, though Patchstack&apos;s article calls both 9.8.
                     </BlogText>
                     <BlogText>
                         <strong>How it worked:</strong> the plugin asks PHP whether a login signature is valid. PHP answers yes, no or &quot;error&quot;, and the plugin read &quot;error&quot; as yes. An attacker only had to send a signature broken enough to cause the error.
@@ -374,7 +382,7 @@ export default function WordPressPluginSecurity2026Page() {
                         <li>Find your edition as well as your version. Each edition has its own numbers.</li>
                         <li>On the free edition, run 5.4.7 or later. Version 5.4.5 fixed the two flaws above, and 5.4.7 fixed a third, <a href="https://nvd.nist.gov/vuln/detail/cve-2026-19842" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CVE-2026-19842</a>. The current release is 6.4.1, from 14 December 2026.</li>
                         <li>On a paid edition, compare your version with the list in Patchstack&apos;s article. You may have to upload the fixed version by hand.</li>
-                        <li>Look for administrator accounts and logins you don&apos;t recognise, because attacks began before the paid editions were named.</li>
+                        <li>Look for administrator accounts and logins you don&apos;t recognise, because attacks began before anyone named the paid editions.</li>
                         <li>If you also use miniOrange&apos;s OAuth plugin, check that too. <a href="https://nvd.nist.gov/vuln/detail/cve-2026-57807" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CVE-2026-57807</a> affects it up to 38.5.8.</li>
                     </ul>
 
@@ -387,7 +395,10 @@ export default function WordPressPluginSecurity2026Page() {
                         released fixed versions the same day: PHP 8.5.12, 8.4.27, 8.3.36 and 8.2.35. According to{" "}
                         <a href="https://www.php.net/archive/2026.php" target="_blank" rel="noopener noreferrer" className={sourceLink}>PHP&apos;s announcement</a>,
                         together they can let an attacker run code on a server without logging in, and both are rated
-                        9.2 (Critical). Because the flaws are in PHP and not in a plugin, they apply to any site whose
+                        9.2 (Critical).
+                    </BlogText>
+                    <BlogText>
+                        Because the flaws are in PHP and not in a plugin, they apply to any site whose
                         server runs an unpatched version, WordPress or not. PHP names Apache&apos;s mod_php setup as the
                         highest-risk configuration.
                     </BlogText>
@@ -395,8 +406,10 @@ export default function WordPressPluginSecurity2026Page() {
                         The{" "}
                         <a href="https://www.nsw.gov.au/ministerial-releases/update-on-php-response" target="_blank" rel="noopener noreferrer" className={sourceLink}>NSW Government said</a>{" "}
                         on 22 October that it had temporarily taken some of its websites offline while patches were
-                        applied, and that no agency had reported an information breach. Exploitation attempts have been
-                        seen. On 22 October,{" "}
+                        applied, and that no agency had reported an information breach. Attackers have tried.
+                    </BlogText>
+                    <BlogText>
+                        On 22 October,{" "}
                         <a href="https://www.bankinfosecurity.com/waiting-for-php2shell-onslaught-as-pocs-proliferate-a-33190" target="_blank" rel="noopener noreferrer" className={sourceLink}>Sophos reported</a>{" "}
                         that the attempts it had observed were unsuccessful. Canada&apos;s{" "}
                         <a href="https://www.cyber.gc.ca/en/alerts-advisories/al26-026-critical-vulnerabilities-impacting-php-cve-2026-109618-cve-2026-109619" target="_blank" rel="noopener noreferrer" className={sourceLink}>Cyber Centre alert</a>{" "}
@@ -420,7 +433,10 @@ export default function WordPressPluginSecurity2026Page() {
                         A site that doesn&apos;t run PHP, such as a Next.js site on Vercel, isn&apos;t exposed to these two
                         flaws.{" "}
                         <a href="https://vercel.com/kb/bulletin/php2shell-security-bulletin" target="_blank" rel="noopener noreferrer" className={sourceLink}>Vercel&apos;s bulletin</a>{" "}
-                        limits its PHP2Shell guidance to PHP functions and PHP backends behind Vercel. That isn&apos;t the
+                        limits its PHP2Shell guidance to PHP functions and PHP backends behind Vercel.
+                    </BlogText>
+                    <BlogText>
+                        That isn&apos;t the
                         same as being safe. A headless setup that keeps WordPress as its backend still runs PHP there,
                         and the Next.js flaw described in the next section needed patching too. Whatever the stack, someone has to be
                         watching for advisories like this one and acting on them.
@@ -429,7 +445,7 @@ export default function WordPressPluginSecurity2026Page() {
 
                     <BlogHeader id="short-answer">Is WordPress less secure than a custom-coded site?</BlogHeader>
                     <BlogText>
-                        Not by itself. Any software gets flaws, and what protects you is how fast the fix reaches your site. WordPress sites carry more risk when they run many plugins from different authors, because each one has to be watched. A custom site has its own list of parts to watch.
+                        Not by itself. Any software gets flaws, and what protects you is how fast the fix reaches your site. WordPress sites carry more risk when they run many plugins from different authors, because someone has to watch each one. A custom site has its own list of parts to watch.
                     </BlogText>
                     <BlogText>
                         We build on both, and ours needed an urgent fix in the same month. On 25 August 2026 <a href="https://nextjs.org/blog/august-2026-security-release" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Next.js announced</a> a flaw in its image tool, scored 9.5, that affected this website. The announcement named the exact fixed versions, an automatic check flagged the problem, and one command installed the fix across the projects we maintain, live stores first.

@@ -247,7 +247,10 @@ export default function ShopifyAppCostsPage() {
                             Published entry-plan prices for the apps Shopify stores most often run go from $0 to about
                             $150 a month each: Gorgias Starter $10, Judge.me Awesome $15, Smile Essential $15, Okendo Essential $19, PageFly
                             Builder $24, Vitals Starter $29.99, Loox Convert $49.99, and Recharge Starter $149 plus
-                            1.5% and 20&cent; per transaction. Every figure comes from the vendor&apos;s own Shopify App
+                            1.5% and 20&cent; per transaction.
+                        </p>
+                        <p className="text-lg leading-relaxed text-stone-600">
+                            Every figure comes from the vendor&apos;s own Shopify App
                             Store listing or pricing page, last checked December 5, 2026, and each is linked in the table below.
                             To total your own stack, use the{" "}
                             <a href="#app-bill-calculator" className={sourceLinkClass}>app bill calculator</a>.
@@ -345,7 +348,10 @@ export default function ShopifyAppCostsPage() {
                         The subscription app is the largest line, and much of it is
                         the percentage: {usd(RECHARGE_VARIABLE)} of Recharge&apos;s {usd(RECHARGE_TOTAL)} comes from the{" "}
                         {amount(RECHARGE, "starterPercent")}% and {Math.round(amount(RECHARGE, "starterPerTransaction") * 100)}&cent; per renewal, so that line grows every time subscription sales do while the others
-                        stay flat. Because this store uses Shopify Payments, Shopify charges it no additional
+                        stay flat.
+                    </BlogText>
+                    <BlogText>
+                        Because this store uses Shopify Payments, Shopify charges it no additional
                         third-party transaction fee. Card processing fees still apply either way. Run the same store on a
                         third-party gateway on the Basic plan and Shopify adds {THIRD_PARTY_FEE_BASIC}% of{" "}
                         {money(STORE.sales)}, another {usd(STORE.sales * THIRD_PARTY_FEE_BASIC / 100)} a month, before the gateway&apos;s own fee.
@@ -367,7 +373,10 @@ export default function ShopifyAppCostsPage() {
                         published plan that fits. A plan sold at a starting price, such as Yotpo&apos;s or PageFly
                         Builder, is marked, because the vendor doesn&apos;t publish the steps. Attentive and the largest
                         Klaviyo, Okendo and Vitals tiers have no published price, so they stay out of the total until you
-                        type in what you pay. Then compare the result with your real Shopify bill.
+                        type in what you pay.
+                    </BlogText>
+                    <BlogText>
+                        Then compare the result with your real Shopify bill.
                     </BlogText>
 
 
@@ -408,7 +417,10 @@ export default function ShopifyAppCostsPage() {
                         <BlogText>
                             It depends on which kind of app you mean. A mobile app for your store, made with a builder
                             such as Shopney, Tapcart or Appmaker, costs {money(SHOPNEY_ENTRY)} to {money(APPMAKER_ENTRY)} a month on each
-                            builder&apos;s entry plan, plus {money(APPLE_YEAR)} a year to Apple and {money(GOOGLE_ONCE)} once to Google Play. A
+                            builder&apos;s entry plan, plus {money(APPLE_YEAR)} a year to Apple and {money(GOOGLE_ONCE)} once to Google Play.
+                        </BlogText>
+                        <BlogText>
+                            A
                             custom app for your own store doesn&apos;t need Shopify&apos;s App Store registration, so what you
                             pay is the development. An app you sell to other stores costs {money(APP_STORE_REGISTRATION)} once to register,
                             and you keep all of your first $1,000,000 in app revenue.
@@ -472,7 +484,10 @@ export default function ShopifyAppCostsPage() {
                             Shopify apps charge in one of six ways: a free plan, a flat monthly or yearly fee, usage-based
                             pricing, a flat fee plus usage, a fee plus a share of each transaction, or a one-time purchase.
                             Shopify requires App Store apps to use its billing, so app charges normally land on your
-                            Shopify invoice, although some vendors also bill for their own services outside Shopify. Each
+                            Shopify invoice, although some vendors also bill for their own services outside Shopify.
+                        </BlogText>
+                        <BlogText>
+                            Each
                             app runs its own 30-day billing cycle, and Shopify adds what it owes to your next 30-day
                             Shopify bill, so a usage charge from one app cycle can be split across two Shopify bills.
                             Browsing the App Store is free and many apps are free to install. What you pay depends on the
@@ -513,7 +528,7 @@ export default function ShopifyAppCostsPage() {
 
 
 
-                    <BlogHeader id="cut-your-app-bill">How to check and cut your app bill</BlogHeader>
+                    <BlogHeader id="cut-your-app-bill">How to reduce your Shopify app bill</BlogHeader>
                     <BlogText>
                         Work from what you were charged, because older, yearly or discounted plans often differ from the prices listed today.
                     </BlogText>

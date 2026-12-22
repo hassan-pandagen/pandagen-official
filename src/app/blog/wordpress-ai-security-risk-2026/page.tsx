@@ -160,8 +160,7 @@ export default function WordPressAiSecurityRiskPage() {
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Yes, if you keep the AI plugin updated, turn on only the features you use, and give the AI
-                            the lowest level of access that does the job. The risk is real: 16 security flaws in the AI
-                            Engine plugin were published between October 9 and December 10, 2026. Version 3.9.9 or later
+                            the lowest level of access that does the job. The risk is real: researchers published 16 security flaws in the AI Engine plugin between October 9 and December 10, 2026. Version 3.9.9 or later
                             has all the fixes.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
@@ -228,7 +227,7 @@ export default function WordPressAiSecurityRiskPage() {
                         The newest, <a href="https://www.cve.org/CVERecord?id=CVE-2026-141386" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CVE-2026-141386</a>, let anyone with an editor login read and delete files in the site&apos;s OpenAI account. That&apos;s a good reason to give the website its own AI key.
                     </BlogText>
                     <BlogText>
-                        These are flaws that were found and fixed. They aren&apos;t a count of hacked sites. The list and the script that counts it are in <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/ai-engine-advisories-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac underline">our public dataset</a>.
+                        Researchers found these flaws and the makers fixed them. They aren&apos;t a count of hacked sites. The list and the script that counts it are in <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/ai-engine-advisories-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac underline">our public dataset</a>.
                     </BlogText>
                     <h3 id="older-advisories" className="mt-8 mb-3 text-xl font-bold text-charcoal">Older AI Engine flaws to know about</h3>
                     <BlogText>
@@ -291,7 +290,7 @@ export default function WordPressAiSecurityRiskPage() {
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Find out which company receives it and how long it&apos;s kept.</li>
-                        <li>Check whether your account&apos;s data can be used to train the AI, and turn that off if you can.</li>
+                        <li>Check whether the AI company can train on your account&apos;s data, and turn that off if you can.</li>
                         <li>Tell visitors they&apos;re talking to an AI and what happens to their messages.</li>
                         <li>Don&apos;t connect health, payment or staff records just because the plugin makes it easy. Ask a lawyer who knows your industry first.</li>
                     </ul>
@@ -313,7 +312,7 @@ export default function WordPressAiSecurityRiskPage() {
                         <li>Put the site in maintenance mode, and turn off the AI connection and its keys.</li>
                         <li>Save a full copy of the files and the database before you clean anything.</li>
                         <li>Check for administrators you don&apos;t recognise, changed files and scheduled tasks you didn&apos;t add.</li>
-                        <li>Restore from a backup made before the first sign of trouble. The newest backup may already be infected.</li>
+                        <li>Restore from a backup made before the first sign of trouble. The newest backup may already carry the infection.</li>
                         <li>Update everything, then change every password and key.</li>
                         <li>Get professional help if customer data may be involved. You may have to tell people by law.</li>
                     </ol>

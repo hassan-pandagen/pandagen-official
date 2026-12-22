@@ -321,7 +321,7 @@ export default function CloudflareEmDashPage() {
                         <li>How do we get our content out again?</li>
                     </ol>
 
-                        <BlogHeader id="import-test">Moving from WordPress to EmDash: what we lost in a test</BlogHeader>
+                        <BlogHeader id="import-test">Migrating from WordPress to EmDash: what we lost in a test</BlogHeader>
 
                         <div data-speakable="true">
                             <BlogText>
@@ -360,7 +360,10 @@ export default function CloudflareEmDashPage() {
                         <BlogText>
                             On a real migration, those gaps are the work. Menus have to be rebuilt, every nested address
                             needs a decision about where it lands, the 86 raw HTML blocks need checking by hand, and the
-                            old internal links need rewriting. EmDash&apos;s docs say the admin import rewrites URLs and that
+                            old internal links need rewriting.
+                        </BlogText>
+                        <BlogText>
+                            EmDash&apos;s docs say the admin import rewrites URLs and that
                             comments and menus come across with the EmDash Exporter plugin, version 1.2.0 or later, so the
                             route you pick changes the list. The docs also cap an uploaded export file at 256 MB. The importer did write a redirect for all 79 old addresses.
                         </BlogText>

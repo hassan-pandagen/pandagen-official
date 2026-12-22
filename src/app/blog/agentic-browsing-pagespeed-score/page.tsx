@@ -176,7 +176,7 @@ export default function AgenticBrowsingPage() {
                         <ul className="space-y-2 text-sm text-stone-700">
                             <li className="flex items-start gap-2"><Sparkles className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> Fix button names and form labels first. That&apos;s the accessibility tree check, the usual failure: 17 of the 30 live sites we tested failed it. The same fix helps people who use screen readers.</li>
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Then check that the page doesn&apos;t jump while it loads, and that your llms.txt file, if you have one, follows the format.</li>
-                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> Your score may be out of 2 or 4 instead. Without an llms.txt file, that check is skipped. Half the sites we tested were scored out of two.</li>
+                            <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> Your score may be out of 2 or 4 instead. Without an llms.txt file, PageSpeed skips that check. Half the sites we tested got a score out of two.</li>
                             <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> You can ignore anything marked &ldquo;not applicable&rdquo;. It doesn&apos;t count against you.</li>
                         </ul>
                     </div>
@@ -249,7 +249,7 @@ export default function AgenticBrowsingPage() {
                     </div>
 
                     <BlogText>
-                        The accessibility tree is where sites fail: 17 of the 30, against 5 that failed layout shift. 12 passed everything they were scored on. Half the sites were scored on two checks, ten on three and five on four.
+                        The accessibility tree is where sites fail: 17 of the 30, against 5 that failed layout shift. 12 passed everything they were scored on. Half the sites had two checks that applied, ten had three and five had four.
                     </BlogText>
                     <BlogText>
                         We ran the same 30 sites on 30 November. Every accessibility result was the same. Layout shift changed on five sites, so run that one more than once before you act on it.
@@ -305,7 +305,10 @@ export default function AgenticBrowsingPage() {
                     <BlogText>
                         This fails when a control has no accessible name, a form field has no label, or ARIA is used
                         wrongly. The fix is ordinary semantic HTML: real buttons and links, labelled form fields and
-                        alt text that describes the image. There&apos;s no AI-specific markup to add. A page-builder
+                        alt text that describes the image. There&apos;s no AI-specific markup to add.
+                    </BlogText>
+                    <BlogText>
+                        A page-builder
                         site can fail because the builder outputs nested divs with click handlers where buttons and
                         links should be, so the fix is sometimes the template, not the page.
                     </BlogText>
@@ -320,7 +323,7 @@ export default function AgenticBrowsingPage() {
 
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">llms.txt follows recommendations</h3>
                     <BlogText>
-                        This is a voluntary text file that summarises your site for AI tools. If you don&apos;t have one, the check is skipped. If you have one that breaks the format, it fails: 2 of the 15 sites with a scored file did. A pass only proves the format is right. It doesn&apos;t show that any assistant reads the file, and Google says Search doesn&apos;t use it. Our <Link href="/blog/what-is-llms-txt" className="text-cognac hover:underline font-medium">llms.txt guide</Link> covers the format.
+                        This is a voluntary text file that summarises your site for AI tools. If you don&apos;t have one, PageSpeed skips the check. If you have one that breaks the format, it fails: 2 of the 15 sites with a scored file did. A pass only proves the format is right. It doesn&apos;t show that any assistant reads the file, and Google says Search doesn&apos;t use it. Our <Link href="/blog/what-is-llms-txt" className="text-cognac hover:underline font-medium">llms.txt guide</Link> covers the format.
                     </BlogText>
 
                     <BlogHeader id="check-yours">How to audit your own site</BlogHeader>
@@ -359,7 +362,10 @@ export default function AgenticBrowsingPage() {
                     <BlogText>
                         A Step Above Medical is a school that teaches phlebotomy and IV therapy classes. It ran on
                         WordPress until October 2026, and the old site passed one of the two checks that applied to
-                        it, 1/2, because it had no llms.txt file to score. We rebuilt it with Next.js, a content editor and a booking system, and it went live
+                        it, 1/2, because it had no llms.txt file to score.
+                    </BlogText>
+                    <BlogText>
+                        We rebuilt it with Next.js, a content editor and a booking system, and it went live
                         on 20 October 2026. The full project is in the{" "}
                         <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">A Step Above Medical case study</Link>.
                     </BlogText>
@@ -386,7 +392,7 @@ export default function AgenticBrowsingPage() {
 
                     <BlogHeader id="what-is-webmcp">What is WebMCP, and why is it &ldquo;not applicable&rdquo;?</BlogHeader>
                     <BlogText>
-                        WebMCP is a proposed browser feature that lets a site offer ready-made actions to an AI assistant, such as "book a class", so it doesn&apos;t have to guess from the page. It&apos;s still a trial: sites have to register with Chrome to use it. If you haven&apos;t, the three WebMCP checks are skipped and don&apos;t lower your score.
+                        WebMCP is a proposed browser feature that lets a site offer ready-made actions to an AI assistant, such as "book a class", so it doesn&apos;t have to guess from the page. It&apos;s still a trial: sites have to register with Chrome to use it. If you haven&apos;t, PageSpeed skips the three WebMCP checks and your score doesn&apos;t drop.
                     </BlogText>
                     <BlogText>
                         Leave it alone unless you know which assistant and which task you&apos;d build it for. It isn&apos;t the same as the Model Context Protocol (MCP), which connects AI apps to outside tools. Our <Link href="/blog/aeo-web-performance-glossary" className="text-cognac hover:underline font-medium">AEO and web performance glossary</Link> defines the other terms used here.

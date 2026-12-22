@@ -127,7 +127,7 @@ export default function BuildVsBuySoftware2026Page() {
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
                             For most small teams, a ready-made CRM is cheaper. Ten people cost about $10,700 over three years
                             on HighLevel, $33,900 on HubSpot Professional and $36,000 on Salesforce Pro Suite. A custom
-                            CRM from us starts at $10,000, plus upkeep. Build one when your team works around the tool
+                            CRM from us starts at $10,000, plus hosting, updates and fixes. Build one when your team works around the tool
                             every day, not only to save on the monthly fee.
                         </p>
                         <BlogAuthor
@@ -149,6 +149,9 @@ export default function BuildVsBuySoftware2026Page() {
                 <article className="max-w-3xl mx-auto bg-white rounded-2xl border border-stone-200 shadow-xs px-8 py-10 md:px-14">
 
                     <BlogHeader id="crm-example">What does each one cost for ten people?</BlogHeader>
+                    <BlogText>
+                        Over three years, ten people cost $10,692 on HighLevel, $33,900 on HubSpot Professional and $36,000 on Salesforce Pro Suite. A custom CRM at our starting price costs $28,000 with our care plan.
+                    </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
@@ -164,7 +167,7 @@ export default function BuildVsBuySoftware2026Page() {
                         </table>
                     </div>
                     <BlogText>
-                        These are list prices. We read <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Salesforce</a> and <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel</a> on December 23, 2026, and <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HubSpot</a> on December 15. They leave out add-ons, texts, calls, extra contacts and setup help. HubSpot and Salesforce charge this only if you sign for a year. The $20,000 row keeps the $500 care plan so you can compare, though a larger system can cost more to look after.
+                        These are list prices. We read <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Salesforce</a> and <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel</a> on December 23, 2026, and <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HubSpot</a> on December 15. They leave out add-ons, texts, calls, extra contacts and setup help. HubSpot and Salesforce give these prices only if you sign for a year, and prices can change when you renew. The $20,000 row keeps the $500 care plan so you can compare, though a larger system can cost more to look after.
                     </BlogText>
                     <BlogText>
                         What the table shows:
@@ -173,17 +176,33 @@ export default function BuildVsBuySoftware2026Page() {
                         <li>If HighLevel does what you need, building your own won&apos;t save money.</li>
                         <li>Against HubSpot or Salesforce, a $10,000 build saves back what you spent in 20 to 25 months with ten people.</li>
                         <li>If the build costs $20,000, buying is cheaper over three years.</li>
-                        <li>With five people, HubSpot is $450 a month. That&apos;s less than the care plan alone, so building never pays back on cost.</li>
+                        <li>With five people, HubSpot costs $17,700 over three years and Salesforce $18,000, against $28,000 for our smallest build with the care plan. Building doesn&apos;t pay back on cost.</li>
                     </ul>
                     <BlogText>
-                        Our custom systems start at $10,000. Larger ones cost more to build, and can cost more than $500 a month to look after. The care plan is optional. Without it, you pay the hosting and arrange your own updates.
+                        Our custom systems start at $10,000. The price goes up with the number of jobs the system does, the programs it connects to and the old data we have to move. Our larger builds take 3 to 6 weeks once you agree the scope, and the code and accounts are yours once you&apos;ve paid in full. Bigger systems can also cost more than $500 a month to look after. The care plan is optional. Without it, you pay the hosting and arrange your own updates.
                     </BlogText>
+                    <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Do the AI features cost extra?</h3>
+                    <BlogText>
+                        Often, yes, and the prices above leave that out. We read the vendors&apos; pages on December 23, 2026:
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>HubSpot Sales Hub Professional includes <a href="https://legal.hubspot.com/hubspot-product-and-services-catalog" target="_blank" rel="noopener noreferrer" className="text-cognac underline">3,000 HubSpot Credits a month</a>. Its customer service AI uses 50 for each conversation it resolves, so that covers 60 conversations. Extra credits cost 1 cent each if you turn on pay as you go.</li>
+                        <li>Salesforce&apos;s <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">pricing page</a> says you can add AI to its Core plan and above. Pro Suite sits below Core.</li>
+                        <li>HighLevel sells its <a href="https://help.gohighlevel.com/support/solutions/articles/155000003906-ai-employee-access-rebilling-and-reselling" target="_blank" rel="noopener noreferrer" className="text-cognac underline">AI Employee</a> separately, either by use or as a monthly plan.</li>
+                    </ul>
+                    <BlogText>
+                        A custom system pays the AI company by use too, so ask for that figure in either quote.
+                    </BlogText>
+
                     <h3 id="cheaper-plans" className="mt-8 mb-3 text-xl font-bold text-charcoal">Cheaper plans to check first</h3>
                     <BlogText>
                         Salesforce Starter is $25 a person a month. HubSpot Starter was listed from $7 a person on December 15, and HighLevel Starter is $97 for any number of users. If a small team needs contacts, reminders and a simple list of deals, try one of these before anything custom. HighLevel also <Link href="/blog/best-website-builder-for-gohighlevel-agencies#ghl-per-subaccount" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">charges some add-ons for each client account</Link>.
                     </BlogText>
 
                     <BlogHeader id="when-buy-wins">Build vs buy software: when should you buy?</BlogHeader>
+                    <BlogText>
+                        Buy when a product already does most of what you need. These are good signs:
+                    </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>The tool already does most of what you need.</li>
                         <li>You need it working this month.</li>
@@ -194,13 +213,16 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <h3 id="build-your-own" className="mt-8 mb-3 text-xl font-bold text-charcoal">What does building your own CRM mean?</h3>
                     <BlogText>
-                        A developer makes a private website where your team logs in, finds customers and moves each job along, using your own steps. You decide what it shows and who can see it. You also need somebody to host it, update it and fix it. Start by <Link href="/blog/how-to-document-business-workflows" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">writing down your steps</Link>.
+                        A developer makes a private website where your team logs in, finds customers and moves each job along, using your own steps. You decide what it shows and who can see it. This page is about paying a developer, not building one yourself. You also need somebody to host it, update it and fix it, so ask who does backups, who can see customer records and who steps in if your developer stops. Start by <Link href="/blog/how-to-document-business-workflows" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">writing down your steps</Link>.
                     </BlogText>
 
 
                     <BlogHeader id="by-situation">When is a custom CRM worth it?</BlogHeader>
+                    <BlogText>
+                        A custom CRM is worth it when the time your team loses working around a tool costs more than looking after your own system. Look for these:
+                    </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li>Your staff copy the same details between tools every day.</li>
+                        <li>Your staff copy the same details between tools every day, and the time adds up.</li>
                         <li>Your way of working doesn&apos;t fit any product you&apos;ve tried.</li>
                         <li>You pay for many users who only need one small part of the tool.</li>
                         <li>Bookings, payments, documents and customer records all have to live in one place.</li>
@@ -237,13 +259,14 @@ export default function BuildVsBuySoftware2026Page() {
                         If you&apos;d also avoid HubSpot&apos;s $1,500 onboarding fee, the example drops to about 21 months. If D is zero or less, building never pays back on cost.
                     </BlogText>
                     <BlogText>
-                        The same sum works for any software, not only a CRM. Now try a bad case. Double A, and see if you&apos;d still be happy. Moving your data and training your team also take time, whichever way you go.
+                        The same sum works for any software, not only a CRM. Now try a bad case. Double A, and see if you&apos;d still be happy. Moving your data and training your team take time with a bought tool too.
                     </BlogText>
                     <h3 id="collect-first" className="mt-8 mb-3 text-xl font-bold text-charcoal">What should you collect first?</h3>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li>Your last 12 months of invoices for the tool. The list price isn&apos;t what you pay.</li>
+                        <li>Your last 12 months of invoices for the tool. What you pay may not match the list price.</li>
                         <li>Your contract&apos;s end date and how much notice you must give.</li>
-                        <li>How many people really use it each week.</li>
+                        <li>Which AI features your plan includes, and which ones the vendor charges for by use.</li>
+                        <li>How many people really use it each week, and who they are.</li>
                         <li>The jobs it does, written down step by step. <Link href="/blog/how-to-document-business-workflows" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">This template</Link> helps.</li>
                     </ol>
                     <BlogText>
@@ -252,7 +275,7 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <BlogHeader id="school-booking-example">A real example: one school&apos;s booking system</BlogHeader>
                     <BlogText>
-                        A Step Above Medical teaches phlebotomy and IV therapy. Its old site had an enquiry form, and staff emailed each student a payment link. Ready-made class software can take bookings. The school also wanted certificates that go out only after an administrator approves them, and payments that copy into QuickBooks, all in one place. So we built it.
+                        A Step Above Medical teaches phlebotomy and IV therapy. Its old site had an enquiry form, and staff emailed each student a payment link. The school wanted certificates that go out only after an administrator approves them, and payments that copy into QuickBooks, all in one place. So we built it.
                     </BlogText>
                     <BlogText>
                         In the 30 days before launch, 7 bookings came through the website. In the first 30 days after, students made 37. The school also spent about 27% more on Google Ads, so the new system isn&apos;t the only reason. <Link href="/work/a-step-above-medical" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Read the case study</Link>, or <Link href="/blog/class-registration-software-vs-custom-booking-system" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">compare class registration tools</Link>.
@@ -263,7 +286,7 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <BlogHeader id="ai-caveat">Does AI make custom software cheaper?</BlogHeader>
                     <BlogText>
-                        It speeds up some of the coding. Someone still has to plan the work, test it, keep customer data safe and fix it next year. Ask any builder who reviews the code and who looks after it, whether AI wrote it or not.
+                        In our work it speeds up some of the coding. Someone still has to plan the work, test it, keep customer data safe and fix it next year. Ask any builder who reviews the code and who looks after it, whether AI wrote it or not.
                     </BlogText>
 
                     <BlogHeader id="saas-exit-test">How do you check you can leave a tool?</BlogHeader>
@@ -285,7 +308,6 @@ export default function BuildVsBuySoftware2026Page() {
                                 <tr><th scope="col" className="p-4">CRM</th><th scope="col" className="p-4">Contacts and deals</th><th scope="col" className="p-4">Notes</th><th scope="col" className="p-4">Files</th><th scope="col" className="p-4">Automations</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold">---</th><td className="p-4 align-top">---</td><td className="p-4 align-top">---</td><td className="p-4 align-top">---</td><td className="p-4 align-top">---</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><a href="https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel</a></th><td className="p-4 align-top">Yes</td><td className="p-4 align-top">Only the latest note, up to 255 characters</td><td className="p-4 align-top">Not stated</td><td className="p-4 align-top">Not stated</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><a href="https://knowledge.hubspot.com/import-and-export/export-records" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HubSpot</a></th><td className="p-4 align-top">Yes</td><td className="p-4 align-top">One contact at a time, or with a developer</td><td className="p-4 align-top">Not stated</td><td className="p-4 align-top"><a href="https://knowledge.hubspot.com/account-management/export-your-content-and-data" target="_blank" rel="noopener noreferrer" className="text-cognac underline">A spreadsheet and pictures</a> of them</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><a href="https://trailhead.salesforce.com/content/learn/modules/lex_implementation_data_management/lex_implementation_data_export" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Salesforce</a></th><td className="p-4 align-top">Yes, in one export of all data</td><td className="p-4 align-top">Not stated</td><td className="p-4 align-top">Yes, if you tick the box</td><td className="p-4 align-top">Not stated</td></tr>

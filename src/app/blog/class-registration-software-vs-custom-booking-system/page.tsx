@@ -68,7 +68,10 @@ export default function Page() {
   return <StackGuide id={id}>
     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
       <h2 className="mb-4 text-2xl font-bold text-charcoal">Short answer</h2>
-      <p>Class registration software lets students find a class, book a seat and pay online, and gives your staff the roster, reminders and, in some tools, the certification cards. For a CPR or first aid school with one course type, a ready-made CPR tool from {money(usd("cprenroll-pricing"))} a month plus a per-enrollment fee, or {money(usd("joincpr-price"))} a month flat, is usually enough. General booking tools start lower, from {money(usd("bookwhen-pricing"))} a month, but don&apos;t issue CPR cards. A custom system starts to pay off when booking, certificates, group bookings and bookkeeping spill across several tools.</p>
+      <p>Class registration software lets students find a class, book a seat and pay online, and gives your staff the roster, reminders and, in some tools, the certification cards. For a CPR or first aid school with one course type, a ready-made CPR tool from {money(usd("cprenroll-pricing"))} a month plus a per-enrollment fee, or {money(usd("joincpr-price"))} a month flat, is usually enough. General booking tools start lower, from {money(usd("bookwhen-pricing"))} a month, but don&apos;t issue CPR cards.
+      </p>
+      <p>
+          A custom system starts to pay off when booking, certificates, group bookings and bookkeeping spill across several tools.</p>
       <p>Below are the features to check and the ways vendors charge, followed by reviews of eight tools and a custom build in the same format, with prices checked on each vendor&apos;s own pricing page in {checked}.</p>
       <p><strong>Quick picks from the published plans:</strong></p>
       <ul>
@@ -88,7 +91,10 @@ export default function Page() {
     </nav>
 
     <h2 id="what-is">What class registration software is</h2>
-    <p>Class registration software is a cloud tool that publishes a training provider&apos;s class schedule, takes bookings and payments, and keeps the roster for each session. You&apos;ll also see it sold as class enrollment software, a class register or a class registration app. Training centers use it to replace enquiry forms, emailed payment links and spreadsheets. Some tools built for CPR and first aid, such as Enrollware, also connect to the certifying bodies for eCards. Others only keep the card numbers and expiry dates.</p>
+    <p>Class registration software is a cloud tool that publishes a training provider&apos;s class schedule, takes bookings and payments, and keeps the roster for each session. You&apos;ll also see it sold as class enrollment software, a class register or a class registration app. Training centers use it to replace enquiry forms, emailed payment links and spreadsheets.
+    </p>
+    <p>
+        Some tools built for CPR and first aid, such as Enrollware, also connect to the certifying bodies for eCards. Others only keep the card numbers and expiry dates.</p>
     <p>Most tools charge a monthly fee and host everything for you. You can be taking bookings within days, the vendor fixes the bugs, and nobody on your side needs to manage a database. For a school with one course type and one location, that is often all it needs.</p>
 
     <h2 id="features">Features to look for</h2>
@@ -147,7 +153,7 @@ export default function Page() {
       <><strong>Students leave your website to book.</strong> Your site becomes a brochure, and your ad and search tracking stops at the handoff, so you can&apos;t tell which advert filled a class.</>,
       <><strong>You still email payment links.</strong> Someone enquires, a staff member replies with a link, and the seat isn&apos;t held until they pay.</>,
       <><strong>Certificates are made by hand</strong> because your course or template isn&apos;t one the software supports.</>,
-      <><strong>Bookkeeping is typed twice.</strong> Payments and refunds live in one place and your accounts in another.</>,
+      <><strong>Someone types the bookkeeping twice.</strong> Payments and refunds live in one place and your accounts in another.</>,
       <><strong>An employer books six staff at once.</strong> Each person needs their own record and their own signed terms, and the software treats it as one sale.</>,
       <><strong>You teach in several cities</strong> and want a page for each that you can switch on and off.</>,
     ]} />
@@ -265,7 +271,7 @@ export default function Page() {
 
     <h3 id="custom">A custom booking system (PandaCodeGen)</h3>
     <p>A custom booking system is a website and staff portal made for one school&apos;s own courses, certificates and accounts. PandaCodeGen builds them, and this section describes the one we built for A Step Above Medical, a phlebotomy and IV therapy school.</p>
-    <p>Their old WordPress site ran on Divi, The Events Calendar, Event Tickets and Ninja Forms. A student filled in an enquiry form, and the team replied by email with a Stripe payment link. Certificates were made by hand.</p>
+    <p>Their old WordPress site ran on Divi, The Events Calendar, Event Tickets and Ninja Forms. A student filled in an enquiry form, and the team replied by email with a Stripe payment link. Staff made certificates by hand.</p>
     <p>We rebuilt the website and added a staff portal. It went live on 20 October 2026. {asam.firstMonthResult} {asam.adBudgetNote}</p>
     <p>The owner confirmed each row of this table on 21 October:</p>
     <GuideTable caption="A Step Above Medical before and after, owner-confirmed 21 October 2026" headers={["Job", "Before", "Now"]} rows={[
@@ -346,10 +352,16 @@ export default function Page() {
       ["CourseStorm Starter, paid yearly, 100 registrations a month", money(usd("coursestorm-pricing")), money(usd("coursestorm-pricing") * 36 + reg100)],
       ["Regpack Growing, billed annually", money(usd("regpack-pricing")), money(usd("regpack-pricing") * 36)],
     ]} />
-    <p>The line that usually decides it is staff time. As an example, five hours a week of copying bookings into a spreadsheet and making certificates, at $25 an hour, is $6,500 a year. If a tool removes that work, the tool wins. If it doesn&apos;t, weigh that figure against a custom build, which is a one-off price plus hosting, database and content editor accounts in your name. In this example, a {systemPrice} build equals about a year and a half of that staff time, before hosting or any monthly plan.</p>
+    <p>The line that usually decides it is staff time. As an example, five hours a week of copying bookings into a spreadsheet and making certificates, at $25 an hour, is $6,500 a year.
+    </p>
+    <p>
+        If a tool removes that work, the tool wins. If it doesn&apos;t, weigh that figure against a custom build, which is a one-off price plus hosting, database and content editor accounts in your name. In this example, a {systemPrice} build equals about a year and a half of that staff time, before hosting or any monthly plan.</p>
 
     <h2 id="custom-build">What a custom build involves</h2>
-    <p>A custom booking system is a fixed-price project, agreed in writing before work starts. Our larger builds take {buildWeeks.toLowerCase()} once the scope is agreed, and website and business system builds start at {systemPrice}. After launch, the database, content editor and Google accounts sit in your name. Ongoing care is optional: our Website Care &amp; SEO Plan, from {carePlan}, covers hosting, maintenance, fixes and support. Without a plan, the site runs on hosting in your own name.</p>
+    <p>A custom booking system is a fixed-price project, agreed in writing before work starts. Our larger builds take {buildWeeks.toLowerCase()} once the scope is agreed, and website and business system builds start at {systemPrice}.
+    </p>
+    <p>
+        After launch, the database, content editor and Google accounts sit in your name. Ongoing care is optional: our Website Care &amp; SEO Plan, from {carePlan}, covers hosting, maintenance, fixes and support. Without a plan, the site runs on hosting in your own name.</p>
     <p>The questions to settle before a build are the same as for software: how your current students, upcoming classes and past certificates move across, who does that work, and what happens when you want a change later.</p>
 
     <h2 id="before-you-sign">What to ask before you sign</h2>

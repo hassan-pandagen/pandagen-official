@@ -246,7 +246,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                         Texts, emails, calls and several AI features are charged by use. Before you set a client&apos;s price, add up the extras you&apos;ll really switch on.
                     </BlogText>
 
-                    <BlogHeader id="ghl-native-limitations">What if the HighLevel builder feels too limited?</BlogHeader>
+                    <BlogHeader id="ghl-native-limitations">What should agencies use when the HighLevel builder feels too limited?</BlogHeader>
                     <BlogText>
                         Check these before you move anyone:
                     </BlogText>

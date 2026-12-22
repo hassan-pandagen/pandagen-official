@@ -246,8 +246,7 @@ export default function WebsiteRebuildCostPage() {
                         story or a platform critique on its own doesn&apos;t make your rebuild urgent.
                     </BlogText>
                     <BlogText>
-                        For Panda Patches, the signal was that quotes, order updates and customer messages
-                        were being handled in email and spreadsheets outside the website. Hassan discussed that
+                        For Panda Patches, the signal was a team handling quotes, order updates and customer messages in email and spreadsheets outside the website. Hassan discussed that
                         decision in his{" "}
                         <a href="https://ciogrid.com/qa/how-it-leaders-decide-when-to-modernize-aging-systems/" className={linkClass}>CIO Grid contribution on modernizing aging systems</a>.
                         {" "}Panda Patches is owned by co-founder Imran Raza Ladhani.
@@ -255,8 +254,10 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="what-the-money-buys">What a rebuild can change for a business</BlogHeader>
                     <BlogText>
-                        Price a rebuild against what the current site costs you: enquiries lost on slow pages, staff
-                        hours spent on work the site should do, and tools you pay for separately. One training school,{" "}
+                        Price a rebuild against what the current site costs you: enquiries lost on slow pages, staff hours spent on work the site should do, and tools you pay for separately.
+                    </BlogText>
+                    <BlogText>
+                         One training school,{" "}
                         <Link href="/work/a-step-above-medical" className={linkClass}>A Step Above Medical</Link>, had its
                         WordPress site rebuilt with more than 180 pages at launch. The project also covered online booking, payments and a staff portal where the team checks attendance and approves certificates. The
                         first 30 days on the new system, against the 30 days before launch:
@@ -327,7 +328,7 @@ export default function WebsiteRebuildCostPage() {
                     </BlogText>
                     <BlogList
                         items={[
-                            "Research, positioning, information architecture and measurement. This is the line a rebuild has and a migration does not: deciding which pages should exist, how they connect and what the site should say now. If a quote jumps from discovery straight to development, your old structure is being reused by default.",
+                            "Research, positioning, information architecture and measurement. This is the line a rebuild has and a migration does not: deciding which pages should exist, how they connect and what the site should say now. If a quote jumps from discovery straight to development, the provider is reusing your old structure by default.",
                             "Brand application, UX, responsive UI and design-system depth. Reusing an approved design is the cheapest path. A light refresh sits above it. A full design system with type scale, tokens and component states is a separate body of work that happens before development starts.",
                             "Copywriting, content migration, media and data cleanup. Migrating existing copy and writing new copy are different jobs, and deciding which pages get merged, split or cut, a content audit, is a third. Missing photography, source files and messy exports all land here.",
                             "Frontend, backend, CMS, search, forms and integrations. A hard-coded static build is the smallest scope. A structured CMS adds a content model and editor training. Each CRM, email, analytics, chat or payment integration adds its own build, test and failure-handling work.",
@@ -355,7 +356,10 @@ export default function WebsiteRebuildCostPage() {
                         hours, and the buyer can see the rate but not the hours.</strong> A lower-rate engagement that
                         needs constant direction, redoes work after each review round and has no defined acceptance can
                         cost more in fees and considerably more in your own time than a higher-rate team that scoped
-                        the work properly and finished it. Compare total quoted cost against a written scope. A rate
+                        the work properly and finished it.
+                    </BlogText>
+                    <BlogText>
+                        Compare total quoted cost against a written scope. A rate
                         card compared against nothing answers the wrong question.
                     </BlogText>
 
@@ -374,8 +378,7 @@ export default function WebsiteRebuildCostPage() {
                             code, blog migration with every URL listed and a redirect map, a 90+ Lighthouse target on
                             mobile and desktop evidenced by three passing runs per agreed page, third-party costs listed
                             before approval, and 30 calendar days of support. <strong>Our $1,500 Starter is not that
-                            job</strong>. It is up to 7 pages, and comparing it to a 20-page agency rebuild
-                            is the same scope error this page warns about everywhere else.
+                            job</strong>. It is up to 7 pages, so don&apos;t compare it with a 20-page agency rebuild.
                         </BlogText>
 
                         <BlogText>
@@ -438,9 +441,9 @@ export default function WebsiteRebuildCostPage() {
                     <BlogList
                         items={[
                             "Unlimited design revisions with no sign-off gate. Unlimited sounds generous, and it removes any reason for the project to converge. Ask instead for a defined number of structured rounds tied to named milestones, with extra rounds priced in advance.",
-                            "No separate line for information architecture. A rebuild is meant to rethink structure, not just skin it. If no time is budgeted for a new sitemap and navigation model before design starts, you are paying rebuild prices for migration work.",
-                            "Content strategy folded into copywriting. Deciding whether a page should still exist, be merged or be cut is a different task from writing the words. If there is no strategy line before the copywriting line, new words are being written for the old structure.",
-                            "Design deliverables described in adjectives. Ask what artifacts you receive: a sitemap, a design system, and signed-off layouts for the key page types before development starts. If none of that is itemized, the deliverable is undefined.",
+                            "No separate line for information architecture. A rebuild is meant to rethink structure, not just skin it. If the quote budgets no time for a new sitemap and navigation before design starts, you are paying rebuild prices for migration work.",
+                            "Content strategy folded into copywriting. Deciding whether a page should still exist, be merged or be cut is a different task from writing the words. If there is no strategy line before the copywriting line, you'd be paying for new words on the old structure.",
+                            "Design deliverables described in adjectives. Ask what artifacts you receive: a sitemap, a design system, and signed-off layouts for the key page types before development starts. If the quote itemizes none of that, nobody has defined what you'll get.",
                         ]}
                     />
                     <BlogText>
@@ -582,7 +585,7 @@ export default function WebsiteRebuildCostPage() {
                             "Expected value does not justify cost and migration risk.",
                             "A redesign or isolated integration change meets the requirement.",
                             "You are heading into your busiest trading period. Launch risk is concentrated in the first days after a cutover, and that is the worst week to spend on it.",
-                            "Nobody internally has the capacity to supply content, feedback and approvals on the project timeline. Rebuilds need more of this than migrations, because structure and design are being decided, not carried across.",
+                            "Nobody internally has the capacity to supply content, feedback and approvals on the project timeline. Rebuilds need more of this than migrations, because the team is deciding structure and design, not carrying them across.",
                         ]}
                     />
 

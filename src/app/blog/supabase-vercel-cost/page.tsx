@@ -93,7 +93,7 @@ export default function Page() {
     <p>Both services are free while you build. A small live app costs about $45 a month, and the busy app in our example costs $232 to $357.</p>
     <h3>Stage 1: building and testing (free)</h3>
     <BlogList items={[
-      `Supabase Free gives you a 500 MB database, 50,000 monthly users and 1 GB of file storage. It also allows ${supabaseFreeEgress.value.replace("of egress", "of data transfer").replace("cached egress", "cached transfer")}. A project is paused after one week with no activity, and you can have two active projects.`,
+      `Supabase Free gives you a 500 MB database, 50,000 monthly users and 1 GB of file storage. It also allows ${supabaseFreeEgress.value.replace("of egress", "of data transfer").replace("cached egress", "cached transfer")}. Supabase pauses a project after one week with no activity, and you can have two active projects.`,
       `Vercel Hobby is free, but only for ${vercelHobby.value.toLowerCase().replace(" only", "")}, so a live business site needs Pro.`,
     ]} />
     <p>So the free plans are for building, not for running a business. Our guide <Link href="/blog/nextjs-hosting-zero-cost">Is Vercel free?</Link> explains what Hobby allows.</p>
@@ -189,13 +189,13 @@ export default function Page() {
     <p>For <Link href="/work/a-step-above-medical">A Step Above Medical</Link>, a medical training provider, we rebuilt the website with Next.js and a Sanity content editor, and built the team&apos;s operations portal on Supabase. Three decisions shaped the running costs:</p>
     <BlogList items={[
       "The client owns the database account. The portal's Supabase project is on the client's own account, so the database bill, the data and the access all belong to the business.",
-      "Free and low-cost tiers were checked before the build. We looked at which services the project already had or could run on free plans, including Supabase storage, the Sanity editor and Resend for emails, so the budget went into the custom website and portal.",
+      "You checked the free and low-cost tiers before the build. We looked at which services the project already had or could run on free plans, including Supabase storage, the Sanity editor and Resend for emails, so the budget went into the custom website and portal.",
       "The system matches the size of the business. The founder reported more than 100 scheduled classes running through one system, well inside what the entry plans are built for.",
     ]} />
     {/* 18 Nov 2026, owner: Supabase Pro $25; Sanity and Resend free; hosting is Vercel Pro ($20),
         included in the client's maintenance and SEO plan with us; domain and email are the client's
         own. The plan's fee is not published (never publish client fees). */}
-    <p>A Step Above Medical&apos;s system runs for about $45 a month: Supabase Pro at $25 and Vercel Pro hosting at $20, which is included in their maintenance and SEO plan with us. The Sanity editor and Resend email are on their free plans. Their domain and email are paid separately, to their own providers.</p>
+    <p>A Step Above Medical&apos;s system runs for about $45 a month: Supabase Pro at $25 and Vercel Pro hosting at $20, which is included in their maintenance and SEO plan with us. The Sanity editor and Resend email are on their free plans. They pay for their domain and email separately, to their own providers.</p>
     <p>The same test applies to any small business app:</p>
     <BlogList items={[
       "How many people will log in each month?",
@@ -207,18 +207,18 @@ export default function Page() {
     <h2>Checklist before you grow</h2>
     <BlogList items={[
       "The business owns the Supabase, Vercel, domain and payment accounts.",
-      "A spending limit or budget alert is set on both services.",
+      "Both services have a spending limit or budget alert.",
       "Row-level security (rules that stop one customer seeing another's data) is on for every table that holds customer data.",
-      "Backups are tested by restoring one, not just switched on.",
+      "Someone has restored a backup to check it works, not just switched backups on.",
       "Vercel is on Pro, not Hobby, if the site earns money.",
-      "Unused developer seats and old test projects are removed.",
-      "Images are sized before upload, so resizing charges stay low.",
+      "You've removed unused developer seats and old test projects.",
+      "You size images before upload, so resizing charges stay low.",
       "You know your three numbers: monthly users, database size and data transfer.",
     ]} />
     <p><strong><Link href="/services/backend-development">Send us your Supabase and Vercel invoices and we&apos;ll tell you what to cut.</Link></strong></p>
 
     <h2>Sources</h2>
-    <p>Supabase, Vercel and Netlify pages were read on 22 December 2026, the rest on 18 November 2026. Prices are in US dollars and exclude tax. Vendors change prices often, so check the page before you rely on a figure.</p>
+    <p>We read the Supabase, Vercel and Netlify pages on 22 December 2026 and the rest on 18 November 2026. Prices are in US dollars and exclude tax. Vendors change prices often, so check the page before you rely on a figure.</p>
     <BlogList items={[
       <>Supabase: {src(supabasePro.source, "pricing")}, {src(spendCap.source, "cost control")}, {src(cachedChange.source, "cached egress change")}, {src(selfHost.source, "self-hosting")}, {src(edge.source, "Edge Functions")}, {src(backups.source, "backups")}</>,
       <>Vercel: {src(vercelPro.source, "Pro plan")}, {src(tiers.source, "Flat Rate CDN")}, {src(onDemand.source, "pricing")}, {src(builds.source, "builds")}, {src(creditChange.source, "Pro usage credit change")}</>,

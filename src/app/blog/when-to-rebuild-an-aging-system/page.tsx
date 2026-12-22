@@ -8,13 +8,14 @@ export const metadata = stackGuideMetadata(id);
 
 export default function Page() {
   return <StackGuide id={id}>
-    <p><strong>Rebuild an old business system, or the worst part of it, when your team needs a second one, usually spreadsheets and email, just to get through the day. If only one step is broken, repair it. If two good tools don&apos;t talk to each other, connect them.</strong> Follow a few real orders through your business to find out which you have.</p>
+    <p><strong>Rebuild an old business system, or the worst part of it, when your team can&apos;t get through the day without spreadsheets and email on the side. If only one step is broken, repair it. If two good tools don&apos;t talk to each other, connect them.</strong> Follow a few real orders through your business to find out which you have.</p>
     <p>Some people call this legacy system modernization. It means fixing or replacing old business software, and it can be a small job. Replacing means moving to different software. Rebuilding means having your own version made.</p>
     <h2>What are the signs a system needs replacing?</h2>
+    <p>An old system needs replacing when it costs your staff time every day or stops getting security fixes. Look for these six signs:</p>
     <ul>
       <li>Staff type the same details into two or more places.</li>
       <li>Nobody is sure which spreadsheet is the right one.</li>
-      <li>Only one person knows how to fix it.</li>
+      <li>Only one person knows how to fix it. Whatever you decide, <Link href="/blog/how-to-document-business-workflows">get that person to write down the steps</Link> first.</li>
       <li>The software no longer gets security updates.</li>
       <li>You can&apos;t add something simple, such as online payment.</li>
       <li>Customers call to ask about things they should be able to see.</li>
@@ -32,6 +33,7 @@ export default function Page() {
     ]} />
     <p>An ended date doesn&apos;t always mean a rebuild. Sometimes you only need to update the server or the version. Ask whoever looks after the system what it runs on.</p>
     <h2>Legacy system modernization: repair, connect or rebuild?</h2>
+    <p>Repair one broken step. Connect two good tools that staff copy between. Rebuild the part where each team keeps its own list, and replace software its maker no longer updates.</p>
     <GuideTable caption="Pick the smallest fix that solves the problem" headers={["What you find", "What to do", "How to check it worked"]} rows={[
       ["One step fails, such as a form that doesn't reach the right person", "Repair it", "Send a test and see who gets it"],
       ["Two tools work well, but staff copy details between them", "Connect them", "Change a record in one and look for it in the other"],
@@ -39,22 +41,23 @@ export default function Page() {
       ["The software is no longer updated", "Replace it", "Copy your records into the new system and check the totals match"],
     ]} />
     <h2>How do you decide with real numbers?</h2>
+    <p>Find the average time lost per order from five recent ones, multiply it by your monthly orders and your hourly staff cost, then compare that with the price of fixing it.</p>
     <ol>
-      <li>Pick five recent orders. Include an easy one, one that changed after payment and one a manager had to fix.</li>
+      <li>Pick the five orders. Include an easy one, one that changed after payment and one a manager had to fix.</li>
       <li>Count how often someone retyped a detail, asked for an update or corrected a mistake.</li>
-      <li>Write down the minutes that took. Multiply by the number of orders in a month and what an hour of staff time costs you.</li>
+      <li>Write down the minutes that took and divide by five. Multiply by the number of orders in a month and what an hour of staff time costs you.</li>
       <li>Compare that with the price of a repair and of a rebuild, including monthly costs.</li>
     </ol>
     <p>For example, 15 minutes lost on each of 200 orders is 50 hours a month. At $25 an hour, that&apos;s $1,250 a month. These are made-up numbers to show the sum. Use your own.</p>
     <h2>What does a rebuild cost?</h2>
-    <p>Our business systems start at $10,000, with a fixed price in writing. A repair or a connection can cost less, and we quote it after looking at what you have. See <Link href="/blog/how-to-budget-for-custom-software">what to put in the budget</Link>, and <Link href="/blog/build-vs-buy-software-2026-cost-comparison">when buying a ready-made tool is cheaper</Link>.</p>
+    <p>Our business systems start at $10,000, with a fixed price in writing. A repair, a connection or a rebuild of one part can cost less, and we quote it after looking at what you have. When you compare monthly costs, count hosting, updates and fixes. See <Link href="/blog/how-to-budget-for-custom-software">what to put in the budget</Link>, and <Link href="/blog/build-vs-buy-software-2026-cost-comparison">when buying a ready-made tool is cheaper</Link>.</p>
     <h2>How do you replace a system without stopping work?</h2>
     <ol>
       <li><strong>Start with one part.</strong> Choose the step that causes the most manual work.</li>
-      <li><strong>Decide which records you&apos;re bringing over</strong>, and keep a full copy of the old ones.</li>
-      <li><strong>Run a small test.</strong> Let a few people use the new system on real orders while the old one keeps going.</li>
+      <li><strong>Decide which records you&apos;re bringing over</strong>, such as customers, orders, notes and files. Keep a full copy of the old ones, and decide who can see it.</li>
+      <li><strong>Run a small test.</strong> Show a few people how to use the new system, then let them use it on real orders while the old one keeps going.</li>
       <li><strong>Decide what problem would send you back to the old system.</strong> For example, a payment that doesn&apos;t match.</li>
-      <li><strong>Switch, then set the old system to read-only</strong> if you can, so staff can look things up but not add anything.</li>
+      <li><strong>Switch on a quiet day, tell staff who to call if something fails, then set the old system to read-only</strong> if you can, so staff can look things up but not add anything.</li>
     </ol>
     <p>Keep the old system on until the test works. From your side, you need one person who knows the daily work and can make decisions.</p>
     <h2>What happened at Panda Patches?</h2>
@@ -62,5 +65,7 @@ export default function Page() {
     <p>My PandaCodeGen co-founder, Imran Raza Ladhani, owns Panda Patches. I shared this example with <a href={source.url}>{source.publication}</a>.</p>
     <h2>What if the old system is a WordPress site?</h2>
     <p>Check what&apos;s really wrong first. If emails go to the wrong inbox, fix that. If staff spend the day moving bookings and payments between tools, a new homepage won&apos;t fix that, so include that work in the plan. See <Link href="/services/wordpress-migration">how we plan a WordPress move</Link> or <Link href="/services/custom-engineering">our custom systems</Link>.</p>
+    <h2>Not sure which one you need?</h2>
+    <p><Link href="/contact">Tell us</Link> the old system&apos;s name, who uses it, what it connects to and what happened on five recent orders. We&apos;ll tell you whether to repair, connect or rebuild.</p>
   </StackGuide>;
 }

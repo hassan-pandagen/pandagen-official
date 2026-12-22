@@ -222,11 +222,11 @@ export default function ShopifyHeadlessPage() {
 
                     <BlogHeader id="cost-factors">What decides the cost of a headless Shopify build?</BlogHeader>
                     <BlogText>
-                        Six things move the price up or down:
+                        Six cost factors move the price up or down:
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>How many page types you need.</strong> A home page, collection page and product page are the minimum. Search, customer accounts, a blog and landing pages each add work.</li>
-                        <li><strong>What your apps do today.</strong> Reviews, subscriptions, bundles and loyalty each have to be connected again or replaced. This is often the biggest surprise, so <Link href="/blog/shopify-app-costs-real-monthly-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">list what each app does and costs</Link> first.</li>
+                        <li><strong>What your apps do today.</strong> A developer has to reconnect or replace reviews, subscriptions, bundles and loyalty. This is often the biggest surprise, so <Link href="/blog/shopify-app-costs-real-monthly-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">list what each app does and costs</Link> first.</li>
                         <li><strong>Who edits the site.</strong> If your team wants to build pages without a developer, you need a separate content editor.</li>
                         <li><strong>How many countries and languages you sell in.</strong></li>
                         <li><strong>Moving the old addresses.</strong> The more pages you have, the more redirects to plan and test.</li>
