@@ -187,7 +187,7 @@ export default function CustomWebsite5000Page() {
                         These are starting prices. We build on WordPress or as a custom site in Next.js, whichever suits the job. Your price is fixed in writing before we start. For prices beyond ours, see <Link href="/blog/how-much-does-a-website-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how much a website costs</Link>. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> has the details.
                     </BlogText>
                     <BlogText>
-                        If a booking system is what you need, $5,000 won&apos;t cover it. <Link href="/work/a-step-above-medical" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">A Step Above Medical</Link> is an example of that bigger job: website, class booking, payments and a staff portal in one project.
+                        A ready-made booking tool like Calendly fits in any of these. Your own booking system, with payments and a staff portal, doesn&apos;t fit in $5,000. <Link href="/work/a-step-above-medical" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">A Step Above Medical</Link> is an example of that bigger job: website, class booking, payments and a staff portal in one project.
                     </BlogText>
 
                     <BlogHeader id="included">What&apos;s included in the $5,000?</BlogHeader>
@@ -197,19 +197,19 @@ export default function CustomWebsite5000Page() {
                                 <tr><th scope="col" className="p-4">Part</th><th scope="col" className="p-4">What we do</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Design and build</strong></th><td className="p-4 align-top">Page layouts for phone and computer, built from your real content</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Design and build</strong></th><td className="p-4 align-top">Page layouts for phone and computer, built with the words and photos you send us</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Editing</strong></th><td className="p-4 align-top">Your team can change words and photos without a developer</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Old addresses</strong></th><td className="p-4 align-top">Every old page address sends visitors to the right new page</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Forms and tools</strong></th><td className="p-4 align-top">Each form, email, calendar or CRM connection is listed by name</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Accessibility</strong></th><td className="p-4 align-top">Built so people who use a screen reader or only a keyboard can use it (the WCAG 2.2 AA standard)</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Speed</strong></th><td className="p-4 align-top">The pages named in the scope must score 90 or more out of 100 on Google&apos;s free speed test, Lighthouse, before handover</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Launch</strong></th><td className="p-4 align-top">We test everything on a private copy first, then switch over with a way back</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Accessibility</strong></th><td className="p-4 align-top">Built to the WCAG 2.2 AA standard, so people who use a screen reader or only a keyboard can use the site</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Speed</strong></th><td className="p-4 align-top">The pages named in the scope must score 90 or more out of 100 in Lighthouse, Google&apos;s free lab test, before handover. Ask for the real-visitor numbers (Core Web Vitals) once the site has enough traffic</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Launch</strong></th><td className="p-4 align-top">We test everything on a private copy first, then switch over. If something breaks, we can go back to the old site</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Handover</strong></th><td className="p-4 align-top">Training for your team, plus the code, design files and accounts once you&apos;ve paid in full</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Your written scope lists the exact pages and connections. If something isn&apos;t in it, ask before you sign.
+                        Your written scope lists the exact pages and connections. If something isn&apos;t in it, ask before you sign. From you, we need the words, the photos, access to your current site and domain, and one person who can approve each step. The times above depend on how fast those arrive.
                     </BlogText>
 
                     <BlogHeader id="costs-more">What costs more?</BlogHeader>
@@ -234,15 +234,15 @@ export default function CustomWebsite5000Page() {
                         More than 20, as a guide and not a limit. The number of different layouts matters more. Fifty service pages can share one layout. Twelve pages that are each designed from scratch can take longer.
                     </BlogText>
                     <BlogText>
-                        Count your layouts before you ask for quotes: home, service, product, article, contact.
+                        A layout is a page design. Before you ask for quotes, list the types you need, such as home, service, product, article and contact.
                     </BlogText>
 
                     <BlogHeader id="under-5000">Can you get a good website for under $5,000?</BlogHeader>
                     <BlogText>
-                        Yes, if the site is small. Our own prices start at $1,500 for up to 7 pages, and we don&apos;t have a minimum project size. Many small businesses should start there. If a quote is far lower than the others, check <Link href="/blog/cheap-web-developer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a cheap quote leaves out</Link>.
+                        Yes, if the site is small. Up to 7 pages starts at $1,500 with us, and 8 to 20 pages starts at $3,500. We don&apos;t have a minimum project size, and we&apos;d suggest most small businesses start with the smaller site. If a quote is far lower than the others, check <Link href="/blog/cheap-web-developer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a cheap quote leaves out</Link>.
                     </BlogText>
                     <BlogText>
-                        For $500 we can add one landing page to a site you already have. We wouldn&apos;t promise a full custom website for that. A website builder you run yourself is a better use of $500.
+                        For $500 we can add one landing page to a site you already have. We wouldn&apos;t promise a full custom website for that. We&apos;d suggest spending it on a website builder you run yourself.
                     </BlogText>
 
                     <BlogHeader id="monthly">What will it cost each month?</BlogHeader>
@@ -261,10 +261,10 @@ export default function CustomWebsite5000Page() {
 
                     <BlogHeader id="support">What happens after launch?</BlogHeader>
                     <BlogText>
-                        You get 30 days of free support from the day the site goes live. If something we built has a bug, we fix it free, even after the 30 days. New pages and features get a written price first.
+                        You get 30 days of free support from the day the site goes live. After the 30 days, we still fix bugs in what we built for free. New pages and features get a written price first.
                     </BlogText>
                     <BlogText>
-                        You own the code, the design files and the accounts once you&apos;ve paid in full. Another developer can take over whenever you like. Use <Link href="/blog/do-you-own-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">this ownership checklist</Link> with any company you hire.
+                        You own the code, the design files and the accounts once you&apos;ve paid in full. After that, another developer can take over whenever you like. Use <Link href="/blog/do-you-own-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">this ownership checklist</Link> with any company you hire.
                     </BlogText>
 
                     <BlogHeader id="compare">How to compare a $5,000 quote with others</BlogHeader>
@@ -282,7 +282,27 @@ export default function CustomWebsite5000Page() {
                         <li>What does an extra page cost?</li>
                     </ol>
                     <BlogText>
-                        A cheaper quote that skips three of these isn&apos;t cheaper yet. Our guide to <Link href="/blog/website-developer-agency" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">choosing a website developer or agency</Link> covers the rest.
+                        We checked what companies publish. On 23 December 2026 we read 22 pages where a web company lists its own small-business packages:
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">What the page says</th><th scope="col" className="p-4">Pages out of 22</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">---</th><td className="p-4 align-top">---</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">A price</th><td className="p-4 align-top">21</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Who owns the site</th><td className="p-4 align-top">9</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">How long support lasts after launch</th><td className="p-4 align-top">6</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">What happens to your old page addresses</th><td className="p-4 align-top">1</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        So the price is easy to find, and the other three are the ones to ask about. The answer may be in the contract even when it isn&apos;t on the page.
+                    </BlogText>
+                    <BlogText>
+                        A cheaper quote that doesn&apos;t answer these may cost you more later. Our guide to <Link href="/blog/website-developer-agency" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">choosing a website developer or agency</Link> covers the rest.
                     </BlogText>
                     <h3 id="agent-checks" className="mt-8 mb-3 text-xl font-bold text-charcoal">One newer check to ask for</h3>
                     <BlogText>

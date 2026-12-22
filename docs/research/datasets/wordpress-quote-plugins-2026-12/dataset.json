@@ -1,0 +1,82 @@
+[
+ {
+  "slug": "yith-woocommerce-request-a-quote",
+  "active_installs": 10000,
+  "last_updated": "2026-12-01 11:39am GMT",
+  "tested_up_to": "7.2",
+  "hides_prices": "free",
+  "customer_files": "not stated"
+ },
+ {
+  "slug": "woo-rfq-for-woocommerce",
+  "active_installs": 8000,
+  "last_updated": "2026-12-15 3:31am GMT",
+  "tested_up_to": "7.2",
+  "hides_prices": "free",
+  "customer_files": "not stated"
+ },
+ {
+  "slug": "wpc-request-a-quote",
+  "active_installs": 100,
+  "last_updated": "2026-12-11 2:06am GMT",
+  "tested_up_to": "7.2",
+  "hides_prices": "free",
+  "customer_files": "not stated"
+ },
+ {
+  "slug": "quotes-for-woocommerce",
+  "active_installs": 4000,
+  "last_updated": "2026-11-12 10:58am GMT",
+  "tested_up_to": "7.1.5",
+  "hides_prices": "free",
+  "customer_files": "not stated"
+ },
+ {
+  "slug": "product-quote-cart-for-wc",
+  "active_installs": 100,
+  "last_updated": "2026-11-14 8:54am GMT",
+  "tested_up_to": "7.0.9",
+  "hides_prices": "free",
+  "customer_files": "not stated"
+ },
+ {
+  "slug": "get-a-quote-button-for-woocommerce",
+  "active_installs": 6000,
+  "last_updated": "2026-12-22 2:12pm GMT",
+  "tested_up_to": "7.2",
+  "hides_prices": "paid",
+  "customer_files": "not stated"
+ },
+ {
+  "slug": "gm-woocommerce-quote-popup",
+  "active_installs": 3000,
+  "last_updated": "2026-11-27 3:18am GMT",
+  "tested_up_to": "7.0.9",
+  "hides_prices": "not stated",
+  "customer_files": "not stated"
+ },
+ {
+  "slug": "elex-request-a-quote",
+  "active_installs": 2000,
+  "last_updated": "2026-12-09 10:56am GMT",
+  "tested_up_to": "7.1.5",
+  "hides_prices": "not stated",
+  "customer_files": "not stated"
+ },
+ {
+  "slug": "woo-add-to-quote",
+  "active_installs": 60,
+  "last_updated": "2026-10-21 2:27pm GMT",
+  "tested_up_to": "7.1.5",
+  "hides_prices": "not stated",
+  "customer_files": "not stated"
+ },
+ {
+  "slug": "request-a-quote",
+  "active_installs": 800,
+  "last_updated": "2026-11-25 5:04pm GMT",
+  "tested_up_to": "7.1.5",
+  "hides_prices": "not stated",
+  "customer_files": "free"
+ }
+]

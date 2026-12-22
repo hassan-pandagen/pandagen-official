@@ -156,7 +156,7 @@ export default function BuildVsBuySoftware2026Page() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>HighLevel Unlimited</strong></th><td className="p-4 align-top">$297, any number of users</td><td className="p-4 align-top">No setup fee listed</td><td className="p-4 align-top"><strong>$10,692</strong></td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>HubSpot Sales Hub Professional</strong></th><td className="p-4 align-top">$900 (10 people at $90)</td><td className="p-4 align-top">$1,500 onboarding</td><td className="p-4 align-top"><strong>$33,900</strong></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>HubSpot Sales Hub Professional</strong></th><td className="p-4 align-top">$900 (10 people at $90)</td><td className="p-4 align-top">$1,500 setup help (onboarding)</td><td className="p-4 align-top"><strong>$33,900</strong></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Salesforce Pro Suite</strong></th><td className="p-4 align-top">$1,000 (10 people at $100)</td><td className="p-4 align-top">No setup fee listed</td><td className="p-4 align-top"><strong>$36,000</strong></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom CRM at our starting price</strong></th><td className="p-4 align-top">$500 with our care plan</td><td className="p-4 align-top">$10,000</td><td className="p-4 align-top"><strong>$28,000</strong></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom CRM if it costs twice that</strong></th><td className="p-4 align-top">$500 with our care plan</td><td className="p-4 align-top">$20,000</td><td className="p-4 align-top"><strong>$38,000</strong></td></tr>
@@ -164,7 +164,7 @@ export default function BuildVsBuySoftware2026Page() {
                         </table>
                     </div>
                     <BlogText>
-                        These are list prices. We read <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Salesforce</a> and <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel</a> on December 23, 2026, and <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HubSpot</a> on December 15. They leave out add-ons, texts, calls, extra contacts and setup help. HubSpot and Salesforce prices are for a yearly contract.
+                        These are list prices. We read <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Salesforce</a> and <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel</a> on December 23, 2026, and <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HubSpot</a> on December 15. They leave out add-ons, texts, calls, extra contacts and setup help. HubSpot and Salesforce charge this only if you sign for a year. The $20,000 row keeps the $500 care plan so you can compare, though a larger system can cost more to look after.
                     </BlogText>
                     <BlogText>
                         What the table shows:
@@ -210,7 +210,7 @@ export default function BuildVsBuySoftware2026Page() {
                     </BlogText>
                     <h3 id="third-option" className="mt-8 mb-3 text-xl font-bold text-charcoal">Can you do both?</h3>
                     <BlogText>
-                        Yes. Keep the tool for contacts and email, and build only the part it can&apos;t do. That might be a customer portal or a link between two systems. Ask if the tool can share data with your other programs, and what that costs on your plan.
+                        Yes. Keep the tool for contacts and email, and build only the part it can&apos;t do. That might be a customer portal or a way for two programs to share information. Ask if the tool can share data with your other programs, and what that costs on your plan.
                     </BlogText>
 
                     <BlogHeader id="scenarios">How do you work out your own numbers?</BlogHeader>
@@ -272,10 +272,32 @@ export default function BuildVsBuySoftware2026Page() {
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Export everything: contacts, notes, files and history.</li>
-                        <li>Open the files and list what&apos;s missing. You&apos;ll usually have to rebuild automatic emails and follow-ups.</li>
+                        <li>Open the files and list what&apos;s missing. Expect to rebuild automatic emails and follow-ups.</li>
                         <li>Load a few records into a spreadsheet or the new tool.</li>
                         <li>List what else depends on it, such as website forms, logins and reports.</li>
                     </ol>
+                    <BlogText>
+                        We read what six vendors&apos; own help pages say you can take with you, on December 23, 2026:
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">CRM</th><th scope="col" className="p-4">Contacts and deals</th><th scope="col" className="p-4">Notes</th><th scope="col" className="p-4">Files</th><th scope="col" className="p-4">Automations</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold">---</th><td className="p-4 align-top">---</td><td className="p-4 align-top">---</td><td className="p-4 align-top">---</td><td className="p-4 align-top">---</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="https://help.gohighlevel.com/support/solutions/articles/48001238482-contacts-export-as-csv-upgrade" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel</a></th><td className="p-4 align-top">Yes</td><td className="p-4 align-top">Only the latest note, up to 255 characters</td><td className="p-4 align-top">Not stated</td><td className="p-4 align-top">Not stated</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="https://knowledge.hubspot.com/import-and-export/export-records" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HubSpot</a></th><td className="p-4 align-top">Yes</td><td className="p-4 align-top">One contact at a time, or with a developer</td><td className="p-4 align-top">Not stated</td><td className="p-4 align-top"><a href="https://knowledge.hubspot.com/account-management/export-your-content-and-data" target="_blank" rel="noopener noreferrer" className="text-cognac underline">A spreadsheet and pictures</a> of them</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="https://trailhead.salesforce.com/content/learn/modules/lex_implementation_data_management/lex_implementation_data_export" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Salesforce</a></th><td className="p-4 align-top">Yes, in one export of all data</td><td className="p-4 align-top">Not stated</td><td className="p-4 align-top">Yes, if you tick the box</td><td className="p-4 align-top">Not stated</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="https://help.zoho.com/portal/en/kb/crm/data-administration/export-data/articles/export-crm-data" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Zoho CRM</a></th><td className="p-4 align-top">Yes</td><td className="p-4 align-top">Yes, 3,000 at a time</td><td className="p-4 align-top">Yes, in a <a href="https://help.zoho.com/portal/en/kb/crm/data-administration/data-backup/articles/requesting-data-backup" target="_blank" rel="noopener noreferrer" className="text-cognac underline">full backup</a></td><td className="p-4 align-top">Not stated</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="https://support.pipedrive.com/en/article/exporting-data-from-pipedrive" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Pipedrive</a></th><td className="p-4 align-top">Yes</td><td className="p-4 align-top">Yes, as a separate export</td><td className="p-4 align-top">Yes</td><td className="p-4 align-top">Not stated</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="https://help.close.com/docs/exporting-data" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Close</a></th><td className="p-4 align-top">Yes</td><td className="p-4 align-top">Yes</td><td className="p-4 align-top">Not stated</td><td className="p-4 align-top">Not stated</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        &quot;Not stated&quot; means the pages we read don&apos;t mention it. None of them describes a file that would recreate your automations in another CRM.
+                    </BlogText>
                     <BlogText>
                         Then you&apos;ll know what a move would cost, even if you decide to stay.
                     </BlogText>

@@ -1,0 +1,156 @@
+[
+ {
+  "site": "provider-01",
+  "price": true,
+  "who_owns_it": true,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-02",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-03",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-04",
+  "price": true,
+  "who_owns_it": true,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-05",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-06",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-07",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": true,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-08",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-09",
+  "price": true,
+  "who_owns_it": true,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-10",
+  "price": false,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-11",
+  "price": true,
+  "who_owns_it": true,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-12",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": true
+ },
+ {
+  "site": "provider-13",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-14",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-15",
+  "price": true,
+  "who_owns_it": true,
+  "support_period": true,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-16",
+  "price": true,
+  "who_owns_it": true,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-17",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": true,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-18",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-19",
+  "price": true,
+  "who_owns_it": false,
+  "support_period": false,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-20",
+  "price": true,
+  "who_owns_it": true,
+  "support_period": true,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-21",
+  "price": true,
+  "who_owns_it": true,
+  "support_period": true,
+  "old_page_redirects": false
+ },
+ {
+  "site": "provider-22",
+  "price": true,
+  "who_owns_it": true,
+  "support_period": true,
+  "old_page_redirects": false
+ }
+]

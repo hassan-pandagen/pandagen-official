@@ -1,0 +1,150 @@
+[
+ {
+  "site": "site-01",
+  "platform": "Squarespace"
+ },
+ {
+  "site": "site-02",
+  "platform": "other"
+ },
+ {
+  "site": "site-03",
+  "platform": "no response (403)"
+ },
+ {
+  "site": "site-04",
+  "platform": "no response (403)"
+ },
+ {
+  "site": "site-05",
+  "platform": "Duda"
+ },
+ {
+  "site": "site-06",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-07",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-08",
+  "platform": "Duda"
+ },
+ {
+  "site": "site-09",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-10",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-11",
+  "platform": "other"
+ },
+ {
+  "site": "site-12",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-13",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-14",
+  "platform": "other"
+ },
+ {
+  "site": "site-15",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-16",
+  "platform": "WordPress+Next.js"
+ },
+ {
+  "site": "site-17",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-18",
+  "platform": "Next.js"
+ },
+ {
+  "site": "site-19",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-20",
+  "platform": "other"
+ },
+ {
+  "site": "site-21",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-22",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-23",
+  "platform": "no response (URLError)"
+ },
+ {
+  "site": "site-24",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-25",
+  "platform": "other"
+ },
+ {
+  "site": "site-26",
+  "platform": "no response (403)"
+ },
+ {
+  "site": "site-27",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-28",
+  "platform": "no response (403)"
+ },
+ {
+  "site": "site-29",
+  "platform": "other"
+ },
+ {
+  "site": "site-30",
+  "platform": "other"
+ },
+ {
+  "site": "site-31",
+  "platform": "other"
+ },
+ {
+  "site": "site-32",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-33",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-34",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-35",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-36",
+  "platform": "WordPress"
+ },
+ {
+  "site": "site-37",
+  "platform": "WordPress"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "product": "Windows 10",
+  "end_date": "14 October 2025",
+  "paid_extension": "yes",
+  "source": "learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro"
+ },
+ {
+  "product": "Office 2019 and Access 2016",
+  "end_date": "14 October 2025",
+  "paid_extension": "not stated",
+  "source": "learn.microsoft.com/en-us/lifecycle/products/microsoft-office-2019 ; access-2016"
+ },
+ {
+  "product": "QuickBooks Desktop 2023",
+  "end_date": "31 May 2026",
+  "paid_extension": "no",
+  "source": "quickbooks.intuit.com desktop service discontinuation policy"
+ },
+ {
+  "product": "SQL Server 2016",
+  "end_date": "14 July 2026",
+  "paid_extension": "yes",
+  "source": "learn.microsoft.com/en-us/lifecycle/products/sql-server-2016"
+ },
+ {
+  "product": "PHP 8.1",
+  "end_date": "31 December 2025",
+  "paid_extension": "not stated",
+  "source": "php.net/eol.php"
+ },
+ {
+  "product": "PHP 8.2",
+  "end_date": "31 December 2026",
+  "paid_extension": "not stated",
+  "source": "php.net/supported-versions.php"
+ },
+ {
+  "product": "Windows Server 2016",
+  "end_date": "12 January 2027",
+  "paid_extension": "yes",
+  "source": "learn.microsoft.com/en-us/lifecycle/products/windows-server-2016"
+ }
+]

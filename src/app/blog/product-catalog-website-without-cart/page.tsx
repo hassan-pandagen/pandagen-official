@@ -16,9 +16,11 @@ export default function Page() {
       ["Custom site", "The quote needs file uploads or your own questions, or you want pages designed around the products", "It costs more at the start"],
       ["Online store", "You can set the price without looking at the job, or you need stock and shipping", "You pay for a checkout you may not use"],
     ]} />
-    <p>Our websites start at $1,500, which covers a simple catalog of a few products. See <Link href="/pricing">our prices</Link>.</p>
+    <p>Our websites start at $1,500, which covers a simple catalog of a few products. Sites of 8 to 20 pages start at $3,500, and a large catalog starts at $5,000. See <Link href="/pricing">our prices</Link>.</p>
+    <h3>Is a free WooCommerce quote plugin enough?</h3>
+    <p>For simple requests, often yes. We read the public descriptions of ten quote plugins on WordPress.org on 23 December 2026. Five say the free version can hide prices, one keeps that for its paid version, and four don&apos;t say. Only one lists file sharing in its free version. So if customers need to send artwork, test that before you choose a plugin.</p>
     <h2>Do you need a quote form or a cart?</h2>
-    <p>Different prices don&apos;t rule out a cart. A store can charge more for a larger size, for example with <a href="https://woocommerce.com/document/variable-product/">WooCommerce variable products</a>. Use a quote form when a person has to look at the job first. You can also do both: sell standard items through checkout, and take quotes for custom ones.</p>
+    <p>Different prices don&apos;t rule out a cart. A store can charge more for a larger size, for example with a <a href="https://woocommerce.com/document/variable-product/">WooCommerce product that has size or colour options</a>. Use a quote form when a person has to look at the job first. You can also do both: sell standard items through checkout, and take quotes for custom ones.</p>
     <h2>What should the quote form ask?</h2>
     <p>Ask only for what you need to set a price. Emblematic Studio&apos;s form asks for:</p>
     <ul>
@@ -44,13 +46,13 @@ export default function Page() {
     <GuideTable caption="What the example builds from its four sample products" headers={["Output", "Result", "Rule"]} rows={[
       ["Product pages", "3 page addresses", "Published products only."],
       ["Menu links", "3 links", "The same published products."],
-      ["Quote form options", "2 options", "Published products that take quote requests."],
+      ["Quote form options", "2 options", "Published products that take quote requests. One of the three doesn't."],
       ["Sitemap", "3 URLs", "Full product URLs on your domain."],
       ["The unpublished prototype", "Left out everywhere", "Links to it from other products drop out too."],
     ]} />
     <p>The script stops with an error if two products share a slug or a related product doesn&apos;t exist, so the mistake shows up before the site is built, not after a customer finds it.</p>
     <h2>Try breaking it</h2>
     <p>Copy the first product and paste it again without changing its slug: the script reports a duplicate. Change a related slug to one that doesn&apos;t exist: it reports the missing product. Set a product&apos;s published flag to false: its page address, menu link, quote option and incoming related links all drop out together.</p>
-    <p>The flag can&apos;t hide a page that&apos;s already live by itself. Your website has to apply the same rule when it serves pages, and an old product page should forward to a similar product or say the product is no longer sold. Leaving a page out of the sitemap doesn&apos;t remove it from Google either.</p>
+    <p>The flag can&apos;t hide a page that&apos;s already live by itself. Your website has to apply the same rule when it serves pages, and an old product page should forward to a similar product or say the product is no longer sold. Leaving a page out of the sitemap doesn&apos;t take it out of Google either. Google explains <a href="https://developers.google.com/search/docs/crawling-indexing/remove-information" target="_blank" rel="noopener noreferrer">how to remove a page</a>.</p>
   </StackGuide>;
 }

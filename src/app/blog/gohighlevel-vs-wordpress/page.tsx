@@ -159,7 +159,7 @@ const comparisonRows: [string, string, string][] = [
     ],
     [
         "Tracking scripts",
-        "Head and body tracking codes are injected in the browser, so they don't appear in the page source",
+        "Tracking codes load after the page arrives, so you won't see them when you use View Source",
         "Scripts go wherever your theme or tag manager puts them, including the server HTML",
     ],
     [
@@ -169,8 +169,8 @@ const comparisonRows: [string, string, string][] = [
     ],
     [
         "URLs",
-        "Nested paths up to 5 levels (still marked beta on December 22, 2026). /b/ and /post/ are reserved for the blog",
-        "Permalink structure you choose. Core redirects a post's old slug to its new address",
+        "Page addresses with up to 5 folders in them (still marked beta on December 22, 2026). /b/ and /post/ are reserved for the blog",
+        "Permalink structure you choose. If you rename a post's address, WordPress sends visitors to the new one",
     ],
     [
         "Redirects",
@@ -273,6 +273,13 @@ export default function GoHighLevelVsWordPressPage() {
                     </InsightBox>
 
                     <ArticleContents />
+
+                    <BlogText>
+                        What do local businesses use? On December 23, 2026 we looked at the businesses in the US top
+                        ten for six searches, such as a plumber in Columbus and a dentist in Boise. Of the 32 sites
+                        that answered, 20 ran WordPress and none loaded HighLevel files on the home page. That shows
+                        what these businesses chose. It doesn&apos;t show that WordPress ranks better.
+                    </BlogText>
 
                     <BlogHeader id="comparison">GoHighLevel vs WordPress, side by side</BlogHeader>
                     <div data-speakable="true">
@@ -415,8 +422,8 @@ export default function GoHighLevelVsWordPressPage() {
                         crawlers that don&apos;t run JavaScript need. Check your own pages the same way with View Source.
                     </BlogText>
                     <BlogText>
-                        These controls don&apos;t decide rankings by themselves. We&apos;d still expect useful, specific pages on HighLevel to do better than
-                        thin ones on WordPress. The controls matter when you&apos;re publishing a lot: dozens of
+                        These controls don&apos;t decide rankings by themselves. A useful, specific page has a better chance than a thin one on
+                        either platform. The controls matter when you&apos;re publishing a lot: dozens of
                         location pages, a long-running blog, or a migration with hundreds of old URLs to redirect.
                     </BlogText>
 
@@ -557,7 +564,7 @@ export default function GoHighLevelVsWordPressPage() {
                     </div>
                     <BlogText>
                         If you&apos;re still unsure, our advice is to start in HighLevel. It costs nothing extra, and a small
-                        site can move to WordPress later with the{" "}
+                        site can be rebuilt on WordPress later, using the{" "}
                         <a href="#switching" className={sourceLinkClass}>redirect steps further down this page</a>.
                     </BlogText>
 

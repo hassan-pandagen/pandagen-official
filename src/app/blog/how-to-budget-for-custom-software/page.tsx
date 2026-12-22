@@ -8,7 +8,7 @@ export const metadata = stackGuideMetadata(id);
 
 export default function Page() {
   return <StackGuide id={id}>
-    <p><strong>Plan for two costs: building the software, and running it every month after that. Our own systems start at $10,000 to build. Running one costs anything from the price of its hosting and email to a care plan from $500 a month.</strong> Ask every company for both numbers before you sign.</p>
+    <p><strong>Plan for two costs: building the software, and running it every month after that. Our own systems start at $10,000 to build. Running one costs anything from about $45 a month for hosting, database, email and the editor to a care plan from $500 a month.</strong> Ask every company for both numbers before you sign.</p>
     <p>The price goes up with more screens, more connections to other software, more kinds of users and more old records to move.</p>
     <h2>What should the budget include?</h2>
     <GuideTable caption="What to put in a custom software budget" headers={["Cost", "When you pay", "What to ask"]} rows={[
@@ -25,13 +25,23 @@ export default function Page() {
       ["Build", "$10,000", "$10,000"],
       ["Monthly cost", "$500, hosting included", "About $45 for hosting, database, email and editor"],
       ["12 months of that", "$6,000", "$540"],
-      ["First year", "$16,000", "$10,540, plus whoever does your updates and fixes"],
+      ["First year", "$16,000", "$10,540, plus the cost of someone to keep it updated and fixed"],
     ]} />
-    <p>The $45 comes from <Link href="/blog/website-monthly-running-cost">what our usual setup costs to run</Link>, and it goes up with traffic and data. Card fees, texts and AI use are extra in both columns. The two aren&apos;t equal: the care plan includes updates and fixes, and the $45 doesn&apos;t.</p>
-    <p>We split a system like this into 30% to start, 40% when the system is ready for you to review, and 30% after it passes a live test and launches. See <Link href="/pricing">our prices</Link>.</p>
+    <p>The $45 is from the vendors&apos; price pages, read in December 2026. See <Link href="/blog/website-monthly-running-cost">what our usual setup costs to run</Link>. It goes up with traffic and data. Card fees, texts and AI use are extra in both columns. The two aren&apos;t equal: the care plan includes updates and fixes, and the $45 doesn&apos;t.</p>
+    <p>On systems from $10,000, you pay 30% to start, 40% when the system is ready for you to review, and 30% after it passes a live test and launches. See <Link href="/pricing">our prices</Link>.</p>
+    <h2>What happens when you go over a service&apos;s limit?</h2>
+    <p>Some services charge you more and some stop working until next month. Ask which one you&apos;d prefer before launch. We read these pages in December 2026:</p>
+    <GuideTable caption="What six common services do when you use more than your plan includes" headers={["Service", "What it charges", "Past the limit"]} rows={[
+      [<><a key="supabase" href="https://supabase.com/docs/guides/platform/cost-control" target="_blank" rel="noopener noreferrer">Supabase</a> (database)</>, "Free, then from $25 a month", "On Pro, the spend cap is on by default, so that feature stops until next month. Turn the cap off and you pay for the extra"],
+      [<><a key="vercel" href="https://vercel.com/docs/spend-management" target="_blank" rel="noopener noreferrer">Vercel</a> (hosting)</>, "$20 a month on Pro", "You pay for the extra. Setting a budget doesn't stop it unless you also choose to pause the site"],
+      [<><a key="resend" href="https://resend.com/pricing" target="_blank" rel="noopener noreferrer">Resend</a> (email)</>, "Free for 3,000 emails a month, then $20 for 50,000", "You upgrade, or turn on extra emails at $0.90 per 1,000 on Pro"],
+      [<><a key="twilio" href="https://www.twilio.com/en-us/sms/pricing/us" target="_blank" rel="noopener noreferrer">Twilio</a> (texts)</>, "$0.0083 for each part of a US text, plus phone company fees", "No limit on the price page. Every text costs money"],
+      [<><a key="stripe" href="https://stripe.com/pricing" target="_blank" rel="noopener noreferrer">Stripe</a> (card payments)</>, "2.9% + 30¢ for each US card payment", "No limit on the price page. The fee grows with sales"],
+      [<><a key="claude-api" href="https://platform.claude.com/docs/en/api/rate-limits" target="_blank" rel="noopener noreferrer">Claude API</a> (AI)</>, "By the amount of text", "It pauses until next month at your account's spending limit. You can set a lower one"],
+    ]} />
     <h2>How do you keep the cost down?</h2>
     <ol>
-      <li><strong>Write down the job first.</strong> Use our <Link href="/blog/how-to-document-business-workflows">free workflow template</Link>. Clear steps get you a clearer quote.</li>
+      <li><strong>Write down the job first.</strong> Use our <Link href="/blog/how-to-document-business-workflows">free workflow template</Link>. Clear steps make it easier for a company to give you a price.</li>
       <li><strong>Build the part that wastes the most time.</strong> Leave the rest for later.</li>
       <li><strong>Use ready-made services</strong> for card payments, email and accounting.</li>
       <li><strong>Check you need custom at all.</strong> Compare <Link href="/blog/build-vs-buy-software-2026-cost-comparison">a custom CRM with buying one</Link>.</li>
@@ -41,7 +51,7 @@ export default function Page() {
     <p>A Step Above Medical trains medical staff. Sometimes one employer pays for six people. Stripe handles the payment, but someone still has to collect each student&apos;s details and signature. We built that step, so staff can see whose details are missing. It&apos;s a small part of the system that no payment tool would have handled for them.</p>
     <p>I used this project in <a href={source.url}>{source.publication}</a> when it asked how to divide a software budget. <Link href="/work/a-step-above-medical#medical-daily-workflow">See how the school uses it</Link>.</p>
     <h2>How do you budget for AI features?</h2>
-    <p>AI services charge by use, so work out three months: a quiet one, a normal one and a busy one. For example, if 200 people each send three documents, that&apos;s 600 to pay for. Count repeat questions too. Then cap the monthly spend, and name one person who&apos;s told when you&apos;re close to it.</p>
+    <p>AI services charge by use, so work out three months: a quiet one, a normal one and a busy one. For example, if 200 people each send three documents, that&apos;s 600 to pay for. Count repeat questions too. Count the requests, then multiply by the price the AI company lists that day. Then cap the monthly spend, and name one person who&apos;s told when you&apos;re close to it.</p>
     <p>Start with a small group for a month. Their real use will give you a better number than any estimate.</p>
     <h2>Who should own the accounts?</h2>
     <p>You should. Ask for the hosting, domain, email and payment accounts to be in your business&apos;s name, even if the builder manages them. Then you can change company without starting again. If you&apos;d like a price for your own project, <Link href="/contact">tell us what your team does by hand</Link>.</p>

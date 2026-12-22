@@ -1,0 +1,235 @@
+[
+ {
+  "site": "site-01",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [
+   "GPTBot",
+   "ClaudeBot",
+   "Google-Extended",
+   "CCBot"
+  ],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-02",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": false,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-03",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-04",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-05",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-06",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-07",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-08",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-09",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": false,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-10",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-11",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-12",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-13",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [
+   "GPTBot",
+   "ClaudeBot",
+   "Google-Extended",
+   "CCBot"
+  ],
+  "llms": false,
+  "home": 403,
+  "h1_in_html": null
+ },
+ {
+  "site": "site-14",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 403,
+  "h1_in_html": null
+ },
+ {
+  "site": "site-15",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-16",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-17",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-18",
+  "robots": 403,
+  "robots_valid": false,
+  "blocked": [],
+  "llms": false,
+  "home": 403,
+  "h1_in_html": null
+ },
+ {
+  "site": "site-19",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": false,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-20",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-21",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-22",
+  "robots": 403,
+  "robots_valid": false,
+  "blocked": [],
+  "llms": false,
+  "home": 403,
+  "h1_in_html": null
+ },
+ {
+  "site": "site-23",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [],
+  "llms": true,
+  "home": 200,
+  "h1_in_html": true
+ },
+ {
+  "site": "site-24",
+  "robots": 200,
+  "robots_valid": true,
+  "blocked": [
+   "GPTBot",
+   "OAI-SearchBot",
+   "ClaudeBot",
+   "PerplexityBot",
+   "Google-Extended",
+   "CCBot"
+  ],
+  "llms": false,
+  "home": 200,
+  "h1_in_html": false
+ }
+]

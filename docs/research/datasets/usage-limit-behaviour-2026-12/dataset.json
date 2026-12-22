@@ -1,0 +1,26 @@
+[
+ [
+  "Supabase",
+  "Pro spend cap on by default: feature stops until next cycle"
+ ],
+ [
+  "Vercel",
+  "extra is charged; a budget alone does not stop usage"
+ ],
+ [
+  "Resend",
+  "upgrade, or pay-as-you-go at $0.90 per 1,000 on Pro"
+ ],
+ [
+  "Twilio",
+  "charged per segment, no limit stated"
+ ],
+ [
+  "Stripe",
+  "charged per payment, no limit stated"
+ ],
+ [
+  "Claude API",
+  "pauses until next month at the account's spend limit"
+ ]
+]

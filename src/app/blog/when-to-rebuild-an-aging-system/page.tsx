@@ -9,7 +9,7 @@ export const metadata = stackGuideMetadata(id);
 export default function Page() {
   return <StackGuide id={id}>
     <p><strong>Rebuild an old business system, or the worst part of it, when your team needs a second one, usually spreadsheets and email, just to get through the day. If only one step is broken, repair it. If two good tools don&apos;t talk to each other, connect them.</strong> Follow a few real orders through your business to find out which you have.</p>
-    <p>You may hear this called legacy system modernization. It means updating or replacing old business software, and it can be a small job.</p>
+    <p>Some people call this legacy system modernization. It means fixing or replacing old business software, and it can be a small job. Replacing means moving to different software. Rebuilding means having your own version made.</p>
     <h2>What are the signs a system needs replacing?</h2>
     <ul>
       <li>Staff type the same details into two or more places.</li>
@@ -19,12 +19,23 @@ export default function Page() {
       <li>You can&apos;t add something simple, such as online payment.</li>
       <li>Customers call to ask about things they should be able to see.</li>
     </ul>
-    <p>Act on missing security updates first. The others depend on how much time they cost you.</p>
+    <p>We&apos;d deal with missing security updates first. The others depend on how much time they cost you.</p>
+    <h3>Has your software stopped getting security fixes?</h3>
+    <p>Check this list against what your business runs. The dates are from each vendor&apos;s own page, read on 23 December 2026:</p>
+    <GuideTable caption="When support ends for software older systems often run on" headers={["Software", "Support ends", "Can you pay for longer?"]} rows={[
+      [<><a key="windows-10" href="https://learn.microsoft.com/en-us/lifecycle/products/windows-10-home-and-pro" target="_blank" rel="noopener noreferrer">Windows 10</a></>, "Ended 14 October 2025", <><a key="yes,-for-hom" href="https://www.microsoft.com/en-us/windows/extended-security-updates" target="_blank" rel="noopener noreferrer">Yes, for home users</a>, until 12 October 2027</>],
+      [<><a key="microsoft-ac" href="https://learn.microsoft.com/en-us/lifecycle/products/access-2016" target="_blank" rel="noopener noreferrer">Microsoft Access 2016</a> and <a key="office-2019" href="https://learn.microsoft.com/en-us/lifecycle/products/microsoft-office-2019" target="_blank" rel="noopener noreferrer">Office 2019</a></>, "Ended 14 October 2025", "Not on the page"],
+      [<><a key="quickbooks-d" href="https://quickbooks.intuit.com/learn-support/en-us/help-article/feature-preferences/quickbooks-desktop-service-discontinuation-policy/L17cXxlie_US_en_US" target="_blank" rel="noopener noreferrer">QuickBooks Desktop 2023</a></>, "Ended 31 May 2026", "No, Intuit offers an upgrade"],
+      [<><a key="sql-server-2" href="https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2016" target="_blank" rel="noopener noreferrer">SQL Server 2016</a></>, "Ended 14 July 2026", "Yes, extended security updates"],
+      [<><a key="php-8.2" href="https://www.php.net/supported-versions.php" target="_blank" rel="noopener noreferrer">PHP 8.2</a>, which many websites run on</>, "31 December 2026", "Not on the page"],
+      [<><a key="windows-serv" href="https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016" target="_blank" rel="noopener noreferrer">Windows Server 2016</a></>, "12 January 2027", "Yes, extended security updates"],
+    ]} />
+    <p>An ended date doesn&apos;t always mean a rebuild. Sometimes you only need to update the server or the version. Ask whoever looks after the system what it runs on.</p>
     <h2>Legacy system modernization: repair, connect or rebuild?</h2>
     <GuideTable caption="Pick the smallest fix that solves the problem" headers={["What you find", "What to do", "How to check it worked"]} rows={[
       ["One step fails, such as a form that doesn't reach the right person", "Repair it", "Send a test and see who gets it"],
       ["Two tools work well, but staff copy details between them", "Connect them", "Change a record in one and look for it in the other"],
-      ["Several teams keep their own lists and disagree about an order", "Rebuild that part of the work", "Have both teams finish one test order without their own lists"],
+      ["Different teams each keep their own list, and the lists don't match", "Rebuild that part of the work", "Have both teams finish one test order without their own lists"],
       ["The software is no longer updated", "Replace it", "Copy your records into the new system and check the totals match"],
     ]} />
     <h2>How do you decide with real numbers?</h2>
@@ -43,12 +54,12 @@ export default function Page() {
       <li><strong>Decide which records you&apos;re bringing over</strong>, and keep a full copy of the old ones.</li>
       <li><strong>Run a small test.</strong> Let a few people use the new system on real orders while the old one keeps going.</li>
       <li><strong>Decide what problem would send you back to the old system.</strong> For example, a payment that doesn&apos;t match.</li>
-      <li><strong>Switch, then lock the old system</strong> if it allows that, so people can look things up but not add to it.</li>
+      <li><strong>Switch, then set the old system to read-only</strong> if you can, so staff can look things up but not add anything.</li>
     </ol>
-    <p>Your old system stays on until the test works. From your side, you need one person who knows the daily work and can make decisions.</p>
+    <p>Keep the old system on until the test works. From your side, you need one person who knows the daily work and can make decisions.</p>
     <h2>What happened at Panda Patches?</h2>
-    <p>Quotes, order updates and customer messages had moved into email and spreadsheets. Sales, artwork and production each needed the latest news, and people had to go looking for it. We started with small automations. As the work grew, we built a system around the way the teams already worked.</p>
-    <p>My PandaCodeGen co-founder, Imran Raza Ladhani, owns Panda Patches. I shared this example with <a href={source.url}>{source.publication}</a>. <Link href="/work/panda-patches">See the Panda Patches project</Link>.</p>
+    <p>Quotes, order updates and customer messages had moved into email and spreadsheets. Sales, artwork and production each needed the latest news, and people had to go looking for it. We started with small automations. As the work grew, we built <Link href="/work/panda-patches">a system around the way the teams already worked</Link>.</p>
+    <p>My PandaCodeGen co-founder, Imran Raza Ladhani, owns Panda Patches. I shared this example with <a href={source.url}>{source.publication}</a>.</p>
     <h2>What if the old system is a WordPress site?</h2>
     <p>Check what&apos;s really wrong first. If emails go to the wrong inbox, fix that. If staff spend the day moving bookings and payments between tools, a new homepage won&apos;t fix that, so include that work in the plan. See <Link href="/services/wordpress-migration">how we plan a WordPress move</Link> or <Link href="/services/custom-engineering">our custom systems</Link>.</p>
   </StackGuide>;

@@ -143,7 +143,7 @@ export default function WordPressMigrationCostPage() {
                             for a small site of up to 7 pages, $3,500 for a broader marketing site, and $5,000 where
                             templates, data or integrations multiply. Those are our prices, not a market average. If you
                             only want the same WordPress site on a different host, that&apos;s a different job and it&apos;s
-                            usually free: Kinsta&apos;s migration page is titled &ldquo;Unlimited Free WordPress Migrations
+                            often free: Kinsta&apos;s migration page is titled &ldquo;Unlimited Free WordPress Migrations
                             From All Hosts&rdquo;, and SiteGround offers a free Migrator plugin plus one free professional
                             migration for new clients. Don&apos;t pay platform-migration prices for a host change.
                         </p>
@@ -212,8 +212,8 @@ export default function WordPressMigrationCostPage() {
                                 <tr><th className="p-4">Tier</th><th className="p-4">Planning range</th><th className="p-4">Potential fit</th><th className="p-4">Common scope expansion</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Small site, few repeatable templates, bounded content and forms</td><td className="p-4">Redesign, custom data, many unique layouts or integrations</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">Broader marketing site, CMS, blog and defined integrations</td><td className="p-4">Complex search, localization, accounts or workflows</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Small site, few repeatable templates, bounded content and forms</td><td className="p-4">Redesign, custom data, many unique layouts or integrations</td></tr>
+                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">Broader marketing site, CMS, blog and defined integrations</td><td className="p-4">Complex search, localization, accounts or workflows</td></tr>
                                 <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Larger content, data, commerce or operational scope</td><td className="p-4">Subscriptions, regulated data, multiple systems or markets</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Application behavior and risk outside a standard website tier</td><td className="p-4">Discovery identifies the appropriate delivery model</td></tr>
                             </tbody>
@@ -248,7 +248,10 @@ export default function WordPressMigrationCostPage() {
                             <a href="https://kinsta.com/wordpress-hosting/migration/" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Kinsta</a>{" "}
                             and{" "}
                             <a href="https://www.siteground.com/kb/how_is_a_website_transfered" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>SiteGround</a>{" "}
-                            both move standard WordPress sites as part of their hosting. <strong>If all you need is a host
+                            both move standard WordPress sites as part of their hosting, and so do{" "}
+                            <a href="https://www.hostinger.com/website-migration" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Hostinger</a>{" "}
+                            and{" "}
+                            <a href="https://getflywheel.com/free-migrations/" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Flywheel</a>. On December 23, 2026 all four had their own staff do the move for free. SiteGround says that covers your first site, and Flywheel charges $49 if you want it done faster. <strong>If all you need is a host
                             change, don&apos;t pay migration prices for it.</strong>
                         </BlogText>
                     </div>
@@ -301,7 +304,7 @@ export default function WordPressMigrationCostPage() {
                         records were lost after the DNS has moved.
                     </BlogText>
 
-                    <BlogHeader id="pages">Price the templates, not the page count</BlogHeader>
+                    <BlogHeader id="pages">After page count, price the templates</BlogHeader>
                     <BlogText>
                         Price the systems that make the pages. One template can produce hundreds of consistent posts, while ten manually composed pages may
                         contain ten distinct layouts and behaviors. Group URLs by template, content model and journey.
@@ -371,8 +374,8 @@ export default function WordPressMigrationCostPage() {
                     </BlogText>
                     <InsightBox variant="info" label="Export is not acceptance">
                         A successful file or API response proves only that data was obtained. Migration acceptance needs
-                        counts, field mapping, relationship checks, media validation, exception reporting and sampled
-                        rendered parity in the target. Our{" "}
+                        counts, field mapping, relationship checks, media validation, a list of anything that failed, and a sample of new pages
+                        that look and read like the old ones. Our{" "}
                         <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className={inlineLinkClass}>step-by-step WordPress to Next.js migration guide</Link>{" "}
                         walks through the checks in order.
                     </InsightBox>
@@ -396,7 +399,7 @@ export default function WordPressMigrationCostPage() {
                     <BlogHeader id="seo">SEO migration scope</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            The SEO work in a migration is redirect mapping and output fidelity, and both cost far less before launch than after it. Six controls define the scope. They reduce avoidable technical risk and they entitle nobody to promise that rankings hold, which is why the monitoring line at the end belongs in the quote as well.
+                            The SEO work in a migration is sending each old address to the right new page and keeping the text, titles and labels intact, and both cost far less before launch than after it. Six controls define the scope. They reduce avoidable technical risk and they entitle nobody to promise that rankings hold, which is why the monitoring line at the end belongs in the quote as well.
                         </BlogText>
                     </div>
                     <BlogList
@@ -410,7 +413,7 @@ export default function WordPressMigrationCostPage() {
                         ]}
                     />
                     <BlogText>
-                        Google documents permanent redirects for site moves and recommends changing one major thing at a
+                        Google{" "}<a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>documents permanent redirects for site moves</a>{" "}and recommends changing one major thing at a
                         time where possible. Controls reduce avoidable technical risk, but rankings, indexing, traffic
                         and recovery timing remain controlled by search engines and are not guaranteed. We go through
                         what to expect in{" "}
@@ -422,7 +425,7 @@ export default function WordPressMigrationCostPage() {
 
                     <BlogHeader id="performance">Performance scope and the 90-plus target</BlogHeader>
                     <BlogText>
-                        We aim for a Lighthouse performance score above 90 on the agreed mobile and desktop pages. Your quote specifies the pages, test conditions, three passing runs for each page and device profile, exclusions and what we’ll do if a page misses the target. The score measures performance under those conditions. For what goes into it, see{" "}
+                        We aim for a Lighthouse performance score of 90 or more on the agreed mobile and desktop pages. Your quote specifies the pages, test conditions, three passing runs for each page and device profile, exclusions and what we’ll do if a page misses the target. The score measures performance under those conditions. For what goes into it, see{" "}
                         <Link href="/blog/core-web-vitals-explained" className={inlineLinkClass}>Core Web Vitals explained</Link>{" "}
                         and{" "}
                         <Link href="/blog/how-to-achieve-100-pagespeed" className={inlineLinkClass}>the engineering behind a top PageSpeed result</Link>.
@@ -520,7 +523,7 @@ export default function WordPressMigrationCostPage() {
                         Client content, data and brand assets remain client property. Custom deliverables transfer after
                         full payment under the signed agreement. PandaCodeGen retains reusable internal tools,
                         templates and pre-existing code. Third-party components retain their original licenses.
-                        We hand over the code and the provider accounts in writing.
+                        Once you&apos;ve paid in full, we hand over the code and the provider accounts in writing.
                     </BlogText>
 
                     <BlogHeader id="payment">Payment, refund and support</BlogHeader>
@@ -540,7 +543,7 @@ export default function WordPressMigrationCostPage() {
                     </div>
                     <BlogList
                         items={[
-                            "Normalize URL, template, data, plugin and integration scope.",
+                            "Make sure both quotes cover the same pages, page designs, data, plugins and connections.",
                             "Compare design, content, accessibility, SEO and analytics responsibility.",
                             "Check environments, test profiles, acceptance evidence and exclusions.",
                             "Check cutover, rollback, support, change control and incident ownership.",

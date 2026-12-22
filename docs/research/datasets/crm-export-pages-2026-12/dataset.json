@@ -1,0 +1,56 @@
+[
+ {
+  "crm": "HighLevel",
+  "contacts": "yes",
+  "deals": "yes",
+  "notes": "latest note only, up to 255 characters",
+  "files": "not stated",
+  "automations": "not stated",
+  "source": "help.gohighlevel.com/support/solutions/articles/48001238482 ; 155000002000"
+ },
+ {
+  "crm": "HubSpot",
+  "contacts": "yes",
+  "deals": "yes",
+  "notes": "one contact at a time, or by API",
+  "files": "not stated for record attachments",
+  "automations": "a spreadsheet and images of workflows",
+  "source": "knowledge.hubspot.com/import-and-export/export-records ; /export-contact-data ; /account-management/export-your-content-and-data"
+ },
+ {
+  "crm": "Salesforce",
+  "contacts": "yes, in the full data export",
+  "deals": "yes, in the full data export",
+  "notes": "not stated",
+  "files": "yes, if you tick the option",
+  "automations": "not stated",
+  "source": "trailhead.salesforce.com lex_implementation_data_export ; help.salesforce.com 000383962"
+ },
+ {
+  "crm": "Zoho CRM",
+  "contacts": "yes",
+  "deals": "yes",
+  "notes": "yes, 3,000 at a time",
+  "files": "yes, in the full backup",
+  "automations": "not stated",
+  "source": "help.zoho.com export-crm-data ; requesting-data-backup ; organizing-notes"
+ },
+ {
+  "crm": "Pipedrive",
+  "contacts": "yes",
+  "deals": "yes",
+  "notes": "yes, separately",
+  "files": "yes",
+  "automations": "not stated",
+  "source": "support.pipedrive.com/en/article/exporting-data-from-pipedrive"
+ },
+ {
+  "crm": "Close",
+  "contacts": "yes",
+  "deals": "yes",
+  "notes": "yes, as JSON",
+  "files": "not stated",
+  "automations": "not stated",
+  "source": "help.close.com/docs/exporting-data"
+ }
+]
