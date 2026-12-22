@@ -18,7 +18,7 @@ export default function Page() {
     ]} />
     <p>Our websites start at $1,500, which covers a simple catalog of a few products. Sites of 8 to 20 pages start at $3,500, and a large catalog starts at $5,000. See <Link href="/pricing">our prices</Link>.</p>
     <h3>Is a free WooCommerce quote plugin enough?</h3>
-    <p>For simple requests, often yes. We read the public descriptions of ten quote plugins on WordPress.org on 23 December 2026. Five say the free version can hide prices, one keeps that for its paid version, and four don&apos;t say. Only one lists file sharing in its free version. So if customers need to send artwork, test that before you choose a plugin.</p>
+    <p>For simple requests, often yes. We read the public descriptions of ten quote plugins on WordPress.org on 23 December 2026. Five say the free version can hide prices, one keeps that for its paid version, and four don&apos;t say. Only one lists file sharing in its free version. The plugins and what we read are in <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/wordpress-quote-plugins-2026-12" target="_blank" rel="noopener noreferrer">our public data</a>. So if customers need to send artwork, test that before you choose a plugin.</p>
     <h2>Do you need a quote form or a cart?</h2>
     <p>Use a quote form when a person has to look at the job before you can set a price. Use a cart when you can set the price without looking. You can also do both: sell standard items through checkout, and take quotes for custom ones.</p>
     <p>Different prices don&apos;t rule out a cart. A store can charge more for a larger size, for example with a <a href="https://woocommerce.com/document/variable-product/">WooCommerce product that has size or colour options</a>.</p>
@@ -26,16 +26,16 @@ export default function Page() {
     <p>Ask for the product, the size, the quantity, any artwork and how to reach the customer. Skip anything you don&apos;t need to set a price. Emblematic Studio&apos;s form asks for:</p>
     <ul>
       <li>the product, already filled in from the page the visitor came from</li>
-      <li>size, quantity and backing, which is how the product attaches</li>
+      <li>size, quantity and backing (how the item fixes to a garment or surface)</li>
       <li>artwork, if they have it</li>
       <li>name, company, phone and email</li>
     </ul>
-    <p>The form checks the file&apos;s type and size and emails everything to the studio. The artwork goes by email and isn&apos;t kept on the website. Tell people when they&apos;ll hear back and whether you have a minimum order, and send a test request yourself every month. If more than one person answers requests, log each one in a shared list or CRM with a name beside it, so none sits in an inbox.</p>
+    <p>The form checks the file&apos;s type and size and emails everything to the studio. The website checks the artwork and passes it on by email. It doesn&apos;t keep a copy. Tell people when they&apos;ll hear back and whether you have a minimum order, and send a test request yourself every month. If more than one person answers requests, log each one in a shared list or CRM with a name beside it, so none sits in an inbox.</p>
     <figure><Image src="/work/emblematic-studio-quote-form.png" alt="The Emblematic Studio quote form: a short request for product, size, quantity and backing, followed by name, company, phone and email fields" width={1440} height={900} sizes="(min-width: 1000px) 960px, 100vw" /><figcaption>The quote form on Emblematic Studio, an independent client project.</figcaption></figure>
     <h2>How do you keep a catalog easy to update?</h2>
-    <p>Keep one product list and let every part of the site read from it. On Emblematic Studio, one list of 22 products feeds the menus, the catalog page, the quote form and the sitemap, so nobody can update one and forget another.</p>
+    <p>Keep one master list of products, and have every page and menu use it. On Emblematic Studio, one list of 22 products feeds the menus, the catalog page, the quote form and the sitemap, so nobody can update one and forget another.</p>
     <p>Write each product&apos;s materials, sizes and uses as text on its page, not only inside a photo or PDF, and say what the price depends on. Shoppers get an answer before they ask, and search engines and AI assistants can read it.</p>
-    <p>If your staff change products often, keep that list in an editing tool such as Sanity, so they can update it without a developer. If products change a few times a year, a developer can keep the list in the site&apos;s code. When you stop selling something, set its old page to forward visitors to a similar product.</p>
+    <p>If your staff change products often, keep that list in an editing screen such as Sanity, so they can update it without a developer. If products change a few times a year, a developer can keep the list in the site&apos;s code. When you stop selling something, send visitors from its old page to a similar product.</p>
     <p>We build catalog sites through our <Link href="/services/custom-engineering">custom website service</Link>. If your staff will edit the products, see our <Link href="/services/cms-development">Sanity CMS service</Link>, and if you need payment, stock or shipping, now or later, see <Link href="/services/ecommerce">online stores</Link>. Not sure which way fits? <Link href="/contact">Send us your product list</Link> and we&apos;ll tell you.</p>
     <h2>For developers: a free working example</h2>
     <p>You can skip this part if you&apos;re the owner: it&apos;s for whoever builds your site. The example isn&apos;t Emblematic Studio&apos;s code and holds no client data. It&apos;s four made-up products and a script that checks them, then builds the menu links, quote options and sitemap from that one list.</p>

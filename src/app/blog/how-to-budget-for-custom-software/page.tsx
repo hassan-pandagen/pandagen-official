@@ -8,7 +8,7 @@ export const metadata = stackGuideMetadata(id);
 
 export default function Page() {
   return <StackGuide id={id}>
-    <p><strong>Plan for two costs: building the software, and running it every month after that. Our own systems start at $10,000 to build. Running one costs anything from about $45 a month for hosting, database, email and the editor to a care plan from $500 a month.</strong> Ask every company for both numbers before you sign.</p>
+    <p><strong>Plan for two costs: building the software, and running it every month after that. Our own systems start at $10,000 to build. Running one costs about $45 a month for the services it uses if you look after it yourself, or from $500 a month for a care plan that includes hosting, updates and fixes.</strong> Ask every company for both numbers before you sign.</p>
     <p>The build price goes up with more screens, more connections to other software such as accounting or payments, more old records to move and more kinds of users, for example staff who see different things from customers. We write down the job with you first, then fix the price.</p>
     <h2>What should the budget include?</h2>
     <p>Budget for six things: the build, moving your old records, hosting and services, bills that grow with use, updates and fixes, and new features.</p>
@@ -33,12 +33,12 @@ export default function Page() {
     <h2>What happens when you go over a service&apos;s limit?</h2>
     <p>Some services charge you more and some stop working until next month. Ask which one you&apos;d prefer before launch. We read these pages in December 2026:</p>
     <GuideTable caption="What six common services do when you use more than your plan includes" headers={["Service", "What it charges", "Past the limit"]} rows={[
-      [<><a key="supabase" href="https://supabase.com/docs/guides/platform/cost-control" target="_blank" rel="noopener noreferrer">Supabase</a> (database)</>, "Free, then from $25 a month", "On Pro, the spend cap is on by default, so that feature stops until next month. Turn the cap off and you pay for the extra"],
-      [<><a key="vercel" href="https://vercel.com/docs/spend-management" target="_blank" rel="noopener noreferrer">Vercel</a> (hosting)</>, "$20 a month on Pro", "You pay for the extra. Setting a budget doesn't stop it unless you also choose to pause the site"],
+      [<><a key="supabase" href="https://supabase.com/docs/guides/platform/cost-control" target="_blank" rel="noopener noreferrer">Supabase</a> (database)</>, "Free, then from $25 a month", "On Pro, the spend cap is on by default, so the extra use stops working until next month. Turn the cap off and you pay for it"],
+      [<><a key="vercel" href="https://vercel.com/docs/spend-management" target="_blank" rel="noopener noreferrer">Vercel</a> (hosting)</>, "$20 a month on Pro", "You pay for the extra. Setting a budget only warns you, unless you also tell Vercel to pause the site when you reach it"],
       [<><a key="resend" href="https://resend.com/pricing" target="_blank" rel="noopener noreferrer">Resend</a> (email)</>, "Free for 3,000 emails a month, then $20 for 50,000", "You upgrade, or turn on extra emails at $0.90 per 1,000 on Pro"],
-      [<><a key="twilio" href="https://www.twilio.com/en-us/sms/pricing/us" target="_blank" rel="noopener noreferrer">Twilio</a> (texts)</>, "$0.0083 for each part of a US text, plus phone company fees", "No limit on the price page. Every text costs money"],
+      [<><a key="twilio" href="https://www.twilio.com/en-us/sms/pricing/us" target="_blank" rel="noopener noreferrer">Twilio</a> (texts)</>, "Under a cent ($0.0083) for each part of a US text, plus phone company fees. A long text counts as several", "No limit on the price page. Every text costs money"],
       [<><a key="stripe" href="https://stripe.com/pricing" target="_blank" rel="noopener noreferrer">Stripe</a> (card payments)</>, "2.9% + 30¢ for each US card payment", "No limit on the price page. The fee grows with sales"],
-      [<><a key="claude-api" href="https://platform.claude.com/docs/en/api/rate-limits" target="_blank" rel="noopener noreferrer">Claude API</a> (AI)</>, "By the amount of text", "It pauses until next month at your account's spending limit. You can set a lower one"],
+      [<><a key="claude-api" href="https://platform.claude.com/docs/en/api/rate-limits" target="_blank" rel="noopener noreferrer">Claude API</a> (an AI service your software calls)</>, "By the amount of text", "It pauses until next month at your account's spending limit. You can set a lower one"],
     ]} />
     <h2>How do you keep the cost down?</h2>
     <ol>
@@ -56,7 +56,7 @@ export default function Page() {
     <p>AI services charge by use, so work out three months: a quiet one, a normal one and a busy one. For example, if 200 people each send three documents, that&apos;s 600 to pay for. Count repeat questions too. Count the requests, then multiply by the price the AI company lists that day. Then cap the monthly spend, and name one person who&apos;s told when you&apos;re close to it.</p>
     <p>Start with a small group for a month. Their real use will give you a better number than any estimate.</p>
     <h2>Who should own the accounts?</h2>
-    <p>You should. Ask for the hosting, domain, email and payment accounts to be in your business&apos;s name, even if the builder manages them. With us, the code is yours too once you&apos;ve paid in full. Then you can change company without starting again.</p>
+    <p>You should. Ask for the hosting, domain, email and payment accounts to be in your business&apos;s name, even if the builder manages them. If hosting comes with a care plan, as ours can, ask for it to be moved to your account when the plan ends. With us, the code is yours too once you&apos;ve paid in full. Then you can change company without starting again.</p>
     <p>Want a price for your own project? <Link href="/contact">Tell us what your team does by hand</Link>, which programs it uses and how many people need to log in.</p>
   </StackGuide>;
 }

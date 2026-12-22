@@ -179,15 +179,15 @@ export default function BuildVsBuySoftware2026Page() {
                         <li>With five people, HubSpot costs $17,700 over three years and Salesforce $18,000, against $28,000 for our smallest build with the care plan. Building doesn&apos;t pay back on cost.</li>
                     </ul>
                     <BlogText>
-                        Our custom systems start at $10,000. The price goes up with the number of jobs the system does, the programs it connects to and the old data we have to move. Our larger builds take 3 to 6 weeks once you agree the scope, and the code and accounts are yours once you&apos;ve paid in full. Bigger systems can also cost more than $500 a month to look after. The care plan is optional. Without it, you pay the hosting and arrange your own updates.
+                        Our custom systems start at $10,000. The price goes up with the number of jobs the system does, the programs it connects to and the old data we have to move. We give you the build time in the written quote, and the code and accounts are yours once you&apos;ve paid in full. Bigger systems can also cost more than $500 a month to look after. The care plan is optional. Without it, you pay the hosting and arrange your own updates.
                     </BlogText>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Do the AI features cost extra?</h3>
                     <BlogText>
-                        Often, yes, and the prices above leave that out. We read the vendors&apos; pages on December 23, 2026:
+                        It depends on the vendor, and the prices above leave AI charges out. We read the vendors&apos; pages on December 23, 2026:
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li>HubSpot Sales Hub Professional includes <a href="https://legal.hubspot.com/hubspot-product-and-services-catalog" target="_blank" rel="noopener noreferrer" className="text-cognac underline">3,000 HubSpot Credits a month</a>. Its customer service AI uses 50 for each conversation it resolves, so that covers 60 conversations. Extra credits cost 1 cent each if you turn on pay as you go.</li>
-                        <li>Salesforce&apos;s <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">pricing page</a> says you can add AI to its Core plan and above. Pro Suite sits below Core.</li>
+                        <li>HubSpot Sales Hub Professional includes <a href="https://legal.hubspot.com/hubspot-product-and-services-catalog" target="_blank" rel="noopener noreferrer" className="text-cognac underline">3,000 HubSpot Credits a month</a>. Each chat its customer service AI resolves uses 50, so that covers 60 chats. Extra credits cost 1 cent each if you turn on pay as you go.</li>
+                        <li>Salesforce&apos;s <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">pricing page</a> says you can add AI to its Core plan and above. Pro Suite, the plan in our example, is cheaper than Core, so you can&apos;t add it there.</li>
                         <li>HighLevel sells its <a href="https://help.gohighlevel.com/support/solutions/articles/155000003906-ai-employee-access-rebilling-and-reselling" target="_blank" rel="noopener noreferrer" className="text-cognac underline">AI Employee</a> separately, either by use or as a monthly plan.</li>
                     </ul>
                     <BlogText>
@@ -196,7 +196,7 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <h3 id="cheaper-plans" className="mt-8 mb-3 text-xl font-bold text-charcoal">Cheaper plans to check first</h3>
                     <BlogText>
-                        Salesforce Starter is $25 a person a month. HubSpot Starter was listed from $7 a person on December 15, and HighLevel Starter is $97 for any number of users. If a small team needs contacts, reminders and a simple list of deals, try one of these before anything custom. HighLevel also <Link href="/blog/best-website-builder-for-gohighlevel-agencies#ghl-per-subaccount" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">charges some add-ons for each client account</Link>.
+                        Salesforce Starter was listed at $25 a person a month on December 23. HubSpot Starter was listed from $7 a person on December 15, and HighLevel Starter is $97 for any number of users. If a small team needs contacts, reminders and a simple list of deals, try one of these before anything custom. HighLevel also <Link href="/blog/best-website-builder-for-gohighlevel-agencies#ghl-per-subaccount" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">charges some add-ons for each client account</Link>.
                     </BlogText>
 
                     <BlogHeader id="when-buy-wins">Build vs buy software: when should you buy?</BlogHeader>

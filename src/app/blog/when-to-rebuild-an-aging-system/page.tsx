@@ -9,7 +9,7 @@ export const metadata = stackGuideMetadata(id);
 export default function Page() {
   return <StackGuide id={id}>
     <p><strong>Rebuild an old business system, or the worst part of it, when your team can&apos;t get through the day without spreadsheets and email on the side. If only one step is broken, repair it. If two good tools don&apos;t talk to each other, connect them.</strong> Follow a few real orders through your business to find out which you have.</p>
-    <p>Some people call this legacy system modernization. It means fixing or replacing old business software, and it can be a small job. Replacing means moving to different software. Rebuilding means having your own version made.</p>
+    <p>Some people call this legacy system modernization. It means fixing or replacing old business software, and it can be a small job. Replacing means moving to different software you can buy. Rebuilding means having your own version made. Replace when a ready-made product already does the job, and rebuild when none does.</p>
     <h2>What are the signs a system needs replacing?</h2>
     <p>An old system needs replacing when it costs your staff time every day or stops getting security fixes. Look for these six signs:</p>
     <ul>
@@ -28,8 +28,8 @@ export default function Page() {
       [<><a key="microsoft-ac" href="https://learn.microsoft.com/en-us/lifecycle/products/access-2016" target="_blank" rel="noopener noreferrer">Microsoft Access 2016</a> and <a key="office-2019" href="https://learn.microsoft.com/en-us/lifecycle/products/microsoft-office-2019" target="_blank" rel="noopener noreferrer">Office 2019</a></>, "Ended 14 October 2025", "Not on the page"],
       [<><a key="quickbooks-d" href="https://quickbooks.intuit.com/learn-support/en-us/help-article/feature-preferences/quickbooks-desktop-service-discontinuation-policy/L17cXxlie_US_en_US" target="_blank" rel="noopener noreferrer">QuickBooks Desktop 2023</a></>, "Ended 31 May 2026", "No, Intuit offers an upgrade"],
       [<><a key="sql-server-2" href="https://learn.microsoft.com/en-us/lifecycle/products/sql-server-2016" target="_blank" rel="noopener noreferrer">SQL Server 2016</a></>, "Ended 14 July 2026", "Yes, extended security updates"],
-      [<><a key="php-8.2" href="https://www.php.net/supported-versions.php" target="_blank" rel="noopener noreferrer">PHP 8.2</a>, which many websites run on</>, "31 December 2026", "Not on the page"],
-      [<><a key="windows-serv" href="https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016" target="_blank" rel="noopener noreferrer">Windows Server 2016</a></>, "12 January 2027", "Yes, extended security updates"],
+      [<><a key="php-8.2" href="https://www.php.net/supported-versions.php" target="_blank" rel="noopener noreferrer">PHP 8.2</a>, which many websites run on</>, "Ends 31 December 2026", "Not on the page"],
+      [<><a key="windows-serv" href="https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016" target="_blank" rel="noopener noreferrer">Windows Server 2016</a></>, "Ends 12 January 2027", "Yes, extended security updates"],
     ]} />
     <p>An ended date doesn&apos;t always mean a rebuild. Sometimes you only need to update the server or the version. Ask whoever looks after the system what it runs on.</p>
     <h2>Legacy system modernization: repair, connect or rebuild?</h2>
@@ -37,7 +37,7 @@ export default function Page() {
     <GuideTable caption="Pick the smallest fix that solves the problem" headers={["What you find", "What to do", "How to check it worked"]} rows={[
       ["One step fails, such as a form that doesn't reach the right person", "Repair it", "Send a test and see who gets it"],
       ["Two tools work well, but staff copy details between them", "Connect them", "Change a record in one and look for it in the other"],
-      ["Different teams each keep their own list, and the lists don't match", "Rebuild that part of the work", "Have both teams finish one test order without their own lists"],
+      ["Different teams each keep their own list of customers or orders, and the lists don&apos;t match", "Rebuild that part of the work", "Have both teams finish one test order without their own lists"],
       ["The software is no longer updated", "Replace it", "Copy your records into the new system and check the totals match"],
     ]} />
     <h2>How do you decide with real numbers?</h2>
@@ -50,14 +50,14 @@ export default function Page() {
     </ol>
     <p>For example, 15 minutes lost on each of 200 orders is 50 hours a month. At $25 an hour, that&apos;s $1,250 a month. These are made-up numbers to show the sum. Use your own.</p>
     <h2>What does a rebuild cost?</h2>
-    <p>Our business systems start at $10,000, with a fixed price in writing. A repair, a connection or a rebuild of one part can cost less, and we quote it after looking at what you have. When you compare monthly costs, count hosting, updates and fixes. See <Link href="/blog/how-to-budget-for-custom-software">what to put in the budget</Link>, and <Link href="/blog/build-vs-buy-software-2026-cost-comparison">when buying a ready-made tool is cheaper</Link>.</p>
+    <p>Our business systems, including websites with booking, payments or a portal, start at $10,000, with a fixed price in writing. A repair, a connection or a rebuild of one part can cost less, and we quote it after looking at what you have. When you compare monthly costs, count hosting, updates and fixes. See <Link href="/blog/how-to-budget-for-custom-software">what to put in the budget</Link>, and <Link href="/blog/build-vs-buy-software-2026-cost-comparison">when buying a ready-made tool is cheaper</Link>.</p>
     <h2>How do you replace a system without stopping work?</h2>
     <ol>
       <li><strong>Start with one part.</strong> Choose the step that causes the most manual work.</li>
       <li><strong>Decide which records you&apos;re bringing over</strong>, such as customers, orders, notes and files. Keep a full copy of the old ones, and decide who can see it.</li>
       <li><strong>Run a small test.</strong> Show a few people how to use the new system, then let them use it on real orders while the old one keeps going.</li>
       <li><strong>Decide what problem would send you back to the old system.</strong> For example, a payment that doesn&apos;t match.</li>
-      <li><strong>Switch on a quiet day, tell staff who to call if something fails, then set the old system to read-only</strong> if you can, so staff can look things up but not add anything.</li>
+      <li><strong>Switch on a quiet day, tell staff who to call if something fails, then lock the old system</strong> if you can (read-only), so staff can look things up but can&apos;t change anything.</li>
     </ol>
     <p>Keep the old system on until the test works. From your side, you need one person who knows the daily work and can make decisions.</p>
     <h2>What happened at Panda Patches?</h2>
