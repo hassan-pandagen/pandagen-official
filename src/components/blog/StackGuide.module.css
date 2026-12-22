@@ -11,6 +11,8 @@
 .article a { color: #93401c; text-decoration: underline; text-underline-offset: 4px; }
 .body ol, .body ul { padding-left: 25px; margin: 24px 0; }
 .body li { margin: 12px 0; }
+.body > ol { list-style: decimal; }
+.body > ul { list-style: disc; }
 .body figure { margin: 32px 0; }
 .body img { width: 100%; height: auto; border: 1px solid #d6d0c6; }
 .body figcaption { color: #57534e; font-size: 15px; line-height: 1.6; margin-top: 12px; }

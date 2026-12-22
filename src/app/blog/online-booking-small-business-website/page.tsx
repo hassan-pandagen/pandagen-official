@@ -2,7 +2,7 @@ import Link from "next/link";
 import StackGuide, { GuideTable, stackGuideMetadata } from "@/components/blog/StackGuide";
 import { asOf, spec } from "@/data/spec-facts";
 
-// 25 Oct 2026. Tool facts come from each vendor's own page and sit in spec-facts.json
+// 25 Oct 2026, prices re-read 23 Dec 2026. Tool facts come from each vendor's own page and sit in spec-facts.json
 // (booking-*). Squarespace Scheduling is left out on purpose: its price page showed no
 // figures when checked, and we don't quote what we couldn't read. The case study facts are
 // the ones the owner confirmed on 21 Oct 2026 on /work/a-step-above-medical.
@@ -13,41 +13,61 @@ const link = (key: string, text: string) => <a href={spec(key).source} target="_
 
 export default function Page() {
   return <StackGuide id={id}>
-    <p><strong>If you take one-to-one appointments, a scheduling tool such as Cal.com or Calendly is enough. If your site is on Wix, its own Bookings app is the shortest path. If a booking has to trigger fees, dates, a venue, certificates and staff records, it needs a custom build.</strong> The deciding question is what has to happen after someone clicks Book.</p>
-    <p>We build the custom kind, so we say where a cheaper route is the right one. Tool details below come from each vendor&apos;s own page, read on {asOf("booking-calcom-free")}. Plans and prices change, so check the source before you buy.</p>
+    <p><strong>Most small businesses can add an online booking system by putting a tool such as Cal.com, Calendly or Square on their site. If your site is on Wix, start with Wix Bookings. You need a custom system only when a booking creates other jobs for your staff, such as class seats, deposits, certificates or staff records.</strong></p>
+    <p>We build the custom kind, so we&apos;ve tried to be clear about when you don&apos;t need it.</p>
 
-    <h2>Which booking route fits which business?</h2>
-    <GuideTable caption={`Online booking routes for a small business website, from each vendor's own page, ${asOf("booking-calcom-free")}`} headers={["Route", "Fits", "Taking payment, per its own page"]} rows={[
-      [link("booking-calcom-free", "Cal.com"), "Appointments and calls with one person or a small team", "Free plan accepts Stripe and PayPal; Teams is $12 per user per month on yearly billing"],
-      [link("booking-calendly-payments", "Calendly"), "The same, with a wider set of integrations", "Not on the Free plan; Stripe and PayPal from Standard"],
-      [link("booking-wix-payments", "Wix Bookings"), "Sites already built on Wix", "Needs a Premium plan to accept online payments"],
-      ["WordPress booking plugin", "Sites on WordPress that want booking inside the page", "Depends on the plugin. Check its payment and email features before you install it"],
-      [<Link key="custom" href="/services/custom-engineering">Custom build</Link>, "Classes, courses or events where a booking sets off other work", "Whatever you build: we used Stripe on the page itself"],
+    <h2>Which booking option fits your business?</h2>
+    <GuideTable caption={`Ways to add booking to a small business website. Prices from each vendor's page, ${asOf("booking-calcom-free")}`} headers={["Option", "Good for", "Price", "Taking payment"]} rows={[
+      [link("booking-calcom-free", "Cal.com"), "One person taking appointments or calls", "Free for one user; teams $12 a user a month, billed yearly", "Stripe and PayPal, even on the free plan"],
+      [link("booking-calendly-payments", "Calendly"), "Meetings and calls", "Free for one event type; Standard $10 a seat a month, billed yearly", "Stripe and PayPal from the Standard plan"],
+      [link("booking-square-price", "Square Appointments"), "Salons and other shops that also take cards in person", "Free, $49 or $149 a month for each location", "Online card fee of 3.3% + 30¢ on the free plan, 2.9% + 30¢ on paid plans"],
+      [link("booking-wix-payments", "Wix Bookings"), "Sites already on Wix, including classes", "Free to add, but you need a paid Wix plan to accept bookings", "Online or in person"],
+      ["WordPress booking plugin", "Sites already on WordPress", "Depends on the plugin; many have a free version", "Check which version includes payments"],
+      [<Link key="custom" href="/services/custom-engineering">Custom system</Link>, "Classes, courses, venues or events with their own rules", "From $10,000 with us", "Full payment or deposits, set by your rules"],
     ]} />
 
-    <h2>When is a scheduling tool or builder app enough?</h2>
-    <p>A scheduling tool is enough when the thing you sell is a time slot. A customer picks a time, you get a calendar entry and an email, and nothing else has to change. A hairdresser, a consultant and a tutor all fit. The tool books the slot and a person handles the rest.</p>
-    <p>Your website builder&apos;s own booking app is the next-simplest choice if your site already lives on that platform. You avoid a second login and a second bill, though you inherit the builder&apos;s plan limits, which is why the payment rules in the table matter.</p>
+    <p>Wix builds the whole website, and Square can give you a simple booking site. Cal.com and Calendly only add a calendar, so you need a website to put it on.</p>
 
-    <h2>When does a business need a custom booking system?</h2>
-    <p>Custom starts to pay off when booking is the first step of a longer process. If each booking has a fee that depends on the course, a seat limit per class, a venue, a confirmation that states all three, and a record the team uses afterwards, a calendar widget can&apos;t carry it. You end up copying details by hand between tools, which is the cost you were trying to remove.</p>
+    <h2>How do you add an online booking system to your website?</h2>
+    <p>With a booking tool, most of the work is setting your hours:</p>
+    <ol>
+      <li><strong>List your services</strong> with how long each one takes and what it costs.</li>
+      <li><strong>Connect your real calendar</strong> so nobody books a time you&apos;re already busy.</li>
+      <li><strong>Set your limits.</strong> Add gaps between bookings, the shortest notice you&apos;ll accept and your cancellation rule.</li>
+      <li><strong>Turn on payment</strong> if people don&apos;t turn up. A deposit helps.</li>
+      <li><strong>Put it on your site.</strong> Show the calendar inside one of your pages, or link a Book button to it. The button should be easy to find on a phone.</li>
+      <li><strong>Test it.</strong> Book, pay, change the time and cancel, all from your phone.</li>
+    </ol>
 
-    <h2>What does a real before and after look like?</h2>
-    <p>A Step Above Medical, a medical training business, ran its old WordPress site with an enquiry form. The team replied by email and sent each student a Stripe payment link. Certificates were made by hand. The owner confirmed those details on 21 October 2026.</p>
-    <p>Students now choose a class and pay in full or leave a deposit through Stripe on the website. Checkout holds the seat for 30 minutes. Once the payment goes through, the student gets a confirmation email.</p>
-    <p>What happens if a student pays the rest in cash on the first day? Staff find the balance in a report and record the payment against the booking. The instructor records attendance. An administrator checks that the student has paid in full, signed the paperwork and met the course requirements before approving the certificate for email delivery.</p>
+    <h2>When do you need a custom booking system?</h2>
+    <p>When the booking is only the first step. Each of these is a sign:</p>
+    <ul>
+      <li>Classes have a set number of seats, and different prices or places.</li>
+      <li>People pay a deposit now and the rest later.</li>
+      <li>You rent out rooms or a venue, with rules about time, equipment or approval.</li>
+      <li>Staff copy each booking into a spreadsheet or another system.</li>
+      <li>You issue certificates or other papers afterwards.</li>
+    </ul>
+    <h3>Booking for a venue</h3>
+    <p>A venue needs more than a time slot: rooms, setup time between events, a deposit, and often a yes from you before the booking is final. Try one real event in a ready-made tool first. If you want guests to stay on your own web address, show the calendar inside your site. A link sends them to the tool&apos;s address.</p>
+    <p>Check ready-made software for your trade first. For training schools, we compared <Link href="/blog/class-registration-software-vs-custom-booking-system">eight class registration tools</Link>.</p>
+
+    <h2>What does a custom system change?</h2>
+    <p>A Step Above Medical, a medical training business, ran its old WordPress site with an enquiry form. The team replied by email and sent each student a Stripe payment link. Certificates were made by hand.</p>
+    <p>Students now choose a class and pay in full or leave a deposit through Stripe on the website. The seat is held for 30 minutes while they pay. Once the payment goes through, the student gets a confirmation email.</p>
+    <p>What happens if a student pays the rest in cash on the first day? Staff look up what&apos;s still owed and record the payment against the booking. The instructor records attendance. An administrator checks that the student has paid in full, signed the paperwork and met the course requirements before approving the certificate for email delivery.</p>
     <p>Try that same booking in any tool you&apos;re considering. Can the person checking students in see what&apos;s owed? Can the person issuing certificates see who qualified? <Link href="/work/a-step-above-medical#medical-daily-workflow">See how the school handles both jobs</Link>.</p>
 
-    <h2>What should you ask before you pick a route?</h2>
+    <h2>What should you check before you choose?</h2>
     <ul>
-      <li>Does a booking only need a time, or also a price, a seat count and a location?</li>
-      <li>Who sends the confirmation email today, and what does it contain?</li>
-      <li>What does your team do with each booking afterwards, and can the tool do that step?</li>
-      <li>Does payment happen through a processor such as Stripe, so card details never sit on your own site?</li>
-      <li>What do the plan and the payment fees cost each month at your booking volume?</li>
+      <li>Does the price go up with each staff member, location or booking?</li>
+      <li>Can customers change or cancel without calling you?</li>
+      <li>Does a payment company such as Stripe or Square handle the card? Your website should never store card numbers.</li>
+      <li>Can you download your bookings and customer list if you leave?</li>
+      <li>Can people use it with your own web address, or do they land on the tool&apos;s site?</li>
     </ul>
 
-    <h2>Where we fit</h2>
-    <p>If a scheduling tool covers you, use one. If your bookings feed fees, emails, certificates or staff records, we build that kind of system on <Link href="/services/custom-engineering">custom engineering</Link>, and it can connect to the tools you already use. For classes and courses, see our <Link href="/services/training-business-websites">training business websites and booking systems</Link>. For the other costs around a site, see the <Link href="/blog/website-monthly-running-cost">monthly running cost guide</Link>. To talk through your own bookings, <Link href="/contact">send us a note</Link>.</p>
+    <h2>What will it cost?</h2>
+    <p>If you take simple appointments, start with a free tool. If you need a new website too, ours start at $1,500 and can include one of these tools. A website with its own booking, payments, automatic emails and staff portal starts at $10,000. See our <Link href="/services/training-business-websites">booking websites for training businesses</Link> and <Link href="/blog/website-monthly-running-cost">what a website costs to run</Link>, or <Link href="/contact">tell us how your bookings work</Link>.</p>
   </StackGuide>;
 }

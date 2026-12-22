@@ -15,7 +15,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 | 1 | how-to-migrate-wordpress-to-nextjs | Done, live 6 Dec |
 | 2 | top-nextjs-agencies-2026 | Done, live 6 Dec |
 | 3 | website-migration-cost-2026 | Done, live 6 Dec |
-| 4 | shopify-stocky-sunset-date-2026 | Done, live 6 Dec |
+| 4 | shopify-stocky-sunset-date-2026 | Done, live 6 Dec; shortened 23 Dec |
 | 5 | shopify-app-costs-real-monthly-bill | Done, live 6 Dec (app bill calculator) |
 | 6 | webflow-true-cost | Done, live 6 Dec (Webflow cost calculator, partner price count) |
 | 7 | shopify-store-speed-optimization | Done, live 6 Dec |
@@ -43,7 +43,7 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 3. wordpress-ai-security-risk-2026: done 11 Dec; shortened and re-read 23 Dec
 4. will-migrating-hurt-my-seo: done 10 Dec
 5. squarespace-migration-cost: done 11 Dec
-6. best-website-builder-for-gohighlevel-agencies: done 11 Dec
+6. best-website-builder-for-gohighlevel-agencies: done 11 Dec; shortened, prices re-read 23 Dec
 7. website-redesign-cost: done 11 Dec
 8. webflow-migration-cost: done 12 Dec (both directions; owns "webflow migration cost")
 9. top-custom-web-development-agencies-usa-2026: done 12 Dec (shortlist + alternatives, 8 entries rechecked)

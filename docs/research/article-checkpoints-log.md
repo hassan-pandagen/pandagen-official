@@ -1554,3 +1554,27 @@ Search Console, 28 to 90 days to 19 Dec 2026; seodata US volumes.
 - **Correction in our own data:** the 30 Nov summary counted a check as passed only at a score of exactly 1. Lighthouse's pass mark is 0.9. Layout shift failures were 4, not 9; sites passing every scored check were 11, not 9. The script, summary.csv and README are fixed and the page says so. "Most sites are scored on three" was also wrong: 15 of 30 were scored on two.
 - Not applied from outside review: rerunning the EmDash import on our own WordPress sites, monthly price and advisory history, publishing invoices or client patch times.
 - Titles and H1s unchanged. Check back 6 and 20 January 2027.
+
+## 2026-12-23: Stocky, Meta tracking, HighLevel (2), $5,000 website, workflows, booking, catalog, build vs buy, software budget, rebuilding a system, AEO glossary
+
+Titles and H1s unchanged on all twelve. Search Console 28 days to 21 Dec 2026; seodata US volumes.
+
+| Post | Seen in search | Main change |
+|---|---|---|
+| shopify-stocky-sunset-date-2026 | 51 impressions, position 22.7 | About 3,000 to 1,250 words. Dated status table, can and can't do list from Shopify's own guide, dated log of Shopify's wording |
+| fix-meta-ad-tracking-2026 | 68, 28.5 | About 3,900 to 1,500 words. Causes table, 30-minute test |
+| gohighlevel-keep-crm-replace-website | 69, 36.7 | About 4,700 to 1,800 words. Lead test table kept; PHP question answered |
+| best-website-builder-for-gohighlevel-agencies | 60, 16.9 | About 5,700 to 1,900 words. 50-client cost table on month-to-month prices; Simvoly and Duda extra-site prices added (both now published) |
+| custom-website-5000-whats-included | 22, 26.2 | About 3,250 to 1,500 words. Table from $500 to $10,000. The old example was a booking system, which starts at $10,000; now said plainly |
+| how-to-document-business-workflows | 52, 48.8 | Free Excel template (public/resources/workflow-documentation-template.xlsx) |
+| online-booking-small-business-website | 9, 21.8 | Prices re-read, Square added, setup steps, venue section |
+| product-catalog-website-without-cart | 9, 12.8 | Four ways to build it first; developer example moved down |
+| build-vs-buy-software-2026-cost-comparison | none | About 3,650 to 1,350 words. Three-year cost for ten people. The page said we don't publish a CRM price; the service page says from $10,000, so it now matches |
+| how-to-budget-for-custom-software | none | First-year example at published prices |
+| when-to-rebuild-an-aging-system | 1 | Six signs, repair or connect or rebuild table, how to switch |
+| aeo-web-performance-glossary | "aeo glossary of terms every seo should know" 55 at 7.8 | Eight terms to learn first; Agentic Browsing line corrected to match our December data |
+
+- Numbered and bulleted lists on StackGuide pages had lost their markers; fixed in StackGuide.module.css.
+- HubSpot's prices could not be re-read on 23 Dec (page is built with JavaScript). The page gives the 15 Dec reading and says so.
+- Outside review before or after each rewrite. Not applied: monthly reruns of the HighLevel test, publishing store-against-Meta gaps, doubts about delivery times and free bug fixes (both confirmed by the owners).
+- Check back 6 and 20 January 2027.

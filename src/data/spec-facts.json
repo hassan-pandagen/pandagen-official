@@ -1787,23 +1787,31 @@
       "vendor": "Cal.com",
       "label": "Cal.com free plan and Teams price",
       "value": "lists a free plan for one user with unlimited event types that can accept Stripe and PayPal payments, and a Teams plan at $12 per user per month on yearly billing",
-      "verifiedAt": "2026-10-25",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 60,
       "source": "https://cal.com/pricing"
     },
     "booking-calendly-payments": {
       "vendor": "Calendly",
       "label": "Calendly payments by plan",
-      "value": "shows payments as unavailable on its Free plan and lists Stripe and PayPal connections from the Standard plan",
-      "verifiedAt": "2026-10-25",
+      "value": "shows payments as unavailable on its Free plan and lists Stripe and PayPal connections from the Standard plan, at $10 a seat a month on yearly billing",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 60,
       "source": "https://calendly.com/pricing"
+    },
+    "booking-square-price": {
+      "vendor": "Square",
+      "label": "Square Appointments plans",
+      "value": "lists Free at $0, Plus at $49 and Premium at $149 a month per location, with online card fees of 3.3% + 30 cents on Free and 2.9% + 30 cents on Plus and Premium",
+      "verifiedAt": "2026-12-23",
+      "reviewDays": 60,
+      "source": "https://squareup.com/us/en/appointments/pricing"
     },
     "booking-wix-payments": {
       "vendor": "Wix",
       "label": "Wix Bookings online payments",
-      "value": "says you can add Wix Bookings for free but must upgrade your site to a Premium plan to accept online payments",
-      "verifiedAt": "2026-10-25",
+      "value": "says you can add Wix Bookings for free but must upgrade your site to accept bookings",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 90,
       "source": "https://support.wix.com/en/article/wix-bookings-about-wix-bookings"
     },

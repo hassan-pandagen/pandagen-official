@@ -1,15 +1,15 @@
-import { POST_LAUNCH_SUPPORT, SIGNED_SCOPE_REFUND } from "@/data/company-facts";
+import { SIGNED_SCOPE_REFUND } from "@/data/company-facts";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import { ArrowLeft, ArrowRight, Package } from "lucide-react";
-import { CheckCircle2, ClipboardCheck } from "@/components/ui/EditorialIcons";
+import { CheckCircle2 } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
 import dynamicImport from "next/dynamic";
 import type { Metadata } from "next";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogAuthor, BlogHeader, BlogHighlight, BlogList, BlogQuote, BlogText, StatCard } from "@/components/ui/BlogStyles";
+import { BlogAuthor, BlogHeader, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
         description: pageDescription,
         type: "article",
         publishedTime: "2026-06-14",
-        modifiedTime: "2026-11-30",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/custom-website-5000-whats-included")],
@@ -72,7 +72,7 @@ const articleSchema = {
             description: pageDescription,
             image: ogImageUrlForPath("/blog/custom-website-5000-whats-included"),
             datePublished: "2026-06-14",
-            dateModified: "2026-11-30",
+            dateModified: "2026-12-23",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -87,8 +87,8 @@ const articleSchema = {
             mainEntityOfPage: { "@id": `${canonicalUrl}#webpage` },
             articleSection: "Pricing",
             inLanguage: "en-US",
-            wordCount: 2279,
-            timeRequired: "PT11M",
+            wordCount: 1400,
+            timeRequired: "PT6M",
             keywords: ["custom website cost", "website migration", "project scope", "Next.js development"],
             about: [
                 { "@type": "Thing", name: "Web development", sameAs: ["https://en.wikipedia.org/wiki/Web_development"] },
@@ -105,7 +105,7 @@ const articleSchema = {
             description: pageDescription,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-06-14",
-            dateModified: "2026-11-30",
+            dateModified: "2026-12-23",
             inLanguage: "en-US",
         },
         {
@@ -148,14 +148,10 @@ export default function CustomWebsite5000Page() {
                             What a Custom Website <span className="italic text-cognac">Starting at $5,000</span> Includes
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            A $5,000 custom website from us is our Scale tier: for more than 20 pages, a large
-                            catalogue, subscriptions or custom commerce logic, or more than one language. It includes a
-                            custom Next.js site, a content editor your team uses, a planned redirect for every old page,
-                            a staged launch, and the code and accounts handed to you. The price is fixed in writing
-                            before we start. Smaller sites start at $1,500 (up to 7 pages) or $3,500 (8 to 20 pages).
-                        </p>
-                        <p className="mt-4 text-xs text-stone-500">
-                            Offer terms reviewed November 30, 2026. A signed proposal or SOW controls if it differs from this guide.
+                            A $5,000 website from us is a site with more than 20 pages, a large catalogue, subscriptions
+                            or more than one language. You get the design and build, a way to edit it yourself, redirects from your old
+                            pages, testing, launch and 30 days of free support. With a smaller budget, $1,500
+                            starts a site of up to 7 pages and $3,500 starts one of 8 to 20. A site with online booking and a staff portal costs more, from $10,000.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -167,309 +163,139 @@ export default function CustomWebsite5000Page() {
                         name="Hassan Jamal"
                         role="Co-founder and Lead Engineer"
                         postId="custom-website-5000-whats-included" published="2026-06-14"
-                        readTime="11 min read"
-                        bio="Hassan leads PandaCodeGen's engineering work on scoped, search-sensitive migrations and custom builds."
+                        readTime="6 min read"
+                        bio="Hassan builds websites and booking systems for small businesses."
                         linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                     />
 
-                    <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
-                        <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
-                        <BlogList
-                            items={[
-                                "Scale starts at $5,000 for more than 20 pages, a large catalogue, subscriptions or more than one language. Starter starts at $1,500 and Growth at $3,500.",
-                                "The written scope, agreed before work starts, fixes the price and lists what is and isn't included.",
-                                "You pay 30% when we start and 70% on delivery.",
-                                "Speed, support, ownership, refunds and anything out of scope are all written into the agreement.",
-                                "A small store isn't automatically Scale: a simple catalogue of a few products starts at Starter.",
-                            ]}
-                        />
-                    </section>
-
-                    {/* 8 Oct 2026: this heading said "a range entry", and the paragraph below said "the Scale range". Both were left over from the old Scale price band retired on 9 Sep 2026. Scale starts at $5,000 with no published ceiling. */}
-                    <BlogHeader>Why $5,000 is a starting price, not a promise</BlogHeader>
-                    <BlogText>
-                        $5,000 is where Scale starts, not a fixed package, because two sites with the same page count
-                        can be very different jobs. One may contain static marketing pages and a simple form. The other may include products, customer accounts, checkout,
-                        a CRM, consented analytics, localization, search, and years of redirect history. Page count is
-                        useful, but templates, integrations, data, risk, and acceptance work usually matter more.
-                    </BlogText>
-                    <BlogText>
-                        PandaCodeGen uses the Scale tier for larger migrations, commerce frontends, custom lead
-                        journeys, and integration-heavy builds. A project can move below or above a planning tier after
-                        discovery. We document the reason before onboarding so a buyer can compare the actual work,
-                        not just the headline. The tiers themselves sit on our{" "}
-                        <Link href="/pricing" className="text-cognac hover:underline font-medium">pricing page</Link>, and our{" "}
-                        <Link href="/blog/how-much-does-a-website-cost" className="text-cognac hover:underline font-medium">website cost guide</Link>{" "}
-                        explains which scope inputs move a project between them. For a smaller site, our{" "}
-                        <Link href="/services/small-business-website-design" className="text-cognac hover:underline font-medium">small business website design</Link>{" "}
-                        page covers the tiers below Scale.
-                    </BlogText>
-
-                    <div className="my-10 grid gap-4 sm:grid-cols-3">
-                        {/* 8 Oct 2026: Starter and Growth showed flat prices. All three tiers are starting prices. */}
-                        <StatCard stat="From $1,500" label="Starter" context="Small, controlled migration scope" />
-                        <StatCard stat="From $3,500" label="Growth" context="Broader content and CMS scope" />
-                        <StatCard stat="From $5,000" label="Scale" context="Larger or integration-heavy scope" />
-                    </div>
-
-                    <BlogHeader id="how-many-pages">How many pages does $5,000 get you?</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            $5,000 doesn&apos;t buy a set number of pages; it buys a set of templates. <strong>What costs
-                            money is the number of distinct templates, not the number of URLs.</strong> A hundred-page site running on six templates is a smaller build
-                            than a twelve-page site where every page is bespoke, and the second one is the project that
-                            blows a $5,000 budget while the first fits comfortably.
-                        </BlogText>
+                    <BlogHeader id="tiers">What does each budget get you?</BlogHeader>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Budget</th><th scope="col" className="p-4">What you get from us</th><th scope="col" className="p-4">Time</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>From $500</strong></th><td className="p-4 align-top">One landing page added to a site you already have</td><td className="p-4 align-top">Quoted with the page</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>From $1,500</strong> (Starter)</th><td className="p-4 align-top">A small site of up to 7 pages, or a simple catalogue of a few products</td><td className="p-4 align-top">1 to 2 weeks</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>From $3,500</strong> (Growth)</th><td className="p-4 align-top">8 to 20 pages, with a content editor your team can use</td><td className="p-4 align-top">2 to 4 weeks</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>From $5,000</strong> (Scale)</th><td className="p-4 align-top">More than 20 pages, a large catalogue, subscriptions, custom pricing or shipping rules, or more than one language</td><td className="p-4 align-top">3 to 6 weeks</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>From $10,000</strong></th><td className="p-4 align-top">A website with booking, payments, automatic emails and a staff or customer portal</td><td className="p-4 align-top">Quoted with the scope</td></tr>
+                            </tbody>
+                        </table>
                     </div>
                     <BlogText>
-                        Before you compare any quote against this figure, count your templates rather than your pages:
-                        home, a service layout, a listing, a detail page, an article, contact. Six templates and a
-                        content model will carry almost any number of pages. If a vendor is quoting you by page count,
-                        they are either pricing bespoke design for every page, which is expensive and usually
-                        unnecessary, or they are about to build you six templates and charge by URL.
+                        These are starting prices. We build on WordPress or as a custom site in Next.js, whichever suits the job. Your price is fixed in writing before we start. For prices beyond ours, see <Link href="/blog/how-much-does-a-website-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how much a website costs</Link>. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> has the details.
+                    </BlogText>
+                    <BlogText>
+                        If a booking system is what you need, $5,000 won&apos;t cover it. <Link href="/work/a-step-above-medical" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">A Step Above Medical</Link> is an example of that bigger job: website, class booking, payments and a staff portal in one project.
                     </BlogText>
 
-                    {/* 8 Oct 2026: said "a planning range", wording from the retired Scale price range. */}
-                    <BlogQuote>
-                        The Scale tier is a starting price, not a fixed package. The signed statement of work decides what you actually get.
-                    </BlogQuote>
-
-                    <BlogHeader>What a Scale build normally contains</BlogHeader>
-                    <BlogText>
-                        A Scale build normally includes a custom Next.js front end, a content system your team
-                        can actually edit without a developer, a full URL inventory with page-by-page redirect
-                        decisions so existing search traffic survives the move, a staged launch rather than a flip of
-                        the switch, and the repository handed over to you at the end.
-                    </BlogText>
-                    <BlogText>
-                        Where paid advertising is in scope, it also means server-side conversion tracking rather than a browser tag alone. Hosting
-                        for this kind of site typically sits on usage-based infrastructure rather than a fixed monthly
-                        platform fee, so what you pay tracks what you use.
-                    </BlogText>
-                    <BlogText>
-                        With our maintenance or SEO plan, hosting is included. Without one, the site runs on hosting in
-                        your own name, paid to the provider directly.
-                    </BlogText>
-                    <BlogText>
-                        The rest of this article reads as a scope, not a package list, because two projects
-                        with the same headline scope routinely need different work, and a buyer who signs a list
-                        instead of a scope finds that out late. So the detail below is what belongs in the written
-                        scope, and none of it should be assumed until it is in there:
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "A Next.js frontend plus an agreed way to edit content, naming the content types, who can do what, how preview works and how things get published.",
-                            "A dated inventory of URLs, templates, metadata, canonicals, structured data, media, internal links, and important search queries.",
-                            "A page-level keep, replace, redirect, or retire decision for existing URLs, plus rendered-output and redirect-chain checks.",
-                            "Forms, email, CRM, calendar, commerce, search, analytics, consent, and advertising integrations listed individually.",
-                            "Server-side conversion tracking where paid advertising is in scope, with the specific events, the consent handling, and the verification method named rather than assumed.",
-                            "Responsive implementation for the agreed mobile and desktop layouts and current browser support matrix.",
-                            "Accessibility checks against the standard and conformance target named in the SOW, with exclusions and remediation defined.",
-                            "Security controls appropriate to the data and workflows, including validation, authorization, secrets, abuse controls, logging, and dependency review.",
-                            "A staged launch plan with DNS, cache, data freeze, monitoring, rollback, and responsibility assignments.",
-                            "Documentation, training, credentials, account handover, and a repository transition where agreed.",
-                        ]}
-                    />
-                    <BlogText>
-                        Our{" "}
-                        <Link href="/services/custom-engineering" className="text-cognac hover:underline font-medium">custom engineering service</Link>{" "}
-                        page describes how that work is organized. Where the project starts on an existing platform, our{" "}
-                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline font-medium">WordPress migration service</Link>{" "}
-                        and our{" "}
-                        <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline font-medium">migration cost assessment</Link>{" "}
-                        cover the URL and redirect work in the list above. Commerce scope is described on our{" "}
-                        <Link href="/services/ecommerce" className="text-cognac hover:underline font-medium">ecommerce engineering</Link> page.
-                    </BlogText>
-                    <BlogText>
-                        Conversion tracking is worth naming separately because it is one of the items buyers most often
-                        assume is included. Browser-side tags and server-side event forwarding are different pieces of
-                        work with different failure modes, and how much of the customer journey you want measured is
-                        its own scope driver. A single purchase or inquiry event is a smaller build than a set covering
-                        content views, cart, checkout start and pipeline stages, each one implemented, consent-aware
-                        and verified. Decide how much of that funnel matters before the scope is written rather than
-                        after launch. What the server-side work involves is set out in our guide to{" "}
-                        <Link href="/blog/meta-conversions-api-setup-cost" className="text-cognac hover:underline font-medium">Meta Conversions API setup</Link>.
-                    </BlogText>
-
-                    <BlogHeader>The part that is easy to miss when comparing quotes</BlogHeader>
-                    <BlogText>
-                        Ask every provider who reads the numbers with you after the tracking is switched on. Most of the
-                        build, another competent team can also deliver; this is where quotes differ.
-                    </BlogText>
-                    <BlogText>
-                        Plenty of setups hand you a dashboard and end the engagement there, and a dashboard nobody can interpret is just another
-                        bill. Because we build the conversion tracking rather than reselling a tool, we can sit with
-                        the data afterwards and say which campaigns are worth more budget, which are quietly spending
-                        it, and where the measurement itself is unreliable enough that you should not act on it yet.
-                    </BlogText>
-                    <BlogText>
-                        That describes the service. It doesn&apos;t promise an outcome. Nobody can tell you in advance
-                        what your ads will do. But when you compare two quotes, it is worth asking each provider who
-                        reads the numbers with you once the build is finished, and what happens when the numbers
-                        disagree with each other. How that work is done is in our guide to{" "}
-                        <Link href="/blog/fix-meta-ad-tracking-2026" className="text-cognac hover:underline font-medium">diagnosing a broken ad-tracking path</Link>.
-                    </BlogText>
-
-                    <BlogHeader>What the price doesn&apos;t include by default</BlogHeader>
-                    <BlogText>
-                        A $5,000 quote doesn&apos;t include everything, so a clear one lists its exclusions as well as
-                        its inclusions. Without them, two people can sign the same price while imagining different
-                        projects. Typical items that need an explicit decision include original
-                        copywriting, brand identity, product photography, large data cleanup, paid third-party tools,
-                        multilingual content, legal review, complex customer accounts, custom ERP work, ongoing SEO,
-                        campaign management, and content entry beyond the agreed inventory.
-                    </BlogText>
-                    <BlogText>
-                        Extra pages and small feature changes are not a problem when discussed. Minor agreed tweaks may
-                        fit inside the project or included support. Material additions receive a written estimate and
-                        require approval. The parties can agree fixed-price, hourly, weekly, or another structure for
-                        that added work. If the brief is to rebuild an existing site, not build a new one, our{" "}
-                        <Link href="/blog/website-rebuild-cost-2026" className="text-cognac hover:underline font-medium">rebuild cost assessment</Link>{" "}
-                        and{" "}
-                        <Link href="/blog/website-redesign-cost" className="text-cognac hover:underline font-medium">redesign cost breakdown</Link>{" "}
-                        list the items that most often turn up as exclusions.
-                    </BlogText>
-
-                    <BlogHeader id="agent-checks">Will the site pass Google&apos;s agent-readiness checks?</BlogHeader>
-                    <BlogText>
-                        Ask before you sign, because Google&apos;s Lighthouse now has an Agentic Browsing category that
-                        checks for a well-formed accessibility tree, a stable layout and an llms.txt file. In our
-                        nine-site test on 29 August 2026, seven of the nine sites failed the accessibility-tree check. A
-                        $5,000 build should be tested against these checks before handover, on the agreed pages.
-                    </BlogText>
-                    <BlogText>
-                        Our own site scored 3 of 3 on 30 November 2026 with Lighthouse 13.6.0. A Lighthouse result is
-                        a build-quality test, not a Google ranking. Our guide to the 
-                        <Link href="/blog/agentic-browsing-pagespeed-score" className="text-cognac hover:underline font-medium">Agentic Browsing score</Link> explains
-                        each check and how to fix it.
-                    </BlogText>
-
-                    <BlogHeader>How the 90+ performance target works</BlogHeader>
-                    <BlogText>
-                        A 90+ performance target means the agreed pages must score 90 or higher in Lighthouse before
-                        handover. We can include a 90 or higher <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Lighthouse</Link> performance acceptance target for the
-                        representative pages and environments named in the accepted terms. The test should specify
-                        mobile and desktop profiles, tool and browser version, consent state, authentication state,
-                        geography or runner, and any third-party conditions.
-                    </BlogText>
-                    <BlogText>
-                        Our normal acceptance method uses <BlogHighlight>three passing runs for every agreed page and
-                        profile</BlogHighlight>. Testing only the homepage is not enough when another template carries
-                        the business risk. A site may use lazy loading, but that does not make its other routes
-                        irrelevant. Product, article, landing, checkout, or application templates should be represented
-                        when they are in scope.
-                    </BlogText>
-                    <BlogText>
-                        Lighthouse is a controlled delivery measurement. It does not guarantee field Core Web Vitals,
-                        rankings, traffic, conversions, or revenue. The SOW states the remedy if an agreed acceptance
-                        test is not met. Our explainer on{" "}
-                        <Link href="/blog/core-web-vitals-explained" className="text-cognac hover:underline font-medium">Core Web Vitals</Link>{" "}
-                        covers the field measurement that sits alongside it, and our guide to{" "}
-                        <Link href="/blog/how-to-speed-up-your-website" className="text-cognac hover:underline font-medium">speeding up a website</Link>{" "}
-                        describes the engineering behind the score.
-                    </BlogText>
-
-                    <BlogHeader>Payment, refund, and change control</BlogHeader>
-                    <BlogText>
-                        You pay 30% when we start and 70% on delivery, unless we agree another schedule in writing. Currency, taxes, invoice dates, approvals, pause rights, cancellation, and delivery
-                        conditions should be stated before work begins.
-                    </BlogText>
-                    <BlogText>
-                        {SIGNED_SCOPE_REFUND} Your bank or payment provider handles settlement, which can take up to 10 to 12 business days.
-                    </BlogText>
-                    <BlogText>
-                        Your signed agreement explains how we check delivery and what we can put right first. If you change your mind or cancel partway through, the agreement and any written exceptions determine what happens to work in progress and whether you receive a partial refund.
-                    </BlogText>
-
-                    <BlogHeader>Support after launch</BlogHeader>
-                    <BlogText>
-                        {POST_LAUNCH_SUPPORT}
-                    </BlogText>
-                    <BlogText>
-                        Included support should cover defects in signed deliverables and the minor agreed adjustments
-                        described in the SOW. New features, extra pages, new integrations, client changes, and
-                        third-party platform changes are separately scoped unless the agreement says otherwise. Custom
-                        engagements can use a longer support or maintenance arrangement.
-                    </BlogText>
-
-                    <BlogHeader>Who owns the finished work</BlogHeader>
-                    <BlogText>
-                        You own the finished site: the code, design files, domain and hosting are yours at handover,
-                        along with your content, data and brand assets. Rights in custom work transfer under the signed
-                        terms, normally after full payment. PandaCodeGen retains its reusable internal tools, templates, methods, and pre-existing
-                        code. Third-party components keep their original licenses. Our article on{" "}
-                        <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline font-medium">what website ownership actually covers</Link>{" "}
-                        sets out the questions to ask any provider about this.
-                    </BlogText>
-                    <BlogText>
-                        The domain, hosting, repository, analytics, email, commerce, CRM, and other business accounts
-                        can be created under client-controlled credentials when agreed. PandaCodeGen can manage them
-                        when requested, but the arrangement, access, billing owner, exit process, and handover must be
-                        documented. <BlogHighlight>No vendor or agency lock-in should be assumed merely from the word
-                        &quot;custom.&quot;</BlogHighlight>
-                    </BlogText>
-
-                    <BlogHeader>How to compare this quote with another provider</BlogHeader>
-                    <BlogText>
-                        Compare a $5,000 quote with another provider&apos;s on seven written details, not on provider size or location: the exact inventory, the named deliverables and exclusions, the acceptance tests, the revision and change-order terms, the payment and ownership terms, the support definition, and the third-party costs sitting outside the fee.
-                    </BlogText>
-                    <div className="my-8 rounded-xl border border-stone-200 bg-stone-50 p-6">
-                        <h3 className="mb-4 flex items-center gap-2 text-xl font-bold text-charcoal">
-                            <ClipboardCheck className="h-5 w-5 text-cognac" /> Compare these written details
-                        </h3>
-                        <BlogList
-                            items={[
-                                "Exact page, template, content, integration, and migration inventory.",
-                                "Named deliverables, exclusions, client dependencies, and approval owners.",
-                                "Acceptance tests, environments, evidence, defect remedy, and launch responsibilities.",
-                                "Revision limits and the process for pricing added work.",
-                                "Payment milestones, cancellation, refunds, ownership, licenses, and account control.",
-                                "Support duration, start date, coverage, response expectations, and ongoing maintenance.",
-                                "Third-party subscription, usage, hosting, tax, and transaction costs.",
-                            ]}
-                        />
+                    <BlogHeader id="included">What&apos;s included in the $5,000?</BlogHeader>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Part</th><th scope="col" className="p-4">What we do</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Design and build</strong></th><td className="p-4 align-top">Page layouts for phone and computer, built from your real content</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Editing</strong></th><td className="p-4 align-top">Your team can change words and photos without a developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Old addresses</strong></th><td className="p-4 align-top">Every old page address sends visitors to the right new page</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Forms and tools</strong></th><td className="p-4 align-top">Each form, email, calendar or CRM connection is listed by name</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Accessibility</strong></th><td className="p-4 align-top">Built so people who use a screen reader or only a keyboard can use it (the WCAG 2.2 AA standard)</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Speed</strong></th><td className="p-4 align-top">The pages named in the scope must score 90 or more out of 100 on Google&apos;s free speed test, Lighthouse, before handover</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Launch</strong></th><td className="p-4 align-top">We test everything on a private copy first, then switch over with a way back</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Handover</strong></th><td className="p-4 align-top">Training for your team, plus the code, design files and accounts once you&apos;ve paid in full</td></tr>
+                            </tbody>
+                        </table>
                     </div>
                     <BlogText>
-                        Our notes on{" "}
-                        <Link href="/blog/cheap-web-developer" className="text-cognac hover:underline font-medium">what a low quoted rate leaves out</Link>{" "}
-                        and{" "}
-                        <Link href="/blog/website-developer-agency" className="text-cognac hover:underline font-medium">how to assess a development agency</Link>{" "}
-                        expand on the same checklist, and our{" "}
-                        <Link href="/blog/top-custom-web-development-agencies-usa-2026" className="text-cognac hover:underline font-medium">shortlist of US custom web development agencies</Link>{" "}
-                        shows it used on named firms.
+                        Your written scope lists the exact pages and connections. If something isn&apos;t in it, ask before you sign.
                     </BlogText>
 
-                    <BlogHeader>What the money buys for the business</BlogHeader>
+                    <BlogHeader id="costs-more">What costs more?</BlogHeader>
                     <BlogText>
-                        Judge any quote by what the site will do once it is live: take bookings or orders without staff stepping in, send the follow-up emails, keep records in one place, and let your team edit pages without a developer. A quote that covers those saves staff time every week. A cheaper quote that leaves them out moves the cost onto your team.
+                        These usually need their own line and price:
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>writing, photography and a new logo</li>
+                        <li>cleaning up a messy product list or old records</li>
+                        <li>connecting accounting, stock or other business software</li>
+                        <li>customer accounts with different rights for different people</li>
+                        <li>telling Google or Meta about each sale directly from your website. See <Link href="/blog/meta-conversions-api-setup-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what that setup costs</Link></li>
+                        <li>paid apps and tools</li>
+                        <li>ongoing SEO and running your ads</li>
+                    </ul>
+                    <BlogText>
+                        You can add a page or a feature later. We&apos;ll give you a written price before we start it. For an existing site, compare <Link href="/blog/website-rebuild-cost-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the cost of a rebuild</Link> with <Link href="/blog/website-redesign-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the cost of a redesign</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="how-many-pages">How many pages do you get for $5,000?</BlogHeader>
+                    <BlogText>
+                        More than 20, as a guide and not a limit. The number of different layouts matters more. Fifty service pages can share one layout. Twelve pages that are each designed from scratch can take longer.
                     </BlogText>
                     <BlogText>
-                        Our case studies show what each project included, for example <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">A Step Above Medical</Link>: the website, booking, payments and a staff portal in one project.
+                        Count your layouts before you ask for quotes: home, service, product, article, contact.
                     </BlogText>
-                    <BlogHeader>Which tier should you start with?</BlogHeader>
+
+                    <BlogHeader id="under-5000">Can you get a good website for under $5,000?</BlogHeader>
                     <BlogText>
-                        Start with the smallest tier that honestly fits the job, and move up only when the scope needs it.
-                        A small brochure migration may fit Starter. A content-led business with a CMS and more
-                        templates may fit Growth. Scale is the better planning anchor when commerce, a larger inventory,
-                        custom workflows, or deeper integrations matter most.
+                        Yes, if the site is small. Our own prices start at $1,500 for up to 7 pages, and we don&apos;t have a minimum project size. Many small businesses should start there. If a quote is far lower than the others, check <Link href="/blog/cheap-web-developer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a cheap quote leaves out</Link>.
                     </BlogText>
                     <BlogText>
-                        If one or two pages or features sit outside the initial package, we can add and discuss them in
-                        the written scope. The first call is for fit and inventory, not pressure to buy the largest tier.
-                        Our{" "}
-                        <Link href="/work" className="text-cognac hover:underline font-medium">delivered project write-ups</Link>{" "}
-                        show what each kind of scope looked like in practice, and our guide to{" "}
-                        <Link href="/blog/how-long-does-a-custom-website-take" className="text-cognac hover:underline font-medium">how long a custom website takes</Link>{" "}
-                        covers the schedule side of the same decision.
+                        For $500 we can add one landing page to a site you already have. We wouldn&apos;t promise a full custom website for that. A website builder you run yourself is a better use of $500.
                     </BlogText>
+
+                    <BlogHeader id="monthly">What will it cost each month?</BlogHeader>
+                    <BlogText>
+                        You&apos;ll pay for your domain, your email and any paid apps. Hosting is included with our maintenance or SEO plan, which starts at $500 a month. If you don&apos;t want a plan, the site runs on hosting in your own name and you pay the provider. See <Link href="/blog/website-monthly-running-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a website costs to run</Link>.
+                    </BlogText>
+
+                    <BlogHeader id="payment">How do payment and refunds work?</BlogHeader>
+                    <BlogText>
+                        You pay 30% to start and 70% on delivery. On projects from $5,000 you can choose to spread it instead: 30% to start, 20% before launch, and 50% in up to six monthly payments after launch. The total stays the same, with no interest.
+                    </BlogText>
+                    <BlogText>
+                        {SIGNED_SCOPE_REFUND} It isn&apos;t a refund for a change of mind. Your agreement says how delivery is
+                        checked.
+                    </BlogText>
+
+                    <BlogHeader id="support">What happens after launch?</BlogHeader>
+                    <BlogText>
+                        You get 30 days of free support from the day the site goes live. If something we built has a bug, we fix it free, even after the 30 days. New pages and features get a written price first.
+                    </BlogText>
+                    <BlogText>
+                        You own the code, the design files and the accounts once you&apos;ve paid in full. Another developer can take over whenever you like. Use <Link href="/blog/do-you-own-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">this ownership checklist</Link> with any company you hire.
+                    </BlogText>
+
+                    <BlogHeader id="compare">How to compare a $5,000 quote with others</BlogHeader>
+                    <BlogText>
+                        Ask each company to answer these in writing:
+                    </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Which pages, layouts and connections are included?</li>
+                        <li>What isn&apos;t included?</li>
+                        <li>What happens to our old page addresses?</li>
+                        <li>How will you prove the site works before we pay the last part?</li>
+                        <li>Who owns the code, the domain and the accounts?</li>
+                        <li>What does it cost each month after launch?</li>
+                        <li>How long is free support, and what does it cover?</li>
+                        <li>What does an extra page cost?</li>
+                    </ol>
+                    <BlogText>
+                        A cheaper quote that skips three of these isn&apos;t cheaper yet. Our guide to <Link href="/blog/website-developer-agency" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">choosing a website developer or agency</Link> covers the rest.
+                    </BlogText>
+                    <h3 id="agent-checks" className="mt-8 mb-3 text-xl font-bold text-charcoal">One newer check to ask for</h3>
+                    <BlogText>
+                        Lighthouse has an experimental set of checks for how well AI assistants can read and use a page. In our December 2026 test of 30 sites, 17 failed the part that checks buttons, links and labels. Ask for this test on your main pages before handover. <Link href="/blog/agentic-browsing-pagespeed-score" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Our guide</Link> explains each check.
+                    </BlogText>
+
 
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
-                        <h2 className="mb-3 font-serif text-3xl">Book a call with the founders</h2>
+                        <h2 className="mb-3 font-serif text-3xl">Not sure which price fits?</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            We will inventory the important pages, integrations, search signals, data, performance
-                            profiles, ownership needs, and launch risks. Then we will recommend the closest tier and
-                            document additions before onboarding.
+                            Send us your current site or your list of pages. We&apos;ll tell you which price fits and what
+                            you can leave out.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white transition-colors hover:bg-cognac/90">
                             Book a 15-min call <ArrowRight className="h-4 w-4" />

@@ -8,20 +8,48 @@ export const metadata = stackGuideMetadata(id);
 
 export default function Page() {
   return <StackGuide id={id}>
-    <p><strong>Consider rebuilding when the people doing the work have to keep a second system alive just to get through the day.</strong> Before you price a rebuild, follow one ordinary order from the first enquiry to delivery. Write down where it moves, who moves it and what the next person needs to know.</p>
-    <h2>What made us look at the system at Panda Patches?</h2>
-    <p>At Panda Patches, quote details, order updates and customer messages had moved into email and spreadsheets. A sale touched people handling artwork, digitizing and production, and each team needed the latest information to do its part. The workarounds helped people get orders out, but the next person still had to find the right update.</p>
-    <p>We started with automation. As the workflows grew, we built a system around the way the teams actually worked. Panda Patches is owned by my PandaCodeGen co-founder, Imran Raza Ladhani. It is the example I shared with <a href={source.url}>{source.publication}</a> in its discussion of when to modernize aging systems. <Link href="/work/panda-patches">See the Panda Patches project</Link>.</p>
-    <h2>When is a smaller change enough?</h2>
-    <GuideTable caption="How to choose the first piece of work" headers={["What you find", "What I would try", "How to check it"]} rows={[
-      ["One form fails to notify the right person", "Fix the form and its delivery", "Submit a test and confirm that the right person receives it"],
-      ["Two tools work well but staff enter the same details twice", "Connect those tools around one official record", "Change the record and check how both tools handle the update"],
-      ["Several teams rely on their own sheets and disagree on order status", "Prototype a shared workflow for one handoff", "Have both teams complete the same test order without their side sheets"],
+    <p><strong>Rebuild an old business system, or the worst part of it, when your team needs a second one, usually spreadsheets and email, just to get through the day. If only one step is broken, repair it. If two good tools don&apos;t talk to each other, connect them.</strong> Follow a few real orders through your business to find out which you have.</p>
+    <p>You may hear this called legacy system modernization. It means updating or replacing old business software, and it can be a small job.</p>
+    <h2>What are the signs a system needs replacing?</h2>
+    <ul>
+      <li>Staff type the same details into two or more places.</li>
+      <li>Nobody is sure which spreadsheet is the right one.</li>
+      <li>Only one person knows how to fix it.</li>
+      <li>The software no longer gets security updates.</li>
+      <li>You can&apos;t add something simple, such as online payment.</li>
+      <li>Customers call to ask about things they should be able to see.</li>
+    </ul>
+    <p>Act on missing security updates first. The others depend on how much time they cost you.</p>
+    <h2>Legacy system modernization: repair, connect or rebuild?</h2>
+    <GuideTable caption="Pick the smallest fix that solves the problem" headers={["What you find", "What to do", "How to check it worked"]} rows={[
+      ["One step fails, such as a form that doesn't reach the right person", "Repair it", "Send a test and see who gets it"],
+      ["Two tools work well, but staff copy details between them", "Connect them", "Change a record in one and look for it in the other"],
+      ["Several teams keep their own lists and disagree about an order", "Rebuild that part of the work", "Have both teams finish one test order without their own lists"],
+      ["The software is no longer updated", "Replace it", "Copy your records into the new system and check the totals match"],
     ]} />
-    <p>For a WordPress site, do this exercise before comparing platforms. If the issue is an email that goes to the wrong inbox, start with that. If your team spends its day moving bookings, quotes or payments between tools, include that work in the scope. A new homepage on its own will leave those steps in place. <Link href="/services/wordpress-migration">See how we plan a WordPress migration</Link>.</p>
-    <h2>What should you measure before approving a rebuild?</h2>
-    <p>Take five recent cases. Include a straightforward one, a change after payment and something that needed a manager. Count the times someone had to retype a detail, ask for a status update or correct a record. Then run the same cases on a small prototype. Capture the staff time and errors both ways and check that each person can find the right information for their role.</p>
-    <p>Compare that evidence with the costs of both options, including subscriptions, staff time, support and the changeover. Agree which records must move, who can approve corrections and what would make you pause the switch. A small pilot can answer those questions while the current system is still doing its job.</p>
-    <p>Bring this list to the first call if you are weighing a fix against a rebuild. <Link href="/services/custom-engineering">Explore custom systems and workflow development</Link>.</p>
+    <h2>How do you decide with real numbers?</h2>
+    <ol>
+      <li>Pick five recent orders. Include an easy one, one that changed after payment and one a manager had to fix.</li>
+      <li>Count how often someone retyped a detail, asked for an update or corrected a mistake.</li>
+      <li>Write down the minutes that took. Multiply by the number of orders in a month and what an hour of staff time costs you.</li>
+      <li>Compare that with the price of a repair and of a rebuild, including monthly costs.</li>
+    </ol>
+    <p>For example, 15 minutes lost on each of 200 orders is 50 hours a month. At $25 an hour, that&apos;s $1,250 a month. These are made-up numbers to show the sum. Use your own.</p>
+    <h2>What does a rebuild cost?</h2>
+    <p>Our business systems start at $10,000, with a fixed price in writing. A repair or a connection can cost less, and we quote it after looking at what you have. See <Link href="/blog/how-to-budget-for-custom-software">what to put in the budget</Link>, and <Link href="/blog/build-vs-buy-software-2026-cost-comparison">when buying a ready-made tool is cheaper</Link>.</p>
+    <h2>How do you replace a system without stopping work?</h2>
+    <ol>
+      <li><strong>Start with one part.</strong> Choose the step that causes the most manual work.</li>
+      <li><strong>Decide which records you&apos;re bringing over</strong>, and keep a full copy of the old ones.</li>
+      <li><strong>Run a small test.</strong> Let a few people use the new system on real orders while the old one keeps going.</li>
+      <li><strong>Decide what problem would send you back to the old system.</strong> For example, a payment that doesn&apos;t match.</li>
+      <li><strong>Switch, then lock the old system</strong> if it allows that, so people can look things up but not add to it.</li>
+    </ol>
+    <p>Your old system stays on until the test works. From your side, you need one person who knows the daily work and can make decisions.</p>
+    <h2>What happened at Panda Patches?</h2>
+    <p>Quotes, order updates and customer messages had moved into email and spreadsheets. Sales, artwork and production each needed the latest news, and people had to go looking for it. We started with small automations. As the work grew, we built a system around the way the teams already worked.</p>
+    <p>My PandaCodeGen co-founder, Imran Raza Ladhani, owns Panda Patches. I shared this example with <a href={source.url}>{source.publication}</a>. <Link href="/work/panda-patches">See the Panda Patches project</Link>.</p>
+    <h2>What if the old system is a WordPress site?</h2>
+    <p>Check what&apos;s really wrong first. If emails go to the wrong inbox, fix that. If staff spend the day moving bookings and payments between tools, a new homepage won&apos;t fix that, so include that work in the plan. See <Link href="/services/wordpress-migration">how we plan a WordPress move</Link> or <Link href="/services/custom-engineering">our custom systems</Link>.</p>
   </StackGuide>;
 }

@@ -1,15 +1,13 @@
-import ArticleJumpLinks from "@/components/blog/ArticleJumpLinks";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
-import { ArrowRight, Scale, AlertTriangle, CheckCircle2 } from "lucide-react";
+import { ArrowRight, Scale } from "lucide-react";
 import { TrendingDown } from "@/components/ui/EditorialIcons";
 import Link from "next/link";
-import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 import lazyLoad from "next/dynamic";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
 import TopicUpLink from "@/components/blog/TopicUpLink";
-import { BlogHeader, BlogText, BlogList, BlogQuote, BlogAuthor, InsightBox } from "@/components/ui/BlogStyles";
+import { BlogHeader, BlogText, BlogAuthor } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import type { Metadata } from "next";
@@ -23,7 +21,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
     title: "Custom CRM vs Off-the-Shelf: A Full-Cost Test",
-    description: "Custom CRM or HubSpot, Salesforce or HighLevel? Dated list prices, a three-scenario cost test and a break-even worksheet for any build-or-buy decision.",
+    description: "Custom CRM or HubSpot, Salesforce or HighLevel? See the three-year cost for ten people, when building pays back, and a sum to run on your own quotes.",
     alternates: { canonical: "/blog/build-vs-buy-software-2026-cost-comparison" },
     keywords: [
         "custom crm vs off the shelf", "build vs buy software", "custom software vs saas", "is it cheaper to build a custom crm",
@@ -34,10 +32,10 @@ export const metadata: Metadata = {
     robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
     openGraph: {
         title: "Custom CRM vs Off-the-Shelf: A Full-Cost Test",
-        description: "A scenario-based build-versus-buy framework with no universal spend or payback threshold.",
+        description: "Three-year costs of a custom CRM, HubSpot, Salesforce and HighLevel for ten people, and how to work out your own.",
         type: "article",
         publishedTime: "2026-05-31T00:00:00-05:00",
-        modifiedTime: "2026-12-15T00:00:00-05:00",
+        modifiedTime: "2026-12-23T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/build-vs-buy-software-2026-cost-comparison",
         images: [ogImageForPath("/blog/build-vs-buy-software-2026-cost-comparison")],
@@ -45,7 +43,7 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Custom CRM vs Off-the-Shelf: A Full-Cost Test",
-        description: "Compare current quotes and operating risks; no universal monthly-spend or payback rule.",
+        description: "Three-year costs for ten people, and when building pays back.",
     },
 };
 
@@ -56,10 +54,10 @@ const articleSchema = {
             "@type": "Article",
             "@id": "https://www.pandacodegen.com/blog/build-vs-buy-software-2026-cost-comparison#article",
             "headline": "Custom CRM vs Off-the-Shelf: A Full-Cost Test",
-            "description": "A scenario-based build-versus-buy framework using current quotes, migration, maintenance, security, adoption, and operating risk.",
+            "description": "Three-year costs of a custom CRM, HubSpot, Salesforce and HighLevel for ten people, with a sum to run on your own quotes.",
             "image": ogImageUrlForPath("/blog/build-vs-buy-software-2026-cost-comparison"),
             "datePublished": "2026-05-31T00:00:00-05:00",
-            "dateModified": "2026-12-15T00:00:00-05:00",
+            "dateModified": "2026-12-23T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -75,7 +73,7 @@ const articleSchema = {
             "articleSection": "Pricing",
             "keywords": ["build vs buy software 2026", "custom software vs saas", "custom crm cost vs hubspot", "when to build custom software", "3 year cost of saas"],
             "inLanguage": "en-US",
-            "wordCount": 3400,
+            "wordCount": 1500,
             "timeRequired": "PT10M",
             "about": [
                 { "@type": "Thing", "name": "Build vs Buy" },
@@ -99,10 +97,10 @@ const articleSchema = {
             "@id": "https://www.pandacodegen.com/blog/build-vs-buy-software-2026-cost-comparison#webpage",
             "url": "https://www.pandacodegen.com/blog/build-vs-buy-software-2026-cost-comparison",
             "name": "Custom CRM vs Off-the-Shelf: A Full-Cost Test",
-            "description": "A scenario-based framework with current quotes and no universal spend or payback threshold.",
+            "description": "Three-year costs of a custom CRM, HubSpot, Salesforce and HighLevel for ten people.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-05-31T00:00:00-05:00",
-            "dateModified": "2026-12-15T00:00:00-05:00",
+            "dateModified": "2026-12-23T00:00:00-05:00",
             "inLanguage": "en-US"
         },
     ]
@@ -127,12 +125,15 @@ export default function BuildVsBuySoftware2026Page() {
                             <span className="font-serif italic text-cognac">A Full-Cost Test</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
-                            Buy an off-the-shelf CRM such as HubSpot, Salesforce or HighLevel when it fits how your team sells and lets you leave with your data. Build a custom CRM only when your process doesn&apos;t fit any of them and you&apos;re ready to own it for years. To decide, compare a dated vendor quote with a scoped build price over three years, in a good year and a bad one.
+                            For most small teams, a ready-made CRM is cheaper. Ten people cost about $10,700 over three years
+                            on HighLevel, $33,900 on HubSpot Professional and $36,000 on Salesforce Pro Suite. A custom
+                            CRM from us starts at $10,000, plus upkeep. Build one when your team works around the tool
+                            every day, not only to save on the monthly fee.
                         </p>
                         <BlogAuthor
                             postId="build-vs-buy-software-2026-cost-comparison" published="2026-05-31"
-                            readTime="10 min read"
-                            bio="Hassan scopes custom CRMs, dashboards and operations tools only after writing down how you work today, what it costs you, what could go wrong, and who ends up owning it."
+                            readTime="6 min read"
+                            bio="Hassan builds custom CRMs, booking systems and dashboards for small businesses."
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
                           </div>
@@ -144,359 +145,151 @@ export default function BuildVsBuySoftware2026Page() {
                 </div>
             </section>
 
-            {/* 30 Nov 2026: replaced the shared speed-and-conversion animation (a leftover from a
-                performance post) with a build-vs-buy panel. */}
-            <section className="px-6 pb-6">
-                <div className="max-w-3xl mx-auto rounded-2xl border border-stone-200 bg-white p-6 md:p-8">
-                    <p className="text-xs font-bold uppercase tracking-wide text-cognac mb-4">Build or buy, in four steps</p>
-                    <div className="grid gap-4 sm:grid-cols-4">
-                        {[
-                            ["List", "Pick one workflow and write down what it does today."],
-                            ["Price", "Get a dated quote for buying and a written scope for building."],
-                            ["Stress", "Run an optimistic, base and adverse case."],
-                            ["Exit", "Test a data export before you commit to either path."],
-                        ].map(([step, text]) => (
-                            <div key={step} className="rounded-xl bg-stone-50 p-4">
-                                <p className="font-bold text-charcoal mb-1">{step}</p>
-                                <p className="text-sm text-stone-600 leading-relaxed">{text}</p>
-                            </div>
-                        ))}
-                    </div>
-                    <p className="mt-4 text-sm font-semibold text-stone-700">A comparison is only as good as the quotes behind it.</p>
-                </div>
-            </section>
-
             <section className="px-6 pb-20">
                 <article className="max-w-3xl mx-auto bg-white rounded-2xl border border-stone-200 shadow-xs px-8 py-10 md:px-14">
 
-                    {/* Short Answer box */}
-                    <div className="mb-10 p-6 bg-amber-50 border border-amber-200 rounded-2xl" data-speakable="true">
-                        <p className="font-bold text-charcoal mb-3 text-sm uppercase tracking-wide">Two rules before you compare</p>
-                        <ul className="space-y-2 text-sm text-stone-700">
-                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Only count the software costs a build would actually replace. Then add the ones people forget: moving the data, hosting it, supporting it, keeping it patched, wiring it to your other tools, and training the team.</li>
-                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Don&apos;t rely on a generic payback rule. Work out your own break-even from real quotes, then check whether it still holds in a bad year.</li>
-                        </ul>
-                    </div>
-
-                    <ArticleJumpLinks
-                        label="Compare the options"
-                        links={[
-                            { id: "crm-example", text: "See CRM list prices" },
-                            { id: "scenarios", text: "Compare the three costs" },
-                            { id: "school-booking-example", text: "See a school booking example" },
-                        ]}
-                    />
-
-                    <BlogHeader id="crm-example">Custom CRM or HubSpot, Salesforce or HighLevel: what each costs</BlogHeader>
-                    <BlogText>
-                        For a CRM comparison, obtain current quotes from the shortlisted vendors and a scoped custom estimate. Match user roles, contacts, pipelines, automations, reporting, email and telephony, permissions, audit logs, integrations, migration, support, security, and service levels.
-                    </BlogText>
-                    <BlogList items={[
-                        "HighLevel: save the plan you would actually be on, the add-ons, your expected usage, what setup costs, and the rebilling terms.",
-                        "HubSpot: get a real quote, not the list price. It should cover onboarding, seats, contacts, the limits you hit, the contract length, any discount, and what happens at renewal.",
-                        "Salesforce: take the edition and per-user quote, then add implementation, support, integrations, storage, add-ons, and the admin time it will take from your own team.",
-                        "Custom: count the discovery, the build, moving the data, hosting, third-party services, monitoring, security, maintenance, support, the changes you will ask for, and owning it from then on."
-                    ]} />
-
-                    <BlogText>
-                        The table below is what the three vendors published on their own pricing pages when we read them on 15 December 2026. These are list prices. Your quote, discount and add-ons will differ, so use them to fill in the worksheet further down, then replace them with your own quote.
-                    </BlogText>
+                    <BlogHeader id="crm-example">What does each one cost for ten people?</BlogHeader>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
-                            <caption className="p-4 text-left text-sm font-bold text-charcoal">CRM list prices, read 15 December 2026</caption>
+                        <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Vendor and plan</th><th className="p-4">Published price</th><th className="p-4">Billed per</th><th className="p-4">One-time fee on the page</th></tr>
+                                <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">Each month</th><th scope="col" className="p-4">One-time cost</th><th scope="col" className="p-4">Over three years</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">HubSpot Sales Hub Starter</td><td className="p-4">Starts at $7 a month</td><td className="p-4">Seat</td><td className="p-4">None stated</td></tr>
-                                <tr><td className="p-4 font-bold">HubSpot Sales Hub Professional</td><td className="p-4">Starts at $90 a month, annual commitment</td><td className="p-4">Seat</td><td className="p-4">$1,500 required onboarding</td></tr>
-                                <tr><td className="p-4 font-bold">HubSpot Sales Hub Enterprise</td><td className="p-4">Starts at $150 a month</td><td className="p-4">Seat</td><td className="p-4">$3,500 required onboarding</td></tr>
-                                <tr><td className="p-4 font-bold">Salesforce Starter Suite</td><td className="p-4">$25 a month</td><td className="p-4">User</td><td className="p-4">None stated</td></tr>
-                                <tr><td className="p-4 font-bold">Salesforce Pro Suite</td><td className="p-4">$100 a month, billed annually</td><td className="p-4">User</td><td className="p-4">None stated</td></tr>
-                                <tr><td className="p-4 font-bold">HighLevel Starter</td><td className="p-4">$97 a month</td><td className="p-4">Account, unlimited users</td><td className="p-4">None stated</td></tr>
-                                <tr><td className="p-4 font-bold">HighLevel Unlimited</td><td className="p-4">$297 a month</td><td className="p-4">Account, unlimited users</td><td className="p-4">None stated</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>HighLevel Unlimited</strong></th><td className="p-4 align-top">$297, any number of users</td><td className="p-4 align-top">No setup fee listed</td><td className="p-4 align-top"><strong>$10,692</strong></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>HubSpot Sales Hub Professional</strong></th><td className="p-4 align-top">$900 (10 people at $90)</td><td className="p-4 align-top">$1,500 onboarding</td><td className="p-4 align-top"><strong>$33,900</strong></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Salesforce Pro Suite</strong></th><td className="p-4 align-top">$1,000 (10 people at $100)</td><td className="p-4 align-top">No setup fee listed</td><td className="p-4 align-top"><strong>$36,000</strong></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom CRM at our starting price</strong></th><td className="p-4 align-top">$500 with our care plan</td><td className="p-4 align-top">$10,000</td><td className="p-4 align-top"><strong>$28,000</strong></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom CRM if it costs twice that</strong></th><td className="p-4 align-top">$500 with our care plan</td><td className="p-4 align-top">$20,000</td><td className="p-4 align-top"><strong>$38,000</strong></td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Two notes on reading it. HubSpot&apos;s page shows two figures for Starter, $7 and $20 per seat a month, without saying which billing term each belongs to, so we list the lower one as published. And every price here is for the base plan: add-ons, extra contacts and usage are billed on top, and on a real invoice they are often the larger part.
+                        These are list prices. We read <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Salesforce</a> and <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel</a> on December 23, 2026, and <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HubSpot</a> on December 15. They leave out add-ons, texts, calls, extra contacts and setup help. HubSpot and Salesforce prices are for a yearly contract.
                     </BlogText>
                     <BlogText>
-                        For a ten-person sales team, the list prices alone work out like this over the first year: HubSpot Sales Hub Professional is 10 seats at $90 for 12 months, $10,800, plus the $1,500 onboarding, so $12,300. Salesforce Pro Suite is 10 users at $100 for 12 months, $12,000. HighLevel Unlimited is $297 for 12 months, $3,564, whatever the headcount. HighLevel bills several add-ons per sub-account and charges for phone, text and email usage, so that figure is the plan alone; we list <Link href="/blog/best-website-builder-for-gohighlevel-agencies#ghl-per-subaccount" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the add-ons billed per sub-account</Link> separately. That is arithmetic on published prices, not a quote, and it leaves out add-ons, contact limits and your own admin time. Two of the three bills grow with every hire, and one doesn&apos;t.
+                        What the table shows:
                     </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>If HighLevel does what you need, building your own won&apos;t save money.</li>
+                        <li>Against HubSpot or Salesforce, a $10,000 build saves back what you spent in 20 to 25 months with ten people.</li>
+                        <li>If the build costs $20,000, buying is cheaper over three years.</li>
+                        <li>With five people, HubSpot is $450 a month. That&apos;s less than the care plan alone, so building never pays back on cost.</li>
+                    </ul>
                     <BlogText>
-                        A custom CRM has no per-seat fee, but it has a build price and a monthly cost to host and maintain. We scope{" "}
-                        <Link href="/services/custom-engineering" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">custom CRM development</Link>{" "}
-                        from a written list of roles, pipelines and integrations, and the worksheet below is how to compare that quote with the vendor&apos;s. A custom CRM for ten users isn&apos;t in the sums above because we price it only against a written scope, and a made-up figure would mislead you.
+                        Our custom systems start at $10,000. Larger ones cost more to build, and can cost more than $500 a month to look after. The care plan is optional. Without it, you pay the hosting and arrange your own updates.
                     </BlogText>
+                    <h3 id="cheaper-plans" className="mt-8 mb-3 text-xl font-bold text-charcoal">Cheaper plans to check first</h3>
                     <BlogText>
-                        Put what your current system really costs you, and what it won&apos;t do, next to a scoped build:
-                        the migration, hosting, security, maintenance, support, internal capability and exit plan.
-                        Ownership and licensing follow the accepted project terms, and payback isn&apos;t promised.
-                    </BlogText>
-                    <BlogQuote>
-                        Almost anything can be built. That is not the question.
-                    </BlogQuote>
-
-
-
-                    <BlogHeader id="collect-first">What to collect first</BlogHeader>
-                    <BlogText>
-                        Start with your invoice, not the price on the vendor&apos;s website. Write down what you pay for seats, contacts and usage, plus onboarding, integrations, support, any discount you are currently on, and when the contract renews. Pull twelve months of card and bank charges for the tool, the contract&apos;s renewal date and notice period, and the unit you are billed on (seat, contact or usage), because that unit decides how the bill grows. Then list only the jobs a custom system would have to take over, and the data it would have to bring with it. Start with a workflow map for each job;{" "}
-                        <Link href="/blog/how-to-document-business-workflows" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how to document a business workflow</Link>{" "}
-                        shows the format.
+                        Salesforce Starter is $25 a person a month. HubSpot Starter was listed from $7 a person on December 15, and HighLevel Starter is $97 for any number of users. If a small team needs contacts, reminders and a simple list of deals, try one of these before anything custom. HighLevel also <Link href="/blog/best-website-builder-for-gohighlevel-agencies#ghl-per-subaccount" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">charges some add-ons for each client account</Link>.
                     </BlogText>
 
+                    <BlogHeader id="when-buy-wins">Build vs buy software: when should you buy?</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>The tool already does most of what you need.</li>
+                        <li>You need it working this month.</li>
+                        <li>It handles something risky, such as card payments or sending bulk email.</li>
+                        <li>You can download your data if you leave.</li>
+                        <li>Nobody in your business wants to look after a custom system.</li>
+                    </ul>
 
-                    <BlogHeader id="the-threshold">Custom software vs off-the-shelf: compare one workflow at a time</BlogHeader>
+                    <h3 id="build-your-own" className="mt-8 mb-3 text-xl font-bold text-charcoal">What does building your own CRM mean?</h3>
                     <BlogText>
-                        Compare custom software with off-the-shelf one workflow at a time, never against your whole
-                        software bill. Your total spend covers a dozen unrelated tools, most of which nobody would
-                        rebuild, so comparing it with a build estimate gives a number you can&apos;t act on. Pick one job,
-                        such as the CRM, the booking system or the email automation, and compare what you pay for that
-                        job with what replacing it would take.
-                    </BlogText>
-                    <BlogText>
-                        Done this way, the question usually gets smaller. If one workflow carries most of the cost or frustration, start there. Check shared
-                        licenses and dependencies before treating its cost as avoidable: replacing one workflow may
-                        leave the subscription needed for another.
-                    </BlogText>
-                    <BlogText>
-                        Isolate that workflow and compare like for like. The table below is the worksheet structure; it deliberately does not declare that a <Link href="/blog/shopify-app-costs-real-monthly-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">monthly bill</Link> makes custom software worthwhile.
+                        A developer makes a private website where your team logs in, finds customers and moves each job along, using your own steps. You decide what it shows and who can see it. You also need somebody to host it, update it and fix it. Start by <Link href="/blog/how-to-document-business-workflows" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">writing down your steps</Link>.
                     </BlogText>
 
-                    {/* Comparison table */}
-                    <div className="my-8 overflow-x-auto -mx-8 px-8 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <p className="md:hidden text-xs font-bold text-cognac mb-2">Swipe to see the full table</p>
-                        <table className="min-w-[600px] w-full border-collapse text-sm">
-                            <thead>
-                                <tr className="border-b-2 border-stone-300">
-                                    <th className="text-left py-3 px-3 font-bold text-charcoal">Cost group</th>
-                                    <th className="text-left py-3 px-3 font-bold text-charcoal">Buy path</th>
-                                    <th className="text-left py-3 px-3 font-bold text-charcoal">Build path</th>
-                                    <th className="text-left py-3 px-3 font-bold text-charcoal">Evidence to attach</th>
-                                </tr>
-                            </thead>
-                            <tbody className="text-stone-700">
-                                <tr className="border-b border-stone-200"><td className="py-3 px-3 font-semibold align-top">Acquire</td><td className="py-3 px-3 align-top">Subscription, onboarding, implementation</td><td className="py-3 px-3 align-top">Discovery, design, engineering, migration</td><td className="py-3 px-3 align-top">Dated quotes and accepted scope</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-3 px-3 font-semibold align-top">Operate</td><td className="py-3 px-3 align-top">Seats, contacts, usage, add-ons, support</td><td className="py-3 px-3 align-top">Hosting, vendors, monitoring, support, maintenance</td><td className="py-3 px-3 align-top">Invoices, usage exports, support model</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-3 px-3 font-semibold align-top">Change and risk</td><td className="py-3 px-3 align-top">Plan changes, lock-in, outages, vendor roadmap</td><td className="py-3 px-3 align-top">Change requests, defects, security, key-person risk</td><td className="py-3 px-3 align-top">Terms, status history, risk register</td></tr>
-                                <tr><td className="py-3 px-3 font-semibold align-top">Exit</td><td className="py-3 px-3 align-top">Export, termination, replacement migration</td><td className="py-3 px-3 align-top">Repository, accounts, documentation, successor support</td><td className="py-3 px-3 align-top">Export test and ownership clauses</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
 
+                    <BlogHeader id="by-situation">When is a custom CRM worth it?</BlogHeader>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Your staff copy the same details between tools every day.</li>
+                        <li>Your way of working doesn&apos;t fit any product you&apos;ve tried.</li>
+                        <li>You pay for many users who only need one small part of the tool.</li>
+                        <li>Bookings, payments, documents and customer records all have to live in one place.</li>
+                    </ul>
                     <BlogText>
-                        Model both paths over the same period and growth assumptions. A SaaS bill changes with seats, contacts, usage, discounts and renewal terms. A custom system changes with provider usage, maintenance and new requirements. Keep the services you still need in both columns; replacing one workflow may not let you cancel the whole subscription.
+                        One of these alone may not be enough. Work out what the wasted time costs you, then use the sum below.
+                    </BlogText>
+                    <h3 id="third-option" className="mt-8 mb-3 text-xl font-bold text-charcoal">Can you do both?</h3>
+                    <BlogText>
+                        Yes. Keep the tool for contacts and email, and build only the part it can&apos;t do. That might be a customer portal or a link between two systems. Ask if the tool can share data with your other programs, and what that costs on your plan.
                     </BlogText>
 
-                    <BlogHeader id="scenarios">The three scenarios, and where they cross</BlogHeader>
-                    <div data-speakable="true">
-                        <BlogText>
-                            Run the comparison three times, because a single number hides the risk that decides this.
-                            <strong> Optimistic</strong> assumes the build lands on time. <strong>Base</strong> adds
-                            realistic contingency and review cycles. <strong>Adverse</strong> assumes it takes half again
-                            as long, one integration has to be rebuilt, and the person who wrote it leaves. Every scenario
-                            includes maintenance and support.
-                        </BlogText>
-                        <BlogText>
-                            For a cost-only comparison, break-even is where cumulative build-and-run cost meets the full buy-and-run alternative, including implementation, support and exit costs on both sides. The adverse assumptions below are illustrative stress tests, not industry benchmarks. If there is no crossover inside your planning horizon, a cost-saving case has not been established; a separate control or capability benefit would need its own justification.
-                        </BlogText>
-                    </div>
+                    <BlogHeader id="scenarios">How do you work out your own numbers?</BlogHeader>
                     <BlogText>
-                        Test seat growth alongside workload. More users can increase a SaaS license bill, while a custom system may add provider, support or usage costs. Use an expected headcount and a higher-growth scenario, then calculate both; neither stays flat.
+                        Put your own quotes into this sum. The example uses HubSpot for ten people against our starting price.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Input</th><th className="p-4">Optimistic</th><th className="p-4">Base</th><th className="p-4">Adverse</th></tr>
+                                <tr><th scope="col" className="p-4">Line</th><th scope="col" className="p-4">Example</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Build cost</td><td className="p-4">Quoted</td><td className="p-4">Quoted plus contingency</td><td className="p-4">Quoted plus half again</td></tr>
-                                <tr><td className="p-4 font-bold">Time to usable</td><td className="p-4">As scheduled</td><td className="p-4">Schedule plus review cycles</td><td className="p-4">Schedule plus a rebuilt integration</td></tr>
-                                <tr><td className="p-4 font-bold">Annual run cost</td><td className="p-4">Hosting, services, maintenance and support</td><td className="p-4">Expected hosting, services, maintenance and support</td><td className="p-4">Base run costs plus rehiring and handover</td></tr>
-                                <tr><td className="p-4 font-bold">License avoided</td><td className="p-4">Current quote</td><td className="p-4">Current quote plus the increases your quote states</td><td className="p-4">Current quote, flat</td></tr>
-                                <tr><td className="p-4 font-bold">Break-even</td><td className="p-4">Month it crosses</td><td className="p-4">Month it crosses</td><td className="p-4">Month it crosses, or never</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>A.</strong> Cost to build</th><td className="p-4 align-top">$10,000</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>B.</strong> What you&apos;d stop paying each month</th><td className="p-4 align-top">$900</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>C.</strong> What the new system costs each month</th><td className="p-4 align-top">$500</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>D.</strong> Saving each month (B minus C)</th><td className="p-4 align-top">$400</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>E.</strong> Months to pay back (A divided by D)</th><td className="p-4 align-top">25</td></tr>
                             </tbody>
                         </table>
                     </div>
 
-                    <BlogText>
-                        The adverse case holds the licence price flat on purpose: it removes any saving from future
-                        price rises, which is the harshest test for building.
-                    </BlogText>
-                    <InsightBox variant="info" label="A worked example, cost only: when does building pay back?">
-                        Illustrative USD inputs: buying costs $600 a month, with no setup fee. Building costs $12,000
-                        upfront plus $200 a month to operate and maintain. Assume equivalent capabilities and equal
-                        internal staff time. At 36 months, buying costs $21,600 and building costs $19,200. The $400
-                        monthly difference repays the build in 30 months. At $18,000, break-even moves to 45 months,
-                        and building costs $25,200 over three years against $21,600 for buying. The build side here assumes no overruns; the three-scenario
-                        table tests that. These are constructed figures, not quotes; add unequal
-                        training, migration and exit costs.
-                    </InsightBox>
-                    <h3 className="mt-8 text-xl font-bold text-charcoal">Your own worksheet</h3>
-                    <BlogText>
-                        Copy this table and fill in one column per scenario from your own quotes. Break-even in months
-                        is the build cost divided by the monthly saving, where the saving is the licence you avoid
-                        minus the build&apos;s monthly run cost. In the worked example above: $12,000 divided by $400
-                        is 30 months.
-                    </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
-                            <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Line</th><th className="p-4">Optimistic</th><th className="p-4">Base</th><th className="p-4">Adverse</th></tr>
-                            </thead>
-                            <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">A. Build cost</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
-                                <tr><td className="p-4 font-bold">B. Monthly licence avoided</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
-                                <tr><td className="p-4 font-bold">C. Monthly run cost of the build</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
-                                <tr><td className="p-4 font-bold">D. Monthly saving (B minus C)</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
-                                <tr><td className="p-4 font-bold">E. Break-even in months (A divided by D)</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
-                                <tr><td className="p-4 font-bold">F. 36-month cost of buying (B times 36)</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
-                                <tr><td className="p-4 font-bold">G. 36-month cost of building (A plus C times 36)</td><td className="p-4"></td><td className="p-4"></td><td className="p-4"></td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <BlogText>
-                        If D is zero or negative, building never pays back on cost alone. Add setup, training,
-                        migration and exit costs on both sides before you compare F and G.
-                    </BlogText>
-                    <BlogText>
-                        After the switch, check the saving against the invoices, not the forecast. Realized saving is the charges you stopped paying, minus the new vendor or build cost, the migration, your team&apos;s time, the new maintenance and any months still owed on the old contract. Don&apos;t count it until the old invoice has actually stopped.
-                    </BlogText>
-
-                    <BlogHeader id="third-option">A third option: keep the tool and build around it</BlogHeader>
-                    <BlogText>
-                        You don&apos;t always have to choose between buying and building. Many businesses keep the tool
-                        that handles most of the work and build only the part it can&apos;t: an integration between two
-                        systems, a small add-on, or an internal dashboard that reads the vendor&apos;s data through its
-                        API. You keep the vendor&apos;s maintenance and pay to build only what&apos;s different.
-                    </BlogText>
-                    <BlogText>
-                        Check the vendor&apos;s API limits and terms before you plan around them, and price the add-on with
-                        the same three scenarios. If the vendor changes or removes the API, the add-on is the part that
-                        breaks.
-                    </BlogText>
-
-                    <BlogHeader id="school-booking-example">A worked example: one school&apos;s booking system</BlogHeader>
-                    <BlogText>
-                        A Step Above Medical, a phlebotomy and IV therapy school, ran on a WordPress site with an enquiry form, and staff replied to each student by email with a payment link. One test for a booking tool is what happens when the school moves a class. In the portal we built, staff record each student&apos;s choice and can see whether a transfer changes the tuition due. If your team has to work that out by hand, include that time in the cost of buying the software.
-                    </BlogText>
-                    <BlogText>
-                        That was the build-versus-buy question in practice: class registration software takes bookings well, but here certificates issued after an administrator&apos;s approval and payments synced to QuickBooks had to sit in the same place as the booking. That is why a custom build suited it, in our judgement.
-                    </BlogText>
-                    <BlogText>
-                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote} So the system isn&apos;t the only cause. The two options for a school like this are compared in <Link href="/blog/class-registration-software-vs-custom-booking-system" className="text-cognac hover:underline font-medium">class registration software or a custom booking system</Link>, and the project is in the <Link href="/work/a-step-above-medical" className="text-cognac hover:underline font-medium">case study</Link>.
-                    </BlogText>
-                    <BlogHeader id="ai-caveat">Does AI make custom software cheaper to build?</BlogHeader>
-                    <BlogText>
-                        AI tools save time on some engineering work, but on their own they don&apos;t make building cheaper than buying, and they don&apos;t give you a delivery date. Estimate the real requirements, review time, tests, migration, security and adoption work, because those costs stay whether a person or a model writes the code.
-                    </BlogText>
-                    <BlogText>
-                        Code an AI wrote carries every obligation code a person wrote carries. Someone still has to think about how it could be attacked, review it, test it, make it accessible, watch it in production, protect the data, keep the dependencies patched, be able to roll it back, and own it next year. Every one of those is still your responsibility. Judge the system you were handed and the process behind it. &ldquo;AI-built&rdquo; and &ldquo;human-built&rdquo; aren&apos;t quality verdicts.
-                    </BlogText>
 
                     <BlogText>
-                        A worked example of the build side is on our{" "}
-                        {/* 8 Oct 2026: founder-affiliation label added. company-facts.ts records Enterprise Ops as built for our own use running the founder-owned Panda Patches business, and the evidence policy says founder-affiliated projects are labelled as such. */}
-                        <Link href="/work/enterprise-ops" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Panda Patches CRM</Link> replaced spreadsheets with a custom
-                        system for tracking orders and generating reports. Our co-founder Imran owns the store. To compare that approach with buying software, price the licences each team would need, then include ongoing maintenance on the custom side. The case study shows the workflow. Use your own costs to calculate savings.
+                        If you&apos;d also avoid HubSpot&apos;s $1,500 onboarding fee, the example drops to about 21 months. If D is zero or less, building never pays back on cost.
+                    </BlogText>
+                    <BlogText>
+                        The same sum works for any software, not only a CRM. Now try a bad case. Double A, and see if you&apos;d still be happy. Moving your data and training your team also take time, whichever way you go.
+                    </BlogText>
+                    <h3 id="collect-first" className="mt-8 mb-3 text-xl font-bold text-charcoal">What should you collect first?</h3>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Your last 12 months of invoices for the tool. The list price isn&apos;t what you pay.</li>
+                        <li>Your contract&apos;s end date and how much notice you must give.</li>
+                        <li>How many people really use it each week.</li>
+                        <li>The jobs it does, written down step by step. <Link href="/blog/how-to-document-business-workflows" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">This template</Link> helps.</li>
+                    </ol>
+                    <BlogText>
+                        Only count costs you would really stop paying. If you&apos;d keep the old tool for one job, its price stays in the sum.
                     </BlogText>
 
-                    <BlogHeader id="saas-exit-test">How do you test whether you can leave a SaaS tool?</BlogHeader>
+                    <BlogHeader id="school-booking-example">A real example: one school&apos;s booking system</BlogHeader>
                     <BlogText>
-                        Test leaving before you renew, not after. A tool you can&apos;t leave cleanly costs more than its
-                        licence, because the exit cost grows every year you stay. Three steps take an afternoon and
-                        tell you what would survive a move, whether you then build, switch vendors or stay.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Export everything the tool allows: contacts, history, files, and any settings it can export.",
-                            "Open the export and list what's missing: attachments, notes, automations, user permissions, reports.",
-                            "Import a small sample into a spreadsheet or the alternative, and note what you'd have to rebuild by hand.",
-                        ]}
-                    />
-                    <BlogText>
-                        Before you cancel anything, list what relies on it. A tool nobody logs into can still run a scheduled job you depend on.
-                    </BlogText>
-                    <BlogList
-                        items={[
-                            "Logins, user roles, forms, approvals, notifications and scheduled jobs that run through it.",
-                            "Customer, payment or other regulated records it holds, and the terms that cover them.",
-                            "Connections to your website, store, accounting, support and ad accounts.",
-                            "Backups, retention rules and the audit history you may need later.",
-                            "The person who knows how it's set up, and what happens if they are away.",
-                        ]}
-                    />
-
-                    <BlogHeader id="by-situation">Build your own CRM, buy one, or both: by situation</BlogHeader>
-                    <BlogText>
-                        The right answer usually follows from what kind of job the software does. Use this table as a
-                        starting point, then run the worksheet above on the case you&apos;re actually facing. The reasons
-                        come from the sections of this guide, not from a survey.
-                    </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
-                            <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">Situation</th><th className="p-4">Usually</th><th className="p-4">Why</th></tr>
-                            </thead>
-                            <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Commodity tool (email, file storage, video calls)</td><td className="p-4">Buy</td><td className="p-4">No business-specific logic to build</td></tr>
-                                <tr><td className="p-4 font-bold">Standard CRM needs</td><td className="p-4">Buy, or keep it and build around it</td><td className="p-4">Vendors cover contacts and pipelines; build only the workflow that doesn&apos;t fit</td></tr>
-                                <tr><td className="p-4 font-bold">An unusual workflow that sets you apart</td><td className="p-4">Build or hybrid</td><td className="p-4">No tool fits without workarounds, and owning it is the point</td></tr>
-                                <tr><td className="p-4 font-bold">Regulated work such as payment processing</td><td className="p-4">Buy the specialist, build around it</td><td className="p-4">The vendor carries infrastructure and compliance you&apos;d be unwise to rebuild</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <BlogHeader id="when-buy-wins">When Buying Still Wins (Be Honest About This)</BlogHeader>
-                    <BlogText>
-                        Buying still wins when the software you need is standard, already fits your work and lets you leave with your data. Building isn&apos;t always right, and we tell clients when it isn&apos;t. Buy when:
-                    </BlogText>
-                    <BlogList items={[
-                        "The tool is commodity functionality with no business-specific logic (basic email, file storage, video calls).",
-                        "The product you already pay for does the job, connects to what it needs to, is secure enough, meets your compliance rules, is supported, and lets you leave with your data.",
-                        "The vendor runs infrastructure or handles regulated work that you would be unwise to rebuild without a very good reason. Payment processing is the obvious one. Email is the one people misjudge, because the hard part is not the interface for writing a message, it is the sending reputation behind it, which takes time to build and can be damaged quickly.",
-                        "You need it live soon more than you need to own it, and the tool isn't what makes you different."
-                    ]} />
-                    <BlogText>
-                        Our recommendation: make every material renewal earn its place. Before signing for another year,
-                        compare the full bill, the manual work around the tool and the cost of leaving with a scoped
-                        alternative. Keep buying when that comparison supports it. Build when a business-specific
-                        workflow justifies the cost and you can fund its upkeep. Familiarity alone is a poor reason to renew.
+                        A Step Above Medical teaches phlebotomy and IV therapy. Its old site had an enquiry form, and staff emailed each student a payment link. Ready-made class software can take bookings. The school also wanted certificates that go out only after an administrator approves them, and payments that copy into QuickBooks, all in one place. So we built it.
                     </BlogText>
                     <BlogText>
-                        Revisit the decision when renewal terms, usage, workflow fit, risk, or strategic importance changes. Run the worksheet with dated evidence and assign an owner to every assumption. Our <Link href="/blog/saas-price-increases-2026-tracker" className="text-cognac hover:underline font-medium">vendor price-change tracker</Link> lists recent changes, but check the vendor&apos;s own page before you rely on any of them.
+                        In the 30 days before launch, 7 bookings came through the website. In the first 30 days after, students made 37. The school also spent about 27% more on Google Ads, so the new system isn&apos;t the only reason. <Link href="/work/a-step-above-medical" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Read the case study</Link>, or <Link href="/blog/class-registration-software-vs-custom-booking-system" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">compare class registration tools</Link>.
+                    </BlogText>
+                    <BlogText>
+                        For a CRM, see <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the system we built for Panda Patches</Link>, which replaced spreadsheets. Our co-founder Imran owns that business.
                     </BlogText>
 
-                    <BlogHeader id="how-we-scope">How we scope software</BlogHeader>
-                    {/* 30 Nov 2026: moved here from the short answer. */}
-                    <div className="my-6 p-5 bg-stone-50 border-l-4 border-cognac rounded-r-xl">
-                        <p className="text-xs font-bold text-cognac uppercase tracking-wide mb-2">About PandaCodeGen</p>
-                        <p className="text-sm text-stone-700 leading-relaxed">
-                            Our website prices don&apos;t apply to a CRM or operations platform. Replacing software gets its own written scope: the data, user roles, integrations, security, migration, acceptance tests, ownership, support and third-party costs. Start with a workflow map, the data to move and a written acceptance test; they define a software quote better than any package price.
-                        </p>
-                    </div>
+                    <BlogHeader id="ai-caveat">Does AI make custom software cheaper?</BlogHeader>
+                    <BlogText>
+                        It speeds up some of the coding. Someone still has to plan the work, test it, keep customer data safe and fix it next year. Ask any builder who reviews the code and who looks after it, whether AI wrote it or not.
+                    </BlogText>
+
+                    <BlogHeader id="saas-exit-test">How do you check you can leave a tool?</BlogHeader>
+                    <BlogText>
+                        Do this before you renew:
+                    </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Export everything: contacts, notes, files and history.</li>
+                        <li>Open the files and list what&apos;s missing. You&apos;ll usually have to rebuild automatic emails and follow-ups.</li>
+                        <li>Load a few records into a spreadsheet or the new tool.</li>
+                        <li>List what else depends on it, such as website forms, logins and reports.</li>
+                    </ol>
+                    <BlogText>
+                        Then you&apos;ll know what a move would cost, even if you decide to stay.
+                    </BlogText>
+
 
                     {/* Bottom CTA */}
                     <div className="my-6 md:my-10 p-8 bg-charcoal text-white rounded-2xl text-center">
                         <TrendingDown className="w-11 h-11 text-amber-400 mx-auto mb-3" />
-                        <p className="font-bold text-xl mb-2">Run the Math on Your Workflow</p>
-                        <p className="text-stone-300 mb-5 text-sm max-w-md mx-auto">Bring the current quote, invoice, user and usage counts, workflow map, integration list, and exit requirements. We will scope the replacement inputs and identify what still needs evidence before a build decision.</p>
+                        <p className="font-bold text-xl mb-2">Want a second opinion on your numbers?</p>
+                        <p className="text-stone-300 mb-5 text-sm max-w-md mx-auto">Bring your latest invoice and a list of what your team works around. We&apos;ll tell you if buying is the better choice.</p>
                         <CalModalButton className="inline-flex items-center gap-2 px-8 py-3 bg-amber-400 text-charcoal font-bold rounded-full text-sm hover:bg-amber-300 transition-all">
                             Book a 15-min call <ArrowRight className="w-4 h-4" />
                         </CalModalButton>
                     </div>
-
-                    <section className="my-10 rounded-2xl border border-stone-200 bg-stone-50 p-6">
-                        <h2 className="text-xl font-bold text-charcoal mb-3">Vendor pricing pages, read December 15, 2026</h2>
-                        <p className="text-sm text-stone-600 mb-3">These pricing pages are starting evidence only. A signed quote and the account&apos;s actual configuration control the comparison.</p>
-                        <ul className="space-y-2 text-sm">
-                            <li><a className="text-cognac underline underline-offset-4" href="https://www.gohighlevel.com/pricing" target="_blank" rel="noreferrer">HighLevel pricing</a></li>
-                            <li><a className="text-cognac underline underline-offset-4" href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noreferrer">HubSpot Sales Hub pricing</a></li>
-                            <li><a className="text-cognac underline underline-offset-4" href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noreferrer">Salesforce Sales pricing</a></li>
-                        </ul>
-                    </section>
 
                     <BlogFaq faqs={postFAQs} heading="Frequently Asked Questions" id="faq" />
 

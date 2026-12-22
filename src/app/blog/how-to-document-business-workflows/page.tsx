@@ -8,64 +8,54 @@ export const metadata = stackGuideMetadata(id);
 
 export default function Page() {
   return <StackGuide id={id}>
-    <p><strong>Start with somebody doing a real job.</strong> Ask them to walk you through a recent order, show where they got the details and explain what had to happen before they could hand it to the next person. Do this with each team that touches the order, including the person who gets the call when things go wrong.</p>
-    <p>What you write down is a workflow note, a simple standard operating procedure (SOP). Do it before you automate anything: software built on a process nobody has written down copies its gaps.</p>
-    <h2>How do you document a workflow in four steps?</h2>
+    <p><strong>To document a workflow, sit with the person who does the job and write down six things for each step: what starts it, what they need, who does it, who gets it next, what can go wrong, and how you know it worked.</strong> Then ask someone who doesn&apos;t do the job to follow your notes.</p>
+    <p>This is called workflow documentation, or business process documentation. It&apos;s a written record of how a job gets done, so nobody has to ask the one person who knows.</p>
+    <p>Do this before you buy software or automate anything. A new system built on unclear steps can repeat the same mistakes, only faster.</p>
+    <p><a href="/resources/workflow-documentation-template.xlsx" download><strong>Download the free template (Excel)</strong></a>. You can use it as a simple SOP template (standard operating procedure). It has a blank note, a filled-in example, a log for problems and a test sheet.</p>
+    <h2>How do you document a workflow, step by step?</h2>
     <ol>
-      <li>Sit with the people doing the work while they handle a real job.</li>
-      <li>Write down each handoff, who owns it, and what happens when something goes wrong.</li>
-      <li>Test the note with a normal case and a failure case.</li>
-      <li>Ask someone who missed the meetings to do one task using only the note.</li>
+      <li><strong>Pick one job.</strong> Choose one that causes delays or mistakes, such as taking an order.</li>
+      <li><strong>Follow a real example.</strong> Ask the person to do last week&apos;s order again while you watch. People forget steps when they describe a job from memory.</li>
+      <li><strong>Write one row per step.</strong> Use the template below.</li>
+      <li><strong>Ask about the bad days.</strong> What happens when a file is missing, a customer changes their mind or someone is off sick?</li>
+      <li><strong>Test it.</strong> Give the note to someone who wasn&apos;t there. Fix whatever they get stuck on.</li>
+      <li><strong>Name an owner.</strong> One person updates the note when the job changes.</li>
     </ol>
-    <h2>What did we learn by sitting down with the team?</h2>
-    <p>At Panda Patches, I led the engineering work on a system that replaced spreadsheet processes. I spoke with sales agents, production staff and the people who digitize artwork and create mockups. Each group knew a part of the order journey. Seeing those steps together helped us decide what information to carry through the order and when to tell the next person it was ready.</p>
-    <p>Panda Patches is owned by my PandaCodeGen co-founder, Imran Raza Ladhani. I described this part of the work in <a href={source.url}>{source.publication}</a> when it asked how teams prevent critical knowledge gaps. <Link href="/work/panda-patches">See the founder-affiliated Panda Patches project</Link>.</p>
-    <h2>What should go in a workflow note or SOP?</h2>
-    <p>A workflow note or SOP should record five things for each step: what starts it, the information needed, who owns it and what happens next, what happens when it goes wrong, and how you&apos;ll know it worked. A simple process map or flowchart of the handoffs helps, but the written note comes first.</p>
-    <GuideTable caption="A sample workflow note for an artwork handoff" headers={["Record", "Example to test"]} rows={[
-      ["Starting event", "Customer confirms the artwork and order details."],
-      ["Information needed", "The approved file, order reference and any special instructions."],
-      ["Owner and next step", "Production receives the job and confirms it can begin."],
-      ["Exception", "If the file is missing or a change comes in, send the job back for review with a clear owner."],
-      ["Evidence it worked", "Staff can tell which file was approved and see the current status."],
+    <h2>What does the template look like?</h2>
+    <p>Each step answers the same questions. This example is a made-up custom order:</p>
+    <GuideTable caption="Workflow template with one filled-in step" headers={["Question", "Example answer"]} rows={[
+      ["What starts it?", "The customer approves the artwork"],
+      ["What do they need?", "The approved file, order number, size and quantity"],
+      ["Who does it?", "The sales agent"],
+      ["Who gets it next?", "Production"],
+      ["What can go wrong, and who decides?", "The customer changes something. The sales agent gets it in writing and sends a new proof"],
+      ["How do you know it worked?", "The approved file is attached to the order"],
     ]} />
-    <p>Keep the first note short enough for someone to correct on a call. Give it an owner who can update it when the real process changes. Mark which facts came from the order and which were guessed. Where two teams describe the same step differently, show them the same case and agree what should happen.</p>
-    <h2>Is there a template I can fill in?</h2>
-    <p>Yes. Copy the five rows below into a shared document or spreadsheet, one note per step, and fill in the last column with the team that does the work. Keep the example column as a prompt, then delete it once your own answers are in. One step per note keeps each one short enough to test.</p>
-    <GuideTable caption="Workflow note template: one step per note" headers={["Record", "What to write", "Your answer"]} rows={[
-      ["Starting event", "What happens that starts this step?", ""],
-      ["Information needed", "What must the person have before they can begin?", ""],
-      ["Owner and next step", "Who does this, and who gets it next?", ""],
-      ["Exception", "What goes wrong here, and who decides what happens then?", ""],
-      ["Evidence it worked", "How can anyone see the step was done correctly?", ""],
-    ]} />
-    <h2>How do you record exceptions?</h2>
-    <p>Record each exception as a row in an exception log: what went wrong, what was decided and who owns it. The log below uses the three artwork exceptions named on this page. The decisions shown are illustrations of the format, not Panda Patches&apos; actual rules, so write down what your own team agrees.</p>
-    <GuideTable caption="Exception log, illustrative example" headers={["Exception", "Decision to record", "Owner to name"]} rows={[
-      ["The approved file is missing", "Send the job back for review before production starts", "The person who confirms artwork"],
-      ["The file arrives late", "Record whether the job waits or moves down the queue", "The production lead"],
+    <p>Mark anything you haven&apos;t checked as a guess. If two people describe a step differently, show them the same order and agree what should happen.</p>
+    <h2>What did we learn doing this ourselves?</h2>
+    <p>At Panda Patches, I led the work on a system that replaced spreadsheets. I spoke with sales agents, production staff and the people who prepare the artwork. Each group knew a part of the order. Once we saw the steps side by side, we could decide what information has to travel with the order and when the next person should be told.</p>
+    <p>My PandaCodeGen co-founder, Imran Raza Ladhani, owns Panda Patches. I also described this work in <a href={source.url}>{source.publication}</a>. <Link href="/work/panda-patches">See the Panda Patches project</Link>.</p>
+    <h2>How do you record problems?</h2>
+    <p>Keep a simple log. Each time something goes off the normal path, write what went wrong, what you decided and who owns that decision. These examples show the format. Your own team should agree the answers.</p>
+    <GuideTable caption="Problem log, made-up example" headers={["What went wrong", "What you decided", "Who decides"]} rows={[
+      ["The approved file is missing", "Stop, and have someone check it before making anything", "The person who confirms artwork"],
+      ["The file arrives late", "Say whether the job waits or moves down the list", "The production lead"],
       ["The customer changes a confirmed order", "Send the job back for review and confirm the change in writing", "The sales agent on the order"],
     ]} />
-    <h2>How do you check the workflow before making it live?</h2>
-    <p>Run three cases through the workflow before it goes live:</p>
-    <ul>
-      <li>Pick a standard case and two exceptions, such as a file arriving late or a customer changing a confirmed order.</li>
-      <li>Have each team run the case and say what they expected to happen next.</li>
-      <li>Check who can update a status.</li>
-      <li>Check that each message reaches the person it&apos;s meant for.</li>
-      <li>Check how someone fixes a mistake.</li>
-    </ul>
     <h2>Is the workflow ready to automate?</h2>
-    <p>A workflow is ready to automate when staff can answer yes to all five questions below, for both a normal case and a failure case. One no means the note needs more work first. Automating a step nobody can explain copies its gaps into the new system, and they are harder to fix there.</p>
+    <p>Run one normal case and two that go wrong. It&apos;s ready when your staff can answer yes to all of these each time:</p>
     <ul>
-      <li>Can staff name what starts the step?</li>
-      <li>Can they name the information it needs?</li>
-      <li>Can they name who owns it?</li>
-      <li>Can they name what happens next?</li>
-      <li>Can they explain what happens when it goes wrong?</li>
+      <li>Can you say what starts each step?</li>
+      <li>Do you know what information it needs?</li>
+      <li>Do you know who owns it?</li>
+      <li>Do you know what happens next?</li>
+      <li>Do you know what to do when it goes wrong?</li>
+      <li>Did every message reach the right person?</li>
+      <li>Could you correct a mistake?</li>
     </ul>
-    <p>Use sample records for the walkthrough if the real ones contain private information. If the workflow is too tangled to test this way, it may need a <Link href="/services/custom-engineering">custom portal or system</Link> instead of more spreadsheets.</p>
-    <p>At handover, ask somebody who missed the meeting to do one task using the guide. If they have to call the developer, record where they got stuck and update the guide or the screen. A short, tested handoff gives new staff a place to start.</p>
-    <p>For the question of when the current tools are worth replacing, <Link href="/blog/when-to-rebuild-an-aging-system">read the rebuild decision guide</Link>. If you&apos;d like help mapping your workflows before an automation project, <Link href="/contact">get in touch</Link>.</p>
+    <p>One no means the note needs more work. Use made-up customer details if the real ones are private.</p>
+    <h2>What should you automate first?</h2>
+    <p>Start with a step that happens often, has the same rules every time and has few exceptions. Confirmation emails, reminders and copying an order from one place to another are good first choices. Leave steps where someone has to decide, such as pricing an unusual job, with a person.</p>
+    <p>If your current tools can&apos;t follow the steps you&apos;ve written down, see <Link href="/blog/when-to-rebuild-an-aging-system">when to rebuild an old system</Link>. We build <Link href="/services/custom-engineering">custom portals and business systems</Link> from $10,000, and your finished notes are what we&apos;d quote from. <Link href="/contact">Send them to us</Link> if you&apos;d like a second look.</p>
   </StackGuide>;
 }
