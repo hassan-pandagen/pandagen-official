@@ -198,7 +198,7 @@ export default function AEOPlaybookPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">1. Access</th><td className="p-4 align-top">Let search and AI crawlers reach your public pages</td><td className="p-4 align-top">Developer</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">2. Readable pages</th><td className="p-4 align-top">Put the main text in the page your server sends, before any scripts run</td><td className="p-4 align-top">Developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">2. Readable pages</th><td className="p-4 align-top">Make sure the main text is in the page as it first loads, before any scripts run</td><td className="p-4 align-top">Developer</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">3. Real questions</th><td className="p-4 align-top">List what customers ask before they buy</td><td className="p-4 align-top">You</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">4. Direct answers</th><td className="p-4 align-top">Answer each question in the first two or three sentences</td><td className="p-4 align-top">Writer</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">5. Clear headings</th><td className="p-4 align-top">One topic under each heading</td><td className="p-4 align-top">Writer</td></tr>
@@ -232,7 +232,7 @@ export default function AEOPlaybookPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Goal</th><td className="p-4 align-top">A place in search results</td><td className="p-4 align-top">Being used or named in an AI answer</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Content</th><td className="p-4 align-top">Pages that satisfy a search</td><td className="p-4 align-top">Passages that make sense on their own</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Access</th><td className="p-4 align-top">Google and Bing crawlers</td><td className="p-4 align-top">Those, plus crawlers such as OAI-SearchBot, Claude-SearchBot and PerplexityBot</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Access</th><td className="p-4 align-top">Google and Bing crawlers</td><td className="p-4 align-top">Those, plus AI crawlers such as OAI-SearchBot, Claude-SearchBot and PerplexityBot</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">How you measure it</th><td className="p-4 align-top">Positions, clicks, enquiries</td><td className="p-4 align-top">Mentions, cited pages, visits and enquiries from assistants</td></tr>
                             </tbody>
                         </table>
@@ -276,7 +276,7 @@ export default function AEOPlaybookPage() {
 
                     <BlogHeader>Step 10: get mentioned in other places</BlogHeader>
                     <BlogText>
-                        An assistant often leans on what other sites say about you. Ask happy customers for reviews, fill in the directories your trade really uses, and answer questions in communities where you have something to add. Say who you are when you do. Fake reviews and undisclosed paid mentions break most sites&apos; rules, and they mislead the people you want as customers.
+                        An assistant often leans on what other sites say about you. Ask happy customers for reviews, fill in the directories your trade really uses, and answer questions in communities where you have something to add. Say that you work for the business when you do. Fake reviews and undisclosed paid mentions break most sites&apos; rules, and they mislead the people you want as customers.
                     </BlogText>
                     <h3 id="can-you-pay" className="mt-8 mb-3 text-xl font-bold text-charcoal">Can you pay ChatGPT to recommend your business?</h3>
                     <BlogText>
@@ -286,8 +286,8 @@ export default function AEOPlaybookPage() {
                     <BlogHeader id="gsc-receipts">Step 11: how to measure it</BlogHeader>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Write down ten questions a buyer would ask.</li>
-                        <li>Ask each one in ChatGPT, Google and one other assistant once a month. Save the date, the answer and the pages it cites. Answers change from one run to the next, so look for a pattern over several months.</li>
-                        <li>Open the generative AI performance report in Search Console. Google opened it to <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" target="_blank" rel="noopener noreferrer" className="text-cognac underline">all websites on August 31, 2026</a>.</li>
+                        <li>Ask each one in ChatGPT, Google and one other assistant once a month. Save the date, the answer and the pages it cites. Answers change each time you ask, so judge the pattern over several months and not one answer.</li>
+                        <li>Open the generative AI performance report in Search Console, Google&apos;s free tool for site owners. Google opened it to <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" target="_blank" rel="noopener noreferrer" className="text-cognac underline">all websites on August 31, 2026</a>.</li>
                         <li>Add &quot;How did you find us?&quot; to your enquiry form.</li>
                     </ol>
                     <BlogText>

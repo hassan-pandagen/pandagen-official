@@ -1501,7 +1501,7 @@ Each post had a full tothbot review on the old text, a rewrite, and a final read
 - Checked 22 Dec: Google Search Status Dashboard, W3Techs, WebAIM Million 2026, ADA.gov, WCAG 2.2, Shopify Help, Wix and WordPress.com prices ($4, renews at $5), LitExtension, WooCommerce API docs.
 - Final read, applied: answer-first openings, plain explanations of technical terms, opinions labelled as ours, unsupported lines cut, a next step for legal worry (25, 28), a refusing developer (27), an app vendor who blames the theme (19), leaving us (29) and a stuck DIY build (30).
 - Final read, not applied: merging glossary terms (the title promises 29); sources it couldn't see because links don't show in pasted text; author bios kept; new proof lines we have no dated evidence for; its ten-question assistant test for 33 (not run).
-- Posts still dated October: Microsoft 365 and Webflow Starter figures on 26, labelled as such on the page.
+- Microsoft 365 ($7.00) and Webflow Starter limits on 26 re-read on 22 Dec, both unchanged.
 - Watch: indexing after the push, then 5 Jan and 19 Jan 2027.
 
 ### Second read of three earlier posts (same day)
@@ -1509,3 +1509,7 @@ Each post had a full tothbot review on the old text, a rewrite, and a final read
 - gohighlevel-vs-wordpress: 2.3 plugin rating now described as low; attribution answer first; two plain explanations.
 - lovable-site-not-showing-on-google: "do this first" in the opening; ownership wording matches our terms.
 - wordpress-migration-cost: fixed `&apos;` showing as text in a list; claims about agencies and published averages softened; pointer to the Next.js post corrected, because that post no longer holds the cost arithmetic.
+
+### Confirmation read of all 19 posts (same day)
+
+Tothbot read each corrected text once more (Pro), looking only for contradictions, errors and unclear sentences. Applied: wording fixes on all 19. Real slips fixed: the word "slightly" against "worse" (28), the $1,500 cash saving against $700 with time counted (30), delivery time for large sites now matches our published 3 to 6 weeks (29), and a 2023 column so readers can check Shopify's dip (32). wordpress-migration-cost gained three worked tier examples. Not applied: "44 updates" was questioned but is right (44 updates plus 2 ranking-issue rows); labels it read as joined to sentences are separate elements on the page.

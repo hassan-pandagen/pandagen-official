@@ -205,7 +205,7 @@ export default function CoreWebVitalsExplainedPage() {
                         PageSpeed Insights shows two things on one page. The top part comes from real Chrome visitors, a data set Google calls the Chrome User Experience Report, or CrUX. The score out of 100 comes from Lighthouse, Google&apos;s testing tool, which loads the page once on a simulated slow phone.
                     </BlogText>
                     <BlogText>
-                        Core Web Vitals use the first one. The score doesn&apos;t count towards a pass.
+                        Core Web Vitals use the real-visitor data. The score out of 100 doesn&apos;t count towards a pass.
                     </BlogText>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">How far apart can they be? We checked 26 stores</h3>
                     <BlogText>
@@ -224,7 +224,7 @@ export default function CoreWebVitalsExplainedPage() {
                         </table>
                     </div>
                     <BlogText>
-                        The middle result was 3.8 seconds in the lab and 1.4 seconds for real visitors. These are established stores on two Shopify themes, so your site may look different. The point is simple: if you only looked at the lab result, you could spend money fixing something your customers don&apos;t feel. Use real-visitor data to decide whether there&apos;s a problem, and the lab test to find its cause.
+                        The median (middle) result was 3.8 seconds in the lab and 1.4 seconds for real visitors. These are established stores on two Shopify themes, so your site may look different. The point is simple: if you only looked at the lab result, you could spend money fixing something your customers don&apos;t feel. Use real-visitor data to decide whether there&apos;s a problem, and the lab test to find its cause.
                     </BlogText>
 
                     <BlogHeader id="seo">Do Core Web Vitals affect SEO?</BlogHeader>

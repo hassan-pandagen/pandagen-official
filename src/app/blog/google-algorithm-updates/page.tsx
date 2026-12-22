@@ -208,9 +208,9 @@ export default function GoogleAlgorithmUpdatesPage() {
 
                     <BlogHeader id="find-your-date">Which update matches your drop?</BlogHeader>
                     <BlogText>
-                        These are the updates from the past twelve months. If your traffic fell between a start and end date, that update is a possible cause. Dates are US Pacific time, from Google&apos;s own <a href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer" className="text-cognac underline">Search Status Dashboard</a>.
+                        These are the updates since December 2025. If your traffic fell between a start and end date, that update is a possible cause. Dates are US Pacific time, from Google&apos;s own <a href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer" className="text-cognac underline">Search Status Dashboard</a>.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Updates in the past twelve months">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Updates since December 2025">
                         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Update</th><th scope="col" className="p-4">Type</th><th scope="col" className="p-4">Started</th><th scope="col" className="p-4">Finished</th></tr>
@@ -243,7 +243,7 @@ export default function GoogleAlgorithmUpdatesPage() {
                     <BlogHeader>What to do this week</BlogHeader>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Write down the date the drop started and anything you changed around then: a new theme, a plugin, a redesign, a tracking change.</li>
-                        <li>In Search Console, open the Page indexing report, Manual actions and Security issues. A block or a penalty there explains more than any update.</li>
+                        <li>In Search Console, open the Page indexing report (which pages Google has stored), Manual actions (penalties from Google staff) and Security issues (hacks or malware). A block or a penalty there explains more than any update.</li>
                         <li>Check that the drop is real. If Search Console clicks held steady and only your analytics fell, look at your tracking first.</li>
                         <li>If an update is still rolling out, leave the site alone and wait. Google advises waiting at least a full week after it finishes before you compare.</li>
                     </ol>
@@ -261,7 +261,7 @@ export default function GoogleAlgorithmUpdatesPage() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">Many pages lose position in the same week as an update</th><td className="p-4 align-top">The update is a fair suspect</td><td className="p-4 align-top">The pages now ranking above yours</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">One group of pages drops</th><td className="p-4 align-top">A content or template problem</td><td className="p-4 align-top">What changed on those pages</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Only mobile drops</th><td className="p-4 align-top">A layout, speed or mobile problem</td><td className="p-4 align-top">The affected template on a phone</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Impressions hold but clicks fall</th><td className="p-4 align-top">Your result looks less attractive, or Google shows more above it</td><td className="p-4 align-top">Titles, and the live results page</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">You still appear as often (impressions) but fewer people click</th><td className="p-4 align-top">Your result looks less attractive, or Google shows more above it</td><td className="p-4 align-top">Titles, and the live results page</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Pages disappear from Google</th><td className="p-4 align-top">An indexing problem, not an update</td><td className="p-4 align-top"><a href="https://support.google.com/webmasters/answer/9012289" target="_blank" rel="noopener noreferrer" className="text-cognac underline">URL Inspection</a> on those addresses</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Impressions fall but position holds</th><td className="p-4 align-top">Fewer people are searching</td><td className="p-4 align-top">Google Trends, and last year&apos;s numbers</td></tr>
                             </tbody>

@@ -151,20 +151,20 @@ export default function IsItCheaperPage() {
                     </ul>
                     <div className="overflow-x-auto rounded-xl border border-stone-200 mb-6" tabIndex={0} role="region" aria-label="Illustrative website costs at one and three years">
                         <table className="w-full text-sm leading-relaxed tabular-nums">
-                            <caption className="p-4 text-left font-semibold bg-stone-50">Illustrative USD totals, with unchanged prices</caption>
+                            <caption className="p-4 text-left font-semibold bg-stone-50">Example totals in US dollars, assuming prices stay the same</caption>
                             <thead><tr><th scope="col" className={cellClass}>Cost</th><th scope="col" className={cellClass}>DIY</th><th scope="col" className={cellClass}>Hired setup</th></tr></thead>
                             <tbody>
                                 <tr><th scope="row" className={cellClass}>Year 1 cash spending</th><td className={cellClass}>$380</td><td className={cellClass}>$1,880</td></tr>
                                 <tr><th scope="row" className={cellClass}>Year 1 owner time</th><td className={cellClass}>52 hours / $1,300</td><td className={cellClass}>20 hours / $500</td></tr>
-                                <tr className="bg-stone-50 font-semibold"><th scope="row" className={cellClass}>Year 1 cash + time value</th><td className={cellClass}>$1,680</td><td className={cellClass}>$2,380</td></tr>
+                                <tr className="bg-stone-50 font-semibold"><th scope="row" className={cellClass}>Year 1 cash plus the value of your time</th><td className={cellClass}>$1,680</td><td className={cellClass}>$2,380</td></tr>
                                 <tr><th scope="row" className={cellClass}>3-year cash spending</th><td className={cellClass}>$1,140</td><td className={cellClass}>$2,640</td></tr>
                                 <tr><th scope="row" className={cellClass}>3-year owner time</th><td className={cellClass}>76 hours / $1,900</td><td className={cellClass}>44 hours / $1,100</td></tr>
-                                <tr className="bg-stone-50 font-semibold"><th scope="row" className={cellClass}>3-year cash + time value</th><td className={cellClass}>$3,040</td><td className={cellClass}>$3,740</td></tr>
+                                <tr className="bg-stone-50 font-semibold"><th scope="row" className={cellClass}>3-year cash plus the value of your time</th><td className={cellClass}>$3,040</td><td className={cellClass}>$3,740</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Doing it yourself wins here, even after counting your time. Hiring saves 32 hours for $1,500, which is $46.88 an hour. That&apos;s the break-even point: if an hour of your time earns more than that, hiring costs you less overall. If the build takes you 80 hours instead of 40, the break-even falls to about $21.
+                        Doing it yourself wins here, even after counting your time. Hiring saves 32 hours for $1,500, which is $46.88 an hour. That&apos;s the break-even point, where both cost the same: if an hour of your time earns more than that, hiring costs you less overall. If the build takes you 80 hours instead of 40, the break-even falls to about $21.
                     </BlogText>
                     <BlogText>
                         Taxes, card fees and later price rises aren&apos;t included.

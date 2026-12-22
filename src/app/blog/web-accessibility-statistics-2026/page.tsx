@@ -203,7 +203,7 @@ export default function WebAccessibilityStatistics2026Page() {
 
                     <BlogHeader id="common-failures">What fails most often?</BlogHeader>
                     <BlogText>
-                        Six types of error made up 96% of everything detected. They&apos;re the six WebAIM rows in the table, from low contrast to missing page language. Many can be fixed without rebuilding the site:
+                        Six types of error made up 96% of all the errors detected. They&apos;re the six error rows in the table above, from low contrast to missing page language. Many can be fixed without rebuilding the site:
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>Low contrast.</strong> Ordinary text needs a ratio of at least 4.5 to 1 against its background. Pick a darker grey and check it in your browser&apos;s developer tools.</li>
@@ -257,13 +257,13 @@ export default function WebAccessibilityStatistics2026Page() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Low contrast</th><td className="p-4 align-top">388</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Links in text marked only by colour</th><td className="p-4 align-top">329</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Scrolling tables you couldn&apos;t reach with a keyboard</th><td className="p-4 align-top">23</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Links that differ from the text around them only by colour</th><td className="p-4 align-top">329</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Sideways-scrolling tables you couldn&apos;t use with a keyboard</th><td className="p-4 align-top">23</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        A few shared styles caused most of them. One grey just missed the contrast rule in 57 places, and one link style caused all 329 link problems. After we fixed those, a scan on August 18 detected no problems on 138 pages, because we&apos;d published four more by then.
+                        A few shared styles caused most of them. One shade of grey was slightly too light to pass the contrast rule in 57 places, and one link style caused all 329 link problems. After we fixed those, a scan on August 18 detected no problems on 138 pages, because we&apos;d published four more by then.
                     </BlogText>
                     <BlogText>
                         We redesigned the site in October, so that result describes the August version. And a clean scan doesn&apos;t prove a site is accessible, for us or anyone else. Our count can&apos;t be compared with WebAIM&apos;s either, because the two tools use different rules.

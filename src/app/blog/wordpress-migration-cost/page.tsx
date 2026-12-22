@@ -220,6 +220,16 @@ export default function WordPressMigrationCostPage() {
                         </table>
                     </div>
                     <BlogText>
+                        Three made-up sites show how that works:
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "A six-page site with one contact form starts at Starter: from $1,500, with $450 to start and $1,050 on delivery.",
+                            "A 15-page site with a blog, two page layouts and a list of old addresses to forward starts at Growth: from $3,500, with $1,050 to start and $2,450 on delivery.",
+                            "A larger site with product data or a connection to another business system starts at Scale: from $5,000, with $1,500 to start and $3,500 on delivery.",
+                        ]}
+                    />
+                    <BlogText>
                         The same tiers with their full inclusions sit on the{" "}
                         <Link href="/pricing" className={inlineLinkClass}>pricing page</Link>; if this article and that
                         page ever disagree, the pricing page is correct. The delivery process
@@ -270,17 +280,16 @@ export default function WordPressMigrationCostPage() {
                             Between a free host transfer and a paid rebuild sits the option most cost articles list and
                             then drop: moving the site yourself with a migration plugin. For a standard WordPress site
                             going to another WordPress host, that route works and costs almost
-                            nothing. We think it&apos;s the right answer for many simple sites. What nobody tells
-                            you is where it stops working, which is the part worth knowing before you start at ten at
-                            night.
+                            nothing. We think it&apos;s the right answer for many simple sites. The next
+                            paragraph covers where it stops working, so you know before you start.
                         </BlogText>
                     </div>
                     <BlogText>
-                        Four conditions are where the plugin route breaks. A database large
+                        We watch for four conditions where the plugin route can break. A database large
                         enough that the export times out on shared hosting, which usually shows up as a partial
                         archive rather than an error. Serialized data in the options table (settings stored as one packed string that breaks if its length changes), where a find-and-replace
                         on the old domain silently corrupts anything the plugin did not unserialize first. Custom
-                        tables written by a plugin that the migration tool does not know to carry, which is common with
+                        tables (extra storage a plugin adds to your database) that the migration tool does not know to carry, which is common with
                         membership, booking and form-entry plugins. And anything multisite (several sites sharing one WordPress install), where the mapping between
                         sites and their uploads is the thing that breaks rather than the content.
                     </BlogText>
@@ -297,7 +306,7 @@ export default function WordPressMigrationCostPage() {
                         Price the systems that make the pages. One template can produce hundreds of consistent posts, while ten manually composed pages may
                         contain ten distinct layouts and behaviors. Group URLs by template, content model and journey.
                         Record page-builder components, shortcodes, reusable blocks, custom post types, taxonomies,
-                        forms and conditional behavior. Price the systems that generate the pages, not only the URL total, so a large blog on one
+                        forms and conditional behavior. That way, a large blog on one
                         template can cost less to move than a handful of hand-built landing pages.
                     </BlogText>
 
@@ -333,7 +342,7 @@ export default function WordPressMigrationCostPage() {
                     </BlogText>
                     <BlogList
                         items={[
-                            "Every existing web address forwarded to its new page, including archive pages, tag and category pages, image pages and campaign links. Pointing everything at the homepage is not forwarding, it is losing them.",
+                            "Every existing web address forwarded to its new page, including archive pages, tag and category pages, image pages and campaign links. Sending every old address to the homepage doesn't count: visitors and Google lose the page they came for.",
                             "Content migration with reconciliation, not just an export. Counts checked, fields mapped, relationships preserved, media re-linked and exceptions reported.",
                             "Page-builder layouts rebuilt as templates. Elementor, Divi, WPBakery and similar store layout as their own markup and shortcodes, so what comes out of a WordPress export is not something a different architecture can render. In the inventories we've run, those pages had to be rebuilt, and someone has to price that.",
                             "Form handling end to end: submission, validation, spam protection, notification delivery, storage and whatever CRM or email tool currently receives the data.",
@@ -463,11 +472,11 @@ export default function WordPressMigrationCostPage() {
                             "Export gaps, data cleanup and reconciliation",
                             "Integration, commerce and account complexity",
                             "Accessibility, security, performance and browser acceptance",
-                            "Cutover constraints, approvals and final data delta",
+                            "The switch-over date, approvals, and copying anything added since the first export",
                         ]}
                     />
                     <BlogText>
-                        The owner of MyCustomPatches, an independent client (a separate business we don&apos;t own), confirmed on July 21, 2026 that the rebuild took about 22 days. If you’re budgeting for a move, compare the templates, forms and file uploads you need with the work we did there. The{" "}
+                        The owner of MyCustomPatches, an independent client (a separate business we don&apos;t own), confirmed on July 21, 2026 that the rebuild took about 22 days. If you&apos;re budgeting for a move, compare the templates, forms and file uploads you need with the work we did there. The{" "}
                         <Link href="/work/mycustompatches" className={inlineLinkClass}>MyCustomPatches case study</Link>{" "}
                         sets out what was in that scope, and{" "}
                         <Link href="/blog/how-long-does-a-custom-website-take" className={inlineLinkClass}>how long a custom website takes to build</Link>{" "}
@@ -511,16 +520,16 @@ export default function WordPressMigrationCostPage() {
                         Client content, data and brand assets remain client property. Custom deliverables transfer after
                         full payment under the signed agreement. PandaCodeGen retains reusable internal tools,
                         templates and pre-existing code. Third-party components retain their original licenses.
-                        Repository and provider handoff are documented rather than implied by the word custom.
+                        We hand over the code and the provider accounts in writing.
                     </BlogText>
 
                     <BlogHeader id="payment">Payment, refund and support</BlogHeader>
                     <BlogText>
                         A common payment schedule is 30% to start and 70% on delivery. We can agree on another schedule in writing.{" "}
                         {SIGNED_SCOPE_REFUND} Your bank or payment provider handles settlement, which can take 10 to 12 business days.
-                        Your contract covers changes of mind, exceptions and work in progress. Package discussions may start with 15
-                        calendar days of launch defect support on Starter and 30 on Growth and Scale, and support
-                        applies only when the accepted project terms record it.
+                        Your contract covers changes of mind, exceptions and work in progress. Support for faults after launch usually starts at 15
+                        calendar days on Starter and 30 on Growth and Scale. It applies when your signed project terms
+                        include it.
                     </BlogText>
 
                     <BlogHeader id="quote">How to compare migration quotes from agencies</BlogHeader>

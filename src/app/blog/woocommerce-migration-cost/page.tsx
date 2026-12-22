@@ -140,7 +140,7 @@ export default function WooCommerceMigrationCostPage() {
                             WooCommerce Migration Cost: <span className="italic text-cognac">Price the Store, Not the Pages</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Moving a WooCommerce store costs anywhere from almost nothing to many thousands of dollars, because two different jobs share the name. Copying products, customers and orders into another platform can cost under $100 with an import tool (one started at $19). Building the new store around that data is the expensive part. Our own store projects start at $1,500, $3,500 or $5,000 depending on size. Subscriptions and complex payments are quoted separately.
+                            Moving a WooCommerce store costs anywhere from almost nothing to many thousands of dollars, because two different jobs share the name. Copying products, customers and orders into another platform can cost under $100 for a small store with an import tool (one started at $19). Building the new store around that data is the expensive part. Our own store projects start at $1,500, $3,500 or $5,000 depending on size. Subscriptions and complex payments are quoted separately.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">Tool prices and platform documentation checked December 22, 2026.</p>
                       </div>
@@ -164,7 +164,7 @@ export default function WooCommerceMigrationCostPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Move the data yourself</th><td className="p-4 align-top">Products, customers and sometimes orders in the new system</td><td className="p-4 align-top">Free to low hundreds of dollars, by number of records</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Rebuild the store</th><td className="p-4 align-top">Design, checkout, payments, shipping, redirects and testing as well as the data</td><td className="p-4 align-top">A project quote. Ours start at $1,500</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Stay and fix WooCommerce</th><td className="p-4 align-top">The same store with faster hosting, fewer plugins or a repaired checkout</td><td className="p-4 align-top">Often the cheapest, in our view, if the store mostly works</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Stay and fix WooCommerce</th><td className="p-4 align-top">The same store with faster hosting, fewer plugins or a repaired checkout</td><td className="p-4 align-top">Often the cheapest option, in our view, if the store mostly works</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -185,7 +185,7 @@ export default function WooCommerceMigrationCostPage() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">Starter</th><td className="p-4 align-top">$1,500</td><td className="p-4 align-top">A small catalogue, one payment provider and simple shipping</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Growth</th><td className="p-4 align-top">$3,500</td><td className="p-4 align-top">More pages and products, product options, and a full redirect list</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Scale</th><td className="p-4 align-top">$5,000</td><td className="p-4 align-top">Large catalogues, search and filters, or several connected systems</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Quoted separately</th><td className="p-4 align-top">After we&apos;ve seen the store</td><td className="p-4 align-top">Subscriptions, bookings, regulated data or several countries</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Quoted separately</th><td className="p-4 align-top">Price on request, after we&apos;ve seen the store</td><td className="p-4 align-top">Subscriptions, bookings, regulated data or several countries</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -243,12 +243,12 @@ export default function WooCommerceMigrationCostPage() {
                         <li><strong>Order storage:</strong> in WooCommerce settings, look under Advanced, then Features. High-Performance Order Storage (HPOS), a newer set of database tables for orders, has been the default for new stores since WooCommerce 8.2. Older stores aren&apos;t switched automatically, and an export that reads the wrong place can miss orders.</li>
                     </ol>
                     <BlogText>
-                        Send the same answers to everyone who quotes. Prices for the same list can be compared.
+                        Send the same answers to everyone who quotes. That way every quote covers the same work and you can compare them.
                     </BlogText>
 
                     <BlogHeader id="payments">Can subscriptions and saved cards move?</BlogHeader>
                     <BlogText>
-                        Saved cards often can, through your payment provider. Subscriptions usually have to be set up again in the new system. Card details stay with your payment provider. Keeping the same provider is the simplest route. If you&apos;re changing, Stripe for example will <a href="https://docs.stripe.com/get-started/data-migrations/pan-export" target="_blank" rel="noopener noreferrer" className="text-cognac underline">transfer saved card data</a> to another processor that meets the strictest card-security standard (PCI DSS Level 1), on request. Ask your provider before you agree a launch date.
+                        Saved cards often can, through your payment provider. Subscriptions usually have to be set up again in the new system. Card details stay with your payment provider, so keeping the same one is the simplest route. If you&apos;re changing, Stripe for example will <a href="https://docs.stripe.com/get-started/data-migrations/pan-export" target="_blank" rel="noopener noreferrer" className="text-cognac underline">transfer saved card data</a> to another processor that meets the highest card-security standard (PCI DSS Level 1), on request. Ask your provider before you agree a launch date.
                     </BlogText>
 
                     <BlogHeader id="cutover">Will the store go down during the move?</BlogHeader>

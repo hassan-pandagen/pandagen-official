@@ -160,8 +160,8 @@ export default function DoYouOwnYourWebsitePage() {
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Not always. You normally own the text, photos and logo you supplied. Paying a developer
                             doesn&apos;t automatically give you the copyright in the code they wrote, because in the US that
-                            generally takes a signed written transfer. Your domain and hosting are controlled by whoever holds
-                            the account. The table below is a first check you can do yourself.
+                            generally takes a signed written transfer. Your domain and hosting are controlled by whoever is
+                            named on the account, whoever paid. The table below is a first check you can do yourself.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Checked December 22, 2026. This is general US information, not legal advice. Ask a lawyer about your own contract.
@@ -221,7 +221,7 @@ export default function DoYouOwnYourWebsitePage() {
                         <li>Ask your developer in writing which files, accounts and rights are yours.</li>
                         <li>Ask them to sign a short assignment for the custom work, and to list anything they&apos;re keeping.</li>
                         <li>Have a lawyer read it if the site matters to your income.</li>
-                        <li>If they refuse or don&apos;t answer, keep every message and invoice and take them to the lawyer. Meanwhile, get the domain and hosting accounts into your name.</li>
+                        <li>If they refuse or don&apos;t answer, keep every message and invoice and show them to a lawyer. Meanwhile, get the domain and hosting accounts into your name.</li>
                     </ol>
                     <BlogText>
                         If your developer has disappeared, start with the domain. Contact the registrar with proof that the business is yours, then the hosting company. Save a copy of every public page and download any exports you can reach.
@@ -267,7 +267,7 @@ export default function DoYouOwnYourWebsitePage() {
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Which files and designs are yours, and when the rights transfer.</li>
                         <li>What the developer keeps, and your right to go on using it.</li>
-                        <li>Whose name each account is in: domain, hosting, code, email, analytics and payments.</li>
+                        <li>Who the account holder is for each of these: domain, hosting, code, email, analytics and payments.</li>
                         <li>What you receive at the end, including logins and instructions.</li>
                         <li>What happens if either side stops halfway, including refunds and unfinished work.</li>
                     </ol>
@@ -287,7 +287,7 @@ export default function DoYouOwnYourWebsitePage() {
                     </ul>
                     <BlogText>
                         This guide is general information for a U.S.-first audience. Copyright, contract, employment,
-                        consumer, data, domain, and conflict-of-law questions can change by jurisdiction and facts.
+                        consumer, data, domain, and other legal questions can change with your state or country and the facts.
                         Use qualified legal counsel for the actual agreement.
                     </BlogText>
 

@@ -247,8 +247,8 @@ export default function AiSearchVisibilityTracking() {
                     <div className="overflow-x-auto">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">
-                                AI impressions by URL group. The top page alone produced more than half of everything the
-                                site earned. Search Console Generative AI report for 18 May to 13 August 2026.
+                                AI impressions by URL group. The top page alone produced more than half of the site&apos;s
+                                AI impressions. Search Console Generative AI report for 18 May to 13 August 2026.
                             </caption>
                             <thead>
                                 <tr className="border-b border-stone-300">
@@ -266,8 +266,8 @@ export default function AiSearchVisibilityTracking() {
                         </table>
                     </div>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li><strong>One page had more than half.</strong> Our <Link href="/blog/nextjs-hosting-zero-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Next.js hosting guide</Link> took 3,627 of the 6,700.</li>
-                        <li><strong>The bottom 31 pages shared 1.2%.</strong> Publishing more pages didn&apos;t spread the visibility on this site.</li>
+                        <li><strong>One page had more than half of all AI impressions.</strong> Our <Link href="/blog/nextjs-hosting-zero-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Next.js hosting guide</Link> took 3,627 of the 6,700.</li>
+                        <li><strong>The 31 least-shown pages shared 1.2%.</strong> Publishing more pages didn&apos;t spread the visibility on this site.</li>
                         <li><strong>It stayed that way.</strong> Ten days later, a second export over a slightly different period had 92 pages, and the top page&apos;s share was 57.8%.</li>
                         <li><strong>Pages that did well in ordinary search mostly did well in AI too.</strong> The rank correlation between AI impressions and normal clicks was 0.79 across 76 pages, where 1 would be a perfect match.</li>
                     </ul>
@@ -298,12 +298,12 @@ export default function AiSearchVisibilityTracking() {
 
                     <BlogHeader id="citation-drop">Why would AI citations suddenly drop?</BlogHeader>
                     <BlogText>
-                        A drop in one chart rarely tells you why, so check the simple causes first: the wrong property (the site you picked in the report), a filter, or a date range that isn&apos;t complete yet. Then open the pages that used to be cited. Do they load, are they still indexed, and has someone blocked a crawler? If all of that is fine, wait for another full week before you change anything.
+                        A drop in one chart rarely tells you why, so check the simple causes first: the wrong site selected in Search Console, a filter, or a date range that isn&apos;t complete yet. Then open the pages that used to be cited. Do they load, are they still indexed, and has someone blocked a crawler? If all of that is fine, wait for another full week before you change anything.
                     </BlogText>
 
                     <BlogHeader id="revenue">Did it bring any customers?</BlogHeader>
                     <BlogText>
-                        Citations and impressions can&apos;t tell you. Compare visits from AI sites with your actual enquiries or orders, and ask new customers how they found you. We did that for one online store in <Link href="/blog/ai-referral-revenue-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">six months of AI referral revenue</Link>.
+                        Citations and impressions can&apos;t tell you whether anyone became a customer. Compare visits from AI sites with your actual enquiries or orders, and ask new customers how they found you. We did that for one online store in <Link href="/blog/ai-referral-revenue-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">six months of AI referral revenue</Link>.
                     </BlogText>
                     <BlogText>
                         For a client example, A Step Above Medical&apos;s AI report showed 11 impressions on October 19, 2026 and 132 on November 4, after its new site went live. Those are two single days, so they don&apos;t show what caused the rise. The <Link href="/work/a-step-above-medical#search-visibility" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">project page</Link> has the screenshots.

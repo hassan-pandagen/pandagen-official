@@ -304,7 +304,7 @@ export default function GoHighLevelVsWordPressPage() {
                         </table>
                     </div>
                     <BlogText>
-                        Every row comes from the vendor&apos;s own pricing page or help center. HighLevel changes its builder often, so open the linked article before you rely on a row for
+                        Every price and product limit comes from the vendor&apos;s own pricing page or help center. HighLevel changes its builder often, so open the linked article before you rely on a row for
                         a client.
                     </BlogText>
 
@@ -471,8 +471,8 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogText>
                         HighLevel plan prices are from{" "}
                         <a href={ghlStarter.source} target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>HighLevel&apos;s pricing page</a>,
-                        checked December 22, 2026, where annual billing is also listed. The pricing page names the $497
-                        plan Founder; its FAQ calls it the Pro plan. The plan fee is the line
+                        checked December 22, 2026, where annual billing is also listed. The pricing page calls the $497
+                        plan Founder, but its FAQ calls the same plan Pro. The plan fee is the line
                         most comparisons stop at; the per-sub-account add-ons that change it at agency scale are set out in our{" "}
                         <Link href="/blog/best-website-builder-for-gohighlevel-agencies" className={sourceLinkClass}>website builder comparison for HighLevel agencies</Link>.
                     </BlogText>
@@ -491,7 +491,7 @@ export default function GoHighLevelVsWordPressPage() {
                         items={[
                             "Standard hosting: 1 site, 12 GB storage, $10 a month or $9 a month billed annually.",
                             "Utility hosting: 25 sites, 60 GB pooled storage, $220 a month or $208 a month billed annually.",
-                            "Unlimited hosting (not the $297 Unlimited HighLevel plan): unlimited sites, 500 GB pooled storage, $497 a month or $414 a month billed annually.",
+                            "Unlimited hosting (a hosting plan, not the $297 Unlimited HighLevel plan): unlimited sites, 500 GB pooled storage, $497 a month or $414 a month billed annually.",
                         ]}
                     />
                     <BlogText>

@@ -91,7 +91,7 @@ const DEFS: Record<string, string> = {
     "screen-reader":
         "Software that converts a page into speech or braille and lets someone navigate it by heading, landmark, link or form control. Screen readers read the accessibility tree, not the visual layout, which is why a page that looks organised can still be incoherent to one.",
     "accessibility-tree":
-        "A structure the browser computes from the DOM, describing each element's role, name, state and value, and exposes to assistive technology through platform APIs.",
+        "A simplified map of a page that the browser builds, listing each element's role, name, state and value, which it passes to assistive technology.",
     "keyboard-navigation":
         "Operating a page using only the keyboard, moving between interactive elements with Tab. Focus order should follow the meaning of the page. Anything you can do with a mouse should be doable without one, and a keyboard trap that cannot be left without a mouse is a failure at level A.",
     "focus-visible":
@@ -596,7 +596,7 @@ export default function WebAccessibilityGlossaryPage() {
                                     how their product meets accessibility standards; the completed document is an
                                     Accessibility Conformance Report.
                                 </BlogHighlight>{" "}
-                                It is a genuinely useful artifact, particularly in procurement, because it forces a
+                                It is a useful document, particularly in procurement, because it forces a
                                 vendor to make specific claims criterion by criterion rather than a general one. The
                                 thing to hold on to is that it is self-reported.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> it evidences a claim, and a claim on the
@@ -696,9 +696,8 @@ export default function WebAccessibilityGlossaryPage() {
                                 }
                             >
                                 <BlogHighlight>
-                                    The accessibility tree is a structure the browser computes from the DOM (its own map of everything on the page), describing
-                                    each element&apos;s role, name, state and value, and exposes to assistive technology
-                                    through platform APIs.
+                                    The accessibility tree is a simplified map of your page that the browser builds. It lists
+                                    each element&apos;s role, name, state and value, and passes them to assistive technology.
                                 </BlogHighlight>{" "}
                                 It is the actual interface between your markup and every assistive tool, which makes it
                                 the thing worth debugging when something is announced wrongly.{" "}
@@ -814,7 +813,7 @@ export default function WebAccessibilityGlossaryPage() {
 
                         <div className="mb-6 rounded-2xl border border-stone-200 bg-white p-6 shadow-xs md:p-7">
                             <p className="text-[15px] leading-relaxed text-stone-600 md:text-base">
-                                These seven terms cover the everyday failures.{" "}
+                                These seven terms cover the everyday failures and the ideas behind them.{" "}
                                 {finding("top-failure-types-2026").statement}. Every term in this section is one of
                                 those, or sits directly alongside them. See{" "}
                                 <Link href="/blog/web-accessibility-statistics-2026" className="font-medium text-cognac hover:underline">
@@ -848,7 +847,7 @@ export default function WebAccessibilityGlossaryPage() {
                                     background.
                                 </BlogHighlight>{" "}
                                 WCAG at level AA asks for at least 4.5:1 for normal-size text and 3:1 for large text,
-                                with 3:1 also applying to interface components and meaningful graphics. It appeared on{" "}
+                                with 3:1 also applying to interface components and meaningful graphics. Low-contrast text appeared on{" "}
                                 83.9% of home pages in the 2026 WebAIM Million, making it the most common
                                 failure that scan detected.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> many contrast failures can be fixed by choosing a darker or lighter colour. If the
@@ -973,7 +972,7 @@ export default function WebAccessibilityGlossaryPage() {
                                     navigate the way a sighted reader skims.
                                 </BlogHighlight>{" "}
                                 Headings should describe the content beneath them and should be chosen for structure
-                                rather than for visual size, which is what CSS is for. One correction worth making:{" "}
+                                rather than for visual size, which is what CSS is for. One common mistake to avoid:{" "}
                                 <BlogHighlight>skipping a heading level is not itself a WCAG AA failure</BlogHighlight>,
                                 despite how often it is reported as one. The genuine problems are headings that are
                                 missing, inaccurate, or used purely as styling.{" "}
@@ -1167,8 +1166,8 @@ export default function WebAccessibilityGlossaryPage() {
                                 }
                             >
                                 <BlogHighlight>
-                                    The Lighthouse accessibility score is a weighted result derived from a set of
-                                    automated axe-core checks.
+                                    The Lighthouse accessibility score is a number out of 100, weighted from a set of
+                                    automated checks.
                                 </BlogHighlight>{" "}
                                 {/* 8 Oct 2026: reworded to what Google's Lighthouse actually says. The old line
                                     credited Google's documentation with a "perfect score" statement we could not find. */}

@@ -167,7 +167,7 @@ export default function ShopifyPlusStillSlowPage() {
                             Shopify Plus Speed Problems: <span className="italic text-cognac">An Enterprise Diagnostic</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Shopify Plus stores are slow for the same reasons as any other Shopify store: app scripts, tracking tags, heavy images and theme code. The Plus plan adds features, and upgrading doesn&apos;t remove any of that weight. Find the slow page type in Shopify&apos;s own reports, then switch off one app at a time in a copy of your theme until you know the cause.
+                            Shopify Plus stores are slow for the same reasons as any other Shopify store: app scripts, tracking tags, heavy images and theme code. The Plus plan adds features, but it doesn&apos;t take any of that weight off your pages. Find the slow page type in Shopify&apos;s own reports, then switch off one app at a time in a copy of your theme until you know the cause.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Checked December 22, 2026 against current Shopify documentation.
@@ -238,10 +238,10 @@ export default function ShopifyPlusStillSlowPage() {
 
                     <BlogHeader id="plus-specific">What&apos;s different about a Plus store</BlogHeader>
                     <BlogText>
-                        A Plus store may connect more systems: stock or ERP sync, loyalty, subscriptions, personalisation, tax. Each one can add a script, and often a different team asked for each. So the question &quot;who still needs this?&quot; can be harder to answer than the technical one. Give every app and tag a named owner, and remove the ones nobody claims.
+                        A Plus store may connect more systems: stock or ERP (back-office) sync, loyalty, subscriptions, personalisation, tax. Each one can add a script, and often a different team asked for each. So the question &quot;who still needs this?&quot; can be harder to answer than the technical one. Give every app and tag a named owner, and remove the ones nobody claims.
                     </BlogText>
                     <BlogText>
-                        Checkout has changed too. Shopify Scripts stopped running on June 30, 2026, so custom discounts, shipping and payment rules now live in Shopify Functions (small rules that run on Shopify&apos;s servers) or an app. Checkout extensions run separately from the page itself. If checkout is slow, look at those functions and apps. Slow product pages are a separate problem, with a separate fix.
+                        Checkout has changed too. Shopify Scripts stopped running on June 30, 2026, so custom discounts, shipping and payment rules now live in Shopify Functions (small rules that run on Shopify&apos;s servers) or an app. Checkout extensions run in their own space, apart from your product pages. If checkout is slow, look at those functions and apps. Slow product pages are a separate problem, with a separate fix.
                     </BlogText>
 
                     <BlogHeader>How to read Shopify&apos;s reports</BlogHeader>
@@ -265,7 +265,7 @@ export default function ShopifyPlusStillSlowPage() {
                         Write the target down before work starts. Name the pages, test each on mobile and desktop, and ask for three runs that all reach the target, not an average. Check that the cart, tracking, cookie consent and discounts still work.
                     </BlogText>
                     <BlogText>
-                        A Lighthouse score comes from a test machine, so treat 90 as a delivery target for named pages. Your customers&apos; real experience shows in Shopify&apos;s report over the following weeks. We explain our own approach in <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we reach high PageSpeed scores</Link>.
+                        A Lighthouse score comes from a test machine, so treat a score of 90 as the target for the pages you named. Your customers&apos; real experience shows in Shopify&apos;s report over the following weeks. We explain our own approach in <Link href="/blog/how-to-achieve-100-pagespeed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we reach high PageSpeed scores</Link>.
                     </BlogText>
                     <BlogText>
                         Be careful with anyone who tells you exactly how much revenue the slowness costs. Compare your own conversion rate before and after the fix, as described in <Link href="/blog/shopify-slow-losing-sales" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify speed and lost sales</Link>.

@@ -160,7 +160,7 @@ export default function WhyWeChooseNextJsPage() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">Editing pages</th><td className="p-4 align-top">Familiar, with layouts you can change yourself</td><td className="p-4 align-top">You edit set fields. New layouts may need a developer</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Adding a feature</th><td className="p-4 align-top">Install a plugin, often the same day</td><td className="p-4 align-top">A developer builds or connects it</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Speed</th><td className="p-4 align-top">Depends on theme, plugins and hosting</td><td className="p-4 align-top">Depends on how well it&apos;s built. The developer chooses what each page loads</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Updates</th><td className="p-4 align-top">WordPress, theme and plugins, often every month</td><td className="p-4 align-top">Framework and packages, done by a developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Updates</th><td className="p-4 align-top">WordPress, theme and plugins, often every month</td><td className="p-4 align-top">Next.js and the code libraries it uses, updated by a developer</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Security</th><td className="p-4 align-top">More plugins mean more to keep patched</td><td className="p-4 align-top">No plugins on the site, but logins, code and hosting still need protecting</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Finding help</th><td className="p-4 align-top">Easy. Many people know it</td><td className="p-4 align-top">You need someone who knows Next.js</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Cost</th><td className="p-4 align-top">Lower to start. Plugins and upkeep add up</td><td className="p-4 align-top">More to build. Often few monthly bills</td></tr>
@@ -192,7 +192,7 @@ export default function WhyWeChooseNextJsPage() {
                         <li>You have a developer, or a care plan, to look after it.</li>
                     </ul>
                     <BlogText>
-                        We&apos;d put the last one first. A custom site without someone to maintain it becomes a problem later.
+                        We&apos;d put the last point first. A custom site without someone to maintain it becomes a problem later.
                     </BlogText>
 
                     <BlogHeader id="trade-offs">What we gave up by leaving WordPress</BlogHeader>

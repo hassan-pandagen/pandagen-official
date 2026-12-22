@@ -180,7 +180,7 @@ export default function WhichBuildersHeadlessPage() {
 
                     <BlogHeader>What each builder&apos;s API can do</BlogHeader>
                     <BlogText>
-                        Look at two columns first. &ldquo;Content&rdquo; means an API returns your pages or posts so another site can show them. &ldquo;Shop&rdquo; means an API can list products, hold a cart and get the customer to a checkout. A builder needs a yes in the column you depend on. In the last column, a token is a key your developer creates so the platform knows who is asking, and a nonce is a short-lived one.
+                        Look at two columns first. &ldquo;Content&rdquo; means an API returns your pages or posts so another site can show them. &ldquo;Shop&rdquo; means an API can list products, hold a cart and get the customer to a checkout. A builder needs a yes in the column you depend on. In the last column, a token is a key your developer creates so the platform knows who is asking, and a nonce is a short-lived code that shows a request came from the site&apos;s own page.
                     </BlogText>
                     <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="API capabilities by website builder">
                         <table className="w-full min-w-[42rem] border-collapse text-left text-sm">
@@ -241,7 +241,7 @@ export default function WhichBuildersHeadlessPage() {
                     <BlogHeader>Wix: content, shop and bookings, free to start</BlogHeader>
                     <BlogText>
                         Wix Headless covers {spec("wix-headless-solutions").value}. It&apos;s free to start, and Wix says you need a premium plan for payments, in-depth analytics and a custom domain. You can send customers to a checkout page Wix hosts, which saves building one.{" "}
-                        If your reason for leaving is speed, headless replaces the part visitors load. Our{" "}
+                        If your reason for leaving is speed, headless replaces the pages your visitors see, so it can help if those pages are the slow part. Our{" "}
                         <Link href="/blog/wix-too-slow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">guide to slow Wix sites</Link>{" "}
                         covers the fixes to try first.
                     </BlogText>
@@ -253,7 +253,7 @@ export default function WhichBuildersHeadlessPage() {
                         returns CMS items for websites, apps and email, and Webflow describes it as suited to high-volume requests. We found no cart or checkout API in its documentation, so a Webflow shop can&apos;t be rebuilt this way.
                     </BlogText>
                     <BlogText>
-                        Webflow also offers the opposite route. Webflow Cloud hosts apps built with {spec("webflow-cloud-frameworks").value} next to your Webflow site. That helps if you want custom code, but not if you wanted to leave Webflow&apos;s hosting. In that case read{" "}
+                        Webflow also lets you host your own code beside your site. Webflow Cloud hosts apps built with {spec("webflow-cloud-frameworks").value} next to your Webflow site. That helps if you want custom code, but not if you wanted to leave Webflow&apos;s hosting. In that case read{" "}
                         <Link href="/blog/leaving-webflow-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our notes on leaving Webflow</Link>.
                     </BlogText>
 
@@ -275,7 +275,7 @@ export default function WhichBuildersHeadlessPage() {
                         Squarespace can&apos;t go headless with its documented APIs. They cover {spec("squarespace-api-scope").qualifier}. You can read orders and adjust stock, but nothing returns a page or a blog post, and nothing takes a shopper to checkout from a site you built.
                     </BlogText>
                     <BlogText>
-                        So there&apos;s no halfway step: replacing the front end means moving off Squarespace. Our{" "}
+                        So you can&apos;t keep Squarespace and replace only the front end. You&apos;d be moving off it. Our{" "}
                         <Link href="/blog/squarespace-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Squarespace migration cost guide</Link>{" "}
                         shows what that involves.
                     </BlogText>

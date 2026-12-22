@@ -139,7 +139,7 @@ const articleSchema = {
 // The columns worth showing. The full series lives in market-share.json.
 // 8 Oct 2026: the last column follows the newest reading in the JSON instead of
 // being typed, so appending a reading can't leave the table on an old one.
-const SHOWN = ["2015-01", "2018-01", "2022-01", "2024-01", "2026-01", periods[periods.length - 1]];
+const SHOWN = ["2015-01", "2018-01", "2022-01", "2023-01", "2024-01", "2026-01", periods[periods.length - 1]];
 const shownIdx = SHOWN.map((p) => periods.indexOf(p));
 
 // Change in points between the January 2022 peak and the newest reading.
@@ -223,7 +223,7 @@ export default function CmsMarketShare2026Page() {
                                     <th scope="col" className="px-4 py-3 font-bold text-charcoal">Platform</th>
                                     {SHOWN.map((p) => (
                                         <th key={p} scope="col" className="px-4 py-3 text-right font-bold text-charcoal">
-                                            {p.startsWith("2026") ? readingName(p).replace("January", "Jan").replace("December", "Dec") : year(p)}
+                                            {p.startsWith("2026") ? readingName(p).replace("January", "Jan").replace("December", "Dec") : `Jan ${year(p)}`}
                                         </th>
                                     ))}
                                 </tr>
@@ -250,7 +250,7 @@ export default function CmsMarketShare2026Page() {
                         </table>
                     </div>
                     <BlogText>
-                        One newcomer isn&apos;t in the table because it has no history: Lovable, the AI website builder, appears for the first time with 0.9%, level with Drupal. We&apos;ve also left out Adobe and Google&apos;s systems. W3Techs only shows them from 2023, starting at a high figure, which looks more like a change in how it groups products than real growth.
+                        One newcomer isn&apos;t in the table because it has no history: Lovable, the AI website builder, appears for the first time with 0.9%, level with Drupal. We&apos;ve also left out Adobe and Google&apos;s systems. W3Techs only shows them from 2023, starting at a high figure. That looks like a change in how it groups products, not real growth.
                     </BlogText>
 
                     <BlogHeader id="wordpress">Is WordPress losing market share?</BlogHeader>
@@ -263,7 +263,7 @@ export default function CmsMarketShare2026Page() {
 
                     <BlogHeader id="where-it-went">Where did the share go?</BlogHeader>
                     <BlogText>
-                        Since January 2022, mostly to hosted site builders (Wix, Squarespace and similar, where the company runs the hosting) and to Shopify. Before that, WordPress was the one gaining.
+                        Since January 2022, mostly to hosted site builders (Wix, Squarespace and similar, where the company runs the hosting) and to Shopify. Before 2022, WordPress was gaining share too.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -279,7 +279,7 @@ export default function CmsMarketShare2026Page() {
                         </table>
                     </div>
                     <BlogText>
-                        Before 2022, WordPress was growing while Joomla and Drupal shrank. Joomla fell from {first("Joomla").value}% in 2015 to {latest("Joomla").value}% today, and Drupal from {first("Drupal").value}% to {latest("Drupal").value}%. Since 2022, WordPress has fallen too, and the builders and Shopify have gained. About half of the builders&apos; gain is Wix, up {since2022("Wix")} points.
+                        Joomla and Drupal were already shrinking before then. Joomla fell from {first("Joomla").value}% in 2015 to {latest("Joomla").value}% today, and Drupal from {first("Drupal").value}% to {latest("Drupal").value}%. Since 2022, WordPress has fallen too, and the builders and Shopify have gained. About half of the builders&apos; gain is Wix, up {since2022("Wix")} points.
                     </BlogText>
                     <BlogText>
                         These are changes in share. They don&apos;t prove that particular sites moved from WordPress to Wix. A new shop opening on Wix has the same effect.
@@ -287,7 +287,7 @@ export default function CmsMarketShare2026Page() {
 
                     <BlogHeader id="webflow-shopify">Webflow and Shopify</BlogHeader>
                     <BlogText>
-                        <strong>Webflow</strong> has read {latest("Webflow").value}% in each of the last {webflowFlatWord} readings we hold, all during 2026. That&apos;s smaller than its reputation among designers suggests, and level with Tilda. If you&apos;re choosing it, see <Link href="/services/webflow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we build on Webflow</Link>.
+                        <strong>Webflow</strong> has read {latest("Webflow").value}% in each of the last {webflowFlatWord} readings we hold, all during 2026 (the table shows the first and the latest). That&apos;s smaller than its reputation among designers suggests, and level with Tilda. If you&apos;re choosing it, see <Link href="/services/webflow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we build on Webflow</Link>.
                     </BlogText>
                     <BlogText>
                         <strong>Shopify</strong> went from {first("Shopify").value}% in 2015 to {latest("Shopify").value}%. It dipped once, from 6.6% in 2022 to 5.7% in 2023, and has gone up in every yearly figure since. See our <Link href="/services/ecommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">ecommerce page</Link> if you&apos;re choosing a store platform.

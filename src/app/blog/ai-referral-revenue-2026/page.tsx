@@ -136,7 +136,7 @@ export default function AiReferralRevenuePage() {
                             recorded {usd(chatgpt.revenueUsd)} from ChatGPT and {usd(googleAds.revenueUsd)} from Google Ads. All
                             AI assistants together brought {aiOrders} orders worth {usd(aiRevenue)}, or {aiShareOfAll} of
                             revenue. Normal Google search still earned far more, at {usd(row("Google").revenueUsd)}, and Google
-                            Ads had only {googleAds.orders} orders, so the comparison is with a small ad budget.
+                            Ads had only {googleAds.orders} orders, so the comparison rests on very few ad orders.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             {provenance.business} is {provenance.relationship.charAt(0).toLowerCase()}
@@ -165,7 +165,7 @@ export default function AiReferralRevenuePage() {
 
                     <BlogHeader>Revenue by source, {window_.label}</BlogHeader>
                     <BlogText>
-                        The ten largest sources, sorted by revenue, with everything else added up in one row. AI assistants
+                        The ten largest entries, sorted by revenue, with everything else added up in one row. AI assistants
                         are highlighted.
                     </BlogText>
                     <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200">
@@ -230,8 +230,8 @@ export default function AiReferralRevenuePage() {
                         </BlogHighlight>{" "}
                         Individual months ranged from {usd(monthlyAiRange.low)} to {usd(monthlyAiRange.high)}. There was no
                         advertising spend on those AI referrals; the website, content and maintenance work behind them still
-                        took investment. Attribution works the same way as in the study above: captured referral signals plus
-                        customers&apos; answers to &ldquo;How did you find us?&rdquo;.
+                        took investment. Each order&apos;s source comes from the same two inputs as above: the site the visitor came from, and
+                        the customer&apos;s answer to &ldquo;How did you find us?&rdquo;.
                     </BlogText>
                     <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200">
                         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
@@ -279,7 +279,7 @@ export default function AiReferralRevenuePage() {
                     </BlogText>
 
                     <BlogText>
-                        Not everything worked. {trueZeroes.join(", ")} each recorded no orders in the study window.
+                        Not everything worked. {new Intl.ListFormat("en").format(trueZeroes)} each recorded no orders in the study window.
                     </BlogText>
 
                     <BlogHeader>What each AI assistant produced</BlogHeader>
@@ -313,7 +313,7 @@ export default function AiReferralRevenuePage() {
                     </div>
                     <BlogText>
                         The average order across the whole store is {usd(siteAov)}. ChatGPT sits below that at{" "}
-                        {usd(aov("ChatGPT"))}, so it brings more orders of smaller size. Claude sits well above it at{" "}
+                        {usd(aov("ChatGPT"))}, so its orders are smaller on average. Claude sits well above it at{" "}
                         {usd(aov("Claude"))}. <BlogHighlight>That Claude figure rests on {row("Claude").orders} orders and proves nothing.</BlogHighlight>{" "}
                         It is here because leaving it out would be selective, not because four orders support a
                         conclusion. Treat it as a thing to watch, not a finding.

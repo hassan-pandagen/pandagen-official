@@ -159,7 +159,7 @@ export default function WebsiteCostGuide() {
                             The table below shows a full first year.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            These are our own prices, not a market average. Vendor prices show the month we last read them.
+                            These are our own prices, not a market average. Each vendor price shows the month we last read it.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -258,7 +258,7 @@ export default function WebsiteCostGuide() {
 
                     <BlogHeader id="monthly">What does a website cost per month?</BlogHeader>
                     <BlogText>
-                        In the example above, {usd((BUDGET.hosting + BUDGET.email) / 12)} a month after the first year, for hosting and two email accounts. The hosting part is Vercel Pro at about $20 a month, which is what a small site we build usually runs on. Add the yearly domain renewal, and a database (where logins and bookings are stored) from $25 a month if you need one. You pay those providers directly from accounts in your name. If you take our maintenance or SEO plan, hosting is included.
+                        In the example above, {usd((BUDGET.hosting + BUDGET.email) / 12)} a month after the first year, for hosting and two email accounts. The hosting part is Vercel Pro at about $20 a month, which is what our small builds run on. Add the yearly domain renewal, and a database (where logins and bookings are stored) from $25 a month if you need one. You pay those providers directly from accounts in your name. If you take our maintenance or SEO plan, hosting is included.
                     </BlogText>
                     <BlogText>
                         Business email is separate. Microsoft 365 Business Basic was {spec("microsoft-365-business-basic-price").value} when we read the price in {asOf("microsoft-365-business-basic-price")}.
