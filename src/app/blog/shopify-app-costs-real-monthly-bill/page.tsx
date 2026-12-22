@@ -244,8 +244,7 @@ export default function ShopifyAppCostsPage() {
                             Shopify App Costs in 2026: <span className="italic text-cognac">Audit the Real Bill</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Published entry-plan prices for the apps Shopify stores most often run go from $0 to about
-                            $150 a month each: Gorgias Starter $10, Judge.me Awesome $15, Smile Essential $15, Okendo Essential $19, PageFly
+                            Most Shopify apps we checked start between $0 and about $150 a month each. Your real bill is usually higher than those prices added up, because many apps also charge for usage and some bill you outside Shopify. Published entry prices include Gorgias Starter $10, Judge.me Awesome $15, Smile Essential $15, Okendo Essential $19, PageFly
                             Builder $24, Vitals Starter $29.99, Loox Convert $49.99, and Recharge Starter $149 plus
                             1.5% and 20&cent; per transaction.
                         </p>
@@ -254,8 +253,6 @@ export default function ShopifyAppCostsPage() {
                             Store listing or pricing page, last checked December 5, 2026, and each is linked in the table below.
                             To total your own stack, use the{" "}
                             <a href="#app-bill-calculator" className={sourceLinkClass}>app bill calculator</a>.
-                            Your real bill is usually higher than those prices added up, because many apps also charge
-                            for usage and some bill you outside Shopify.
                         </p>
                         <p className="mt-3 leading-relaxed text-stone-600">
                             A mobile app for your store costs more: the builders we checked start at{" "}
@@ -278,12 +275,12 @@ export default function ShopifyAppCostsPage() {
                         <li><strong>How does Shopify app billing work?</strong> Most app charges are added to your Shopify bill. Each app has its own 30-day cycle, and some vendors bill you separately. <a href="#how-app-pricing-works" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">See how app pricing works</a>.</li>
                         <li><strong>What does a subscription app cost?</strong> Recharge Starter is $149 a month plus 1.5% and 20&cent; per transaction. Bold Launch is $24.99 a month plus 2%.</li>
                         <li><strong>What does a mobile app for my store cost?</strong> Builders&apos; entry plans run from $149 to $999 a month, plus $99 a year to Apple and $25 once to Google. <a href="#build-an-app" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">See mobile app and development costs</a>.</li>
-                        <li><strong>Does uninstalling an app stop the charges?</strong> For apps billed through Shopify, yes, though you may still pay for the current cycle. Apps that bill you directly have to be cancelled with the vendor. <a href="#cut-your-app-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">See how to cut the bill</a>.</li>
+                        <li><strong>Does uninstalling an app stop the charges?</strong> For apps billed through Shopify, yes, though you may still pay for the current cycle. If an app bills you directly, cancel it with the vendor. <a href="#cut-your-app-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">See how to cut the bill</a>.</li>
                     </ul>
 
                     <BlogHeader id="published-prices">Shopify app prices, checked {asOf("shopify-app-price-klaviyo")}</BlogHeader>
                     <BlogText>
-                        These are the published prices of 15 apps many stores run, taken from each vendor&apos;s own App Store listing or pricing page. An expensive bill is rarely one expensive app. It usually comes from several apps added one at a time.
+                        An expensive bill is rarely one expensive app. It usually comes from several apps added one at a time. These are the published prices of 15 apps many stores run, taken from each vendor&apos;s own App Store listing or pricing page. If an app bills you outside Shopify, you also have to cancel it with that vendor.
                     </BlogText>
                     <BlogText>
                         Prices move. Between October 4 and December 5, 2026, Recharge Starter rose from $99 plus 1.49% and 19&cent; to $149 plus 1.5% and 20&cent; per transaction, and Vitals replaced its single plan with plans set by order count. We log changes like these in our <Link href="/blog/saas-price-increases-2026-tracker" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">list of software price changes</Link>.
@@ -351,6 +348,9 @@ export default function ShopifyAppCostsPage() {
                         stay flat.
                     </BlogText>
                     <BlogText>
+                        The table leaves out the Shopify plan itself, so add that too. Basic is <strong>{spec("shopify-plan-basic").value}</strong> at the US price. Want a second pair of eyes on yours? <Link href="/contact" className={sourceLinkClass}>Send us your app list</Link> and we&apos;ll tell you what to cut.
+                    </BlogText>
+                    <BlogText>
                         Because this store uses Shopify Payments, Shopify charges it no additional
                         third-party transaction fee. Card processing fees still apply either way. Run the same store on a
                         third-party gateway on the Basic plan and Shopify adds {THIRD_PARTY_FEE_BASIC}% of{" "}
@@ -383,13 +383,9 @@ export default function ShopifyAppCostsPage() {
                     <BlogHeader id="what-shopify-takes">How much does Shopify take from a $100 sale?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            It depends on one thing far more than your plan: whether you use Shopify Payments. If you do,
-                            Shopify takes the published card rate for your country and plan and <strong>no additional
-                            transaction fee</strong>. If you use any other gateway, Shopify charges a third-party payment
-                            provider fee <em>on top of</em> whatever that gateway takes. Read from{" "}
+                            With Shopify Payments, you pay the published card rate for your country and plan and <strong>no additional transaction fee</strong>. With another gateway, Shopify adds $2.00, $1.00, $0.60 or $0.20 on a $100 sale, depending on your plan. Shopify calls this the third-party payment provider fee, and it comes <em>on top of</em> whatever the gateway takes. Read from{" "}
                             <a href="https://www.shopify.com/pricing" target="_blank" rel="nofollow noopener noreferrer" className={sourceLinkClass}>Shopify&apos;s pricing page</a>{" "}
-                            in {asOf("shopify-third-party-payment-fee")}, that fee is {spec("shopify-third-party-payment-fee").value}. On a $100 sale that is $2.00, $1.00, $0.60 or $0.20 to Shopify before your gateway
-                            has taken anything at all. That page geo-redirects, so read the box below before you use
+                            in {asOf("shopify-third-party-payment-fee")}, that fee is {spec("shopify-third-party-payment-fee").value}. That page geo-redirects, so read the box below before you use
                             these numbers.
                         </BlogText>
                     </div>
@@ -415,7 +411,7 @@ export default function ShopifyAppCostsPage() {
                     <BlogHeader id="build-an-app">Shopify mobile app pricing and development cost</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            It depends on which kind of app you mean. A mobile app for your store, made with a builder
+                            This section covers a branded app for your own shoppers and custom apps for your store, not Shopify&apos;s own admin app. A mobile app for your store, made with a builder
                             such as Shopney, Tapcart or Appmaker, costs {money(SHOPNEY_ENTRY)} to {money(APPMAKER_ENTRY)} a month on each
                             builder&apos;s entry plan, plus {money(APPLE_YEAR)} a year to Apple and {money(GOOGLE_ONCE)} once to Google Play.
                         </BlogText>
@@ -454,7 +450,7 @@ export default function ShopifyAppCostsPage() {
                         <li><strong>What the app has to do.</strong> One automatic task is a much smaller job than an app with its own screens, users and reports.</li>
                         <li><strong>What it connects to.</strong> Each outside system, such as stock, accounting or shipping software, adds work and testing.</li>
                         <li><strong>Where it runs.</strong> The app may need its own hosting and database, which is a monthly bill.</li>
-                        <li><strong>Who looks after it.</strong> Shopify releases a new API version every three months and supports each one for at least 12 months, so the app needs updating after launch.</li>
+                        <li><strong>Who looks after it.</strong> Shopify <a href="https://shopify.dev/docs/api/usage/versioning" target="_blank" rel="noopener noreferrer" className="text-cognac underline">releases a new API version every three months</a> and supports each one for at least 12 months, so the app needs updating after launch.</li>
                     </ul>
                     <BlogText>
                         Check the App Store before you ask for a quote. Stock, accounting and CRM connections are already listed there. <a href="https://www.reddit.com/r/shopify/comments/1r857c6/app_fatigue_im_tired/o62wfef/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">One merchant on Reddit</a> put it this way: developers quoted $5,000 or more for a job an app did for $15 a month, which takes about 28 years to pay back.
@@ -467,7 +463,7 @@ export default function ShopifyAppCostsPage() {
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>Subscription charges:</strong> the regular fee for an app.</li>
-                        <li><strong>Usage charges:</strong> they change with how much you use the app.</li>
+                        <li><strong>Usage charges:</strong> they change with how much you use the app, such as texts sent or orders handled.</li>
                         <li><strong>One-time purchases:</strong> a single payment for a service or feature.</li>
                         <li><strong>Application credits:</strong> credit you can spend on future app charges, usually given after you move to a cheaper plan.</li>
                     </ul>
@@ -533,7 +529,7 @@ export default function ShopifyAppCostsPage() {
                         Work from what you were charged, because older, yearly or discounted plans often differ from the prices listed today.
                     </BlogText>
                     <BlogText>
-                        <strong>1. List every charge.</strong> Go through 12 months of Shopify bills and card statements. For each app, write down the plan, the monthly cost, anything charged on usage, the renewal date and who on your team uses it.
+                        <strong>1. List every charge.</strong> Go through 12 months of Shopify bills and card statements. For each app, write down the plan, the monthly cost, anything charged on usage, the renewal date who on your team uses it and who approved it.
                     </BlogText>
                     <BlogText>
                         <strong>2. Look for charges outside Shopify.</strong> Some vendors bill your card directly, so those charges <a href="https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice/apps" target="_blank" rel="noopener noreferrer" className="text-cognac underline">never appear on your Shopify bill</a>. Search your email for receipts too.
@@ -546,6 +542,9 @@ export default function ShopifyAppCostsPage() {
                     </BlogText>
                     <BlogText>
                         <strong>5. Check what the app does to your speed.</strong> An app can load its code on every page, even when customers see it on only one. Compare a page with the app on and off in a copy of your theme, and watch the real-visitor numbers in Shopify&apos;s <a href="https://help.shopify.com/en/manual/online-store/web-performance/web-performance-reports" target="_blank" rel="noopener noreferrer" className="text-cognac underline">web performance reports</a>. Our <Link href="/blog/shopify-store-speed-optimization" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify speed guide</Link> covers the fixes.
+                    </BlogText>
+                    <BlogText>
+                        <strong>6. Check what it changes on your product pages.</strong> Shopify says AI shopping channels get your product data <a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products" target="_blank" rel="noopener noreferrer" className="text-cognac underline">mainly from Shopify Catalog</a>, and AI crawlers may also read your pages (read December 23, 2026). If an app shows a price, bundle or size that isn&apos;t in Shopify, the two can disagree.
                     </BlogText>
                     <BlogText>
                         Then decide what to do with each app:
@@ -586,7 +585,7 @@ export default function ShopifyAppCostsPage() {
 
                     <BlogHeader>When a new storefront is worth pricing</BlogHeader>
                     <BlogText>
-                        A high app bill alone isn&apos;t a reason to rebuild. It&apos;s worth pricing when you&apos;ve already removed the apps you don&apos;t need and the theme still blocks something important, such as speed, design or a connection to another system. A new storefront doesn&apos;t make those functions free either: you pay for the build, the hosting and the upkeep.
+                        A high app bill alone isn&apos;t a reason to rebuild. It&apos;s worth pricing when you&apos;ve already removed the apps you don&apos;t need and the theme still blocks something important, such as speed, design or a connection to another system. A new storefront, the part of the store customers see, doesn&apos;t make those functions free either: you pay for the build, the hosting and the upkeep.
                     </BlogText>
                     <BlogText>
                         You can keep Shopify&apos;s admin and checkout and change only the front of the store. <Link href="/blog/shopify-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Headless Shopify</Link> covers that option and its costs, and <Link href="/blog/shopify-vs-custom-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify or a custom website</Link> compares it with leaving Shopify. Our websites start from $1,500 at a fixed price agreed before we start, and the <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> lists what each tier covers. For ecommerce work, see <Link href="/services/ecommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our ecommerce service</Link>.

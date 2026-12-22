@@ -151,9 +151,7 @@ export default function WhatIsHeadlessCommercePage() {
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Headless commerce means the shop your customers see is one application, and your products, carts
-                            and orders run on another system, such as Shopify. APIs connect the two. You can design the
-                            storefront however you like and use the same products on a website, an app or a shop screen.
-                            You also have one more application to update, test and pay for.
+                            and orders run on another system, such as Shopify. APIs, connections that let two programs share information, link the two. You can design the storefront however you like, but you have one more application to update, test and pay for. For most small stores, we&apos;d say a theme is the better choice.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">Shopify and Medusa details were re-read in their documentation in December 2026, and BigCommerce on December 8, 2026.</p>
                     <p className="mt-3 text-sm leading-relaxed text-stone-600">
@@ -209,7 +207,7 @@ export default function WhatIsHeadlessCommercePage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Design freedom</th><td className="p-4 align-top">Product builders, unusual layouts and buying steps a theme can&apos;t do</td><td className="p-4 align-top">A change that used to be a theme setting can become a developer&apos;s job</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Several channels</th><td className="p-4 align-top">A website, an app and shop screens using the same products and stock</td><td className="p-4 align-top">Little value until you have a second channel</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">A separate content editor</th><td className="p-4 align-top">Guides, campaigns and landing pages managed without touching the theme</td><td className="p-4 align-top">Another system to pay for, connect and learn</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">A separate content editor (a headless CMS, such as Sanity)</th><td className="p-4 align-top">Guides, campaigns and landing pages managed without touching the theme</td><td className="p-4 align-top">Another system to pay for, connect and learn</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Control over loading</th><td className="p-4 align-top">You decide which scripts run and when</td><td className="p-4 align-top">No speed gain unless someone looks after it, as our test below shows</td></tr>
                             </tbody>
                         </table>
@@ -236,10 +234,10 @@ export default function WhatIsHeadlessCommercePage() {
                         If only the first two are true, wait. The third is easy to miss and expensive to add later.
                     </BlogText>
                     <BlogText>
-                        Headless platforms are often sold to large companies. IDC&apos;s <a href="https://grow.bigcommerce.com/rs/904-GSB-901/images/researchreport_0624_idc_marketscape_headless_ent_en_us.pdf" target="_blank" rel="noopener noreferrer" className="text-cognac underline">June 2024 report on headless platforms for enterprise</a>, shared by BigCommerce, describes the buyers as typically selling $500 million or more a year. A smaller store can still have a good reason, such as a custom product builder or trade pricing a theme can&apos;t show.
+                        A smaller store can still have a good reason, such as a custom product builder or trade pricing a theme can&apos;t show.
                     </BlogText>
                     <BlogText>
-                        If the store is only slow, repair it first. Start with <Link href="/blog/shopify-store-speed-optimization" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify speed checks</Link>, or <Link href="/blog/woocommerce-too-slow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the WooCommerce version</Link>.
+                        If the store is only slow, repair it first. It costs less than a new storefront. Start with <Link href="/blog/shopify-store-speed-optimization" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify speed checks</Link>, or <Link href="/blog/woocommerce-too-slow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the WooCommerce version</Link>.
                     </BlogText>
 
                     <BlogHeader id="performance">Is headless commerce faster?</BlogHeader>
@@ -283,8 +281,7 @@ export default function WhatIsHeadlessCommercePage() {
                         </table>
                     </div>
                     <BlogText>
-                        Going headless didn&apos;t show up as a faster experience for shoppers in this sample. Both groups were
-                        already fast for real users, and both carried about a megabyte of third-party script (reviews,
+                        Going headless didn&apos;t show up as a faster experience for shoppers in this sample. Both groups of showcase stores were already fast for real users, and both carried about a megabyte of third-party script (reviews,
                         analytics, chat, ads), which no architecture removes for you. If your theme store already
                         passes on real-user data, speed isn&apos;t a reason to go headless. If it fails, check the apps and
                         scripts first; the{" "}
@@ -308,7 +305,7 @@ export default function WhatIsHeadlessCommercePage() {
 
                     <BlogHeader id="platforms">Headless commerce platforms</BlogHeader>
                     <BlogText>
-                        Shopify and BigCommerce are the usual choices for a store that wants someone else to run checkout. Medusa is software you host yourself, so you control it and you&apos;re responsible for it. Ask each vendor which features your storefront can reach through its APIs, because it&apos;s rarely all of them.
+                        Shopify and BigCommerce run checkout for you. Medusa is software you host yourself, so you control it and you look after it. Ask each vendor which features your storefront can reach through its APIs, because it&apos;s rarely all of them.
                     </BlogText>
 
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -321,7 +318,7 @@ export default function WhatIsHeadlessCommercePage() {
                                 <tr><th className="p-4">Platform</th><th className="p-4">Who runs the backend</th><th className="p-4">How the storefront connects</th><th className="p-4">What the storefront can reach</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Shopify</td><td className="p-4">Shopify (hosted), including checkout and payments</td><td className="p-4">Storefront API, with Hydrogen (React) or your own stack</td><td className="p-4">Storefront API covers products, collections, prices by country or customer, and carts; check customer accounts, checkout and app extensions in discovery</td></tr>
+                                <tr><td className="p-4 font-bold">Shopify</td><td className="p-4">Shopify (hosted), including checkout and payments</td><td className="p-4">Storefront API, with Hydrogen (React) or your own stack</td><td className="p-4">Storefront API covers products, collections, prices by country or customer, and carts; check customer accounts, checkout and app extensions before you agree a price</td></tr>
                                 <tr><td className="p-4 font-bold">BigCommerce</td><td className="p-4">BigCommerce (hosted), including checkout and payments</td><td className="p-4">REST and GraphQL Storefront APIs</td><td className="p-4">IDC (June 2024): about 100% of functionality through REST, about 40% through GraphQL. BigCommerce&apos;s docs say the GraphQL Storefront API is read-only for products, and payment handling and storefront tokens need REST</td></tr>
                                 <tr><td className="p-4 font-bold">Medusa</td><td className="p-4">You: a Node.js application, database and providers</td><td className="p-4">Medusa&apos;s own Store API, often with a Next.js storefront</td><td className="p-4">You own the server, so a missing route is code you write rather than a vendor limit</td></tr>
                             </tbody>
@@ -343,7 +340,7 @@ export default function WhatIsHeadlessCommercePage() {
                     </BlogText>
                     <h3 id="examples" className="mt-8 mb-3 text-xl font-bold text-charcoal">Examples of headless setups</h3>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li>Shopify with a Hydrogen storefront, hosted on Shopify&apos;s Oxygen.</li>
+                        <li>Shopify with a storefront built in Hydrogen, Shopify&apos;s toolkit for developers, on Oxygen, its hosting.</li>
                         <li>Shopify with a Next.js storefront on separate hosting.</li>
                         <li>Medusa with a Next.js storefront, all on servers you pay for.</li>
                         <li>Shopify or BigCommerce for products, with Sanity for guides and campaign pages.</li>
@@ -356,10 +353,10 @@ export default function WhatIsHeadlessCommercePage() {
 
                     <h3 id="our-tiers" className="mb-3 mt-8 text-xl font-bold text-charcoal">What we charge for this work</h3>
                                         <BlogText>
-                        We quote headless stores individually. Tell us which parts of your store you want to keep and how customers search, sign in and pay. A build that includes custom search, accounts, checkout connections and a migration usually costs more than our standard website packages.
+                        We quote headless stores individually, and they usually cost more than our $1,500, $3,500 and $5,000 website packages. Tell us which parts of your store you want to keep and how customers search, sign in and pay. 
                                         </BlogText>
                                         <BlogText>
-                                            For comparison, Starter begins at $1,500, Growth at $3,500 and Scale at $5,000. See the{" "}
+                                            See the{" "}
                         <Link href="/pricing" className={linkClass}>pricing page</Link>, and the line items that push a
                         project past a standard tier are set out in the{" "}
                         <Link href="/blog/website-rebuild-cost-2026" className={linkClass}>rebuild scoping guide</Link>.
@@ -370,13 +367,18 @@ export default function WhatIsHeadlessCommercePage() {
                         It can if pages move or stop showing their content to search engines. Keep the same product and collection addresses where you can, and redirect the ones that change. Make sure each page&apos;s text, price and stock are in the page itself, not only loaded by a script afterwards. Then test product options, filters and sold-out items. Our guide to <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">migrations and SEO</Link> lists the checks.
                     </BlogText>
 
+                    <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Can AI shopping assistants still find your products?</h3>
+                    <BlogText>
+                        On Shopify, yes. Shopify&apos;s docs say <a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify Catalog is the main way</a> AI shopping channels get your product data, and your products qualify if you publish them to the <a href="https://help.shopify.com/en/manual/shopify-catalog/requirements" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Online Store, Hydrogen or Headless channel</a> (read December 23, 2026). AI crawlers may also read your pages directly, so keep each product&apos;s name, price and stock the same in Shopify and on the storefront. In our test, 16 of 20 headless stores had product details search engines could read straight away, against 20 of 24 theme stores.
+                    </BlogText>
+
                     <BlogHeader id="decision">Questions to answer before you decide</BlogHeader>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>What can&apos;t your store do today, and how do you know it costs you sales?</li>
                         <li>Could a theme change, an app or a repair solve it?</li>
                         <li>Which system will hold products, content, customers and orders?</li>
                         <li>Can the storefront reach everything you need through the APIs?</li>
-                        <li>Who will update it, test it and fix it at night?</li>
+                        <li>Who will update it, test it and fix it at night, and who on your side approves the build?</li>
                         <li>How will you go back if the launch goes wrong?</li>
                         <li>What will it cost over three years, including upkeep?</li>
                     </ul>

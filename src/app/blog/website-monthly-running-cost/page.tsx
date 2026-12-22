@@ -45,15 +45,15 @@ export default function Page() {
   const webflow = spec("webflow-premium-price");
   const domain = spec("porkbun-com-price");
   return <StackGuide id={id}>
-    <p><strong>A custom website with a content editor costs about $20 a month to run on our usual stack: Vercel Pro hosting at {vercelPro.value}, with Sanity&apos;s editor and Resend&apos;s email on their free plans. If the project also needs a database and sign-in, Supabase Pro adds {supabasePro.value}, for about $45 a month in total.</strong> Your domain is extra, paid yearly to whichever registrar you bought it from. Prices as of {asOf("vercel-pro-price")}.</p>
-    <p>These are running costs, the bills you pay vendors each month. The build is a separate, one-time price. Builders such as Wix and Squarespace cost about the same to run, from $12 to $39 a month paid yearly, and the table below compares them with our stack.</p>
+    <p><strong>Most small business websites cost $12 to $45 a month to run, plus the domain. On our usual stack, a custom website with a content editor costs about $20 a month: Vercel Pro hosting at {vercelPro.value}, with Sanity&apos;s editor and Resend&apos;s email on their free plans. If the project also needs a database and sign-in, Supabase Pro adds {supabasePro.value}, for about $45 a month in total.</strong> Your domain is extra, paid yearly to your registrar, the company you bought it from. Prices as of {asOf("vercel-pro-price")}.</p>
+    <p>These are running costs, the bills you pay vendors each month. Vercel hosts the site, Sanity is where your team edits it, Resend sends the form emails, and Supabase holds data and logins. The build is a separate, one-time price, and you can <a href="#pay-monthly">spread it on larger projects</a>. Builders such as Wix and Squarespace cost about the same to run, from $12 to $39 a month paid yearly, and the table below compares them with our stack.</p>
     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
       <h2 className="mb-4 text-2xl font-bold text-charcoal">Key takeaways</h2>
       <BlogList
         items={[
-          `A custom website with a content editor costs about $20 a month to run: Vercel Pro hosting at ${vercelPro.value}, with Sanity's editor and Resend's email on their free plans.`,
-          `If the project also needs a database and sign-in, Supabase Pro adds ${supabasePro.value}, for about $45 a month in total.`,
-          "Your domain is extra, bought in your own name and paid yearly to whichever registrar you bought it from.",
+          "The $20 leaves out business email, updates and file backups. At that price, you or a developer do the updates.",
+          "$20 a month is $240 a year, and $45 is $540, before the domain.",
+          "Buy the domain in your own name, so you can move the site whenever you like.",
           "A business website is commercial, so it goes on Vercel Pro rather than Vercel's Hobby plan.",
           `Shared WordPress hosts advertise first-term rates, and the SiteGround StartUp snapshot renews at about ${times(sgIntro.value, sgRenewal.value)} its first-term rate.`,
         ]}
@@ -70,7 +70,8 @@ export default function Page() {
       ["Custom site with an editor, on our stack", "About $20, or $45 with a database", "Hosting, editor and form email. Someone still has to look after it"],
       ["Our Website Care & SEO Plan", "From $500", "We host, update, fix and support the site"],
     ]} />
-    <p>If a builder covers what you need, its price is hard to beat. A custom site makes sense when the design, the features or owning the code matter more than doing it all yourself.</p>
+    <p>If a builder covers what you need, its price is hard to beat. A custom site makes sense when the design, the features or owning the code matter more than doing it all yourself. Ask who will edit the site, which features it needs and who will own the code.</p>
+    <p><Link href="/contact">Send us what you pay now</Link> and we&apos;ll total it against these figures.</p>
     <p>A domain is extra on most of these. A .com was {domain.value} at <a href={domain.source}>Porkbun</a> when we checked in {asOf("porkbun-com-price")}, and some builder plans include the first year.</p>
     <h2>The monthly bill, line by line</h2>
     <GuideTable caption={`Monthly running costs as of ${asOf("vercel-pro-price")}`} headers={["Job", "Service and plan", "Monthly cost", "What the plan includes"]} rows={[
@@ -81,9 +82,9 @@ export default function Page() {
       ["Database and sign-in, if you need them", "Supabase Pro", supabasePro.value, supabasePro.qualifier?.replace(/^with /, "")],
       ["Domain", "Your registrar", "Paid yearly", "You buy it in your own name."],
     ]} />
-    <p>That&apos;s about $20 a month for the website and editor, and about $45 with a database. Each plan includes usage allowances, and going over them costs extra. Vercel Pro, for example, includes {vercelCdn.value}. Check your own traffic against the allowances on <a href={vercelPro.source}>Vercel</a>, <a href={sanityFree.source}>Sanity</a>, <a href={resendFree.source}>Resend</a> and <a href={supabasePro.source}>Supabase</a> before launch.</p>
+    <p>That&apos;s about $20 a month for the website and editor, and about $45 with a database. Each plan includes usage allowances, and going over them costs extra. Vercel Pro, for example, includes {vercelCdn.value} on teams created since September 2026. Check your own traffic against the allowances on <a href={vercelPro.source}>Vercel</a>, <a href={sanityFree.source}>Sanity</a>, <a href={resendFree.source}>Resend</a> and <a href={supabasePro.source}>Supabase</a> before launch.</p>
     <h2>What the under-$50 example assumes</h2>
-    <p>This is a starting figure, and your bill can go higher. It assumes one Vercel deploying seat, one Supabase project on Micro compute covered by its included compute credit, and Sanity and Resend usage within their free allowances. Extra deploying seats, larger compute, paid editor seats, email volume and add-ons change the total. Domain renewal, taxes, maintenance and a separate file-backup service are outside this example.</p>
+    <p>This is a starting figure, and your bill can go higher. It assumes one Vercel deploying seat, one Supabase project on Micro compute covered by its included compute credit, and Sanity and Resend usage within their free allowances. A deploying seat is one person who can publish code changes. Extra deploying seats, larger compute, paid editor seats, email volume and add-ons change the total. Domain renewal, taxes, maintenance, inboxes at your own domain and a separate file-backup service are outside this example. Resend sends the emails from your forms. It isn&apos;t an inbox.</p>
     <p>Backups need a plan of their own. Supabase Pro&apos;s included daily backups cover the database, <a href="https://supabase.com/docs/guides/platform/backups">not files uploaded to Storage</a>. Agree where copies of uploaded files live, how long they are retained and who tests restoring them before treating the hosting bill as the complete operating cost.</p>
     <p>Some database connections need a fixed network address, called a dedicated IPv4 address. Supabase&apos;s optional <a href={supabaseIpv4.source}>IPv4 add-on</a> adds {supabaseIpv4.value}, {supabaseIpv4.qualifier}.
     </p>
@@ -92,28 +93,28 @@ export default function Page() {
     <h2>Why not host on Vercel&apos;s free plan?</h2>
     <p>Vercel&apos;s Hobby plan is {vercelHobby.value}, but only {vercelHobby.qualifier}. A business website is commercial, so it goes on Pro. Our guide to <Link href="/blog/nextjs-hosting-zero-cost">hosting Next.js for free</Link> explains what the free plans allow and when you outgrow them.</p>
     <h2>What do WordPress hosts charge after the first term?</h2>
-    <p>The low prices shared hosts advertise are first-term rates, and the renewal price is what you pay after that. The table records USD offers with a separate check date for each host. The SiteGround snapshot has a renewal rate about {times(sgIntro.value, sgRenewal.value)} its first-term rate. Promotions can vary by date, region and checkout term, so the price in your own checkout is the one that counts.</p>
+    <p>Shared hosts renew at a higher price than they advertise. SiteGround StartUp goes from {sgIntro.value} to {sgRenewal.value}, and Bluehost Starter from {bhIntro.value} to {bhRenewal.value}. The table records USD offers with a separate check date for each host. The SiteGround snapshot has a renewal rate about {times(sgIntro.value, sgRenewal.value)} its first-term rate. Promotions can vary by date, region and checkout term, so the price in your own checkout is the one that counts.</p>
     <GuideTable caption="Shared hosting first-term and renewal offers in USD, with check dates" headers={["Host and plan", "First term", "Renews at", "Commitment for the first-term price", "Checked"]} rows={[
       ["SiteGround StartUp", sgIntro.value, sgRenewal.value, sgIntro.qualifier ?? "", asOf("siteground-startup-intro")],
       ["Bluehost Starter", bhIntro.value, bhRenewal.value, bhIntro.qualifier ?? "", asOf("bluehost-starter-intro")],
       ["Hostinger Premium", hoIntro.value, hoRenewal.value, hoIntro.qualifier ?? "", asOf("hostinger-premium-intro")],
     ]} />
     <p>To compare hosts fairly, put the renewal prices side by side and note how long you have to commit to get the first-term rate. These are the hosts&apos; own published prices, and promotions change often, so check <a href={sgIntro.source}>SiteGround</a>, <a href={bhIntro.source}>Bluehost</a> and <a href={hoIntro.source}>Hostinger</a> before you buy. On our maintenance or SEO package, hosting is included, so there is no separate hosting renewal to plan for.</p>
-    <p>Thanks to Randy Hilliard, whose <a href="https://bestreviewguide.co/renewal-price-shock-index-2026/">Renewal Price Shock Index</a> on BestReviewGuide.co pointed us to this gap. His index tracks intro and renewal prices across 29 plans and says openly that the tools it covers are affiliate partners. We checked every price above on the hosts&apos; own pages.</p>
+    <p>Thanks to Randy Hilliard, whose <a href="https://bestreviewguide.co/renewal-price-shock-index-2026/">Renewal Price Shock Index</a> on BestReviewGuide.co pointed us to this gap. His index tracks intro and renewal prices across 29 plans and says openly that the tools it covers are affiliate partners. We checked every hosting price in that table on the host&apos;s own page.</p>
     <h2>Why we start on Supabase&apos;s free plan</h2>
     <p>We build on Supabase&apos;s Free plan and switch to Pro when the project goes live, so you don&apos;t pay for the database during the build. The Free plan is {supabaseFree.value}, with {supabaseFree.qualifier}.
     </p>
     <p>
         Those last two limits are why a live business app goes on Pro. Not every site needs Supabase at all: read <Link href="/blog/sanity-vs-supabase">Sanity vs Supabase</Link> to see whether yours does.</p>
     <h2>When does Sanity start costing money?</h2>
-    <p>A small business website often fits Sanity&apos;s Free plan, which covers {sanityFree.qualifier}.
+    <p>When you outgrow the Free plan. A small business website often fits Sanity&apos;s Free plan, which covers {sanityFree.qualifier}.
     </p>
     <p>
         You&apos;d move to Growth, at {sanityGrowth.value}, if you need {sanityGrowth.qualifier}. Growth is charged per editor, so three editors on Growth would add $45 a month.</p>
     <p><Link href="/work/ladies-4-jesus">Ladies 4 Jesus</Link>, a client site we moved from WordPress, runs on the Free plan: traffic is low and only a few people edit it. The owner can publish content and moderate visitor submissions herself. That is the workflow to price: who needs access, what they publish and which plan supports it.</p>
     <h2>Who owns each account?</h2>
     <p>You register your domain in your own name and keep the login. You can renew it or switch hosting providers without going through us. When a project needs Supabase, it goes on your own account at launch, as it does for <Link href="/work/a-step-above-medical">A Step Above Medical</Link>.</p>
-    <p>Hosting depends on how you work with us. If you take our maintenance or SEO package and want us to host it, the site runs on our Vercel account and the hosting is included in the package.
+    <p>Hosting depends on how you work with us. If you take our Website Care &amp; SEO Plan and want us to host it, the site runs on our Vercel account and the hosting is included in the package.
     </p>
     <p>
         If you cancel, or would rather run it yourself, we move it to a Vercel account in your name. We did this for a medical practice client when their contract ended. Our guide to <Link href="/blog/do-you-own-your-website">checking that you own your website</Link> lists what to ask any developer.</p>
@@ -121,7 +122,7 @@ export default function Page() {
     <p>We fix the build price once you agree the written scope. We price extra features separately and start them only after you approve in writing. Maintenance and advertising management have their own agreed scope and fee. The advertising budget pays for ad placements and is separate from the management fee. Provider subscriptions and usage charges should also be listed separately, with hosting identified as included when it is part of the package.</p>
     <p>For <Link href="/work/a-step-above-medical">A Step Above Medical</Link>, we checked what the proposed stack already included before recommending additional subscriptions. Hassan discussed that budgeting decision in his <a href="https://techbullion.com/16-keys-to-successful-resource-allocation-in-software-projects/">TechBullion contribution on software resource allocation</a>. We run the same check when we scope a <Link href="/services/training-business-websites">training business booking system</Link>.</p>
     <h2 id="pay-monthly">Can you pay for a website monthly?</h2>
-    <p>You can pay to run a website monthly, and on larger projects you can spread the build too. We take 30 percent to start and 70 percent at launch.
+    <p>Yes. Running costs are monthly, and on larger projects you can spread the build too. For a website we take 30 percent to start and 70 percent at launch. Booking systems and portals from $10,000 are paid 30, 40 and 30 percent.
     </p>
     <p>
         On projects from $5,000 you can pay 30 percent to start, 20 percent before launch and the other 50 percent in up to six monthly payments after launch, with no interest or extra fee. We hand over the code and hosting project when the last payment is made.</p>

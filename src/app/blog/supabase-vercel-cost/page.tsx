@@ -64,17 +64,19 @@ export default function Page() {
   const src = (href: string, label: string) => <a href={href} target="_blank" rel="noopener noreferrer">{label}</a>;
   return <StackGuide id={id}>
     <h2>The short answer</h2>
-    <p><strong>For most small business apps, Supabase and Vercel together cost about $45 a month once you&apos;re live: Supabase Pro at $25 and Vercel Pro at $20.</strong> We&apos;d stay on them until moving saves more in a year than the move costs. Supabase, Vercel and Netlify prices were re-read on their own pages on 22 December 2026, and the other vendors on 18 November 2026.</p>
+    <p><strong>For most small business apps, Supabase and Vercel together cost about $45 a month once you&apos;re live: Supabase Pro at $25 and Vercel Pro at $20.</strong> Supabase holds your data and logins, and Vercel hosts the site. The $45 is the service bill only; building the app is separate. We&apos;d stay on them until moving saves more in a year than the move costs. Supabase, Vercel and Netlify prices were re-read on their own pages on 22 December 2026, and the other vendors on 18 November 2026.</p>
     <BlogList items={[
+      "Start free, but budget for Pro. The free plans are for building, not for a live business app.",
+      "Watch the limits. Supabase Pro has a spend cap that's on by default, but it doesn't cover servers or add-ons. Set a budget in Vercel too.",
       "Stay if you have fewer than about 100,000 monthly users, your files are small, and nobody on the team wants to run servers.",
       "Move the hosting first if your Vercel bill is driven by traffic, images or seats. Hosting is the easier half to move: you redeploy the same code, copy the settings and point the domain at the new host.",
       "Move the database last. Your data, logins and security rules live there, so it's the expensive half to move.",
       "Whatever you choose, own the accounts. The business should hold the Supabase, Vercel and domain logins, not the developer.",
     ]} />
-    <p>AI coding tools suggest Supabase and Vercel because they&apos;re the quickest way to get a working app online: a database, logins, file storage and hosting with almost no setup. That&apos;s a good reason to start with them. It isn&apos;t a reason to stay without checking the bill. If an AI tool built your app, our <Link href="/blog/ai-built-website-checklist">checklist for AI-built websites</Link> covers what to check before you rely on it.</p>
+    <p>To see your own figure, use the <a href="#calculator">cost calculator</a> with three numbers: monthly users, database size and data transfer. Already paying? <Link href="/contact">Send us your Supabase and Vercel invoices</Link> and we&apos;ll tell you what to cut. If an AI tool built your app, our <Link href="/blog/ai-built-website-checklist">checklist for AI-built websites</Link> covers what to check before you rely on it.</p>
 
     <h2 id="supabase-plans">Supabase pricing: Free, Pro and Team side by side</h2>
-    <p>Supabase Free costs $0, Pro starts at $25 a month and Team starts at $599 a month. Pro and Team include the same amounts of users, storage and transfer. Team adds longer backups and logs, plus the security paperwork larger customers ask for.</p>
+    <p>Supabase Free costs $0, Pro starts at $25 a month and Team starts at $599 a month. Pro and Team include the same amounts of users, storage and transfer. Data transfer, also called egress, is what your app sends out to visitors. Team adds longer backups and logs, plus the security paperwork larger customers ask for.</p>
     <GuideTable caption="Supabase plan limits, read December 2026" headers={["Limit", "Free", "Pro", "Team"]} rows={[
       ["Price a month", "$0", "From $25", team.value.replace(" a month", "").replace("from", "From")],
       ["Logins (Auth), monthly users", "50,000", "100,000, then $0.00325 each", "100,000, then $0.00325 each"],
@@ -90,7 +92,7 @@ export default function Page() {
     <p>These figures come from Supabase&apos;s {src(supabasePro.source, "pricing")}, {src(edge.source, "Edge Functions")} and {src(backups.source, "backups")} pages. Its pricing page lists no nonprofit, startup or education discount, so ask Supabase before you count on one. A project that must meet HIPAA needs Team plus a paid add-on.</p>
 
     <h2 id="stages">What you pay at each stage</h2>
-    <p>Both services are free while you build. A small live app costs about $45 a month, and the busy app in our example costs $232 to $357.</p>
+    <p>A small live app costs about $45 a month, and the growing app in our example costs $232 to $357. Both services are free while you build.</p>
     <h3>Stage 1: building and testing (free)</h3>
     <BlogList items={[
       `Supabase Free gives you a 500 MB database, 50,000 monthly users and 1 GB of file storage. It also allows ${supabaseFreeEgress.value.replace("of egress", "of data transfer").replace("cached egress", "cached transfer")}. Supabase pauses a project after one week with no activity, and you can have two active projects.`,
@@ -104,7 +106,7 @@ export default function Page() {
       ["Vercel", "Pro", vercelPro.value.replace(" a month", ""), `One developer seat, $20 of usage credit, ${vercelCdn.value.replace(" a month", "")}`],
       ["Total", "", "$45", ""],
     ]} />
-    <p>If the site serves more than 1 million requests a month, Vercel&apos;s next tier adds $20, which makes the total $65. That tier belongs to Vercel&apos;s Flat Rate CDN, which is on by default for Pro teams created since {flatRateGa.value}. Teams older than that keep on-demand billing unless they switch: {onDemand.value}.</p>
+    <p>If the site serves more than 1 million requests a month, Vercel&apos;s next tier, up to 10 million, adds $20, which makes the total $65. That tier belongs to Vercel&apos;s Flat Rate CDN, which is on by default for Pro teams created since {flatRateGa.value}. Teams older than that keep on-demand billing unless they switch: {onDemand.value}.</p>
     <h3>Stage 3: a growing app</h3>
     <p>Example: three developers, 100,000 monthly users, a 30 GB database, 200 GB of files and 1 TB of data transfer.</p>
     <GuideTable caption="A growing app, per month" headers={["Service", "What drives the cost", "Monthly cost"]} rows={[
@@ -115,18 +117,18 @@ export default function Page() {
     <p>The Supabase range depends on how much of the transfer is cached: cached transfer costs $0.03 per GB and uncached costs $0.09, each with its own 250 GB allowance. The Vercel range depends on how many requests the site serves. These examples leave out Vercel&apos;s charges for server functions, image resizing and builds, because they depend on how the app is written. Those charges come out of Vercel&apos;s $20 usage credit first.</p>
 
     <h2 id="calculator">Supabase and Vercel cost calculator</h2>
-    <p>Change the numbers to match your app. It opens on the growing app above, with none of its transfer cached, which is why it starts at the top of that range. Your Supabase and Vercel usage pages show the real figures to enter.</p>
+    <p>Change the numbers to match your app. It assumes the spend cap is off, so use above the allowance is charged. It opens on the growing app above, with none of its transfer cached, which is why it starts at the top of that range. Your Supabase and Vercel usage pages show the real figures to enter.</p>
     <SupabaseVercelCalculator />
     <p>Your own numbers are in each dashboard. Supabase lists users, database size, storage and transfer on the organization&apos;s Usage page, and Vercel lists requests on the team&apos;s Usage tab.</p>
     <p>To check it by hand, add the $25 plan, the server price less the $10 credit, and each amount above its allowance multiplied by its rate. Then add $20 for Vercel, $20 for each extra developer and the request tier.</p>
 
     <h2>Where the bills jump</h2>
-    <p>Bills jump on the extras: a larger server, extra projects, backups and transfer on Supabase, and seats, request tiers, functions and images on Vercel.</p>
+    <p>Bills jump on a few extras: a larger server, extra projects, backups and transfer on Supabase, and seats, request tiers, functions and images on Vercel.</p>
     <h3>On Supabase</h3>
     <GuideTable caption="Supabase charges beyond the Pro plan" headers={["Charge", "Price", "When it bites"]} rows={[
       ["Larger server", "$15, $60 or $110 a month, up from the $10 one included", "When the database slows under load"],
-      ["Every extra project", "Its own server charge, from $10 a month", "A separate staging or test project"],
-      ["Point-in-time recovery", pitr.value, "When you need to undo a mistake to the minute"],
+      ["Every extra project", "Its own server charge, from $10 a month", "A private test copy of your app"],
+      ["Point-in-time recovery", pitr.value, "When you need to put the data back to a chosen minute"],
       ["Data transfer (egress)", "$0.09 per GB above 250 GB, or $0.03 per GB of cached transfer above its own 250 GB", "Apps that serve large files or video"],
       ["Logins (Auth)", mau.value.replace("per monthly active user", "each"), "Consumer apps with many logins"],
       ["Custom domain", customDomain.value, "Using your own address for the backend"],
@@ -134,20 +136,21 @@ export default function Page() {
     <p>Supabase Pro has a <a href={spendCap.source} target="_blank" rel="noopener noreferrer">spend cap</a> that&apos;s on by default. When you pass a quota, that feature stops until the next billing cycle and you aren&apos;t charged extra. The cap doesn&apos;t cover compute, branching compute, point-in-time recovery or custom domains, among other add-ons.</p>
     <h3>On Vercel</h3>
     <GuideTable caption="Vercel charges beyond the Pro plan" headers={["Charge", "Price", "When it bites"]} rows={[
-      ["Extra developer seats", seat.value, "Every person who deploys code"],
+      ["Extra developer seats", seat.value, "A seat is one person who can deploy code"],
       ["Request tiers", "$20, $100 or $300 a month", "10, 50 or 150 million requests"],
       ["Server functions", functions.value.replace("from ", "From ").replace("hour of Active CPU", "CPU hour").replace("invocations", "calls"), "Pages that do heavy work on every visit"],
       ["Image resizing", `${images.value.replace("from ", "From ")} images`, "Photo-heavy sites and shops"],
       ["Builds", builds.value, "Large sites that rebuild often"],
     ]} />
     <p>Vercel Pro lets you set a budget, and new teams start with a $200 budget for usage charges, with notifications. You can also choose a hard limit that pauses the live site when it&apos;s reached. Check which one you want: a paused site and an unlimited bill are both bad surprises.</p>
+    <p>Bots use your allowance too. Vercel says it <a href="https://vercel.com/docs/vercel-firewall/ddos-mitigation" target="_blank" rel="noopener noreferrer">doesn&apos;t charge for traffic its Firewall blocks</a>, so what counts is the bot traffic you let through. Check your logs before you block AI crawlers: blocking the wrong ones can keep your public pages out of AI answers.</p>
     <p>Both companies have changed their pricing since August 2025. Vercel <a href={creditChange.source} target="_blank" rel="noopener noreferrer">moved Pro to a $20 usage credit</a> in September 2025 and added flat-rate request tiers in September 2026. Supabase <a href={cachedChange.source} target="_blank" rel="noopener noreferrer">split data transfer into cached and uncached rates</a> in August 2025. Read the pricing page again before you budget for next year.</p>
 
     <h2>When to stay, and what to move to</h2>
-    <p>Moving costs developer time, so it only pays when the monthly saving is larger than the work of moving and the new upkeep.</p>
+    <p>Stay if your combined bill is under a few hundred dollars a month. Moving costs developer time, so it only pays when the monthly saving is larger than the work of moving and the new upkeep.</p>
     <h3>Stay when</h3>
     <BlogList items={[
-      "the combined bill is under a few hundred dollars a month,",
+      
       "nobody on the team wants to patch servers or handle outages at night,",
       "the app relies on Supabase's built-in logins, file storage and row-level security rules.",
     ]} />
@@ -176,7 +179,7 @@ export default function Page() {
       [src(firebase.source, "Firebase"), "Pay as you go", "Per read and write", "Mobile apps already on Google's tools"],
       [src(aurora.source, "AWS Aurora Serverless"), "Usage only", "Per capacity hour and per GB", "Companies already on AWS"],
     ]} />
-    <p>Self-hosted Supabase has no managed backups, no point-in-time recovery and no branching, and support comes from the community. Firebase&apos;s budget alerts warn you but don&apos;t stop the service, unless you set up its optional spend caps, which can pause some services.</p>
+    <p>If nobody on your team is a developer, stay on a managed service: we&apos;d keep Supabase and Vercel until one of them is clearly the problem. Self-hosted Supabase has no managed backups, no point-in-time recovery and no branching, and support comes from the community. Firebase&apos;s budget alerts warn you but don&apos;t stop the service, unless you set up its optional spend caps, which can pause some services.</p>
     <h3>The order to move in</h3>
     <ol>
       <li>Cut waste first. Cache pages, shrink images and remove unused seats. This often fixes the bill with no move at all.</li>
@@ -189,13 +192,13 @@ export default function Page() {
     <p>For <Link href="/work/a-step-above-medical">A Step Above Medical</Link>, a medical training provider, we rebuilt the website with Next.js and a Sanity content editor, and built the team&apos;s operations portal on Supabase. Three decisions shaped the running costs:</p>
     <BlogList items={[
       "The client owns the database account. The portal's Supabase project is on the client's own account, so the database bill, the data and the access all belong to the business.",
-      "You checked the free and low-cost tiers before the build. We looked at which services the project already had or could run on free plans, including Supabase storage, the Sanity editor and Resend for emails, so the budget went into the custom website and portal.",
+      "We checked the free and low-cost tiers before the build. We looked at which services the project already had or could run on free plans, including Supabase storage, the Sanity editor and Resend for emails, so the budget went into the custom website and portal.",
       "The system matches the size of the business. The founder reported more than 100 scheduled classes running through one system, well inside what the entry plans are built for.",
     ]} />
     {/* 18 Nov 2026, owner: Supabase Pro $25; Sanity and Resend free; hosting is Vercel Pro ($20),
         included in the client's maintenance and SEO plan with us; domain and email are the client's
         own. The plan's fee is not published (never publish client fees). */}
-    <p>A Step Above Medical&apos;s system runs for about $45 a month: Supabase Pro at $25 and Vercel Pro hosting at $20, which is included in their maintenance and SEO plan with us. The Sanity editor and Resend email are on their free plans. They pay for their domain and email separately, to their own providers.</p>
+    <p>A Step Above Medical&apos;s system runs for about $45 a month: Supabase Pro at $25 and Vercel Pro hosting at $20. The hosting is on our Vercel account and included in their maintenance and SEO plan with us, so they pay Supabase directly and not Vercel. The Sanity editor and Resend email are on their free plans. They pay for their domain and email separately, to their own providers.</p>
     <p>The same test applies to any small business app:</p>
     <BlogList items={[
       "How many people will log in each month?",

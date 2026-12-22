@@ -150,7 +150,7 @@ export default function AgenticBrowsingPage() {
                             <span className="font-serif italic text-cognac">0 of 3 Explained</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
-                            Agentic browsing is software using a website for a person: reading, clicking and filling in forms. PageSpeed Insights now shows how ready a page is for that, as a fraction next to Performance. 0 of 3 means the page failed all three main checks. It doesn&apos;t measure rankings, AI answers or sales. Here&apos;s what each check tests and how to fix it.
+                            Agentic browsing is software using a website for a person: reading, clicking and filling in forms. PageSpeed Insights, Google&apos;s free page tester, now shows how ready a page is for that, as a fraction next to Performance. 0 of 3 means the page failed all three main checks. It doesn&apos;t measure rankings, AI answers or sales. Here&apos;s what each check tests and how to fix it.
                         </p>
                         <BlogAuthor
                             postId="agentic-browsing-pagespeed-score" published="2026-06-19"
@@ -174,10 +174,11 @@ export default function AgenticBrowsingPage() {
                     <div className="mb-10 p-6 bg-stone-50 border border-stone-200 rounded-2xl" data-speakable="true">
                         <p className="font-bold text-charcoal mb-3 text-sm uppercase tracking-wide">The Short Answer</p>
                         <ul className="space-y-2 text-sm text-stone-700">
-                            <li className="flex items-start gap-2"><Sparkles className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> Fix button names and form labels first. That&apos;s the accessibility tree check, the usual failure: 17 of the 30 live sites we tested failed it. The same fix helps people who use screen readers.</li>
-                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Then check that the page doesn&apos;t jump while it loads, and that your llms.txt file, if you have one, follows the format.</li>
+                            <li className="flex items-start gap-2"><Sparkles className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> Fix button names and form labels first. That&apos;s the accessibility tree check, which asks whether software can read your buttons and fields. It failed on 17 of the 30 live sites we tested. The same fix helps people who use screen readers.</li>
+                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> Then check that the page doesn&apos;t jump while it loads, and that your llms.txt file, a short text file that summarises your site for AI tools, follows the format if you have one.</li>
                             <li className="flex items-start gap-2"><AlertTriangle className="w-4 h-4 text-cognac mt-0.5 shrink-0" /> Your score may be out of 2 or 4 instead. Without an llms.txt file, PageSpeed skips that check. Half the sites we tested got a score out of two.</li>
-                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> You can ignore anything marked &ldquo;not applicable&rdquo;. It doesn&apos;t count against you.</li>
+                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> You can ignore anything marked &ldquo;not applicable&rdquo;. It doesn&apos;t count against you. To see your score, open pagespeed.web.dev, choose Mobile and look next to Performance.</li>
+                            <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" /> <span>Not doing it yourself? Copy <a href="#developer-brief" className="text-cognac underline">the brief for your developer</a>, or <a href="/contact" className="text-cognac underline">send us your address</a>.</span></li>
                         </ul>
                     </div>
 
@@ -194,7 +195,7 @@ export default function AgenticBrowsingPage() {
 
                     <BlogHeader id="the-three-checks">Which three checks make up the score?</BlogHeader>
                     <BlogText>
-                        The accessibility tree, layout shift and llms.txt. Lighthouse has seven checks in this category, but it skips any that don&apos;t apply to your page, and skipped checks don&apos;t count for or against you. So one site can show 1 of 2 and another 3 of 4, and both are normal.
+                        Usually the accessibility tree, layout shift and llms.txt. Lighthouse has seven checks in this category, but it skips any that don&apos;t apply to your page, and skipped checks don&apos;t count for or against you. So one site can show 1 of 2 and another 3 of 4, and both are normal.
                     </BlogText>
 
                     <div className="overflow-x-auto">
@@ -213,19 +214,23 @@ export default function AgenticBrowsingPage() {
                                 <tr className="border-b border-stone-200"><td className="p-3"><code>agent-accessibility-tree</code></td><td className="p-3">Always</td><td className="p-3">Whether software can read your buttons, links and form fields</td></tr>
                                 <tr className="border-b border-stone-200"><td className="p-3"><code>cumulative-layout-shift</code></td><td className="p-3">Always</td><td className="p-3">Whether the layout stays still while it loads</td></tr>
                                 <tr className="border-b border-stone-200"><td className="p-3"><code>llms-txt</code></td><td className="p-3">If you have the file</td><td className="p-3">Whether the file follows the expected format</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3"><code>webmcp-form-coverage</code></td><td className="p-3">If you use WebMCP</td><td className="p-3">Tools your site offers to AI assistants. Almost nobody has these yet</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3"><code>webmcp-registered-tools</code></td><td className="p-3">If you use WebMCP</td><td className="p-3">Tools your site offers to AI assistants. Almost nobody has these yet</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3"><code>webmcp-schema-validity</code></td><td className="p-3">If you use WebMCP</td><td className="p-3">Tools your site offers to AI assistants. Almost nobody has these yet</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3"><code>webmcp-form-coverage</code></td><td className="p-3">If you use WebMCP</td><td className="p-3">Whether your forms are offered to AI assistants as ready-made actions</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3"><code>webmcp-registered-tools</code></td><td className="p-3">If you use WebMCP</td><td className="p-3">Which actions the page offers. Almost nobody has these yet</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3"><code>webmcp-schema-validity</code></td><td className="p-3">If you use WebMCP</td><td className="p-3">Whether each action is described in a valid way</td></tr>
                                 <tr><td className="p-3"><code>ard-schema</code></td><td className="p-3">If you have an ARD file</td><td className="p-3">Whether /.well-known/ard.json, a list of what AI software can use on your site, is valid</td></tr>
                             </tbody>
                         </table>
                     </div>
 
                     <BlogText>
-                        ARD (Agentic Resource Discovery) is an optional file that lists what AI software can use on your site. You may have the file without knowing it: all four Wix sites in our December test had one, and none of them did in November. We didn&apos;t find an announcement from Wix, but four files in the same pattern suggest Wix may be adding it.
+                        ARD (Agentic Resource Discovery) is an optional file that lists what AI software can use on your site. You may have the file without knowing it: all four Wix sites in our December test had one, and none of them did in November. 
                     </BlogText>
 
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">What 30 live sites scored</h3>
+                    <BlogText>
+                        The accessibility tree is where sites fail. In our test, 17 of the 30 failed it and 5 failed layout shift.
+                    </BlogText>
+
                     <div className="overflow-x-auto">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">
@@ -249,10 +254,10 @@ export default function AgenticBrowsingPage() {
                     </div>
 
                     <BlogText>
-                        The accessibility tree is where sites fail: 17 of the 30, against 5 that failed layout shift. 12 passed everything they were scored on. Half the sites had two checks that applied, ten had three and five had four.
+                        Only 12 of the 30 passed everything they were scored on. Half the sites had two checks that applied, ten had three and five had four.
                     </BlogText>
                     <BlogText>
-                        We ran the same 30 sites on 30 November. Every accessibility result was the same. Layout shift changed on five sites, so run that one more than once before you act on it.
+                        We ran the same 30 sites on 30 November (Lighthouse 13.6.0). If yours fails on a builder, ask the builder&apos;s support whether you can edit the control before you pay for a rebuild. Every accessibility result was the same. Layout shift changed on five sites, so run that one more than once before you act on it.
                     </BlogText>
                     <BlogText>
                         Correction, 23 December 2026: our November table counted near-perfect layout shift scores as failures. It said 9 sites failed. By Lighthouse&apos;s own pass mark it was 4.
@@ -353,7 +358,7 @@ export default function AgenticBrowsingPage() {
 
                     <BlogHeader id="client-before-after">A client example: 3 of 3 after a rebuild</BlogHeader>
                     <BlogText data-speakable="true">
-                        The PageSpeed Insights mobile report for astepabovemed.com from 19 November 2026 shows Agentic
+                        A Step Above Medical went from 1 of 2 on its old WordPress site to 3 of 3 after a rebuild. The PageSpeed Insights mobile report from 19 November 2026 shows Agentic
                         Browsing at 3/3, with Performance 94, Accessibility 100, Best Practices 100 and SEO 100. Real-user
                         Core Web Vitals for the site passed: Largest Contentful Paint 1.7 s, Interaction to Next Paint
                         70 ms and Cumulative Layout Shift 0. The home page passed all three checks again on
@@ -395,15 +400,14 @@ export default function AgenticBrowsingPage() {
                         WebMCP is a proposed browser feature that lets a site offer ready-made actions to an AI assistant, such as "book a class", so it doesn&apos;t have to guess from the page. It&apos;s still a trial: sites have to register with Chrome to use it. If you haven&apos;t, PageSpeed skips the three WebMCP checks and your score doesn&apos;t drop.
                     </BlogText>
                     <BlogText>
-                        Leave it alone unless you know which assistant and which task you&apos;d build it for. It isn&apos;t the same as the Model Context Protocol (MCP), which connects AI apps to outside tools. Our <Link href="/blog/aeo-web-performance-glossary" className="text-cognac hover:underline font-medium">AEO and web performance glossary</Link> defines the other terms used here.
+                        Most sites can leave it for now. If you have a booking or quote form, it&apos;s worth one question to your developer: Chrome lets a plain HTML form become a tool <a href="https://developer.chrome.com/docs/ai/webmcp/declarative-api" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">by adding a name and a description to it</a> (read 23 December 2026). If a plugin builds the form, ask its maker. It isn&apos;t the same as the Model Context Protocol (MCP), which connects AI apps to outside tools. Our <Link href="/blog/aeo-web-performance-glossary" className="text-cognac hover:underline font-medium">AEO and web performance glossary</Link> defines the other terms used here.
                     </BlogText>
 
                     <div className="my-6 rounded-r-xl border-l-4 border-cognac bg-stone-50 p-6">
-                        <h3 className="font-bold text-charcoal">What to hand your developer</h3>
+                        <h3 id="developer-brief" className="scroll-mt-28 font-bold text-charcoal">What to hand your developer</h3>
                         <p className="mt-2 text-sm text-stone-700 leading-relaxed">
                             &ldquo;Fix every failing Agentic Browsing check on [URL] using semantic HTML. Don&apos;t
-                            change the visual design. Every interactive control needs an accessible name. Send me
-                            the before and after reports and a list of the elements you changed.&rdquo;
+                            change the visual design. Every interactive control needs an accessible name. Quote a fixed price first. Send me the before and after reports and a list of the elements you changed.&rdquo;
                         </p>
                     </div>
 

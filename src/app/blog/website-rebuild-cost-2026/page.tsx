@@ -156,7 +156,9 @@ export default function WebsiteRebuildCostPage() {
                         <h2 className="mb-4 text-2xl font-bold text-charcoal">The short answer</h2>
                         <BlogList
                             items={[
-                                "Our rebuilds start at $1,500 (Starter, up to 7 pages), $3,500 (Growth, 8 to 20 pages) and $5,000 (Scale).",
+                                "Our rebuilds start from $1,500 (Starter, up to 7 pages), from $3,500 (Growth, 8 to 20 pages) and from $5,000 (Scale). Sites with booking, payments and a customer or staff portal start at $10,000.",
+                                "You pay 30 percent at the start and 70 percent at launch. Projects from $10,000 with bookings or a portal are paid 30, 40 and 30 percent.",
+                                "After launch, our Website Care & SEO Plan starts at $500 a month and includes hosting. You can also run the site yourself.",
                                 "It costs more when you need new content, online booking, accounts, data moved from an old system or compliance work.",
                                 "Don't compare a rebuild quote with a redesign or a like-for-like migration: they price different work.",
                                 "The signed scope should state the final price, the dates and how you'll check the finished work.",
@@ -193,7 +195,7 @@ export default function WebsiteRebuildCostPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, new design and platform, simple structure, few integrations</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">8 to 20 pages, a CMS, blog migration and a redirect map</td></tr>
+                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">8 to 20 pages, a CMS (the editor your team uses to change pages), blog migration and a redirect map, a list that sends each old address to its new page</td></tr>
                                 <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Broader systems, integrations, content and launch risk</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Applications, commerce, compliance, multiple markets or program governance</td></tr>
                             </tbody>
@@ -201,7 +203,7 @@ export default function WebsiteRebuildCostPage() {
                     </div>
 
                     <BlogText>
-                        Every tier is on the <Link href="/pricing" className={linkClass}>pricing page</Link>.
+                        A local service business, such as a restoration or plumbing company, usually fits Starter or Growth. Count your service pages, town pages and quote forms, because those set the price. Every tier is on the <Link href="/pricing" className={linkClass}>pricing page</Link>.
                     </BlogText>
 
                     <BlogHeader id="estimate">How do you estimate a website rebuild?</BlogHeader>
@@ -217,9 +219,13 @@ export default function WebsiteRebuildCostPage() {
                         <li><strong>Old addresses.</strong> Every page that ranks or has links needs a redirect if its address changes.</li>
                     </ol>
                     <BlogText>
-                        A short list with no logins or payments fits Starter or Growth in the table above. Booking,
+                        For example, a 10-page site with four layouts and one contact form fits Growth, from $3,500. A short list with no logins or payments fits Starter or Growth in the table above. Booking,
                         payments and a staff portal together start at $10,000 with us. Send the same list to two or
                         three providers and you can compare their quotes line by line.
+                    </BlogText>
+
+                    <BlogText>
+                        <Link href="/contact" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Send us your page list and what the site must do</Link>, and we&apos;ll tell you which tier it fits.
                     </BlogText>
 
                     <BlogHeader id="legacy">What if customers have accounts or order history on the old site?</BlogHeader>
@@ -233,7 +239,7 @@ export default function WebsiteRebuildCostPage() {
                         items={[
                             "A list of what moves: accounts, orders, invoices, subscriptions and files, with a count of each to check after the move.",
                             "What happens to passwords. If the new system can't read the old ones, every customer has to reset theirs, so plan the email that tells them.",
-                            "What happens to saved cards. They sit with your payment processor, so keeping the same processor account usually avoids asking customers to enter them again.",
+                            "What happens to saved cards. They sit with your payment processor, so ask it whether keeping the same account means customers won't have to enter them again.",
                             "A test run with real order types, and a written way back to the old site if the switch fails.",
                         ]}
                     />
@@ -287,7 +293,7 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="rebuild-vs-redesign-vs-migration">Rebuild vs redesign vs migration</BlogHeader>
                     <BlogText>
-                        Two questions tell you which one you need. First, is the platform itself the problem? Second, has the business outgrown what the site says and how it is organized? If only the first is true, that is a migration. If both are true, that is a rebuild. If neither is true and only the look has gone stale, that is a redesign, and it usually costs less because the platform stays.
+                        A redesign changes the look and keeps the platform. A migration moves the platform and keeps the structure. A rebuild changes both. Two questions tell you which one you need. First, is the platform itself the problem? Second, has the business outgrown what the site says and how it is organized? If only the first is true, that is a migration. If both are true, that is a rebuild. If neither is true and only the look has gone stale, that is a redesign, and it usually costs less because the platform stays.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[880px] border-collapse text-left text-sm">
@@ -322,7 +328,7 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="cost-drivers">Seven line items that drive rebuild cost</BlogHeader>
                     <BlogText>
-                        Two rebuild quotes for the same page count can sit a long way apart and both be honest. The
+                        Seven things drive the price: research and structure, design, content, the build and its integrations, commerce and accounts, accessibility and speed testing, and launch and support. So two rebuild quotes for the same page count can sit a long way apart and both be honest. The
                         difference usually sits in these seven line items. Ask any provider to point at the ones
                         driving their number, and ask what each would look like if it were scoped smaller.
                     </BlogText>
@@ -366,7 +372,7 @@ export default function WebsiteRebuildCostPage() {
                     <BlogHeader id="published-ranges">Why another rebuild quote may be higher than ours</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Our Growth package starts at $3,500. If another provider quotes more for the same page
+                            A higher quote usually covers different work, such as research, content, design, integrations or support. Our Growth package starts at $3,500. If another provider quotes more for the same page
                             count, neither number proves better value. The two scopes may include different research,
                             content, design, integrations, governance or support. Match those lines before you
                             compare the totals.
@@ -485,7 +491,7 @@ export default function WebsiteRebuildCostPage() {
                     <BlogText>
                         Without WebMCP (a way for a site to offer actions to AI agents), the checks that apply are a well-formed accessibility tree (real buttons,
                         labelled controls, headings in order), a layout that doesn&apos;t shift, and an llms.txt file.
-                        Builder-heavy sites often fail the first two. Our guide to the{" "}
+                        In our December 2026 test of 30 live sites, 17 failed the first check. Our guide to the{" "}
                         <Link href="/blog/agentic-browsing-pagespeed-score" className={linkClass}>Agentic Browsing score</Link>{" "}
                         explains each check and our dated test results.
                     </BlogText>
@@ -531,12 +537,12 @@ export default function WebsiteRebuildCostPage() {
                                 <tr><th className="p-4">Phase</th><th className="p-4">What happens</th><th className="p-4">Evidence before the next phase starts</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Discovery</td><td className="p-4">Goals, content audit, access</td><td className="p-4">Signed scope and a content inventory</td></tr>
+                                <tr><td className="p-4 font-bold">Discovery</td><td className="p-4">Goals, content audit, access, and a note of which old pages Google and AI assistants already send people to</td><td className="p-4">Signed scope and a content inventory</td></tr>
                                 <tr><td className="p-4 font-bold">Structure</td><td className="p-4">Sitemap and navigation</td><td className="p-4">An approved sitemap</td></tr>
                                 <tr><td className="p-4 font-bold">Design</td><td className="p-4">Layouts for each page type</td><td className="p-4">Signed-off layouts</td></tr>
-                                <tr><td className="p-4 font-bold">Build</td><td className="p-4">Templates, editor, forms and integrations</td><td className="p-4">A staging site where every template works</td></tr>
+                                <tr><td className="p-4 font-bold">Build</td><td className="p-4">Templates, editor, forms and integrations</td><td className="p-4">A staging site (a private test copy) where every template works</td></tr>
                                 <tr><td className="p-4 font-bold">Content and redirects</td><td className="p-4">Content moved in, redirect map written</td><td className="p-4">Every old address has a planned destination</td></tr>
-                                <tr><td className="p-4 font-bold">Testing and launch</td><td className="p-4">Forms, speed, accessibility and redirects checked</td><td className="p-4">The launch checklist passed</td></tr>
+                                <tr><td className="p-4 font-bold">Testing and launch</td><td className="p-4">Forms, speed, accessibility and redirects checked. Prices, services and contact details are readable text when the page first loads, and no setting blocks search or AI crawlers</td><td className="p-4">The launch checklist passed</td></tr>
                                 <tr><td className="p-4 font-bold">After launch</td><td className="p-4">The support period</td><td className="p-4">Search Console watched, issues closed</td></tr>
                             </tbody>
                         </table>
@@ -591,9 +597,8 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="pandacodegen-pricing">How we price a rebuild</BlogHeader>
                     <BlogText>
-                        Our price is fixed in writing before we start, paid 30 percent when we start and 70 percent on
-                        delivery. If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
-                        it. The code, domain and hosting are yours at handover. Starter includes 15 days of free support
+                        Our price is fixed in writing before we start. Website projects are paid 30 percent when we start and 70 percent on delivery. Larger booking and portal projects are paid 30, 40 and 30 percent. If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
+                        it. The code, domain and hosting are yours once you&apos;ve paid in full. Starter includes 15 days of free support
                         after launch, and Growth and Scale include 30. Work beyond the standard tiers is scoped through
                         our <Link href="/services/custom-engineering" className={linkClass}>custom engineering service</Link>.
                     </BlogText>

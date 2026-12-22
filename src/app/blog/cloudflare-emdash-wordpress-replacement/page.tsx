@@ -230,7 +230,7 @@ export default function CloudflareEmDashPage() {
                         </h1>
 
                         <p className="mb-6 text-xl leading-relaxed text-stone-600">
-                            For most small businesses, not yet. EmDash is Cloudflare&apos;s free, open-source alternative to WordPress. It&apos;s stable and well worth a trial if you have a developer who works in Astro, but it has no page builder, no themes to switch between and far fewer plugins ({v("emdash-registry-plugin-count")} on 23 December 2026). We moved a WordPress test site into it: the posts and images arrived, but the comments and menus didn&apos;t.
+                            For most small businesses, not yet. If you use a page builder or a bought theme, stay on WordPress. EmDash is Cloudflare&apos;s free, open-source alternative to WordPress. The core is stable and worth a trial if you have a developer who works in Astro, but it has no page builder, no themes to switch between and far fewer plugins ({v("emdash-registry-plugin-count")} on 23 December 2026). We moved a WordPress test site into it: the posts and images arrived, but <a href="#import-test" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the comments and menus didn&apos;t</a>.
                         </p>
 
                         <BlogAuthor
@@ -248,7 +248,7 @@ export default function CloudflareEmDashPage() {
                     <div className="space-y-8">
                     <BlogHeader id="what-is-emdash">What is Cloudflare EmDash?</BlogHeader>
                     <BlogText>
-                        EmDash is a free, open-source system for running a website, released by Cloudflare on 1 April 2026. Like WordPress, it gives you an admin area where you write pages and posts, upload images and manage users. Unlike WordPress, the site itself has to be built with <a href="https://astro.build/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Astro</a>, a tool for developers.
+                        EmDash is a free, open-source system for running a website (a content management system, or CMS), released by Cloudflare on 1 April 2026. Like WordPress, it gives you an admin area where you write pages and posts, upload images and manage users. Unlike WordPress, the site itself has to be built with <a href="https://astro.build/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Astro</a>, a toolkit your developer uses to build the site.
                     </BlogText>
                     <BlogText>
                         Version 1.0 came out on 28 September 2026, and Cloudflare calls it <a href="https://blog.cloudflare.com/emdash-cms-plugin-registry/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">ready to power a production website</a>. The current release is {v("emdash-current-version")}.
@@ -266,9 +266,11 @@ export default function CloudflareEmDashPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Changing the design</th><td className="p-4 align-top">Themes and page builders you can buy and switch</td><td className="p-4 align-top">A developer edits the Astro project</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Plugins</th><td className="p-4 align-top">A very large directory built up over 20 years</td><td className="p-4 align-top">{v("emdash-registry-plugin-count")} in its registry on 23 December 2026</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Writing and editing</th><td className="p-4 align-top">Block editor, or the page builder you chose</td><td className="p-4 align-top">Add, reorder and edit blocks a developer set up, and change text in place</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Updates</th><td className="p-4 align-top">Core security releases can install themselves; you or your host update plugins</td><td className="p-4 align-top">A developer updates the project and publishes it again</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Plugins</th><td className="p-4 align-top">A very large directory</td><td className="p-4 align-top">{v("emdash-registry-plugin-count")} in its registry on 23 December 2026</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">What a plugin can touch</th><td className="p-4 align-top">Usually the whole site</td><td className="p-4 align-top">Only what it asks for and you approve</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Hosting</th><td className="p-4 align-top">Almost any web host</td><td className="p-4 align-top">Cloudflare, or a server that runs Node.js</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Hosting</th><td className="p-4 align-top">Almost any web host</td><td className="p-4 align-top">Cloudflare, or your own server running Node.js, a common way to run web software</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Finding help</th><td className="p-4 align-top">Many developers and agencies know it</td><td className="p-4 align-top">It reached version 1.0 in 2026, so experience is limited</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Software cost</th><td className="p-4 align-top">Free</td><td className="p-4 align-top">Free to use and change (MIT licence)</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Main risk</th><td className="p-4 align-top">Plugins that nobody updates</td><td className="p-4 align-top">A young project with few people to call</td></tr>
@@ -276,12 +278,12 @@ export default function CloudflareEmDashPage() {
                         </table>
                     </div>
                     <BlogText>
-                        So it&apos;s an alternative for some WordPress sites, not a drop-in successor. If your booking, membership or shop runs on WordPress plugins, check that each one has an EmDash equivalent before you go further.
+                        So it&apos;s an alternative for some WordPress sites, not a drop-in successor. If your booking, membership or shop runs on WordPress plugins, check that each one has an EmDash equivalent before you go further. Look at payments and stock for a shop, calendar and deposits for bookings, and logins and renewals for memberships.
                     </BlogText>
 
                     <BlogHeader id="pricing">What does EmDash cost?</BlogHeader>
                     <BlogText>
-                        The software is free. You pay for hosting and for the developer who builds and looks after the site.
+                        The software is free. You pay for hosting and for the developer who builds and looks after the site. Workers is Cloudflare&apos;s hosting, and a sandboxed plugin is one that runs with limited access.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -298,12 +300,12 @@ export default function CloudflareEmDashPage() {
                         </table>
                     </div>
                     <BlogText>
-                        Cloudflare bills for the traffic and computing you use, so a quiet site can be cheap to run. The move costs more than the hosting. <Link href="/blog/wordpress-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">What a WordPress migration costs</Link> explains what decides that price. Our own websites start from $1,500 at a fixed price.
+                        Cloudflare bills for the traffic and computing you use, so a quiet site can be cheap to run. The move costs more than the hosting. Plugins to replace, menus to rebuild and addresses to redirect push that quote up. The old site can stay live until the new one is tested. Afterwards you need someone to install updates and change layouts, so ask for that price too. <Link href="/blog/wordpress-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">What a WordPress migration costs</Link> explains what decides that price. Our own websites start from $1,500 for up to 7 pages, at a fixed price in writing.
                     </BlogText>
 
                     <BlogHeader id="should-you-move">Should you move from WordPress?</BlogHeader>
                     <BlogText>
-                        <strong>Stay on WordPress</strong> if your plugins do jobs the business depends on, your team is happy editing in it, and someone keeps it updated. Fixing a slow or neglected WordPress site is usually a smaller job than replacing it.
+                        Most small businesses shouldn&apos;t move yet. <strong>Stay on WordPress</strong> if your plugins do jobs the business depends on, your team is happy editing in it, and someone keeps it updated. Fixing a slow or neglected WordPress site is usually a smaller job than replacing it.
                     </BlogText>
                     <BlogText>
                         <strong>Try EmDash</strong> on something small first, such as a campaign site or an internal site. Use your real content and your hardest connection, not only the home page. The <a href="https://try.emdashcms.com" target="_blank" rel="noopener noreferrer" className="text-cognac underline">EmDash playground</a> lets the person who writes for your site test the editor before anyone installs anything.
@@ -321,13 +323,17 @@ export default function CloudflareEmDashPage() {
                         <li>How do we get our content out again?</li>
                     </ol>
 
+                    <BlogText>
+                        If you host on Cloudflare, also ask who controls the AI bot settings. Cloudflare lets a site <a href="https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">allow or block AI bots by type</a>: search, agents acting for a person, and training. Its docs say new domains allow all three by default (read December 23, 2026). Check that setting before launch, so AI assistants can still open your pages.
+                    </BlogText>
+
                         <BlogHeader id="import-test">Migrating from WordPress to EmDash: what we lost in a test</BlogHeader>
 
                         <div data-speakable="true">
                             <BlogText>
                                 The content came across; the structure around it (comments, menus, page nesting) didn&apos;t. On
                                 December 8, 2026 we converted WordPress&apos;s own theme test export, the file theme reviewers
-                                use because it holds the awkward cases, with EmDash 1.7.1&apos;s command-line importer on its
+                                use because it holds the awkward cases, with EmDash 1.7.1&apos;s command-line importer (a tool a developer runs by typing commands) on its
                                 default settings. All 79 posts and pages, all 37 media files and all 363 category and tag
                                 assignments arrived. The 33 comments, the 70 menu items and the page nesting did not.
                             </BlogText>
@@ -394,7 +400,7 @@ export default function CloudflareEmDashPage() {
 
                     <BlogHeader id="production-ready">Is EmDash ready for a real business site?</BlogHeader>
                     <BlogText>
-                        The software is, by its makers&apos; account. The support around it is still young. From 1.0, changes that could break your site come only in a new major version, but <a href="https://github.com/emdash-cms/emdash" target="_blank" rel="noopener noreferrer" className="text-cognac underline">EmDash&apos;s own plugins and plugin tools</a> are still on 0.x versions, which can change at any time.
+                        Cloudflare says the software is ready, but the plugins and the pool of people who know it are still young. From 1.0, changes that could break your site come only in a new major version, but <a href="https://github.com/emdash-cms/emdash" target="_blank" rel="noopener noreferrer" className="text-cognac underline">EmDash&apos;s own plugins and plugin tools</a> are still on 0.x versions, which can change at any time.
                     </BlogText>
                     <BlogText>
                         The best-known site using it is <a href="https://blog.cloudflare.com/emdash-cms-plugin-registry/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Cloudflare&apos;s own blog</a>, which moved on 12 August 2026. The same post says it normally handles about 75 requests a second, with peaks above 5,000. It also names a few early users, including Avulux and the theme maker Lexington Themes. We found no published count of live EmDash sites.
@@ -418,7 +424,7 @@ export default function CloudflareEmDashPage() {
                                     <tr><th className="p-3">Read on</th><th className="p-3">Latest release</th><th className="p-3">GitHub stars</th><th className="p-3">Forks</th><th className="p-3">Open issues and PRs</th><th className="p-3">npm downloads, 30 days</th><th className="p-3">Registry plugins</th></tr>
                                 </thead>
                                 <tbody className="divide-y divide-stone-200 text-stone-700">
-                                    <tr><td className="p-3 font-bold">4 Oct 2026</td><td className="p-3">1.0.1 (1.2.0 on 6 Oct)</td><td className="p-3">13,326</td><td className="p-3">1,259</td><td className="p-3">365</td><td className="p-3">151,593 (to 1 Oct)</td><td className="p-3">38</td></tr>
+                                    <tr><td className="p-3 font-bold">4 Oct 2026</td><td className="p-3">1.0.1</td><td className="p-3">13,326</td><td className="p-3">1,259</td><td className="p-3">365</td><td className="p-3">151,593 (to 1 Oct)</td><td className="p-3">38</td></tr>
                                     <tr><td className="p-3 font-bold">8 Dec 2026</td><td className="p-3">1.7.1 (7 Dec)</td><td className="p-3">14,770</td><td className="p-3">1,435</td><td className="p-3">291</td><td className="p-3">629,994 (to 7 Dec)</td><td className="p-3">383</td></tr>
                                     <tr><td className="p-3 font-bold">23 Dec 2026</td><td className="p-3">1.8.0 (14 Dec)</td><td className="p-3">14,929</td><td className="p-3">1,449</td><td className="p-3">300</td><td className="p-3">703,958 (to 21 Dec)</td><td className="p-3">433</td></tr>
                                 </tbody>
@@ -435,7 +441,7 @@ export default function CloudflareEmDashPage() {
 
                     <BlogHeader id="lock-in">Are you locked in to Cloudflare?</BlogHeader>
                     <BlogText>
-                        No. EmDash also runs on an ordinary Node.js server, with other databases and file storage. You do lose some of the plugin limits when you leave Cloudflare. Keep the domain, the code and the hosting account in your own name, whichever system you choose.
+                        Not fully. EmDash also runs on an ordinary Node.js server, with other databases and file storage, but you lose some of the plugin limits when you leave Cloudflare. Keep the domain, the code and the hosting account in your own name, whichever system you choose.
                     </BlogText>
 
                     <BlogHeader id="seo">Will moving hurt your Google rankings?</BlogHeader>
@@ -450,7 +456,7 @@ export default function CloudflareEmDashPage() {
                         <li>Launch, send Google the new sitemap, and watch Search Console for the next few weeks.</li>
                     </ol>
                     <BlogText>
-                        You don&apos;t have to leave WordPress for Google. It hasn&apos;t announced any penalty for WordPress sites.
+                        You don&apos;t have to leave WordPress for Google. We found no Google statement that it penalises WordPress sites.
                     </BlogText>
 
                     </div>
@@ -459,7 +465,7 @@ export default function CloudflareEmDashPage() {
                         <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-orange-200">No-pressure fit check</p>
                         <h2 className="mb-4 text-2xl font-bold text-white">Get a migration plan before choosing the platform</h2>
                         <p className="mb-6 text-stone-300">
-                            Send us your site and tell us what you&apos;d like to change. We&apos;ll look at your pages, plugins and search traffic, and tell you whether to keep WordPress, try EmDash or rebuild. If a rebuild is the answer, our websites start from $1,500 at a fixed price, and you own the code.
+                            Send us your site and tell us what you&apos;d like to change. We&apos;ll look at your pages, plugins and search traffic, and tell you whether to keep WordPress, try EmDash or rebuild. If a rebuild is the answer, our websites start from $1,500 at a fixed price, and the code and accounts are yours once you&apos;ve paid in full.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 font-bold text-charcoal transition-all hover:bg-stone-100">
                             Book a 15-min call <ArrowRight className="h-5 w-5" />

@@ -164,11 +164,10 @@ export default function ShopifyHeadlessPage() {
                             Headless Shopify cost in 2026: <span className="italic text-cognac">every line on the bill</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Going headless adds no Shopify charge. You still pay for your plan (from{" "}
+                            Headless means the shop your customers see is built separately from Shopify, which still runs products, orders and checkout. Going headless adds no Shopify charge. You still pay for your plan (Basic is{" "}
                             {spec("shopify-plan-basic").value}), and Shopify&apos;s headless tools and hosting are free on
                             paid plans. What costs money is building the new storefront, from $5,000 with us, and
-                            looking after it every year. You don&apos;t need Shopify Plus, and most stores don&apos;t need
-                            to go headless.
+                            looking after it every year. You don&apos;t need Shopify Plus, and most stores don&apos;t need to go headless, because a theme already does what they need. You can also <a href="#headless-to-native" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">go back to a normal theme</a> later.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Prices and plan rules read from Shopify&apos;s own pages in {asOf("shopify-plan-basic")}, as
@@ -209,31 +208,35 @@ export default function ShopifyHeadlessPage() {
                                     </td>
                                     <td className="p-4">The plan you&apos;d pay for anyway. Going headless doesn&apos;t force you onto a higher one.</td>
                                 </tr>
-                                <tr><td className="p-4 font-bold">Hydrogen</td><td className="p-4">$0</td><td className="p-4">{spec("shopify-hydrogen-license").value}. You can host it on Oxygen or anywhere else.</td></tr>
-                                <tr><td className="p-4 font-bold">Oxygen hosting</td><td className="p-4">No extra charge</td><td className="p-4">On {spec("shopify-oxygen-hosting").value.replace("no extra charge on paid plans: ", "")}. Not on Agentic plans.</td></tr>
-                                <tr><td className="p-4 font-bold">Headless channel and Storefront API</td><td className="p-4">Free channel</td><td className="p-4">The connection between your new storefront and Shopify. Normal shopper traffic isn&apos;t capped. Checkout creation is, so plan ahead for a very big sale.</td></tr>
+                                <tr><td className="p-4 font-bold">Hydrogen</td><td className="p-4">$0</td><td className="p-4">{spec("shopify-hydrogen-license").value}. Shopify&apos;s free toolkit for building the storefront. You can host it on Oxygen or anywhere else.</td></tr>
+                                <tr><td className="p-4 font-bold">Oxygen hosting</td><td className="p-4">No extra charge</td><td className="p-4">On {spec("shopify-oxygen-hosting").value.replace("no extra charge on paid plans: ", "")}. Oxygen is Shopify&apos;s hosting for Hydrogen stores.</td></tr>
+                                <tr><td className="p-4 font-bold">Headless channel and Storefront API</td><td className="p-4">Free channel</td><td className="p-4">The connection that lets your new storefront read products and take orders from Shopify. Shopify sets no fixed per-minute limit on normal shopper requests, but it limits how many checkouts can start per minute, so plan ahead for a very big sale.</td></tr>
                                 <tr><td className="p-4 font-bold">Hosting outside Oxygen</td><td className="p-4">Vercel Pro {spec("vercel-pro-price").value}, plus usage</td><td className="p-4">Only if you build in Next.js or another framework. <Link href="/blog/nextjs-hosting-zero-cost" className={inlineLinkClass}>What Vercel really costs</Link> breaks down the usage side.</td></tr>
                                 <tr><td className="p-4 font-bold">Storefront apps</td><td className="p-4">Varies</td><td className="p-4">Apps that add boxes or buttons to your pages need replacing or rebuilding. <Link href="/blog/shopify-app-costs-real-monthly-bill" className={inlineLinkClass}>Audit the app bill first</Link>.</td></tr>
                                 <tr><td className="p-4 font-bold">The build</td><td className="p-4">Your written quote</td><td className="p-4">Ours starts at the Scale tier, $5,000. A store with its own content system, search, accounts and migration is quoted after a scoping call.</td></tr>
-                                <tr><td className="p-4 font-bold">Upkeep</td><td className="p-4">Your team&apos;s or a supplier&apos;s time</td><td className="p-4">At least one Shopify API upgrade a year, plus security updates and fixes.</td></tr>
+                                <tr><td className="p-4 font-bold">Upkeep</td><td className="p-4">Your team&apos;s or a supplier&apos;s time</td><td className="p-4">Shopify changes how other software connects to it every three months, so a developer has to update the store at least once a year, plus security updates and fixes.</td></tr>
                             </tbody>
                         </table>
                     </div>
 
+                    <BlogText>
+                        Want your own figure? <Link href="/contact" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Send us your store link and app list</Link>, and we&apos;ll tell you whether to fix the theme or go headless, and what each would cost.
+                    </BlogText>
+
                     <BlogHeader id="cost-factors">What decides the cost of a headless Shopify build?</BlogHeader>
                     <BlogText>
-                        Six cost factors move the price up or down:
+                        Six cost factors set the price: how many page types you need, what your apps do, who edits the site, how many countries you sell in, how many old addresses you move and how custom the design is.
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>How many page types you need.</strong> A home page, collection page and product page are the minimum. Search, customer accounts, a blog and landing pages each add work.</li>
                         <li><strong>What your apps do today.</strong> A developer has to reconnect or replace reviews, subscriptions, bundles and loyalty. This is often the biggest surprise, so <Link href="/blog/shopify-app-costs-real-monthly-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">list what each app does and costs</Link> first.</li>
-                        <li><strong>Who edits the site.</strong> If your team wants to build pages without a developer, you need a separate content editor.</li>
+                        <li><strong>Who edits the site.</strong> If your team wants to build pages without a developer, you need a separate content editor, also called a headless CMS.</li>
                         <li><strong>How many countries and languages you sell in.</strong></li>
                         <li><strong>Moving the old addresses.</strong> The more pages you have, the more redirects to plan and test.</li>
                         <li><strong>How custom the design is.</strong></li>
                     </ul>
                     <BlogText>
-                        Our builds start at the Scale tier, $5,000. A store with its own content editor, search, customer accounts and migration usually costs more, and we quote it in writing after a call. The quote lists the page types, each app to reconnect, the addresses to move and the yearly upkeep.
+                        Our builds start at the Scale tier, $5,000, and take 3 to 6 weeks at that size. A store with its own content editor, search, customer accounts and migration usually costs more, and we quote it in writing after a call. The quote lists the page types, each app to reconnect, the addresses to move and the yearly upkeep.
                     </BlogText>
 
                     <BlogHeader id="after-launch">What you keep paying after launch</BlogHeader>
@@ -241,18 +244,18 @@ export default function ShopifyHeadlessPage() {
                         Your Shopify plan, any apps, hosting if you don&apos;t use Shopify&apos;s, and someone&apos;s time. Shopify releases a new version of its API every three months and supports each one for at least 12 months. So the store needs at least one upgrade a year, or parts of it can stop working.
                     </BlogText>
                     <BlogText>
-                        Ask for a yearly upkeep figure in the same quote as the build. If nobody can give you one, you&apos;re comparing half a price.
+                        For a first-year floor, take Basic at $39 a month ($468 a year) and our $5,000 starting price: $5,468 before apps, upkeep and anything beyond that starting scope. Ask for a yearly upkeep figure in the same quote as the build. If nobody can give you one, you&apos;re comparing half a price.
                     </BlogText>
 
                     <BlogHeader id="oxygen-free">Oxygen hosting pricing, and do you need Shopify Plus?</BlogHeader>
                     <BlogText>
-                        Oxygen is Shopify&apos;s own hosting for headless stores built with Hydrogen, its free toolkit. Shopify&apos;s docs say it&apos;s <a href="https://shopify.dev/docs/storefronts/headless/hydrogen/fundamentals" target="_blank" rel="noopener noreferrer" className="text-cognac underline">available at no extra charge on paid plans</a>: Starter, Basic, Grow, Advanced, Plus, and Pause and build. It isn&apos;t available on Agentic plans.
+                        Oxygen hosting adds no charge on paid plans, and you don&apos;t need Shopify Plus. Oxygen is Shopify&apos;s own hosting for headless stores built with Hydrogen, its free toolkit. Shopify&apos;s docs say it&apos;s <a href="https://shopify.dev/docs/storefronts/headless/hydrogen/fundamentals" target="_blank" rel="noopener noreferrer" className="text-cognac underline">available at no extra charge on paid plans</a>: Starter, Basic, Grow, Advanced, Plus, and Pause and build. It isn&apos;t available on Agentic plans.
                     </BlogText>
                     <BlogText>
-                        <span id="plus" />So no, you don&apos;t need Plus, which starts at {spec("shopify-plan-plus").value}. The number of shareable preview sites you get differs by plan, so check that before you promise one to your team.
+                        <span id="plus" />So no, you don&apos;t need Plus, which starts at {spec("shopify-plan-plus").value}. The number of shareable preview sites (private copies for testing) you get differs by plan, so check that before you promise one to your team.
                     </BlogText>
                     <BlogText>
-                        Oxygen has technical limits your developer should know: 10 MB for the app, 30 seconds of processing time per request and 128 MB of memory (read 14 December 2026). They&apos;re limits to design around, not extra charges.
+                        Oxygen has technical limits your developer should know: 10 MB or less for the app, 30 seconds of CPU time per request and 128 MB of memory (read 14 December 2026). They&apos;re limits to design around, not extra charges.
                     </BlogText>
 
                     <BlogHeader id="which-path">Hydrogen, Next.js or a theme: which one?</BlogHeader>
@@ -286,14 +289,14 @@ export default function ShopifyHeadlessPage() {
                         <li>Your own developers who need to release changes on their own schedule</li>
                     </ul>
                     <BlogText>
-                        <strong>You also need someone to own it after launch.</strong> Without that, a better theme is the right choice at any size.
+                        <strong>You also need a developer, on your team or on a yearly upkeep agreement, to look after it once it&apos;s live.</strong> Without that, a better theme is the right choice at any size.
                     </BlogText>
                     <BlogText>
                         Here&apos;s what you give up:
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>The theme editor.</strong> You need a developer for layout changes, unless you pay for a separate editor.</li>
-                        <li><strong>One-click apps on the storefront.</strong> Each review, loyalty or upsell app has to be connected by a developer.</li>
+                        <li><strong>One-click apps on the storefront.</strong> A developer has to connect each review, loyalty or upsell app.</li>
                         <li><strong>Easy previews.</strong> You can&apos;t just copy the theme and try something. Your developer sets up a test site.</li>
                         <li><strong>Built-in tracking and cookie consent.</strong> Both need setting up again.</li>
                     </ul>
@@ -311,17 +314,22 @@ export default function ShopifyHeadlessPage() {
 
                     <BlogHeader id="seo">Will going headless hurt your SEO?</BlogHeader>
                     <BlogText>
-                        It can if addresses change or the new pages load without their content. Google says any big site change can move rankings for a while. Before launch:
+                        It can if addresses change or the new pages load without their content. <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Google says</a> rankings can move for a while after a big site change. Before launch:
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Save a list of every page on the old store.</li>
                         <li>Redirect every address that changes, and test each redirect.</li>
-                        <li>Ask your developer to confirm that Google sees product names, prices and stock when the page first loads.</li>
+                        <li>Ask your developer to confirm that product names, prices and stock are in the page when it first loads, so Google and AI crawlers can read them.</li>
                         <li>Keep the product feed for Google Shopping matched to the new pages.</li>
                         <li>Watch Search Console for the first few weeks.</li>
                     </ol>
                     <BlogText>
                         <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">What happens to rankings in a migration</Link> goes further.
+                    </BlogText>
+
+                    <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Can ChatGPT and other AI assistants still show your products?</h3>
+                    <BlogText>
+                        Yes. Shopify sends product data to AI shopping channels mainly through <a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify Catalog</a>, not your theme. Products qualify when you publish them to the <a href="https://help.shopify.com/en/manual/shopify-catalog/requirements" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Online Store, Hydrogen or Headless channel</a> and their page has a public address (read December 23, 2026). AI crawlers can also read your pages directly, so ask your developer to keep prices and stock on the storefront matched to Shopify.
                     </BlogText>
 
                     <BlogHeader id="analytics">Tracking and cookie consent</BlogHeader>
@@ -330,6 +338,9 @@ export default function ShopifyHeadlessPage() {
                     </BlogText>
 
                     <BlogHeader id="sequence">How a headless Shopify project runs</BlogHeader>
+                    <BlogText>
+                        A project runs in seven steps, from listing what the store does today to launching with the old theme ready as a way back.
+                    </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>List what the current store does:</strong> page types, apps, scripts and custom features. The quote comes from this list.</li>
                         <li><strong>Agree on the targets in writing.</strong> We use a speed score of 90 or more in Google&apos;s Lighthouse test on the pages named in the scope, tested three times on phone and desktop.</li>
@@ -345,7 +356,7 @@ export default function ShopifyHeadlessPage() {
 
                     <BlogHeader id="headless-to-native">Can you go back from headless to a normal Shopify theme?</BlogHeader>
                     <BlogText>
-                        Yes. Your products, orders and customers stay in Shopify the whole time, so the work is in the storefront:
+                        Yes. Your products, orders and customers stay in Shopify the whole time, so moving from headless back to a normal (native) theme is work on the storefront only:
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>Addresses:</strong> Shopify themes use fixed patterns such as /products/ and /collections/. Redirect anything that used a different pattern.</li>
@@ -389,8 +400,7 @@ export default function ShopifyHeadlessPage() {
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
                             Our published Scale tier starts at $5,000. A headless storefront with its own content system,
                             search, customer accounts and migration usually goes beyond Scale and is quoted after a scoping
-                            call. Scope, third-party costs, ownership and acceptance terms are agreed in writing before work
-                            starts. See the{" "}
+                            call. The code and accounts are yours once you&apos;ve paid in full. Scope, third-party costs and acceptance terms are agreed in writing before work starts. See the{" "}
                             <Link href="/services/ecommerce" className="font-medium text-amber-300 hover:underline">ecommerce development service</Link> and the{" "}
                             <Link href="/pricing" className="font-medium text-amber-300 hover:underline">pricing page</Link>.
                         </p>

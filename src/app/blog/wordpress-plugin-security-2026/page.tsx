@@ -177,20 +177,10 @@ export default function WordPressPluginSecurity2026Page() {
                     />
 
 
-                    <BlogHeader id="check-your-plugins">What to do this week</BlogHeader>
+                    <BlogHeader id="am-i-affected">Am I affected?</BlogHeader>
                     <BlogText>
-                        Update everything, delete what you don&apos;t use, and name one person who does it every week.
+                        Check these four first, because attackers went after all of them in 2026. A plugin is an add-on that gives your site a feature, such as forms or SEO, and each one has its own author and updates.
                     </BlogText>
-                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li><strong>List what you have.</strong> In WordPress, go to Tools, Site Health, Info. It shows every plugin and theme with its version. For paid plugins, also note the edition (Pro, Enterprise and so on), which is on your invoice or in your account with the vendor.</li>
-                        <li><strong>Look each one up</strong> in a free vulnerability database: <a href="https://www.wordfence.com/threat-intel/vulnerabilities/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Wordfence</a>, <a href="https://patchstack.com/database/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Patchstack</a> or <a href="https://wpscan.com/plugins/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WPScan</a>. If a plugin isn&apos;t listed, that only means nobody has reported a flaw there. Check when it was last updated, and replace it if the author has gone quiet.</li>
-                        <li><strong>Turn on automatic updates</strong> for plugins you trust, or give a named person a deadline in days. In four of the five dated cases below, attacks began within six days of the fix.</li>
-                        <li><strong>Delete plugins you don&apos;t use.</strong> Deactivating one leaves its files on the server.</li>
-                        <li><strong>Check your PHP version</strong> on the same Site Health screen. PHP is the language WordPress runs on, and your host usually updates it.</li>
-                        <li><strong>Keep a backup you&apos;ve restored at least once</strong>, so a bad update or a break-in can be undone.</li>
-                        <li><strong>If you think the site is already hacked,</strong> look for administrator accounts, files and scheduled tasks you don&apos;t recognise. Then restore a clean backup and change every password and key.</li>
-                    </ol>
-                    <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Am I affected?</h3>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
@@ -204,10 +194,33 @@ export default function WordPressPluginSecurity2026Page() {
                             </tbody>
                         </table>
                     </div>
+                    <BlogText>
+                        Not sure what you run? <a href="/contact" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Send us your Site Health plugin list</a> and we&apos;ll tell you what to update first.
+                    </BlogText>
+
+                    <BlogHeader id="check-your-plugins">What to do this week</BlogHeader>
+                    <BlogText>
+                        Update everything, delete what you don&apos;t use, and name one person who does it every week: you, your developer or whoever runs your care plan. Most owners can do this list themselves.
+                    </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>List what you have.</strong> In WordPress, go to Tools, Site Health, Info. It shows every plugin and theme with its version. For paid plugins, also note the edition (Pro, Enterprise and so on), which is on your invoice or in your account with the vendor.</li>
+                        <li><strong>Look each one up</strong> in a free vulnerability database: <a href="https://www.wordfence.com/threat-intel/vulnerabilities/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Wordfence</a>, <a href="https://patchstack.com/database/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Patchstack</a> or <a href="https://wpscan.com/plugins/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WPScan</a>. A database lists known flaws and doesn&apos;t install fixes, so updating is still your job. If a plugin isn&apos;t listed, that only means nobody has reported a flaw there. Check when it was last updated, and if the author has gone quiet, pick a maintained replacement and try it on a private test copy of your site first.</li>
+                        <li><strong>Turn on automatic updates</strong> for plugins you trust, or give a named person a deadline in days. In four of the five dated cases below, attacks began within six days of the fix.</li>
+                        <li><strong>Delete plugins you don&apos;t use.</strong> Deactivating one leaves its files on the server.</li>
+                        <li><strong>Check your PHP version</strong> on the same Site Health screen. PHP is the language WordPress runs on, and your host usually updates it.</li>
+                        <li><strong>Keep a backup you&apos;ve restored at least once</strong>, so a bad update or a break-in can be undone.</li>
+                                            </ol>
+                    <h3 id="already-hacked" className="mt-8 mb-3 text-xl font-bold text-charcoal">What if my site is already hacked?</h3>
+                    <BlogText>
+                        Ask your host for help first, then look for administrator accounts, files and scheduled tasks you don&apos;t recognise. Restore a clean backup from before the break-in, update everything, and change every password and key.
+                    </BlogText>
+                    <BlogText>
+                        If you turn on a firewall or bot blocking afterwards, check that search engines and AI assistants can still open your public pages. The setting may sit with your host, so ask who controls it.
+                    </BlogText>
 
                     <BlogHeader id="what-is-a-vulnerability">What is a WordPress plugin vulnerability?</BlogHeader>
                     <BlogText>
-                        It&apos;s a mistake in a plugin&apos;s code that lets someone do something they shouldn&apos;t, such as uploading a file or logging in as you. Super Forms is a plain example: its public upload form never checked the file type, so a stranger could send the site a program and run it. The author fixes the mistake in a new version, and your site stays open until that version is installed.
+                        It&apos;s a mistake in a plugin&apos;s code that lets a stranger do something they shouldn&apos;t, such as uploading a file or logging in as you. Your site stays open until you install the fixed version. Super Forms is a plain example: its public upload form never checked the file type, so a stranger could send the site a program and run it. The author fixes the mistake in a new version.
                     </BlogText>
 
                     <BlogHeader id="version-share">How many WordPress sites are behind on updates?</BlogHeader>
@@ -244,7 +257,7 @@ export default function WordPressPluginSecurity2026Page() {
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Confirm a recent backup of the database and the files with your host.</li>
-                        <li>Update, on a staging copy first if you have one.</li>
+                        <li>Update, on a staging copy (a private test copy) first if you have one.</li>
                         <li>Log in, edit a page, send a form and place a test order, then check the version number again.</li>
                     </ul>
 
@@ -269,7 +282,7 @@ export default function WordPressPluginSecurity2026Page() {
                                 <tr><td className="p-3 font-bold">miniOrange SAML SSO, free edition (CVE-2026-15981)</td><td className="p-3">5.4.5 (date not published)</td><td className="p-3">23 Jul (CVE record)</td><td className="p-3">16 Aug (attempt detected); a public exploit was out from 27 Jul</td><td className="p-3">24 from the CVE record, 20 from the public exploit</td><td className="p-3">Yes</td></tr>
                                 <tr><td className="p-3 font-bold">miniOrange SAML SSO, six paid editions</td><td className="p-3">Patched, dates not published</td><td className="p-3">None until the edition matrix on 18 Aug, two days after the attempt</td><td className="p-3">16 Aug</td><td className="p-3">No advisory to count from</td><td className="p-3">Not across version lines: manual upload</td></tr>
                                 <tr><td className="p-3 font-bold">Elementor Pro file upload (CVE-2026-32475)</td><td className="p-3">19 Aug (4.2.2)</td><td className="p-3">19 Aug</td><td className="p-3">19 Aug</td><td className="p-3">0</td><td className="p-3">Yes</td></tr>
-                                <tr><td className="p-3 font-bold">Rank Math PRO 3.0.123 malware (CVE-2026-111862)</td><td className="p-3">16 Oct (3.0.124)</td><td className="p-3">CVE 19 Oct</td><td className="p-3">Malware delivered 15 to 16 Oct</td><td className="p-3">Not applicable</td><td className="p-3">The update channel delivered the malware</td></tr>
+                                <tr><td className="p-3 font-bold">Rank Math PRO 3.0.123 malware (CVE-2026-111862)</td><td className="p-3">16 Oct (3.0.124)</td><td className="p-3">CVE 19 Oct</td><td className="p-3">Malware delivered 15 to 16 Oct</td><td className="p-3">Not applicable</td><td className="p-3">No: some official downloads and updates carried the malware</td></tr>
                                 <tr><td className="p-3 font-bold">PHP2Shell, PHP itself (CVE-2026-109618, -109619)</td><td className="p-3">21 Oct</td><td className="p-3">21 Oct</td><td className="p-3">22 Oct (attempts; the ones Sophos saw failed)</td><td className="p-3">1</td><td className="p-3">No; the host updates PHP</td></tr>
                                 <tr><td className="p-3 font-bold">WP Rocket code execution (CVE-2026-125812)</td><td className="p-3">19 Nov (3.24.2)</td><td className="p-3">25 Nov (CVE record)</td><td className="p-3">25 Nov</td><td className="p-3">6 from the fix, 0 from the CVE record</td><td className="p-3">Yes</td></tr>
                                 <tr><td className="p-3 font-bold">Next.js image API, for comparison (our own stack)</td><td className="p-3">25 Aug</td><td className="p-3">25 Aug</td><td className="p-3">None in the sources we read</td><td className="p-3">None reported</td><td className="p-3">One install command; npm audit flagged it</td></tr>
@@ -406,7 +419,7 @@ export default function WordPressPluginSecurity2026Page() {
                         The{" "}
                         <a href="https://www.nsw.gov.au/ministerial-releases/update-on-php-response" target="_blank" rel="noopener noreferrer" className={sourceLink}>NSW Government said</a>{" "}
                         on 22 October that it had temporarily taken some of its websites offline while patches were
-                        applied, and that no agency had reported an information breach. Attackers have tried.
+                        applied, and that no agency had reported an information breach. Attackers have tried, and the attempts Sophos saw failed.
                     </BlogText>
                     <BlogText>
                         On 22 October,{" "}
