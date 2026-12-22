@@ -151,7 +151,7 @@ export default function CustomWebsite5000Page() {
                             A $5,000 website from us is a site with more than 20 pages, a large catalogue, subscriptions
                             or more than one language. You get the design and build, a way to edit it yourself, redirects from your old
                             pages, testing, launch and 30 days of free support. With a smaller budget, $1,500
-                            starts a site of up to 7 pages and $3,500 starts one of 8 to 20. A site with online booking and a staff portal costs more, from $10,000.
+                            starts a site of up to 7 pages and $3,500 starts one of 8 to 20. Your own booking system with payments and a staff portal costs more, from $10,000.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -184,7 +184,7 @@ export default function CustomWebsite5000Page() {
                         </table>
                     </div>
                     <BlogText>
-                        These are starting prices. We build on WordPress or as a custom site in Next.js, whichever suits the job. Your price is fixed in writing before we start. For prices beyond ours, see <Link href="/blog/how-much-does-a-website-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how much a website costs</Link>. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> has the details.
+                        These are starting prices. We build on WordPress or as a custom-coded site (in Next.js), whichever suits the job. Your price is fixed in writing before we start. For prices beyond ours, see <Link href="/blog/how-much-does-a-website-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how much a website costs</Link>. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> has the details.
                     </BlogText>
                     <BlogText>
                         A ready-made booking tool like Calendly fits in any of these. Your own booking system, with payments and a staff portal, doesn&apos;t fit in $5,000. <Link href="/work/a-step-above-medical" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">A Step Above Medical</Link> is an example of that bigger job: website, class booking, payments and a staff portal in one project.
@@ -200,8 +200,8 @@ export default function CustomWebsite5000Page() {
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Design and build</strong></th><td className="p-4 align-top">Page layouts for phone and computer, built with the words and photos you send us</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Editing</strong></th><td className="p-4 align-top">Your team can change words and photos without a developer</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Old addresses</strong></th><td className="p-4 align-top">Every old page address sends visitors to the right new page</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Forms and tools</strong></th><td className="p-4 align-top">Each form, email, calendar or CRM connection is listed by name</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Accessibility</strong></th><td className="p-4 align-top">Built to the WCAG 2.2 AA standard, so people who use a screen reader or only a keyboard can use the site</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Forms and tools</strong></th><td className="p-4 align-top">Each form, email, calendar and link to your customer system (CRM) is listed by name</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Accessibility</strong></th><td className="p-4 align-top">Built to a recognised accessibility standard, WCAG 2.2 AA, so people who use a screen reader or only a keyboard can use the site</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Speed</strong></th><td className="p-4 align-top">The pages named in the scope must score 90 or more out of 100 in Lighthouse, Google&apos;s free lab test, before handover. Ask for the real-visitor numbers (Core Web Vitals) once the site has enough traffic</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Launch</strong></th><td className="p-4 align-top">We test everything on a private copy first, then switch over. If something breaks, we can go back to the old site</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Handover</strong></th><td className="p-4 align-top">Training for your team, plus the code, design files and accounts once you&apos;ve paid in full</td></tr>
@@ -247,12 +247,12 @@ export default function CustomWebsite5000Page() {
 
                     <BlogHeader id="monthly">What will it cost each month?</BlogHeader>
                     <BlogText>
-                        You&apos;ll pay for your domain, your email and any paid apps. Hosting is included with our maintenance or SEO plan, which starts at $500 a month. If you don&apos;t want a plan, the site runs on hosting in your own name and you pay the provider. See <Link href="/blog/website-monthly-running-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a website costs to run</Link>.
+                        You&apos;ll pay for your domain, your email and any paid apps. Hosting is included with our maintenance or SEO plan, which starts at $500 a month. On a plan, the site can run on our hosting account; if the plan ends, we move it to one in your name. If you don&apos;t want a plan, the site runs on hosting in your own name and you pay the provider. See <Link href="/blog/website-monthly-running-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a website costs to run</Link>.
                     </BlogText>
 
                     <BlogHeader id="payment">How do payment and refunds work?</BlogHeader>
                     <BlogText>
-                        You pay 30% to start and 70% on delivery. On projects from $5,000 you can choose to spread it instead: 30% to start, 20% before launch, and 50% in up to six monthly payments after launch. The total stays the same, with no interest.
+                        For a $5,000 website you pay 30% to start and 70% on delivery. Systems from $10,000 are paid 30%, 40% and 30%. On projects from $5,000 you can choose to spread it instead: 30% to start, 20% before launch, and 50% in up to six monthly payments after launch. The total stays the same, with no interest.
                     </BlogText>
                     <BlogText>
                         {SIGNED_SCOPE_REFUND} It isn&apos;t a refund for a change of mind. Your agreement says how delivery is
