@@ -246,6 +246,34 @@ export default function LovableSiteNotShowingPage() {
                         audience. Just do not use it as evidence about Google. Use URL Inspection for that.
                     </InsightBox>
 
+                    <BlogHeader>We ran this test on two Lovable sites</BlogHeader>
+                    <BlogText>
+                        An ordinary request got the full page from the new stack and an empty page from the browser-only
+                        one, while Google&apos;s own tool saw the content on both. We built two small test sites on
+                        Lovable&apos;s free plan, gave each a made-up phrase, then checked them on December 21 and 22, 2026.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th className="p-4">Check on the home page</th><th className="p-4">New stack (TanStack Start)</th><th className="p-4">Browser-only (React and Vite)</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><td className="p-4 font-bold">Plain request, no crawler name</td><td className="p-4">Headline, test phrase and page title all there</td><td className="p-4">Empty root element, no headline, phrase or title</td></tr>
+                                <tr><td className="p-4 font-bold">Google Rich Results Test</td><td className="p-4">Headline, phrase and title all there</td><td className="p-4">Headline, phrase and title all there</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <BlogText>
+                        So a blank result from your own fetch doesn&apos;t prove Google sees a blank page. It does show what
+                        a tool that reads only the first response would get. Two limits: the browser-only site is a new
+                        project we asked Lovable to build that way, not one of its original older projects, and the test
+                        can&apos;t tell whether Google&apos;s tool ran the JavaScript or was sent a pre-rendered copy. To repeat
+                        the check on your site, open Google&apos;s{" "}
+                        <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Rich Results Test</a>,
+                        enter your address, choose View tested page and search the HTML for your headline. It works without
+                        a Search Console account.
+                    </BlogText>
+
                     <BlogHeader>Step 1: confirm the project is eligible to be indexed</BlogHeader>
                     <BlogText>
                         These checks apply to both stacks. Before debugging anything, establish whether the URL is allowed to be indexed at all. Lovable&apos;s documentation says unpublished projects, projects with restricted access and branded workspace URLs never appear in search, so if that is the address you have been checking, nothing you do to the content will help. Confirm the published canonical host, its status code, the robots directives and the sitemap contents. Searching your own lovable.app address or domain name only tells you whether Google has the site at all; ranking for a topic is a separate test, covered in Step 5.
