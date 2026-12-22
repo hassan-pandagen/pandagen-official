@@ -1513,3 +1513,19 @@ Each post had a full tothbot review on the old text, a rewrite, and a final read
 ### Confirmation read of all 19 posts (same day)
 
 Tothbot read each corrected text once more (Pro), looking only for contradictions, errors and unclear sentences. Applied: wording fixes on all 19. Real slips fixed: the word "slightly" against "worse" (28), the $1,500 cash saving against $700 with time counted (30), delivery time for large sites now matches our published 3 to 6 weeks (29), and a 2023 column so readers can check Shopify's dip (32). wordpress-migration-cost gained three worked tier examples. Not applied: "44 updates" was questioned but is right (44 updates plus 2 ranking-issue rows); labels it read as joined to sentences are separate elements on the page.
+
+## 2026-12-22 four StackGuide and cost posts (titles and H1s frozen)
+
+Search Console, 90 days to 19 Dec 2026; seodata US volumes.
+
+| Post | Searches seen | Main change |
+|---|---|---|
+| supabase-vercel-cost | supabase pricing 48 at 9.3 (4,400 a month); supabase pricing calculator 7 at 4.7 | Free, Pro and Team table; bill calculator tested against spec-facts |
+| website-rebuild-cost-2026 | website rebuild estimate 24 at 10.3 | How to estimate; accounts and order history section; timelines match /pricing; one unsupported line removed |
+| website-monthly-running-cost | how much does a website cost per month 20 at 14 (880 a month) | Cost by type table; paying monthly |
+| class-registration-software-vs-custom-booking-system | class registration software 178 at 19.9 (390 a month), class enrollment software 118 | Quick picks; free options and their limits; ratings; wrong claim that every CPR tool connects to the certifying body corrected |
+
+- 25 vendor facts re-read on 22 Dec, one change (Hostinger first term $2.99/mo, $143.52 upfront). Ten facts added.
+- Tothbot review before the edits and a final read after. Not applied: publishing invoices as proof; notes on labels that only ran together in pasted text.
+- Vercel says Flat Rate CDN stops covering ISR Writes events from 20 January 2027. Meaning unclear, left off the page; recheck then.
+- Watch: indexing after the push, then 5 Jan and 19 Jan 2027.

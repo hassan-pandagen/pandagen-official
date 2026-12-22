@@ -135,12 +135,13 @@ export const stackGuidePosts: StackGuidePost[] = [
   },
   {
     ...byline, id: "website-monthly-running-cost", title: "How Much Does a Website Cost per Month? Our Stack Runs Under $50",
-    date: "Oct 8", published: "2026-10-08", lastModified: "2026-10-29", eyebrow: "Pricing / Monthly running costs",
+    date: "Oct 8", published: "2026-10-08", lastModified: "2026-12-22", eyebrow: "Pricing / Monthly running costs",
     excerpt: `A custom website with a content editor costs about $20 a month to run on our stack, or about $45 with a database and sign-in. Prices as of ${asOf("vercel-pro-price")}.`,
-    category: "Pricing", readTime: "6 min", illustrationType: "hosting", cardStat: "$45", cardStatLabel: "A month for hosting, editor, email and database",
+    category: "Pricing", readTime: "8 min", illustrationType: "hosting", cardStat: "$45", cardStatLabel: "A month for hosting, editor, email and database",
     faqs: [
       // The $20 and $45 totals are sums of the spec-facts values below. Re-add them if a price changes.
       { question: "How much does it cost to run a website per month?", answer: `On our usual stack, about $20 a month for a custom website with a content editor: Vercel Pro hosting at ${vercelPro.value}, with Sanity and Resend on their free plans. Adding a Supabase database and sign-in, at ${supabasePro.value}, brings it to about $45. Prices as of ${asOf("vercel-pro-price")}. This baseline assumes one deploying seat, one Micro database project and free CMS/email allowances. Domains, taxes, maintenance, file backups and excess usage are extra.` },
+      { question: "Can I pay for a website monthly?", answer: "For the running costs, yes: hosting and builder plans are sold by the month or year. For the build, we take 30 percent to start and 70 percent at launch. Projects from $5,000 can pay 30 percent to start, 20 percent before launch and the rest in up to six monthly payments, with no interest." },
       { question: "Can I host a business website on Vercel for free?", answer: `No. Vercel's Hobby plan is ${vercelHobby.value}, but only ${vercelHobby.qualifier}. A business website is commercial, so it needs the Pro plan at ${vercelPro.value}.` },
       { question: "Do I have to pay for Supabase during the build?", answer: `No. We build on Supabase's Free plan and move the project to Pro, ${supabasePro.value}, when it goes live. Free projects are paused after a week of inactivity and have no included automatic backups, so we don't run client production apps on them.` },
       { question: "Why did my hosting bill go up after the first year?", answer: `Shared hosts advertise first-term prices and renew at a higher rate. The SiteGround StartUp snapshot from ${asOf("siteground-startup-renewal")} shows ${sgIntro.value} ${sgIntro.qualifier}, renewing at ${sgRenewal.value}. The Bluehost Starter snapshot from ${asOf("bluehost-starter-intro")} shows ${bhIntro.value} ${bhIntro.qualifier}, renewing at ${bhRenewal.value}. These are dated offers; confirm current regional and checkout prices. Compare hosts by their renewal price and the length of the commitment.` },
@@ -179,15 +180,17 @@ export const stackGuidePosts: StackGuidePost[] = [
     // 19 Nov 2026, Imran: a technical piece, so Hassan is the author and Imran the reviewer.
     ...byline, reviewer: "Imran", id: "supabase-vercel-cost", title: "Supabase and Vercel: What They Cost as You Grow, and When to Choose Something Else",
     metaTitle: "Supabase and Vercel Pricing 2026: What You Pay as You Grow",
-    date: "Nov 18", published: "2026-11-18", lastModified: "2026-11-18", eyebrow: "Pricing / Supabase and Vercel costs",
-    excerpt: "Supabase and Vercel cost about $45 a month for a small live app and a few hundred for a busy one: where the bills jump and what to move first (November 2026).",
-    category: "Pricing", readTime: "6 min", illustrationType: "hosting", cardStat: "$45", cardStatLabel: "A month for a small live app on Supabase and Vercel",
+    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-22", eyebrow: "Pricing / Supabase and Vercel costs",
+    excerpt: "Supabase Pro is $25 a month and Vercel Pro $20. Compare Free, Pro and Team limits, work out your bill in the calculator and see what to move first.",
+    category: "Pricing", readTime: "10 min", illustrationType: "hosting", cardStat: "$45", cardStatLabel: "A month for a small live app on Supabase and Vercel",
     faqs: [
+      { question: "How much does Supabase cost?", answer: "Supabase Free is $0, Pro starts at $25 a month, Team starts at $599 a month and Enterprise is quoted. Pro includes 100,000 monthly users, an 8 GB database, 100 GB of files and 250 GB of data transfer, and you pay for use above that unless the spend cap is on." },
+      { question: "What are the limits of Supabase's free plan?", answer: "500 MB of database, 1 GB of file storage, 50,000 monthly users, 5 GB of data transfer plus 5 GB cached, 500,000 Edge Function calls and two active projects. A project pauses after a week without activity, and there are no automatic backups." },
       { question: "Is Supabase free for a real business?", answer: `The Free plan pauses a project after one week without activity and stops at a 500 MB database. A live business app should budget ${supabasePro.value.replace("from ", "")} for Pro.` },
       { question: "Can I run a business site on Vercel's free plan?", answer: `No. Vercel limits Hobby to personal, non-commercial use, so a business site needs Pro at ${vercelPro.value}. Our guide "Is Vercel free?" explains what Hobby allows.` },
       { question: "What's the cheapest way to host a Next.js app?", answer: "A server you rent and manage yourself, from $4 a month at DigitalOcean or €5.49 before VAT at Hetzner, or Cloudflare Workers from $5 a month. The saving is real only if someone on the team can maintain it." },
       { question: "Will I be locked in to Supabase?", answer: "The database is standard Postgres and the software is open source, so you can export your data or host it yourself. Logins, file storage and security rules take the most work to move." },
-      { question: "When does it stop making sense?", answer: "When the monthly bill is more than the cost of an engineer's time to run something cheaper. For most small businesses, that point is in the hundreds of dollars a month, not the tens." },
+      { question: "When does it stop making sense?", answer: "When a year of savings would pay for the move and for whoever looks after the new setup. Get a quote for the move, then compare it with twelve months of the difference. At about $45 a month there is little to save." },
     ],
   },
   {
@@ -198,13 +201,14 @@ export const stackGuidePosts: StackGuidePost[] = [
     metaTitle: "Class Registration Software: 8 Tools Compared",
     // 3 Dec 2026, owner: Discover-graded title used for link previews only; H1 and title tag unchanged.
     socialTitle: "Which Class Registration Software Issues CPR Cards? 8 Tools Checked",
-    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-02", eyebrow: "Booking / Training schools",
+    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-22", eyebrow: "Booking / Training schools",
     excerpt: "Compare eight class registration tools with a custom booking system. See vendor prices, how fees work and which features training schools should test.",
     category: "Guide", readTime: "19 min", illustrationType: "cost", cardStat: "9 options", cardStatLabel: "Eight tools and a custom build, prices checked on each vendor's site",
     faqs: [
       { question: "Which class registration software issues AHA eCards?", answer: "Enrollware lists AHA, Red Cross and HSI eCard integration on its pricing page, and ClassByte says it issues student cards and eCards. JoinCPR and CPR Enroll keep card numbers and expiry dates, but say the certifying body issues the card itself. Checked 2 and 3 December 2026." },
       { question: "Do class registration tools charge per registration?", answer: "Some do. CourseStorm adds $2.49 per registration to every plan, and CPR Enroll's Standard plan adds $2 for each enrollment a student pays online. JoinCPR and Regpack say they charge no per-registration fees. Card processing from Stripe, Square or PayPal is charged separately by every tool we checked on 2 December 2026." },
       { question: "What is the cheapest class registration software for a CPR instructor?", answer: "Of the CPR tools we checked in December 2026, CPR Enroll has the lowest base price, at $30 a month plus $2 per student-paid online enrollment. JoinCPR is $59 a month flat with no per-student fee. Enrollware starts at $119 a month and ClassByte is $199 a month. Bookwhen has a free plan, but only for free events." },
+      { question: "Is there free class registration software?", answer: "Yes, with limits. Bookwhen is free for free events, up to 50 bookings a month. Eventbrite has no monthly fee and charges 3.7% + $1.79 on each paid ticket, plus 2.9% processing. Calendly's free plan only covers one-to-one meetings. None of the CPR tools we checked has a free plan." },
       { question: "Can class registration software sync to QuickBooks?", answer: "Regpack lists native QuickBooks, Xero and Sage sync, and Acuity Scheduling keeps the QuickBooks customer list up to date and syncs payments. ClassByte lists integrations as coming soon. JoinCPR has no integrations and exports reports to CSV or PDF." },
       { question: "Can students book on my own website?", answer: "Yes, with most tools. JoinCPR and CourseStorm offer embeddable widgets, Bookwhen offers website integration by iframe or API on every plan, Acuity can be embedded on an existing site, and ClassByte provides HTML snippets." },
       { question: "Is Enrollware a good fit for a phlebotomy school?", answer: "Enrollware describes itself as class management software for CPR and first aid training. Whether it suits a phlebotomy program depends on your certificates and how your courses are structured. Ask for a demo using one of your own courses before you commit." },

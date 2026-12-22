@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-19",
-        modifiedTime: "2026-11-30",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/website-rebuild-cost-2026")],
@@ -70,7 +70,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/website-rebuild-cost-2026"),
             description,
             datePublished: "2026-04-19",
-            dateModified: "2026-11-30",
+            dateModified: "2026-12-22",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -140,14 +140,14 @@ export default function WebsiteRebuildCostPage() {
                             enquiries, bookings or staff time and both the platform and the structure need to change. If
                             only one of them does, a migration or a redesign costs less.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Reviewed November 30, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Prices and terms checked December 22, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="website-rebuild-cost-2026" />
                       </div>
                     </header>
 
-                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="website-rebuild-cost-2026" published="2026-04-19" readTime="11 min read" />
+                    <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="website-rebuild-cost-2026" published="2026-04-19" readTime="13 min read" />
 
                     
                     {/* 8 Oct 2026: removed quotation whose full source could not be independently rechecked. */}
@@ -157,19 +157,19 @@ export default function WebsiteRebuildCostPage() {
                         <BlogList
                             items={[
                                 "Our rebuilds start at $1,500 (Starter, up to 7 pages), $3,500 (Growth, 8 to 20 pages) and $5,000 (Scale).",
-                                "A rebuild goes past those tiers when the strategy work grows, or the content, or the applications, or the data, or what compliance and governance demand.",
+                                "It costs more when you need new content, online booking, accounts, data moved from an old system or compliance work.",
                                 "Don't compare a rebuild quote with a redesign or a like-for-like migration: they price different work.",
-                                "Final price, schedule and remedies belong to a signed scope with acceptance evidence.",
+                                "The signed scope should state the final price, the dates and how you'll check the finished work.",
                             ]}
                         />
                     </section>
 
                     <div className="my-8 grid gap-4 sm:grid-cols-4">
                         {[
-                            { icon: RefreshCcw, title: "Rebuild", body: "New platform plus material site rework." },
+                            { icon: RefreshCcw, title: "Rebuild", body: "A new platform and a reworked site structure." },
                             { icon: Layers3, title: "Scope", body: "Strategy, design, content, code and migration." },
-                            { icon: Scale, title: "Compare", body: "Normalize deliverables, evidence and risk." },
-                            { icon: Calculator, title: "Operate", body: "Include providers, support and maintenance." },
+                            { icon: Scale, title: "Compare", body: "Make sure every quote covers the same work." },
+                            { icon: Calculator, title: "Operate", body: "Add hosting, support and maintenance bills." },
                         ].map(({ icon: Icon, title: cardTitle, body }) => (
                             <div key={cardTitle} className="rounded-xl border border-stone-200 bg-stone-50 p-5">
                                 <Icon className="mb-3 h-11 w-11 text-cognac" />
@@ -189,11 +189,11 @@ export default function WebsiteRebuildCostPage() {
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[860px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Planning range</th><th className="p-4">Potential fit</th></tr>
+                                <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Price</th><th className="p-4">Potential fit</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Up to 7 pages, limited structure and integration change</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">8 to 20 pages, a CMS, blog migration and a redirect map</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, new design and platform, simple structure, few integrations</td></tr>
+                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">8 to 20 pages, a CMS, blog migration and a redirect map</td></tr>
                                 <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Broader systems, integrations, content and launch risk</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Applications, commerce, compliance, multiple markets or program governance</td></tr>
                             </tbody>
@@ -203,6 +203,40 @@ export default function WebsiteRebuildCostPage() {
                     <BlogText>
                         Every tier is on the <Link href="/pricing" className={linkClass}>pricing page</Link>.
                     </BlogText>
+
+                    <BlogHeader id="estimate">How do you estimate a website rebuild?</BlogHeader>
+                    <BlogText>
+                        Count four things on your current site, and the estimate gets much closer to the final quote.
+                        Page count alone misses most of the work, because ten pages that share one layout take less
+                        work than ten pages that each need their own.
+                    </BlogText>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>Layouts.</strong> Home, service, blog post and contact are four layouts, however many pages use them.</li>
+                        <li><strong>Pages to keep, rewrite or drop.</strong> Mark each one. Rewriting is separate work from moving text across.</li>
+                        <li><strong>Things the site does.</strong> List forms, booking, payments, logins and anything that sends data to another tool.</li>
+                        <li><strong>Old addresses.</strong> Every page that ranks or has links needs a redirect if its address changes.</li>
+                    </ol>
+                    <BlogText>
+                        A short list with no logins or payments fits Starter or Growth in the table above. Booking,
+                        payments and a staff portal together start at $10,000 with us. Send the same list to two or
+                        three providers and you can compare their quotes line by line.
+                    </BlogText>
+
+                    <BlogHeader id="legacy">What if customers have accounts or order history on the old site?</BlogHeader>
+                    <BlogText>
+                        Budget for moving the data as its own line, because it&apos;s the part of a rebuild that can lock
+                        customers out. A website with bookings, payments and a customer or staff portal starts at
+                        $10,000 with us, and the final price depends on how many accounts and orders have to move. We put that figure in writing before you commit. Ask for these four
+                        things in the scope:
+                    </BlogText>
+                    <BlogList
+                        items={[
+                            "A list of what moves: accounts, orders, invoices, subscriptions and files, with a count of each to check after the move.",
+                            "What happens to passwords. If the new system can't read the old ones, every customer has to reset theirs, so plan the email that tells them.",
+                            "What happens to saved cards. They sit with your payment processor, so keeping the same processor account usually avoids asking customers to enter them again.",
+                            "A test run with real order types, and a written way back to the old site if the switch fails.",
+                        ]}
+                    />
 
                     <BlogHeader id="why-rebuild-2026">Signs your website needs a rebuild</BlogHeader>
                     <BlogText>
@@ -252,7 +286,7 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="rebuild-vs-redesign-vs-migration">Rebuild vs redesign vs migration</BlogHeader>
                     <BlogText>
-                        Two questions tell you which one you need. First, is the platform itself the problem? Second, has the business outgrown what the site says and how it is organized? If only the first is true, that is a migration. If both are true, that is a rebuild. If neither is true and only the look has gone stale, that is a redesign, and it costs a fraction of the other two.
+                        Two questions tell you which one you need. First, is the platform itself the problem? Second, has the business outgrown what the site says and how it is organized? If only the first is true, that is a migration. If both are true, that is a rebuild. If neither is true and only the look has gone stale, that is a redesign, and it usually costs less because the platform stays.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[880px] border-collapse text-left text-sm">
@@ -288,7 +322,7 @@ export default function WebsiteRebuildCostPage() {
                     <BlogHeader id="cost-drivers">Seven line items that drive rebuild cost</BlogHeader>
                     <BlogText>
                         Two rebuild quotes for the same page count can sit a long way apart and both be honest. The
-                        distance is almost always in these seven variables. Ask any provider to point at the ones
+                        difference usually sits in these seven line items. Ask any provider to point at the ones
                         driving their number, and ask what each would look like if it were scoped smaller.
                     </BlogText>
                     <BlogList
@@ -298,7 +332,7 @@ export default function WebsiteRebuildCostPage() {
                             "Copywriting, content migration, media and data cleanup. Migrating existing copy and writing new copy are different jobs, and deciding which pages get merged, split or cut, a content audit, is a third. Missing photography, source files and messy exports all land here.",
                             "Frontend, backend, CMS, search, forms and integrations. A hard-coded static build is the smallest scope. A structured CMS adds a content model and editor training. Each CRM, email, analytics, chat or payment integration adds its own build, test and failure-handling work.",
                             "Commerce, membership, applications and complex business workflows. Anything with accounts, permissions, transactions or state costs more than a page that only renders content, and it carries more acceptance testing.",
-                            "Accessibility, security, privacy, SEO, analytics and performance acceptance. Building to a performance and accessibility target from day one is a design constraint on every decision. Retrofitting it after launch is a second project.",
+                            "Accessibility, security, privacy, SEO, analytics and performance acceptance. Building to a performance and accessibility target from day one affects decisions from the first layout. Adding it after launch means reopening finished work.",
                             "Project governance, launch, rollback, handoff, support and maintenance. Number of approvers, review cycles, environments, training and what happens in the first weeks after launch all sit in this line.",
                         ]}
                     />
@@ -317,7 +351,7 @@ export default function WebsiteRebuildCostPage() {
                         <Link href="/blog/website-developer-agency" className={linkClass}>guide to choosing a web development agency</Link>.
                     </BlogText>
                     <BlogText>
-                        Hourly rates do not make unlike proposals comparable. <strong>You are buying rate multiplied by
+                        An hourly rate won&apos;t tell you which quote is cheaper. <strong>You are buying rate multiplied by
                         hours, and the buyer can see the rate but not the hours.</strong> A lower-rate engagement that
                         needs constant direction, redoes work after each review round and has no defined acceptance can
                         cost more in fees and considerably more in your own time than a higher-rate team that scoped
@@ -330,7 +364,7 @@ export default function WebsiteRebuildCostPage() {
                         <BlogText>
                             Our Growth package starts at $3,500. If another provider quotes more for the same page
                             count, neither number proves better value. The two scopes may include different research,
-                            content, design, integrations, governance or support. Normalize those lines before you
+                            content, design, integrations, governance or support. Match those lines before you
                             compare the totals.
                         </BlogText>
 
@@ -358,7 +392,7 @@ export default function WebsiteRebuildCostPage() {
                             the same page count, with the exclusions written down on both sides.</strong> Ask any
                             provider quoting you what happens to the number if you supply the copy and the photography,
                             and what it does if you do not. If the answer does not change the price in either direction,
-                            the quote was never itemised.
+                            the quote was never itemized.
                         </InsightBox>
                     </div>
 
@@ -439,14 +473,14 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="agentic-browsing">Should a rebuild pass Lighthouse&apos;s Agentic Browsing checks?</BlogHeader>
                     <BlogText>
-                        Yes, build for them, because they cost little on a new site and are hard to add later.
+                        Yes, because the same work helps your customers: labelled buttons, headings in order and a page that doesn&apos;t jump as it loads.
                         Lighthouse&apos;s Agentic Browsing category, which{" "}
                         <a href="https://developer.chrome.com/docs/lighthouse/agentic-browsing/scoring" target="_blank" rel="noopener noreferrer" className={linkClass}>Chrome documents</a>{" "}
                         as experimental, checks whether AI agents can read and use a page. It reports pass or fail,
                         not a 0 to 100 score.
                     </BlogText>
                     <BlogText>
-                        Without WebMCP, the checks that apply are a well-formed accessibility tree (real buttons,
+                        Without WebMCP (a way for a site to offer actions to AI agents), the checks that apply are a well-formed accessibility tree (real buttons,
                         labelled controls, headings in order), a layout that doesn&apos;t shift, and an llms.txt file.
                         Builder-heavy sites often fail the first two. Our guide to the{" "}
                         <Link href="/blog/agentic-browsing-pagespeed-score" className={linkClass}>Agentic Browsing score</Link>{" "}
@@ -455,8 +489,9 @@ export default function WebsiteRebuildCostPage() {
 
                     <BlogHeader id="timeline">How long does a website rebuild take?</BlogHeader>
                     <BlogText>
-                        A rebuild&apos;s length is set by how many distinct page types it has and how ready the content
-                        is, more than by its page count. Plan it in phases, each with something you can check before the
+                        Our rebuilds take 1 to 2 weeks for Starter, 2 to 4 for Growth and 3 to 6 for Scale once the scope
+                        is agreed. The number of layouts and how ready your content is move that more than the page
+                        count does. Plan it in phases, each with something you can check before the
                         next starts.
                     </BlogText>
                     <BlogText>
@@ -504,7 +539,7 @@ export default function WebsiteRebuildCostPage() {
                         </table>
                     </div>
                     <BlogText>
-                        The plan has no week counts on purpose. Ask your provider for a dated schedule built on these
+                        The table leaves out week counts because they depend on your layouts and content. Ask your provider for a dated schedule built on these
                         phases, with your own deadlines in it.
                     </BlogText>
 
@@ -528,8 +563,8 @@ export default function WebsiteRebuildCostPage() {
                     <BlogText>
                         Obtain separate quotes for content and maintenance. Content effort depends on research,
                         subject expertise, approvals and how much can be reused. Maintenance depends on integrations,
-                        support hours, response expectations and update ownership. Neither has a universal per-page
-                        rate or percentage of the original build price. Compare three-year totals using the same
+                        support hours, response expectations and update ownership. There is no standard price per
+                        page for either one. Compare three-year totals using the same
                         deliverables and explicit usage assumptions.
                     </BlogText>
 

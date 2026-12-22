@@ -73,7 +73,7 @@
       "label": "Pro plan price",
       "value": "{monthly:$} a month",
       "qualifier": "platform fee including one deploying seat and $20 a month of usage credit; added seats and usage beyond the credit are extra",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://vercel.com/docs/plans/pro-plan",
       "amounts": {
@@ -86,7 +86,7 @@
       "label": "Included Flat Rate CDN capacity",
       "value": "{requests:million} CDN requests and 1 TB of data transfer a month",
       "qualifier": "the lowest Flat Rate CDN capacity tier, included with Pro at no extra cost",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://vercel.com/docs/plans/pro-plan",
       "amounts": {
@@ -889,13 +889,104 @@
       "reviewDays": 30,
       "source": "https://plugins.emdashcms.com/"
     },
+    "supabase-team-price": {
+      "vendor": "Supabase",
+      "plan": "Team",
+      "label": "Team plan price",
+      "value": "from $599 a month",
+      "qualifier": "adds SOC 2, single sign-on for the dashboard, 14 days of daily backups and 28 days of logs; HIPAA is a paid add-on",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 60,
+      "source": "https://supabase.com/pricing"
+    },
+    "supabase-edge-functions": {
+      "vendor": "Supabase",
+      "label": "Edge Function calls",
+      "value": "500,000 a month on Free, 2 million on Pro and Team, then $2 per million",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 60,
+      "source": "https://supabase.com/docs/guides/functions/pricing"
+    },
+    "supabase-backups": {
+      "vendor": "Supabase",
+      "label": "Daily backups",
+      "value": "none on Free, the last 7 days on Pro and the last 14 days on Team",
+      "qualifier": "Free projects can be exported with the Supabase CLI",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 60,
+      "source": "https://supabase.com/docs/guides/platform/backups"
+    },
+    "wix-plan-prices": {
+      "vendor": "Wix",
+      "label": "Website plan prices",
+      "value": "$17 (Light), $29 (Core), $39 (Business) or $159 (Business Elite) a month",
+      "qualifier": "USD shown for reference, paid yearly in full, before tax; Light has no payments; each includes a free domain for 1 year",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 60,
+      "source": "https://www.wix.com/plans"
+    },
+    "squarespace-plan-prices": {
+      "vendor": "Squarespace",
+      "label": "Website plan prices",
+      "value": "$12 (Basic) or $17 (Core) a month paid yearly, $19 or $27 paid monthly",
+      "qualifier": "Basic adds a 2% store fee; a free domain for the first year comes with annual plans",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 60,
+      "source": "https://www.squarespace.com/pricing"
+    },
+    "porkbun-com-price": {
+      "vendor": "Porkbun",
+      "label": ".com domain",
+      "value": "$11.81 a year",
+      "qualifier": "registration price before any extras",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 90,
+      "source": "https://porkbun.com/tld/com"
+    },
+    "eventbrite-fees": {
+      "vendor": "Eventbrite",
+      "label": "Ticket fees",
+      "value": "free for free events; paid tickets carry 3.7% + $1.79 each, plus 2.9% payment processing per order",
+      "qualifier": "buyers pay the fees by default, or the organizer can absorb them",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 60,
+      "source": "https://www.eventbrite.com/organizer/pricing/"
+    },
+    "calendly-free-scope": {
+      "vendor": "Calendly",
+      "plan": "Free",
+      "label": "Free plan scope",
+      "value": "one event type, one-to-one meetings only",
+      "qualifier": "group events and payments start on the paid Standard plan, $10 a seat a month paid yearly",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 60,
+      "source": "https://calendly.com/pricing"
+    },
+    "simplybook-free-scope": {
+      "vendor": "SimplyBook.me",
+      "plan": "Free",
+      "label": "Free plan scope",
+      "value": "10 bookings a month and one provider",
+      "qualifier": "online payments start on the paid Basic plan",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 60,
+      "source": "https://simplybook.me/en/pricing"
+    },
+    "bookwhen-nonprofit": {
+      "vendor": "Bookwhen",
+      "label": "Nonprofit discount",
+      "value": "20% off for charities and non-profits, on request",
+      "verifiedAt": "2026-12-22",
+      "reviewDays": 90,
+      "source": "https://bookwhen.com/pricing"
+    },
     "supabase-free-plan": {
       "vendor": "Supabase",
       "plan": "Free",
       "label": "Free plan",
       "value": "$0 a month",
       "qualifier": "500 MB database, 1 GB file storage, 50,000 monthly active users, 2 active projects; free projects are paused after 1 week of inactivity and have no included automatic backups",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://supabase.com/pricing"
     },
@@ -905,7 +996,7 @@
       "label": "Pro plan price",
       "value": "from $25 a month",
       "qualifier": "with $10 a month of compute credits, 8 GB disk per project, 250 GB bandwidth, 100 GB file storage, 100,000 monthly active users and daily backups kept 7 days; paid projects are not paused for inactivity",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://supabase.com/pricing"
     },
@@ -914,7 +1005,7 @@
       "label": "Dedicated IPv4 address add-on",
       "value": "$4 a month",
       "qualifier": "billed at $0.0055 an hour per project, on paid plans",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://supabase.com/docs/guides/platform/manage-your-usage/ipv4"
     },
@@ -945,7 +1036,7 @@
       "label": "Free plan",
       "value": "$0 a month",
       "qualifier": "3,000 emails a month, 100 a day, 3 domains; Pro is $20 a month for 50,000 emails",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://resend.com/pricing"
     },
@@ -955,7 +1046,7 @@
       "label": "Free plan",
       "value": "$0 a month",
       "qualifier": "unlimited public and private repositories",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://github.com/pricing"
     },
@@ -1023,12 +1114,12 @@
       "vendor": "Hostinger",
       "plan": "Premium",
       "label": "Premium first-term price",
-      "value": "$2.49/mo",
-      "qualifier": "on a 48-month term, $119.52 paid upfront",
-      "verifiedAt": "2026-10-29",
+      "value": "$2.99/mo",
+      "qualifier": "on a 48-month term, $143.52 paid upfront",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://www.hostinger.com/web-hosting",
-      "note": "USD promotional offer read on the vendor pricing page on 29 October 2026. Promotions and regional offers vary; confirm the checkout total."
+      "note": "USD promotional offer read on the vendor pricing page on 22 December 2026; it was $2.49/mo and $119.52 on 29 October 2026. Promotions and regional offers vary; confirm the checkout total."
     },
     "hostinger-premium-renewal": {
       "vendor": "Hostinger",
@@ -1036,7 +1127,7 @@
       "label": "Premium renewal price",
       "value": "$10.99/mo",
       "qualifier": "the page says the plan renews at this rate",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://www.hostinger.com/web-hosting",
       "note": "USD renewal offer read on the vendor pricing page on 29 October 2026, for the same 48-month term."
@@ -1075,7 +1166,7 @@
       "label": "Plan needed for HIPAA",
       "value": "a paid add-on on the Team plan, from $599 a month",
       "qualifier": "the Free and Pro plans don't include HIPAA",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://supabase.com/pricing"
     },
@@ -1411,7 +1502,7 @@
       "plan": "Pro",
       "label": "Additional deploying seat",
       "value": "{monthly:$} a month each",
-      "verifiedAt": "2026-12-06",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://vercel.com/docs/plans/pro-plan",
       "amounts": {
@@ -1566,7 +1657,7 @@
       "label": "Pro plan price",
       "value": "$20 a month with unlimited members",
       "qualifier": "Starts at 3,000 credits a month",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://www.netlify.com/pricing/"
     },
@@ -1575,7 +1666,7 @@
       "plan": "Pro",
       "label": "Included credits",
       "value": "3,000 credits a month",
-      "verifiedAt": "2026-10-20",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://www.netlify.com/pricing/"
     },
@@ -1748,7 +1839,7 @@
       "plan": "Free",
       "label": "Free plan data transfer",
       "value": "5 GB of egress and 5 GB of cached egress a month",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://supabase.com/pricing"
     },
@@ -1757,7 +1848,7 @@
       "plan": "Pro",
       "label": "Pro plan data transfer",
       "value": "250 GB of egress (then $0.09 per GB) and a separate 250 GB of cached egress (then $0.03 per GB) a month",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://supabase.com/pricing"
     },
@@ -1766,7 +1857,7 @@
       "plan": "Pro",
       "label": "Pro disk and file storage above the included amounts",
       "value": "$0.125 per GB of disk above 8 GB per project, and $0.0213 per GB of file storage above 100 GB",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://supabase.com/pricing"
     },
@@ -1776,7 +1867,7 @@
       "label": "Compute sizes",
       "value": "Micro $10, Small $15, Medium $60 and Large $110 a month",
       "qualifier": "each paid project runs on its own compute; Pro includes $10 a month of compute credits, which covers one Micro project",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://supabase.com/pricing"
     },
@@ -1785,7 +1876,7 @@
       "plan": "Pro",
       "label": "Point-in-time recovery add-on",
       "value": "$100 a month for 7 days of retention",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://supabase.com/pricing"
     },
@@ -1794,7 +1885,7 @@
       "plan": "Pro",
       "label": "Monthly active users above the Pro allowance",
       "value": "$0.00325 per monthly active user above 100,000",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://supabase.com/pricing"
     },
@@ -1803,7 +1894,7 @@
       "plan": "Pro",
       "label": "Custom domain add-on",
       "value": "$10 a month per project",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://supabase.com/pricing"
     },
@@ -1813,7 +1904,7 @@
       "label": "Spend cap",
       "value": "on by default on Pro; usage past a quota is disallowed until the next billing cycle instead of being charged",
       "qualifier": "the cap doesn't cover compute, branching compute, read replica compute, custom domains, extra disk IOPS and throughput, IPv4, log drains, MFA phone or point-in-time recovery",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://supabase.com/docs/guides/platform/cost-control"
     },
@@ -1841,7 +1932,7 @@
       "label": "Flat Rate CDN paid tiers",
       "value": "$20, $100 or $300 a month for 10, 50 or 150 million CDN requests, each with 50 TB of data transfer",
       "qualifier": "Pro includes the lowest tier of 1 million requests and 1 TB at no extra cost",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://vercel.com/docs/pricing/flat-rate-cdn"
     },
@@ -1861,7 +1952,7 @@
       "label": "Function usage rates",
       "value": "from $0.128 per hour of Active CPU, plus $0.60 per million invocations",
       "qualifier": "starting rates; they vary by region",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://vercel.com/pricing"
     },
@@ -1870,7 +1961,7 @@
       "plan": "Pro",
       "label": "Image Optimization transformations",
       "value": "from $0.05 per 1,000",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 30,
       "source": "https://vercel.com/pricing"
     },
@@ -1915,7 +2006,7 @@
       "vendor": "Netlify",
       "label": "Personal plan price",
       "value": "$9 a month",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://www.netlify.com/pricing/"
     },
@@ -2320,7 +2411,7 @@
       "label": "Pricing",
       "value": "free for free events up to 50 bookings a month, then $16 (Lite), $29 (Standard) or $59 (Plus) a month",
       "qualifier": "prices as shown to US visitors; two months free when paid yearly",
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 90,
       "source": "https://bookwhen.com/pricing"
     },
