@@ -644,7 +644,7 @@ export default function WordPressPluginSecurity2026Page() {
                         The useful advantage is a controlled release process: inventory dependencies, review updates,
                         test critical flows and deploy a known artifact. WordPress can also use staged releases.
                         Neither a passing build nor an advisory scan proves the absence of malware. Our{' '}
-                        <Link href="/blog/wordpress-vs-nextjs#security-recovery" className={inlineLink}>security repair comparison</Link>{' '}
+                        <Link href="/blog/wordpress-vs-nextjs#security" className={inlineLink}>security repair comparison</Link>{' '}
                         explains why patching and compromise recovery require different work.
                     </BlogText>
                     <BlogText>
