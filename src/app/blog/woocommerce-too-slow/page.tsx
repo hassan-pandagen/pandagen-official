@@ -199,7 +199,7 @@ export default function WooCommerceTooSlowPage() {
                         In <a href="#test-store" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our own test store</a>, saving every order twice added about 330 ms to each order, and shipping Debug mode nearly doubled the wait for a slow shipping rate. Both are quick settings to change, but try them on a staging copy (a private test copy of your store) first. Back up first, change one setting, then time it again. In our experience <a href="#options" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">repairing the store</a> comes before replacing it.
                     </BlogText>
                     <BlogText>
-                        Ask your host about the last row, and a developer about the other four. Send them your row from the table and ask them to time it with <a href="#time-it" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the steps below</a>.
+                        Ask your host about the last row, and a developer about the other four. Send them your row from the table and ask them to time it with <a href="#time-cart-and-checkout" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the steps below</a>.
                     </BlogText>
 
                     <ArticleContents />

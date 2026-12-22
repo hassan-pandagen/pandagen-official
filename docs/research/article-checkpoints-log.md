@@ -1578,3 +1578,47 @@ Titles and H1s unchanged on all twelve. Search Console 28 days to 21 Dec 2026; s
 - HubSpot's prices could not be re-read on 23 Dec (page is built with JavaScript). The page gives the 15 Dec reading and says so.
 - Outside review before or after each rewrite. Not applied: monthly reruns of the HighLevel test, publishing store-against-Meta gaps, doubts about delivery times and free bug fixes (both confirmed by the owners).
 - Check back 6 and 20 January 2027.
+
+## 2026-12-23: second pass on 24 posts, six checks each
+
+Sixteen posts had been reviewed with all six checks in one message. Each check was asked again on its own (next questions, entities, fresh angle, answer paragraphs, fact check, jobs and dealbreakers), then the edited text of all 24 posts got a final read with a data-set question. Titles and H1s unchanged.
+
+| Post | Main change |
+|---|---|
+| what-is-headless-commerce | AI shopping answer from Shopify's docs, plainer table labels, Medusa license linked |
+| class-registration-software-vs-custom-booking-system | New table: monthly cost at 25, 100, 200 and 400 registrations. Picks by school type, AI crawler access, ownership wording |
+| shopify-app-costs-real-monthly-bill | Answer first ($0 to about $150 an app), leads for each section, dates on the billing examples corrected |
+| woocommerce-too-slow | Answer first, WooCommerce 11.4 AI shopping section, order of checks matches our test (extra carts add little server time) |
+| shopify-headless | Headless defined, first-year floor $5,468, checkout limit in plain words, 90 score described as a target |
+| cloudflare-emdash-wordpress-replacement | Stay-on-WordPress line, Cloudflare AI bot settings, "converted a test file" not "moved a site", Next.js check extended to 1.8.0 |
+| supabase-vercel-cost | What each service does, what the $45 leaves out, spend cap near the top, who holds the hosting account |
+| wordpress-plugin-security-2026 | "Am I affected?" first, hacked-site heading, softer patch-timing claims, technical steps in plain words |
+| website-rebuild-cost-2026 | Payment splits, worked estimate, "yours once you've paid in full" everywhere |
+| website-monthly-running-cost | Yearly totals, what the range leaves out, installments separated from the normal split |
+| agentic-browsing-pagespeed-score | 30-site finding first, many sites scored on two checks, WebMCP form attributes from Chrome's docs |
+| wordpress-ai-security-risk-2026 | Version check in the opening, flaw table in plain words, OpenAI files row corrected to "read or delete" |
+| shopify-stocky-sunset-date-2026 | Export first, POS Pro price, Stocky APIs stopped on 31 August (Shopify's page), read-only dates explained |
+| fix-meta-ad-tracking-2026 | Causes in the opening, Pixel explained, who should own the Pixel, when the free setup isn't enough |
+| gohighlevel-keep-crm-replace-website | HighLevel's end-of-life note on old API keys linked, build time, payment, care plan and refund, clearer test table |
+| best-website-builder-for-gohighlevel-agencies | Webflow team fee added ($24 or $42), note for business owners, exit wording made consistent, AI-readability check |
+| custom-website-5000-whats-included | Own booking system separated from a ready-made tool, hosting account under a plan |
+| how-to-document-business-workflows | Watch a real order, AI line softened |
+| online-booking-small-business-website | Wix paid plan and Square's higher free-plan card fee stated |
+| product-catalog-website-without-cart | Link to the ten-plugin data, plainer list wording |
+| build-vs-buy-software-2026-cost-comparison | AI charges "depend on the vendor", build time by quote, Salesforce date |
+| how-to-budget-for-custom-software | $45 and $500 explained as different things, Vercel budget alert against pause |
+| when-to-rebuild-an-aging-system | Ends or Ended on every date, when to replace against rebuild |
+| aeo-web-performance-glossary | Plainer definitions, 24-site data linked |
+
+Data sets: one built this pass (cost by volume, worked out from published prices). Nine needed none, because the page already has its own data. Two asked for data we had already published, which is now linked (quote plugins, AI crawler access). The other twelve ideas weren't built: most need client invoices, job histories or order records (permission first), and three are new work for later (a Meta test-order run, an EmDash import with the Exporter plugin, booking costs at 3, 10 and 25 staff).
+
+Not applied, and why:
+- Client invoices, usage figures, job histories and before/after order errors: private, need permission.
+- Webflow "$25" clash between two posts: not an error. Premium is $25 a month paid yearly and $39 month to month; Basic is $25 month to month.
+- Limits on free bug fixes, no minimum project size and refund timing: confirmed by the owners.
+- Cloudflare blocking AI bots by default on pages with ads: the current docs say new domains allow them.
+- AI-assistant visits showing as direct in Meta: no official source found.
+- Prices of the ten alternatives on supabase-vercel-cost: not re-read; the page gives their date, 18 November.
+- Cart tests with JavaScript off, a WebMCP push, cutting sources, FAQs, tables or whole sections, and anything that changes a frozen title.
+
+Checked: tsc, eslint, build, all guards, schema, dates, tests, links, phone and desktop pictures. Check back 6 and 20 January 2027.

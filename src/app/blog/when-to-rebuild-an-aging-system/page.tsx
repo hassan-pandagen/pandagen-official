@@ -37,7 +37,7 @@ export default function Page() {
     <GuideTable caption="Pick the smallest fix that solves the problem" headers={["What you find", "What to do", "How to check it worked"]} rows={[
       ["One step fails, such as a form that doesn't reach the right person", "Repair it", "Send a test and see who gets it"],
       ["Two tools work well, but staff copy details between them", "Connect them", "Change a record in one and look for it in the other"],
-      ["Different teams each keep their own list of customers or orders, and the lists don&apos;t match", "Rebuild that part of the work", "Have both teams finish one test order without their own lists"],
+      ["Different teams each keep their own list of customers or orders, and the lists don't match", "Rebuild that part of the work", "Have both teams finish one test order without their own lists"],
       ["The software is no longer updated", "Replace it", "Copy your records into the new system and check the totals match"],
     ]} />
     <h2>How do you decide with real numbers?</h2>

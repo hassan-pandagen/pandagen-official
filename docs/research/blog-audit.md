@@ -2,9 +2,11 @@
 
 Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's customer test) and freshness, using real Search Console searches. Posts change one at a time, after the tothbot review and owner approval; nothing is deleted from ranking pages.
 
-## Status: where we are (updated 18 Dec 2026)
+## Status: where we are (updated 23 Dec 2026)
 
 **Rule: posts marked Done are locked.** Don't rework them again until their check-back date. The only edits allowed before then are fact rechecks the spec guard flags (prices, dates) or a change the owner asks for. Details of each change are in `article-checkpoints-log.md`.
+
+**Second pass, 23 Dec 2026: 24 posts.** Six separate checks, a final read and a data-set question on each; details in `article-checkpoints-log.md` ("second pass on 24 posts"). Locked until 6 and 20 January 2027.
 
 **Done: Part 1 (15 posts, reworked 30 Nov to 3 Dec, live).** divi-theme-slow, cheap-web-developer, wix-migration-cost, website-rebuild-cost-2026, custom-website-5000-whats-included, wix-vs-custom-website, webflow-vs-custom-website, gohighlevel-keep-crm-replace-website, fix-meta-ad-tracking-2026, build-vs-buy-software-2026-cost-comparison, wordpress-april-2026-evidence, class-registration-software-vs-custom-booking-system, why-competitor-outranks-you, how-to-document-business-workflows, agentic-browsing-pagespeed-score.
 
