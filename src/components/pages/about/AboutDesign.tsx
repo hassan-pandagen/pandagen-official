@@ -7,8 +7,8 @@ import { PROJECT_PRACTICES } from "@/data/company-facts";
 
 
 const founders = [
-  { name: "Hassan Jamal", role: "Co-founder / Lead Engineer", image: "/team/hassan.png", href: "/about/hassan", body: "Hassan handles development, technical SEO and the engineering decisions behind each build. He works through what the site needs to do and how it will be checked.", link: "Read Hassan's technical guides", linkHref: "/blog" },
-  { name: "Imran Raza Ladhani", role: "Co-founder / Head of Marketing", image: "/team/imran-editorial-alternative.png", href: "/about/imran", body: "Imran brings marketing experience across different fields to PandaCodeGen. He leads positioning, messaging and customer journeys, helping businesses explain their offer clearly and reach the people it is meant for.", link: "See our work", linkHref: "/work" },
+  { name: "Hassan Jamal", role: "Co-founder / Lead Engineer", image: "/team/hassan.png", href: "/about/hassan", body: "Hassan handles development, technical SEO and the engineering decisions behind each build. He works through what the site needs to do and how it will be checked.", link: "Read Hassan's technical guides", linkHref: "/blog", interview: "https://www.goodfirms.co/company/panda-code-gen#interview" },
+  { name: "Imran Raza Ladhani", role: "Co-founder / Head of Marketing", image: "/team/imran-editorial-alternative.png", href: "/about/imran", body: "Imran brings marketing experience across different fields to PandaCodeGen. He leads positioning, messaging and customer journeys, helping businesses explain their offer clearly and reach the people it is meant for.", link: "See our work", linkHref: "/work", interview: null },
 ];
 
 const steps = [
@@ -51,7 +51,7 @@ export default function AboutPreview() {
 
     <section id="founders" className={styles.foundersSection} aria-labelledby="founders-title"><div className={styles.wrap}>
       <div className={styles.sectionHead}><h2 id="founders-title">Who does what</h2><div><p>Open a profile to see the person behind each part of the work.</p><Link href="/ai-info/team-and-company" className={styles.inlineLink} style={{ marginTop: "1rem", fontSize: ".95rem" }}>Company formation, mailing address and contracting details</Link></div></div>
-      <div className={styles.founderGrid}>{founders.map((founder) => <article className={styles.founderCard} key={founder.name}><div className={styles.founderImage}><Image src={founder.image} alt={founder.name} fill sizes="(max-width: 700px) 100vw, 50vw" className={styles.image} /></div><div className={styles.founderInfo}><div className={styles.founderMeta}><span>{founder.role}</span></div><h3>{founder.name}</h3><p>{founder.body}</p><div className={styles.founderLinks}><Link href={founder.href}>Meet {founder.name.split(" ")[0]} <span aria-hidden="true">↗</span></Link><Link href={founder.linkHref}>{founder.link} <span aria-hidden="true">↗</span></Link></div></div></article>)}</div>
+      <div className={styles.founderGrid}>{founders.map((founder) => <article className={styles.founderCard} key={founder.name}><div className={styles.founderImage}><Image src={founder.image} alt={founder.name} fill sizes="(max-width: 700px) 100vw, 50vw" className={styles.image} /></div><div className={styles.founderInfo}><div className={styles.founderMeta}><span>{founder.role}</span></div><h3>{founder.name}</h3><p>{founder.body}</p><div className={styles.founderLinks}><Link href={founder.href}>Meet {founder.name.split(" ")[0]} <span aria-hidden="true">↗</span></Link><Link href={founder.linkHref}>{founder.link} <span aria-hidden="true">↗</span></Link>{founder.interview && <a href={founder.interview}>Goodfirms interview <span aria-hidden="true">↗</span></a>}</div></div></article>)}</div>
     </div></section>
 
     <section id="how-we-work" className={styles.processSection} aria-labelledby="process-title"><div className={`${styles.wrap} ${styles.processGrid}`}>

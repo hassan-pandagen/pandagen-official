@@ -151,6 +151,14 @@ export default function HassanProfilePage() {
           <h2 id="hassan-press" className="scroll-mt-28 text-3xl font-bold md:text-4xl">Quoted in</h2>
           <EditorialCoverageList />
           <p className="mt-6 max-w-3xl text-sm leading-relaxed">Editors at these publications chose to quote Hassan on software and business decisions. All mentions were unpaid.</p>
+          <div className="mb-16 mt-10 border border-black/15 p-5 md:mb-24 md:p-8">
+            <h3 className="text-2xl font-bold">Interview with Goodfirms</h3>
+            <blockquote className="mt-4 max-w-3xl font-serif text-xl leading-relaxed">
+              &ldquo;I think too many businesses assume they need a bigger team to grow. Sometimes the existing team is spending hours managing spreadsheets, updating records, and doing repetitive administrative work.&rdquo;
+            </blockquote>
+            <p className="mt-4 max-w-3xl text-sm leading-relaxed">Hassan talks about building the Panda Patches CRM with the people who use it, why projects struggle, and how he works with clients. The interview is on our Goodfirms company profile.</p>
+            <a href="https://www.goodfirms.co/company/panda-code-gen#interview" className="mt-4 inline-block text-sm font-semibold text-cognac underline underline-offset-4">Read the interview on Goodfirms</a>
+          </div>
         </div>
       </section>
 

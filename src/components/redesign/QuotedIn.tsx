@@ -24,6 +24,10 @@ export function QuotedIn({ detailed = false }: { detailed?: boolean }) {
             ))}
           </ul>
           <p className="mt-4 text-sm leading-relaxed">Editors at these publications chose to quote Hassan on software and business decisions. All mentions were unpaid.</p>
+          <p className="mt-6 border-t border-black/20 pt-5 text-base leading-relaxed">
+            <strong>Interviewed by Goodfirms.</strong> Hassan talks about building custom software, automating daily operations and helping small businesses grow.{" "}
+            <a href="https://www.goodfirms.co/company/panda-code-gen#interview" className="font-semibold text-cognac underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">Read the interview</a>
+          </p>
         </div>
       </aside>
     );
