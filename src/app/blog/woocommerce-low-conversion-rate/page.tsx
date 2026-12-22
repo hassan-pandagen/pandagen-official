@@ -42,7 +42,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-16",
-        modifiedTime: "2026-10-08",
+        modifiedTime: "2026-12-22",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/woocommerce-low-conversion-rate")],
@@ -60,7 +60,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/woocommerce-low-conversion-rate"),
             datePublished: "2026-08-16T00:00:00-05:00",
-            dateModified: "2026-10-08T00:00:00-05:00",
+            dateModified: "2026-12-22T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -84,10 +84,11 @@ const articleSchema = {
                 { "@type": "CreativeWork", name: "WooCommerce source: shipping settings defaults", url: "https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/admin/settings/class-wc-settings-shipping.php" },
                 { "@type": "CreativeWork", name: "IRP Commerce: Ecommerce Market Data and Benchmarks", url: "https://www.irpcommerce.com/en/gb/ecommercemarketdata.aspx" },
                 { "@type": "CreativeWork", name: "Contentsquare: Digital Experience Benchmark, conversions", url: "https://contentsquare.com/guides/digital-experience-benchmark/conversions/" },
-                { "@type": "CreativeWork", name: "Statista: Online shopper conversion rate worldwide", url: "https://www.statista.com/statistics/439576/online-shopper-conversion-rate-worldwide/" },
+                { "@type": "CreativeWork", name: "WooCommerce: Order statuses", url: "https://woocommerce.com/document/managing-orders/order-statuses/" },
+                { "@type": "CreativeWork", name: "Google: GA4 purchase journey report", url: "https://support.google.com/analytics/answer/13128171" },
                 { "@type": "CreativeWork", name: "Google: GA4 benchmarking", url: "https://support.google.com/analytics/answer/13771577" },
             ],
-            wordCount: 3871,
+            wordCount: 3450,
             timeRequired: "PT10M",
             speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", "[data-speakable='true']"] },
             about: [
@@ -140,10 +141,9 @@ export default function WooCommerceLowConversionRatePage() {
                             <span className="italic text-cognac">diagnose it before you blame speed</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Most stores decide the cause before they measure it, and speed is the usual suspect because
-                            it is the easiest thing to have an opinion about. This is the order we work in instead:
-                            define the metric, find the stage that actually changed, then separate the problems
-                            WooCommerce creates from the ones every store has. If the evidence does point to a rebuild, ours is a fixed price from $1,500 with no minimum project size, and you own the code at the end.
+                            A low WooCommerce conversion rate usually has a cause nobody has measured yet, and speed is
+                            only the easiest one to blame. Work in this order: define the metric, find the funnel stage
+                            that changed, then separate the problems WooCommerce creates from the ones every store has.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Published benchmarks below have different samples and definitions. They are context, not a
@@ -164,278 +164,269 @@ export default function WooCommerceLowConversionRatePage() {
                     <BlogHeader id="short-answer">What actually causes a low WooCommerce conversion rate?</BlogHeader>
                     <BlogText>
                         <BlogHighlight>
-                            A low <Link href="/blog/shopify-slow-losing-sales" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">conversion rate</Link> is a symptom with at least four unrelated causes, and WooCommerce
-                            contributes to only some of them.
+                            A low conversion rate comes from one or more of four causes: traffic quality, offer and
+                            pricing, funnel friction, or technical performance.
                         </BlogHighlight>{" "}
-                        Traffic quality, offer and pricing, funnel friction, and technical performance all move the same
-                        number. Fixing the wrong one costs money and proves nothing, because the metric moves for
-                        reasons you did not control either way.
+                        WooCommerce contributes to the last two. All four move the same number, so if you fix the wrong
+                        one you pay for the work and still don&apos;t know why sales are low.
                     </BlogText>
                     <BlogText>
-                        The useful first question is not why is it low. It is <em>which stage changed, and when</em>.
-                        Everything below is a way of answering that before spending anything.
+                        Start by asking <em>which funnel stage changed, and when</em>. You can answer that from your own
+                        analytics before spending anything.
                     </BlogText>
 
                     <BlogHeader id="define-metric">Why does WooCommerce not give you a conversion rate?</BlogHeader>
-
+                    <BlogText>
+                        WooCommerce doesn&apos;t give you a conversion rate because it leaves the definition to you.
+                        Before you look at a chart, write down whether you divide by sessions or users, which order
+                        statuses count as a sale, and whether internal and bot traffic is filtered out. Then every
+                        report you compare is on the same terms.
+                    </BlogText>
+                    <BlogText>
+                        The order statuses need a decision.{" "}
+                        <a href="https://woocommerce.com/document/managing-orders/order-statuses/" target="_blank" rel="noopener noreferrer" className={inlineLink}>WooCommerce&apos;s documentation</a>{" "}
+                        describes Processing as payment received and Completed as fulfilled, so both normally count as
+                        sales. Pending payment, Failed and Cancelled normally don&apos;t. Decide what to do with
+                        Refunded orders too, because the customer did buy.
+                    </BlogText>
+                    <BlogText>
+                        Two dashboards on the same store can disagree because WooCommerce counts orders by status, while
+                        Google Analytics counts a <code>purchase</code> event sent from the browser or server. An order
+                        paid later by bank transfer, or a customer who blocks tracking, lands in one count and not the
+                        other. Settle the definition first and you won&apos;t spend a week chasing a drop that is only
+                        a difference between two reports.
+                    </BlogText>
                     <BlogQuote>
                         A low conversion rate has at least four unrelated causes, and speed is only the easiest one to blame.
                     </BlogQuote>
 
-                    <BlogText>
-                        Hosted platforms hand you a conversion rate and pick the definition for you. WooCommerce does
-                        not, and that is an advantage only if you take it. Write down the definition before you look at
-                        a chart: sessions or users as the denominator, which order statuses count as a conversion,
-                        whether failed and cancelled orders are excluded, and whether internal and bot traffic is
-                        filtered.
-                    </BlogText>
-                    <BlogText>
-                        Two dashboards on the same store routinely disagree by a wide margin, and the usual cause is
-                        that WooCommerce counts orders at one status while an analytics tool counts a purchase event
-                        that fires earlier. Neither is wrong. They are answering different questions, and a store owner
-                        comparing them is measuring the gap between two definitions rather than anything about the shop.
-                    </BlogText>
-
                     <BlogHeader id="benchmark">What is a good WooCommerce conversion rate?</BlogHeader>
                     <BlogText>
-                        Nobody publishes one, and the organisations holding the best data decline to try. WooCommerce
-                        itself publishes no benchmark at all, which is worth saying plainly because a figure attributed
-                        to WooCommerce is being attributed to a source that does not exist. We went looking for the
-                        numbers everyone quotes, in {asOf("irp-conversion-rate-aug-2026")}, and the results are worth
-                        your attention before you compare your store to any of them.
+                        No source we found publishes a reliable WooCommerce conversion rate, and WooCommerce itself
+                        doesn&apos;t publish one. The closest transparent figure is from{" "}
+                        <a href="https://www.irpcommerce.com/en/gb/ecommercemarketdata.aspx" target="_blank" rel="nofollow noopener noreferrer" className={inlineLink}>IRP Commerce</a>:{" "}
+                        <BlogHighlight>{spec("irp-conversion-rate-nov-2026").value} in November 2026</BlogHighlight>. It
+                        covers B2C stores in Great Britain, Northern Ireland and Ireland on IRP&apos;s own platform, so
+                        it isn&apos;t a US, global or WooCommerce average.
                     </BlogText>
                     <BlogText>
-                        The most-quoted figure in this category is 2.66%, usually credited to Dynamic Yield and repeated
-                        by Shopify, ConvertCart and most benchmark round-ups. Re-read on 8 October 2026,{" "}
-                        <a href="https://marketing.dynamicyield.com/benchmarks/" target="_blank" rel="nofollow noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Dynamic Yield&apos;s benchmark page</a>{" "}
-                        {/* 8 Oct 2026: the page moved on from July. It no longer names Pet Care at 7.68% or Luxury at 0.72%; September and twelve-month figures below. */}
-                        <BlogHighlight>publishes industry cuts but no single global average at all</BlogHighlight>. It
-                        puts Beauty and Personal Care highest in September at 5.21%, has Luxury and Jewelry lowest over
-                        the past twelve months at 0.69%, and gives nothing aggregate. So the number everyone attributes to Dynamic Yield is not currently on
-                        Dynamic Yield&apos;s own page. Adobe&apos;s widely repeated
-                        3.65% is sourced to &ldquo;the latest research&rdquo; with no study named, no sample, no
-                        denominator, and no date on the page. Statista&apos;s table and its own prose disagree with each
-                        other by a tenth of a point, and Statista is quoting Salesforce, whose figure sits inside a
-                        dashboard with no method stated.
+                        IRP divides transactions by sessions and publishes a figure for each sector. In November those
+                        ran from {spec("irp-conversion-spread-nov-2026").value}, with Cycling and Bike Accessories at
+                        the bottom and Pottery Supplies at the top. The same table read 2.23% overall in August and
+                        1.83% in October, so the month you pick matters as well as the sector. Read{" "}
+                        {asOf("irp-conversion-rate-nov-2026")}.
                     </BlogText>
                     <BlogText>
-                        The most transparent source we found is IRP Commerce, which calculates transactions divided by
-                        sessions from live trading data and publishes monthly. It puts{" "}
-                        {spec("irp-conversion-rate-aug-2026").label.toLowerCase()} at{" "}
-                        {spec("irp-conversion-rate-aug-2026").value}. Read the qualifier before you use it: that is
-                        B2C stores in Great Britain, Northern Ireland and Ireland, on IRP&apos;s own platform. It is not
-                        a global average and it is not a WooCommerce figure.
-                    </BlogText>
-                    <BlogQuote>
-                        The gap between sectors inside one dataset is wider than the gap between the publishers arguing about the average.
-                    </BlogQuote>
-                    <BlogText>
-                        That is the finding that actually helps you. Within that single month, on one platform under one
-                        definition, IRP&apos;s sectors ran from{" "}
-                        {spec("irp-conversion-spread-aug-2026").value}, Baby and Child at the bottom and Arts and Crafts
-                        at the top. {/* 8 Oct 2026: was July 2026, 0.55% to 5.23%, a 9.5x range. IRP now leads with August. */}A
-                        roughly 10x range. Contentsquare, working from 99 billion sessions across more than six
-                        thousand sites, declines to publish an overall number at all and reports only cuts, among them
-                        returning visitors at {spec("contentsquare-returning-vs-new-2026").value} for new ones.
+                        Contentsquare worked from 99 billion sessions across more than 6,000 sites and reports returning
+                        visitors converting at {spec("contentsquare-returning-vs-new-2026").value} for new ones. A store
+                        with mostly first-time visitors will usually sit lower than one with loyal customers, even if both are
+                        equally well built.
                     </BlogText>
                     <BlogText>
-                        So the honest answer is that your category, your device mix and your returning-visitor share
-                        move this number further than any industry average can describe. The one benchmark that has ever
-                        been about your store is inside Google Analytics: GA4 shows your industry&apos;s median and its
-                        25th and 75th percentiles within your own property, and Google publishes no public figure. That
-                        is the comparison worth making.
+                        Be careful with the 2.66% that benchmark round-ups credit to Dynamic Yield. When we read its
+                        benchmark page on October 8, 2026, it showed industry cuts and no single global average. On
+                        December 22, 2026 that address redirected to a Mastercard product page, so you can&apos;t check
+                        the figure at the source any more.
+                    </BlogText>
+                    <BlogText>
+                        The closest comparison for your own store is in Google Analytics.{" "}
+                        <a href="https://support.google.com/analytics/answer/13771577" target="_blank" rel="noopener noreferrer" className={inlineLink}>GA4 benchmarking</a>{" "}
+                        shows the median and the 25th and 75th percentiles for a peer group of similar businesses,
+                        including session key event rate and first-time purchaser rate. It needs the &ldquo;Modeling
+                        contributions &amp; business insights&rdquo; setting switched on and enough users on your
+                        property. If you mark <code>purchase</code> as the only key event, session key event rate is
+                        your conversion rate, though the peer group may be counting other events.
                     </BlogText>
 
                     <BlogHeader id="which-stage">Which funnel stage did your WooCommerce conversion rate drop at?</BlogHeader>
                     <BlogText>
-                        A single percentage tells you almost nothing. The four transitions do:
+                        Look at four funnel stages, because a single percentage can&apos;t show you where shoppers leave.
+                        In GA4, open the{" "}
+                        <a href="https://support.google.com/analytics/answer/13128171" target="_blank" rel="noopener noreferrer" className={inlineLink}>Purchase journey report</a>.
+                        It shows how many users drop off between session start, <code>view_item</code>,{" "}
+                        <code>add_to_cart</code>, <code>begin_checkout</code> and <code>purchase</code>. Compare the
+                        last full month with the same month a year ago, or with the month before the drop.
                     </BlogText>
                     <BlogList
                         items={[
-                            "Landing to product view. If this fell, look at traffic sources and landing pages, not at the checkout.",
-                            "Product view to add to cart. This is a product page problem: price, availability, delivery information, images, or a variation selector that does not respond.",
-                            "Add to cart to checkout started. This is where cart behaviour and unexpected costs live.",
-                            "Checkout started to order placed. This is payment, validation, shipping calculation and account requirements.",
+                            <>Landing to product view. If this fell, look at <a href="#traffic-quality" className={inlineLink}>traffic</a> and landing pages before the checkout.</>,
+                            <>Product view to add to cart. Check the <a href="#offer" className={inlineLink}>offer</a> first (price, delivery, images, returns), then whether the <a href="#variable-products" className={inlineLink}>variation selector</a> responds.</>,
+                            <>Add to cart to checkout started. Look for a <a href="#cart-fragments" className={inlineLink}>cart that updates late</a> or a <a href="#unexpected-cost" className={inlineLink}>delivery cost</a> the shopper didn&apos;t expect.</>,
+                            <>Checkout started to order placed. Check <a href="#checkout-stack" className={inlineLink}>what runs on the checkout</a>, payment errors and <a href="#guest-checkout" className={inlineLink}>account requirements</a>.</>,
                         ]}
                     />
                     <BlogText>
-                        Get those four numbers before forming any theory. If the drop is between product view and add to
-                        cart, no amount of checkout optimisation will move it, and a great deal of money gets spent
-                        finding that out the expensive way.
+                        Get these four numbers before you form a theory. If the drop is between product view and add to
+                        cart, work on the checkout won&apos;t recover it. If GA4 shows no <code>add_to_cart</code> or{" "}
+                        <code>begin_checkout</code> events at all, fix the tracking first, because the report has
+                        nothing to show you yet.
                     </BlogText>
 
                     <BlogHeader id="segment">Why does a sitewide conversion rate hide the cause?</BlogHeader>
                     <BlogText>
-                        A sitewide conversion rate is an average of populations that behave nothing like each other.
-                        Split it four ways before going further: device, traffic source, new against returning, and
-                        geography.
+                        A sitewide conversion rate averages groups of shoppers who behave differently, so a problem in
+                        one group disappears into the total. Split it by device, traffic source, new against returning
+                        visitors, and location. The group where the drop appears tells you what to check first.
                     </BlogText>
-                    <BlogText>
-                        The reason is practical. A drop that appears only on mobile is a layout, tap-target or
-                        payment-method problem. A drop that appears only on paid traffic is usually a targeting or
-                        landing-page mismatch and has nothing to do with your store. A drop that appears only on new
-                        visitors points at trust and clarity rather than at the checkout, because returning customers
-                        already decided those questions.
-                    </BlogText>
+                    <BlogList
+                        items={[
+                            "Only on mobile: check the layout, the size of buttons, and whether Apple Pay and Google Pay appear and work.",
+                            "Only on paid traffic: check targeting and whether the landing page matches the ad.",
+                            "Only for new visitors: check trust and clarity, because returning customers have already decided those questions.",
+                            "Only in one country: check shipping rates, currency and which payment methods are offered there.",
+                        ]}
+                    />
                     <BlogText>
                         <BlogHighlight>
-                            If the rate is flat within every segment but down in aggregate, nothing broke.
+                            If the rate is flat within every segment but down in aggregate, your traffic mix changed.
                         </BlogHighlight>{" "}
-                        Your traffic mix changed, and you are looking at arithmetic rather than a problem. This is the
-                        single most common false alarm we see, and it is invisible until you segment.
+                        More of your visitors now come from a group that always converted less. Nothing on the store
+                        broke, and you can only see that after you segment.
                     </BlogText>
-
+                    <BlogText>
+                        On a small store these splits get thin quickly. With a handful of orders in a segment, one extra
+                        sale can double its rate. Compare longer windows, such as quarter against quarter, and treat a
+                        split as a hint to investigate until the pattern holds.
+                    </BlogText>
                     <BlogQuote>
                         An average across mobile and desktop, paid and organic, new and returning is four different stores reported as one number.
                     </BlogQuote>
 
                     <BlogHeader id="traffic-quality">Can a traffic change lower conversion on its own?</BlogHeader>
                     <BlogText>
-                        Conversion rate has a denominator, and it is easy to change it by accident. A new campaign, a
-                        post that went around, a page that started ranking for something loosely related, or a bot
-                        filter that stopped working will all move the rate without a single customer behaving
-                        differently.
+                        Yes. Conversion rate is orders divided by visits, so extra visits from people who were never going
+                        to buy lower it even when nobody behaves differently. A new campaign, a post that got shared
+                        widely, a page ranking for a loosely related search or a bot filter that stopped working can
+                        all do it.
                     </BlogText>
                     <BlogText>
-                        Check whether sessions rose at the same time the rate fell. If they did, sort the causes in that
-                        order rather than reaching for the checkout. The store did not get worse; a larger share of the
-                        people arriving were never going to buy.
+                        Check whether sessions rose at the same time the rate fell, then check whether the number of
+                        orders fell too. If orders held steady and sessions rose, look at where the new visits came from
+                        before you touch the checkout.
                     </BlogText>
 
                     <BlogHeader id="offer">Could the offer be holding sales back?</BlogHeader>
                     <BlogText>
-                        This is the cause a technical article is least equipped to fix and most likely to skip. Price
-                        against the alternatives your buyer is actually comparing, delivery cost and timing, returns
-                        terms, and whether the product page answers the questions that stop someone buying: sizing,
-                        materials, compatibility, and what happens if it turns out to be wrong.
+                        Yes, and changing the site&apos;s technology won&apos;t fix it. Compare your price, delivery cost
+                        and timing, and returns terms with the alternatives your buyer is looking at. Then check that the
+                        product page answers what stops someone buying: sizing, materials, compatibility, and what
+                        happens if it turns out to be wrong.
                     </BlogText>
                     <BlogText>
-                        Trust belongs here too. A store a shopper has not heard of is asking a stranger for card
-                        details, and the things that answer that are unglamorous: a returns policy written in plain
-                        terms, a contact route that is not only a form, delivery expectations stated before the checkout
-                        rather than inside it, and reviews that read like people wrote them.
+                        Trust belongs here too. A shopper who hasn&apos;t heard of your store is being asked for card
+                        details by a stranger. A returns policy in plain terms, a contact route beyond a form, delivery
+                        times stated before the checkout and reviews from real customers all answer that.
                     </BlogText>
                     <BlogText>
-                        The funnel tells you whether to look here. If add-to-cart is healthy and the loss is at
-                        checkout, the offer landed and the friction is downstream. If the loss is between product view
-                        and add to cart on a page that loads quickly and whose selector responds, then the stack is not
-                        what is failing you.
+                        The funnel tells you whether to look here. If add-to-cart is healthy and the loss is at checkout,
+                        the offer is probably fine and the friction comes later. If the loss is between product view and
+                        add to cart on a page that loads quickly and whose selector responds, work on the offer before
+                        the code.
                     </BlogText>
 
                     <BlogHeader id="cart-fragments">What does wc-cart-fragments.js do to your add-to-cart?</BlogHeader>
                     <BlogText>
-                        WooCommerce keeps the mini-cart accurate with a script called <code>wc-cart-fragments.js</code>,
-                        which calls the <code>get_refreshed_fragments</code> action. Since WooCommerce 7.8 it is
-                        enqueued {spec("woocommerce-cart-fragments-default").value}, not on every page. WooCommerce made
-                        that change because the previous behaviour, in its own words, &ldquo;could severely impact the
-                        load on the server and the responsiveness of a site&rdquo;. Checked{" "}
+                        <code>wc-cart-fragments.js</code> keeps the mini-cart count accurate by requesting fresh cart
+                        contents after the page loads. When that request is slow, the count updates late and an
+                        add-to-cart click can look as if it didn&apos;t work. Since WooCommerce 7.8 the script is
+                        enqueued {spec("woocommerce-cart-fragments-default").value}. Checked{" "}
                         {asOf("woocommerce-cart-fragments-default")}.
                     </BlogText>
                     <BlogText>
-                        That history matters for diagnosis, because the old behaviour has not disappeared from real
-                        stores. The script is still pulled in wherever the Cart widget renders, whenever a third-party
-                        plugin registers it as a dependency, and whenever a theme enqueues it directly. Several popular
-                        themes hard-code the widget into their templates, so a store can still be making the request on
-                        every page without anyone having chosen that. Confirm it on your own store in the browser
-                        network panel by filtering for <code>wc-ajax</code>. On a cached site it is the one request that
-                        cannot be cached, because it carries per-visitor state.
+                        WooCommerce changed it because loading the script on every page &ldquo;could severely impact the
+                        load on the server and the responsiveness of a site&rdquo;, in{" "}
+                        <a href="https://developer.woocommerce.com/2023/06/16/best-practices-for-the-use-of-the-cart-fragments-api/" target="_blank" rel="noopener noreferrer" className={inlineLink}>its own words</a>.
+                        Your store can still make the request everywhere if a theme puts the Cart widget in its header,
+                        or a plugin loads the script itself. The response usually can&apos;t be cached for all visitors,
+                        because each shopper&apos;s cart is different.
                     </BlogText>
                     <BlogText>
-                        The symptom is specific and worth recognising: pages appear quickly, then the header cart count
-                        arrives late or briefly shows the wrong number. To a shopper who has just clicked add to cart,
-                        that reads as the click not working, and the common response is to click again. Duplicate line
-                        quantities in your orders are a signal worth checking for directly.
-                    </BlogText>
-                    <BlogText>
-                        <BlogHighlight>This is a real mechanism, not a general slowness complaint</BlogHighlight>, which
-                        is why it belongs in a conversion diagnosis rather than a performance one. Our{" "}
-                        <Link href="/blog/woocommerce-too-slow" className={inlineLink}>
-                            WooCommerce speed diagnosis guide
-                        </Link>{" "}
-                        covers how to confirm it in the network panel.
+                        Look at two things on your store. Does the header cart count arrive late, or briefly show the wrong
+                        number? And do recent orders contain quantities customers later asked you to correct? A shopper
+                        who thinks the first click failed can click again, which can produce duplicate quantities. Our
+                        WooCommerce speed guide shows{" "}
+                        <Link href="/blog/woocommerce-too-slow#add-to-cart" className={inlineLink}>how to find and time the request</Link>,
+                        so you know whether your store makes it on every page.
                     </BlogText>
 
                     <BlogHeader id="variable-products">Do WooCommerce variable products convert worse than simple ones?</BlogHeader>
                     <BlogText>
-                        WooCommerce changes how it loads a variable product at a specific point, and the number is worth
-                        knowing: {spec("woocommerce-variation-ajax-threshold").value} variations. At or below that,
-                        every variation is preloaded into the page as JSON so the selector can resolve price and stock
-                        instantly. Above it, the page ships without them and the selector fetches over AJAX instead.
-                        Checked {asOf("woocommerce-variation-ajax-threshold")}.
+                        They can, when the option selector is slow to respond. WooCommerce changes how it loads variations at
+                        a set point: with {spec("woocommerce-variation-ajax-threshold").value} or fewer, all of them are
+                        loaded with the page. Above that, the selector asks the server each time a shopper picks a
+                        combination. Checked {asOf("woocommerce-variation-ajax-threshold")}.
                     </BlogText>
                     <BlogText>
-                        Both sides of that line have a cost, which is why the threshold exists. Below it you are paying
-                        in page weight, and a product with several attributes multiplying together reaches a large JSON
-                        payload faster than anyone expects. Above it you are paying in latency at the moment the
-                        customer picks an option.
+                        Each side has a cost. Below the threshold the page is heavier, because every variation&apos;s price
+                        and stock is written into it. Above it, the shopper waits at the moment they choose. Developers
+                        can change the number with the <code>woocommerce_ajax_variation_threshold</code> filter.
                     </BlogText>
                     <BlogText>
-                        The conversion symptom is a selector that feels unresponsive, or a price that appears a beat
-                        after the option is chosen. Compare add-to-cart rate on your simple products against your
-                        variable ones. If the gap is large, you have found the stage and the cause in a single
-                        comparison, and the fix is a product-page problem rather than a sitewide one.
+                        Compare the add-to-cart rate on your simple products with your variable ones. If variable products
+                        are far behind at similar prices, open one on a phone and time how long the price takes to
+                        appear after you choose an option. You&apos;ll know whether to work on the selector or on the
+                        product itself.
                     </BlogText>
 
                     <BlogHeader id="checkout-stack">What runs on your WooCommerce checkout while customers wait?</BlogHeader>
                     <BlogText>
-                        On Shopify the checkout is Shopify&apos;s. Since <code>checkout.liquid</code> was withdrawn,
-                        changes are made through checkout UI extensions and Functions, inside the boundaries Shopify
-                        defines, and part of that surface stays on Plus. The dated version of that story is in our{" "}
-                        <Link href="/blog/shopify-plus-still-slow" className={inlineLink}>
-                            write-up of where a Shopify Plus store can still be slow
-                        </Link>. On WooCommerce the checkout is yours. Every plugin that hooks into it is running on the
-                        page where the money is, and that is both the risk and the opportunity.
+                        Every plugin that hooks into your WooCommerce checkout can add work while the customer waits:
+                        payment gateways such as Stripe or PayPal, shipping rate calculators, tax services, address
+                        validation, fraud screening, marketing pixels and checkout field managers. The checkout is
+                        yours, so you can remove or replace any of them.
                     </BlogText>
                     <BlogText>
-                        Work through what is actually attached: payment gateways, shipping rate calculators, tax
-                        services, address validation, fraud screening, marketing pixels and any checkout field manager.
-                        Several of these call an external service while the customer waits. A shipping calculator that
-                        queries a carrier API on every address keystroke is not a slow site, it is a slow checkout, and
-                        it is invisible in a home page performance score.
+                        Several of these call an outside service during the checkout. We{" "}
+                        <Link href="/blog/woocommerce-too-slow#test-store" className={inlineLink}>measured this on a WooCommerce test store</Link>{" "}
+                        on December 7, 2026: adding a simulated carrier rate that takes 250 ms to answer raised the
+                        checkout&apos;s recalculation after a new address from 59 ms to 312 ms (median of 15 runs, on a
+                        laptop with no network delay). The outside call was most of the wait. A home page speed score
+                        never loads the checkout, so it won&apos;t show you this.
                     </BlogText>
                     <BlogText>
-                        Which checkout you are timing also matters. The Cart and Checkout blocks became the default for{" "}
-                        {spec("woocommerce-blocks-checkout-default").value}, and existing stores kept the shortcode
-                        checkout when they upgraded, so a store built before November 2023 is likely still running the
-                        older one and carrying whatever was hooked into it. Checked{" "}
-                        {asOf("woocommerce-blocks-checkout-default")}.
+                        Which checkout you have also matters. The Cart and Checkout blocks became the default for{" "}
+                        {spec("woocommerce-blocks-checkout-default").value}, released in November 2023. A store built
+                        before then may still run the older shortcode checkout, along with whatever was hooked into it.
+                        Checked {asOf("woocommerce-blocks-checkout-default")}.
                     </BlogText>
                     <BlogText>
-                        Time the checkout as a flow rather than as a page. Load, fill, submit, confirm. The number that
-                        matters is how long the customer waits after pressing the button that spends their money.
+                        Time the checkout as a flow: load, fill, submit, confirm. Record how long the customer waits after
+                        pressing the pay button, so you see the delay that a home page score hides.
                     </BlogText>
 
                     <BlogHeader id="guest-checkout">Is guest checkout switched off in your WooCommerce settings?</BlogHeader>
                     <BlogText>
-                        WooCommerce ships guest checkout {spec("woocommerce-guest-checkout-default").value}, under
-                        Settings, Accounts and Privacy, where the label reads &ldquo;Enable guest checkout
-                        (recommended)&rdquo;. That default matters for diagnosis: if yours is off, somebody or something
-                        turned it off, and it is worth finding out who and why rather than assuming it was considered.
-                        Checked {asOf("woocommerce-guest-checkout-default")}.
+                        Check WooCommerce, Settings, Accounts &amp; Privacy. Guest checkout is{" "}
+                        {spec("woocommerce-guest-checkout-default").value}, and the setting is labelled &ldquo;Enable
+                        guest checkout (recommended)&rdquo;. If yours is off, someone or something turned it off, and
+                        every new customer has to create an account before paying. Checked{" "}
+                        {asOf("woocommerce-guest-checkout-default")}.
                     </BlogText>
                     <BlogText>
-                        The related check is field count. The default classic checkout shows{" "}
-                        {spec("woocommerce-classic-checkout-fields").value} billing fields, and the block checkout shows
-                        10 and requires 8, hiding company name and making phone optional. Those counts are for the
-                        default locale, because WooCommerce overlays per-country rules that make state or postcode
-                        optional in many places. Company name and the second address line are the usual candidates for
-                        removal on a store that has never reviewed them.
+                        Then count the fields. By default the classic checkout has{" "}
+                        {spec("woocommerce-classic-checkout-fields").value} in the billing section. The block checkout
+                        shows 10 and requires 8, hiding company name and making phone optional. Some countries change
+                        which address fields are required. Company name and the second address line are the usual ones
+                        to remove, so fewer fields stand between the shopper and the pay button. Test it against your
+                        own checkout number.
                     </BlogText>
 
                     <BlogHeader id="unexpected-cost">Why does shipping cost shown late lose the order?</BlogHeader>
                     <BlogText>
-                        Shipping and tax appearing for the first time at the last step is one of the most reliable ways
-                        to lose an order, and it has nothing to do with your stack. Worth knowing before you go looking:
-                        WooCommerce ships the setting that hides shipping cost until an address is entered{" "}
-                        {spec("woocommerce-shipping-cost-requires-address-default").value}. Checked{" "}
-                        {asOf("woocommerce-shipping-cost-requires-address-default")}. So on a store where the price
-                        arrives late, that is usually a decision someone made, a shipping plugin&apos;s behaviour, or a
-                        rate that genuinely cannot be calculated earlier, rather than a WooCommerce default doing it to
-                        you.
+                        The shopper decided to buy at one price and is asked to pay another. When shipping or tax first
+                        appears at the last step, some people leave to compare, and a faster page won&apos;t bring them
+                        back. Show the delivery cost, or an honest range, on the product page or in the cart.
                     </BlogText>
                     <BlogText>
-                        This is worth naming in a technical article because it is frequently misdiagnosed as one. A
-                        store that rebuilt its front end and saw no change often had this problem the whole time.
+                        WooCommerce isn&apos;t hiding it by default. The setting &ldquo;Hide shipping costs until an address
+                        is entered&rdquo; is {spec("woocommerce-shipping-cost-requires-address-default").value}. Checked{" "}
+                        {asOf("woocommerce-shipping-cost-requires-address-default")}. If your price arrives late, look
+                        for a setting someone changed, a shipping plugin, or a rate that needs the full address to
+                        calculate.
+                    </BlogText>
+                    <BlogText>
+                        Rebuilding the front end won&apos;t fix a late shipping price, so rule this out before you pay for
+                        one.
                     </BlogText>
 
                     <BlogHeader id="wp-admin">Does a slow wp-admin affect your conversion rate?</BlogHeader>
@@ -451,16 +442,15 @@ export default function WooCommerceLowConversionRatePage() {
 
                     <BlogHeader id="speed-limits">How much can site speed actually explain?</BlogHeader>
                     <BlogText>
-                        Speed explains the stages where waiting is the mechanism. A product page that takes several
-                        seconds to become interactive can lose someone before they finish choosing a variation, and a
-                        checkout that stalls after the pay button can lose an order that had already been won. It
-                        explains very little at the stages where the decision is about price, delivery, trust, or
-                        whether the product is the right one.
+                        Speed explains the funnel stages where the shopper is waiting: a product page that is slow to
+                        respond, a cart that updates late, a checkout that stalls after the pay button. It explains
+                        very little where the decision is about price, delivery, trust or whether the product is the
+                        right one.
                     </BlogText>
                     <BlogText>
                         That boundary is the useful part. If your loss is between product view and add to cart on a page
-                        that already loads quickly, more performance work will not move it, and performance work is
-                        still worth doing on its own merits.
+                        that already loads quickly, more performance work is unlikely to move it. Put the money into
+                        the offer or the product page.
                     </BlogText>
                     <BlogText>
                         <BlogHighlight>
@@ -485,10 +475,10 @@ export default function WooCommerceLowConversionRatePage() {
 
                     <BlogHeader id="what-its-worth">What is a conversion fix actually worth?</BlogHeader>
                     <BlogText>
-                        State it as a scenario with its assumptions visible: at your current sessions and average
-                        order value, a change of X points at this stage would be worth Y per month, IF the change holds
-                        and nothing else moves. That is the honest answer to what a fix is worth, and it is the only
-                        form of the answer that survives contact with a month of real data.
+                        A conversion fix is worth the extra orders it brings multiplied by what you keep from each one,
+                        and you only know the first number after you test. Before that, state it as a scenario: at your
+                        current sessions and average order value, a change of X points at this stage would be worth Y
+                        per month, IF the change holds and nothing else moves.
                     </BlogText>
                     <BlogText>
                         Write the IF down and keep it attached to the number. The moment it is dropped, a conditional
@@ -498,32 +488,29 @@ export default function WooCommerceLowConversionRatePage() {
 
                     <BlogHeader id="repair-or-rebuild">Should you repair the WooCommerce store or rebuild it?</BlogHeader>
                     <BlogText>
-                        Most stores should repair. If the diagnosis lands on a single plugin, a shipping call, a
-                        checkout field or cart fragments, that is a fix measured in hours and it does not need a new
-                        platform.
+                        Most stores should repair first. If the diagnosis lands on a single plugin, a shipping call, a
+                        checkout field or cart fragments, that is usually a small, contained fix and it doesn&apos;t need
+                        a new platform. We quote repairs like that to their own scope.
                     </BlogText>
                     <BlogText>
-                        The case for a rebuild is different and it is rarely about speed alone: it is when the plugin
-                        stack has become the product, when nobody is willing to update anything because something breaks
-                        each time, or when the checkout has enough third-party code in it that no one can say what runs
-                        during a purchase. That is a maintainability problem showing up as a conversion problem, and
-                        more optimisation does not resolve it.
+                        A rebuild makes sense when the store has become hard to maintain: nobody is willing to update
+                        anything because something breaks each time, or the checkout has enough third-party code in it
+                        that no one can say what runs during a purchase. In that case every conversion fix is slow and
+                        risky, and tuning one more plugin won&apos;t change that.
                     </BlogText>
-
                     <BlogQuote>
                         A maintainability problem and a conversion problem look identical from the dashboard, and only one of them is fixed by a rebuild.
                     </BlogQuote>
                     <BlogText>
-                        If you are weighing that, our{" "}
-                        <Link href="/services/woocommerce" className={inlineLink}>
-                            WooCommerce migration service
-                        </Link>{" "}
-                        starts with the assessment rather than the rebuild, and several of our guides exist to talk
-                        people out of a migration they do not need. The{" "}
+                        If you&apos;re weighing the two, the{" "}
                         <Link href="/blog/woocommerce-vs-custom-website" className={inlineLink}>
                             WooCommerce versus custom build comparison
                         </Link>{" "}
-                        sets out where each one genuinely wins.
+                        covers when staying is the better choice. Our{" "}
+                        <Link href="/services/woocommerce" className={inlineLink}>
+                            WooCommerce service
+                        </Link>{" "}
+                        starts with an assessment, so you find out which one you need before you pay for either.
                     </BlogText>
 
                     <BlogHeader id="what-to-ask">What should you ask before accepting a conversion quote?</BlogHeader>
@@ -545,12 +532,14 @@ export default function WooCommerceLowConversionRatePage() {
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Want the diagnosis before the quote?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Our{" "}
+                            Run the{" "}
                             <Link href="/free-audit" className="font-semibold text-orange-300 underline underline-offset-4">
-                                free technical audit
+                                free website audit
                             </Link>{" "}
-                            scans a URL and reports what it finds, with no signup and nothing invented to sell you
-                            something. If the answer turns out to be your offer rather than your stack, we will say so.
+                            on a product page for a report on screen, or ask us there for a written review of up to
+                            three public pages, with up to three prioritized recommendations by email within 24 hours.
+                            If the cause looks like your offer and not your store&apos;s code, we&apos;ll tell you.
+                            Repairs are quoted to their own scope.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             {/* 8 Oct 2026: said 30-minute. The only Cal.com event this button opens (pandagen/discovery) is 15 minutes. */}

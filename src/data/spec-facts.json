@@ -449,7 +449,7 @@
       "label": "Cart fragments script enqueueing",
       "value": "only on views that render the Cart widget",
       "qualifier": "Changed in WooCommerce 7.8. Before that release the script was enqueued on every page load. Third-party code that registers wc-cart-fragments as a dependency, or enqueues it explicitly, still pulls it in",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "source": "https://developer.woocommerce.com/2023/06/16/best-practices-for-the-use-of-the-cart-fragments-api/"
     },
     "woocommerce-variation-ajax-threshold": {
@@ -457,7 +457,7 @@
       "label": "Variation preload threshold",
       "value": "30",
       "qualifier": "A product with 30 or fewer variations has all of them preloaded into the page as JSON; 31 or more falls back to AJAX. Filterable via woocommerce_ajax_variation_threshold",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "source": "https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/wc-template-functions.php"
     },
     "woocommerce-guest-checkout-default": {
@@ -465,7 +465,7 @@
       "label": "Guest checkout default",
       "value": "enabled on a fresh install",
       "qualifier": "woocommerce_enable_guest_checkout defaults to yes. The admin label reads Enable guest checkout (recommended), under WooCommerce, Settings, Accounts and Privacy",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "source": "https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/admin/settings/class-wc-settings-accounts.php"
     },
     "woocommerce-classic-checkout-fields": {
@@ -473,7 +473,7 @@
       "label": "Default billing fields on the classic checkout",
       "value": "11 shown, 9 required",
       "qualifier": "Default locale only. Per-country overrides make state or postcode optional in many countries. The block checkout shows 10 and requires 8, hiding company name and making phone optional",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "source": "https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/class-wc-countries.php"
     },
     "woocommerce-shipping-cost-requires-address-default": {
@@ -481,7 +481,7 @@
       "label": "Hide shipping costs until an address is entered",
       "value": "off by default",
       "qualifier": "woocommerce_shipping_cost_requires_address defaults to no, so a fresh store is not hiding shipping cost by configuration. If your customers meet the price late, something else put it there",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "source": "https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/admin/settings/class-wc-settings-shipping.php"
     },
     "woocommerce-blocks-checkout-default": {
@@ -489,7 +489,7 @@
       "label": "Cart and Checkout blocks as the default experience",
       "value": "new installs from WooCommerce 8.3",
       "qualifier": "Existing stores keep the shortcode checkout when they upgrade, so a store built before November 2023 is likely still running it",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "reviewDays": 365,
       "source": "https://developer.woocommerce.com/2023/08/18/cart-and-checkout-blocks-becoming-the-default-experience/"
     },
@@ -506,7 +506,7 @@
       "label": "Returning against new visitor conversion",
       "value": "2.9% against 1.7%",
       "qualifier": "From 99 billion sessions across 6,000+ sites, Q4 2024 to Q4 2025, published March 2026. Contentsquare publishes no single overall ecommerce conversion figure",
-      "verifiedAt": "2026-10-08",
+      "verifiedAt": "2026-12-22",
       "source": "https://contentsquare.com/guides/digital-experience-benchmark/conversions/"
     },
     "wp-saml-cve-15981": {
@@ -959,20 +959,20 @@
       "reviewDays": 60,
       "source": "https://github.com/pricing"
     },
-    "irp-conversion-rate-aug-2026": {
+    "irp-conversion-rate-nov-2026": {
       "vendor": "IRP Commerce",
-      "label": "All Ecommerce Markets conversion rate, August 2026",
-      "value": "2.23%",
-      "qualifier": "Transactions divided by sessions, calculated from live trading data on IRP's own platform. B2C only, Great Britain, Northern Ireland and Ireland. Merchant count is withheld for confidentiality. This is not a global average and does not describe your store. IRP revises published months, so re-read before quoting: July 2026 read 2.22% on 25 August 2026 and 2.26% on 13 September and 8 October 2026",
-      "verifiedAt": "2026-10-08",
+      "label": "All Ecommerce Markets conversion rate, November 2026",
+      "value": "2.12%",
+      "qualifier": "Transactions divided by sessions, calculated from live trading data on IRP's own platform. B2C only, Great Britain, Northern Ireland and Ireland. Merchant count is withheld for confidentiality. Not a global average. IRP's 2026 monthly series read on 22 December 2026: Aug 2.23, Sep 1.97, Oct 1.83, Nov 2.12. IRP revises published months, so re-read before quoting",
+      "verifiedAt": "2026-12-22",
       "source": "https://www.irpcommerce.com/en/gb/ecommercemarketdata.aspx"
     },
-    "irp-conversion-spread-aug-2026": {
+    "irp-conversion-spread-nov-2026": {
       "vendor": "IRP Commerce",
-      "label": "Sector spread within a single month, August 2026",
-      "value": "0.57% to 5.81%",
-      "qualifier": "Baby and Child at the low end, Arts and Crafts at the high end. Same month, same platform, same definition, a 10.2x range",
-      "verifiedAt": "2026-10-08",
+      "label": "Sector spread within a single month, November 2026",
+      "value": "0.19% to 5.80%",
+      "qualifier": "Cycling and Bike Accessories at the low end, Pottery Supplies at the high end, read from all 19 sector pages linked from the market data page. Same month, same platform, same definition. A sector's sample size is not published",
+      "verifiedAt": "2026-12-22",
       "source": "https://www.irpcommerce.com/en/gb/ecommercemarketdata.aspx"
     },
     "siteground-startup-intro": {

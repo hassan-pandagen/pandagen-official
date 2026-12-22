@@ -71,7 +71,7 @@ Order: real search volume first (seodata US, 18 Dec), then Search Console impres
 11. [x] gohighlevel-vs-wordpress (88 / 0)
 12. [x] lovable-site-not-showing-on-google (76 / 0)
 13. [x] wordpress-migration-cost (58 / 0) (tothbot review applied 22 Dec, title frozen)
-14. [ ] woocommerce-low-conversion-rate (54 / 0)
+14. [x] woocommerce-low-conversion-rate (54 / 0)
 15. [ ] how-to-speed-up-your-website (51 / 0)
 16. [ ] what-is-llms-txt (41 / 0)
 17. [ ] google-universal-commerce-protocol-what-it-means-for-your-store (38 / 0)
