@@ -189,7 +189,7 @@ export default function MetaAdTrackingGuide() {
                             Meta Ad Tracking Not Working? <span className="italic text-cognac">Find Where Your Sales Go Missing</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Your ads may be fine. Meta often misses sales because a customer declined tracking, an ad blocker stopped the Pixel (Meta&apos;s tracking code on your site), or your checkout page no longer runs that code. You can&apos;t bring back the customers who declined, and you shouldn&apos;t try. You can fix most of the technical causes. Find yours in the list below, then run the 30-minute test.
+                            Your ads may be fine. Meta can miss sales because a customer declined tracking, an ad blocker stopped the Pixel (Meta&apos;s tracking code on your site), or your checkout page no longer runs that code. You can&apos;t bring back the customers who declined, and you shouldn&apos;t try. You can fix most of the technical causes. Find yours in the list below, then run the 30-minute test.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Shopify, WebKit, Apple and Meta pages read on December 23, 2026.
@@ -219,7 +219,7 @@ export default function MetaAdTrackingGuide() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">The customer declined tracking</th><td className="p-4 align-top">No, and you shouldn&apos;t try</td><td className="p-4 align-top">Expect Meta to show fewer sales than your store</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">An ad blocker stopped the Pixel</th><td className="p-4 align-top">Usually</td><td className="p-4 align-top"><a href="#server" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Send the sale from your server too</a></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Safari cleared its stored data before the customer came back</th><td className="p-4 align-top">Partly</td><td className="p-4 align-top"><a href="#server" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Send the sale from your server too</a></td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Your thank-you page stopped running the tracking script</th><td className="p-4 align-top">Yes</td><td className="p-4 align-top"><a href="#shopify" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Use Shopify&apos;s own Facebook and Instagram connection</a></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">The page customers see after paying (the thank-you or order status page) no longer runs the tracking script</th><td className="p-4 align-top">Yes</td><td className="p-4 align-top"><a href="#shopify" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Use Shopify&apos;s own Facebook and Instagram connection</a></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">The wrong Pixel, or two Pixels at once</th><td className="p-4 align-top">Yes</td><td className="p-4 align-top"><a href="#test" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Run the 30-minute test</a></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">The same sale is sent twice</th><td className="p-4 align-top">Yes</td><td className="p-4 align-top"><a href="#double-counting" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Give both copies the same ID</a></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Meta received the sale but credited it elsewhere</th><td className="p-4 align-top">It isn&apos;t a fault</td><td className="p-4 align-top"><a href="#compare" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Compare the same dates and rules</a></td></tr>
@@ -254,7 +254,7 @@ export default function MetaAdTrackingGuide() {
                         <li>Check that a Purchase appears with the right amount and currency.</li>
                         <li>If it appears twice, once from the browser and once from the server, check that both carry the same event ID, a reference number that tells Meta they&apos;re one sale.</li>
                         <li>Place another order with cookies declined. Your tracking should respect that choice.</li>
-                        <li>Refund every test order, and remove any test code. Use a cheap product, because your payment provider may keep its card fee on a refund.</li>
+                        <li>Refund every test order. Use a cheap product, because your payment provider may keep its card fee on a refund.</li>
                     </ol>
                     <BlogText>
                         <strong>If nothing appears,</strong> the usual causes are the wrong Pixel ID, a cookie choice, an ad blocker or an error in the page&apos;s code. Try again in another browser before you change anything.
@@ -284,7 +284,7 @@ export default function MetaAdTrackingGuide() {
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Use Shopify&apos;s own Facebook and Instagram connection instead of pasted code.</li>
-                        <li>Check its data-sharing setting.</li>
+                        <li>Open its settings and check that sales data is being shared with Meta.</li>
                         <li>Remove any old Pixel code from your theme, so sales aren&apos;t counted twice.</li>
                         <li>Run the test above.</li>
                     </ol>
@@ -298,7 +298,7 @@ export default function MetaAdTrackingGuide() {
                     </BlogText>
                     <h3 id="double-counting" className="mt-8 mb-3 text-xl font-bold text-charcoal">How to stop double counting</h3>
                     <BlogText>
-                        When the browser and the server both report a sale, Meta needs to know it&apos;s one sale. Both copies must carry <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">the same event name and the same event ID</a>. Use a new ID for every purchase.
+                        When the browser and the server both report a sale, Meta needs to know it&apos;s one sale. Both copies must carry <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">the same event name and the same event ID</a>, which works like a reference number for the sale. Use a new ID for every purchase.
                     </BlogText>
                     <h3 id="restricted" className="mt-8 mb-3 text-xl font-bold text-charcoal">Health and finance advertisers</h3>
                     <BlogText>

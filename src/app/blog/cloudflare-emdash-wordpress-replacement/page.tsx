@@ -230,7 +230,7 @@ export default function CloudflareEmDashPage() {
                         </h1>
 
                         <p className="mb-6 text-xl leading-relaxed text-stone-600">
-                            For most small businesses, not yet. If you use a page builder or a bought theme, stay on WordPress. EmDash is Cloudflare&apos;s free, open-source alternative to WordPress. The core is stable and worth a trial if you have a developer who works in Astro, but it has no page builder, no themes to switch between and far fewer plugins ({v("emdash-registry-plugin-count")} on 23 December 2026). We moved a WordPress test site into it: the posts and images arrived, but <a href="#import-test" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the comments and menus didn&apos;t</a>.
+                            For most small businesses, not yet. If you use a page builder or a bought theme, stay on WordPress. EmDash is Cloudflare&apos;s free, open-source alternative to WordPress. The core is stable and worth a trial if you have a developer who works in Astro, but it has no page builder, no themes to switch between and far fewer plugins ({v("emdash-registry-plugin-count")} on 23 December 2026). We converted WordPress&apos;s own test file into it: the posts and images arrived, but <a href="#import-test" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the comments and menus didn&apos;t</a>.
                         </p>
 
                         <BlogAuthor
@@ -270,9 +270,9 @@ export default function CloudflareEmDashPage() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">Updates</th><td className="p-4 align-top">Core security releases can install themselves; you or your host update plugins</td><td className="p-4 align-top">A developer updates the project and publishes it again</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Plugins</th><td className="p-4 align-top">A very large directory</td><td className="p-4 align-top">{v("emdash-registry-plugin-count")} in its registry on 23 December 2026</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">What a plugin can touch</th><td className="p-4 align-top">Usually the whole site</td><td className="p-4 align-top">Only what it asks for and you approve</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Hosting</th><td className="p-4 align-top">Almost any web host</td><td className="p-4 align-top">Cloudflare, or your own server running Node.js, a common way to run web software</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Hosting</th><td className="p-4 align-top">Almost any web host</td><td className="p-4 align-top">Cloudflare, or your own server running Node.js, software your developer or host sets up</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Finding help</th><td className="p-4 align-top">Many developers and agencies know it</td><td className="p-4 align-top">It reached version 1.0 in 2026, so experience is limited</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Software cost</th><td className="p-4 align-top">Free</td><td className="p-4 align-top">Free to use and change (MIT licence)</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Software cost</th><td className="p-4 align-top">Free</td><td className="p-4 align-top">Free to use and change, under a standard open licence (MIT)</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Main risk</th><td className="p-4 align-top">Plugins that nobody updates</td><td className="p-4 align-top">A young project with few people to call</td></tr>
                             </tbody>
                         </table>
@@ -360,10 +360,10 @@ export default function CloudflareEmDashPage() {
                                     <tr><td className="p-3 font-bold">Scheduled post</td><td className="p-3">1</td><td className="p-3">1, still scheduled for its date (January 1, 2030, so still in the future, as the docs require)</td></tr>
                                     <tr><td className="p-3 font-bold">Comments</td><td className="p-3">33</td><td className="p-3">0</td></tr>
                                     <tr><td className="p-3 font-bold">Menu items</td><td className="p-3">70</td><td className="p-3">0 (menus are off in the default settings)</td></tr>
-                                    <tr><td className="p-3 font-bold">Pages nested under a parent</td><td className="p-3">13</td><td className="p-3">0 kept their nesting: /level-1/level-2/level-3/ became /pages/level-3</td></tr>
+                                    <tr><td className="p-3 font-bold">Pages that sat under another page</td><td className="p-3">13</td><td className="p-3">0 kept their nesting: /level-1/level-2/level-3/ became /pages/level-3</td></tr>
                                     <tr><td className="p-3 font-bold">Password-protected post</td><td className="p-3">1</td><td className="p-3">Became a draft; EmDash has no per-post passwords</td></tr>
                                     <tr><td className="p-3 font-bold">Sticky post</td><td className="p-3">1</td><td className="p-3">No longer marked sticky</td></tr>
-                                    <tr><td className="p-3 font-bold">Content blocks</td><td className="p-3">1,022</td><td className="p-3">936 as EmDash blocks, 86 kept as raw HTML</td></tr>
+                                    <tr><td className="p-3 font-bold">Content blocks</td><td className="p-3">1,022</td><td className="p-3">936 as EmDash blocks, 86 left as plain code (HTML) that someone must check by hand</td></tr>
                                     <tr><td className="p-3 font-bold">Links and images pointing at the old WordPress address</td><td className="p-3"></td><td className="p-3">193 left in the content</td></tr>
                                 </tbody>
                             </table>
@@ -427,7 +427,7 @@ export default function CloudflareEmDashPage() {
                                     The registry figures for 4 October and 23 December come from its listing page; 8 December is our count of its search results, so it may not match the others exactly.
                                 </caption>
                                 <thead className="bg-stone-100 text-charcoal">
-                                    <tr><th className="p-3">Read on</th><th className="p-3">Latest release</th><th className="p-3">GitHub stars</th><th className="p-3">Forks</th><th className="p-3">Open issues and PRs</th><th className="p-3">npm downloads, 30 days</th><th className="p-3">Registry plugins</th></tr>
+                                    <tr><th className="p-3">Read on</th><th className="p-3">Latest release</th><th className="p-3">GitHub stars</th><th className="p-3">Forks</th><th className="p-3">Reported problems and code changes waiting</th><th className="p-3">Developer downloads (npm), 30 days</th><th className="p-3">Registry plugins</th></tr>
                                 </thead>
                                 <tbody className="divide-y divide-stone-200 text-stone-700">
                                     <tr><td className="p-3 font-bold">4 Oct 2026</td><td className="p-3">1.0.1</td><td className="p-3">13,326</td><td className="p-3">1,259</td><td className="p-3">365</td><td className="p-3">151,593 (to 1 Oct)</td><td className="p-3">38</td></tr>
@@ -439,10 +439,10 @@ export default function CloudflareEmDashPage() {
 
                     <BlogHeader id="nextjs">Does EmDash work with Next.js?</BlogHeader>
                     <BlogText>
-                        No. EmDash runs inside an Astro site, so the admin and the website are one app. You can&apos;t point a Next.js site at it. We found no Next.js support in its documentation on 4 October 2026, or in its release notes when we checked up to 1.7.1 on 8 December.
+                        No. EmDash runs inside an Astro site, so the admin and the website are one app. You can&apos;t point a Next.js site at it. We found no Next.js support in its documentation on 4 October 2026, or in its release notes up to 1.8.0, checked on 23 December.
                     </BlogText>
                     <BlogText>
-                        Cloudflare&apos;s other release that week, <a href="https://blog.cloudflare.com/vinext-nextjs-on-vite/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Vinext</a>, runs existing Next.js sites on more hosts. It isn&apos;t a content system. If you want Next.js with an editor for your team, use a separate one, as in <Link href="/blog/nextjs-sanity-stack" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our Next.js and Sanity guide</Link>.
+                        Cloudflare also makes <a href="https://blog.cloudflare.com/vinext-nextjs-on-vite/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Vinext</a>, which runs existing Next.js sites on more hosts. It isn&apos;t a content system. If you want Next.js with an editor for your team, use a separate one, as in <Link href="/blog/nextjs-sanity-stack" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our Next.js and Sanity guide</Link>.
                     </BlogText>
 
                     <BlogHeader id="lock-in">Are you locked in to Cloudflare?</BlogHeader>

@@ -220,17 +220,17 @@ export default function WordPressAiSecurityRiskPage() {
                                 <tr><th scope="col" className="p-4">Type of flaw</th><th scope="col" className="p-4">How many</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold">No proper check on who may do something</th><td className="p-4 align-top">7</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Attackers could add harmful scripts to pages</th><td className="p-4 align-top">5</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">The plugin didn&apos;t check whether the person was allowed</th><td className="p-4 align-top">7</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Attackers could slip harmful code into your pages</th><td className="p-4 align-top">5</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Tricking a logged-in user into an action (the most severe, scored 8.8 out of 10, fixed in 3.8.9)</th><td className="p-4 align-top">1</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Reaching files outside the allowed folder</th><td className="p-4 align-top">1</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Uploading files that should be blocked</th><td className="p-4 align-top">1</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Letting someone see information in the site&apos;s AI account</th><td className="p-4 align-top">1</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Exposing files in the site&apos;s AI account, which an editor could read or delete</th><td className="p-4 align-top">1</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        The newest, <a href="https://www.cve.org/CVERecord?id=CVE-2026-141386" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CVE-2026-141386</a>, let anyone with an editor login read and delete files in the site&apos;s OpenAI account. That&apos;s a good reason to give the website its own AI key.
+                        The newest, <a href="https://www.cve.org/CVERecord?id=CVE-2026-141386" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CVE-2026-141386</a>, let any user with the Editor role read and delete files in the site&apos;s OpenAI account. That&apos;s a good reason to give the website its own AI key.
                     </BlogText>
                     <BlogText>
                         Researchers found these flaws and the makers fixed them. They aren&apos;t a count of hacked sites. The list and the script that counts it are in <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/ai-engine-advisories-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac underline">our public dataset</a>.
@@ -272,14 +272,14 @@ export default function WordPressAiSecurityRiskPage() {
                                 <tr>
                                     <td className="p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-0746" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-0746</a></td>
                                     <td className="p-4">3.3.2 and earlier</td>
-                                    <td className="p-4">A subscriber login, the plugin&apos;s Public API switched on, and a server setting your host controls (allow_url_fopen)</td>
+                                    <td className="p-4">A basic subscriber login, the plugin&apos;s Public API switched on, and one server setting your host controls (allow_url_fopen)</td>
                                     <td className="p-4">Update to 3.3.3 or later</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        When the first of these was reported, headlines said 100,000 sites were affected. That was the number of sites with the plugin installed. <a href="https://www.wordfence.com/blog/2025/11/100000-wordpress-sites-affected-by-privilege-escalation-vulnerability-in-ai-engine-wordpress-plugin/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Wordfence&apos;s report</a> said the serious risk was only to sites with the No-Auth URL setting on.
+                        When the first of these was reported, headlines said 100,000 sites were affected. That was the number of sites with the plugin installed at the time. <a href="https://www.wordfence.com/blog/2025/11/100000-wordpress-sites-affected-by-privilege-escalation-vulnerability-in-ai-engine-wordpress-plugin/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Wordfence&apos;s report</a> said the serious risk was only to sites with the No-Auth URL setting on.
                     </BlogText>
 
                     <BlogHeader id="security-plugin">Do you need an AI security plugin?</BlogHeader>
@@ -306,7 +306,7 @@ export default function WordPressAiSecurityRiskPage() {
                         Yes. A visitor can type instructions into the chat box, or hide them in a file or a web page the AI reads. The AI may follow them. This is called <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">prompt injection</a>.
                     </BlogText>
                     <BlogText>
-                        Telling the AI &quot;don&apos;t do that&quot; isn&apos;t enough protection. The website itself has to refuse. WordPress&apos;s <a href="https://developer.wordpress.org/news/2026/02/from-abilities-to-ai-agents-introducing-the-wordpress-mcp-adapter/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">guide to its MCP adapter</a> shows developers how to add a permission check to each action. So never give a public chatbot access you wouldn&apos;t give the visitor.
+                        Telling the AI &quot;don&apos;t do that&quot; isn&apos;t enough protection. The website itself has to refuse. WordPress&apos;s <a href="https://developer.wordpress.org/news/2026/02/from-abilities-to-ai-agents-introducing-the-wordpress-mcp-adapter/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">guide to its MCP adapter</a> shows developers how to make each action ask whether this person is allowed. So never give a public chatbot access you wouldn&apos;t give the visitor.
                     </BlogText>
 
                     <BlogHeader id="incident">What to do if you think you&apos;ve been hacked</BlogHeader>

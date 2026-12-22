@@ -210,7 +210,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Someone fills in the form on your new site.</li>
                         <li>A small program behind your website checks the details and blocks spam.</li>
-                        <li>The server sends the lead to HighLevel using a private access token.</li>
+                        <li>The server sends the lead to HighLevel using a private access token, which works like a password for the connection.</li>
                         <li>HighLevel creates or updates the contact, and your workflow starts.</li>
                     </ol>
                     <BlogText>
@@ -240,7 +240,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                                 <tr><th className="p-4">Test</th><th className="p-4">Runs</th><th className="p-4">Result</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Lead saved through the API</td><td className="p-4">60</td><td className="p-4">Median 0.73 s, slowest 2.0 s</td></tr>
+                                <tr><td className="p-4 font-bold">Lead saved through a direct connection (the API)</td><td className="p-4">60</td><td className="p-4">Median 0.73 s, slowest 2.0 s</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow adds a tag</td><td className="p-4">60</td><td className="p-4">Median 2.8 s, slowest 8.3 s</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow updates a contact field</td><td className="p-4">60</td><td className="p-4">Median 4.2 s; one run took 115 s</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow creates the deal (HighLevel calls it an opportunity)</td><td className="p-4">60</td><td className="p-4">Median 6.8 s; one run took 119 s</td></tr>
@@ -253,7 +253,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                                 <tr><td className="p-4 font-bold">Invalid email, or no email and no phone</td><td className="p-4">10</td><td className="p-4">Rejected every time (errors 422 and 400); a 300-character first name was accepted in full</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow wait step of 5 minutes</td><td className="p-4">59 of 60</td><td className="p-4">Median 303 s, never early, latest 347 s (one call was lost while we restarted our test server)</td></tr>
                                 <tr><td className="p-4 font-bold">Workflow wait step of 1 hour</td><td className="p-4">60</td><td className="p-4">Median 3,603 s, never early, latest 3,606 s</td></tr>
-                                <tr><td className="p-4 font-bold">Workflow webhook (an automatic message to another system) to a server that returns an error</td><td className="p-4">10</td><td className="p-4">5 attempts, at about 0 s, 5, 15, 30 and 50 minutes, then no more</td></tr>
+                                <tr><td className="p-4 font-bold">Workflow message (a webhook) sent to a system that refused it</td><td className="p-4">10</td><td className="p-4">5 attempts, at about 0 s, 5, 15, 30 and 50 minutes, then no more</td></tr>
                                 <tr><td className="p-4 font-bold">Two bookings for the same calendar slot at the same moment</td><td className="p-4">60 pairs</td><td className="p-4">Exactly one accepted every time (one confirmation webhook was lost in the same restart)</td></tr>
                             </tbody>
                         </table>
@@ -272,7 +272,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
 
                     <BlogHeader id="calendars">Can you keep using HighLevel calendars?</BlogHeader>
                     <BlogText>
-                        Yes. Embed HighLevel&apos;s calendar in the new page, and time zones, cancellations and double bookings stay HighLevel&apos;s job. Double bookings held in our test; we didn&apos;t test the other two. A custom booking screen can look better, but then you have to look after all of that. We&apos;d use the embed for most businesses. Check how it looks on a phone first.
+                        Yes. Embed HighLevel&apos;s calendar in the new page, and HighLevel looks after time zones, cancellations and double bookings. Double bookings held in our test; we didn&apos;t test the other two. A custom booking screen can look better, but then you have to look after all of that. We&apos;d use the embed for most businesses. Check how it looks on a phone first.
                     </BlogText>
 
                     <BlogHeader id="what-breaks">What can break after launch?</BlogHeader>
@@ -283,7 +283,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         <li><strong>HighLevel is briefly unavailable.</strong> The site should save the lead, try again and alert someone.</li>
                         <li><strong>An access token expires or is deleted.</strong> Have someone send a test lead every week.</li>
                         <li><strong>Too many requests at once.</strong> The <a href="https://marketplace.gohighlevel.com/docs/other/rate-limits" target="_blank" rel="noopener noreferrer" className="text-cognac underline">default limit</a> is 100 requests every 10 seconds, but it can be lower. Our trial account&apos;s was 25 requests in the same time.</li>
-                        <li><strong>Messages from HighLevel are rejected.</strong> If HighLevel sends updates back to your site, it stamps each one so your site knows it&apos;s real. HighLevel&apos;s guide says <a href="https://marketplace.gohighlevel.com/docs/webhook/WebhookIntegrationGuide/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">the key behind that stamp changes on December 21, 2026</a>, and we read that page on December 23. If those updates stopped that day, ask your developer to add the new key.</li>
+                        <li><strong>Messages from HighLevel are rejected.</strong> If HighLevel sends updates back to your site, it stamps each one so your site knows it&apos;s real. HighLevel&apos;s guide says <a href="https://marketplace.gohighlevel.com/docs/webhook/WebhookIntegrationGuide/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">the key behind that stamp changed on December 21, 2026</a>. If those updates stopped that day, ask your developer to add the new key.</li>
                         <li><strong>Your server is down when an update arrives.</strong> <a href="https://marketplace.gohighlevel.com/docs/webhook/WebhookIntegrationGuide/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel retries</a> app updates up to 12 times. In our test, an update sent by a workflow was tried 5 times over about 50 minutes, then dropped.</li>
                     </ul>
                     <BlogText>
@@ -308,7 +308,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                         <li>Check real leads every day for the first two weeks.</li>
                     </ol>
                     <BlogText>
-                        Keep the old HighLevel pages until you&apos;re sure. Then going back means pointing the domain at them again and removing the new redirects.
+                        Keep the old HighLevel pages for at least a month after launch. While you have them, going back means pointing the domain at them again and removing the new redirects.
                     </BlogText>
 
                     <BlogHeader id="cost">What does it cost?</BlogHeader>

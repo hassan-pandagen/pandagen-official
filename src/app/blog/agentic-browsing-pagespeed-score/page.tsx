@@ -195,7 +195,7 @@ export default function AgenticBrowsingPage() {
 
                     <BlogHeader id="the-three-checks">Which three checks make up the score?</BlogHeader>
                     <BlogText>
-                        Usually the accessibility tree, layout shift and llms.txt. Lighthouse has seven checks in this category, but it skips any that don&apos;t apply to your page, and skipped checks don&apos;t count for or against you. So one site can show 1 of 2 and another 3 of 4, and both are normal.
+                        The three main ones are the accessibility tree, layout shift and llms.txt, though many sites are scored on only two. Lighthouse has seven checks in this category, and it skips any that don&apos;t apply to your page, and skipped checks don&apos;t count for or against you. So one site can show 1 of 2 and another 3 of 4, and both are normal.
                     </BlogText>
 
                     <div className="overflow-x-auto">
@@ -257,7 +257,7 @@ export default function AgenticBrowsingPage() {
                         Only 12 of the 30 passed everything they were scored on. Half the sites had two checks that applied, ten had three and five had four.
                     </BlogText>
                     <BlogText>
-                        We ran the same 30 sites on 30 November (Lighthouse 13.6.0). If yours fails on a builder, ask the builder&apos;s support whether you can edit the control before you pay for a rebuild. Every accessibility result was the same. Layout shift changed on five sites, so run that one more than once before you act on it.
+                        We ran the same 30 sites on 30 November (Lighthouse 13.6.0). Every accessibility result was the same. Layout shift changed on five sites, so run that one more than once before you act on it. If your site is on a builder and fails, ask the builder&apos;s support whether you can edit the control before you pay for a rebuild.
                     </BlogText>
                     <BlogText>
                         Correction, 23 December 2026: our November table counted near-perfect layout shift scores as failures. It said 9 sites failed. By Lighthouse&apos;s own pass mark it was 4.
@@ -296,10 +296,10 @@ export default function AgenticBrowsingPage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-600">
-                                <tr className="border-b border-stone-200"><td className="p-3">Accessibility tree fails on button-name or link-name</td><td className="p-3">Icon buttons or links with no text</td><td className="p-3">Add visible text or an aria-label</td><td className="p-3">Re-run, then inspect the element in the DevTools Accessibility pane</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3">Accessibility tree fails on button-name or link-name</td><td className="p-3">Icon buttons or links with no text</td><td className="p-3">Give the button or link a visible name, or ask your developer to add a hidden one (an aria-label)</td><td className="p-3">Re-run, then inspect the element in the DevTools Accessibility pane</td></tr>
                                 <tr className="border-b border-stone-200"><td className="p-3">Fails on label</td><td className="p-3">A placeholder used as the only label</td><td className="p-3">Add a real label element</td><td className="p-3">Click the label: the field should take focus</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3">Fails on an aria-* rule</td><td className="p-3">The builder or a plugin adding invalid ARIA</td><td className="p-3">Remove the ARIA, or fix the template</td><td className="p-3">Re-run the report</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3">Layout shift above 0.1</td><td className="p-3">Images with no set size, late banners, fonts that change after loading</td><td className="p-3">Set width and height, and leave a gap for anything that loads late</td><td className="p-3">The layout-shift list in PageSpeed Insights</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3">Fails on an aria-* rule</td><td className="p-3">The builder or a plugin adding faulty accessibility code (ARIA)</td><td className="p-3">Remove the ARIA, or fix the template</td><td className="p-3">Re-run the report</td></tr>
+                                <tr className="border-b border-stone-200"><td className="p-3">The page jumps more than Google&apos;s limit (layout shift above 0.1)</td><td className="p-3">Images with no set size, late banners, fonts that change after loading</td><td className="p-3">Set width and height, and leave a gap for anything that loads late</td><td className="p-3">The layout-shift list in PageSpeed Insights</td></tr>
                                 <tr className="border-b border-stone-200"><td className="p-3">llms.txt fails</td><td className="p-3">A file that breaks the format, or a fetch that times out</td><td className="p-3">Publish a short file at the root</td><td className="p-3">Open /llms.txt in a browser</td></tr>
                                 <tr><td className="p-3">WebMCP or ARD &ldquo;not applicable&rdquo;</td><td className="p-3">Not set up, which is normal</td><td className="p-3">Nothing</td><td className="p-3">Ignore for now</td></tr>
                             </tbody>
@@ -314,8 +314,7 @@ export default function AgenticBrowsingPage() {
                     </BlogText>
                     <BlogText>
                         A page-builder
-                        site can fail because the builder outputs nested divs with click handlers where buttons and
-                        links should be, so the fix is sometimes the template, not the page.
+                        site can fail because the builder outputs plain boxes that react to clicks where real buttons and links should be, so the fix is sometimes the template, not the page.
                     </BlogText>
 
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Cumulative Layout Shift</h3>
@@ -343,7 +342,7 @@ export default function AgenticBrowsingPage() {
                         If you use the tester built into Chrome instead, update Chrome first: the category needs version 150 or later.
                     </BlogText>
 
-                    <BlogHeader id="test-with-an-agent">Test with a real agent in 20 minutes</BlogHeader>
+                    <BlogHeader id="test-with-an-agent">Test with a real agent (20 minutes a time)</BlogHeader>
                     <BlogText>
                         Give an AI assistant that can use a browser three ordinary tasks on your site and write down
                         what happens. The report tells you which checks fail. This shows whether that stops anyone.
@@ -403,10 +402,10 @@ export default function AgenticBrowsingPage() {
                         WebMCP is a proposed browser feature that lets a site offer ready-made actions to an AI assistant, such as "book a class", so it doesn&apos;t have to guess from the page. It&apos;s still a trial: sites have to register with Chrome to use it. If you haven&apos;t, PageSpeed skips the three WebMCP checks and your score doesn&apos;t drop.
                     </BlogText>
                     <BlogText>
-                        Most sites can leave it for now. If you have a booking or quote form, it&apos;s worth one question to your developer: Chrome lets a plain HTML form become a tool <a href="https://developer.chrome.com/docs/ai/webmcp/declarative-api" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">by adding a name and a description to it</a> (read 23 December 2026). If a plugin builds the form, ask its maker.
+                        Most sites can leave it for now. If you have a booking or quote form, it&apos;s worth one question to your developer: Chrome lets your developer mark a normal form as an action an AI assistant can use, <a href="https://developer.chrome.com/docs/ai/webmcp/declarative-api" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">by adding a name and a description to it</a> (read 23 December 2026). If a plugin builds the form, ask its maker.
                     </BlogText>
                     <BlogText>
-                        It isn&apos;t the same as the Model Context Protocol (MCP), which connects AI apps to outside tools. Our <Link href="/blog/aeo-web-performance-glossary" className="text-cognac hover:underline font-medium">AEO and web performance glossary</Link> defines the other terms used here.
+                        That feature, called WebMCP, isn&apos;t the same as the Model Context Protocol (MCP), which connects AI apps to outside tools. Our <Link href="/blog/aeo-web-performance-glossary" className="text-cognac hover:underline font-medium">AEO and web performance glossary</Link> defines the other terms used here.
                     </BlogText>
 
                     <div className="my-6 rounded-r-xl border-l-4 border-cognac bg-stone-50 p-6">

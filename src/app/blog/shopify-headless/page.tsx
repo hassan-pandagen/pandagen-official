@@ -210,8 +210,8 @@ export default function ShopifyHeadlessPage() {
                                 </tr>
                                 <tr><td className="p-4 font-bold">Hydrogen</td><td className="p-4">$0</td><td className="p-4">{spec("shopify-hydrogen-license").value}. Shopify&apos;s free toolkit for building the storefront. You can host it on Oxygen or anywhere else.</td></tr>
                                 <tr><td className="p-4 font-bold">Oxygen hosting</td><td className="p-4">No extra charge</td><td className="p-4">On {spec("shopify-oxygen-hosting").value.replace("no extra charge on paid plans: ", "")}. Oxygen is Shopify&apos;s hosting for Hydrogen stores.</td></tr>
-                                <tr><td className="p-4 font-bold">Headless channel and Storefront API</td><td className="p-4">Free channel</td><td className="p-4">The connection that lets your new storefront read products and take orders from Shopify. Shopify sets no fixed per-minute limit on normal shopper requests, but it limits how many checkouts can start per minute, so plan ahead for a very big sale.</td></tr>
-                                <tr><td className="p-4 font-bold">Hosting outside Oxygen</td><td className="p-4">Vercel Pro {spec("vercel-pro-price").value}, plus usage</td><td className="p-4">Only if you build in Next.js or another framework. <Link href="/blog/nextjs-hosting-zero-cost" className={inlineLinkClass}>What Vercel really costs</Link> breaks down the usage side.</td></tr>
+                                <tr><td className="p-4 font-bold">Headless channel and Storefront API</td><td className="p-4">Free channel</td><td className="p-4">The connection that lets your new storefront read products and take orders from Shopify. Shopify doesn&apos;t cap normal shopper visits, but it caps how many checkouts can start each minute. Tell your developer before a very big sale.</td></tr>
+                                <tr><td className="p-4 font-bold">Hosting outside Oxygen</td><td className="p-4">Vercel Pro {spec("vercel-pro-price").value}, plus usage</td><td className="p-4">Only if you don&apos;t use Oxygen, for example because you build in Next.js. <Link href="/blog/nextjs-hosting-zero-cost" className={inlineLinkClass}>What Vercel really costs</Link> breaks down the usage side.</td></tr>
                                 <tr><td className="p-4 font-bold">Storefront apps</td><td className="p-4">Varies</td><td className="p-4">Apps that add boxes or buttons to your pages need replacing or rebuilding. <Link href="/blog/shopify-app-costs-real-monthly-bill" className={inlineLinkClass}>Audit the app bill first</Link>.</td></tr>
                                 <tr><td className="p-4 font-bold">The build</td><td className="p-4">Your written quote</td><td className="p-4">Ours starts at the Scale tier, $5,000. A store with its own content system, search, accounts and migration is quoted after a scoping call.</td></tr>
                                 <tr><td className="p-4 font-bold">Upkeep</td><td className="p-4">Your team&apos;s or a supplier&apos;s time</td><td className="p-4">Shopify changes how other software connects to it every three months, so a developer has to update the store at least once a year, plus security updates and fixes.</td></tr>
@@ -236,7 +236,7 @@ export default function ShopifyHeadlessPage() {
                         <li><strong>How custom the design is.</strong></li>
                     </ul>
                     <BlogText>
-                        Our builds start at the Scale tier, $5,000, and take 3 to 6 weeks at that size. A store with its own content editor, search, customer accounts and migration usually costs more, and we quote it in writing after a call. The quote lists the page types, each app to reconnect, the addresses to move and the yearly upkeep.
+                        Our builds start at the Scale tier, $5,000, and take 3 to 6 weeks at that size. A store with its own content editor, search, customer accounts and migration usually costs more, and we quote it in writing after a call. The quote lists the page types, each app to reconnect, the addresses to move and the yearly upkeep. Our own care plan starts at $500 a month.
                     </BlogText>
 
                     <BlogHeader id="after-launch">What you keep paying after launch</BlogHeader>
@@ -244,7 +244,7 @@ export default function ShopifyHeadlessPage() {
                         Your Shopify plan, any apps, hosting if you don&apos;t use Shopify&apos;s, and someone&apos;s time. Shopify releases a new version of its API every three months and supports each one for at least 12 months. So the store needs at least one upgrade a year, or parts of it can stop working.
                     </BlogText>
                     <BlogText>
-                        For a first-year floor, take Basic at $39 a month ($468 a year) and our $5,000 starting price: $5,468 before apps, upkeep and anything beyond that starting scope. Ask for a yearly upkeep figure in the same quote as the build. If nobody can give you one, you&apos;re comparing half a price.
+                        For a first-year floor, take Basic at $39 a month, billed monthly ($468 a year), and our $5,000 starting price: $5,468 before apps, upkeep and anything beyond that starting scope. Ask for a yearly upkeep figure in the same quote as the build. If nobody can give you one, you&apos;re comparing half a price.
                     </BlogText>
 
                     <BlogHeader id="oxygen-free">Oxygen hosting pricing, and do you need Shopify Plus?</BlogHeader>
@@ -255,7 +255,7 @@ export default function ShopifyHeadlessPage() {
                         <span id="plus" />So no, you don&apos;t need Plus, which starts at {spec("shopify-plan-plus").value}. The number of shareable preview sites (private copies for testing) you get differs by plan, so check that before you promise one to your team.
                     </BlogText>
                     <BlogText>
-                        Oxygen has technical limits your developer should know: 10 MB or less for the app, 30 seconds of CPU time per request and 128 MB of memory (read 14 December 2026). They&apos;re limits to design around, not extra charges.
+                        Oxygen limits how big your storefront&apos;s code can be and how much work each visit can use. For your developer: 10 MB or less for the app, 30 seconds of CPU time per request and 128 MB of memory (read 14 December 2026). They&apos;re limits to design around, not extra charges.
                     </BlogText>
 
                     <BlogHeader id="which-path">Hydrogen, Next.js or a theme: which one?</BlogHeader>
@@ -343,7 +343,7 @@ export default function ShopifyHeadlessPage() {
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>List what the current store does:</strong> page types, apps, scripts and custom features. The quote comes from this list.</li>
-                        <li><strong>Agree on the targets in writing.</strong> We use a speed score of 90 or more in Google&apos;s Lighthouse test on the pages named in the scope, tested three times on phone and desktop.</li>
+                        <li><strong>Agree on the targets in writing.</strong> We use a speed score of 90 or more in Google&apos;s Lighthouse test on the pages named in the scope, tested three times on phone and desktop. That&apos;s a target to build to, not something headless gives you by itself.</li>
                         <li><strong>Connect to Shopify and build with your real products,</strong> including sold-out items and long option lists.</li>
                         <li><strong>Map the old addresses to the new ones.</strong></li>
                         <li><strong>Test on a private site:</strong> cart, discounts, payment methods, emails and tracking.</li>
