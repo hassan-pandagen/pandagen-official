@@ -123,6 +123,15 @@ export default function HassanProfilePage() {
               <p className="mt-7 max-w-3xl text-lg leading-8 text-stone-700 md:text-xl">
                 Tell Hassan the website or store you have in mind. You speak with the founders directly, and you do not need to know how to code. Hassan works out the build with you, shows you a working version, and explains how to use and edit it before handover.
               </p>
+              <figure className="mt-7 max-w-xl">
+                <blockquote className="font-serif text-xl leading-relaxed">
+                  “I train like I’ve never won, and I compete like I’ve never lost.”
+                </blockquote>
+                <figcaption className="mt-1 text-sm text-stone-700">
+                  — <a href="https://www.youtube.com/watch?v=MDNIxwojv9Y&t=220s" className="underline underline-offset-4">Eileen Gu</a>
+                </figcaption>
+              </figure>
+              <p className="mt-3 text-stone-700">One of those lines I wish I’d heard sooner. — Hassan</p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <Link href="/contact#contact-quote-form" className="inline-flex min-h-12 items-center justify-center gap-2 bg-charcoal px-6 font-bold text-white hover:bg-cognac">
                   Talk to the founders <ArrowRight className="h-4 w-4" aria-hidden="true" />
