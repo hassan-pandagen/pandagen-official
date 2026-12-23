@@ -15,7 +15,7 @@ export default function Page() {
   const read = asOf("competitor-socialanimal-migration");
   return <StackGuide id={id}>
     <p><strong>Four of the five agencies we checked publish a starting price for this move: eSEOspace from $3,000, INSYNC at €4,900 before tax, Social Animal from $8,000 and Lucky Media from $25,000. Webvello doesn&apos;t publish one. Ours, PandaCodeGen, starts at $1,500 for up to 7 pages.</strong> These prices cover different amounts of work, so compare what each one includes before you compare totals. A common risk in any of them is losing Google traffic, so check that every old address will forward to its new one.</p>
-    <p>We&apos;re one of the agencies on this page. Everything about the others comes from their own pages, read in {read}. Two of these prices dropped and one appeared since we first read them in October, so check the source before you rely on one.</p>
+    <p>We&apos;re one of the agencies on this page, and you can read what <Link href="/services/wordpress-migration">our WordPress to Next.js migration service</Link> includes. Everything about the others comes from their own pages, read in {read}. Two of these prices dropped and one appeared since we first read them in October, so check the source before you rely on one.</p>
 
     <h2>Who migrates WordPress to Next.js, and what do they say it costs?</h2>
     <GuideTable caption={`WordPress to Next.js migration, from each agency's own page, ${read}`} headers={["Agency", "Published starting price", "Time to launch", "Editing tool afterwards", "After launch"]} rows={[

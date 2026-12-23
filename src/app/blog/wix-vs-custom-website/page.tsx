@@ -352,7 +352,8 @@ export default function WixVsCustomWebsitePage() {
                         Yes, with Wix Headless. Wix states its {spec("wix-headless-solutions").value} are available
                         headlessly, so a developer can build a custom front end while Wix keeps the back office. It&apos;s{" "}
                         {spec("wix-headless-price").value}; {spec("wix-headless-price").qualifier} (checked{" "}
-                        {asOf("wix-headless-price")}). The site still depends on Wix, so this doesn&apos;t solve lock-in.
+                        {asOf("wix-headless-price")}). The site still depends on Wix, so this doesn&apos;t solve lock-in. See{" "}
+                        <Link href="/blog/which-website-builders-can-go-headless" className="text-cognac hover:underline">which website builders can go headless</Link>.
                     </BlogText>
 
                     <BlogHeader id="security">Security and maintenance</BlogHeader>

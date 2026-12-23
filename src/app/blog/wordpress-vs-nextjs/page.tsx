@@ -389,6 +389,8 @@ export default function WordPressVsNextJsPage() {
                         <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="text-cognac hover:underline">WordPress to Next.js migration guide</Link>,
                         and the checks are in our{" "}
                         <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline">migration SEO checklist</Link>.
+                        If you&apos;d like us to do the move, see our{" "}
+                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline">WordPress to Next.js migration service</Link>.
                     </BlogText>
 
                     <BlogHeader id="cost">What does each cost to build and run?</BlogHeader>
@@ -422,7 +424,8 @@ export default function WordPressVsNextJsPage() {
 
                     <BlogHeader id="is-wordpress-outdated">Is WordPress outdated?</BlogHeader>
                     <BlogText>
-                        No. An old or complicated WordPress installation is a reason to look at that website, not to
+                        No, and it&apos;s still{" "}
+                        <Link href="/blog/cms-market-share-2026" className="text-cognac hover:underline">the most used CMS</Link>. An old or complicated WordPress installation is a reason to look at that website, not to
                         write off every WordPress build. Start with what your customers and staff need next and what it
                         will take to deliver it.
                     </BlogText>

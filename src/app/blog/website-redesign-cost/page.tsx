@@ -333,10 +333,10 @@ export default function WebsiteRedesignCostPage() {
                         <Link href="/blog/website-rebuild-cost-2026" className="text-cognac hover:underline">rebuild cost drivers</Link> and{" "}
                         <Link href="/blog/website-migration-cost-2026" className="text-cognac hover:underline">migration cost drivers</Link>{" "}
                         separately, and the scope of a platform move sits on the{" "}
-                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline">WordPress</Link>,{" "}
+                        <Link href="/services/wordpress-migration" className="text-cognac hover:underline">WordPress migration</Link>,{" "}
                         <Link href="/services/webflow" className="text-cognac hover:underline">Webflow</Link>,{" "}
                         <Link href="/services/squarespace" className="text-cognac hover:underline">Squarespace</Link> and{" "}
-                        <Link href="/services/wix" className="text-cognac hover:underline">Wix</Link> migration pages.
+                        <Link href="/services/wix" className="text-cognac hover:underline">Wix</Link> pages.
                     </BlogText>
 
                     <BlogHeader id="hidden-costs">What hidden costs should a redesign quote include?</BlogHeader>

@@ -482,7 +482,7 @@ export default function WhyCompetitorOutranksYouPage() {
                         Check AI tools by asking them the same buyer questions on several days and logging the answers. Write
                         10 to 15 questions a customer would ask, including one with your brand name and one comparison. Run
                         them in ChatGPT, Perplexity, Gemini, Claude and Google&apos;s AI Mode, logged out, with the same
-                        wording each time.
+                        wording each time. <Link href="/blog/ai-search-visibility-tracking" className="text-cognac hover:underline">How to track AI search visibility</Link> covers the method in full.
                     </BlogText>
                     <BlogList
                         items={[

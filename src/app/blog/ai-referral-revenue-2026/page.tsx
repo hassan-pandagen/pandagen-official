@@ -168,7 +168,7 @@ export default function AiReferralRevenuePage() {
                         Normal Google search brought {usd(row("Google").revenueUsd)} from {row("Google").orders} orders. All AI assistants brought{" "}
                         {usd(aiRevenue)} from {aiOrders} orders. Revenue here means sales before costs, not profit. The table shows the ten largest sources, with the rest added up in one row.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
                             <caption className="sr-only">
                                 Orders and revenue by where customers came from, {window_.label}
@@ -232,7 +232,7 @@ export default function AiReferralRevenuePage() {
                         took investment. Each order&apos;s source comes from the same two inputs as above: the site the visitor came from, and
                         the customer&apos;s answer to &ldquo;How did you find us?&rdquo;.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
                             <caption className="sr-only">
                                 Revenue attributed to AI assistants by month, as recorded on {monthly.recordedOnLabel}
@@ -275,7 +275,7 @@ export default function AiReferralRevenuePage() {
                         assistants appear separately, including Google AI Overview, which analytics
                         often can&apos;t tell apart from ordinary Google results.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[30rem] border-collapse text-left text-sm">
                             <caption className="sr-only">Orders, revenue and average order value by AI assistant</caption>
                             <thead className="bg-stone-100 text-charcoal">
@@ -310,7 +310,7 @@ export default function AiReferralRevenuePage() {
                         They find it when its pages answer the question they asked. One customer told the store she had asked ChatGPT for <strong>patch companies with no or low minimums</strong>, and its name came up. We quote her without her name because she hasn&apos;t given permission to use it.
                     </BlogText>
                     <BlogText>
-                        She asked for a condition, not a type of product. An assistant can only match a question like hers if your pages state the answer. Start by writing these down in plain words: your minimum order, turnaround time, materials, prices and service area. Our <Link href="/blog/aeo-playbook-built-into-every-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AEO playbook</Link> covers the rest, and <Link href="/blog/agentic-browsing-pagespeed-score" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">agentic browsing</Link> explains what an assistant must be able to load.
+                        She asked for a condition, not a type of product. An assistant can only match a question like hers if your pages state the answer. Start by writing these down in plain words: your minimum order, turnaround time, materials, prices and service area. Our <Link href="/blog/aeo-playbook-built-into-every-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">AEO playbook</Link> covers the rest, and <Link href="/blog/agentic-browsing-pagespeed-score" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">agentic browsing</Link> explains what an assistant must be able to load. If you sell online, read about <Link href="/blog/google-universal-commerce-protocol-what-it-means-for-your-store" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Google&apos;s Universal Commerce Protocol</Link> too.
                     </BlogText>
 
                     <BlogHeader>Are AI orders smaller?</BlogHeader>

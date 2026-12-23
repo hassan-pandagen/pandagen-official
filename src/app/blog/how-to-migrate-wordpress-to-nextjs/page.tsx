@@ -181,7 +181,7 @@ export default function MigrateWordPressToNextJSPage() {
                     <div data-speakable="true" className="bg-stone-50 border border-stone-200 rounded-xl p-6 mb-10">
                         <p className="text-xs font-semibold uppercase tracking-widest text-stone-600 mb-3">How To Migrate WordPress To Next.js In 8 Steps</p>
                         <p className="text-stone-700 leading-relaxed">
-                            The eight steps: audit the site, export the content, set up the Next.js project, build the pages and move the content, set up permanent redirects (301 or 308), carry over the SEO metadata, test the staged site, then switch the domain and monitor Search Console. If you're still weighing the risk, our guide to <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline font-medium">whether migrating hurts your SEO</Link> covers it in detail. If you'd rather hire it out, PandaCodeGen does it from {startingPrice("Starter")} at a fixed price, with no minimum project size, and you own the code.
+                            The eight steps: audit the site, export the content, set up the Next.js project, build the pages and move the content, set up permanent redirects (301 or 308), carry over the SEO metadata, test the staged site, then switch the domain and monitor Search Console. If you're still weighing the risk, our guide to <Link href="/blog/will-migrating-hurt-my-seo" className="text-cognac hover:underline font-medium">whether migrating hurts your SEO</Link> covers it in detail. If you'd rather hire it out, our <Link href="/services/wordpress-migration" className="text-cognac hover:underline font-medium">WordPress to Next.js migration service</Link> starts at {startingPrice("Starter")} for a fixed price, with no minimum project size, and you own the code.
                         </p>
                     </div>
 
@@ -458,7 +458,7 @@ export default function MigrateWordPressToNextJSPage() {
                         <BlogText>
                             A WordPress to Next.js migration from us starts at {startingPrice("Starter")}, at a fixed price agreed before work starts. The price follows page count, not the number of blog posts, because posts move in bulk.
                         </BlogText>
-                        <div className="overflow-x-auto my-6">
+                        <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Scrollable table">
                             <table className="w-full text-sm border border-stone-200 rounded-xl overflow-hidden">
                                 <thead className="bg-stone-100 text-left"><tr><th className="p-3">Site size</th><th className="p-3">Starting price and scope</th><th className="p-3">Typical delivery</th></tr></thead>
                                 <tbody>
@@ -563,7 +563,8 @@ export default function MigrateWordPressToNextJSPage() {
                             <Link href="/blog/top-nextjs-agencies-2026" className="text-stone-700 underline underline-offset-2 hover:text-black">
                                 our shortlist of Next.js development agencies
                             </Link>{" "}
-                            sets out what to check before you choose one, us included.
+                            sets out what to check before you choose one, us included. For this move in particular, see{" "}
+                            <Link href="/blog/wordpress-to-nextjs-migration-agencies" className="text-stone-700 underline underline-offset-2 hover:text-black">what agencies charge to move WordPress to Next.js</Link>.
                         </BlogText>
                         <BlogText>
                             Either way, read our post on{" "}

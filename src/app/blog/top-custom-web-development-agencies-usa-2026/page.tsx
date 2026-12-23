@@ -363,7 +363,8 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
 
                     <BlogHeader>Use one request for proposal across every provider</BlogHeader>
                     <BlogText>
-                        The same document sent to every provider is what makes totals comparable. If the budget range is
+                        The same document sent to every provider is what makes totals comparable. Our free{" "}
+                        <Link href="/blog/website-rfp-template" className="text-cognac hover:underline">website RFP template</Link> is one you can edit in Word. If the budget range is
                         still open, our{" "}
                         <Link href="/blog/how-much-does-a-website-cost" className="text-cognac hover:underline">website cost guide</Link>{" "}
                         and, for a site that already exists,{" "}

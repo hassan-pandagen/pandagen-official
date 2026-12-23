@@ -197,7 +197,7 @@ export default function AiSearchVisibilityTracking() {
                     <BlogText>
                         Track four things separately, once a month: links to your pages, mentions of your name, visits, and enquiries or sales. They answer different questions, so don&apos;t add them up.
                     </BlogText>
-                    <div className="overflow-x-auto">
+                    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left font-semibold">Four measures for a business AI visibility scorecard</caption>
                             <thead className="border-b-2 border-stone-300">
@@ -247,7 +247,7 @@ export default function AiSearchVisibilityTracking() {
                     <BlogText>
                         One page held 54.1% of our site&apos;s AI impressions: 3,627 of 6,700. We exported Google&apos;s separate AI report on August 19, 2026, covering 77 pages from May 18 to August 13. This is one site in one line of work, so compare the pattern with yours, not the numbers.
                     </BlogText>
-                    <div className="overflow-x-auto">
+                    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">
                                 AI impressions by URL group. The top page alone produced more than half of the site&apos;s

@@ -234,7 +234,9 @@ export default function WordPressMigrationCostPage() {
                         <Link href="/pricing" className={inlineLinkClass}>pricing page</Link>; if this article and that
                         page ever disagree, the pricing page is correct. The delivery process
                         behind them is set out on our{" "}
-                        <Link href="/services/wordpress-migration" className={inlineLinkClass}>WordPress migration service page</Link>.
+                        <Link href="/services/wordpress-migration" className={inlineLinkClass}>WordPress to Next.js migration service page</Link>.
+                        To compare us with others, see{" "}
+                        <Link href="/blog/wordpress-to-nextjs-migration-agencies" className={inlineLinkClass}>what WordPress to Next.js agencies charge</Link>.
                     </BlogText>
 
                     <BlogHeader id="host-vs-platform">Are you changing hosts, or changing platforms?</BlogHeader>

@@ -246,7 +246,7 @@ export default function NextjsSanityStackPage() {
                         pool, preview setup, languages, the Free plan&apos;s limits, and how you&apos;d leave. Check each
                         one against your own team before you compare features.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] text-left text-sm">
                             <caption className="sr-only">Six dealbreakers for a Next.js and Sanity build, checked 18 December 2026</caption>
                             <thead className="bg-stone-100 text-charcoal">
@@ -355,7 +355,7 @@ export default function NextjsSanityStackPage() {
                         owner edits, and orders, bookings or uploads sit in another system. Two are independent
                         clients; Panda Patches is owned by our co-founder Imran, and we label it that way.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] text-left text-sm">
                             <caption className="sr-only">Three Next.js and Sanity sites built by PandaCodeGen: what Sanity holds, what sits outside it, and who edits</caption>
                             <thead className="bg-stone-100 text-charcoal">

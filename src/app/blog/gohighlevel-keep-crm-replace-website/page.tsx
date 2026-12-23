@@ -224,7 +224,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     </BlogText>
                     <h3 id="php" className="mt-8 mb-3 text-xl font-bold text-charcoal">Can you connect with PHP or WordPress?</h3>
                     <BlogText>
-                        Yes. HighLevel has an <a href="https://marketplace.gohighlevel.com/docs/sdk/php/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">official PHP library</a>, so a WordPress or other PHP site can send leads from its own server. If you don&apos;t have a developer, you can embed HighLevel&apos;s form, which means pasting a piece of code that shows it inside your page, but you get less control over speed and design.
+                        Yes. HighLevel has an <a href="https://marketplace.gohighlevel.com/docs/sdk/php/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">official PHP library</a>, so a WordPress or other PHP site can send leads from its own server. We compare the two in <Link href="/blog/gohighlevel-vs-wordpress" className="text-cognac underline">GoHighLevel vs WordPress</Link>. If you don&apos;t have a developer, you can embed HighLevel&apos;s form, which means pasting a piece of code that shows it inside your page, but you get less control over speed and design.
                     </BlogText>
 
                     <BlogHeader id="handoff-test">How fast does a lead reach HighLevel? We tested it</BlogHeader>

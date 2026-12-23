@@ -527,7 +527,7 @@ export default function GoHighLevelVsWordPressPage() {
                         sites as an agency, that job repeats on every one of them. HighLevel&apos;s hosting backups and
                         staging copy cover part of the job but don&apos;t update plugins for you. If you&apos;d rather pay
                         for it, our{" "}
-                        <Link href="/services/wordpress" className={sourceLinkClass}>Website Care &amp; SEO Plan</Link>{" "}
+                        <Link href="/services/website-maintenance" className={sourceLinkClass}>Website Care &amp; SEO Plan</Link>{" "}
                         starts at $500 a month and covers updates, fixes, support and on-page SEO, with hosting included.
                         That&apos;s our price, not a market rate.
                     </BlogText>

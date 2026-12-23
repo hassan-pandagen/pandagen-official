@@ -1667,3 +1667,17 @@ Checked: tsc, eslint, build, guards, schema, dates, tests, links, phone and desk
 - website-migration-cost-2026: compared before and after the 5 December rewrite (read-only, no edit made). Decide once the January 2027 core update has finished.
 
 Checked: tsc, eslint, tests, claims, build, axe, phone and desktop pictures. Check back 6 and 20 January 2027.
+
+## 23 December 2026: internal link audit
+
+Whole site, 189 pages and about 23,850 links, with scripts/internal_link_audit.py on a production build. No broken, redirected, empty or unreachable links before or after.
+
+- "wordpress to next.js migration services" (Search Console, 23 September to 21 December): the how-to post had 172 views at 52, /services/wordpress-migration 82 at 54, the agency list 19 at 78. Now one owner per intent: the service page for "services", the agency list for "agency", the how-to post for the steps. The how-to post and the agency list link to the service page near the top, and five posts name it "WordPress to Next.js migration services" in the shared link block.
+- The agency list had no links from other posts and now has three.
+- Service pages no post linked to: landing page (now 4 posts), AI automation (2), medical (1), nonprofit (1).
+- Posts with no service link: four of six now have one. The two accessibility posts wait for the accessibility service page.
+- Posts no other post linked to: CMS market share (now 1) and product catalog (2). The Stocky guide went from 1 to 2.
+- 27 scrolling tables on 15 pages and components can now be reached with a keyboard on a phone-width screen.
+- Left alone: "webflow migration cost" is split across four posts (website-migration-cost-2026 146 views at 17, webflow-true-cost 89 at 25, leaving-webflow-2026 and webflow-migration-cost). That needs a title or merge decision, so it waits for the January title test.
+
+Links and table attributes only, so no lastModified dates changed. Check back 6 and 20 January 2027.

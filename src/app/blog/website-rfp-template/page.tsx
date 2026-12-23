@@ -283,7 +283,7 @@ export default function WebsiteRfpTemplatePage() {
                             date and figure in it is invented to show the format, so set your own scope and budget.
                         </BlogText>
                     </div>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[640px] text-left text-sm">
                             <caption className="sr-only">Five lines from the website RFP example and why each is written that way</caption>
                             <thead className="bg-stone-100 text-charcoal">
@@ -337,7 +337,7 @@ export default function WebsiteRfpTemplatePage() {
                             a pattern. Here is what the 27 included.
                         </BlogText>
                     </div>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[560px] text-left text-sm">
                             <caption className="sr-only">What 27 website RFPs reviewed from October to December 2026 included</caption>
                             <thead className="bg-stone-100 text-charcoal">
@@ -389,7 +389,7 @@ export default function WebsiteRfpTemplatePage() {
                         and &ldquo;Alternative&rdquo; answers are the useful ones: they show exactly where a proposal
                         differs from what you asked for.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[760px] text-left text-sm">
                             <caption className="sr-only">Five example rows from a filled-in Annex A response form</caption>
                             <thead className="bg-stone-100 text-charcoal">
@@ -441,7 +441,7 @@ export default function WebsiteRfpTemplatePage() {
                         This 0 to 5 scale is adapted from the Oregon Department of Administrative Services&apos;
                         evaluation guidance:
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[520px] text-left text-sm">
                             <caption className="sr-only">A 0 to 5 scale for scoring each criterion</caption>
                             <thead className="bg-stone-100 text-charcoal">
@@ -470,7 +470,7 @@ export default function WebsiteRfpTemplatePage() {
                         life-cycle cost that is used in the assessment of tenders&rdquo;. Here is why, with three made-up
                         bids for the Alder Creek example (price worth {priceWeight} points, quality {100 - priceWeight}):
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[760px] text-left text-sm">
                             <caption className="sr-only">Worked example: three bids scored on three-year cost and on build price alone</caption>
                             <thead className="bg-stone-100 text-charcoal">

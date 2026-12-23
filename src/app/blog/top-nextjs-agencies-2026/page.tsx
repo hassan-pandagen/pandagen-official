@@ -420,6 +420,8 @@ export default function TopNextjsAgenciesPage() {
                         <Link href="/blog/will-migrating-hurt-my-seo" className={sourceLinkClass}>what a migration does to search visibility</Link>{" "}
                         and the step-by-step{" "}
                         <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className={sourceLinkClass}>WordPress to Next.js migration walkthrough</Link>.
+                        We also compared{" "}
+                        <Link href="/blog/wordpress-to-nextjs-migration-agencies" className={sourceLinkClass}>agencies that move WordPress sites to Next.js</Link> on price and timing.
                     </BlogText>
 
                     <BlogHeader id="test-performance">How should you test performance before launch?</BlogHeader>
@@ -541,7 +543,7 @@ export default function TopNextjsAgenciesPage() {
                         redirect or URL-mapping practice. &quot;Not found&quot; means not in the pages we checked, not that
                         the agency doesn&apos;t do it. Some sites blocked automated checks, and we didn&apos;t work around that.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto">
+                    <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border border-stone-200 text-sm">
                             <thead className="bg-stone-100 text-left">
                                 <tr><th className="p-3">Agency</th><th className="p-3">Project price published</th><th className="p-3">CMS platforms named</th><th className="p-3">Redirect or URL-mapping practice</th></tr>
@@ -581,7 +583,7 @@ export default function TopNextjsAgenciesPage() {
                                         <BlogText>
                         PandaCodeGen builds business websites and online stores, including custom builds and WordPress
                         sites. We also improve and manage existing websites.{" "}
-                        <Link href="/services/wordpress-migration" className={sourceLinkClass}>Migrations</Link>,{" "}
+                        <Link href="/services/wordpress-migration" className={sourceLinkClass}>WordPress to Next.js migrations</Link>,{" "}
                         <Link href="/services/gohighlevel" className={sourceLinkClass}>CRM integrations</Link> and{" "}
                         <Link href="/services/custom-engineering" className={sourceLinkClass}>custom application work</Link>{" "}
                         are scoped around the business requirement.{" "}

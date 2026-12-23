@@ -198,7 +198,7 @@ export default function AgenticBrowsingPage() {
                         The three main ones are the accessibility tree, layout shift and llms.txt, though many sites are scored on only two. Lighthouse has seven checks in this category, and it skips any that don&apos;t apply to your page, and skipped checks don&apos;t count for or against you. So one site can show 1 of 2 and another 3 of 4, and both are normal.
                     </BlogText>
 
-                    <div className="overflow-x-auto">
+                    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">
                                 The seven checks PageSpeed Insights returns, December 2026 (Lighthouse 13.9.0). The names in code type are Google&apos;s own.
@@ -231,7 +231,7 @@ export default function AgenticBrowsingPage() {
                         The accessibility tree is where sites fail. In our test, 17 of the 30 failed it and 5 failed layout shift.
                     </BlogText>
 
-                    <div className="overflow-x-auto">
+                    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">
                                 How many sites passed each check. PageSpeed Insights, mobile, one run per site, 22 December 2026, Lighthouse 13.9.0. No site is named. The Next.js group are larger organisations, and eight of the ten WordPress sites are small medical practices, so this doesn&apos;t rank the platforms.
@@ -269,7 +269,7 @@ export default function AgenticBrowsingPage() {
 
                     <BlogHeader id="what-well-formed-means">What does &ldquo;well-formed&rdquo; actually mean?</BlogHeader>
                     <BlogText>
-                        It means the page breaks none of 33 rules about names, labels and structure. The accessibility tree is the version of your page that the browser gives to screen readers, and software agents can read it too. If a button is only an icon, the tree has no name for it, so nobody using the tree knows what it does.
+                        It means the page breaks none of 33 rules about names, labels and structure. The accessibility tree is the version of your page that the browser gives to screen readers, and software agents can read it too. If a button is only an icon, the tree has no name for it, so nobody using the tree knows what it does. Our <Link href="/blog/web-accessibility-statistics-2026" className="text-cognac hover:underline">web accessibility statistics</Link> show how common these faults are.
                     </BlogText>
                     <BlogText>
                         One broken rule fails the whole check. A site with a single unnamed icon link fails the same way as a site where nothing is labelled. Open the check in the report to see which rule failed. It shows one example per rule, so there may be more of the same.
@@ -284,7 +284,7 @@ export default function AgenticBrowsingPage() {
                         accessibility tree, layout shift, llms.txt.
                     </BlogText>
 
-                    <div className="overflow-x-auto">
+                    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">Triage: read the report in this order.</caption>
                             <thead>

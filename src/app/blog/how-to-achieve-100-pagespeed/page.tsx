@@ -186,7 +186,7 @@ export default function PageSpeedProcessGuide() {
                             100 as a ranking requirement.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto">
+                    <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-2 text-left text-xs text-stone-500">How Lighthouse 10 and later weights the performance score. Source: <a href="https://developer.chrome.com/docs/lighthouse/performance/performance-scoring">Chrome Lighthouse performance scoring</a>.</caption>
                             <thead>
@@ -246,7 +246,7 @@ export default function PageSpeedProcessGuide() {
                         mobile and three times on desktop. Each run used Lighthouse 13.8.0, and all three runs of a
                         profile returned the same numbers.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto">
+                    <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-2 text-left text-xs text-stone-500">PageSpeed Insights API, this page, December 16, 2026. One page on one day: not a result other sites should expect.</caption>
                             <thead>

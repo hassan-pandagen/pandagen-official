@@ -102,7 +102,22 @@ const RELATED_SERVICE: Record<string, { href: string; anchor: string }> = {
     // 14 Dec 2026: security posts sit beside the care plan (tothbot: link supporting posts back to the money page).
     "wordpress-plugin-security-2026": { href: "/services/website-maintenance", anchor: "website maintenance plans" },
     "wordpress-ai-security-risk-2026": { href: "/services/website-maintenance", anchor: "website maintenance plans" },
+    // 23 Dec 2026, internal link audit: no post linked to these service pages, or the post linked to none.
+    "fix-meta-ad-tracking-2026": { href: "/services/landing-page-design", anchor: "landing page design services" },
+    "meta-conversions-api-setup-cost": { href: "/services/landing-page-design", anchor: "landing page design services" },
+    "website-rfp-template": { href: "/services/nonprofit-website-design", anchor: "nonprofit website design" },
+    "how-to-document-business-workflows": { href: "/services/ai-automation", anchor: "AI automation and assistants for business workflows" },
+    "build-vs-buy-software-2026-cost-comparison": { href: "/services/custom-engineering", anchor: "custom CRM and custom software development" },
+    "how-to-budget-for-custom-software": { href: "/services/custom-engineering", anchor: "custom CRM and custom software development" },
+    "how-to-speed-up-your-website": { href: "/services/wordpress", anchor: "WordPress speed repair, monthly care and redesign" },
 };
+
+// 23 Dec 2026, internal link audit: Google split "wordpress to next.js migration services" between
+// these posts and the service page, so they name the service page with the words buyers search for.
+const NEXTJS_MOVE_POSTS = new Set([
+    "how-to-migrate-wordpress-to-nextjs", "wordpress-to-nextjs-migration-agencies", "wordpress-vs-nextjs",
+    "why-we-chose-nextjs-over-wordpress-2026", "wordpress-migration-cost",
+]);
 
 export default function TopicUpLink({ postId }: { postId: string }) {
     const hub = hubForPost(postId);
@@ -114,7 +129,9 @@ export default function TopicUpLink({ postId }: { postId: string }) {
     if (!parentHref || !parentLabel) return null;
 
     const money = MONEY_OVERRIDE[postId] ?? (hub ? moneyHref(hub) : owned!.pillarHref!);
-    const moneyAnchor = MONEY_ANCHOR[money] ?? "what the service covers";
+    const moneyAnchor = NEXTJS_MOVE_POSTS.has(postId) && money === "/services/wordpress-migration"
+        ? "WordPress to Next.js migration services"
+        : MONEY_ANCHOR[money] ?? "what the service covers";
 
     // Sibling links are RelatedPosts' job, not this component's. Rendering two
     // here as well produced up to five structural sibling links per post, which

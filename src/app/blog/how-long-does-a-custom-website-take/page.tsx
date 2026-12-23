@@ -370,7 +370,7 @@ export default function WebsiteTimelineGuide() {
                     <BlogHeader>An example of a project that is slow for good reasons</BlogHeader>
                     <BlogText>
                         Not every long timeline is a failure of process, and it would be dishonest to imply otherwise on
-                        a page selling speed. One current build, a site for a medical practice, is
+                        a page selling speed. One current build, <Link href="/services/medical-website-design" className="text-cognac hover:underline">a site for a medical practice</Link>, is
                         taking a while, and every reason for it is a good one. We cannot use stock photography, because
                         the whole proposition rests on this practitioner&apos;s own work and their own results. The owner
                         sees patients all day, so each round of feedback realistically comes back the next day rather

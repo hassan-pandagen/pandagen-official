@@ -201,7 +201,7 @@ export default function SpeedAndSeoGuide() {
                             rankings. Four claims about page speed come up again and again; here they are, graded.
                         </BlogText>
                     </div>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] text-left text-sm">
                             <caption className="sr-only">Four common claims about page speed and SEO, graded against Google&apos;s guidance, checked 18 December 2026</caption>
                             <thead className="bg-stone-100 text-charcoal">

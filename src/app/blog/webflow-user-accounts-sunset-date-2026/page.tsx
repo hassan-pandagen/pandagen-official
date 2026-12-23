@@ -479,7 +479,8 @@ export default function WebflowUserAccountsSunsetPage() {
 
                     <BlogHeader>Plan the exit before you pick the next tool</BlogHeader>
                     <BlogText>
-                        Any managed feature can change, and custom systems change too, through libraries,
+                        Any managed feature can change, as Shopify merchants found when{" "}
+                        <Link href="/blog/shopify-stocky-sunset-date-2026" className={sourceLinkClass}>Stocky shut down</Link>, and custom systems change too, through libraries,
                         infrastructure and the people who maintain them. Separate publishing, identity and paid access
                         in your inventory, and keep an exit plan for each: documented accounts, exportable data and a
                         tested recovery path. That&apos;s the principle behind our{" "}

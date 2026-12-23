@@ -317,7 +317,7 @@ export default function PageproAlternativesPage() {
                     <BlogHeader>Use one request for proposal</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Send every provider the same seven-part brief and their quotes become comparable, which is the only condition under which price means anything. Writing it once also forces the decisions you were going to have to make anyway: who owns the content, what counts as done, and who holds the accounts at the end.
+                            Send every provider the same seven-part brief and their quotes become comparable, which is the only condition under which price means anything. Writing it once also forces the decisions you were going to have to make anyway: who owns the content, what counts as done, and who holds the accounts at the end. You can start from our <Link href="/blog/website-rfp-template" className={sourceLinkClass}>website RFP template</Link>.
                         </BlogText>
                     </div>
                     <BlogList

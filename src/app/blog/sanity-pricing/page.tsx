@@ -235,7 +235,7 @@ export default function SanityPricingPage() {
                         allowances as Free, so you don&apos;t upgrade to get more traffic, you upgrade to keep running
                         past the allowance.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] text-left text-sm">
                             <caption className="sr-only">Sanity Free, Growth and Enterprise plans compared, December 2026</caption>
                             <thead className="bg-stone-50 text-stone-700">
@@ -295,7 +295,7 @@ export default function SanityPricingPage() {
                         <Link href="/work/ladies-4-jesus" className={sourceLinkClass}>Ladies 4 Jesus</Link>, a community
                         website.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[640px] text-left text-sm">
                             <caption className="sr-only">Sanity Free plan usage on three live sites, December 1 to 17, 2026</caption>
                             <thead className="bg-stone-50 text-stone-700">

@@ -245,7 +245,7 @@ export default function PayloadCmsPricingPage() {
                         upload images or documents. These are the two setups Payload offers one-click deploys for, with
                         each provider&apos;s published price as of {asOf("neon-free-plan")}.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[720px] text-left text-sm">
                             <caption className="sr-only">Monthly cost of running Payload CMS on Vercel and Neon or on Cloudflare</caption>
                             <thead className="bg-stone-50 text-stone-700">

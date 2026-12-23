@@ -144,7 +144,7 @@ export default function ShopifySpeedCheckPage() {
           <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-700">
             On {benchmark.collectedLabel} we collected live stores from design showcase articles and sorted them by their own code: {benchmark.theme.stores} run a Shopify theme and {benchmark.headless.stores} are headless, built on Hydrogen or Next.js. For each store we ran the home page and one product page through Google&apos;s PageSpeed Insights on mobile. The table shows the middle result of each group.
           </p>
-          <div className="mt-8 overflow-x-auto">
+          <div className="mt-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
             <table className="w-full max-w-3xl text-left">
               <thead>
                 <tr className="border-b border-stone-300 text-sm">

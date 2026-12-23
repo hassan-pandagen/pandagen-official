@@ -166,7 +166,7 @@ export default function IsItCheaperPage() {
                         Doing it yourself wins in this example, even after counting your time. Hiring saves 32 hours for $1,500, which is $46.88 an hour. That&apos;s the break-even point, where both cost the same: if an hour of your time is worth more than that, hiring costs you less overall. If the build takes you 80 hours instead of 40, the break-even falls to about $21.
                     </BlogText>
                     <BlogText>
-                        Taxes, card fees and later price rises aren&apos;t included.
+                        Taxes, card fees and later <Link href="/blog/saas-price-increases-2026-tracker" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">software price rises</Link> aren&apos;t included.
                     </BlogText>
 
                     <BlogHeader id="four-things">What will it cost after launch?</BlogHeader>
