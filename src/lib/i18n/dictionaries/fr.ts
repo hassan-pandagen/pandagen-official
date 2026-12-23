@@ -49,7 +49,7 @@ const fr: Dictionary = {
         "Travaillez directement avec Hassan et Imran sur un site web, un portail client ou un flux de travail connecté, conçu autour de votre activité. Réunissez réservations, paiements et tâches administratives, avec un périmètre convenu, des coûts de fonctionnement clairs et un code sur mesure qui vous appartient. Sites sur mesure et sites WordPress à partir de 1 500 $.",
     },
     heroActions: {
-      system: "Voir le système de formation",
+      system: "Voir le système de réservation",
       call: "Réserver un appel de 15 minutes",
     },
     summary:
@@ -89,7 +89,7 @@ const fr: Dictionary = {
     faq: [
       {
         q: "Combien coûte une migration de WordPress vers Next.js ?",
-        a: "Une migration de WordPress vers Next.js démarre à 1 500 $ pour un site vitrine allant jusqu'à 7 pages (Starter), 3 500 $ pour un site de 8 à 20 pages avec migration du blog et chaque ancienne adresse redirigée vers sa nouvelle page (Growth), et à partir de 5 000 $ pour du commerce headless avec plus de 20 pages et des intégrations sur mesure (Scale). Tout projet plus important est chiffré après un appel. Le prix est fixe pour le périmètre inscrit dans les conditions de projet acceptées.",
+        a: "Une migration simple de sept pages maximum peut relever du forfait Starter, à partir de 1 500 USD. Pour 8 à 20 pages avec transfert complet des contenus et plan de redirections, Growth commence à 3 500 USD. Nous vérifions les URL, les données et les intégrations avant de fixer le prix par écrit.",
       },
       {
         q: "Vais-je perdre mon référencement en migrant ?",
@@ -301,7 +301,7 @@ const fr: Dictionary = {
       title: "Construit par les fondateurs,",
       titleAccent: "pas sous-traité.",
       lead:
-        "Quand vous réservez un échange, c'est Hassan qui répond. Il écrit le code. Imran dirige le marketing et le parcours client. Contrats et support aux États-Unis, avec un accès direct aux fondateurs sur chaque projet : pas de chargé de compte, pas de sous-traitance en marque blanche.",
+        "Quand vous réservez un appel, vous parlez à Hassan, qui développe votre site. Imran s’occupe du marketing et du parcours client. Vous signez avec notre société américaine. Les deux fondateurs travaillent à distance depuis Karachi, au Pakistan.",
       people: [
         {
           name: "Hassan Jamal",
@@ -421,10 +421,10 @@ const fr: Dictionary = {
     },
     hero: {
       eyebrow: "Ce que nous construisons",
-      title: "Capacités et",
-      titleAccent: "architecture.",
+      title: "Sites web, boutiques en ligne",
+      titleAccent: "et systèmes de gestion",
       lead:
-        "Un nouveau site, une amélioration ou une migration : nous choisissons avec vous le travail adapté à votre activité et à votre budget.",
+        "Vos clients réservent et paient en ligne. Votre équipe retrouve les inscriptions et les paiements dans un même espace. Nous pouvons aussi améliorer ou migrer votre site actuel.",
     },
     summary:
       "PandaCodeGen crée des sites WordPress lorsque cette solution convient, ainsi que des sites et logiciels sur mesure. Les fondateurs vous accompagnent pour une création, une amélioration ou une migration. Les pages, fonctionnalités, accès, coûts de fonctionnement et étapes de remise sont convenus avant les travaux.",
@@ -465,7 +465,7 @@ const fr: Dictionary = {
       {
         title: "Prix fixe pour le périmètre écrit",
         body:
-          "Trois niveaux, sans facturation à l'heure : Starter à partir de 1 500 $, Growth à partir de 3 500 $ et Scale à partir de 5 000 $. Tout projet plus important est chiffré après un appel. Une option de paiement courante est 30 % au démarrage et 70 % au jalon de livraison défini dans les conditions de projet acceptées ; un autre échéancier peut être convenu par écrit.",
+          "Nous précisons par écrit les pages, les intégrations et les tests compris dans le prix. Pour tout ajout, vous recevez le coût et le délai avant de donner votre accord.",
       },
       {
         title: "Comment la performance est vérifiée",
@@ -500,10 +500,10 @@ const fr: Dictionary = {
       title: "Un site adapté à votre activité.",
       titleAccent: "Un devis écrit, un prix clair.",
       lead:
-        "Choisissez le forfait de départ le plus proche, puis ajoutez ou retirez des pages et des fonctionnalités dans un devis écrit. Une structure de paiement courante est 30 % au démarrage et 70 % au jalon de livraison défini dans les conditions de projet acceptées ; un autre échéancier écrit peut être convenu pour un projet particulier.",
+        "Décrivez ce que vos clients doivent pouvoir faire en ligne. Nous vous envoyons un devis écrit qui précise les fonctionnalités, les tests prévus et le prix.",
     },
     summary:
-      "Un site sur mesure démarre à 1 500 USD pour Starter, 3 500 USD pour Growth ou 5 000 USD pour Scale. Le contenu, les fonctions et les intégrations déterminent le devis ; une petite boutique peut relever de Starter. Les mêmes tarifs de départ s’appliquent aux sites WordPress. Les réparations et les améliorations ciblées sont chiffrées séparément. Nous fixons le prix et les livrables avant de commencer. Tout ajout nécessite votre accord écrit sur le travail et son prix. La maintenance et le référencement mensuels restent facultatifs.",
+      "Une page de campagne ajoutée à votre site avec vos textes et votre charte graphique démarre à 500 USD. Les forfaits pour un site complet commencent à 1 500 USD (Starter), 3 500 USD (Growth) et 5 000 USD (Scale). Un site avec portail, réservations et paiements en ligne démarre à 10 000 USD.",
     tiersHeading: "Exemples de forfaits de départ",
     currencyNote:
       "Montants indiqués en dollars américains (USD). La devise, les taxes et les échéances figurent dans les conditions de projet acceptées.",
@@ -583,7 +583,7 @@ const fr: Dictionary = {
         number: "05",
         title: "Paiement, modifications et propriété",
         body:
-          "Une option de paiement courante est 30 % au démarrage et 70 % au jalon de livraison défini ; les parties peuvent convenir d'un autre échéancier par écrit. Devise, taxes, limites de révisions, ajouts facturés séparément, transfert de propriété, licences, comptes et coûts tiers sont précisés avant la mise en œuvre.",
+          "Le devis précise les échéances, les révisions incluses, les licences, les frais de services tiers et les modalités de transfert des comptes et du code.",
       },
       {
         number: "06",
@@ -635,7 +635,7 @@ const fr: Dictionary = {
       },
       {
         q: "Comment fonctionnent les jalons de paiement ?",
-        a: "Une option courante est 30 % au démarrage et 70 % au jalon de livraison défini dans les conditions de projet acceptées, mais les parties peuvent convenir d'un autre échéancier écrit. Les conditions acceptées précisent aussi la devise, les taxes, les échéances, les points de validation et les modalités de suspension ou d'annulation.",
+        a: "Pour un site web, vous réglez 30 % au démarrage et 70 % à la mise en ligne. Pour un site avec système de gestion, vous réglez 30 % au démarrage, 40 % quand vous pouvez tester le système et 30 % après le test de réservation en conditions réelles et la mise en ligne.",
       },
       {
         q: "Et si mon projet dépasse le niveau Scale ?",
@@ -713,14 +713,14 @@ const fr: Dictionary = {
         "Découvrez les cofondateurs de PandaCodeGen. Depuis février 2026, nous cadrons sites, refontes et migrations avec des critères d'acceptation écrits.",
     },
     hero: {
-      eyebrow: "L'anti-agence · Fondée en février 2026 · Dirigée par ses cofondateurs",
-      title: "Décider quoi construire",
-      titleAccent: "avant d'écrire du code de production.",
+      eyebrow: "PandaCodeGen · Depuis février 2026",
+      title: "Rencontrez",
+      titleAccent: "les fondateurs",
       lead:
-        "PandaCodeGen conçoit et développe des sites web professionnels, des boutiques en ligne et des logiciels sur mesure. Certains clients partent de zéro, d'autres remplacent un site devenu trop petit, d'autres déplacent un site existant dont les URL, les contenus, les intégrations et la mesure comptent. Chaque situation commence par des preuves et un périmètre écrit.",
+        "Vous exposez votre projet directement à Hassan et Imran. Ensemble, vous décidez de ce que vos clients pourront faire sur le site et de ce que votre équipe devra gérer ensuite.",
     },
     summary:
-      "PandaCodeGen est un studio de développement web fondé en février 2026 et établi à Stafford, au Texas. L'entreprise est dirigée par ses deux cofondateurs : Hassan Jamal, cofondateur et ingénieur principal, et Imran Raza Ladhani, cofondateur et responsable marketing. Les fondateurs restent impliqués du premier échange à la livraison.",
+      "Hassan Jamal et Imran Raza Ladhani ont fondé PandaCodeGen en février 2026. Hassan dirige le développement et Imran le marketing. Ils travaillent depuis Karachi, au Pakistan. Notre société américaine, Panda Group Ventures LLC, reçoit son courrier à Stafford, au Texas.",
     sections: [
       {
         title: "Continuité de migration",
@@ -759,7 +759,7 @@ const fr: Dictionary = {
       },
       {
         q: "Où l'entreprise est-elle établie ?",
-        a: "PandaCodeGen a été fondée en février 2026 et son adresse est 12250 S Kirkwood Rd, Apt 1128, Stafford, TX 77477, États-Unis.",
+        a: "PandaCodeGen a démarré en février 2026. L’équipe travaille à distance depuis Karachi, au Pakistan. Notre adresse postale aux États-Unis est le 12250 S Kirkwood Rd, Apt 1128, Stafford, TX 77477.",
       },
     ],
   },

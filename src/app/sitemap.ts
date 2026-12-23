@@ -2,7 +2,8 @@ import { MetadataRoute } from 'next'
 import { blogPosts } from '@/data/blog'
 import { MIGRATION_PROJECT_DETAILS } from '@/data/migration-projects'
 import { hubs, hubPostIds } from '@/data/hubs'
-import { localizedPages, routes as localeRoutes, type LocalizedPage } from '@/lib/i18n/config'
+import { translatedPages, routes as localeRoutes, type TranslatedPage } from '@/lib/i18n/config'
+import { AI_REFERENCE_UPDATED } from '@/data/ai-reference'
 
 type RouteConfig = {
   path: string
@@ -82,7 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/about', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/about/hassan', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-08-03' },
     { path: '/about/imran', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-08-03' },
-    { path: '/ai-info', changeFrequency: 'monthly', priority: 0.7 , lastModified: '2026-11-19' },
+    { path: '/ai-info', changeFrequency: 'monthly', priority: 0.7, lastModified: AI_REFERENCE_UPDATED.iso },
     { path: '/ai-info/pricing-and-guarantees', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-11-14' },
     { path: '/ai-info/migration-services', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-10-10' },
     { path: '/ai-info/case-studies', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-11-19' },
@@ -144,9 +145,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   })
 
-  // French and German entries for the five translated pages. The English
+  // French and German entries for the translated pages. The English
   // entries above are untouched; these are appended, never substituted.
-  const localePriority: Record<LocalizedPage, number> = {
+  const localePriority: Record<TranslatedPage, number> = {
+    registration: 0.6,
+    migration: 0.6,
+    headless: 0.6,
+    training: 0.7,
     home: 0.9,
     services: 0.8,
     pricing: 0.7,
@@ -154,16 +159,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     about: 0.6,
   }
 
-  // Home hosting policy and pricing/support refreshed in both locales, 29 Oct 2026.
-  // Home hero, meta and summary moved to the websites-and-business-systems lead, 14 Nov 2026.
-  const localeContentDates: Partial<Record<LocalizedPage, string>> = {
-    home: '2026-11-14',
-    services: '2026-10-08',
-    pricing: '2026-10-29',
-    about: '2026-10-08',
+  const localeContentDates: Partial<Record<TranslatedPage, string>> = {
+    home: '2026-12-23',
+    services: '2026-12-23',
+    pricing: '2026-12-23',
+    about: '2026-12-23',
+    registration: '2026-12-23',
+    migration: '2026-12-23',
+    headless: '2026-12-23',
+    training: '2026-12-23',
   }
 
-  const localeEntries = localizedPages.flatMap((page: LocalizedPage) =>
+  const localeEntries = translatedPages.flatMap((page) =>
     (['fr', 'de'] as const).map((locale) => ({
       url: `${baseUrl}${localeRoutes[page][locale]}`,
       ...(localeContentDates[page] ? { lastModified: new Date(localeContentDates[page]!) } : {}),

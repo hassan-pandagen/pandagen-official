@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/lib/i18n/config";
 import { ogImageForPath } from "@/lib/seo/og";
 import type { Metadata } from "next";
 import ServicePageSchema from "@/components/services/ServicePageSchema";
@@ -21,7 +22,7 @@ const description = "Class booking systems from $10,000 for training schools. Se
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: path },
+  alternates: alternatesFor("training", "en"),
   openGraph: { title: `${name} | PandaCodeGen`, description, url: `https://www.pandacodegen.com${path}`, siteName: "PandaCodeGen", type: "website", images: [ogImageForPath(path)] },
   twitter: { card: "summary_large_image", title: `${name} | PandaCodeGen`, description },
 };

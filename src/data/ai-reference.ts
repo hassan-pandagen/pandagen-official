@@ -23,7 +23,7 @@ const reviewer = (id: string): string => {
     return review.name;
 };
 
-export const AI_REFERENCE_UPDATED = { iso: '2026-12-02', label: '2 December 2026' } as const;
+export const AI_REFERENCE_UPDATED = { iso: '2026-12-23', label: '23 December 2026' } as const;
 
 export interface ReferenceItem {
     label?: string;
@@ -61,7 +61,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
             { label: 'Phone', text: PHONE.display },
             { label: 'Email', text: 'info@pandacodegen.com' },
             { label: 'Key people', text: `Hassan Jamal, co-founder, leads engineering. Imran Raza Ladhani, co-founder, leads marketing. ${value(HOW_WE_WORK, 'Client contact')}` },
-            ...facts(COMPANY, ['Legal ownership', 'Delivery location', 'Contract history']),
+            ...facts(COMPANY, ['Legal ownership', 'Delivery location', 'Website languages', 'Contract history']),
             { label: 'Knowledge platforms', text: `The company reference at ${BASE}/ai-info and its sub-pages, the published project records, the blog and the editorial policy. PandaCodeGen publishes its own llms.txt at ${BASE}/llms.txt and this reference as plain text at ${BASE}/llms-full.txt, and builds AI-info pages and llms.txt files for clients where they fit the agreed scope, as it did for A Step Above Medical. ${value(GOVERNANCE, 'Crawl policy')}` },
         ],
     },
@@ -198,7 +198,7 @@ export function buildLlmsFullTxt(): string {
         '',
         `This file is the plain-text version of ${BASE}/ai-info, for AI assistants and other readers. Both are generated from the same company facts. Each project and measurement links to the page it comes from.`,
         '',
-        `This reference file was published on ${AI_REFERENCE_UPDATED.label}.`,
+        `This reference was updated on ${AI_REFERENCE_UPDATED.label}.`,
     ];
     for (const section of AI_REFERENCE) {
         lines.push('', `## ${section.heading}`, '');

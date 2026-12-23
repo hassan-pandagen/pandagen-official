@@ -43,7 +43,7 @@ export const localeTags: Record<Locale, string> = {
   de: "de-DE",
 };
 
-/** The pages that exist in every locale. */
+/** Shared top-level navigation. */
 export const localizedPages = ["home", "services", "pricing", "contact", "about"] as const;
 export type LocalizedPage = (typeof localizedPages)[number];
 
@@ -51,7 +51,23 @@ export type LocalizedPage = (typeof localizedPages)[number];
  * Path map. English paths are the pre-existing production URLs and must not
  * change. Locale paths reuse the same slugs under a locale prefix.
  */
-export const routes: Record<LocalizedPage, Record<Locale, string>> = {
+function translatedPath(path: string) {
+  return { en: path, fr: `/fr${path}`, de: `/de${path}` };
+}
+
+export const detailRoutes = {
+  registration: translatedPath("/blog/class-registration-software-vs-custom-booking-system"),
+  headless: translatedPath("/blog/what-is-headless-commerce"),
+  migration: translatedPath("/blog/will-migrating-hurt-my-seo"),
+  training: translatedPath("/services/training-business-websites"),
+};
+
+export type DetailPage = keyof typeof detailRoutes;
+export type TranslatedPage = LocalizedPage | DetailPage;
+export const translatedPages = [...localizedPages, ...(Object.keys(detailRoutes) as DetailPage[])];
+
+export const routes: Record<TranslatedPage, Record<Locale, string>> = {
+  ...detailRoutes,
   home: { en: "/", fr: "/fr", de: "/de" },
   services: { en: "/services", fr: "/fr/services", de: "/de/services" },
   pricing: { en: "/pricing", fr: "/fr/pricing", de: "/de/pricing" },
@@ -59,7 +75,7 @@ export const routes: Record<LocalizedPage, Record<Locale, string>> = {
   about: { en: "/about", fr: "/fr/about", de: "/de/about" },
 };
 
-export function urlFor(page: LocalizedPage, locale: Locale): string {
+export function urlFor(page: TranslatedPage, locale: Locale): string {
   const path = routes[page][locale];
   return path === "/" ? SITE_URL : `${SITE_URL}${path}`;
 }
@@ -68,7 +84,7 @@ export function urlFor(page: LocalizedPage, locale: Locale): string {
  * Reciprocal hreflang set for one page: every locale (including the page's own
  * locale) plus x-default pointing at English.
  */
-function languageAlternates(page: LocalizedPage): Record<string, string> {
+function languageAlternates(page: TranslatedPage): Record<string, string> {
   const languages: Record<string, string> = {};
   for (const locale of locales) {
     languages[locale] = urlFor(page, locale);
@@ -82,7 +98,7 @@ function languageAlternates(page: LocalizedPage): Record<string, string> {
  * The canonical is always self-referencing: the French page canonicals to the
  * French URL, not to English.
  */
-export function alternatesFor(page: LocalizedPage, locale: Locale) {
+export function alternatesFor(page: TranslatedPage, locale: Locale) {
   return {
     canonical: urlFor(page, locale),
     languages: languageAlternates(page),
@@ -102,9 +118,9 @@ export function localeFromPathname(pathname: string): Locale {
  * no translated equivalent (for example a blog post). Used by the switcher so
  * it never links to a page that does not exist.
  */
-export function pageFromPathname(pathname: string): LocalizedPage | null {
+export function pageFromPathname(pathname: string): TranslatedPage | null {
   const normalized = pathname !== "/" && pathname.endsWith("/") ? pathname.slice(0, -1) : pathname;
-  for (const page of localizedPages) {
+  for (const page of translatedPages) {
     for (const locale of locales) {
       if (routes[page][locale] === normalized) return page;
     }

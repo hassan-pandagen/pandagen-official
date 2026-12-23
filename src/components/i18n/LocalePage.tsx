@@ -11,6 +11,7 @@ import {
   urlFor,
   type Locale,
   type LocalizedPage,
+  type TranslatedPage,
 } from "@/lib/i18n/config";
 import { getDictionary, type TranslatedLocale } from "@/lib/i18n/dictionaries";
 import HeroLeadForm from "@/components/forms/HeroLeadForm";
@@ -19,6 +20,7 @@ import { CAL_BOOKING_URL } from "@/lib/booking";
 import FaqRows from "@/components/ui/FaqRows";
 import type { PricingContent, ContactContent, HomeContent } from "@/lib/i18n/dictionaries/types";
 import LocaleSwitcher from "./LocaleSwitcher";
+import { details } from "@/lib/i18n/details";
 
 const CONTACT_EMAIL = "info@pandacodegen.com";
 
@@ -99,11 +101,9 @@ export default function LocalePage({
                   wrap where English does not. text-balance splits them at an even
                   phrase boundary instead of orphaning a single word, and the shared
                   basis keeps both buttons the same width. */}
-              {/* 14 Nov 2026: the same two actions as the English hero. The case
-                  study is English-only, as the language note on these pages says. */}
               <div className="flex flex-col gap-3 sm:flex-row">
                 <Link
-                  href="/work/a-step-above-medical"
+                  href={routes.training[locale]}
                   className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 text-balance rounded-2xl bg-charcoal px-6 py-3 text-center font-bold leading-snug text-white transition-colors hover:bg-cognac sm:basis-0"
                 >
                   <span>{home.heroActions.system}</span>
@@ -167,6 +167,22 @@ export default function LocalePage({
           <p data-speakable="true" className="text-base leading-relaxed text-stone-700 md:text-lg">
             {content.summary}
           </p>
+          {page === "services" && (
+            <ul className="mt-6 space-y-3 font-semibold text-cognac">
+              {(["training", "registration", "headless", "migration"] as const).map(detail => (
+                <li key={detail}>
+                  <Link href={routes[detail][locale]} className="underline underline-offset-4">
+                    {details[locale][detail].title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
+          {pricing && (
+            <Link href={routes.training[locale]} className="mt-4 inline-block font-semibold text-cognac underline underline-offset-4">
+              {details[locale].training.title}
+            </Link>
+          )}
         </div>
       </section>
 
@@ -797,7 +813,7 @@ function HomeClosing({
   );
 }
 
-function LocaleHeader({
+export function LocaleHeader({
   locale,
   dict,
 }: {
@@ -848,14 +864,14 @@ function LocaleHeader({
   );
 }
 
-function LocaleFooter({
+export function LocaleFooter({
   locale,
   dict,
   page,
 }: {
   locale: TranslatedLocale;
   dict: ReturnType<typeof getDictionary>;
-  page: LocalizedPage;
+  page: TranslatedPage;
 }) {
   return (
     <footer className="border-t border-stone-200 bg-[#F5F5F4]">

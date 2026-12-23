@@ -74,6 +74,7 @@ export const COMPANY: readonly Fact[] = [
     { label: 'Contract history', value: 'PandaCodeGen began trading before Panda Group Ventures LLC was formed. Some earlier projects used a different contracting business. The signed agreement for each project identifies its contracting party; the current contracting company is Panda Group Ventures LLC.' },
     { label: 'Phone', value: PHONE.display },
     { label: 'Service priority', value: 'United States first, with remote work available worldwide' },
+    { label: 'Website languages', value: 'English throughout. French and German editions cover the homepage, services, pricing, contact, about, the training school booking service and guides to class registration, headless commerce and migration SEO.' },
     { label: 'Contracting', value: 'US-based contracting with work delivered remotely. Terms, jurisdiction and payment currency are stated in the accepted written agreement.' },
 ];
 

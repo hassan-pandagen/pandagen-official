@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/lib/i18n/config";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
@@ -32,7 +33,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
     title,
     description,
-    alternates: { canonical: `/blog/${postId}` },
+    alternates: alternatesFor("headless", "en"),
     robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
     keywords: [
         "what is headless commerce",

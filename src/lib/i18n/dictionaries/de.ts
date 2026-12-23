@@ -49,7 +49,7 @@ const de: Dictionary = {
         "Arbeiten Sie direkt mit Hassan und Imran an einer Website, einem Kundenportal oder einem verbundenen Arbeitsablauf, der zu Ihrem Unternehmen passt. Bündeln Sie Buchungen, Zahlungen und die tägliche Verwaltung, mit vereinbartem Umfang, klaren laufenden Kosten und individuellem Code, der Ihnen gehört. Individuelle und WordPress-Websites ab 1.500 $.",
     },
     heroActions: {
-      system: "Das Schulungssystem ansehen",
+      system: "Buchungssystem ansehen",
       call: "15-Minuten-Gespräch buchen",
     },
     summary:
@@ -89,7 +89,7 @@ const de: Dictionary = {
     faq: [
       {
         q: "Was kostet eine Migration von WordPress zu Next.js?",
-        a: "Individuelle Websites beginnen bei 1.500 US-Dollar für bis zu 7 Seiten (Starter) und bei 3.500 US-Dollar für 8 bis 20 Seiten mit einem passenden Inhaltsmodell und Migrationsplan (Growth). Scale beginnt bei 5.000 US-Dollar für mehr als 20 Seiten, große Kataloge, Abonnements, individuelle Bestellabläufe oder mehrere Sprachen. Ein kleiner Shop fällt nicht automatisch unter Scale. Bei einer Migration bestimmen auch Inhalte, Datenübernahme und Integrationen den Aufwand. Wir vereinbaren den Leistungsumfang und den festen Preis vor dem Start.",
+        a: "Für einen einfachen Umzug mit bis zu sieben Seiten kommt Starter ab 1.500 USD infrage. Bei 8 bis 20 Seiten mit vollständiger Inhaltsübernahme und Weiterleitungsplan beginnt Growth bei 3.500 USD. Vor dem Festpreisangebot prüfen wir die URLs, die zu übertragenden Daten und die Schnittstellen.",
       },
       {
         q: "Verliere ich bei der Migration meine Rankings?",
@@ -301,7 +301,7 @@ const de: Dictionary = {
       title: "Von den Gründern gebaut,",
       titleAccent: "nicht ausgelagert.",
       lead:
-        "Wenn Sie ein Gespräch buchen, antwortet Hassan. Er schreibt den Code. Imran verantwortet Marketing und Kundenreise. Ihr Vertragspartner ist unsere US-Gesellschaft; die Gründer arbeiten aus Karachi, Pakistan. Sie sprechen direkt mit den Personen, die Ihr Projekt betreuen.",
+        "Wenn Sie ein Gespräch buchen, antwortet Hassan. Er schreibt den Code. Imran verantwortet Marketing und Kundenreise. Ihr Vertragspartner ist unsere US-Gesellschaft; die Gründer arbeiten aus Karatschi, Pakistan. Sie sprechen direkt mit den Personen, die Ihr Projekt betreuen.",
       people: [
         {
           name: "Hassan Jamal",
@@ -421,10 +421,10 @@ const de: Dictionary = {
     },
     hero: {
       eyebrow: "Was wir bauen",
-      title: "Leistungen und",
-      titleAccent: "Architektur.",
+      title: "Websites, Onlineshops",
+      titleAccent: "und Verwaltungssysteme",
       lead:
-        "Eine neue Website, eine Verbesserung oder eine Migration: Wir stimmen die passende Arbeit auf Ihr Unternehmen und Ihr Budget ab.",
+        "Ihre Kunden buchen und bezahlen online. Ihr Team verwaltet Anmeldungen und Zahlungen an einem Ort. Wir verbessern auch bestehende Websites oder ziehen sie auf eine neue Plattform um.",
     },
     summary:
       "PandaCodeGen erstellt WordPress-Websites, wenn sie zum Vorhaben passen, sowie individuelle Websites und Software. Die Gründer begleiten neue Projekte, Verbesserungen und Migrationen. Seiten, Funktionen, Zugänge, laufende Kosten und Übergabe werden vor Arbeitsbeginn vereinbart.",
@@ -465,7 +465,7 @@ const de: Dictionary = {
       {
         title: "Festpreis für den schriftlichen Leistungsumfang",
         body:
-          "Drei Stufen, keine Abrechnung nach Stunden: Starter ab 1.500 $, Growth ab 3.500 $ und Scale ab 5.000 $. Alles Größere wird nach einem Gespräch kalkuliert. Eine übliche Zahlungsoption sind 30 % zum Projektstart und 70 % zum Liefermeilenstein, der in den angenommenen Projektbedingungen definiert ist; ein anderer Zahlungsplan kann schriftlich vereinbart werden.",
+          "Im Angebot steht, welche Seiten, Schnittstellen und Tests im Preis enthalten sind. Für zusätzliche Arbeiten nennen wir Ihnen vorab Kosten und Zeitaufwand und holen Ihre Freigabe ein.",
       },
       {
         title: "Wie die Performance geprüft wird",
@@ -500,10 +500,10 @@ const de: Dictionary = {
       title: "Eine Website für Ihr Unternehmen.",
       titleAccent: "Ein klarer Preis im schriftlichen Angebot.",
       lead:
-        "Wählen Sie das nächstgelegene Startpaket und ergänzen oder streichen Sie Seiten und Funktionen in einem schriftlichen Angebot. Eine übliche Zahlungsstruktur sind 30 % zum Projektstart und 70 % zum Liefermeilenstein, der in den angenommenen Projektbedingungen definiert ist; für ein bestimmtes Projekt kann ein anderer schriftlicher Zahlungsplan vereinbart werden.",
+        "Beschreiben Sie, was Ihre Kunden online erledigen sollen. Sie erhalten ein schriftliches Angebot mit Funktionen, vereinbarten Tests und Festpreis.",
     },
     summary:
-      "Individuelle Websites und Onlineshops von PandaCodeGen beginnen bei 1.500 $ (Starter), 3.500 $ (Growth) und ab 5.000 $ (Scale). Für WordPress-Websites gelten dieselben Einstiegspreise. Reparaturen und gezielte Verbesserungen werden nach ihrem jeweiligen Umfang angeboten. Alles Größere wird nach einem Gespräch kalkuliert. Der Preis steht fest, sobald der schriftliche Umfang vereinbart ist. Änderungen des Umfangs und Preises benötigen vorab Ihre schriftliche Freigabe. Es gibt keine Mindestprojektgröße. Eine übliche Zahlungsstruktur ist 30 % zum Start und 70 % beim Liefermeilenstein; die angenommenen Bedingungen legen den Zahlungsplan fest. Code, Designdateien und Konten gehören am Ende Ihnen. Monatliche Leistungen wie KI-SEO oder laufender Support sind optional und werden separat kalkuliert. Der Preis hängt von der Menge an Inhalten, den Integrationen und dem ab, was ohne Bruch übernommen werden muss, nicht von der Seitenzahl allein. Ihr schriftliches Angebot nennt den genauen Betrag.",
+      "Eine Landingpage auf Ihrer bestehenden Website mit Ihren Texten und Ihrem Design kostet ab 500 USD. Die Einstiegspreise für komplette Websites liegen bei 1.500 USD (Starter), 3.500 USD (Growth) und 5.000 USD (Scale). Eine Website mit Portal, Onlinebuchung und Zahlungsabwicklung beginnt bei 10.000 USD.",
     tiersHeading: "Beispielhafte Startpakete",
     currencyNote:
       "Alle Beträge in US-Dollar (USD). Währung, Steuern und Fälligkeiten werden in den angenommenen Projektbedingungen festgehalten.",
@@ -583,7 +583,7 @@ const de: Dictionary = {
         number: "05",
         title: "Zahlung, Änderungen und Eigentum",
         body:
-          "Eine übliche Zahlungsoption sind 30 % zum Projektstart und 70 % zum definierten Liefermeilenstein; die Parteien können schriftlich etwas anderes vereinbaren. Währung, Steuern, Korrekturschleifen, separat bepreiste Ergänzungen, Eigentumsübertragung, Lizenzen, Konten und Drittanbieterkosten werden vor der Umsetzung festgehalten.",
+          "Das Angebot regelt die Zahlungstermine, Korrekturschleifen, Lizenzen, Kosten externer Dienste und die Übergabe von Konten und Code.",
       },
       {
         number: "06",
@@ -635,7 +635,7 @@ const de: Dictionary = {
       },
       {
         q: "Wie funktionieren die Zahlungsmeilensteine?",
-        a: "Eine übliche Option sind 30 % zum Projektstart und 70 % zum Liefermeilenstein, der in den angenommenen Projektbedingungen definiert ist; die Parteien können auch einen anderen schriftlichen Zahlungsplan vereinbaren. Die angenommenen Bedingungen halten zudem Währung, Steuern, Fälligkeiten, Freigabepunkte sowie Pausen- oder Kündigungsregelungen fest.",
+        a: "Bei Websites zahlen Sie 30 % zu Beginn und 70 % zum Start der Website. Bei Websites mit Verwaltungssystem zahlen Sie 30 % zu Beginn, 40 %, sobald das System zur Prüfung bereitsteht, und 30 % nach erfolgreicher Testbuchung im Livebetrieb und Veröffentlichung.",
       },
       {
         q: "Was, wenn mein Projekt größer ist als Scale?",
@@ -713,14 +713,14 @@ const de: Dictionary = {
         "Lernen Sie die Gründer von PandaCodeGen kennen. Seit Februar 2026 planen wir neue Websites, Relaunches und Migrationen mit schriftlichen Abnahmekriterien.",
     },
     hero: {
-      eyebrow: "Die Anti-Agentur · Gegründet im Februar 2026 · Von den Mitgründern geführt",
-      title: "Entscheiden, was gebaut wird,",
-      titleAccent: "bevor Produktionscode entsteht.",
+      eyebrow: "PandaCodeGen · Seit Februar 2026",
+      title: "Lernen Sie die Gründer",
+      titleAccent: "kennen",
       lead:
-        "PandaCodeGen gestaltet und entwickelt individuelle Business-Websites, Onlineshops und Software. Manche Kunden starten bei null, manche ersetzen eine Website, die zu klein geworden ist, manche ziehen eine bestehende um, bei der URLs, Inhalte, Integrationen und Messung zählen. Jeder Weg beginnt mit Belegen und einem schriftlichen Leistungsumfang.",
+        "Sie besprechen Ihr Projekt direkt mit Hassan und Imran. Gemeinsam legen Sie fest, was Kunden auf der Website erledigen können und welche Aufgaben Ihr Team anschließend übernimmt.",
     },
     summary:
-      "PandaCodeGen ist ein im Februar 2026 gegründetes Webentwicklungsstudio mit Sitz in Stafford, Texas. Das Unternehmen wird von seinen beiden Mitgründern geführt: Hassan Jamal, Mitgründer und leitender Ingenieur, sowie Imran Raza Ladhani, Mitgründer und Marketingleiter. Die Gründer bleiben vom ersten Gespräch bis zur Lieferung beteiligt.",
+      "Hassan Jamal und Imran Raza Ladhani haben PandaCodeGen im Februar 2026 gegründet. Hassan leitet die Entwicklung, Imran das Marketing. Beide arbeiten von Karatschi in Pakistan aus. Die Postanschrift unserer US-Gesellschaft Panda Group Ventures LLC liegt in Stafford, Texas.",
     sections: [
       {
         title: "Migrationskontinuität",
@@ -759,7 +759,7 @@ const de: Dictionary = {
       },
       {
         q: "Wo hat das Unternehmen seinen Sitz?",
-        a: "PandaCodeGen wurde im Februar 2026 gegründet; die Anschrift lautet 12250 S Kirkwood Rd, Apt 1128, Stafford, TX 77477, USA.",
+        a: "PandaCodeGen besteht seit Februar 2026. Unser Team arbeitet in Karatschi, Pakistan. Unsere US-Postanschrift lautet 12250 S Kirkwood Rd, Apt 1128, Stafford, TX 77477.",
       },
     ],
   },

@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/lib/i18n/config";
 import BlogCoverFigure from "@/components/blog/BlogCoverFigure";
 import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
@@ -24,9 +25,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
     title: "Will Migrating Hurt My SEO? Website Migration Checklist",
     description: "A practical website-migration SEO checklist covering URL mapping, redirects, metadata, crawl checks, rollback planning, and post-launch monitoring.",
-    alternates: {
-        canonical: "/blog/will-migrating-hurt-my-seo",
-    },
+    alternates: alternatesFor("migration", "en"),
     keywords: [
         "will migrating my website hurt my seo",
         "will I lose my google rankings if I migrate",

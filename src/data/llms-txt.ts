@@ -68,7 +68,7 @@ The full company reference, as plain text: ${BASE}/llms-full.txt
 - How a project works: the founders stay the client's contacts, the scope and fixed price are agreed in writing first, and the agreed customer and staff journeys are tested before launch. Details: ${BASE}/ai-info/team-and-company
 - Engineering is performed remotely from Karachi, Pakistan.
 - Service priority: United States first, with remote work available worldwide.
-- Languages: the site is English-first. Five core pages (home, services, pricing, contact, about) are also available in French (/fr) and German (/de). All other pages, including the blog and individual service pages, are English only.
+- Languages: ${fact(COMPANY, 'Website languages')} [Français](${BASE}/fr) · [Deutsch](${BASE}/de)
 - Crawl policy: all crawlers, including AI crawlers, may access the site; only /api/ and /_next/data/ are excluded. See /robots.txt.
 - Agentic browsing: as checked on 9 October 2026, pandacodegen.com and pandapatches.com each score 3 of 3 in the Agentic Browsing category of PageSpeed Insights, with a Lighthouse SEO score of 100. In that dated check, pandapatches.com appeared in the Chrome UX Report and pandacodegen.com did not. Missing CrUX data alone does not establish total traffic: inclusion depends on eligible user samples and page or origin eligibility. This is a statement about machine readability, not about traffic or rankings.
 - Third-party measurement: where PandaCodeGen publishes measurements of sites it does not own, the instrument, dates and sample selection are stated on the page, and the sites, their owners and the agencies that built them are not named.

@@ -1,3 +1,4 @@
+import { alternatesFor } from "@/lib/i18n/config";
 import Image from "next/image";
 import Link from "next/link";
 import StackGuide, { GuideTable, stackGuideMetadata } from "@/components/blog/StackGuide";
@@ -27,7 +28,7 @@ import { CAL_BOOKING_URL } from "@/lib/booking";
 // page checked). MyTASystem dropped: no official page could be read. Size table, workflow, data and
 // compliance, custom build and three contract questions added from the Deep Research topic gaps.
 const id = "class-registration-software-vs-custom-booking-system";
-export const metadata = stackGuideMetadata(id);
+export const metadata = { ...stackGuideMetadata(id), alternates: alternatesFor("registration", "en") };
 
 /** The nth dollar amount in a spec fact's value, so arithmetic follows the checked price. */
 const usd = (factId: string, n = 0) => Number(spec(factId).value.match(/\$([\d.,]+)/g)![n].slice(1).replace(/,/g, ""));
