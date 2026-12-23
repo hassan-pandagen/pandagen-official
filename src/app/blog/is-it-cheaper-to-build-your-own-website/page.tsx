@@ -42,7 +42,7 @@ const articleSchema = {
         {
             "@type": "Article", "@id": `${CANONICAL}#article`,
             "headline": TITLE, "description": DESC, "image": ogImageUrlForPath(URL_PATH),
-            "datePublished": "2026-09-13T00:00:00-05:00", "dateModified": "2026-12-22T00:00:00+05:00",
+            "datePublished": "2026-09-13T00:00:00-05:00", "dateModified": "2026-12-23T00:00:00+05:00",
             "author": {
                 "@type": "Person", "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
                 "name": "Hassan Jamal", "url": "https://www.pandacodegen.com/about/hassan",
@@ -61,7 +61,7 @@ const articleSchema = {
         {
             "@type": "WebPage", "@id": `${CANONICAL}#webpage`, "url": CANONICAL,
             "name": TITLE, "description": DESC, "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
-            "datePublished": "2026-09-13T00:00:00-05:00", "dateModified": "2026-12-22T00:00:00+05:00", "inLanguage": "en-US",
+            "datePublished": "2026-09-13T00:00:00-05:00", "dateModified": "2026-12-23T00:00:00+05:00", "inLanguage": "en-US",
         },
     ],
 };

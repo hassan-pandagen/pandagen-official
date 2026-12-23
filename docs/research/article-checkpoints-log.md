@@ -1670,14 +1670,29 @@ Checked: tsc, eslint, tests, claims, build, axe, phone and desktop pictures. Che
 
 ## 23 December 2026: internal link audit
 
-Whole site, 189 pages and about 23,850 links, with scripts/internal_link_audit.py on a production build. No broken, redirected, empty or unreachable links before or after.
+Tool: scripts/internal_link_audit.py on a production build of commit fe151f00. 189 sitemap pages and 23,850 links counting menus and footers. That's the 180 pages of the same day's axe scan plus 8 new French and German pages and /work/shopify-storefront-demo. No broken, redirected, empty or unreachable links before or after. Links inside page content, with status and link text: datasets/internal-links-2026-12/links.csv (3,340 rows; French and German pages were checked but aren't in the file).
 
-- "wordpress to next.js migration services" (Search Console, 23 September to 21 December): the how-to post had 172 views at 52, /services/wordpress-migration 82 at 54, the agency list 19 at 78. Now one owner per intent: the service page for "services", the agency list for "agency", the how-to post for the steps. The how-to post and the agency list link to the service page near the top, and five posts name it "WordPress to Next.js migration services" in the shared link block.
-- The agency list had no links from other posts and now has three.
+Impressions below are Google Search Console web search, all countries, 23 September to 21 December 2026.
+
+- Query "wordpress to next.js migration services": how-to-migrate-wordpress-to-nextjs 172 impressions at position 52, /services/wordpress-migration 82 at 54, wordpress-to-nextjs-migration-agencies 19 at 78. Our own links now point at one page per intent: the service page for "services", wordpress-to-nextjs-migration-agencies for "wordpress to next.js migration agency", the how-to post for the steps. This doesn't guarantee a position.
+- The how-to post and the agency list link to the service page near the top. 42 pages link to it from their content, in 21 wordings. The most used are "WordPress migration" (9 pages), "WordPress and website migration services" (9), "WordPress migration service" (5) and "WordPress to Next.js migration services" (5).
+- wordpress-to-nextjs-migration-agencies had no links from other posts and now has three.
 - Service pages no post linked to: landing page (now 4 posts), AI automation (2), medical (1), nonprofit (1).
-- Posts with no service link: four of six now have one. The two accessibility posts wait for the accessibility service page.
-- Posts no other post linked to: CMS market share (now 1) and product catalog (2). The Stocky guide went from 1 to 2.
-- 27 scrolling tables on 15 pages and components can now be reached with a keyboard on a phone-width screen.
-- Left alone: "webflow migration cost" is split across four posts (website-migration-cost-2026 146 views at 17, webflow-true-cost 89 at 25, leaving-webflow-2026 and webflow-migration-cost). That needs a title or merge decision, so it waits for the January title test.
+- Posts with no service link: four of six now have one. The two accessibility posts wait until the accessibility service page exists.
+- Posts no other post linked to: cms-market-share-2026 (now 1) and product-catalog-website-without-cart (2). shopify-stocky-sunset-date-2026 went from 1 to 2.
+- 27 scrolling tables can now be reached with a keyboard. Tested with real Tab and arrow keys at 390 px on the 14 pages that hold 26 of them: all 35 tables on those pages take focus, show a focus ring, scroll and let go. Not tested: the results table in the free audit, which only shows after an audit runs.
 
-Links and table attributes only, so no lastModified dates changed. Check back 6 and 20 January 2027.
+- axe scan of all 189 pages at 390 px: two faults, both fixed after fe151f00. The copyable scorecard on cheap-web-developer couldn't be reached with a keyboard, and the review note on /services/training-business-websites was dark text on a dark panel (1.47:1).
+- Structured data on aeo-playbook-built-into-every-website, google-algorithm-updates and is-it-cheaper-to-build-your-own-website said 22 December while the page and post list said 23. All now say 23, the day the text changed.
+
+fe151f00 holds links and table attributes only. No title or H1 changed, and no lastModified date moved because of a link.
+
+Posts changed: agentic-browsing-pagespeed-score, ai-referral-revenue-2026, ai-search-visibility-tracking, custom-website-5000-whats-included, gohighlevel-keep-crm-replace-website, gohighlevel-vs-wordpress, how-long-does-a-custom-website-take, how-much-does-a-website-cost, how-to-achieve-100-pagespeed, how-to-document-business-workflows, how-to-migrate-wordpress-to-nextjs, how-website-speed-affects-seo, is-it-cheaper-to-build-your-own-website, leaving-webflow-2026, nextjs-sanity-stack, pagepro-alternatives, payload-cms-pricing, sanity-pricing, top-custom-web-development-agencies-usa-2026, top-nextjs-agencies-2026, webflow-user-accounts-sunset-date-2026, website-redesign-cost, website-rfp-template, why-competitor-outranks-you, why-we-chose-nextjs-over-wordpress-2026, wix-vs-custom-website, wordpress-ai-security-risk-2026, wordpress-migration-cost, wordpress-to-nextjs-migration-agencies, wordpress-vs-nextjs. Also: src/app/tools/shopify-speed-check/page.tsx, src/app/tools/website-quote-check/page.tsx, src/components/audit/AuditWidget.tsx, src/components/blog/TopicUpLink.tsx.
+
+Left for January:
+- "webflow migration cost" (252 impressions) and "webflow migration cost 2026" (179) are split across website-migration-cost-2026, webflow-true-cost, leaving-webflow-2026 and webflow-migration-cost. Earlier notes name two different owners, webflow-migration-cost and webflow-true-cost, so settle that first.
+- pagepro-alternatives: recheck on 3 January.
+- Title test, once Google's January 2027 core update has finished.
+- After the deploy: axe on the live site. The 62 problems on 8 pages found on 23 December are fixed in an earlier commit that isn't live yet.
+
+Check back 6 and 20 January 2027.

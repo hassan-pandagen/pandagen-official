@@ -369,7 +369,7 @@ export default function CheapWebDeveloperPage() {
             payments, means stop: don&apos;t pay a deposit until that line is in writing. Otherwise, the
             higher total is the safer quote, whatever the price.
           </BlogText>
-          <pre className="my-6 overflow-x-auto rounded-xl border border-stone-200 bg-stone-50 p-5 text-sm leading-relaxed text-stone-700" aria-label="Quote scorecard to copy">{`Quote from: ____________   Price: ________
+          <pre className="my-6 overflow-x-auto rounded-xl border border-stone-200 bg-stone-50 p-5 text-sm leading-relaxed text-stone-700" tabIndex={0} role="region" aria-label="Quote scorecard to copy">{`Quote from: ____________   Price: ________
 
 Pages and features ........ 0 1 2
 Content ................... 0 1 2

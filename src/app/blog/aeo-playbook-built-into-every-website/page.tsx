@@ -64,7 +64,7 @@ const articleSchema = {
             "description": "An evidence-led AEO playbook covering crawlability, useful content, structured data, measurement, and AI-search eligibility without citation guarantees.",
             "image": ogImageUrlForPath("/blog/aeo-playbook-built-into-every-website"),
             "datePublished": "2026-05-18T00:00:00-05:00",
-            "dateModified": "2026-12-22T00:00:00-05:00",
+            "dateModified": "2026-12-23T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -118,7 +118,7 @@ const articleSchema = {
             "description": "An evidence-led playbook for crawlability, useful content, structured data, and AI-search measurement.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-05-18T00:00:00-05:00",
-            "dateModified": "2026-12-22T00:00:00-05:00",
+            "dateModified": "2026-12-23T00:00:00-05:00",
             "inLanguage": "en-US"
         },
         {
