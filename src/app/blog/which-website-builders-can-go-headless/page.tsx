@@ -30,11 +30,8 @@ const SPEC_IDS = [
     "wix-headless-price",
     "wix-headless-solutions",
     "squarespace-api-scope",
-    "webflow-cloud-frameworks",
     "gohighlevel-api-scope",
 ] as const;
-
-const checkedOn = asOf("squarespace-api-scope");
 
 const title = "Which Website Builders Can Actually Go Headless in 2026";
 const description =
@@ -62,7 +59,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-18",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/which-website-builders-can-go-headless")],
@@ -80,7 +77,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/which-website-builders-can-go-headless"),
             datePublished: "2026-08-18T00:00:00-05:00",
-            dateModified: "2026-12-22T00:00:00-05:00",
+            dateModified: "2026-12-23T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -120,15 +117,23 @@ const articleSchema = {
     ],
 };
 
-/** One row per platform: what its documented APIs return and what a shopper's browser needs. */
+/** One row per platform: what its documented APIs return, the plan they need and the published request limit. */
 const PLATFORMS = [
-    { name: "Shopify", content: "Yes", commerce: "Yes", api: "GraphQL (Storefront API)", access: "Public access token, or tokenless for basic data" },
-    { name: "WooCommerce", content: "Yes", commerce: "Yes", api: "REST (WordPress REST API and Store API)", access: "None to read; cart changes need a nonce or cart token" },
-    { name: "Wix", content: "Yes", commerce: "Yes", api: "REST and JavaScript SDK", access: "A Wix Headless client ID" },
-    { name: "Webflow", content: "Yes", commerce: "No", api: "REST (Content Delivery API)", access: "API token" },
-    { name: "GoHighLevel", content: "Blog only", commerce: "No", api: "REST (Blogs API)", access: "Account token" },
-    { name: "Squarespace", content: "No", commerce: "No", api: "REST, for running the store", access: "API key (Commerce Advanced) or OAuth" },
+    { name: "Shopify", content: "Yes", commerce: "Yes", plan: "Not stated on the API pages we read", limit: "No fixed limit for real shoppers; bots and checkout creation are limited" },
+    { name: "WooCommerce", content: "Yes", commerce: "Yes", plan: "No plan; you pay for your own hosting", limit: "None stated; your server is the limit" },
+    { name: "Wix", content: "Yes", commerce: "Yes", plan: "Free to start; premium for payments and your own domain", limit: "Not stated on the page we read" },
+    { name: "Webflow", content: "Yes", commerce: "No", plan: "Not stated on the API pages we read", limit: "60 or 120 requests a minute by plan; stored (cached) answers don't count" },
+    { name: "GoHighLevel", content: "Blog only", commerce: "No", plan: "Every plan, from Starter", limit: "100 requests every 10 seconds, 200,000 a day" },
+    { name: "Squarespace", content: "No", commerce: "No", plan: "Commerce Advanced, for your own API key", limit: "300 requests a minute" },
 ];
+
+const API_LIMIT_SOURCES = [
+    ["Webflow: request limits by plan", "https://developers.webflow.com/data/reference/rate-limits"],
+    ["Webflow: Content Delivery API", "https://developers.webflow.com/data/docs/working-with-the-cms/content-delivery"],
+    ["GoHighLevel: API plans and limits", "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api"],
+    ["Squarespace: API keys and the plan they need", "https://developers.squarespace.com/commerce-apis/authentication-and-permissions"],
+    ["Squarespace: request limits", "https://developers.squarespace.com/commerce-apis/rate-limits"],
+] as const;
 
 const CELL_TONE: Record<string, string> = {
     Yes: "text-emerald-600 font-bold",
@@ -163,7 +168,8 @@ export default function WhichBuildersHeadlessPage() {
                         </p>
                         <p className="mt-4 text-sm leading-relaxed text-stone-600">
                             Headless means your visitors see a site your developer built, while the platform keeps
-                            storing the content, products and orders behind it.
+                            storing the content, products and orders behind it. You need a developer on every one of
+                            these platforms, and you pay for the new site&apos;s hosting on top of the platform&apos;s own plan.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -180,18 +186,18 @@ export default function WhichBuildersHeadlessPage() {
 
                     <BlogHeader>What each builder&apos;s API can do</BlogHeader>
                     <BlogText>
-                        Look at two columns first. &ldquo;Content&rdquo; means an API returns your pages or posts so another site can show them. &ldquo;Shop&rdquo; means an API can list products, hold a cart and get the customer to a checkout. A builder needs a yes in the column you depend on. In the last column, a token is a key your developer creates so the platform knows who is asking, and a nonce is a short-lived code that shows a request came from the site&apos;s own page.
+                        Shopify, WooCommerce and Wix have APIs for both content and a shop. Webflow has one for content only, GoHighLevel for blog posts only, and Squarespace for neither. An API is how one program asks another for data. Here, &ldquo;content&rdquo; means it returns your pages or posts so another site can show them, and &ldquo;shop&rdquo; means it can do all three shop jobs: list products, hold a cart and take the customer to a checkout.
                     </BlogText>
                     <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="API capabilities by website builder">
                         <table className="w-full min-w-[42rem] border-collapse text-left text-sm">
-                            <caption className="sr-only">API capabilities by website builder, checked {checkedOn}</caption>
+                            <caption className="sr-only">API capabilities, plans and request limits by website builder</caption>
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
                                     <th scope="col" className="px-4 py-3 font-bold">Platform</th>
                                     <th scope="col" className="px-4 py-3 font-bold">Content</th>
                                     <th scope="col" className="px-4 py-3 font-bold">Shop</th>
-                                    <th scope="col" className="px-4 py-3 font-bold">Type of API</th>
-                                    <th scope="col" className="px-4 py-3 font-bold">Access it needs</th>
+                                    <th scope="col" className="px-4 py-3 font-bold">Plan needed</th>
+                                    <th scope="col" className="px-4 py-3 font-bold">Request limit</th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -200,39 +206,54 @@ export default function WhichBuildersHeadlessPage() {
                                         <th scope="row" className="px-4 py-3 font-bold text-charcoal">{p.name}</th>
                                         <td className={`px-4 py-3 ${CELL_TONE[p.content]}`}>{p.content}</td>
                                         <td className={`px-4 py-3 ${CELL_TONE[p.commerce]}`}>{p.commerce}</td>
-                                        <td className="px-4 py-3 text-stone-700">{p.api}</td>
-                                        <td className="px-4 py-3 text-stone-600">{p.access}</td>
+                                        <td className="px-4 py-3 text-stone-700">{p.plan}</td>
+                                        <td className="px-4 py-3 text-stone-600">{p.limit}</td>
                                     </tr>
                                 ))}
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        This comes from each vendor&apos;s own API documentation, checked {checkedOn}. It shows what is possible, not what a build costs or how pleasant the API is to work with.
+                        This comes from each vendor&apos;s own API documentation, with Webflow, GoHighLevel and Squarespace plans and limits read on December 23, 2026. The others are dated in the source list. A request is one question the new site asks the platform. Your developer can keep a stored copy of each answer so the site asks less often.
                     </BlogText>
 
                     <BlogHeader>Do you need to go headless?</BlogHeader>
                     <BlogText>
-                        Probably not. The test is whether you can name one thing your current storefront can&apos;t do and that costs you sales or staff time. If you can&apos;t, stay where you are. A small business site or an ordinary shop usually gets more from fixing its theme, apps and images than from a second codebase. Headless means you pay for a front end, its hosting and a developer to look after both. When a platform retires an old version of its API, your developer has to update the front end, so budget for upkeep every year and not only for the build.{" "}
-                        It starts to make sense when the back office works well and the storefront is what holds you back: a product configurator the theme can&apos;t do, one catalogue feeding several sites, or pages your team can&apos;t change without breaking something. Our guide to{" "}
+                        Probably not. The test is whether you can name one thing your current storefront can&apos;t do and that costs you sales or staff time. If you can&apos;t, stay where you are. A small business site or an ordinary shop usually gets more from fixing its theme, apps and images than from a second site to look after. Headless means you pay for the new site (the front end), its hosting and a developer to look after both. Shopify, for example, supports each version of its API for{" "}
+                        <a href="https://shopify.dev/docs/api/usage/versioning" target="_blank" rel="noopener noreferrer" className="text-cognac underline">at least 12 months</a>, so your developer has to update the front end regularly. Budget for upkeep every year and not only for the build.{" "}
+                        It starts to make sense when the back office works well and the storefront is what holds you back: a build-your-own-product tool the theme can&apos;t do, one catalogue feeding several sites, or pages your team can&apos;t change without breaking something. Our guide to{" "}
                         <Link href="/blog/what-is-headless-commerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what headless commerce is</Link>{" "}
                         goes through the trade-offs, and{" "}
                         <Link href="/blog/shopify-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the headless Shopify guide</Link>{" "}
                         covers what it costs.
                     </BlogText>
+                    <BlogText>
+                        Your staff&apos;s day hardly changes. They keep editing products and posts in Shopify, WordPress, Wix or Webflow, and the new site picks up the changes. What does change is page layout: moving a section on the new site is a job for your developer, unless they build an editor for it.
+                    </BlogText>
+                    <BlogText>Before you sign, ask the developer:</BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 text-stone-700">
+                        <li>Who sets up redirects, so old addresses still lead to the right page?</li>
+                        <li>Who pays for hosting, and whose name is on the account?</li>
+                        <li>Which of our plugins or apps change the storefront today, and what replaces each one?</li>
+                        <li>Who updates the site when the platform changes its API, and what does that cost a year?</li>
+                        <li>
+                            Will our products still reach AI shopping tools? Shopify sends products to channels such as ChatGPT{" "}
+                            <a href="https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts" target="_blank" rel="noopener noreferrer" className="text-cognac underline">through its product catalog or Google Merchant Center</a>. That page doesn&apos;t say how a headless store is treated, so ask your developer to confirm it with Shopify and test one product.
+                        </li>
+                    </ul>
 
                     <BlogHeader>Shopify: content and shop from one API</BlogHeader>
                     <BlogText>
                         Shopify supports headless fully. Its Storefront API returns {spec("shopify-storefront-api-content").value}, so the shop and the blog can come from one place without a second content system.{" "}
-                        The API uses GraphQL, a query language where the site asks for exactly the fields it needs, so your developer has to know it. A custom storefront hands the customer over to{" "}
+                        Your developer needs to know GraphQL, the query language it uses. A custom storefront hands the customer over to{" "}
                         <a href="https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart/manage" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify&apos;s checkout through a checkout URL</a>.
                     </BlogText>
 
                     <BlogHeader>WooCommerce: open, but two APIs and your own hosting</BlogHeader>
                     <BlogText>
                         <Link href="/services/woocommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WooCommerce</Link>{" "}
-                        supports headless through its Store API, which covers products, cart and checkout. A shopper&apos;s browser can call it without logging in. The WordPress REST API supplies the posts and pages.{" "}
-                        Don&apos;t confuse either with the WooCommerce REST API. That one is {spec("woocommerce-rest-api-scope").value}, so a storefront built on it gets stuck when the customer wants to pay.
+                        supports headless through its Store API, which covers products, cart and checkout. Reading products needs no login. Changing a cart needs a temporary password, which your developer sets up. The WordPress REST API supplies the posts and pages.{" "}
+                        WooCommerce has a third API, the WooCommerce REST API, for managing the shop from the back office. It has no cart or checkout, so don&apos;t build a storefront on it.
                     </BlogText>
                     <BlogText>
                         You also run the server. That gives you the most freedom of the six and the most upkeep: updates, security and any limits your host sets are yours to deal with.
@@ -253,15 +274,15 @@ export default function WhichBuildersHeadlessPage() {
                         returns CMS items for websites, apps and email, and Webflow describes it as suited to high-volume requests. We found no cart or checkout API in its documentation, so a Webflow shop can&apos;t be rebuilt this way.
                     </BlogText>
                     <BlogText>
-                        Webflow also lets you host your own code beside your site. Webflow Cloud hosts apps built with {spec("webflow-cloud-frameworks").value} next to your Webflow site. That helps if you want custom code, but not if you wanted to leave Webflow&apos;s hosting. In that case read{" "}
+                        If what you want is to leave Webflow altogether, read{" "}
                         <Link href="/blog/leaving-webflow-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our notes on leaving Webflow</Link>.
                     </BlogText>
 
                     <BlogHeader>GoHighLevel: blog posts only</BlogHeader>
                     <BlogText>
-                        GoHighLevel can send blog posts to another site. The list endpoint gives you titles and details without the text, and{" "}
+                        GoHighLevel can send blog posts to another site. One request lists the titles without the text, and{" "}
                         <a href="https://marketplace.gohighlevel.com/docs/ghl/blogs/get-blog-post-by-id" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Get Blog Post by ID</a>{" "}
-                        returns the full post as HTML. We found nothing that returns funnel or website pages in a form you could reuse.
+                        returns the full post, ready to show on a page. We found nothing that returns funnel or website pages in a form you could reuse.
                     </BlogText>
                     <BlogText>
                         Most owners don&apos;t need that. You can{" "}
@@ -272,7 +293,7 @@ export default function WhichBuildersHeadlessPage() {
 
                     <BlogHeader>Squarespace: neither</BlogHeader>
                     <BlogText>
-                        Squarespace can&apos;t go headless with its documented APIs. They cover {spec("squarespace-api-scope").qualifier}. You can read orders and adjust stock, but nothing returns a page or a blog post, and nothing takes a shopper to checkout from a site you built.
+                        No, Squarespace can&apos;t go headless. Its documented APIs can read orders and adjust stock, but none of them returns a page or a blog post, and none takes a shopper to checkout from a site you built.
                     </BlogText>
                     <BlogText>
                         So you can&apos;t keep Squarespace and replace only the front end. You&apos;d be moving off it. Our{" "}
@@ -282,20 +303,17 @@ export default function WhichBuildersHeadlessPage() {
 
                     <BlogHeader>What came back when we asked for the data</BlogHeader>
                     <BlogText>
-                        On December 22, 2026 we sent plain requests, with no login, to two public sites that run WooCommerce. Both returned their products as JSON, a plain data format, through the Store API, and one also returned its blog posts through the WordPress API. That&apos;s what &ldquo;no login needed&rdquo; looks like in practice.
-                    </BlogText>
-                    <BlogText>
-                        Squarespace surprised us. Adding <code>?format=json</code> to a public Squarespace blog address returned the page&apos;s data. It isn&apos;t one of the APIs Squarespace lists, so we wouldn&apos;t build a site on it, though it can help you copy text out during a move. This was a small check on public pages. It doesn&apos;t cover drafts, private stores or the platforms that need a token.
+                        WooCommerce data did come back without a login. On December 22, 2026 we sent plain requests to two public sites that run it. Both returned their products through the Store API, and one also returned its blog posts through the WordPress API. This was a small check on public pages, so it says nothing about private stores or the platforms that need a key.
                     </BlogText>
 
                     <BlogHeader>How we split a store ourselves</BlogHeader>
                     <BlogText>
-                        We moved the Panda Patches storefront from WordPress to Next.js and still maintain it. Our co-founder Imran owns the store. Sanity holds the product content, Supabase the order data, and Square takes the payment, so the team can edit a product without touching checkout. The{" "}
+                        On Panda Patches, Sanity holds the product content, Supabase the order data, and Square takes the payment, so the team can edit a product without touching checkout. Our co-founder Imran owns the store. We moved it from WordPress to Next.js, the tool we build front ends with, and still maintain it. The{" "}
                         <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Panda Patches project notes</Link>{" "}
                         show how the parts fit.
                     </BlogText>
                     <BlogText>
-                        In our experience on that project, the API was the easier part. Redirects, hosting and behaviour hidden in old plugins took more care, so ask any developer quoting for headless how they&apos;ll handle those three.
+                        In our experience on that project, the API was the easier part. Redirects, hosting and behaviour hidden in old plugins took more care, which is why they&apos;re on the question list above.
                     </BlogText>
 
                     <BlogHeader>What to do next on each platform</BlogHeader>
@@ -330,6 +348,14 @@ export default function WhichBuildersHeadlessPage() {
                         These are the vendor pages we read, with the date for each. APIs change, so check the page again before you commit to a build.
                     </BlogText>
                     <ul className="my-6 space-y-3 text-sm">
+                        {API_LIMIT_SOURCES.map(([label, url]) => (
+                            <li key={url} className="border-l-2 border-stone-200 pl-4">
+                                <span className="font-bold text-charcoal">{label}</span>
+                                {" "}<br />
+                                <a href={url} target="_blank" rel="noopener noreferrer" className="break-all text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">{url}</a>
+                                <span className="text-stone-500">, read December 23, 2026</span>
+                            </li>
+                        ))}
                         {SPEC_IDS.map((id) => (
                             <li key={id} className="border-l-2 border-stone-200 pl-4">
                                 <span className="font-bold text-charcoal">

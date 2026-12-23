@@ -45,7 +45,6 @@
   gap: 24px;
   padding-bottom: 27px;
   border-bottom: 1px solid currentColor;
-  opacity: .9;
 }
 
 .heroTop .meta {
@@ -426,6 +425,10 @@
   padding: 100px 0 115px;
   background: #1c1917;
   color: #ebe9e4;
+}
+
+.securityClose .sectionNumber {
+  color: #e8763a;
 }
 
 .securityClose h2 {

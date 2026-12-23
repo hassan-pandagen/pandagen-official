@@ -41,7 +41,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-04",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/why-we-chose-nextjs-over-wordpress-2026")],
@@ -50,13 +50,13 @@ export const metadata: Metadata = {
 };
 
 const sources = [
-    { name: "WordPress 7.1.4 security release", url: "https://wordpress.org/news/2026/10/wordpress-7-1-4/" },
-    { name: "Next.js rendering", url: "https://nextjs.org/docs/app/getting-started/server-and-client-components" },
-    { name: "Next.js caching", url: "https://nextjs.org/docs/app/getting-started/caching" },
-    { name: "WordPress hardening", url: "https://developer.wordpress.org/advanced-administration/security/hardening/" },
+    { name: "Next.js: how pages are built", url: "https://nextjs.org/docs/app/getting-started/server-and-client-components" },
+    { name: "Next.js: how pages are stored for speed", url: "https://nextjs.org/docs/app/getting-started/caching" },
+    { name: "WordPress: making a site harder to break into", url: "https://developer.wordpress.org/advanced-administration/security/hardening/" },
     { name: "WordPress plugins", url: "https://wordpress.org/documentation/article/manage-plugins/" },
     { name: "WordPress performance", url: "https://make.wordpress.org/performance/handbook/measuring-performance/" },
-    { name: "Vercel terms", url: "https://vercel.com/legal/terms" },
+    { name: "Google: JavaScript SEO basics", url: "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" },
+    { name: "Vercel pricing", url: "https://vercel.com/pricing" },
     { name: "Sanity Visual Editing", url: "https://www.sanity.io/docs/visual-editing" },
 ];
 
@@ -70,7 +70,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/why-we-chose-nextjs-over-wordpress-2026"),
             description,
             datePublished: "2026-03-04",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -135,11 +135,10 @@ export default function WhyWeChooseNextJsPage() {
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             We choose Next.js when a site has to do something WordPress and its plugins struggle with, or
                             when it still breaks after a proper repair. We suggest staying on WordPress when your team likes the editor
-                            and the site does its job. WordPress is a ready-made system for managing a website. Next.js is a
-                            toolkit developers use to build one, usually with a separate editor added.
+                            and the site does its job. WordPress is a ready-made system for managing a website. Next.js is a toolkit developers use to build a custom site, usually with a separate editing screen (a headless CMS) where you change the text and photos. Moving means bringing your pages, posts and images to the new site.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Checked December 22, 2026. We build on both, so either answer can be right for you.
+                            Checked December 23, 2026. We build on both, so either answer can be right for you.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -157,18 +156,33 @@ export default function WhyWeChooseNextJsPage() {
                                 <tr><th scope="col" className="p-4"></th><th scope="col" className="p-4">WordPress</th><th scope="col" className="p-4">Next.js with an editor</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold">Editing pages</th><td className="p-4 align-top">Familiar, with layouts you can change yourself</td><td className="p-4 align-top">You edit set fields. New layouts may need a developer</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Adding a feature</th><td className="p-4 align-top">Install a plugin, often the same day</td><td className="p-4 align-top">A developer builds or connects it</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Editing pages</th><td className="p-4 align-top">Familiar, with layouts you can change yourself</td><td className="p-4 align-top">You change text and photos in fixed boxes. New layouts may need a developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Adding a feature</th><td className="p-4 align-top">Install a plugin (an add-on for WordPress), often the same day</td><td className="p-4 align-top">A developer builds or connects it</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Speed</th><td className="p-4 align-top">Depends on theme, plugins and hosting</td><td className="p-4 align-top">Depends on how well it&apos;s built. The developer chooses what each page loads</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Updates</th><td className="p-4 align-top">WordPress, theme and plugins, often every month</td><td className="p-4 align-top">Next.js and the code libraries it uses, updated by a developer</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Updates</th><td className="p-4 align-top">WordPress, theme and plugins, often every month</td><td className="p-4 align-top">Next.js and the software pieces the site is built from, updated by a developer</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Security</th><td className="p-4 align-top">More plugins mean more to keep patched</td><td className="p-4 align-top">No plugins on the site, but logins, code and hosting still need protecting</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Finding help</th><td className="p-4 align-top">Easy. Many people know it</td><td className="p-4 align-top">You need someone who knows Next.js</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Cost</th><td className="p-4 align-top">Lower to start. Plugins and upkeep add up</td><td className="p-4 align-top">More to build. Often few monthly bills</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Can search and AI tools read it?</th><td className="p-4 align-top">Usually, because the text is sent with the page. Check anything a plugin loads later</td><td className="p-4 align-top">Yes, if the developer sends the text with the page and doesn&apos;t load it afterwards</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Cost</th><td className="p-4 align-top">Lower to start. Plugins and upkeep add up</td><td className="p-4 align-top">More to build. Then hosting, the editing tool if you outgrow its free plan, and a developer&apos;s time</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Neither is faster, safer or better for Google just because of its name. The <Link href="/blog/wordpress-vs-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">full WordPress and Next.js comparison</Link> goes through each row.
+                        Neither one is automatically faster, safer or better for Google. The <Link href="/blog/wordpress-vs-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">full WordPress and Next.js comparison</Link> goes through each row. To check whether search and AI tools can read a page, open one page of each type, choose &quot;View page source&quot; and search for a sentence you can see on the page.
+                    </BlogText>
+                    <BlogText>
+                        <strong>Price and time if we build it:</strong> our websites start at $1,500, whichever you choose. Up to 7 pages costs $1,500 and takes 1 to 2 weeks, 8 to 20 pages costs $3,500 and takes 2 to 4, and larger sites cost $5,000 or more and take 3 to 6.
+                    </BlogText>
+
+                    <BlogHeader>How to decide this week</BlogHeader>
+                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Write down the three things your site does badly.</li>
+                        <li>Ask a WordPress developer whether each can be fixed, and for how much.</li>
+                        <li>If two or more can&apos;t, ask for a rebuild quote with the same list.</li>
+                        <li>Compare the total over three years, including upkeep.</li>
+                    </ol>
+                    <BlogText>
+                        You should end up with two prices for the same problems, which is a far better basis than a debate about platforms. The code, design files and accounts we make for you are yours once you&apos;ve paid in full. <Link href="/blog/do-you-own-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Our ownership guide</Link> explains what to ask other developers.
                     </BlogText>
 
                     <BlogHeader id="when-wordpress-fits">Stay on WordPress if</BlogHeader>
@@ -189,7 +203,7 @@ export default function WhyWeChooseNextJsPage() {
                         <li>Updates keep breaking the site, even after someone has cleaned it up.</li>
                         <li>You run several sites or apps from the same content.</li>
                         <li>Speed matters to your ads or sales, and the theme and plugins can&apos;t be trimmed any further.</li>
-                        <li>You have a developer, or a care plan, to look after it.</li>
+                        <li>You have a developer to look after it, or a plan that covers it. Our Website Care &amp; SEO Plan starts at $500 a month and includes hosting, updates and fixes.</li>
                     </ul>
                     <BlogText>
                         We&apos;d put the last point first. A custom site without someone to maintain it becomes a problem later.
@@ -197,56 +211,41 @@ export default function WhyWeChooseNextJsPage() {
 
                     <BlogHeader id="trade-offs">What we gave up by leaving WordPress</BlogHeader>
                     <BlogText>
-                        Next.js lets us decide what each page loads, so a visitor doesn&apos;t download code for features that page doesn&apos;t use. It cost us some things too:
+                        With Next.js we can choose what each page loads, so a visitor needn&apos;t download code for features that page doesn&apos;t use. It cost us some things too:
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li><strong>Quick plugins.</strong> A feature that took ten minutes to install can take a day to build.</li>
+                        <li><strong>Quick plugins.</strong> In our experience, a feature that took ten minutes to install can take a day to build.</li>
                         <li><strong>Layout freedom for editors.</strong> Clients change text, photos and prices easily, but a new kind of section is usually our job.</li>
                         <li><strong>A large pool of helpers.</strong> Fewer people can step in at short notice, so clear handover notes matter more.</li>
-                        <li><strong>One login.</strong> Hosting, code and content sit in separate accounts.</li>
                     </ul>
                     <BlogText>
                         For the sites we rebuild, we think that&apos;s a fair trade. For a blog or a simple company site, it often isn&apos;t.
                     </BlogText>
                     <BlogText>
-                        If you later leave us, you aren&apos;t starting again. The accounts are yours, the custom work is yours once it&apos;s paid for, and any developer who knows Next.js can take it over.
+                        If you later leave us, you aren&apos;t starting again. The code, design files and accounts are yours once you&apos;ve paid in full, and a developer who knows Next.js should be able to take over. If the site runs on our hosting under the care plan, it can move to your own account.
                     </BlogText>
 
                     <BlogHeader id="security">Is Next.js more secure?</BlogHeader>
                     <BlogText>
-                        It removes some risks and leaves others. There are no WordPress plugins to patch, which is where many WordPress problems start. But the admin area hasn&apos;t gone away. It&apos;s now the content editor, the code repository (where the site&apos;s code is stored) and the hosting account, and each needs strong passwords and two-step sign-in. A leaked hosting key can be more serious than one editor&apos;s password.
-                    </BlogText>
-                    <BlogText>
-                        Be wary of anyone who says a custom site can&apos;t be hacked. Ask them who applies updates and how quickly. Our <Link href="/blog/wordpress-plugin-security-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress plugin security report</Link> shows why speed matters.
+                        Partly. A Next.js site has no WordPress plugins to patch, but the editing screen, the place the code is stored and the hosting account still need strong passwords, two-step sign-in (a code from your phone) and regular updates. Ask any developer who applies the updates and how quickly. Our <Link href="/blog/wordpress-plugin-security-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress plugin security report</Link> shows why speed matters.
                     </BlogText>
 
                     <BlogHeader id="hosting">What does each cost over time?</BlogHeader>
                     <BlogText>
-                        With WordPress, count hosting, paid plugins, updates and repairs. With Next.js, count the build, hosting, the content editor and a developer&apos;s time. A small Next.js site we build usually runs on Vercel Pro at about $20 a month, in the client&apos;s own account, before the domain. The <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">three-year cost comparison</Link> puts both side by side.
+                        A small Next.js site we build usually runs on Vercel Pro (its hosting, where the site is kept online) at about $20 a month in the client&apos;s own account, plus the domain and any developer time. For WordPress, count hosting, paid plugins, updates and repairs. The <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">three-year cost comparison</Link> puts both side by side.
                     </BlogText>
                     <BlogText>
-                        Our websites start at $1,500 on either one. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> has the details, and <Link href="/blog/wordpress-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration cost</Link> covers moving an existing site.
+                        The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> has our prices, and <Link href="/blog/wordpress-migration-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration cost</Link> covers moving an existing site.
                     </BlogText>
 
                     <BlogHeader id="first-party-example">What a real move looked like</BlogHeader>
                     <BlogText>
-                        MyCustomPatches, an independent client, moved from WordPress to Next.js in about 22 days. The job had 13 page templates, quote forms and customer artwork uploads. The old site stayed live while the new one was tested. A larger site or slower feedback would take longer. The <Link href="/work/mycustompatches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">project page</Link> shows what we built.
+                        MyCustomPatches, an independent client, moved from WordPress to Next.js in about 22 days. The job had 13 page layouts, quote forms and a way for customers to upload artwork. The old site stayed live while the new one was tested. A larger site or slower feedback would take longer. The <Link href="/work/mycustompatches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">project page</Link> shows what we built.
                     </BlogText>
 
                     <BlogHeader id="seo">Will you lose Google rankings if you switch?</BlogHeader>
                     <BlogText>
-                        Possibly, and no one can promise otherwise. Keep page addresses the same or redirect each old one to its new page, and bring the useful content across. Then watch Search Console page by page for several weeks, so you can tell a brief dip from a lasting drop. <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Will migrating hurt my SEO?</Link> explains each step, and <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how to migrate WordPress to Next.js</Link> is the technical version. If you&apos;d like us to do it, see our <Link href="/services/wordpress-migration" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration service</Link>.
-                    </BlogText>
-
-                    <BlogHeader>How to decide this week</BlogHeader>
-                    <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li>Write down the three things your site does badly.</li>
-                        <li>Ask a WordPress developer whether each can be fixed, and for how much.</li>
-                        <li>If two or more can&apos;t, ask for a rebuild quote with the same list.</li>
-                        <li>Compare the total over three years, including upkeep.</li>
-                    </ol>
-                    <BlogText>
-                        You should end up with two prices for the same problems, which is a far better basis than a debate about platforms. After full payment the custom work we build is yours, and <Link href="/blog/do-you-own-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our ownership guide</Link> explains what to ask other developers.
+                        Possibly, and no one can promise otherwise. Keep page addresses the same or redirect each old one (forward it to its new page), bring the useful content across, and watch Search Console page by page for several weeks. <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Will migrating hurt my SEO?</Link> explains each step, and <Link href="/blog/how-to-migrate-wordpress-to-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how to migrate WordPress to Next.js</Link> is the technical version. If you&apos;d like us to do it, see our <Link href="/services/wordpress-migration" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration service</Link>.
                     </BlogText>
 
                     {postFAQs.length > 0 && (
@@ -269,7 +268,7 @@ export default function WhyWeChooseNextJsPage() {
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Not sure which way to go?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Tell us the three things your site does badly. We&apos;ll say whether we&apos;d repair WordPress or rebuild, and why.
+                            Send your web address and the three things your site does badly. A founder will tell you whether we&apos;d repair WordPress or rebuild, why, and what each would cost.
                         </p>
                         <QuoteModalButton cta="why_nextjs_wordpress_fit_audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us about your site <ArrowRight className="h-4 w-4" />

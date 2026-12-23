@@ -269,7 +269,7 @@ export default function WordPressVsNextJsPage() {
                         <figcaption className="mb-5 font-bold text-charcoal">A connected customer journey we can build</figcaption>
                         <ol className="grid gap-4 sm:grid-cols-5">
                             {['Enquiry or booking', 'Payment and confirmation', 'Staff assignment', 'Delivery and updates', 'Records and follow-up'].map((step, index) => (
-                                <li key={step} className="border-l-2 border-cognac pl-3 text-sm font-semibold leading-relaxed text-charcoal"><span className="mb-2 block text-xs text-cognac">0{index + 1}</span>{step}</li>
+                                <li key={step} className="border-l-2 border-cognac pl-3 text-sm font-semibold leading-relaxed text-charcoal"><span className="mb-2 block text-xs text-charcoal">0{index + 1}</span>{step}</li>
                             ))}
                         </ol>
                     </figure>

@@ -175,10 +175,10 @@ export const blogPosts: BlogPost[] = [
       role: "Co-founder, Lead Engineer",
       featured: false,
       illustrationType: "cost",
-      lastModified: "2026-12-22",
+      lastModified: "2026-12-23",
       faqs: [
       { question: "Is it cheaper to build your own website or hire someone?", answer: "Building it yourself costs less cash. In our example it saves $1,500 in cash, or $700 once your time is counted, but takes 32 more hours, so hiring only becomes cheaper if your time is worth more than about $47 an hour. If the build takes you longer than 40 hours, hiring becomes worth it at a lower hourly value." },
-      { question: "How much does it cost to build a website yourself?", answer: "WordPress.com's Personal plan is $48 for the first year and Wix Light is $204 a year, checked on December 22, 2026. Add business email, any paid apps and the domain renewal. Taking payments usually needs a higher plan." },
+      { question: "How much does it cost to build a website yourself?", answer: "WordPress.com's Personal plan is $48 for the first year and Wix Light is $204 a year, checked on December 23, 2026. Add business email, any paid apps and the domain renewal. To take payments on Wix you need Core, at $348 a year." },
       { question: "How long does it take to build your own website?", answer: "Our cost example assumes 40 hours for a small site, which includes learning the builder, writing the text and testing. It's an assumption, not a measured average. Having your text and photos ready before you start saves the most time." },
       { question: "Can I start with a builder and hire someone later?", answer: "Yes, and it's often a sensible order. You learn what customers ask for before you pay for custom work. Keep the domain in your own account and save copies of your text and photos, because moving off a builder usually means rebuilding the pages." },
       { question: "Are AI website builders cheaper than hiring a developer?", answer: "They can be for a simple site you're able to check yourself. Include the plan, extra usage charges, hosting and your time for testing. Have a developer check it if the site handles logins, payments or private customer details." },
@@ -352,11 +352,11 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: "cost",
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "How much does a WooCommerce migration cost?", answer: "Moving only the data can cost under $100 with an import tool, depending on how many records you have. Rebuilding the store costs far more. Our own projects start at $1,500 for a small store, $3,500 for a larger one and $5,000 for big catalogues or several connected systems. Subscriptions are quoted separately." },
-      { question: "How much does it cost to move from WooCommerce to Shopify?", answer: "Shopify's Store Migration app is free and moves products and customers. LitExtension, which also moves orders, started at $19 a project when we checked on December 22, 2026. The bigger costs are the theme, apps that replace your plugins, redirects and testing. Our store projects start at $1,500." },
-      { question: "How much does a Magento to WooCommerce migration cost?", answer: "It's usually priced as a rebuild, because Magento themes and extensions don't run on WooCommerce. The data can be imported, but each Magento feature needs a replacement or a decision to drop it. Product options, custom fields and customer groups affect the price most, so get a quote based on a list of them." },
+      { question: "How much does it cost to move from WooCommerce to Shopify?", answer: "Moving the data is free with Shopify's Store Migration app, which brings products and customers, or from $19 a project with LitExtension, which also moves orders (checked December 23, 2026). The bigger costs are the theme, apps that replace your plugins, redirects and testing. Our store projects start at $1,500." },
+      { question: "How much does a Magento to WooCommerce migration cost?", answer: "There's no single figure. It's usually priced as a rebuild, because Magento themes and extensions don't run on WooCommerce. The data can be imported, but each Magento feature needs a replacement or a decision to drop it. Product options, custom fields and customer groups affect the price most, so get a quote based on a list of them." },
       { question: "Can I migrate a WooCommerce store myself?", answer: "Yes, if you have simple products, one payment provider and no subscriptions. Use an import tool on a test store first, then compare the number of products, customers and orders. Get help if you have subscriptions, bookings, custom fields or a lot of search traffic to protect." },
       { question: "Will my store be offline during the migration?", answer: "The old store can keep selling while the new one is built and tested. A short pause may be needed at the switch so the last orders copy across cleanly. Agree the time and length beforehand. No one can promise zero interruption." },
       { question: "Do I need to move all my old orders?", answer: "No. Many stores can move active customers and recent orders, then keep older orders in a read-only archive. That cuts the work and the cost. Check with your accountant how long you need to keep records, and make sure staff can still look up an old order." }
@@ -564,14 +564,14 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "code",
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
-      { question: "Do I own my website if I paid for it?", answer: "You own the content you supplied, but payment alone doesn't normally transfer the copyright in the code. In the US, a transfer generally has to be in writing and signed. Check your contract for the word assignment, and check whose name is on the domain and hosting accounts." },
-      { question: "Do I own my website code?", answer: "You own it if an employee wrote it as part of their job, or if the developer signed the copyright over to you. If a freelancer or agency built it and the contract says nothing, don't assume it's yours. Ask for a signed assignment and a copy of the files." },
-      { question: "Who owns the domain name of my website?", answer: "The person or company listed as the registrant, whoever paid for it. Sign in to the registrar and check the name, the recovery email and the renewal card. If your developer registered it, ask them to move it to an account in your business name." },
+      { question: "Do I own my website if I paid for it?", answer: "Not by paying alone. You normally own the content you supplied, but in the US a transfer of the code's copyright generally has to be in writing and signed. Search your contract for the words assignment, transfer and owner, and check whose name is on the domain and hosting accounts." },
+      { question: "Do I own my website code?", answer: "Your business normally owns it if your own employee wrote it as part of their job, or if the developer signed the copyright over to you. If a freelancer or agency built it and the contract says nothing, don't assume it's yours. Ask for a signed assignment and a copy of the files." },
+      { question: "Who owns the domain name of my website?", answer: "The person or company listed as the registrant, even if someone else paid for it. Sign in to the registrar and check the name, the email used to reset the login and the renewal card. If your developer registered it, ask them to move it to an account in your business name." },
       { question: "What if my web developer disappears?", answer: "Secure the domain first, by contacting the registrar with proof that the business is yours. Then contact the hosting company, save copies of all public pages and download any exports you can reach. Without the domain, you can't send visitors to a new site." },
-      { question: "Can I move my Wix or Squarespace website to another host?", answer: "You can move your domain and much of your content, but not the working site. The design and features run only on that platform, so moving usually means rebuilding the pages somewhere else. Check the platform's export page before you decide." },
-      { question: "What does work made for hire mean for a website?", answer: "It's a rule in US copyright law that can make the client the owner from the start. For outside contractors it needs a signed agreement and work that fits a listed category, and website code isn't named there. That's why a signed assignment is the safer wording. Ask a lawyer about your contract." }
+      { question: "Can I move my Wix or Squarespace website to another host?", answer: "You can move your domain and much of your content, but not the working site. The design and features usually run only on that platform, so moving normally means rebuilding the pages somewhere else. Check the platform's export page before you decide." },
+      { question: "What does work made for hire mean for a website?", answer: "It's a rule in US copyright law that can make the client the owner from the start. For outside contractors it needs a signed agreement and work that fits a listed category, and website code isn't listed there by name. That's why a signed assignment is the safer wording. Ask a lawyer about your contract." }
     ]
   },
     {
@@ -691,14 +691,14 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: "code",
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "What is an AEO playbook?", answer: "An AEO playbook is a list of jobs that make a website easier for AI tools such as ChatGPT and Google's AI answers to read, understand and quote. It covers crawler access, clear answers, first-hand facts, consistent company details, mentions on other sites and monthly measurement. It improves your chances but can't guarantee a mention." },
       { question: "How long does AEO take to work?", answer: "There's no fixed time. Technical fixes can be made in days, but each AI tool decides when to read your pages again and whether to use them. Record the answers to ten buyer questions before you start, repeat them monthly and judge the pattern over several months." },
       { question: "Will AEO replace SEO?", answer: "No. Google says the usual search basics still apply to its AI features, so most of the work is shared. AEO adds a few habits: answers that make sense on their own, access for AI crawlers, and checking what assistants actually say about you." },
       { question: "How do I get my business recommended by ChatGPT?", answer: "Make sure its crawlers can read your site, state plainly what you do, for whom, where and at what price, and earn reviews and mentions on other sites. Publish the conditions buyers ask about, such as minimum order or turnaround time. You can't pay to be placed inside an answer, and nobody can guarantee it." },
-      { question: "Can I add AEO to my existing website without rebuilding it?", answer: "Usually, yes. Most of the work is writing, facts and crawler settings, which you can change on almost any platform. A rebuild only makes sense if your pages are blank without JavaScript, or your platform won't let you fix access or content." },
-      { question: "What does an AEO service cost?", answer: "It depends on how many pages and questions it covers. Our own AI SEO plan starts at $500 a month and includes testing ten buyer questions, improving pages and reporting what changed. Ask any provider what they do each month, and avoid anyone who guarantees citations." }
+      { question: "Can I add AEO to my existing website without rebuilding it?", answer: "Usually, yes. Most of the work is writing, facts and crawler settings, which you can change on almost any platform. A rebuild may make sense if your pages are blank without JavaScript, or your platform won't let you fix access or content." },
+      { question: "What does an AEO service cost?", answer: "Our AI SEO plan starts at $500 a month and includes testing ten buyer questions, improving pages and reporting what changed. Other providers' prices depend on how many pages and questions they cover. Ask any provider what they do each month, and avoid anyone who guarantees citations." }
     ]
   },
   {
@@ -714,12 +714,12 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: "code",
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "What is a web development agency?", answer: "A web development agency is a company that designs, builds, launches and supports websites for other businesses. It brings several skills together, such as design, code, content and testing, and one company is answerable for the result. A freelancer usually covers one or two of those skills." },
       { question: "What's the difference between a web design agency and a web development agency?", answer: "A design agency focuses on how the site looks and reads. A development agency focuses on how it's built and what it connects to. Many companies do both, so ignore the label. Ask who will do the design, the code, the content and the testing on your project." },
       { question: "Will I lose my Google rankings if an agency rebuilds my site?", answer: "You can, if page addresses change without redirects or useful pages disappear. Ask to see the list that maps every old address to its new one before work starts. No agency can promise rankings, but it can promise that old links still work and your content is still there." },
-      { question: "Do I still need a web developer now that AI can build websites?", answer: "For a simple site, an AI builder may be enough. You still need someone when the site takes payments or bookings, holds customer data or has to replace a site that already brings in business. The code may be quicker to write, but somebody has to check it and answer for it." },
+      { question: "Do I still need a web developer now that AI can build websites?", answer: "For a simple site, an AI builder may be enough. You still need someone when the site takes payments or bookings, holds customer data or has to replace a site that already brings in business. In our experience the code is quicker to write now, but somebody still has to check it and answer for it." },
       { question: "What should I prepare before contacting a web agency?", answer: "Write one page: what your business does, what the site must do, the pages you need, a few sites you like, your budget and your deadline. Note who will supply the text and photos. Send the same page to every agency so you can compare the quotes." }
     ]
   },
@@ -736,12 +736,12 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: "cost",
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "How much does a website cost for a small business?", answer: "Our small business websites start at $1,500 for up to 7 pages and $3,500 for 8 to 20 pages. A website builder costs less in cash, because you pay a monthly plan and do the work yourself. Add hosting, a domain, business email and updates to either option before you compare." },
-      { question: "How much does a website cost per month?", answer: "Our small builds run on hosting that costs about $20 a month, plus the yearly domain renewal. Email is charged per person, and a site with logins or bookings needs a database, from $25 a month. Stores often pay more because of apps and payment fees." },
+      { question: "How much does a website cost per month?", answer: "About $34 a month in our example: $20 for hosting and $14 for email for two people, plus the yearly domain renewal. A site with logins or bookings needs a database, from $25 a month. Stores often pay more because of apps and payment fees." },
       { question: "How much does a one-page website cost?", answer: "With us, a landing page added to a website you already have starts at $500, using your own design and text. A separate one-page website starts at $1,500, because it also needs its own setup, hosting, testing and handover." },
-      { question: "How much does an online store cost?", answer: "A small store with a short catalogue and a standard checkout can start at our $1,500 price. Large catalogues, subscriptions, several languages or connected stock systems start at $5,000. Payment fees and any paid apps come on top." },
+      { question: "How much does an online store cost?", answer: "A small store with a short catalogue and a standard checkout can start at our $1,500 price. Large catalogues, several languages or connected stock systems start at $5,000, and we quote subscriptions after seeing the store. Payment fees and any paid apps come on top." },
       { question: "Why do website quotes vary so much?", answer: "Because they often describe different jobs. One may include writing, moving old pages, testing and support, while another covers only the design and build. Send every company the same one-page description and ask for a list of what isn't included." },
       { question: "How long does it take to build a website?", answer: "Our builds take about 1 to 2 weeks for up to 7 pages, 2 to 4 weeks for 8 to 20 pages, and 3 to 6 weeks for larger sites. Late text, photos and feedback are the usual reasons a project runs over." }
     ]
@@ -1133,13 +1133,13 @@ export const blogPosts: BlogPost[] = [
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'code',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
-      { question: "Can you use Squarespace headless?", answer: "No. Squarespace's documented APIs cover things like orders, inventory, products and contacts. None of them returns page or blog content, and there's no cart or checkout API, so a custom front end would have nothing to show or sell. Replacing the front end means moving off Squarespace. Checked December 22, 2026." },
+      { question: "Can you use Squarespace headless?", answer: "No. Squarespace's documented APIs cover things like orders, inventory, products and contacts. None of them returns page or blog content, and there's no cart or checkout API. Replacing the front end means moving off Squarespace. Checked December 23, 2026." },
       { question: "Is Wix Headless free?", answer: "Wix Headless is free to start, which is enough to build and test. Wix says you need a premium plan for payments, in-depth analytics and a custom domain, so a live shop will have to pay for one. Checked December 22, 2026." },
-      { question: "Can Webflow be used as a headless CMS?", answer: "Yes, for content. Webflow's Content Delivery API returns CMS items that another website or app can display. We found no cart or checkout API in its documentation, so it doesn't work for a headless shop. Webflow Cloud goes the other way and hosts your own app next to your Webflow site." },
-      { question: "Does WooCommerce have a headless API?", answer: "Yes. The Store API covers products, cart and checkout, and a shopper's browser can use it without logging in. Blog posts and pages come from the WordPress REST API. The separate WooCommerce REST API is for managing orders and products, and it has no cart or checkout." },
-      { question: "Which website builder is best for going headless?", answer: "Shopify suits most shops, because one API returns products, cart, pages and blog posts and Shopify keeps running the checkout. Choose WooCommerce if you want full control and have someone to run the server. Choose Wix if you also need bookings or events. For content without a shop, Webflow works too." }
+      { question: "Can Webflow be used as a headless CMS?", answer: "Yes, for content. Webflow's Content Delivery API returns CMS items that another website or app can display. We found no cart or checkout API in its documentation, so it doesn't work for a headless shop." },
+      { question: "Does WooCommerce have a headless API?", answer: "Yes. The Store API covers products, cart and checkout. Reading products needs no login, while changing a cart needs a security token your developer sets up. Blog posts and pages come from the WordPress REST API. The separate WooCommerce REST API is for managing orders and products, and it has no cart or checkout." },
+      { question: "Do my staff still use the same admin after going headless?", answer: "Yes. They keep adding products and posts in Shopify, WordPress, Wix or Webflow, and the new site shows the changes. Page layouts move to the new site, so changing those needs your developer or an editor they build for you." }
     ]
   },
   {
@@ -1155,14 +1155,14 @@ export const blogPosts: BlogPost[] = [
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'aicommerce',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "How can a business measure its AI search visibility?", answer: "Track four things separately: mentions of your name, links to your pages, visits, and enquiries or sales. Ask assistants your customers' questions for the first, use Bing and Google reports for the second, and Google Analytics and your own sales records for the rest." },
       { question: "How do I know if ChatGPT mentions my business?", answer: "Ask it. Write five questions a customer would ask, leave your business name out, and run each one three times in new chats. Note whether you were named, linked and described correctly. No free report shows this for you." },
       { question: "Does a citation mean AI recommended my business?", answer: "No. A citation means your page was used as a source. The answer may name a competitor or nobody at all. The only way to know is to read the answer." },
-      { question: "Does Google Search Console show AI Overviews?", answer: "Yes, but mixed in. Google counts AI Overviews and AI Mode inside your normal search totals. Some accounts also have a separate AI report. Neither one shows what the answer said about you." },
+      { question: "Does Google Search Console show AI Overviews?", answer: "Yes, but mixed in. Google counts AI Overviews and AI Mode inside your normal search totals. Since August 31, 2026, every website can also see a separate AI report. Neither one shows what the answer said about you." },
       { question: "Do I need to pay for an AI visibility tool?", answer: "Not to begin with. You can test five questions by hand each month and use the free Bing and Google reports. A paid tool saves time when you want to track many questions, assistants or countries on a schedule." },
-      { question: "Will an llms.txt file get my business cited?", answer: "There's no guarantee. Google says its AI search features don't need any special file. A clear page that says what you do, who it's for and what it costs is a better use of your time." }
+      { question: "Will an llms.txt file get my business cited?", answer: "There's no guarantee. It's a text file some people add to describe their site to AI tools, and Google says its AI search features don't need any special file. A clear page that says what you do, who it's for and what it costs is a better use of your time." }
     ]
   },
   {
@@ -1178,7 +1178,7 @@ export const blogPosts: BlogPost[] = [
     role: "Lead Engineer",
     featured: true,
     illustrationType: 'aicommerce',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "Do AI assistants like ChatGPT actually generate sales?", answer: "They did for this store. Between March 1 and August 18, 2026, Panda Patches recorded 63 orders worth $16,783.76 from AI assistants, out of 760 orders and $271,620.61 in total. That's 6.2% of revenue. It's one store in one trade, so it shows this can happen, not what your business should expect." },
       { question: "How much revenue did ChatGPT generate compared to Google Ads?", answer: "ChatGPT brought $11,614.78 from 51 orders, and Google Ads brought $1,733.35 from 5 orders, a gap of 6.7 times. When we read the records again on November 19, 2026, one order had moved to Google Ads and the gap was 6.3 times. The ad budget was small, so don't read it as a verdict on Google Ads." },
@@ -1201,7 +1201,7 @@ export const blogPosts: BlogPost[] = [
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'traffic',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "What is WordPress's market share in 2026?", answer: "WordPress is on 57.3% of websites with a known CMS and 37.6% of all websites, according to W3Techs on December 22, 2026. The first figure leaves out sites where no CMS could be detected, which is why it's higher." },
       { question: "Is WordPress losing market share?", answer: "Yes. It peaked at 65.2% in January 2022 and was at 57.3% on December 22, 2026, a fall of 7.9 points. It's still by far the largest, with more than six times Shopify's share." },
@@ -1224,9 +1224,9 @@ export const blogPosts: BlogPost[] = [
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'code',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
-      { question: "What does WCAG AA mean?", answer: "WCAG has three levels: A, AA and AAA. AA includes everything in A plus more, such as readable contrast. It's the usual target in laws and contracts. W3C, which publishes WCAG, doesn't recommend requiring AAA for whole websites." },
+      { question: "What does WCAG AA mean?", answer: "AA is the middle of WCAG's three levels, and the usual target in laws and contracts. It includes everything in level A plus more, such as readable contrast. W3C, which publishes WCAG, doesn't recommend requiring AAA for whole websites." },
       { question: "Is WCAG a law?", answer: "No. It's a technical standard published by the World Wide Web Consortium. A law or contract can require it, and then that law decides which version, which level and who it applies to. Ask a lawyer which rules cover your business." },
       { question: "Does a perfect Lighthouse accessibility score mean my site is accessible?", answer: "No. The score comes from automated checks, which find only some problems. A page can score 100 and still be impossible to use with a keyboard. Test your main form by hand as well." },
       { question: "Is a placeholder the same as a form label?", answer: "No. A placeholder is the grey text inside a field, and it disappears when someone starts typing. A label stays visible beside the field and is connected to it, so screen readers can announce it." },
@@ -1247,13 +1247,13 @@ export const blogPosts: BlogPost[] = [
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'traffic',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
-      { question: "What percentage of websites are accessible?", answer: "Nobody knows the true figure. In February 2026, 95.9% of the top one million home pages had at least one failure that software could detect. The other 4.1% aren't proven accessible, because automated tools miss many problems and the scan covered home pages only." },
+      { question: "What percentage of websites are accessible?", answer: "No scan can tell you. In February 2026, 95.9% of the top one million home pages had at least one failure that software could detect. The other 4.1% aren't proven accessible, because automated tools miss many problems and the scan covered home pages only." },
       { question: "Is web accessibility getting better or worse?", answer: "It got worse in 2026. The share of home pages with detected failures rose from 94.8% to 95.9%, after six years of small improvements. The average number of errors rose from 51 to 56.1 a page." },
       { question: "What are the most common accessibility errors?", answer: "Low-contrast text is the most common, on 83.9% of home pages in 2026. Missing alternative text was on 53.1% and missing form labels on 51%. Six types of error made up 96% of everything WebAIM detected." },
       { question: "Which website platform has the fewest accessibility errors?", answer: "Among the platforms we compared, Squarespace averaged 33.0 detected errors per home page and Wix 33.3 in the 2026 WebAIM Million. WordPress averaged 52.8 and Shopify 75.1. These are group averages, so switching platform won't fix a site by itself." },
-      { question: "How many website accessibility lawsuits are filed each year?", answer: "There's no official count. US federal courts recorded 9,718 filings under ADA-Other in the 12 months to September 30, 2025, but that category covers much more than websites and leaves out state courts." },
+      { question: "How many website accessibility lawsuits are filed each year?", answer: "We found no official count. US federal courts recorded 9,718 filings under ADA-Other in the 12 months to September 30, 2025, but that category covers much more than websites and leaves out state courts." },
       { question: "Does passing an accessibility test mean my site is compliant?", answer: "No. Software finds only some failures. A page can pass and still be impossible to use with a keyboard or screen reader. You also need manual testing, and a lawyer is the right person to ask about legal requirements." }
     ]
   },
@@ -1270,14 +1270,14 @@ export const blogPosts: BlogPost[] = [
     role: "Lead Engineer",
     featured: true,
     illustrationType: 'speed',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "What are Core Web Vitals in plain English?", answer: "They're three measurements of how a page feels to real visitors: how fast the main content appears (LCP), how quickly it reacts to a tap or click (INP), and whether things jump around (CLS). Google collects them from Chrome users." },
       { question: "What is a good Core Web Vitals score?", answer: "Good is 2.5 seconds or less for LCP, 200 milliseconds or less for INP and 0.1 or less for CLS. At least 75% of visits must meet each one, counted separately for mobile and desktop." },
       { question: "How do I check my Core Web Vitals?", answer: "Enter your page in PageSpeed Insights and read the real-user section at the top, not just the score out of 100. For the whole site, use the Core Web Vitals report in Google Search Console. Both are free." },
       { question: "Do Core Web Vitals affect Google rankings?", answer: "Yes, Google says its ranking systems use them. It hasn't said how much they count, and good results don't guarantee a higher position. Useful content that answers the search still matters." },
       { question: "Why am I still failing after fixing my website?", answer: "The report covers the last 28 days, so older slow visits still count. Also check whether the result is for one page or the whole site, and whether cookie banners, chat or other scripts still slow the page for first-time visitors." },
-      { question: "Do I need a PageSpeed score of 100 to pass?", answer: "No. The score comes from a lab test, and Core Web Vitals use real-visitor data. In our December 2026 test of 26 Shopify home pages, 20 missed the 2.5-second LCP mark in the lab but met it with real visitors." }
+      { question: "Do I need a PageSpeed score of 100 to pass?", answer: "No. The score comes from a lab test, and Core Web Vitals use real-visitor data. In our December 2026 test of 42 Shopify home pages, 26 had real-visitor data. Of those, 20 missed the 2.5-second LCP mark in the lab but met it with real visitors." }
     ]
   },
   {
@@ -1495,7 +1495,7 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'ranking',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "What is the latest Google algorithm update?", answer: `${inProgressUpdate ? `The latest is the ${inProgressUpdate.name}. It started on ${longDate(inProgressUpdate.start)} and was still rolling out when we last checked Google's Search Status Dashboard on ${REGISTER_UPDATED}. ` : ''}The last core update to finish was the ${UPDATE_STATS.latestCore.name}, which started on ${longDate(UPDATE_STATS.latestCore.start)} and ran for ${UPDATE_STATS.latestCore.duration}.` },
       { question: "How long does a Google core update take to roll out?", answer: `About two weeks is typical. Across the finished core updates on Google's dashboard since ${REGISTER_START}, the middle value is ${UPDATE_STATS.medianCoreDays} days. The shortest took ${UPDATE_STATS.shortestCore.duration} and the longest took ${UPDATE_STATS.longestCore.duration}.` },
@@ -1917,14 +1917,14 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'code',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "Is Next.js better than WordPress?", answer: "Not for everyone. WordPress is better when your team publishes often, likes the editor and uses standard plugins. Next.js is better when you need custom features, tight control over speed or content shared across several sites, and you have a developer to maintain it." },
       { question: "Can I edit a Next.js website myself?", answer: "Yes, if it's built with a content editor such as Sanity. You can change text, photos, prices and posts without touching code. A new page layout or feature usually needs a developer, which is the main thing WordPress users notice." },
       { question: "Is Next.js faster than WordPress?", answer: "It can be, because the developer controls what each page loads. A careless Next.js site can still be slow, and a well-kept WordPress site can be fast. Test your own pages before you decide the platform is the problem." },
       { question: "Is Next.js cheaper than WordPress?", answer: "Usually not at the start, because more is built by hand. It can cost less to run if it replaces several paid plugins and frequent repairs. Compare the total over three years, including developer time." },
       { question: "Will I lose my Google rankings if I move from WordPress to Next.js?", answer: "You might see some movement, and nobody can promise otherwise. Keep page addresses the same where you can, redirect the ones that change, bring the useful content across and watch Search Console after launch." },
-      { question: "How long does it take to move from WordPress to Next.js?", answer: "It depends on the number of page types and features. One client project with 13 templates, quote forms and artwork uploads took about 22 days. We plan 1 to 2 weeks for a small site and 3 to 6 weeks for a large one." }
+      { question: "How long does it take to move from WordPress to Next.js?", answer: "It depends on the number of page types and features. One client project with 13 page layouts, quote forms and artwork uploads took about 22 days. We plan 1 to 2 weeks for a small site and 3 to 6 weeks for a large one." }
     ]
   },
   {
@@ -2116,13 +2116,13 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: false,
     illustrationType: 'cost',
-    lastModified: "2026-12-22",
+    lastModified: "2026-12-23",
     faqs: [
       { question: "Why is my Shopify Plus store still slow?", answer: "Usually because of app scripts, tracking tags, large images or theme code. The Plus plan adds features but doesn't change how heavy your pages are. Find the slowest page type in Shopify's web performance reports, then switch off one app embed at a time in a duplicate theme to see which one costs the most." },
       { question: "Does upgrading to Shopify Plus make my store faster?", answer: "Not by itself. The same theme with the same apps and images still sends the same code to your customers. Choose Plus for features such as B2B, checkout customisation or more stores. Treat speed as a separate job on your theme and apps." },
       { question: "How do I find which app is slowing down my Shopify store?", answer: "Duplicate your theme, open App embeds in the copy and test a product page three times through the preview link. Switch off one app embed, run the same three tests and compare. Repeat for each app. Don't uninstall an app to test it, because that affects your live store immediately." },
-      { question: "Will headless make Shopify Plus faster?", answer: "It can, but it isn't guaranteed. Headless replaces the theme, while reviews, chat and tracking scripts usually come back on the new site. It also adds a codebase to maintain. Fix the apps and images first, and go headless when you need something a theme can't do." },
-      { question: "How long after a fix does Shopify's speed report change?", answer: "Shopify says the data can be delayed by up to 36 hours, and the report covers up to 90 days. Run a lab test such as PageSpeed Insights right after the change to check it worked, then watch the real-visitor report over the next few weeks." }
+      { question: "Will headless make Shopify Plus faster?", answer: "It can, but it isn't guaranteed. Headless replaces the theme, while reviews, chat and tracking scripts can come back on the new site. It also adds a second set of code your developer must keep up to date. Fix the apps and images first, and go headless when you need something a theme can't do." },
+      { question: "How long after a fix does Shopify's speed report change?", answer: "Allow up to 36 hours before Shopify's report shows a change. Run PageSpeed Insights right after the change to check it worked, then watch the real-visitor report over the next few weeks." }
     ]
   },
   {

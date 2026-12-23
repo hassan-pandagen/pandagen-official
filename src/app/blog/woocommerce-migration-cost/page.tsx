@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-08",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/woocommerce-migration-cost")],
@@ -73,7 +73,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/woocommerce-migration-cost"),
             datePublished: "2026-05-08",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -107,7 +107,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-05-08",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             inLanguage: "en-US",
         },
         {
@@ -140,9 +140,8 @@ export default function WooCommerceMigrationCostPage() {
                             WooCommerce Migration Cost: <span className="italic text-cognac">Price the Store, Not the Pages</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Moving a WooCommerce store costs anywhere from almost nothing to many thousands of dollars, because two different jobs share the name. Copying products, customers and orders into another platform can cost under $100 for a small store with an import tool (one started at $19). Building the new store around that data is the expensive part. Our own store projects start at $1,500, $3,500 or $5,000 depending on size. Subscriptions and complex payments are quoted separately.
-                        </p>
-                        <p className="mt-4 text-xs text-stone-500">Tool prices and platform documentation checked December 22, 2026.</p>
+                            A WooCommerce migration costs from under $100 to many thousands of dollars, because two jobs share the name. Copying products, customers and orders to a new store with an import tool (software that copies your data across) can cost under $100 for a small store. Building the new store costs more. Ours start at $1,500, $3,500 or $5,000, and subscriptions and complex payments are quoted separately. </p>
+                        <p className="mt-4 text-xs text-stone-500">Tool prices and platform documentation checked December 23, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="woocommerce-migration-cost" />
@@ -162,17 +161,17 @@ export default function WooCommerceMigrationCostPage() {
                                 <tr><th scope="col" className="p-4">Job</th><th scope="col" className="p-4">What you get</th><th scope="col" className="p-4">Typical cost</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold">Move the data yourself</th><td className="p-4 align-top">Products, customers and sometimes orders in the new system</td><td className="p-4 align-top">Free to low hundreds of dollars, by number of records</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Move the data yourself</th><td className="p-4 align-top">Products, customers and sometimes orders in the new system</td><td className="p-4 align-top">Free to low hundreds of dollars, by number of products, customers and orders</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Rebuild the store</th><td className="p-4 align-top">Design, checkout, payments, shipping, redirects and testing as well as the data</td><td className="p-4 align-top">A project quote. Ours start at $1,500</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Stay and fix WooCommerce</th><td className="p-4 align-top">The same store with faster hosting, fewer plugins or a repaired checkout</td><td className="p-4 align-top">Often the cheapest option, in our view, if the store mostly works</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        If you only need the records moved, don&apos;t pay project prices. Shopify&apos;s own <a href="https://apps.shopify.com/store-migration" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Store Migration app</a> is free and brings in products and customers from WooCommerce. Its listing doesn&apos;t mention orders, and its reviews are mixed, so test it first. <a href="https://litextension.com/pricing.html" target="_blank" rel="noopener noreferrer" className="text-cognac underline">LitExtension</a> also moves orders. On December 22, 2026 its automated tool started at $19 a project, and it was free for a store with under 100 products, 100 customers and 100 orders.
+                        If you only need the products, customers and orders moved, don&apos;t pay project prices. Shopify&apos;s own <a href="https://apps.shopify.com/store-migration" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Store Migration app</a> is free and brings in products and customers from WooCommerce. Its listing doesn&apos;t mention orders, and it was rated 3.1 out of 5 from 78 reviews on December 23, 2026, so test it first. <a href="https://litextension.com/pricing.html" target="_blank" rel="noopener noreferrer" className="text-cognac underline">LitExtension</a> also moves orders. On December 23, 2026 its automated tool started at $19 a project, and it was free for a store with under 100 products, 100 customers and 100 orders.
                     </BlogText>
                     <BlogText>
-                        These tools copy records. They don&apos;t recreate your design, checkout rules, plugin features or old page addresses.
+                        These tools copy data. They don&apos;t recreate your design, checkout rules or plugin features, or set up redirects. A redirect forwards an old page address to its new one, so customers and Google still find you.
                     </BlogText>
 
                     <BlogHeader id="tiers">What our WooCommerce migrations cost</BlogHeader>
@@ -185,30 +184,33 @@ export default function WooCommerceMigrationCostPage() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">Starter</th><td className="p-4 align-top">$1,500</td><td className="p-4 align-top">A small catalogue, one payment provider and simple shipping</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Growth</th><td className="p-4 align-top">$3,500</td><td className="p-4 align-top">More pages and products, product options, and a full redirect list</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Scale</th><td className="p-4 align-top">$5,000</td><td className="p-4 align-top">Large catalogues, search and filters, or several connected systems</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Quoted separately</th><td className="p-4 align-top">Price on request, after we&apos;ve seen the store</td><td className="p-4 align-top">Subscriptions, bookings, regulated data or several countries</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Quoted separately</th><td className="p-4 align-top">Price on request, after we&apos;ve seen the store</td><td className="p-4 align-top">Magento stores, subscriptions, bookings, several countries, or data covered by special rules such as health records</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        These are our prices, not a market average. We usually take 30% to start and 70% on delivery. After full payment, the custom work is yours. We keep our reusable tools, and plugins keep their own licences. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> shows what each tier includes, and the <Link href="/services/woocommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WooCommerce service page</Link> shows how we work.
+                        These are our prices, not a market average. You pay 30% to start and 70% on delivery, and the code, design files and accounts are yours once you&apos;ve paid in full. We keep the tools we use across clients&apos; sites, and plugins keep their own licences. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> shows what each tier includes, and the <Link href="/services/woocommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WooCommerce service page</Link> shows how we work.
+                    </BlogText>
+                    <BlogText>
+                        Starter projects take 1 to 2 weeks, Growth 2 to 4 and Scale 3 to 6. After launch you pay for hosting, any paid extensions and someone to run updates. Our Website Care &amp; SEO Plan is optional, starts at $500 a month and includes hosting, which can move to your own account later.
                     </BlogText>
 
                     <BlogHeader id="directions">What it costs by direction</BlogHeader>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">WooCommerce to Shopify</h3>
                     <BlogText>
-                        Products and customers move easily. Budget for a theme, for apps that replace your plugins, and for redirects, because Shopify uses fixed address patterns such as /products/ and /collections/. Add up the monthly apps before you decide, using our <Link href="/blog/shopify-app-costs-real-monthly-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify app cost guide</Link>.
+                        Moving the data can be free. The bigger costs are a theme, apps that replace your plugins, testing and redirects, because Shopify gives products and collections its own address style (/products/ and /collections/), so old addresses change. Add up the monthly apps before you decide, using our <Link href="/blog/shopify-app-costs-real-monthly-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify app cost guide</Link>.
                     </BlogText>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Magento to WooCommerce</h3>
                     <BlogText>
-                        This is normally a rebuild with imported data. The catalogue, customers and orders can be moved, but Magento extensions and themes don&apos;t run on WooCommerce, so each feature needs a replacement or a decision to drop it. We found no Magento guide on WooCommerce&apos;s own migration pages when we checked, so ask your developer which import method they&apos;ll use and to show you a test import before you sign. The cost depends mostly on product options, custom fields and customer groups.
+                        This is normally a rebuild with imported data. The catalogue, customers and orders can be moved, but Magento extensions and themes don&apos;t run on WooCommerce, so each feature needs a replacement or a decision to drop it. We found no Magento guide on WooCommerce&apos;s own migration pages when we checked, so ask your developer which import method they&apos;ll use and to show you a test import (a practice copy that doesn&apos;t touch real customers) before you sign. The cost depends mostly on product options such as size and colour, extra product details, and customer types such as wholesale. With us, a Magento store is quoted once we&apos;ve seen it.
                     </BlogText>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Another platform to WooCommerce</h3>
                     <BlogText>
-                        WooCommerce is free, but you pay for hosting, any paid extensions and someone to run updates. Its built-in CSV tool brings in products. Customers and orders need an extension or a developer.
+                        WooCommerce is free, but you pay for hosting, any paid extensions and someone to run updates. Its built-in spreadsheet (CSV) import brings in products. Customers and orders need an extension or a developer.
                     </BlogText>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">WooCommerce to a custom store</h3>
                     <BlogText>
-                        You choose the storefront and which parts to keep. It costs more to build and gives you control over the code. <Link href="/blog/woocommerce-vs-custom-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WooCommerce versus a custom website</Link> compares the two.
+                        It costs more to build and gives you control over the code. Panda Patches, the store our co-founder owns, made this move: <Link href="/work/panda-patches" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">its project page</Link> shows what replaced each part. <Link href="/blog/woocommerce-vs-custom-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WooCommerce versus a custom website</Link> compares the two.
                     </BlogText>
 
                     <BlogHeader id="effort">What makes the price go up</BlogHeader>
@@ -228,7 +230,7 @@ export default function WooCommerceMigrationCostPage() {
                         </table>
                     </div>
                     <BlogText>
-                        The number of products matters less than how complicated they are, because the templates and import are built once. In our view, forty products with many options can take more work than several hundred simple ones.
+                        Import tools charge by how many products, customers and orders you have. In a rebuild, complicated products usually matter more than the number of them, because the page layouts and import are built once. In our view, forty products with many options can take more work than several hundred simple ones.
                     </BlogText>
                     <BlogText>
                         You can cut the cost of order history. Move active customers and recent orders, and keep the older ones in an archive you can look at but not change. Check with your accountant how long you must keep them.
@@ -240,7 +242,7 @@ export default function WooCommerceMigrationCostPage() {
                         <li><strong>Orders:</strong> how far back you need them in the new store.</li>
                         <li><strong>Payments:</strong> which provider you use, and whether customers have subscriptions or saved cards.</li>
                         <li><strong>Plugins:</strong> a list, with the ones that hold their own data marked, such as bookings, memberships or add-ons.</li>
-                        <li><strong>Order storage:</strong> in WooCommerce settings, look under Advanced, then Features. High-Performance Order Storage (HPOS), a newer set of database tables for orders, has been the default for new stores since WooCommerce 8.2. Older stores aren&apos;t switched automatically, and an export that reads the wrong place can miss orders.</li>
+                        <li><strong>Order storage:</strong> in WooCommerce settings, look under Advanced, then Features. Note whether High-Performance Order Storage (HPOS) is on. It&apos;s a newer place WooCommerce keeps orders, and an export that reads the wrong place can miss some.</li>
                     </ol>
                     <BlogText>
                         Send the same answers to everyone who quotes. That way every quote covers the same work and you can compare them.
@@ -248,12 +250,12 @@ export default function WooCommerceMigrationCostPage() {
 
                     <BlogHeader id="payments">Can subscriptions and saved cards move?</BlogHeader>
                     <BlogText>
-                        Saved cards often can, through your payment provider. Subscriptions usually have to be set up again in the new system. Card details stay with your payment provider, so keeping the same one is the simplest route. If you&apos;re changing, Stripe for example will <a href="https://docs.stripe.com/get-started/data-migrations/pan-export" target="_blank" rel="noopener noreferrer" className="text-cognac underline">transfer saved card data</a> to another processor that meets the highest card-security standard (PCI DSS Level 1), on request. Ask your provider before you agree a launch date.
+                        Sometimes. Ask your payment provider about saved cards, and expect subscriptions to need setting up again in the new system. Card details stay with your payment provider, so keeping the same one is the simplest route. If you&apos;re changing, Stripe for example will <a href="https://docs.stripe.com/get-started/data-migrations/pan-export" target="_blank" rel="noopener noreferrer" className="text-cognac underline">transfer saved card data</a> to a new payment company on request, if it meets the strictest card-security level. Get the answer before you agree a launch date.
                     </BlogText>
 
                     <BlogHeader id="cutover">Will the store go down during the move?</BlogHeader>
                     <BlogText>
-                        It shouldn&apos;t during the build, because the old store keeps selling while the new one is tested. The switch is the risky part. Pick a quiet hour, agree in advance whether orders pause and for how long, then copy over the last orders and compare the totals. Nobody can honestly promise zero interruption.
+                        Not during the build, because the old store keeps selling while the new one is tested. The switch is when you could lose sales. Pick a quiet hour, agree in advance whether orders pause and for how long, then copy over the last orders and compare the totals. Nobody can honestly promise zero interruption.
                     </BlogText>
                     <BlogText>
                         Search traffic needs its own plan: a list of every old address and where it goes now. <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Will migrating hurt my SEO?</Link> explains it, and rankings can still move for a while even when it&apos;s done well.
@@ -269,14 +271,11 @@ export default function WooCommerceMigrationCostPage() {
                         <li>The pages and features listed one by one, with what&apos;s left out.</li>
                         <li>Which records move, how far back, and how the counts will be checked.</li>
                         <li>The redirect list, analytics and Search Console handover, included in the price.</li>
+                        <li>Your product list for Google Shopping (Merchant Center) reconnected and tested, with the same names, prices and stock as the new store. Shopping results depend on it.</li>
                         <li>Real test orders, refunds, tax and shipping before launch.</li>
                         <li>Who owns the domain, hosting, code and payment accounts. See <Link href="/blog/do-you-own-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">do you own your website</Link>.</li>
                         <li>What happens if something fails. Ours says that if we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days.</li>
                     </ul>
-                    <BlogText>
-                        For moves that aren&apos;t a store, see our <Link href="/blog/website-migration-cost-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">website migration cost guide</Link>.
-                    </BlogText>
-
                     {postFAQs.length > 0 && (
                         <>
                             <BlogFaq faqs={postFAQs} heading="Frequently asked questions" id="faq" />
@@ -297,7 +296,7 @@ export default function WooCommerceMigrationCostPage() {
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Send us the five answers</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Tell us about your products, orders, payments and plugins. We&apos;ll tell you whether to move the data yourself, rebuild, or stay where you are.
+                            Tell us how many products and options you have, how far back you need orders, your payment provider, your plugins, and whether HPOS is on. We&apos;ll tell you whether to move the data yourself, rebuild or stay where you are. If it&apos;s a rebuild, you get a written scope and a fixed price.
                         </p>
                         <QuoteModalButton cta="woocommerce_migration_cost_plan" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Ask us about your store <ArrowRight className="h-4 w-4" />

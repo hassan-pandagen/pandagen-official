@@ -32,7 +32,7 @@ const KIND_LABEL: Record<string, string> = {
 };
 
 const KIND_CLASS: Record<string, string> = {
-    core: "bg-cognac/10 text-cognac",
+    core: "bg-white text-cognac ring-1 ring-cognac/40",
     spam: "bg-stone-200 text-stone-700",
     issue: "bg-amber-100 text-amber-800",
 };
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
         description: `Every ranking update on Google's Search Status Dashboard, with start dates and rollout lengths. The median core update takes ${UPDATE_STATS.medianCoreDays} days to finish rolling out.`,
         type: "article",
         publishedTime: "2026-04-09T00:00:00-05:00",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/google-algorithm-updates",
         images: [ogImageForPath("/blog/google-algorithm-updates")],
@@ -187,15 +187,15 @@ export default function GoogleAlgorithmUpdatesPage() {
 
                         <p className="text-xl text-stone-600 mb-6 leading-relaxed">
                             {inProgressUpdate && (
-                                <>The latest Google update is the {inProgressUpdate.name}. It started on {longDate(inProgressUpdate.start)} and was still rolling out when we checked on {REGISTER_UPDATED}. </>
+                                <>The latest Google update is the {inProgressUpdate.name}. It started on {longDate(inProgressUpdate.start)} and was still rolling out (being applied) when we checked on {REGISTER_UPDATED}. </>
                             )}
-                            Google has confirmed {UPDATE_STATS.total} ranking updates since {REGISTER_START}, {UPDATE_STATS.coreCount} of them core updates. Find the date your traffic changed in the table below, then use the checks after it to see whether Google or something on your own site was the cause.
+                            Google has confirmed {UPDATE_STATS.total} ranking updates since {REGISTER_START}, {UPDATE_STATS.coreCount} of them core updates. An update is a change to how Google decides which pages to show and in what order. Find the date your traffic changed in the table below, then check whether Google or your own site was the cause. While an update is still rolling out, wait before you compare.
                         </p>
 
                         <BlogAuthor
                             postId="google-algorithm-updates" published="2026-04-09"
                             readTime="7 min read"
-                            bio="Hassan is PandaCodeGen's co-founder and Lead Engineer. He does the speed testing and the technical SEO, and runs migrations with the before-and-after numbers written down."
+                            bio="Hassan is PandaCodeGen's co-founder and Lead Engineer. He does the speed testing and the technical SEO."
                             linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                         />
                           </div>
@@ -208,7 +208,7 @@ export default function GoogleAlgorithmUpdatesPage() {
 
                     <BlogHeader id="find-your-date">Which update matches your drop?</BlogHeader>
                     <BlogText>
-                        These are the updates since December 2025. If your traffic fell between a start and end date, that update is a possible cause. Dates are US Pacific time, from Google&apos;s own <a href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer" className="text-cognac underline">Search Status Dashboard</a>.
+                        Find the week your clicks from Google fell. An update that was running then is a possible cause. These are the updates since December 2025, with dates in US Pacific time from Google&apos;s own <a href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer" className="text-cognac underline">Search Status Dashboard</a>.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Updates since December 2025">
                         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
@@ -233,9 +233,13 @@ export default function GoogleAlgorithmUpdatesPage() {
 
                     <BlogHeader>Core update or spam update?</BlogHeader>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li><strong>Core update:</strong> Google changes how it judges all pages, so some rise and others fall. A drop doesn&apos;t mean you broke a rule. Compare your page with the ones now above it and ask which answers the search better.</li>
+                        <li><strong>Core update:</strong> Google changes how it judges all pages, so some rise and others fall. A drop doesn&apos;t mean you broke a rule, and recovery can take months. Compare your page with the ones now above it and ask which answers the search better.</li>
                         <li><strong>Spam update:</strong> Google gets better at catching sites that break its <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener noreferrer" className="text-cognac underline">spam policies</a>. Check those policies against anything you did in bulk, such as bought links or hundreds of near-identical pages.</li>
                     </ul>
+                    <BlogText>
+                        The full list also has older types. Google used to run separate &quot;helpful content&quot; updates. It folded those checks into its main ranking systems in{" "}
+                        <a href="https://developers.google.com/search/docs/appearance/ranking-systems-guide" target="_blank" rel="noopener noreferrer" className="text-cognac underline">March 2024</a>, so there are none now. A Discover update changes the suggested stories in Google&apos;s app, not ordinary search results.
+                    </BlogText>
                     <BlogText>
                         No update in the list below is about a website builder such as WordPress, Shopify or Wix, so don&apos;t switch platform because of one.
                     </BlogText>
@@ -243,9 +247,9 @@ export default function GoogleAlgorithmUpdatesPage() {
                     <BlogHeader>What to do this week</BlogHeader>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Write down the date the drop started and anything you changed around then: a new theme, a plugin, a redesign, a tracking change.</li>
-                        <li>In Search Console, open the Page indexing report (which pages Google has stored), Manual actions (penalties from Google staff) and Security issues (hacks or malware). A block or a penalty there explains more than any update.</li>
+                        <li>In Search Console (Google&apos;s free tool that shows how your site appears in search), open the Page indexing report (which pages Google has stored), Manual actions (penalties from Google staff) and Security issues (hacks or malware). A block or a penalty there explains more than any update.</li>
                         <li>Check that the drop is real. If Search Console clicks held steady and only your analytics fell, look at your tracking first.</li>
-                        <li>If an update is still rolling out, leave the site alone and wait. Google advises waiting at least a full week after it finishes before you compare.</li>
+                        <li>If an update is still rolling out, don&apos;t make big changes to chase it. Do fix real faults, such as a hack or a broken page. <a href="https://developers.google.com/search/docs/appearance/core-updates" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google advises</a> waiting at least a full week after it finishes before you compare.</li>
                     </ol>
 
                     <BlogHeader id="diagnose">How to tell whether an update hit you</BlogHeader>
@@ -259,47 +263,47 @@ export default function GoogleAlgorithmUpdatesPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Many pages lose position in the same week as an update</th><td className="p-4 align-top">The update is a fair suspect</td><td className="p-4 align-top">The pages now ranking above yours</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">One group of pages drops</th><td className="p-4 align-top">A content or template problem</td><td className="p-4 align-top">What changed on those pages</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Only mobile drops</th><td className="p-4 align-top">A layout, speed or mobile problem</td><td className="p-4 align-top">The affected template on a phone</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">You still appear as often (impressions) but fewer people click</th><td className="p-4 align-top">Your result looks less attractive, or Google shows more above it</td><td className="p-4 align-top">Titles, and the live results page</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Pages disappear from Google</th><td className="p-4 align-top">An indexing problem, not an update</td><td className="p-4 align-top"><a href="https://support.google.com/webmasters/answer/9012289" target="_blank" rel="noopener noreferrer" className="text-cognac underline">URL Inspection</a> on those addresses</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Impressions fall but position holds</th><td className="p-4 align-top">Fewer people are searching</td><td className="p-4 align-top">Google Trends, and last year&apos;s numbers</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">One group of pages drops, such as all product pages</th><td className="p-4 align-top">A problem with that content or page layout</td><td className="p-4 align-top">What changed on those pages</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Only mobile drops</th><td className="p-4 align-top">A layout, speed or mobile problem</td><td className="p-4 align-top">One of those pages on a phone</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">You still appear as often (impressions) but fewer people click</th><td className="p-4 align-top">Your result looks less attractive, or Google shows more above it</td><td className="p-4 align-top">Titles, and whether AI answers now appear for those searches</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Pages disappear from Google</th><td className="p-4 align-top">More likely Google hasn&apos;t stored the page than an update</td><td className="p-4 align-top"><a href="https://support.google.com/webmasters/answer/9012289" target="_blank" rel="noopener noreferrer" className="text-cognac underline">URL Inspection</a>, which shows whether Google has a page, on those addresses</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Impressions fall but position holds</th><td className="p-4 align-top">Fewer people may be searching</td><td className="p-4 align-top">Google Trends, and last year&apos;s numbers</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
                         Matching dates make an update a suspect. They don&apos;t prove it, because a release of your own or a stronger competitor can land in the same week. Our guide to <Link href="/blog/why-competitor-outranks-you" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">why a competitor outranks you</Link> helps with the last one.
                     </BlogText>
+                    <h3 className="mb-3 mt-8 font-serif text-2xl text-charcoal">Could it be AI answers instead?</h3>
+                    <BlogText>
+                        It could. Open the{" "}
+                        <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Generative AI performance report</a> in Search Console for the pages that dropped. If they&apos;re shown more often in Google&apos;s AI answers while their clicks fell, AI answers may be taking some of the visits. If both fell, an update could be the reason, because Google says its AI answers depend on the same core and spam systems. Rule out the other causes on this page too.
+                    </BlogText>
 
                     <BlogHeader>How to respond without making it worse</BlogHeader>
                     <BlogText>
-                        Fix what the evidence points to, and change one group of pages at a time so you can see what helped. Google warns against quick fixes such as removing a page element because someone said it was bad for SEO.
+                        Fix what the evidence points to, and change one group of pages at a time so you can see what helped. <a href="https://developers.google.com/search/docs/appearance/core-updates" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google warns</a> against quick fixes such as removing a page element because someone said it was bad for SEO.
                     </BlogText>
                     <BlogText>
                         Some improvements show up within days, but Google says it can take several months for its systems to notice a site has got better, and that no change guarantees a result. So plan a review date instead of a recovery date.
                     </BlogText>
                     <BlogText>
-                        Don&apos;t rebuild the whole site because of an update alone. Moving can cause its own losses if redirects are missed, as we explain in <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">will migrating hurt my SEO</Link>. A rebuild makes sense when the same faults keep coming back and the current site can&apos;t be fixed. That&apos;s when our <Link href="/services/wordpress-migration" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration</Link> or <Link href="/services/custom-engineering" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">custom work</Link> is worth a look.
+                        Don&apos;t rebuild the whole site because of an update alone. Moving can cause its own losses if redirects are missed, as we explain in <Link href="/blog/will-migrating-hurt-my-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">will migrating hurt my SEO</Link>.
                     </BlogText>
 
                     <BlogHeader>Is site speed part of these updates?</BlogHeader>
                     <BlogText>
-                        No announced update has come with a speed limit or a PageSpeed score to reach. Google&apos;s <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Core Web Vitals</a> are part of how it judges page experience, and it says good scores don&apos;t guarantee a high position. Fix a slow site for your visitors, and don&apos;t expect it to undo a core update. <Link href="/blog/how-website-speed-affects-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How website speed affects SEO</Link> covers the evidence. If your WordPress site slowed down at the same time as the drop, use <Link href="/blog/wordpress-traffic-drop-speed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">this WordPress traffic drop guide</Link>.
+                        Not directly. The February 2022 page experience update is in this list, but no update came with a published speed score to reach. Google&apos;s <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Core Web Vitals</a> (its speed and stability measures) are part of how it judges page experience, and it says good scores don&apos;t guarantee a high position. Fix a slow site for your visitors, and don&apos;t expect it to undo a core update. <Link href="/blog/how-website-speed-affects-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How website speed affects SEO</Link> covers the evidence. If your WordPress site slowed down at the same time as the drop, use <Link href="/blog/wordpress-traffic-drop-speed" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">this WordPress traffic drop guide</Link>.
                     </BlogText>
 
                     <BlogHeader>How long do core updates take?</BlogHeader>
                     <BlogText>
-                        Across the finished core updates in the list, the middle value is <strong>{UPDATE_STATS.medianCoreDays} days</strong>. The shortest was the {UPDATE_STATS.shortestCore.name} at {UPDATE_STATS.shortestCore.duration}, and the longest was the {UPDATE_STATS.longestCore.name} at {UPDATE_STATS.longestCore.duration}. None has finished in under six days, so articles naming winners and losers in the first few days are describing an unfinished change. Spam updates vary more, from under a day to 29 days.
-                    </BlogText>
-
-                    <BlogHeader>Google updates in July, August and September 2022</BlogHeader>
-                    <BlogText>
-                        Four updates ran in that stretch: the July 2022 product reviews update (from July 27), the August 2022 helpful content update (from August 25), the September 2022 core update (from September 12) and the September 2022 product reviews update (from September 20). The last two overlapped. Their rollout times are in the full list below.
+                        About two weeks. Across the finished core updates in the list, the middle value is <strong>{UPDATE_STATS.medianCoreDays} days</strong>. The shortest was the {UPDATE_STATS.shortestCore.name} at {UPDATE_STATS.shortestCore.duration}, and the longest was the {UPDATE_STATS.longestCore.name} at {UPDATE_STATS.longestCore.duration}. None has finished in under six days, so articles naming winners and losers in the first few days are describing an unfinished change. Spam updates vary more, from under a day to 29 days.
                     </BlogText>
 
                     <BlogHeader id="dataset">Every confirmed Google update since 2021</BlogHeader>
                     <BlogText>
-                        The names, dates and rollout times are Google&apos;s. Its dashboard history starts in {REGISTER_START}, so earlier updates aren&apos;t here. &quot;Ranking issue&quot; is Google&apos;s label for a fault it later fixed. We last checked the list on {REGISTER_UPDATED}.
+                        Google has confirmed {UPDATE_STATS.total} ranking updates since {REGISTER_START}, not counting two ranking issues, which are faults it later fixed. The names, dates and rollout times are Google&apos;s. Its dashboard history starts in {REGISTER_START}, so earlier updates aren&apos;t here. We last checked the list on {REGISTER_UPDATED}.
                     </BlogText>
                     <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                             <table className="w-full min-w-[34rem] border-collapse text-sm">
@@ -345,7 +349,7 @@ export default function GoogleAlgorithmUpdatesPage() {
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Not sure if it was Google or your site?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Bring your Search Console to a 15-minute call. We&apos;ll look at the dates, the pages that dropped and
+                            Bring the date of the drop, a list of recent changes to your site and your Search Console to a 15-minute call. We&apos;ll look at the dates, the pages that dropped and
                             what changed on your site, and tell you what the evidence can and can&apos;t show.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">

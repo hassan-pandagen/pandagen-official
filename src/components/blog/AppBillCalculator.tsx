@@ -140,7 +140,7 @@ export default function AppBillCalculator() {
                                                     </select>
                                                 </span>
                                             )}
-                                            <span className={`ml-auto text-right font-bold tabular-nums ${on ? "text-charcoal" : "text-stone-400"}`}>
+                                            <span className={`ml-auto text-right font-bold tabular-nums ${on ? "text-charcoal" : "text-stone-600"}`}>
                                                 {r.monthly === null ? "No price" : `${usd(r.monthly)}/mo`}
                                             </span>
                                         </div>

@@ -42,7 +42,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-06",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/core-web-vitals-explained")],
@@ -64,7 +64,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/core-web-vitals-explained"),
             datePublished: "2026-05-06",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -151,10 +151,10 @@ export default function CoreWebVitalsExplainedPage() {
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Core Web Vitals are three Google measurements of how a page feels to real visitors: how fast the main content
                             appears (LCP), how quickly the page reacts (INP) and whether things jump around (CLS). Good means 2.5 seconds,
-                            200 milliseconds and 0.1. Google uses them in ranking, but a pass doesn&apos;t guarantee a better position.
+                            200 milliseconds (a fifth of a second) and 0.1. Google uses them in ranking, but a pass doesn&apos;t guarantee a better position. Fix the pages where people buy, book or get in touch first.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Checked December 22, 2026 against Google&apos;s own guidance.
+                            Checked December 23, 2026 against Google&apos;s own guidance.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -165,16 +165,19 @@ export default function CoreWebVitalsExplainedPage() {
                     <BlogAuthor
                         name="Hassan Jamal"
                         role="Co-founder and Lead Engineer"
-                        bio="Hassan leads PandaCodeGen's engineering work on performance-sensitive website migrations and custom builds."
+                        bio="Hassan leads engineering at PandaCodeGen."
                         postId="core-web-vitals-explained" published="2026-05-06"
                         readTime="6 min read"
                     />
 
 
                     <BlogHeader id="start-here">Failed Core Web Vitals? Start here</BlogHeader>
+                    <BlogText>
+                        Find which of the three measurements is red or orange on mobile, fix one cause, then wait, because the report covers the last 28 days.
+                    </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Open <a href="https://pagespeed.web.dev/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">PageSpeed Insights</a>, enter the page address and read the top section, &quot;Discover what your real users are experiencing&quot;.</li>
-                        <li>Check whether it says <strong>This URL</strong> or <strong>Origin</strong>. Origin means the result covers your whole site, so the page you tested may not be the one with the problem.</li>
+                        <li>Check whether it says <strong>This URL</strong> or <strong>Origin</strong>. Origin means the result covers your whole site, not only this page, so the page you tested may not be the one with the problem.</li>
                         <li>See which of the three measurements is red or orange, on mobile first.</li>
                         <li>Use the table below to find the likely cause, and fix one thing.</li>
                         <li>Wait. The report covers the last 28 days, so old visits keep counting for weeks. <a href="#still-failing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Already fixed it and still failing?</a></li>
@@ -183,33 +186,41 @@ export default function CoreWebVitalsExplainedPage() {
                         If there&apos;s no real-visitor section, Google doesn&apos;t have enough Chrome visits to show for that page. That isn&apos;t a fail.
                     </BlogText>
 
+                    <BlogHeader id="still-relevant">Should a small site worry about them?</BlogHeader>
+                    <BlogText>
+                        Only about the pages that bring in customers. A slow booking page can cost you customers whatever it does for Google. If those pages are already good, your week is better spent elsewhere, in our view.
+                    </BlogText>
+                    <BlogText>
+                        We found no reliable figure for how much money better scores bring in. Compare your own enquiries or sales for a few weeks before and after a fix, and remember that ads, prices and seasons change too.
+                    </BlogText>
+
                     <BlogHeader id="metrics">What do LCP, INP and CLS mean?</BlogHeader>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
+                        <table className="w-full min-w-[41rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th scope="col" className="p-4">Measurement</th><th scope="col" className="p-4">In plain words</th><th scope="col" className="p-4">Good</th><th scope="col" className="p-4">Poor</th><th scope="col" className="p-4">Common causes</th></tr>
+                                <tr><th scope="col" className="p-4">Measurement</th><th scope="col" className="p-4">In plain words</th><th scope="col" className="p-4">Good</th><th scope="col" className="p-4">Poor</th><th scope="col" className="p-4">Common causes</th><th scope="col" className="p-4">First thing to try</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold">LCP, Largest Contentful Paint</th><td className="p-4 align-top">How long until the biggest image or block of text appears</td><td className="p-4 align-top">2.5 seconds or less</td><td className="p-4 align-top">Over 4 seconds</td><td className="p-4 align-top">Slow hosting, a huge or late-loading main image, scripts that hold up the page</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">INP, Interaction to Next Paint</th><td className="p-4 align-top">How long the page takes to react when someone taps, clicks or types</td><td className="p-4 align-top">200 ms or less</td><td className="p-4 align-top">Over 500 ms</td><td className="p-4 align-top">Too much JavaScript: chat, tracking, popups, heavy themes</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">CLS, Cumulative Layout Shift</th><td className="p-4 align-top">How much the page jumps while someone is using it</td><td className="p-4 align-top">0.1 or less</td><td className="p-4 align-top">Over 0.25</td><td className="p-4 align-top">Images with no set size, banners that push content down, late-loading fonts</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">LCP, Largest Contentful Paint</th><td className="p-4 align-top">How long until the biggest image or block of text appears</td><td className="p-4 align-top">2.5 seconds or less</td><td className="p-4 align-top">Over 4 seconds</td><td className="p-4 align-top">Slow hosting, a huge or late-loading main image, code that makes the page wait before it shows anything</td><td className="p-4 align-top">You: shrink the main image. Developer: make it load first</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">INP, Interaction to Next Paint</th><td className="p-4 align-top">How long the page takes to react when someone taps, clicks or types</td><td className="p-4 align-top">200 ms or less</td><td className="p-4 align-top">Over 500 ms</td><td className="p-4 align-top">Too much code: chat, tracking, popups, heavy themes</td><td className="p-4 align-top">You: remove apps and plugins (add-ons) you don&apos;t use. Developer: make the rest load later</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">CLS, Cumulative Layout Shift</th><td className="p-4 align-top">How much the page jumps while someone is using it</td><td className="p-4 align-top">0.1 or less</td><td className="p-4 align-top">Over 0.25</td><td className="p-4 align-top">Images with no set size, banners that push content down, text styles that arrive late</td><td className="p-4 align-top">You: remove banners that push the page down. Developer: set image sizes</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Anything between good and poor is marked &quot;needs improvement&quot;. To pass, at least 75% of visits must be good, counted separately for mobile and desktop. <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google explains the 75% rule here</a>. INP replaced an older measurement, First Input Delay, in March 2024, so skip any guide that still talks about FID.
+                        Anything between good and poor is marked &quot;needs improvement&quot;. To pass, at least 75% of visits must be good, counted separately for mobile and desktop. <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google explains the 75% rule here</a>. 
                     </BlogText>
 
                     <BlogHeader id="field-and-lab">Why do two tests give different answers?</BlogHeader>
                     <BlogText>
-                        PageSpeed Insights shows two things on one page. The top part comes from real Chrome visitors, a data set Google calls the Chrome User Experience Report, or CrUX. The score out of 100 comes from Lighthouse, Google&apos;s testing tool, which loads the page once on a simulated slow phone.
+                        Because one comes from real visitors and the other is a lab test, which is one visit simulated by a tool. The top part of PageSpeed Insights uses real Chrome visitors, a data set Google calls the Chrome User Experience Report, or CrUX. The score out of 100 comes from Lighthouse, Google&apos;s testing tool, which loads the page once on a simulated slow phone.
                     </BlogText>
                     <BlogText>
                         Core Web Vitals use the real-visitor data. The score out of 100 doesn&apos;t count towards a pass.
                     </BlogText>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">How far apart can they be? We checked 26 stores</h3>
                     <BlogText>
-                        In December 2026 we tested the home pages of 42 live Shopify stores on the Dawn and Horizon themes, three times each on mobile. &quot;Failed&quot; below means the main content took longer than 2.5 seconds to appear. Google had real-visitor data for 26 of those pages.
+                        Far apart. In December 2026 we tested the home pages of 42 live Shopify stores on the Dawn and Horizon themes, three times each on mobile. Google had real-visitor data for 26 of them, and 20 of those 26 missed the 2.5-second mark for main content in the lab but met it with real visitors.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -217,33 +228,28 @@ export default function CoreWebVitalsExplainedPage() {
                                 <tr><th scope="col" className="p-4">Main content within 2.5 seconds?</th><th scope="col" className="p-4">Stores</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold">Failed the lab test</th><td className="p-4 align-top">22 of 26</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Passed with real visitors</th><td className="p-4 align-top">24 of 26</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Failed the lab test but passed with real visitors</strong></th><td className="p-4 align-top"><strong>20 of 26</strong></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Missed it in the lab test</th><td className="p-4 align-top">22 of 26</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Met it with real visitors</th><td className="p-4 align-top">24 of 26</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Missed it in the lab but met it with real visitors</strong></th><td className="p-4 align-top"><strong>20 of 26</strong></td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        The median (middle) result was 3.8 seconds in the lab and 1.4 seconds for real visitors. These are established stores on two Shopify themes, so your site may look different. The point is simple: if you only looked at the lab result, you could spend money fixing something your customers don&apos;t feel. Use real-visitor data to decide whether there&apos;s a problem, and the lab test to find its cause.
+                        The median (middle) result was 3.8 seconds in the lab and 1.4 seconds for real visitors. These are established stores on two Shopify themes, so your site may look different. In this test, an owner who only looked at the lab result could have paid to fix something customers didn&apos;t feel. Use real-visitor data to decide whether there&apos;s a problem, and the lab test to find its cause.
                     </BlogText>
 
                     <BlogHeader id="seo">Do Core Web Vitals affect SEO?</BlogHeader>
                     <BlogText>
-                        Yes. Google says Core Web Vitals are <a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className="text-cognac underline">used by its ranking systems</a>. It also says good results don&apos;t guarantee a top position, and it has never said how much they count.
+                        Yes. Google says Core Web Vitals are <a href="https://developers.google.com/search/docs/appearance/page-experience" target="_blank" rel="noopener noreferrer" className="text-cognac underline">used by its ranking systems</a>. It also says good results don&apos;t guarantee a top position, and it hasn&apos;t said how much they count.
                     </BlogText>
                     <BlogText>
-                        So fix poor results on pages that matter, then go back to improving the content. If two pages answer a question equally well, speed may help. It won&apos;t rescue a page that doesn&apos;t answer the question. <Link href="/blog/how-website-speed-affects-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How website speed affects SEO</Link> goes further.
-                    </BlogText>
-
-                    <BlogHeader id="still-relevant">Should a small site worry about them?</BlogHeader>
-                    <BlogText>
-                        Only about the pages that bring in customers. Fix red results where people buy, book or get in touch. A slow booking page can cost you customers whatever it does for Google. If those pages are already good, moving from 2.1 to 1.8 seconds is, in our view, rarely the best use of your week.
-                    </BlogText>
-                    <BlogText>
-                        There&apos;s no reliable figure for how much money better scores bring in. Compare your own enquiries or sales for a few weeks before and after a fix, and remember that ads, prices and seasons change too.
+                        So fix poor results on pages that matter, then go back to improving the content. Google&apos;s guide says a good experience can help when lots of useful pages compete for the same search. It won&apos;t rescue a page that doesn&apos;t answer the question. To see where you stand, look up the sites that rank above you in Google&apos;s free <a href="https://cruxvis.withgoogle.com/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">CrUX Vis</a> tool. It shows real-visitor results for any site with enough Chrome visits. <Link href="/blog/how-website-speed-affects-seo" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How website speed affects SEO</Link> goes further.
                     </BlogText>
 
                     <BlogHeader id="still-failing">You fixed it and it still fails. Why?</BlogHeader>
+                    <BlogText>
+                        Usually because the report covers the last 28 days, so older slow visits still count. If you&apos;ve waited that long, check the rest of this list.
+                    </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
@@ -254,20 +260,20 @@ export default function CoreWebVitalsExplainedPage() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">Is the result for the page or the whole site?</th><td className="p-4 align-top">If it&apos;s Origin, look for slower pages elsewhere</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Did you test on your own phone and Wi-Fi?</th><td className="p-4 align-top">Your visitors may have slower ones. Test on mobile data</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Is the cookie banner or chat still loading?</th><td className="p-4 align-top">Test as a first-time visitor in a private window</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Did you fix the right part?</th><td className="p-4 align-top">PageSpeed Insights names the element behind LCP. Check that it changed</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Did you fix the right part?</th><td className="p-4 align-top">PageSpeed Insights names the image or text block it counted as the main content. Check that it changed</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Search Console&apos;s <a href="https://support.google.com/webmasters/answer/9205520" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Core Web Vitals report</a> groups similar pages together, so one slow template can mark many pages as failing. Fix the template once.
+                        Search Console&apos;s <a href="https://support.google.com/webmasters/answer/9205520" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Core Web Vitals report</a> (Search Console is Google&apos;s free tool that shows how your site does in search) groups similar pages together. One slow page layout can mark many pages as failing, so fix the layout once.
                     </BlogText>
                     <BlogText>
-                        If nothing has moved after a full 28 days, run the lab test again on the same page. If the lab result improved and the real one didn&apos;t, look at what only real visitors get: ads, chat, consent banners and slower phones.
+                        If nothing has moved after a full 28 days, run the lab test again on the same page. If the lab result improved and the real one didn&apos;t, look at what only real visitors get: ads, chat, cookie pop-ups and slower phones.
                     </BlogText>
 
                     <BlogHeader id="platform">Do you need a new website to pass?</BlogHeader>
                     <BlogText>
-                        Usually not. Start with the main image, unused apps and plugins, and third-party scripts. <Link href="/blog/how-to-speed-up-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How to speed up your website</Link> gives the order we use, and there are separate guides for <Link href="/blog/how-to-fix-slow-wordpress" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress</Link>, <Link href="/blog/shopify-store-speed-optimization" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify</Link> and <Link href="/blog/wix-too-slow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wix</Link>.
+                        In our experience, usually not. Start with the main image, unused apps and plugins, and code from other companies such as chat and tracking. <Link href="/blog/how-to-speed-up-your-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">How to speed up your website</Link> gives the order we use, and there are separate guides for <Link href="/blog/how-to-fix-slow-wordpress" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress</Link>, <Link href="/blog/shopify-store-speed-optimization" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Shopify</Link> and <Link href="/blog/wix-too-slow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Wix</Link>.
                     </BlogText>
                     <BlogText>
                         A rebuild makes sense when the theme or platform won&apos;t let you remove what&apos;s slow, and you have other reasons to change as well. Our <Link href="/services/wordpress-migration" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress migration page</Link> explains how we decide.
@@ -276,8 +282,7 @@ export default function CoreWebVitalsExplainedPage() {
                     <div className="mt-14 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Not sure what&apos;s slowing your page?</h2>
                         <p className="mb-6 text-stone-300">
-                            Run the free audit on the page that matters most. It shows the main problems on screen, or you can ask a
-                            founder to review up to three public pages by email.
+                            Enter the address of the page that matters most. The free audit lists its main problems on screen. You can also ask a founder to review up to three public pages by email, and any paid fix gets a fixed price in writing first.
                         </p>
                         <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal transition-colors hover:bg-stone-100">
                             Check a page free <ArrowRight className="h-4 w-4" />

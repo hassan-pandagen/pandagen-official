@@ -8,6 +8,8 @@ Started 4 Dec 2026. Every post is checked for buyer intent (Steve Toth's custome
 
 **Second pass, 23 Dec 2026: 24 posts.** Six separate checks, a final read and a data-set question on each; details in `article-checkpoints-log.md` ("second pass on 24 posts"). Locked until 6 and 20 January 2027.
 
+**Third pass, 23 Dec 2026: 18 posts.** The 16 queue posts of 22 December had only a combined review, so each got six separate checks and a final read. sanity-vs-supabase and wordpress-to-nextjs-migration-agencies got their first full review. Details in `article-checkpoints-log.md` ("third pass"). Locked until 6 and 20 January 2027.
+
 **Done: Part 1 (15 posts, reworked 30 Nov to 3 Dec, live).** divi-theme-slow, cheap-web-developer, wix-migration-cost, website-rebuild-cost-2026, custom-website-5000-whats-included, wix-vs-custom-website, webflow-vs-custom-website, gohighlevel-keep-crm-replace-website, fix-meta-ad-tracking-2026, build-vs-buy-software-2026-cost-comparison, wordpress-april-2026-evidence, class-registration-software-vs-custom-booking-system, why-competitor-outranks-you, how-to-document-business-workflows, agentic-browsing-pagespeed-score.
 
 **Done: Batch 1, all 15 posts plus one extra.** Posts 1 to 7 pushed 6 Dec 2026 (ca652a06); posts 8 to 15 and the extra pushed 9 Dec 2026 (a44acd29). Check back 20 Dec, 3 Jan 2027 and 6 Mar 2027 for posts 1 to 7; 23 Dec, 6 Jan 2027 and 9 Mar 2027 for posts 8 to 15. Request indexing for posts 8 to 15 after the 9 Dec deploy.
@@ -63,7 +65,7 @@ Order: real search volume first (seodata US, 18 Dec), then Search Console impres
 1. [x] elementor-kills-seo (193 / 3)
 2. [x] webflow-user-accounts-sunset-date-2026 (213 / 0)
 3. [x] wordpress-vs-nextjs (193 / 1)
-4. [ ] pagepro-alternatives (471 / 0). Rechecked 22 Dec: 1 to 22 Dec had 4 impressions, all desktop (2 US, 1 UK, 1 France), 0 clicks. The two US impressions meet the title-fix rule, but titles are frozen until the January test, so decide it there.
+4. [ ] pagepro-alternatives (471 / 0). Rechecked 22 Dec: 1 to 22 Dec had 4 impressions, all desktop (2 US, 1 UK, 1 France), 0 clicks. The two US impressions meet the title-fix rule, but titles are frozen until the January test, so decide it there. Outside review, 23 Dec: leave it, check backlinks once on 3 January, and redirect it to top-nextjs-agencies-2026 if it has none and is under 100 sessions.
 5. [x] nextjs-sanity-stack (260 / 3)
 6. [x] how-website-speed-affects-seo (162 / 0)
 7. [x] wordpress-traffic-drop-speed (162 / 0)

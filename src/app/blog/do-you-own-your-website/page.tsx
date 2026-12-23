@@ -46,7 +46,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-06-03",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/do-you-own-your-website")],
@@ -64,7 +64,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/do-you-own-your-website"),
             datePublished: "2026-06-03",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -119,7 +119,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-06-03",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-23",
             inLanguage: "en-US",
         },
         {
@@ -158,13 +158,11 @@ export default function DoYouOwnYourWebsitePage() {
                             Do You Own Your Website? <span className="italic text-cognac">Check the Contract and the Controls</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Not always. You normally own the text, photos and logo you supplied. Paying a developer
-                            doesn&apos;t automatically give you the copyright in the code they wrote, because in the US that
-                            generally takes a signed written transfer. Your domain and hosting are controlled by whoever is
-                            named on the account, whoever paid. The table below is a first check you can do yourself.
+                            Not always. Owning a website means holding the legal rights to it. Controlling it means holding the logins. You normally own the text, photos and logo you supplied. Paying a developer
+                            doesn&apos;t automatically give you the copyright (the legal right to copy and change the work) in the code they wrote, because in the US that generally takes a signed written transfer. Your domain and your hosting, where the site is kept online, are controlled by whoever is named on the account, even if you paid. The table below is a first check you can do yourself.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Checked December 22, 2026. This is general US information, not legal advice. Ask a lawyer about your own contract.
+                            Checked December 23, 2026. This is general US information, not legal advice. Ask a lawyer about your own contract.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -177,7 +175,7 @@ export default function DoYouOwnYourWebsitePage() {
                         role="Co-founder and Lead Engineer"
                         postId="do-you-own-your-website" published="2026-06-03"
                         readTime="7 min read"
-                        bio="Hassan leads PandaCodeGen's engineering handover, account-control, and migration planning work."
+                        bio="Hassan leads engineering at PandaCodeGen."
                         linkedIn="https://www.linkedin.com/in/hassan-jamal-713ba6228/"
                     />
 
@@ -189,12 +187,14 @@ export default function DoYouOwnYourWebsitePage() {
                                 <tr><th scope="col" className="p-4">What</th><th scope="col" className="p-4">How to check</th><th scope="col" className="p-4">You&apos;re in control if</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><th scope="row" className="p-4 align-top font-bold">Domain</th><td className="p-4 align-top">Sign in to the company where it&apos;s registered</td><td className="p-4 align-top">Your business is the registrant (the name it&apos;s registered under) and the recovery email is yours</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Domain</th><td className="p-4 align-top">Sign in to the registrar (the company the domain was bought from)</td><td className="p-4 align-top">Your business is the registrant (the name it&apos;s registered under) and the email used to reset the login is yours</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Hosting</th><td className="p-4 align-top">Look at who gets the bill and who can sign in</td><td className="p-4 align-top">The account is yours, or you can have the site moved to one that is</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Website code</th><td className="p-4 align-top">Look for a repository (the place code is stored, such as GitHub) or a full copy of the files</td><td className="p-4 align-top">You have the files and another developer can run them</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Code copyright</th><td className="p-4 align-top">Search your contract for &quot;assign&quot; or &quot;assignment&quot;</td><td className="p-4 align-top">There&apos;s a signed clause transferring it to you</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Website code</th><td className="p-4 align-top">Look for a repository (the place code is stored, such as GitHub) or a full copy of the files</td><td className="p-4 align-top">You have the original code files, a copy of your stored data and your uploaded images, and another developer can get the site running from them</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Code copyright</th><td className="p-4 align-top">Search your contract for &quot;assign&quot;, &quot;assignment&quot;, &quot;transfer&quot; and &quot;owner&quot;</td><td className="p-4 align-top">There&apos;s a signed clause transferring it to you</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Text and photos</th><td className="p-4 align-top">Check who made them, and any stock licences</td><td className="p-4 align-top">You supplied them, or the rights were transferred</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Analytics, email, payments</th><td className="p-4 align-top">Check the user list in each account</td><td className="p-4 align-top">You&apos;re the owner and can remove anyone else</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Customer and order data</th><td className="p-4 align-top">See whether you can export it yourself</td><td className="p-4 align-top">You can download a full copy without asking anyone</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Visitor stats, business email and payment accounts</th><td className="p-4 align-top">Check the user list in each account</td><td className="p-4 align-top">You&apos;re the owner and can remove anyone else</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Search and AI crawler settings</th><td className="p-4 align-top">Ask who can decide which search and AI programs may visit your site, and where that setting is. It&apos;s often with your hosting company or a security service such as Cloudflare</td><td className="p-4 align-top">You know where the setting is and can have it changed</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -207,7 +207,7 @@ export default function DoYouOwnYourWebsitePage() {
                         It depends on what you signed. If an employee wrote the code as part of their job, the employer normally owns it. If you hired a freelancer or an agency, don&apos;t assume it&apos;s yours just because you paid the invoice.
                     </BlogText>
                     <BlogText>
-                        Many contracts say the website is a &quot;work made for hire&quot;. For outside contractors that phrase only works when the work also fits one of the categories listed in <a href="https://www.law.cornell.edu/uscode/text/17/101" target="_blank" rel="noopener noreferrer" className="text-cognac underline">US copyright law</a>, and website code isn&apos;t named there. Some code may still qualify, which is why it&apos;s a question for a lawyer.
+                        Many contracts say the website is a &quot;work made for hire&quot;. For outside contractors that label only works if the job is also one of the types listed in <a href="https://www.law.cornell.edu/uscode/text/17/101" target="_blank" rel="noopener noreferrer" className="text-cognac underline">US copyright law</a>, and website code isn&apos;t listed there by name. Some code may still qualify, so ask a lawyer.
                     </BlogText>
                     <BlogText>
                         The safer word to look for is <strong>assignment</strong>. An assignment is a signed statement that transfers the copyright to you. <a href="https://www.law.cornell.edu/uscode/text/17/204" target="_blank" rel="noopener noreferrer" className="text-cognac underline">The law</a> requires a transfer to be in writing and signed by the owner of the rights. A <strong>licence</strong> is different: it lets you use the code while someone else still owns it.
@@ -218,10 +218,9 @@ export default function DoYouOwnYourWebsitePage() {
                         Don&apos;t assume the code is yours. Without a signed written transfer, the developer may still hold the copyright. Do this:
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li>Ask your developer in writing which files, accounts and rights are yours.</li>
-                        <li>Ask them to sign a short assignment for the custom work, and to list anything they&apos;re keeping.</li>
-                        <li>Have a lawyer read it if the site matters to your income.</li>
-                        <li>If they refuse or don&apos;t answer, keep every message and invoice and show them to a lawyer. Meanwhile, get the domain and hosting accounts into your name.</li>
+                        <li>Send your developer this message: <em>&quot;Please list the files, accounts and rights that are ours, and anything you&apos;re keeping. Can you also sign a short assignment for the custom work you made for us, and give me owner access to the domain and hosting?&quot;</em></li>
+                        <li>If they refuse or don&apos;t answer, get the domain and hosting accounts into your name first. Keep every message and invoice, and show them to a lawyer.</li>
+                        <li>If they agree, have a lawyer read the assignment before you both sign, especially if the site matters to your income.</li>
                     </ol>
                     <BlogText>
                         If your developer has disappeared, start with the domain. Contact the registrar with proof that the business is yours, then the hosting company. Save a copy of every public page and download any exports you can reach.
@@ -229,21 +228,15 @@ export default function DoYouOwnYourWebsitePage() {
 
                     <BlogHeader>What a developer can fairly keep</BlogHeader>
                     <BlogText>
-                        No agency writes everything from scratch. Most sites also include:
+                        A developer can fairly keep its own reusable tools. Open-source software, fonts, stock photos, themes and plugins keep their own licences. That&apos;s fine if your contract lets you keep running, changing and moving your site with those parts in it.
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
-                        <li><strong>The agency&apos;s own reusable tools,</strong> which they use for other clients.</li>
-                        <li><strong>Open-source software,</strong> which has its own licence.</li>
-                        <li><strong>Fonts, stock photos and plugins,</strong> which you may only have the right to use.</li>
+                        <li><strong>Reusable tools</strong> are the parts the agency also uses for other clients.</li>
+                        <li><strong>Open-source software</strong> is free software that anyone may use under set rules.</li>
+                        <li><strong>Paid themes, plugins, fonts and photos</strong> are usually licensed, not sold. Ask whose name each licence is in, and get the licence keys and renewal dates.</li>
                     </ul>
-                    <BlogText>
-                        That&apos;s normal, as long as the contract gives you the right to keep running, changing and moving your site with those parts in it. Ask for that in one sentence.
-                    </BlogText>
-                    <BlogText>
-                        Our own terms work like this: you keep your content, data, brand and accounts. After full payment, the custom work we made for you transfers to you. We keep our reusable tools and older code, and third-party parts keep their licences.
-                    </BlogText>
 
-                    <BlogHeader id="builders">Do you own a site made with Wix, Squarespace or Webflow?</BlogHeader>
+<BlogHeader id="builders">Do you own a site made with Wix, Squarespace or Webflow?</BlogHeader>
                     <BlogText>
                         You own your content, but not the system that displays it. The question that matters is what you can take away. Some builders let you export text or products, but that isn&apos;t the same as moving a working site to another host. We compared the rules in <Link href="/blog/website-portability" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what eight platforms let you export</Link>.
                     </BlogText>
@@ -252,23 +245,34 @@ export default function DoYouOwnYourWebsitePage() {
                     </BlogText>
 
                     <BlogHeader id="accounts">How to set up accounts so you stay in control</BlogHeader>
+                    <BlogText>
+                        Keep each account in your business name, and give your developer a login of their own that you can remove.
+                    </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Register the domain in your business name, with an email address you&apos;ll still have in five years.</li>
-                        <li>Give your developer their own login. Don&apos;t share your password.</li>
+                        <li>Never share your own password.</li>
                         <li>Turn on two-step sign-in, and keep the recovery codes (the backup codes for a lost phone) yourself.</li>
                         <li>Make sure you can see the renewal dates and the bills.</li>
                         <li>When the work ends, remove their access and check the site still runs.</li>
                     </ul>
+                    <BlogHeader id="our-terms">What you own when we build your site</BlogHeader>
                     <BlogText>
-                        Getting the code isn&apos;t enough by itself. Ask for the setup instructions and a list of the services it needs. A useful test is whether another developer could make a small change from what you&apos;ve been given.
+                        The code, design files and accounts are yours once you&apos;ve paid in full. Your content, data and brand are yours throughout. We keep the tools and code we already had and use across clients&apos; sites, and third-party parts keep their licences.
+                    </BlogText>
+                    <BlogText>
+                        Hosting is the one exception. While you&apos;re on our Website Care &amp; SEO Plan the site can run on our hosting account, and it can move to yours when you ask or when the work ends. The project terms you sign record who holds each account. See <Link href="/terms" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">our terms</Link> for the rest.
                     </BlogText>
 
                     <BlogHeader id="contract">What to put in the contract</BlogHeader>
+                    <BlogText>
+                        Your contract should say which files and designs are yours and from when, what the developer keeps, who holds each account and what you receive at the end. Check for these six points:
+                    </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>Which files and designs are yours, and when the rights transfer.</li>
                         <li>What the developer keeps, and your right to go on using it.</li>
                         <li>Who the account holder is for each of these: domain, hosting, code, email, analytics and payments.</li>
-                        <li>What you receive at the end, including logins and instructions.</li>
+                        <li>What you receive at the handover: the files, access to each account, setup instructions and a list of the services the site needs. Another developer should be able to make a small change from that alone.</li>
+                        <li>Any fee for handing over or moving the site.</li>
                         <li>What happens if either side stops halfway, including refunds and unfinished work.</li>
                     </ol>
                     <BlogText>
@@ -285,17 +289,11 @@ export default function DoYouOwnYourWebsitePage() {
                         <li><a href="https://www.law.cornell.edu/uscode/text/17/101" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>17 U.S.C. 101: definitions, including work made for hire</a></li>
                         <li><a href="https://www.law.cornell.edu/uscode/text/17/204" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>17 U.S.C. 204: execution of copyright transfers</a></li>
                     </ul>
-                    <BlogText>
-                        This guide is general information for a U.S.-first audience. Copyright, contract, employment,
-                        consumer, data, domain, and other legal questions can change with your state or country and the facts.
-                        Use qualified legal counsel for the actual agreement.
-                    </BlogText>
-
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <CheckCircle2 className="mb-5 h-11 w-11 text-cognac" />
                         <h2 className="mb-3 font-serif text-3xl">Book a call with the founders</h2>
                         <p className="mb-6 leading-relaxed text-stone-300">
-                            We&apos;ll go through your domain, hosting, code and contract with you, and write down what you control and what to ask for.
+                            We&apos;ll go through your domain, hosting, code and contract with you, and write down what you control and what to ask for. Have your contract and your domain and hosting bills to hand.
                         </p>
                         <CalModalButton className="inline-flex items-center gap-2 rounded-full bg-cognac px-6 py-3 font-semibold text-white hover:bg-cognac/90">
                             Book a 15-min call <ArrowRight className="h-4 w-4" />

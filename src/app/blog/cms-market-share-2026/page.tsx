@@ -59,7 +59,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-15",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/cms-market-share-2026")],
@@ -77,7 +77,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/cms-market-share-2026"),
             datePublished: "2026-08-15T00:00:00-05:00",
-            dateModified: "2026-12-22T00:00:00-05:00",
+            dateModified: "2026-12-23T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -172,12 +172,11 @@ export default function CmsMarketShare2026Page() {
                             <span className="italic text-cognac">WordPress peaked in {year(wp.top.period)}</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            WordPress runs {wp.now.value}% of websites that use a known content management system (CMS), the software people use to edit a site, according to W3Techs on
-                            22 December 2026. That&apos;s {wp.off} points below its {year(wp.top.period)} peak of {wp.top.value}%. Measured against all websites,
-                            including those with no CMS detected, WordPress is at 37.6%. Shopify is second with {latest("Shopify").value}% of known-CMS sites.
+                            WordPress runs {wp.now.value}% of websites that use a known content management system (CMS), the software people use to edit a site, according to W3Techs, which tracks the software websites use, on 22 December 2026. That&apos;s {wp.off} percentage points below its {year(wp.top.period)} peak of {wp.top.value}%. Measured against all websites,
+                            including those with no CMS detected, WordPress is at 37.6%. Shopify is second with {latest("Shopify").value}% of known-CMS sites. Market share shouldn&apos;t decide which system you use: start with what your site costs to run and what keeps breaking.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Source: W3Techs, read December 22, 2026. Every other column is the reading for 1 January of that year.
+                            Source: W3Techs, read December 22, 2026. The figures cover websites worldwide, not only small businesses.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -194,7 +193,7 @@ export default function CmsMarketShare2026Page() {
 
                     <BlogHeader id="which-figure">Which figure should you quote?</BlogHeader>
                     <BlogText>
-                        Two WordPress numbers are both correct, and people mix them up all the time.
+                        Quote {wp.now.value}% for the share of websites with a known CMS, or 37.6% for the share of all websites. Both are correct. The first leaves out the 34.3% of sites where W3Techs couldn&apos;t detect a CMS.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -250,20 +249,20 @@ export default function CmsMarketShare2026Page() {
                         </table>
                     </div>
                     <BlogText>
-                        One newcomer isn&apos;t in the table because it has no history: Lovable, the AI website builder, appears for the first time with 0.9%, level with Drupal. We&apos;ve also left out Adobe and Google&apos;s systems. W3Techs only shows them from 2023, starting at a high figure. That looks like a change in how it groups products, not real growth.
+                        The January columns are readings for 1 January of that year. One newcomer isn&apos;t in the table because it has no history: Lovable, which builds a site from a text description, appears for the first time with 0.9%, level with Drupal. We&apos;ve also left out Adobe and Google&apos;s systems, which W3Techs only shows from 2023.
                     </BlogText>
 
                     <BlogHeader id="wordpress">Is WordPress losing market share?</BlogHeader>
                     <BlogText>
-                        Yes. It rose from {first("WordPress").value}% in 2015 to {wp.top.value}% in January 2022, and every reading we hold since then is lower. At {wp.now.value}%, it&apos;s now below every column in the table, including 2015.
+                        Yes. WordPress fell from {wp.top.value}% in January 2022 to {wp.now.value}% on 22 December 2026, a drop of {wp.off} points. Every reading we hold since 2022 is lower than the one before, and it&apos;s now below every column in the table, including 2015.
                     </BlogText>
                     <BlogText>
-                        It&apos;s still far ahead. WordPress has more than six times the share of Shopify, and about four times the hosted builders in our table put together. Losing share also isn&apos;t the same as losing websites, because the total number can grow.
+                        It&apos;s still far ahead, so this isn&apos;t a reason to leave it. WordPress has more than six times the share of Shopify, and about four times the hosted builders in our table put together. Losing share also isn&apos;t the same as losing websites, because the total number can grow.
                     </BlogText>
 
                     <BlogHeader id="where-it-went">Where did the share go?</BlogHeader>
                     <BlogText>
-                        Since January 2022, mostly to hosted site builders (Wix, Squarespace and similar, where the company runs the hosting) and to Shopify. Before 2022, WordPress was gaining share too.
+                        Mostly to hosted site builders and to Shopify. A hosted builder, such as Wix or Squarespace, is one you rent: the company keeps your site online. Before that WordPress was gaining share too, from 60% in January 2018 to {wp.top.value}% in January 2022.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -287,25 +286,31 @@ export default function CmsMarketShare2026Page() {
 
                     <BlogHeader id="webflow-shopify">Webflow and Shopify</BlogHeader>
                     <BlogText>
-                        <strong>Webflow</strong> has read {latest("Webflow").value}% in each of the last {webflowFlatWord} readings we hold, all during 2026 (the table shows the first and the latest). That&apos;s smaller than its reputation among designers suggests, and level with Tilda. If you&apos;re choosing it, see <Link href="/services/webflow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we build on Webflow</Link>.
+                        <strong>Webflow</strong> is on {latest("Webflow").value}%, level with Tilda, and has read the same in each of our {webflowFlatWord} readings during 2026 (January, August, October and December). If you&apos;re choosing it, see <Link href="/services/webflow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how we build on Webflow</Link>.
                     </BlogText>
                     <BlogText>
-                        <strong>Shopify</strong> went from {first("Shopify").value}% in 2015 to {latest("Shopify").value}%. It dipped once, from 6.6% in 2022 to 5.7% in 2023, and has gone up in every yearly figure since. See our <Link href="/services/ecommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">ecommerce page</Link> if you&apos;re choosing a store platform.
+                        <strong>Shopify</strong> went from {first("Shopify").value}% in 2015 to {latest("Shopify").value}%. It dipped once, from 6.6% in 2022 to 5.7% in 2023, and has gone up in every January reading since. See our <Link href="/services/ecommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">ecommerce page</Link> if you&apos;re choosing a store platform.
                     </BlogText>
 
                     <BlogHeader id="choosing">Should market share decide which CMS you choose?</BlogHeader>
                     <BlogText>
-                        No, but it can help with one worry: finding someone to look after your site later. We&apos;d expect a widely used system to have more people who know it. With a small or shrinking one, ask who would take over if your developer left.
+                        No, but it can help with one worry: finding someone to look after your site later. We&apos;d expect a widely used system to have more people who know it. With a small or shrinking one, such as Joomla or Drupal, ask who would take over if your developer left. On any system, ask who can choose which search and AI programs may visit the site.
                     </BlogText>
+                    <BlogText>In our view, these are sensible starting points:</BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li><strong>WordPress</strong> (free software you install on hosting you pay for) if you publish often and someone will handle updates. See <Link href="/blog/how-much-does-a-website-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what a website costs</Link>.</li>
+                        <li><strong>Shopify</strong> if you mainly sell products. Look at <Link href="/blog/shopify-app-costs-real-monthly-bill" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the app bill as well as the plan</Link>.</li>
+                        <li><strong>Wix or Squarespace</strong> if you want a small site you can run yourself. Compare it with <Link href="/blog/is-it-cheaper-to-build-your-own-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the cost of hiring</Link>.</li>
+                    </ul>
                     <BlogText>
-                        Share won&apos;t tell you whether a system suits your team or what it costs to run. For that, compare <Link href="/blog/wordpress-vs-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress and Next.js</Link> or <Link href="/blog/webflow-vs-custom-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Webflow and a custom site</Link>, and read <Link href="/blog/website-portability" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what each platform lets you take with you</Link>.
+                        Share won&apos;t tell you whether a system suits your team or what it costs to run (hosting, paid add-ons, updates and repairs). For that, compare <Link href="/blog/wordpress-vs-nextjs" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WordPress and Next.js</Link> or <Link href="/blog/webflow-vs-custom-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Webflow and a custom site</Link>, and read <Link href="/blog/website-portability" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what each platform lets you take with you</Link>.
                     </BlogText>
 
                     <BlogHeader id="method">How these figures are measured, and their limits</BlogHeader>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li>W3Techs looks for signs of a CMS in public web pages. If a site hides them, it&apos;s counted as having none.</li>
                         <li>The figures cover websites that exist. They don&apos;t show what new websites are being built with, so a change in habits takes years to show up.</li>
-                        <li>The method can change. In 2019 several platforms jumped or dropped at once, and Webflow and Tilda appeared for the first time. Be careful with comparisons that cross that year. The fall since 2022 doesn&apos;t.</li>
+                        <li>The method can change. Webflow and Tilda first appear in W3Techs&apos; January 2019 figures, so be careful with comparisons that cross that year. The fall since 2022 doesn&apos;t.</li>
                     </ul>
                     <BlogText>
                         We took the yearly figures from <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-cognac underline">W3Techs&apos; trend table</a> and add a reading when we check it. Its <a href="https://w3techs.com/technologies" target="_blank" rel="noopener noreferrer" className="text-cognac underline">survey method</a> explains which sites count.
@@ -314,11 +319,11 @@ export default function CmsMarketShare2026Page() {
                     <section className="my-12 rounded-2xl bg-charcoal p-8 text-white">
                         <h2 className="mb-3 font-serif text-3xl">Deciding whether to move off one of these?</h2>
                         <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                            Start with what your site costs to run and what keeps breaking. The free audit checks a page on screen, and our{" "}
+                            Moving means bringing your pages and images to a new system. Start with the free audit: enter one page address and it lists the main problems on screen. Our{" "}
                             <Link href="/services/wordpress-migration" className="font-semibold text-orange-300 underline underline-offset-4">
                                 WordPress migration page
                             </Link>{" "}
-                            explains when we&apos;d repair a site and when we&apos;d move it.
+                            explains when we&apos;d repair a site and when we&apos;d move it, and our <Link href="/pricing" className="underline underline-offset-4">prices</Link> are published.
                         </p>
                         <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                             Check a page free <ArrowRight className="h-4 w-4" />

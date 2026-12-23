@@ -1,0 +1,997 @@
+{
+ "date": "2026-12-23",
+ "tool": "axe-core 4.11.1",
+ "tags": [
+  "wcag2a",
+  "wcag2aa",
+  "wcag21a",
+  "wcag21aa",
+  "wcag22aa"
+ ],
+ "viewport": "1280x900, reduced motion",
+ "urls": 180,
+ "scanned": 180,
+ "pagesWithProblems": 8,
+ "problems": 62,
+ "byRule": {
+  "color-contrast": 61,
+  "definition-list": 1
+ },
+ "pages": [
+  {
+   "url": "https://www.pandacodegen.com",
+   "title": "Websites & Business Systems | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/about",
+   "title": "About PandaCodeGen | How We Scope and Deliver",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/about/hassan",
+   "title": "Hassan Jamal | Co-founder and Lead Engineer at PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/about/imran",
+   "title": "Imran Raza Ladhani | Co-founder and Head of Marketing at PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/ai-info",
+   "title": "PandaCodeGen Company Reference | People, Services & Projects",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/ai-info/case-studies",
+   "title": "PandaCodeGen Project Evidence Reference",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/ai-info/migration-services",
+   "title": "PandaCodeGen Migration Process Reference",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/ai-info/pricing-and-guarantees",
+   "title": "PandaCodeGen Pricing and Guarantees Reference",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/ai-info/team-and-company",
+   "title": "PandaCodeGen Team and Company Reference",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog",
+   "title": "Web Development, Ecommerce & SEO Guides | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/aeo-playbook-built-into-every-website",
+   "title": "AEO Playbook: How to Get Your Site Quoted by AI Search",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/aeo-web-performance-glossary",
+   "title": "AEO Glossary: 27 AI Search & Web Performance Terms",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/agentic-browsing-pagespeed-score",
+   "title": "Lighthouse Agentic Browsing Score: 0 of 3 Explained",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/ai-built-website-checklist",
+   "title": "AI-Built Website Checklist: 8 Checks Before Launch",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/ai-referral-revenue-2026",
+   "title": "ChatGPT Out-Earned Our Google Ads by 6.7x, March to August 2026",
+   "v": [
+    {
+     "id": "color-contrast",
+     "n": 6,
+     "ex": [
+      "<td class=\"px-4 py-2.5 text-right tabular-nums text-stone-500\">4.3%</td>",
+      "<td class=\"px-4 py-2.5 text-right tabular-nums text-stone-500\">0.9%</td>",
+      "<td class=\"px-4 py-2.5 text-right tabular-nums text-stone-500\">0.4%</td>"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/ai-search-visibility-tracking",
+   "title": "AI Visibility Tracking: What 77 Pages and 6,700 AI Impressions Showed",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/best-website-builder-for-gohighlevel-agencies",
+   "title": "Best Website Builder for GoHighLevel Agencies in 2026",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/build-vs-buy-software-2026-cost-comparison",
+   "title": "Custom CRM vs Off-the-Shelf: A Full-Cost Test",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/cheap-web-developer",
+   "title": "Cheap Web Developer? 11 Questions to Ask Before You Pay",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/class-registration-software-vs-custom-booking-system",
+   "title": "Class Registration Software: 8 Tools Compared",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/cloudflare-emdash-wordpress-replacement",
+   "title": "Is Cloudflare EmDash a WordPress Replacement?",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/cms-market-share-2026",
+   "title": "CMS Market Share 2015 to 2026: WordPress Peaked in 2022",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/core-web-vitals-explained",
+   "title": "Core Web Vitals Explained: A 2026 Business Guide",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/custom-website-5000-whats-included",
+   "title": "What a $5,000 Custom Website Includes, and What Costs More",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/divi-theme-slow",
+   "title": "Divi Speed Optimization: Why Divi Is Slow and What to Fix",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/do-you-own-your-website",
+   "title": "Do You Own Your Website? A Contract and Control Checklist",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/elementor-kills-seo",
+   "title": "Elementor SEO (2026): Does It Hurt Rankings, and What to Fix",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/fix-meta-ad-tracking-2026",
+   "title": "Meta Ad Tracking Not Working? Stop Paying for Sales You Can't See",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/for-agencies-offer-custom-web-development",
+   "title": "White-Label Web Development Partnership: How to Structure It (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/gohighlevel-keep-crm-replace-website",
+   "title": "Keep GoHighLevel as Your CRM and Replace Only the Website",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/gohighlevel-vs-wordpress",
+   "title": "GoHighLevel vs WordPress for Your Website (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/gohighlevel-website-speed",
+   "title": "HighLevel Site Slow? How to Speed Up GoHighLevel (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/google-algorithm-updates",
+   "title": "Google Algorithm Updates: Every Confirmed Update Since 2021",
+   "v": [
+    {
+     "id": "color-contrast",
+     "n": 16,
+     "ex": [
+      "<span class=\"inline-block rounded-full px-2 py-0.5 text-xs font-semibold bg-cognac/10 text-cognac\">Core</span>",
+      "<span class=\"inline-block rounded-full px-2 py-0.5 text-xs font-semibold bg-cognac/10 text-cognac\">Core</span>",
+      "<span class=\"inline-block rounded-full px-2 py-0.5 text-xs font-semibold bg-cognac/10 text-cognac\">Core</span>"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/google-universal-commerce-protocol-what-it-means-for-your-store",
+   "title": "Google Universal Commerce Protocol: Store Readiness in 2026",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/how-long-does-a-custom-website-take",
+   "title": "How Long Does It Take to Build a Website? Custom Timeline (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/how-much-does-a-website-cost",
+   "title": "How Much Does a Website Cost in 2026? A Scope-First Guide",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/how-to-achieve-100-pagespeed",
+   "title": "Google PageSpeed Score: How to Check It and Reach 90+",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/how-to-budget-for-custom-software",
+   "title": "How to Budget for Custom Software and Monthly Running Costs",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/how-to-document-business-workflows",
+   "title": "How to Document Business Workflows Before You Automate Them",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/how-to-fix-slow-wordpress",
+   "title": "Fix a Slow WordPress Website: Find the Cause, Then Fix It",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/how-to-migrate-wordpress-to-nextjs",
+   "title": "WordPress to Next.js Migration: 8-Step SEO Plan",
+   "v": [
+    {
+     "id": "color-contrast",
+     "n": 1,
+     "ex": [
+      "<p class=\"text-xs text-stone-500\">"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/how-to-speed-up-your-website",
+   "title": "How to Speed Up Your Website in 2026: 12 Checks",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/how-website-speed-affects-seo",
+   "title": "Does Page Speed Affect SEO? What Google Says and Our Data (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/is-it-cheaper-to-build-your-own-website",
+   "title": "Is It Cheaper to Build Your Own Website? DIY vs Hiring",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/is-squarespace-bad-for-seo",
+   "title": "Squarespace SEO: Is Squarespace Bad for SEO? (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/is-wix-bad-for-seo",
+   "title": "Is Wix Good for SEO? Real Problems and Limits (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/leaving-webflow-2026",
+   "title": "Leaving Webflow in 2026: Stay, Optimize, or Migrate?",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/lovable-site-not-showing-on-google",
+   "title": "Lovable Site Not Showing on Google? A 2026 Diagnostic",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/meta-conversions-api-setup-cost",
+   "title": "Meta Conversions API Setup: Consultant, DIY and Cost",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/nextjs-hosting-zero-cost",
+   "title": "Is Vercel Free? 2026 Hobby Limits and Pro Pricing",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/nextjs-sanity-stack",
+   "title": "Next.js and Sanity (2026): When to Use Them, What They Cost",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/online-booking-small-business-website",
+   "title": "Adding Online Booking to a Small Business Website: Plugin, Builder or Custom",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/pagepro-alternatives",
+   "title": "Pagepro Alternatives in 2026: Compare Scope and Fit",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/payload-cms-pricing",
+   "title": "Payload CMS Pricing: What It Costs to Run (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/product-catalog-website-without-cart",
+   "title": "Product Catalog Website Without a Cart: Take Quote Requests",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/saas-price-increases-2026-tracker",
+   "title": "Software Price Increases 2026: Microsoft 365, Webflow, Klaviyo",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/sanity-pricing",
+   "title": "Sanity Pricing: Free vs Growth and What You'll Pay (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/sanity-vs-supabase",
+   "title": "Sanity vs Supabase: CMS, Backend or Both?",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/sanity-vs-wordpress",
+   "title": "Sanity vs WordPress (2026): Which Editor Fits Your Site?",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/shopify-app-costs-real-monthly-bill",
+   "title": "Shopify App Costs 2026: Prices and App Bill Calculator",
+   "v": [
+    {
+     "id": "color-contrast",
+     "n": 10,
+     "ex": [
+      "<span class=\"ml-auto text-right font-bold tabular-nums text-stone-400\">$15.00/mo</span>",
+      "<span class=\"ml-auto text-right font-bold tabular-nums text-stone-400\">$49.00/mo</span>",
+      "<span class=\"ml-auto text-right font-bold tabular-nums text-stone-400\">No price</span>"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/shopify-dawn-theme-slow",
+   "title": "Shopify Dawn Theme Slow? Find the Cause",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/shopify-headless",
+   "title": "Headless Shopify Cost in 2026: Plans, Hosting and Build",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/shopify-plus-still-slow",
+   "title": "Shopify Plus Speed Problems: An Enterprise Diagnostic",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/shopify-slow-losing-sales",
+   "title": "Shopify Sales Declining? Find Where Orders Drop Off",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/shopify-stocky-sunset-date-2026",
+   "title": "Shopify Stocky Sunset: What to Do Now It Has Shut Down",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/shopify-store-speed-optimization",
+   "title": "Shopify Store Speed Optimization (2026 Guide)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/shopify-vs-custom-website",
+   "title": "Shopify vs Custom Website (2026): Which Fits Your Store?",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/squarespace-migration-cost",
+   "title": "Squarespace Migration Cost in 2026: Our Prices, From $1,500",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/squarespace-too-slow",
+   "title": "Why Is Squarespace So Slow? 4 Causes and Fixes",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/squarespace-vs-custom-website",
+   "title": "Squarespace vs Custom Website (2026): When to Stay, When to Build",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/supabase-vercel-cost",
+   "title": "Supabase and Vercel Pricing 2026: What You Pay as You Grow",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/top-custom-web-development-agencies-usa-2026",
+   "title": "Top Custom Web Development Agencies USA (2026): Shortlist and Alternatives",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/top-nextjs-agencies-2026",
+   "title": "Best Next.js Development Agencies 2026: Top 8, Prices Checked",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/agencies",
+   "title": "White Label Web Development for Agencies | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/custom-development",
+   "title": "Custom Website Builds: Scope and Ownership | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/ecommerce",
+   "title": "Ecommerce Speed and Ad Tracking Guides | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/seo-and-ai-search",
+   "title": "SEO, AI Search and Schema Guides | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/shopify",
+   "title": "Shopify Speed, Apps and Headless Guides | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/squarespace",
+   "title": "Squarespace Migration Guides: SEO and Speed | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/webflow",
+   "title": "Webflow Migration Guides: Costs and CMS Limits | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/website-cost",
+   "title": "Website Cost and SaaS Spend Guides | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/website-migration",
+   "title": "Website Migration Guides: Cost and SEO Risk | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/website-speed",
+   "title": "Website Speed and Core Web Vitals Guides | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/topic/wordpress",
+   "title": "WordPress to Custom Code Migration Guides | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/web-accessibility-glossary",
+   "title": "Web Accessibility Glossary: 29 Terms Defined (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/web-accessibility-statistics-2026",
+   "title": "Web Accessibility Statistics 2026: What the Data Actually Shows",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/webflow-migration-cost",
+   "title": "Webflow Migration Cost 2026: Moving to Webflow or Leaving It",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/webflow-true-cost",
+   "title": "Webflow Pricing 2026: Plans, Build Costs and a Calculator",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/webflow-user-accounts-sunset-date-2026",
+   "title": "Webflow User Accounts Discontinued: How to Replace Memberships",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/webflow-vs-custom-website",
+   "title": "Webflow vs Custom Website (2026): When to Stay, When to Build",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/website-developer-agency",
+   "title": "Website Developer Agency: Services, Costs and Selection in 2026",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/website-migration-checklist",
+   "title": "Website Migration Checklist: 30 Steps to Keep SEO, Forms and Email Working",
+   "v": [
+    {
+     "id": "color-contrast",
+     "n": 21,
+     "ex": [
+      "<span class=\"flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac/10 text-sm font-bold text-cognac\" aria-hidden=\"true\">10</span>",
+      "<span class=\"flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac/10 text-sm font-bold text-cognac\" aria-hidden=\"true\">11</span>",
+      "<span class=\"flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac/10 text-sm font-bold text-cognac\" aria-hidden=\"true\">12</span>"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/website-migration-cost-2026",
+   "title": "Website Migration Cost in 2026: From $1,500 by Site Size",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/website-monthly-running-cost",
+   "title": "How Much Does a Website Cost per Month? Our Stack Runs Under $50",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/website-portability",
+   "title": "Website Builder Export Options: What 8 Platforms Let You Take (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/website-rebuild-cost-2026",
+   "title": "Website Rebuild Cost: What It Costs and When It's Worth It",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/website-redesign-cost",
+   "title": "Website Redesign Cost in 2026: Our Prices and What Moves Them",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/website-rfp-template",
+   "title": "Website RFP Template and Example: Free Web Design RFP (Word)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/what-is-headless-commerce",
+   "title": "What Is Headless Commerce? A 2026 Store Owner Guide",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/what-is-llms-txt",
+   "title": "What Is llms.txt? Real Example + Who Reads It (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/when-to-rebuild-an-aging-system",
+   "title": "When Should You Rebuild an Aging Business System?",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/which-website-builders-can-go-headless",
+   "title": "Which Website Builders Can Actually Go Headless in 2026",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/why-competitor-outranks-you",
+   "title": "Why Does My Competitor Outrank Me? Find the Gap and Fix It",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/why-we-chose-nextjs-over-wordpress-2026",
+   "title": "Why We Choose Next.js for Some WordPress Migrations in 2026",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/will-migrating-hurt-my-seo",
+   "title": "Will Migrating Hurt My SEO? Website Migration Checklist",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wix-migration-cost",
+   "title": "Wix Migration Cost: What It Really Costs to Move Off Wix",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wix-too-slow",
+   "title": "Why Is Wix So Slow? Causes and Fixes (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wix-vs-custom-website",
+   "title": "Wix vs Custom Website (2026): When to Stay, When to Build",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/woocommerce-low-conversion-rate",
+   "title": "WooCommerce Low Conversion Rate: Diagnose It Before You Blame Speed",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/woocommerce-migration-cost",
+   "title": "WooCommerce Migration Cost 2026: What Leaving Costs",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/woocommerce-too-slow",
+   "title": "WooCommerce Checkout Slow? Causes and Fixes (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/woocommerce-vs-custom-website",
+   "title": "WooCommerce vs Custom Website (2026): When a Rebuild Pays Off",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wordpress-ai-security-risk-2026",
+   "title": "Is It Safe to Connect AI to WordPress? AI Plugin and MCP Security",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wordpress-april-2026-evidence",
+   "title": "WordPress Plugin Supply-Chain Attacks: How to Check Your Site",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wordpress-migration-cost",
+   "title": "WordPress to Next.js Migration Cost in 2026: Scope and Tiers",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wordpress-plugin-security-2026",
+   "title": "WordPress Plugin Security in 2026: Checks and Fixes",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wordpress-to-nextjs-migration-agencies",
+   "title": "WordPress to Next.js Migration Agencies Compared (2026)",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wordpress-traffic-drop-speed",
+   "title": "WordPress Traffic Drop Diagnosis: Find the Cause in 2026",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wordpress-vs-custom-code-real-cost-3-years",
+   "title": "WordPress vs Custom Website Cost (2026): A 3-Year Model",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/blog/wordpress-vs-nextjs",
+   "title": "Next.js vs WordPress (2026): Is Next.js Faster, and Which Fits?",
+   "v": [
+    {
+     "id": "color-contrast",
+     "n": 5,
+     "ex": [
+      "<span class=\"mb-2 block text-xs text-cognac\">0<!-- -->1</span>",
+      "<span class=\"mb-2 block text-xs text-cognac\">0<!-- -->2</span>",
+      "<span class=\"mb-2 block text-xs text-cognac\">0<!-- -->3</span>"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://www.pandacodegen.com/contact",
+   "title": "Talk to the founders | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/cookies",
+   "title": "Cookie Policy | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/de",
+   "title": "Websites und Business-Systeme | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/de/about",
+   "title": "Über PandaCodeGen | Wie wir Projekte zuschneiden und liefern",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/de/contact",
+   "title": "Mit den Gründern sprechen | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/de/pricing",
+   "title": "Preise und Leistungsumfang für Websites | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/de/services",
+   "title": "WordPress-Websites, Webentwicklung und Migration | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/editorial-policy",
+   "title": "Editorial & Evidence Policy | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/fr",
+   "title": "Sites web et systèmes de gestion | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/fr/about",
+   "title": "À propos de PandaCodeGen | Comment nous cadrons et livrons",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/fr/contact",
+   "title": "Parlez aux fondateurs | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/fr/pricing",
+   "title": "Tarifs et périmètre de création de sites | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/fr/services",
+   "title": "Création de sites WordPress, développement et migration | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/free-audit",
+   "title": "Free Website Audit: SEO, Speed & Expert Review | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/manifesto",
+   "title": "The PandaCodeGen Manifesto: Why We Build This Way",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/partners",
+   "title": "Agency Partnership Pilot | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/pricing",
+   "title": "Website & Online Store Pricing | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/privacy",
+   "title": "Privacy Policy | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/security",
+   "title": "Security Reporting | PandaCodeGen",
+   "v": [
+    {
+     "id": "color-contrast",
+     "n": 2,
+     "ex": [
+      "<span class=\"oPLZZG_eyebrow\">PandaCodeGen / Security reporting</span>",
+      "<span class=\"oPLZZG_sectionNumber\">Private channel</span>"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://www.pandacodegen.com/services",
+   "title": "Website Design, Redesign and Development Services | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/ai-automation",
+   "title": "AI Automation Agency: Chatbots, Assistants & Workflows | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/ai-seo",
+   "title": "AI SEO & GEO Services for Small Business | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/backend-development",
+   "title": "Backend Development Services: Supabase & APIs | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/cms-development",
+   "title": "CMS Website Development: Sanity & Next.js | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/custom-engineering",
+   "title": "Custom CRM Development Services & Custom Software | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/ecommerce",
+   "title": "Ecommerce Website Design & Development | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/gohighlevel",
+   "title": "GoHighLevel Website & CRM Integration | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/landing-page-design",
+   "title": "Landing Page Design Services | From $500 | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/medical-website-design",
+   "title": "Medical Website Design for Clinics | From $1,500 | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/nextjs-development",
+   "title": "Next.js Development Company | From $1,500 | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/nonprofit-website-design",
+   "title": "Nonprofit Website Design | Reduced Rates for Nonprofits | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/shopify",
+   "title": "Shopify Developer: Store Setup, Redesign & Speed | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/small-business-website-design",
+   "title": "Small Business Website Design & Redesign | From $1,500 | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/squarespace",
+   "title": "Squarespace Website Design & Migration | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/training-business-websites",
+   "title": "Class Booking System for Training Schools | From $10,000 | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/webflow",
+   "title": "Webflow Agency: Development, Redesign & Migration | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/website-maintenance",
+   "title": "Website Maintenance Services & Plans | From $500/mo | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/website-redesign",
+   "title": "Website Redesign Services | From $1,500 | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/wix",
+   "title": "Wix Website Design, Redesign & Migration | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/woocommerce",
+   "title": "WooCommerce Developer for Builds & Migrations | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/wordpress",
+   "title": "WordPress Speed Repair, Maintenance & Redesign | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/services/wordpress-migration",
+   "title": "WordPress Migration Services: Move to Next.js | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/terms",
+   "title": "Website Terms | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/tools",
+   "title": "Free Website Tools: Speed Test, Cost and Quote Checks | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/tools/shopify-speed-check",
+   "title": "Shopify Speed Test: Your Store vs 44 Live Stores | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/tools/website-cost-check",
+   "title": "Website Cost Check: Free Connector for Claude and ChatGPT | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/tools/website-migration-calculator",
+   "title": "Website Migration Cost Calculator: Plan Your Move | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/tools/website-quote-check",
+   "title": "Website Quote Checker: Compare Your Quote With Real Prices | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work",
+   "title": "Website, Ecommerce & Software Projects | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/a-step-above-medical",
+   "title": "A Step Above Medical: Training Booking System Case Study | PandaCodeGen",
+   "v": [
+    {
+     "id": "definition-list",
+     "n": 1,
+     "ex": [
+      "<dl class=\"mt-4 grid grid-cols-2 gap-x-5 gap-y-5\">"
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/emblematic-studio",
+   "title": "Emblematic Studio: One Catalogue, 22 Products | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/enterprise-ops",
+   "title": "Custom CRM Development: Panda Patches Case Study | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/ladies-4-jesus",
+   "title": "Ladies 4 Jesus Case Study: A Moderated Community | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/medical-template",
+   "title": "Medical Website Design: Practice Demo | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/mycustompatches",
+   "title": "MyCustomPatches: Off WordPress in About 22 Days | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/northdeck-group",
+   "title": "NorthDeck Group: Security and Back-Office Website | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/panda-patches",
+   "title": "Panda Patches: WordPress to Next.js Store Migration | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/panda-publisher",
+   "title": "Panda Publisher: an Author Services Concept | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/saforne",
+   "title": "Saforne Website Design Preview | PandaCodeGen",
+   "v": []
+  },
+  {
+   "url": "https://www.pandacodegen.com/work/sleek-jackets",
+   "title": "Sleek Jackets: an Outerwear Store Concept | PandaCodeGen",
+   "v": []
+  }
+ ]
+}

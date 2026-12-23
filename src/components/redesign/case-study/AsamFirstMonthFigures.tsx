@@ -7,7 +7,7 @@ export default function AsamFirstMonthFigures() {
       <div className="col-span-2 border-b pb-4" style={{ borderColor: "color-mix(in oklch, currentColor 25%, transparent)" }}>
         <dd className="m-0 text-[clamp(2.8rem,5vw,4.3rem)] font-semibold leading-none tracking-tight">7 → 37</dd>
         <dt className="mt-2 text-base font-semibold">Paid website bookings</dt>
-        <p className="mt-2 text-sm leading-relaxed">20 Sep to 19 Oct → 20 Oct to 18 Nov 2026<br />Two equal 30-day periods</p>
+        <dd className="m-0 mt-2 text-sm leading-relaxed">20 Sep to 19 Oct → 20 Oct to 18 Nov 2026<br />Two equal 30-day periods</dd>
       </div>
       <div><dd className="m-0 text-4xl font-semibold leading-none">170</dd><dt className="mt-2 text-sm leading-relaxed">Automated student emails</dt></div>
       <div><dd className="m-0 text-4xl font-semibold leading-none">9</dd><dt className="mt-2 text-sm leading-relaxed">Certificates issued after administrator approval</dt></div>

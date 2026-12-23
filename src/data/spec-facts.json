@@ -995,7 +995,7 @@
       "plan": "Pro",
       "label": "Pro plan price",
       "value": "from $25 a month",
-      "qualifier": "with $10 a month of compute credits, 8 GB disk per project, 250 GB bandwidth, 100 GB file storage, 100,000 monthly active users and daily backups kept 7 days; paid projects are not paused for inactivity",
+      "qualifier": "with $10 a month towards the computing power your database uses, 8 GB disk per project, 250 GB bandwidth, 100 GB file storage, 100,000 monthly active users and daily backups kept 7 days; paid projects are not paused for inactivity",
       "verifiedAt": "2026-12-22",
       "reviewDays": 60,
       "source": "https://supabase.com/pricing"
@@ -1014,7 +1014,7 @@
       "plan": "Free",
       "label": "Free plan",
       "value": "$0 a month",
-      "qualifier": "up to 20 user seats, 2 public datasets, 10,000 documents, 1 million API CDN requests and 100 GB bandwidth a month; 3 days of draft change history and 2 permission roles",
+      "qualifier": "up to 20 user seats, 2 public datasets (content stores anyone can read), 10,000 documents, 1 million requests for your content and 100 GB of data sent to visitors a month; 3 days of draft change history and 2 permission roles",
       "verifiedAt": "2026-12-16",
       "reviewDays": 60,
       "source": "https://www.sanity.io/pricing"
@@ -1691,44 +1691,44 @@
     "competitor-webvello-migration": {
       "vendor": "Webvello",
       "label": "Platform-to-Next.js migration",
-      "value": "lists WordPress, Wix, Squarespace, Webflow, Shopify, HubSpot CMS and Drupal as source platforms, publishes no price on its migration page, and gives a dated plan after an inventory",
-      "qualifier": "Roseville, California address on the page",
-      "verifiedAt": "2026-10-24",
+      "value": "moves WordPress content into a headless CMS or typed content files, builds on Sanity for most editorial sites, redirects old URLs one to one, checks indexing weekly for a month after launch, and publishes no price or timeline on the page",
+      "qualifier": "Roseville, California address on the page. Its migration hub says it gives a dated plan after an inventory",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 60,
-      "source": "https://webvello.com/migrate"
+      "source": "https://webvello.com/migrate/wordpress-to-nextjs"
     },
     "competitor-eseospace-migration": {
       "vendor": "eSEOspace",
       "label": "Platform-to-Next.js migration",
-      "value": "says custom projects typically start at $3,000, a small brochure site takes two to four weeks and a larger site six to ten",
-      "qualifier": "Lists Squarespace, WordPress, Shopify, Wix, Webflow, Drupal and HubSpot CMS as source platforms",
-      "verifiedAt": "2026-10-24",
+      "value": "says custom projects typically start at $3,000, a small brochure site can move in a couple of weeks and a large site takes longer, with a headless CMS or WordPress kept as the backend",
+      "qualifier": "The $3,000 figure sits on the proposal form, not in a WordPress price list. 301 redirects for any URL that changes",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 60,
-      "source": "https://eseospace.com/migration/squarespace-to-nextjs/"
+      "source": "https://eseospace.com/migration/wordpress-to-nextjs/"
     },
     "competitor-socialanimal-migration": {
       "vendor": "Social Animal",
       "label": "WordPress to Next.js migration",
-      "value": "charges a fixed fee starting at $15,000 for a standard WordPress to Next.js migration and $25,000 for e-commerce, with 6 to 8 weeks for a standard build",
-      "qualifier": "Includes an SEO audit, one-to-one 301 redirects and monitoring after launch",
-      "verifiedAt": "2026-10-24",
+      "value": "charges a fixed fee starting at $8,000 for a standard WordPress to Next.js migration and $15,000 for e-commerce, with 6 to 8 weeks for a standard build and 10 to 12 for e-commerce or 1,000+ pages",
+      "qualifier": "Sanity or Payload as the editor, SEO audit, 301 redirects and 60 days of monitoring after launch. The page itself says a site under 20 pages with little traffic is the wrong fit. Was $15,000 and $25,000 on 24 October 2026",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 60,
       "source": "https://socialanimal.dev/migrate/wordpress-to-nextjs/"
     },
     "competitor-insync-migration": {
       "vendor": "INSYNC",
       "label": "WordPress relaunch",
-      "value": "says relaunch packages start at €8,000 net, with Astro as its default framework and Next.js when a site needs logins or per-request data",
-      "qualifier": "German agency; price in euros, net of tax",
-      "verifiedAt": "2026-10-24",
+      "value": "bills a migration as a relaunch: a fixed €4,900 net Website Package, with large projects quoted individually, and 3 to 6 weeks for a marketing site of 10 to 30 pages",
+      "qualifier": "German agency. Builds with Astro and Sanity by default, and Next.js when a site needs a login, application logic or per-request data. Two weeks of monitoring after launch. Was from €8,000 net on 24 October 2026",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 60,
       "source": "https://www.in-sync.io/en/knowledge/migrate-wordpress-to-nextjs"
     },
     "competitor-luckymedia-migration": {
       "vendor": "Lucky Media",
       "label": "WordPress to headless migration",
-      "value": "offers WordPress to headless CMS migration with a Next.js or Astro frontend, is based in Dallas, Texas, and publishes no price on the page",
-      "verifiedAt": "2026-10-24",
+      "value": "starts WordPress to headless CMS migrations at $25,000, on Contentful or Sanity with a Next.js or Astro frontend, with 6 to 12 weeks for a focused marketing site",
+      "verifiedAt": "2026-12-23",
       "reviewDays": 60,
       "source": "https://www.luckymedia.dev/wordpress-to-headless-cms-migration"
     },

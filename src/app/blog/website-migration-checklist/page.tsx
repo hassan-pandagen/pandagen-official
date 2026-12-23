@@ -236,7 +236,7 @@ export default function WebsiteMigrationChecklistPage() {
                             <ol start={phaseStarts[phaseIndex]} className="my-6 space-y-4">
                                 {phase.steps.map(([step, detail], i) => (
                                     <li key={step} className="flex gap-4 rounded-xl border border-stone-200 p-4">
-                                        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac/10 text-sm font-bold text-cognac" aria-hidden="true">{phaseStarts[phaseIndex] + i}</span>
+                                        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac/10 text-sm font-bold text-charcoal" aria-hidden="true">{phaseStarts[phaseIndex] + i}</span>
                                         <p className="leading-relaxed text-stone-700">
                                             <strong className="text-charcoal">{step}</strong> {detail}
                                         </p>

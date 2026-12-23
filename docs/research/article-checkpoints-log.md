@@ -1622,3 +1622,40 @@ Not applied, and why:
 - Cart tests with JavaScript off, a WebMCP push, cutting sources, FAQs, tables or whole sections, and anything that changes a frozen title.
 
 Checked: tsc, eslint, build, all guards, schema, dates, tests, links, phone and desktop pictures. Check back 6 and 20 January 2027.
+
+## 2026-12-23: third pass, the 16 queue posts of 22 December and two missed posts
+
+The 16 posts below were reviewed on 22 December with all checks in one combined message, and without a separate answer-paragraph check. Each of the six checks was asked again on its own, vendor facts were re-read on official pages, and the edited text got a final read. Two posts had never been on the queue list and got the same treatment. Titles and H1s unchanged.
+
+| Post | Main change |
+|---|---|
+| sanity-vs-supabase | First full review. Supabase table default from 30 October 2026, costs marked "from", plainer FAQ |
+| wordpress-to-nextjs-migration-agencies | First full review. Five agencies re-read 23 Dec: four prices or offers had changed |
+| which-website-builders-can-go-headless | Plan and request-limit columns from vendor docs, questions before signing, staff keep the same admin |
+| shopify-plus-still-slow | What Plus is, no-code steps, Shopify's own speed limits, AI shopping section |
+| website-developer-agency | Direct answers, build times, a real project, monthly cost with and without a plan |
+| aeo-playbook-built-into-every-website | First job this week, citation against mention, OpenAI and Google sources linked |
+| google-algorithm-updates | Wait-or-act answer, "Could it be AI answers instead?", speed answer no longer contradicts the list |
+| ai-referral-revenue-2026 | One-store limit up front, missing space before a number fixed, plainer method note |
+| woocommerce-migration-cost | Shopify app rating with review count, times, care plan, Magento quoted separately |
+| web-accessibility-glossary | Fix order, scan against overlay against audit, plainer definitions, December scan added |
+| how-much-does-a-website-cost | Time column, builder price table, system against store, fixed against hourly |
+| do-you-own-your-website | Owning against controlling, message to send the developer, our own terms under one heading, bot settings row |
+| web-accessibility-statistics-2026 | Platform and lawsuit answers first, AI agents (Google's guide), new scan of our own site |
+| why-we-chose-nextjs-over-wordpress-2026 | Price and time under the table, decision steps moved up, care plan named, AI-readability row |
+| is-it-cheaper-to-build-your-own-website | Wix plan that takes payments ($29), small-job prices, $20 example explained |
+| core-web-vitals-explained | "First thing to try" column with owner and developer jobs, small-site answer moved up, CrUX Vis |
+| cms-market-share-2026 | Share shouldn't decide the system, starting points by platform, plainer trend wording |
+| ai-search-visibility-tracking | AI visibility defined, separate Google AI report open to all sites since 31 August, AI SEO price |
+
+Data set built: `datasets/own-site-axe-2026-12` (axe-core on every page of the live site). Two scans on 23 December agreed: 62 problems on 8 of 180 pages (61 low contrast, 1 list markup). All eight were fixed and scanned clean locally, including a washed-out label on the security page (row opacity). The fixes also touch how-to-migrate-wordpress-to-nextjs, website-migration-checklist, wordpress-vs-nextjs, the app bill calculator and the A Step Above Medical case study.
+
+Not applied, and why:
+- Shopify's "0.25 or more is poor" kept: that is the wording on Shopify's help page.
+- Glossary entries kept: other pages link to them and precision is their job.
+- Refund timing, delivery times and "WordPress peaked in 2022" (title) kept: confirmed terms, or frozen until January.
+- Paid AI tracker prices, reply times and how long a monthly check takes: no figure we can stand behind yet.
+- WHOIS, robots.txt, WAVE and AI-answer data sets on other companies' sites: ideas for later.
+- pagepro-alternatives: outside review says leave it. Impressions look automated and titles are frozen. On 3 January check backlinks once; if there are none and it is under 100 sessions, redirect it to top-nextjs-agencies-2026.
+
+Checked: tsc, eslint, build, guards, schema, dates, tests, links, phone and desktop pictures. Check back 6 and 20 January 2027.

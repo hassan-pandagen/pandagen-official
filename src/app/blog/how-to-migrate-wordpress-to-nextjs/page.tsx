@@ -218,7 +218,7 @@ export default function MigrateWordPressToNextJSPage() {
                             <p className="text-sm text-stone-700 leading-relaxed mb-2">
                                 For MyCustomPatches, we rebuilt 13 templates and tested the new site while WordPress stayed live. The owner confirmed a delivery time of about 22 days on July 21, 2026. When planning your own move, allow time for each template, form and file upload you need to test. Include the new provider’s commercial hosting plan in your budget.
                             </p>
-                            <p className="text-xs text-stone-500">Site live at <a href="https://www.mycustompatches.net" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">mycustompatches.net</a>. See the <Link href="/work" className="text-cognac hover:underline font-medium">project evidence standard</Link>.</p>
+                            <p className="text-xs text-stone-700">Site live at <a href="https://www.mycustompatches.net" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline font-medium">mycustompatches.net</a>. See the <Link href="/work" className="text-cognac hover:underline font-medium">project evidence standard</Link>.</p>
                         </div>
                     </section>
 

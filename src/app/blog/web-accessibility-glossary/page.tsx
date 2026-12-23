@@ -119,7 +119,7 @@ const DEFS: Record<string, string> = {
     "semantic-html":
         "Using the HTML element that already means what you want, such as button for a button and nav for navigation, rather than building the same thing from generic elements. Semantic elements arrive with keyboard behaviour, focus handling and an accessibility role already implemented and tested.",
     "aria":
-        "Accessible Rich Internet Applications, a set of attributes that add role, state and property information to markup where native HTML cannot express it. Its own first rule is not to use it when a native element would do, because ARIA changes what is announced without changing how anything behaves.",
+        "Accessible Rich Internet Applications, a set of attributes that add role, state and property information to markup where native HTML cannot express it. Its own first rule is not to use it when a native element would do, because ARIA changes what a screen reader says without changing how anything behaves.",
     "landmarks":
         "Regions that let assistive technology jump between the major areas of a page. Native elements map to them automatically: header to banner, nav to navigation, main to main, footer to contentinfo and aside to complementary. Wrapping everything in generic containers throws that navigation away.",
     "automated-testing":
@@ -243,7 +243,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-13",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-23",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/web-accessibility-glossary")],
@@ -261,7 +261,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/web-accessibility-glossary"),
             datePublished: "2026-08-13T00:00:00-05:00",
-            dateModified: "2026-12-22T00:00:00-05:00",
+            dateModified: "2026-12-23T00:00:00-05:00",
             citation: [
                 "https://www.w3.org/TR/WCAG22/",
                 "https://www.w3.org/WAI/standards-guidelines/wcag/",
@@ -325,7 +325,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             datePublished: "2026-08-13T00:00:00-05:00",
-            dateModified: "2026-12-22T00:00:00-05:00",
+            dateModified: "2026-12-23T00:00:00-05:00",
             inLanguage: "en-US",
         },
     ],
@@ -370,9 +370,8 @@ export default function WebAccessibilityGlossaryPage() {
                         </div>
 
                         <p className="mb-8 text-lg leading-relaxed text-stone-700" data-speakable="true">
-                            An accessible website can be used by people with disabilities, including people who can&apos;t see the screen or
-                            use a mouse. WCAG is the technical standard most rules refer to, and level AA is the usual target.
-                            Free tools find some problems, but a clean scan doesn&apos;t prove a site is accessible.
+                            An accessible website can be used by people with disabilities, including people who can&apos;t see the screen, hear a video or use a mouse. When yours isn&apos;t, some customers can&apos;t finish an order or a booking. WCAG is the technical standard most rules refer to, and level AA is the usual target.
+                            Free tools find some problems, but a clean scan doesn&apos;t prove a site is accessible. Themes, plugins and embedded tools can cause failures you didn&apos;t write.
                         </p>
 
                     <BlogHeader id="start-here">Start with these four checks</BlogHeader>
@@ -393,9 +392,33 @@ export default function WebAccessibilityGlossaryPage() {
                         The first three are also among the most common failures. In WebAIM&apos;s scan of one million home pages in February 2026, 83.9% had low-contrast text, 53.1% were missing alternative text and 51% had form fields without labels. The <Link href="/blog/web-accessibility-statistics-2026" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">2026 accessibility figures</Link> have the full table.
                     </BlogText>
 
+                    <BlogText>
+                        Fix whatever stops someone buying, booking or contacting you first: labels and keyboard use on your main form. Then fix contrast and image descriptions. You can usually change colours and image text yourself. Labels and keyboard problems tend to need a developer.
+                    </BlogText>
+                    <BlogText>
+                        We did this on our own site. An axe scan on August 14, 2026 found 740 failures on 70 of our 134 pages. A few shared styles caused most of them, so fixing those cleared many pages at once, and a scan four days later found none. After an October redesign, a scan on December 23 found 62 on 8 of 180 pages, so scan again after every big change. These were scans, not a full audit.
+                    </BlogText>
+
+                    <BlogHeader id="scan-or-audit">Scan, overlay or full audit?</BlogHeader>
+                    <BlogText>
+                        Start with a free scan. Pay for a manual audit when a contract, a complaint or an important checkout is involved. An overlay replaces neither.
+                    </BlogText>
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scan, overlay and audit compared">
+                        <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                            <thead className="bg-stone-100 text-charcoal">
+                                <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">What it does</th><th scope="col" className="p-4">What it leaves out</th></tr>
+                            </thead>
+                            <tbody className="divide-y divide-stone-200 text-stone-700">
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#automated-testing" className={specLink}>Scan</a></th><td className="p-4 align-top">A free tool lists the failures it can detect on one page</td><td className="p-4 align-top">Whether a person can finish the task</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#overlay" className={specLink}>Overlay</a></th><td className="p-4 align-top">A script tries to correct the page after it loads</td><td className="p-4 align-top">The page itself, your brand colours and what your images mean</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><a href="#manual-testing" className={specLink}>Manual audit</a></th><td className="p-4 align-top">A person tests your key pages by keyboard and screen reader and writes up each failure</td><td className="p-4 align-top">Pages nobody asked them to test</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
                     <BlogHeader id="law">Does the law require your website to be accessible?</BlogHeader>
                     <BlogText>
-                        Often yes, but which rule applies depends on where you are and what kind of organisation you run. For the United States:
+                        For US businesses open to the public, usually yes: the Justice Department says disability law covers what you offer online. The rule that applies depends on who you are:
                     </BlogText>
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>Businesses open to the public:</strong> the Justice Department says the Americans with Disabilities Act (ADA) covers what they offer online. <a href="https://www.ada.gov/resources/web-guidance/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Its guidance</a> doesn&apos;t name one technical standard they must follow.</li>
@@ -408,7 +431,7 @@ export default function WebAccessibilityGlossaryPage() {
 
                         {/* Jump nav */}
                         <nav aria-label="Glossary terms" className="mb-16 rounded-2xl border border-stone-200 bg-white p-6 shadow-xs md:p-7">
-                            <p className="mb-5 text-xs font-bold uppercase tracking-widest text-stone-600">Jump to a term</p>
+                            <p className="mb-5 text-xs font-bold uppercase tracking-widest text-stone-600">Jump to a term. Short on time? Read WCAG, Levels A, AA and AAA, Contrast ratio, Alternative text and Form label first.</p>
                             <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
                                 {GROUPS.map((group) => (
                                     <div key={group}>
@@ -435,7 +458,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 name="WCAG"
                                 example={
                                     <>
-                                        A procurement form asks whether your site is &ldquo;WCAG compliant.&rdquo; The
+                                        A buyer&apos;s form asks whether your site is &ldquo;WCAG compliant.&rdquo; The
                                         question is incomplete as written: WCAG has versions and three conformance
                                         levels, so the answerable version is &ldquo;does it meet WCAG 2.2 level AA, and
                                         on which pages.&rdquo;
@@ -596,7 +619,7 @@ export default function WebAccessibilityGlossaryPage() {
                                     how their product meets accessibility standards; the completed document is an
                                     Accessibility Conformance Report.
                                 </BlogHighlight>{" "}
-                                It is a useful document, particularly in procurement, because it forces a
+                                It is a useful document for buyers, because it forces a
                                 vendor to make specific claims criterion by criterion rather than a general one. The
                                 thing to hold on to is that it is self-reported.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> it evidences a claim, and a claim on the
@@ -649,9 +672,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 </BlogHighlight>{" "}
                                 Accessible markup is what lets these tools do their job. That is the whole mechanism:
                                 the tool can only convey what the page exposes.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it reframes the work from a minority
-                                accommodation to an interface contract. You are not writing markup for a device, you
-                                are writing it so that any device can present your content faithfully.
+                                <BlogHighlight>Why it matters:</BlogHighlight> the page&apos;s code has to describe each part of the page, so that any device can present your content correctly.
                             </Term>
 
                             <Term
@@ -679,9 +700,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 The critical detail is what it reads. It does not read your visual layout; it reads the{" "}
                                 <a href="#accessibility-tree" className="font-medium text-cognac hover:underline">accessibility tree</a>.
                                 A page can look immaculately organised and be completely incoherent through one.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> this is why visual design review never
-                                catches accessibility problems, and why a designer signing off on a page proves nothing
-                                about whether it can be used.
+                                <BlogHighlight>Why it matters:</BlogHighlight> a visual design review often misses accessibility problems. A designer can approve a page that some people can&apos;t use.
                             </Term>
 
                             <Term
@@ -728,7 +747,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 </BlogHighlight>{" "}
                                 The order should follow the meaning of the page rather than the source order left over
                                 from a CSS layout decision. Anything achievable with a mouse should be achievable
-                                without one, and a keyboard trap that you can&apos;t leave without a mouse fails WCAG 2.1.2, level A.{" "}
+                                without one, and a spot you can&apos;t tab out of (a keyboard trap) fails WCAG 2.1.2, level A.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> it&apos;s free, it takes minutes, and it finds problems that scans miss.
                             </Term>
 
@@ -737,8 +756,8 @@ export default function WebAccessibilityGlossaryPage() {
                                 name="Visible focus indicator"
                                 example={
                                     <>
-                                        The CSS declaration <code className="rounded bg-stone-100 px-1 py-0.5 text-[13px]">outline: none</code>{" "}
-                                        applied to interactive elements, with nothing put in its place, leaves keyboard users unable to see where they are.
+                                        A line of styling code, <code className="rounded bg-stone-100 px-1 py-0.5 text-[13px]">outline: none</code>{" "}
+                                        with nothing put in its place, hides the box that shows keyboard users where they are.
                                         It&apos;s often added because someone disliked the default ring.
                                     </>
                                 }
@@ -783,8 +802,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 example={
                                     <>
                                         A full-screen parallax scroll effect is a design flourish for most visitors and
-                                        a genuine trigger for nausea or migraine for someone with a vestibular
-                                        condition. The media query lets you serve the flourish to one and a still page
+                                        a genuine trigger for nausea or migraine for someone with a balance disorder. The media query lets you serve the flourish to one and a still page
                                         to the other, from the same code.
                                     </>
                                 }
@@ -800,7 +818,7 @@ export default function WebAccessibilityGlossaryPage() {
                                     their operating system to minimise animation.
                                 </BlogHighlight>{" "}
                                 Respecting it matters because motion causes nausea, dizziness and migraine for people
-                                with vestibular conditions, and because the preference is already set on their device.
+                                with balance disorders, and because the preference is already set on their device.
                                 You are not asking them to configure anything; you are choosing whether to read what
                                 they already told the browser.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> it is one media query, and ignoring it is
@@ -813,9 +831,7 @@ export default function WebAccessibilityGlossaryPage() {
 
                         <div className="mb-6 rounded-2xl border border-stone-200 bg-white p-6 shadow-xs md:p-7">
                             <p className="text-[15px] leading-relaxed text-stone-600 md:text-base">
-                                These seven terms cover the everyday failures and the ideas behind them.{" "}
-                                {finding("top-failure-types-2026").statement}. Every term in this section is one of
-                                those, or sits directly alongside them. See{" "}
+                                {finding("top-failure-types-2026").statement}. The terms below explain those six, plus link text and headings, and how to spot them. See{" "}
                                 <Link href="/blog/web-accessibility-statistics-2026" className="font-medium text-cognac hover:underline">
                                     the full 2026 accessibility data
                                 </Link>{" "}
@@ -843,8 +859,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 }
                             >
                                 <BlogHighlight>
-                                    Contrast ratio is the measured difference in relative luminance between text and its
-                                    background.
+                                    Contrast ratio is the measured difference in brightness between text and its background.
                                 </BlogHighlight>{" "}
                                 WCAG at level AA asks for at least 4.5:1 for normal-size text and 3:1 for large text,
                                 with 3:1 also applying to interface components and meaningful graphics. Low-contrast text appeared on{" "}
@@ -897,15 +912,12 @@ export default function WebAccessibilityGlossaryPage() {
                                 }
                             >
                                 <BlogHighlight>
-                                    A form label is text identifying what an input is for, programmatically associated
-                                    with that input. A placeholder is not a label.
+                                    A form label is text that says what a field is for, connected to that field in the page&apos;s code. A placeholder is not a label.
                                 </BlogHighlight>{" "}
                                 It disappears the moment somebody types, it is frequently rendered in grey too light to
                                 read, and it is not reliably announced. Missing form input labels appeared on 51% of
                                 home pages in the 2026 data.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> visible labels help everyone. This is one
-                                of the places where the accessible version and the higher-converting version are the
-                                same version.
+                                <BlogHighlight>Why it matters:</BlogHighlight> visible labels help everyone. They may help software too: Google&apos;s guide says some AI agents read the same names and roles a screen reader does. Of 30 sites in <Link href="/blog/agentic-browsing-pagespeed-score" className={specLink}>our December 2026 test</Link>, 17 failed Lighthouse&apos;s check of how well agents can use a page.
                             </Term>
 
                             <Term
@@ -925,7 +937,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 This is not a style preference; it follows directly from how people navigate. Pulling up
                                 a list of links is a standard screen reader behaviour, and it strips every link of its
                                 surrounding context by design.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> clear link text also tells search engines what the linked page is about.
+                                <BlogHighlight>Why it matters:</BlogHighlight> people can choose the right link without reading the whole page. It may also help search engines understand the linked page.
                             </Term>
 
                             <Term
@@ -991,8 +1003,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 }
                             >
                                 <BlogHighlight>
-                                    Page language is the lang attribute on the html element, declaring the natural
-                                    language of the document.
+                                    Page language is a setting in the page&apos;s code (the lang attribute on the html element) that says which language the text is in.
                                 </BlogHighlight>{" "}
                                 Without it a screen reader may apply the wrong pronunciation rules to otherwise perfect
                                 content. It is a level A requirement and it is a single attribute.{" "}
@@ -1040,7 +1051,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 ask={
                                     <>
                                         &ldquo;Where are we using ARIA, and could a native element have done it?&rdquo;
-                                        Heavy ARIA use in a codebase is usually a symptom rather than a sophistication.
+                                        In our experience, heavy ARIA use often means a simpler element was available.
                                     </>
                                 }
                             >
@@ -1049,7 +1060,7 @@ export default function WebAccessibilityGlossaryPage() {
                                     native HTML cannot express it. Its own first rule is not to use it when a native
                                     element would do.
                                 </BlogHighlight>{" "}
-                                That rule exists because ARIA changes what is announced without changing how anything
+                                That rule exists because ARIA changes what a screen reader says without changing how anything
                                 behaves. Badly applied, it makes a page worse than no ARIA at all, because the user is
                                 now given confident, wrong information.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> this is the one term on this page where
@@ -1083,14 +1094,12 @@ export default function WebAccessibilityGlossaryPage() {
                                 ask={
                                     <>
                                         &ldquo;Which pages were scanned, with which tool, on what date?&rdquo; A scan of
-                                        the home page is not a scan of the site, and the pages that matter are the ones
-                                        with forms on them.
+                                        the home page is not a scan of the site, and the pages that matter are the ones with forms on them. Ask too who fixes the chat, booking and payment tools you embed.
                                     </>
                                 }
                             >
                                 <BlogHighlight>
-                                    Automated testing runs a tool against rendered markup and reports detectable
-                                    failures.
+                                    Automated testing, or a scan, runs a tool on a page and reports the failures it can detect.
                                 </BlogHighlight>{" "}
                                 It is fast, repeatable and the only practical way to measure many pages, which is
                                 exactly why the WebAIM Million exists. Its boundary is stated by the people who run it:{" "}
@@ -1154,7 +1163,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 example={
                                     <>
                                         A page scoring 100 in Lighthouse can still be impossible to complete with a
-                                        keyboard, because none of the checks that would catch that are automatable.
+                                        keyboard, because many keyboard problems can&apos;t be found automatically.
                                     </>
                                 }
                                 ask={
@@ -1198,16 +1207,14 @@ export default function WebAccessibilityGlossaryPage() {
                                 change the contrast ratio your designer chose, and it does not write the alternative
                                 text nobody wrote. Those remain decisions about your content.{" "}
                                 <BlogHighlight>Why it matters:</BlogHighlight> the sales pitch is that it removes the
-                                need for the work on this page. It does not, and the failures it leaves behind are the
-                                ones in the data.
+                                need for the work on this page. It can leave many failures in place, so ask the vendor about yours one by one.
                             </Term>
                         </div>
 
                         <section className="my-14 rounded-2xl bg-charcoal p-8 text-white">
                             <h2 className="mb-3 font-serif text-3xl">Where does your own site sit?</h2>
                             <p className="mb-6 max-w-2xl leading-relaxed text-stone-300">
-                                The free audit checks a page you choose and shows the result on screen. You can also ask a founder to
-                                review up to three public pages by email.
+                                Run the free audit on one page you choose and see the result on screen, or ask a founder to review up to three public pages by email. The cost of fixing what turns up depends on how many page layouts, forms and checkout steps are affected, and we quote it in writing first. When the work is done, publish an accessibility statement: a page that says what you checked and how to report a problem.
                             </p>
                             <Link href="/free-audit" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-charcoal hover:bg-stone-100">
                                 Check a page free <ArrowRight className="h-4 w-4" />
