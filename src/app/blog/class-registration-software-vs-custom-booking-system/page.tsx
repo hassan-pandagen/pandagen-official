@@ -73,7 +73,7 @@ export default function Page() {
       <p>Class registration software lets students find a class, book a seat and pay online, and gives your staff the roster, reminders and, in some tools, the certification cards. For a CPR or first aid school with one course type, a ready-made CPR tool from {money(usd("cprenroll-pricing"))} a month plus a per-enrollment fee, or {money(usd("joincpr-price"))} a month flat, is usually enough. General booking tools start lower, from {money(usd("bookwhen-pricing"))} a month, but their pages don&apos;t list CPR cards.
       </p>
       <p>
-          A custom system starts to pay off when booking, certificates, group bookings and bookkeeping spill across several tools.</p>
+          A custom system starts to pay off when booking, certificates, group bookings and bookkeeping spill across several tools. To see what that looks like in practice, <a href="#worked-example">follow one group booking</a> through a date change, a refund and a certificate.</p>
       <p>Below are the features to check and the ways vendors charge, followed by reviews of eight tools and a custom build in the same format, with prices checked on each vendor&apos;s own pricing page in {checked}.</p>
       <p><strong>Quick picks from the published plans:</strong></p>
       <ul>
@@ -295,15 +295,21 @@ export default function Page() {
       />
       <figcaption>The school&apos;s class schedule before launch. The numbers illustrate the screen layout.</figcaption>
     </figure>
-    <p><strong>Four situations to try in a registration software demo</strong></p>
-    <p>Ask the vendor to walk through these with you. Here&apos;s how they work at A Step Above Medical.</p>
+    <h4 id="worked-example">One group booking, from payment to certificate</h4>
+    <p>An employer pays for three staff. One finishes the class, one needs a later date and one drops out. The booking is made up, but the steps are how A Step Above Medical&apos;s portal works. Ask any vendor to show you the same four in a demo.</p>
+    <GuideTable caption="A made-up group booking followed through A Step Above Medical's system" headers={["What happens", "What the system does", "What staff still do"]} rows={[
+      ["The employer pays for three seats", "Takes one payment on the website, then gives each attendee a link to enter their details and sign the terms", "Chase anyone who hasn't finished. The portal lists them under Needs attention"],
+      ["One person needs a later class", "Checks the transfer deadline, earlier transfers and any price difference, then moves the booking and carries over what's been paid", "Take the request and choose the new class with the student"],
+      ["One person drops out and is due a refund", "Opens the seat again, keeps the reason on the student's record, sends the refund to QuickBooks at the next 30-minute sync and adjusts the sale reported to Google Ads", "Cancel the booking, send the money back in Stripe and record the refund in the portal"],
+      ["One person finishes the class", "Checks attendance, payment and paperwork, then creates the numbered PDF certificate and emails it", "The instructor marks attendance, and an administrator approves the certificate"],
+    ]} />
+    <p>Compare the third column between vendors. Here, a date change, a refund and a certificate each need a person&apos;s decision.</p>
+    <p>Two more to try in the demo:</p>
     <BlogList items={[
-      "Someone leaves checkout with the last seat. The system holds it for 30 minutes, then gives the next person on the waitlist a limited time to claim it.",
-      "An employer pays for a group. Each attendee gets a link to enter their details and sign the terms. Staff can see who still needs to finish.",
-      "A class moves to a new date. Staff record each student's choice. The portal checks transfer deadlines, past transfers and any difference in tuition.",
+      "Someone leaves checkout with the last seat. Here, the system holds it for 30 minutes, then gives the next person on the waitlist a limited time to claim it.",
       "A student calls about a missing certificate. Staff can see the signed paperwork, payment history and emails on that student's page. They can check whether the certificate still needs approval or the email failed.",
     ]} />
-    <p>Ask the vendor to show you the student records too. The school can export spreadsheets from its own database. Payments and refunds sync to QuickBooks every 30 minutes, and a refund also adjusts the sale reported to Google Ads.</p>
+    <p>Ask the vendor to show you the student records too. The school can export spreadsheets from its own database.</p>
     <p>In his Clutch review, founder Dillon Lynch reported more than 100 scheduled classes managed in one system, and wrote: &ldquo;They delivered on time everything that was requested.&rdquo; <Link href="/work/a-step-above-medical#medical-daily-workflow">See how staff handle registrations</Link>.</p>
     <p><strong>Pricing:</strong> a course website and staff portal with bookings, payments, automated emails, attendance and certificates starts at {systemPrice}. We include QuickBooks sync when you need it and can include small automations in the written scope. <Link href="/pricing#systems">See the package and how we quote it</Link>. Hosting is included with our maintenance or SEO plan.</p>
     <p><strong>Best for:</strong> schools that teach in several cities, issue their own certificates, take employer group bookings or need payments in their accounts.</p>

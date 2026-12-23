@@ -7,6 +7,7 @@
 .body { font-size: 19px; line-height: 1.75; }
 .body h2 { font-family: var(--display), Impact, sans-serif; font-weight: 400; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.2; margin: 48px 0 22px; }
 .body h3 { font-size: 23px; line-height: 1.35; margin: 30px 0 14px; }
+.body h4 { font-size: 19px; font-weight: 700; line-height: 1.4; margin: 36px 0 12px; }
 .body p { margin: 20px 0; }
 .article a { color: #93401c; text-decoration: underline; text-underline-offset: 4px; }
 .body ol, .body ul { padding-left: 25px; margin: 24px 0; }

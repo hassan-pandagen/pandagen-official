@@ -1659,3 +1659,11 @@ Not applied, and why:
 - pagepro-alternatives: outside review says leave it. Impressions look automated and titles are frozen. On 3 January check backlinks once; if there are none and it is under 100 sessions, redirect it to top-nextjs-agencies-2026.
 
 Checked: tsc, eslint, build, guards, schema, dates, tests, links, phone and desktop pictures. Check back 6 and 20 January 2027.
+
+## 23 December 2026: registration guide worked example, and a Shopify demo
+
+- class-registration-software-vs-custom-booking-system: the four demo situations became one worked group booking (payment, later class, refund, certificate) with a "What staff still do" column. Every step was read in the training portal's own code. Refunds are sent in Stripe by staff; the portal records them.
+- /services/shopify now leads with House Hours, a labelled Shopify storefront demo, at /work/shopify-storefront-demo. Code is in its own folder outside this repo. Products, prices, stock and cart come from Shopify's public sample store. The product pictures are our own renders, because Shopify states no licence for its sample photos.
+- website-migration-cost-2026: compared before and after the 5 December rewrite (read-only, no edit made). Decide once the January 2027 core update has finished.
+
+Checked: tsc, eslint, tests, claims, build, axe, phone and desktop pictures. Check back 6 and 20 January 2027.

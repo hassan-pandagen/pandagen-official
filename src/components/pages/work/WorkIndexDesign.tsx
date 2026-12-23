@@ -24,6 +24,7 @@ const founderAffiliated: ReelProject[] = [
 
 const conceptBuilds: ReelProject[] = [
   { name: caseStudy("medical-template").name, label: "Medical website design", relationship: caseStudy("medical-template").relationship, href: "/work/medical-template", image: "/work/medical-template-hero.png" },
+  { name: caseStudy("shopify-storefront-demo").name, label: "Shopify storefront demo", relationship: caseStudy("shopify-storefront-demo").relationship, href: "/work/shopify-storefront-demo", image: "/work/shopify-storefront-demo-home.jpg" },
   { name: caseStudy("panda-publisher").name, label: "Author services", relationship: caseStudy("panda-publisher").relationship, href: "/work/panda-publisher", image: "/work/panda-publisher-library.png" },
   { name: caseStudy("sleek-jackets").name, label: "Outerwear store", relationship: caseStudy("sleek-jackets").relationship, href: "/work/sleek-jackets", image: "/work/sleek-jackets-hero.png" },
 ];

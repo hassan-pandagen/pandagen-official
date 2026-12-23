@@ -204,6 +204,11 @@ const staticPages: Record<string, StaticOgContent> = {
     label: "Medical Template / Portfolio Concept",
     description: "A fictional medical practice website with treatment pages, care steps and a consultation journey. Explore the design and development demo.",
   },
+  "/work/shopify-storefront-demo": {
+    title: "Shopify Storefront Demo",
+    label: "House Hours / Portfolio Concept",
+    description: "A custom storefront design with Shopify running the products, stock and cart. A demo, not a client store.",
+  },
   "/work/mycustompatches": {
     title: "MyCustomPatches Migration",
     label: "Selected Work",

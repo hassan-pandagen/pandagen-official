@@ -50,7 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/services/ai-automation', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
 
     // 3. Platform-Specific Service Pages
-    { path: '/services/shopify', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
+    { path: '/services/shopify', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-23' },
     { path: '/services/woocommerce', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-10-11' },
     { path: '/services/wix', changeFrequency: 'monthly', priority: 0.7 , lastModified: '2026-10-11' },
     { path: '/services/squarespace', changeFrequency: 'monthly', priority: 0.7 , lastModified: '2026-10-11' },
@@ -61,7 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/partners', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-10-07' },
 
     // 4. Dynamic Content
-    { path: '/work', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-10-08' },
+    { path: '/work', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-23' },
     { path: '/work/mycustompatches', changeFrequency: 'yearly', priority: 0.7 },
     { path: '/work/panda-patches', changeFrequency: 'yearly', priority: 0.6, lastModified: MIGRATION_PROJECT_DETAILS.pandaPatches.contentUpdatedOn },
     { path: '/work/enterprise-ops', changeFrequency: 'yearly', priority: 0.6, lastModified: MIGRATION_PROJECT_DETAILS.enterpriseOps.contentUpdatedOn },
@@ -72,6 +72,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/work/ladies-4-jesus', changeFrequency: 'yearly', priority: 0.6, lastModified: '2026-10-08' },
     { path: '/work/saforne', changeFrequency: 'monthly', priority: 0.5, lastModified: '2026-10-08' },
     { path: '/work/medical-template', changeFrequency: 'yearly', priority: 0.4, lastModified: '2026-10-11' },
+    { path: '/work/shopify-storefront-demo', changeFrequency: 'monthly', priority: 0.5, lastModified: '2026-12-23' },
     { path: '/work/panda-publisher', changeFrequency: 'yearly', priority: 0.4 },
     { path: '/work/sleek-jackets', changeFrequency: 'yearly', priority: 0.4 },
     // Added 30 Sep 2026 with the redesign switch: both are new live pages.

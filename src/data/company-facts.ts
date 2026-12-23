@@ -428,6 +428,7 @@ export const PROJECTS: readonly { name: string; relationship: string; href: stri
     // representative scenario by the README's own statement, so nothing here
     // presents it as a client result.
     { name: 'NorthDeck Group', relationship: 'Independent client', href: '/work/northdeck-group', fact: 'A motion-led marketing website for a company that designs connected commercial security systems and runs a 12-service back-office (BPO) practice. Built with Next.js 16, Tailwind CSS and Motion, with self-hosted fonts and no database, CMS or third-party API keys. A three-question enquiry brief opens a pre-filled email, so no visitor data is stored. The homepage case study is labelled as a representative scenario, not a client result, and no performance figures are published.' },
+    { name: 'House Hours', relationship: caseStudy('shopify-storefront-demo').relationship, href: '/work/shopify-storefront-demo', fact: `A custom Shopify storefront demo built with Next.js on Shopify's Storefront API, showing a homepage arranged by time of day, color filters, product options and a working cart. ${caseStudy('shopify-storefront-demo').disclosure}` },
     // Owner confirmed the project is live on 20 Oct 2026.
     { name: 'Medical Template', relationship: caseStudy('medical-template').relationship, href: '/work/medical-template', fact: `A medical website design and development portfolio concept, showing a consultation-focused homepage, treatment navigation, care steps and procedure information. ${caseStudy('medical-template').disclosure}` },
 

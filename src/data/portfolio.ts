@@ -17,6 +17,7 @@ export const portfolioProjects: PortfolioProject[] = [
   { name: "Ladies 4 Jesus", label: "Nonprofit: community & publishing", relationship: "Client", href: "/work/ladies-4-jesus", image: "/work/ladies-4-jesus-hero.png" },
   { name: "Saforne", label: "Leather goods store", relationship: "Client", status: "Preview", href: "/work/saforne", image: "/work/saforne.png" },
   { name: "Medical Template", label: "Medical website design", description: "A medical practice website demo with treatment pages and a clear consultation journey.", relationship: "Concept", href: "/work/medical-template", image: "/work/medical-template-hero.png" },
+  { name: "House Hours", label: "Shopify storefront demo", description: "A custom storefront design with Shopify running the products, stock and cart.", relationship: "Concept", href: "/work/shopify-storefront-demo", image: "/work/shopify-storefront-demo-home.jpg" },
   { name: "Panda Publisher", label: "Author services", relationship: "Concept", href: "/work/panda-publisher", image: "/work/panda-publisher-library.png" },
   { name: "Sleek Jackets", label: "Outerwear store", relationship: "Concept", href: "/work/sleek-jackets", image: "/work/sleek-jackets-hero.png" },
 ];

@@ -146,6 +146,13 @@
       "disclosure": "Demo, not client work. A fictional portfolio practice built by PandaCodeGen to demonstrate a medical-practice website. Its own header states it directly: not a medical provider, and its names, credentials, testimonials and locations are intentionally fictional.",
       "metrics": []
     },
+    "shopify-storefront-demo": {
+      "name": "House Hours",
+      "relationship": "Demo, not client work",
+      "href": "/work/shopify-storefront-demo",
+      "disclosure": "Demo, not client work. House Hours is a made-up shop designed and coded by PandaCodeGen. Product names, options, prices, stock and the cart come from Shopify's public sample store, the product pictures are our own 3D renders, and nothing is for sale.",
+      "metrics": []
+    },
     "panda-publisher": {
       "name": "Panda Publisher",
       "relationship": "Demo, not client work",

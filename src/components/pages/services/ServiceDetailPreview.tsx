@@ -97,7 +97,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
           cta={`preview_${service.slug}_hero`}
           location={service.slug}
           workHref={service.slug === "ai-seo" ? "#visibility" : "#work"}
-          workLabel={service.slug === "ai-seo" ? "See the visibility report" : service.slug === "shopify" ? "See a catalogue migration" : undefined}
+          workLabel={service.slug === "ai-seo" ? "See the visibility report" : service.slug === "shopify" ? "See our Shopify demo" : undefined}
           bookCall={service.bookCall}
         />
           {service.slug === "shopify" && <Link href="/tools/shopify-speed-check" className={`mt-4 inline-block ${s.textLink}`}>Check your store speed</Link>}
