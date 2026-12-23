@@ -197,7 +197,7 @@ export default function AskAssistant() {
   const listRef = useRef<HTMLDivElement>(null);
   const returnFocus = useRef<HTMLElement | null>(null);
   const launcherRef = useRef<HTMLButtonElement>(null);
-  // The launcher nudges until the visitor opens the assistant once.
+  // The launcher hops once per page load, and not again after the assistant closes.
   const [launcherSeen, setLauncherSeen] = useState(false);
   const [leadOpen, setLeadOpen] = useState(false);
   const [leadState, setLeadState] = useState<"idle" | "sending" | "sent" | "error">("idle");

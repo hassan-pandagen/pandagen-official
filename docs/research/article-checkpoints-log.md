@@ -1714,10 +1714,10 @@ Found and fixed:
 - The chat button could cover a focused control, and covered Cookies and Security at the bottom of the French and German pages.
 - Seven posts had a diagram cut off on phones, by up to half at 390 px. They now grow to fit. The platform picture on website-portability lost its bottom edge too.
 - Those diagrams changed for as long as the page was open. Each now plays once, in under five seconds, and stops.
+- Owner's decision, same day: the homepage background now slows to a stop in 4.5 seconds and the chat button hops once, about 4 seconds after the page loads (WCAG 2.2.2). The background's grain formula changed too, because the old one showed diagonal lines once the picture stood still.
 
 After the fixes: 0 axe problems on 189 pages, and 48 full keyboard walks (24 page types, desktop and phone) with no trap, no unnamed control and a visible focus change at every stop.
 
 Open:
-- The homepage background drifts and the chat button hops, both without a stop control except the system's reduced-motion setting (WCAG 2.2.2). Both were design choices, so the owner decides.
 - A person using a screen reader (NVDA and VoiceOver) still has to go through the main pages and forms.
 - Repeat axe on the live site after the deploy.

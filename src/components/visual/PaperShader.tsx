@@ -9,8 +9,10 @@ import { useEffect, useRef } from "react";
 // library: the whole effect is the GLSL below, so it costs a few kilobytes and
 // no network request. It renders at half resolution (the image is soft by
 // design, so nobody can see the difference) and at most ~30 frames a second,
-// pauses when the hero is off screen or the tab is hidden, and draws a single
-// still frame for visitors who ask for reduced motion.
+// and draws a single still frame for visitors who ask for reduced motion.
+//
+// 23 Dec 2026, owner: the drift slows down and settles within five seconds,
+// because WCAG 2.2.2 asks for a stop control on motion that runs any longer.
 //
 // Tones are bounded for legibility, re-measured 24 Sep 2026 for the grey
 // palette (see redesign/tokens.ts). The darkest tone under text, #E0DDD6, keeps
@@ -30,6 +32,12 @@ uniform vec2 r;
 uniform float t;
 
 float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+// Grain only. h() loses precision this far from zero and shows diagonal lines once the frame is still.
+float g(vec2 p){
+  vec3 q=fract(p.xyx*.1031);
+  q+=dot(q,q.yzx+33.33);
+  return fract((q.x+q.y)*q.z);
+}
 float n(vec2 p){
   vec2 i=floor(p),f=fract(p);
   vec2 u=f*f*(3.-2.*f);
@@ -67,7 +75,7 @@ void main(){
   c=mix(c,deep,smoothstep(.82,1.,uv.x)*(1.-ridge)*.75);
 
   // Fine grain, so the gradient reads as a material rather than a screen.
-  c+=(h(gl_FragCoord.xy+fract(t))-.5)*.022;
+  c+=(g(gl_FragCoord.xy+fract(t))-.5)*.022;
   gl_FragColor=vec4(c,1.);
 }`;
 
@@ -128,39 +136,40 @@ export default function PaperShader({ className }: { className?: string }) {
       gl.uniform2f(uR, w, h);
     };
 
-    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const start = performance.now() - 40_000; // start mid-drift, not at a seam
+    const SETTLE_MS = 4500;
+    let settled = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let clock = 40; // seconds; start mid-drift, not at a seam
+    let begin = 0;
     let raf = 0;
     let last = 0;
-    let visible = true;
 
-    const draw = (now: number) => {
+    const draw = () => {
       resize();
-      gl.uniform1f(uT, (now - start) / 1000);
+      gl.uniform1f(uT, clock);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
       canvas.style.opacity = "1";
     };
     const loop = (now: number) => {
-      raf = requestAnimationFrame(loop);
-      if (!visible || document.hidden || now - last < 33) return;
-      last = now;
-      draw(now);
+      begin ||= now;
+      const progress = Math.min((now - begin) / SETTLE_MS, 1);
+      settled = progress === 1;
+      if (settled || now - last >= 33) {
+        last = now;
+        clock = 40 + 5 * progress * (2 - progress); // ease out to a stop
+        draw();
+      }
+      if (!settled) raf = requestAnimationFrame(loop);
     };
 
-    if (still) {
-      draw(performance.now());
-    } else {
-      raf = requestAnimationFrame(loop);
-    }
+    if (settled) draw();
+    else raf = requestAnimationFrame(loop);
 
-    const io = new IntersectionObserver(([e]) => (visible = e.isIntersecting));
-    io.observe(canvas);
-    const ro = new ResizeObserver(() => still && draw(performance.now()));
+    // Once still, nothing repaints the canvas, so a resize has to.
+    const ro = new ResizeObserver(() => settled && draw());
     ro.observe(canvas);
 
     return () => {
       cancelAnimationFrame(raf);
-      io.disconnect();
       ro.disconnect();
       // Deliberately NOT calling WEBGL_lose_context here. A canvas keeps one
       // context for its lifetime, so a remount of the same element (React does

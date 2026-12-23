@@ -61,15 +61,15 @@
   from { opacity: 0; transform: scale(.97); }
   to { opacity: 1; transform: scale(1); }
 }
-/* 20 Oct 2026, owner: a small hop so the launcher catches the eye. Starts after 4s, repeats every
-   12s, five times, and stops for good once the visitor has opened the assistant (see AskAssistant). */
+/* 20 Oct 2026, owner: a small hop so the launcher catches the eye, 4s after the page loads.
+   23 Dec 2026, owner: once only. It used to repeat for a minute with no way to stop it (WCAG 2.2.2). */
 @keyframes nudge {
-  0%, 8%, 100% { transform: none; }
-  2% { transform: translateY(-7px) rotate(-2deg); }
-  4% { transform: translateY(0) rotate(2deg); }
-  6% { transform: translateY(-3px) rotate(-1deg); }
+  0%, 100% { transform: none; }
+  25% { transform: translateY(-7px) rotate(-2deg); }
+  50% { transform: translateY(0) rotate(2deg); }
+  75% { transform: translateY(-3px) rotate(-1deg); }
 }
-.nudge { animation: nudge 12s ease-in-out 4s 5; }
+.nudge { animation: nudge .96s ease-in-out 4s; }
 .nudge:hover { animation-play-state: paused; }
 @media (max-width: 600px) {
   .launcher { right: 14px; bottom: max(14px, env(safe-area-inset-bottom), var(--cookie-banner-clearance, 0px)); padding: 6px; width: 52px; height: 52px; justify-content: center; }
