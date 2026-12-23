@@ -338,9 +338,9 @@ export default function AuditEmailGate({ isOpen, onClose, url, auditData, leadTo
 
                       {action === 'review' && <>
                         <label className="block text-sm font-semibold" htmlFor="audit-concern">What would you like your website to do better?</label>
-                        <textarea id="audit-concern" required minLength={10} maxLength={1500} value={concern} onChange={e => setConcern(e.target.value)} className="w-full rounded-xl border border-stone-300 p-3" rows={3} />
+                        <textarea id="audit-concern" required minLength={10} maxLength={1500} value={concern} onChange={e => setConcern(e.target.value)} className="w-full rounded-xl border border-stone-500 p-3" rows={3} />
                         <label className="block text-sm font-semibold" htmlFor="audit-pages">Two other public pages (optional, one full URL per line)</label>
-                        <textarea id="audit-pages" maxLength={4200} value={pages} onChange={e => setPages(e.target.value)} className="w-full rounded-xl border border-stone-300 p-3" rows={2} />
+                        <textarea id="audit-pages" maxLength={4200} value={pages} onChange={e => setPages(e.target.value)} className="w-full rounded-xl border border-stone-500 p-3" rows={2} />
                         <p className="text-xs text-stone-600">Do not include passwords, private links or customer information.</p>
                       </>}
                       {/* HONEYPOT */}

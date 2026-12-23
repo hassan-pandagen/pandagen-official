@@ -50,7 +50,7 @@ export default function DoNotShareForm() {
         autoComplete="email"
         required
         maxLength={254}
-        className="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-charcoal"
+        className="w-full rounded-xl border border-stone-500 bg-white px-4 py-3 text-charcoal"
       />
       <button
         type="submit"

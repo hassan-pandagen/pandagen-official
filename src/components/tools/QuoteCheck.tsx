@@ -44,7 +44,7 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
   const rows = checkQuote(ids ? markets.filter((m) => ids.includes(m.id)) : markets, amount);
   const own = pages ? ownStartingPrice(ownPricing, Number(pages)) : null;
   const sizeLabel = SIZES.find(([v]) => v === pages)?.[1].toLowerCase();
-  const input = "mt-2 w-full rounded-lg border border-stone-400 bg-white px-4 py-3 text-lg text-charcoal focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac";
+  const input = "mt-2 w-full rounded-lg border border-stone-500 bg-white px-4 py-3 text-lg text-charcoal focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac";
 
   return (
     <div className="rounded-2xl border border-stone-300 bg-white/70 p-6 md:p-8">
@@ -84,6 +84,7 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
       </fieldset>
       <p className="mt-3 text-sm text-stone-600">All three are optional. With nothing picked you see every price range. Tap a choice again to clear it.</p>
 
+      <h2 className="sr-only">Your price check</h2>
       <div className="mt-8 space-y-4" aria-live="polite">
         {rows.map((m) => (
           <div key={m.id} className="rounded-xl border border-stone-200 bg-white p-5">

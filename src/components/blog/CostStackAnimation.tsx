@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useStepHighlight } from "@/hooks/useStepHighlight";
 
 const COSTS = [
   { label: "Platform", detail: "Plan, seats, usage, add-ons, and transaction charges" },
@@ -11,23 +11,14 @@ const COSTS = [
 ];
 
 export default function CostStackAnimation() {
-  const [activeCost, setActiveCost] = useState(0);
-
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return;
-    }
-    const timer = window.setInterval(() => {
-      setActiveCost((step) => (step + 1) % COSTS.length);
-    }, 1900);
-    return () => window.clearInterval(timer);
-  }, []);
+  const [ref, activeCost] = useStepHighlight(COSTS.length);
 
   return (
     <div
+      ref={ref}
       role="img"
       aria-label="Total cost of ownership model covering platform, delivery, operations, change, and exit costs"
-      className="relative w-full aspect-[4/3] sm:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 to-white"
+      className="relative w-full md:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 to-white"
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(180,83,9,0.09),transparent_52%)]" />
       <div className="relative flex h-full flex-col px-5 py-5 md:px-9 md:py-7">

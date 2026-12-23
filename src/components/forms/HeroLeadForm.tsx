@@ -156,7 +156,7 @@ export default function HeroLeadForm({
                     name="name"
                     maxLength={100}
                     autoComplete="name"
-                    className="mt-1.5 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
+                    className="mt-1.5 w-full rounded-xl border border-stone-500 bg-white px-3 py-2.5 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
                   />
                 </label>
                 <label className="block text-sm font-semibold text-charcoal">
@@ -167,7 +167,7 @@ export default function HeroLeadForm({
                     name="email"
                     maxLength={254}
                     autoComplete="email"
-                    className="mt-1.5 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
+                    className="mt-1.5 w-full rounded-xl border border-stone-500 bg-white px-3 py-2.5 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
                   />
                 </label>
               </div>
@@ -180,7 +180,7 @@ export default function HeroLeadForm({
                   maxLength={5000}
                   rows={3}
                   placeholder={copy.detailsPlaceholder}
-                  className="mt-1.5 w-full resize-y rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base font-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
+                  className="mt-1.5 w-full resize-y rounded-xl border border-stone-500 bg-white px-3 py-2.5 text-base font-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
                 />
               </label>
 
@@ -201,7 +201,7 @@ export default function HeroLeadForm({
                   maxLength={2048}
                   autoComplete="url"
                   placeholder="example.com"
-                  className="mt-1.5 w-full rounded-xl border border-stone-300 bg-white px-3 py-2.5 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
+                  className="mt-1.5 w-full rounded-xl border border-stone-500 bg-white px-3 py-2.5 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
                 />
               </label>
 

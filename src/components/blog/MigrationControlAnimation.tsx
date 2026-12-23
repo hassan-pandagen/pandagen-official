@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useStepHighlight } from "@/hooks/useStepHighlight";
 
 const CONTROLS = [
   { number: "01", title: "URL inventory", detail: "Crawl and baseline" },
@@ -10,25 +10,14 @@ const CONTROLS = [
 ];
 
 export default function MigrationControlAnimation() {
-  const [activeControl, setActiveControl] = useState(0);
-
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return;
-    }
-
-    const timer = window.setInterval(() => {
-      setActiveControl((step) => (step + 1) % CONTROLS.length);
-    }, 1900);
-
-    return () => window.clearInterval(timer);
-  }, []);
+  const [ref, activeControl] = useStepHighlight(CONTROLS.length);
 
   return (
     <div
+      ref={ref}
       role="img"
       aria-label="WordPress to Next.js migration control sequence covering URL inventory, keep redirect or retire decisions, staged quality assurance, and Search Console monitoring"
-      className="relative w-full aspect-[4/3] sm:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-white to-stone-50"
+      className="relative w-full md:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-white to-stone-50"
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_12%_10%,rgba(180,83,9,0.09),transparent_42%)]" />
       <div className="relative flex h-full flex-col px-5 py-5 md:px-9 md:py-7">

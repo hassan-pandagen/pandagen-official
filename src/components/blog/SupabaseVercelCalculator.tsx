@@ -17,7 +17,7 @@ const FIELDS: [NumberKey, string, string][] = [
     ["requestsM", "Vercel requests (millions)", "Pro includes 1 million"],
 ];
 const money = (n: number) => `$${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-const inputClass = "mt-1 block w-full rounded-lg border border-stone-400 bg-white px-3 py-2 text-charcoal focus:border-cognac focus:outline-none focus:ring-2 focus:ring-cognac/30";
+const inputClass = "mt-1 block w-full rounded-lg border border-stone-500 bg-white px-3 py-2 text-charcoal focus:border-cognac focus:outline-none focus:ring-1 focus:ring-cognac";
 const CELL = "border-b border-stone-200 px-4 py-2.5";
 
 export default function SupabaseVercelCalculator() {

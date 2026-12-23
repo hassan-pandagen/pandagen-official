@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useStepHighlight } from "@/hooks/useStepHighlight";
 
 const STEPS = [
   { label: "Check eligibility", detail: "Hobby is personal and non-commercial" },
@@ -10,25 +10,14 @@ const STEPS = [
 ];
 
 export default function VercelPlanAnimation() {
-  const [activeStep, setActiveStep] = useState(0);
-
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return;
-    }
-
-    const timer = window.setInterval(() => {
-      setActiveStep((step) => (step + 1) % STEPS.length);
-    }, 2200);
-
-    return () => window.clearInterval(timer);
-  }, []);
+  const [ref, activeStep] = useStepHighlight(STEPS.length);
 
   return (
     <div
+      ref={ref}
       role="img"
       aria-label="Vercel Hobby versus Pro decision visual showing non-commercial eligibility, commercial plan selection, workload modeling, and spend controls"
-      className="relative w-full aspect-[4/3] sm:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 via-white to-orange-50/40"
+      className="relative w-full md:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 via-white to-orange-50/40"
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(180,83,9,0.10),transparent_48%)]" />
       <div className="relative flex h-full flex-col px-5 py-5 md:px-9 md:py-7">

@@ -295,7 +295,7 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                             aria-invalid={Boolean(fieldErrors.name)}
                             aria-describedby={fieldErrors.name ? "quote-name-error" : undefined}
                             onInput={() => setFieldErrors((current) => ({ ...current, name: undefined }))}
-                            className="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
+                            className="w-full rounded-xl border border-stone-500 bg-white px-4 py-3 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
                           />
                           {fieldErrors.name && <p id="quote-name-error" role="alert" className="mt-2 text-sm font-normal normal-case tracking-normal text-red-800">{fieldErrors.name}</p>}
                         </Field>
@@ -310,7 +310,7 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                             aria-invalid={Boolean(fieldErrors.email)}
                             aria-describedby={fieldErrors.email ? "quote-email-error" : undefined}
                             onInput={() => setFieldErrors((current) => ({ ...current, email: undefined }))}
-                            className="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
+                            className="w-full rounded-xl border border-stone-500 bg-white px-4 py-3 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
                           />
                           {fieldErrors.email && <p id="quote-email-error" role="alert" className="mt-2 text-sm font-normal normal-case tracking-normal text-red-800">{fieldErrors.email}</p>}
                         </Field>
@@ -332,7 +332,7 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                           onChange={(event) => setDetails(event.target.value)}
                           autoComplete="off"
                           placeholder={writtenCheck ? undefined : "What would you like to build, change or ask? A sentence is plenty."}
-                          className="max-h-72 min-h-[74px] w-full resize-y rounded-xl border border-stone-300 bg-white px-4 py-3 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors [field-sizing:content] focus:border-cognac focus:ring-1 focus:ring-cognac"
+                          className="max-h-72 min-h-[74px] w-full resize-y rounded-xl border border-stone-500 bg-white px-4 py-3 text-base font-normal normal-case tracking-normal text-charcoal outline-hidden transition-colors [field-sizing:content] focus:border-cognac focus:ring-1 focus:ring-cognac"
                         />
                       </Field>
 
@@ -350,7 +350,7 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                             maxLength={2048}
                             autoComplete="url"
                             placeholder="example.com"
-                            className="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-base text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
+                            className="w-full rounded-xl border border-stone-500 bg-white px-4 py-3 text-base text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
                           />
                         </Field>
 
@@ -363,7 +363,7 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                             maxLength={50}
                             autoComplete="tel"
                             placeholder="+1 555 123 4567"
-                            className="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-base text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
+                            className="w-full rounded-xl border border-stone-500 bg-white px-4 py-3 text-base text-charcoal outline-hidden transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac"
                           />
                         </Field>
                       </div>

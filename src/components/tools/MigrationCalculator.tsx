@@ -56,7 +56,7 @@ export default function MigrationCalculator({ terms }: { terms: Term[] }) {
     ...FEATURES.filter((f) => has(f.id)).map((f) => f.move),
   ].filter(Boolean);
 
-  const input = "mt-2 w-full rounded-lg border border-stone-400 bg-white px-4 py-3 text-lg text-charcoal focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac";
+  const input = "mt-2 w-full rounded-lg border border-stone-500 bg-white px-4 py-3 text-lg text-charcoal focus:outline-none focus-visible:ring-2 focus-visible:ring-cognac";
   const number = (key: string, label: string, value: string, set: (v: string) => void, picks: number[]) => (
     <div className="mt-6">
       <label htmlFor={`${uid}-${key}`} className="font-semibold">{label}</label>

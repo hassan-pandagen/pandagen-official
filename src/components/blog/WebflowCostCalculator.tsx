@@ -9,7 +9,7 @@ import { budget, cleanNumber, EXAMPLE, money, type Billing, type Inputs, type Pr
 
 const PRICING = data as unknown as Pricing;
 const CHECKED = new Date(`${PRICING.checked}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
-const fieldClass = "mt-1 block w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-charcoal focus:border-cognac focus:outline-none focus:ring-2 focus:ring-cognac/30";
+const fieldClass = "mt-1 block w-full rounded-lg border border-stone-500 bg-white px-3 py-2 text-charcoal focus:border-cognac focus:outline-none focus:ring-1 focus:ring-cognac";
 const buttonClass = "rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm font-semibold text-charcoal transition-transform duration-150 ease-out hover:border-cognac/50 active:scale-[.97] motion-reduce:transition-none";
 // Ledger cells drawn as a sheet: grid lines between cells, figures right-aligned.
 const HEAD = "border-b border-stone-300 px-4 py-3";

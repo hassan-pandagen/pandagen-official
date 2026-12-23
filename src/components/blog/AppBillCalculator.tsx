@@ -89,7 +89,7 @@ export default function AppBillCalculator() {
                                 step={f.money ? "0.01" : "1"}
                                 value={inputs[f.key]}
                                 onChange={(e) => setField(f.key, e.target.value)}
-                                className="mt-1 block w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-charcoal focus:border-cognac focus:outline-none focus:ring-2 focus:ring-cognac/30"
+                                className="mt-1 block w-full rounded-lg border border-stone-500 bg-white px-3 py-2 text-charcoal focus:border-cognac focus:outline-none focus:ring-1 focus:ring-cognac"
                             />
                             <span id={`${uid}-${f.key}-hint`} className="mt-1 block text-xs text-stone-500">{f.hint}</span>
                         </div>
@@ -101,7 +101,7 @@ export default function AppBillCalculator() {
                             aria-describedby={`${uid}-gateway-hint`}
                             value={inputs.gateway}
                             onChange={(e) => setInputs((prev) => ({ ...prev, gateway: e.target.value as Gateway }))}
-                            className="mt-1 block w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-charcoal focus:border-cognac focus:outline-none focus:ring-2 focus:ring-cognac/30"
+                            className="mt-1 block w-full rounded-lg border border-stone-500 bg-white px-3 py-2 text-charcoal focus:border-cognac focus:outline-none focus:ring-1 focus:ring-cognac"
                         >
                             {GATEWAYS.map((g) => <option key={g.id} value={g.id}>{g.label}</option>)}
                         </select>
@@ -133,7 +133,7 @@ export default function AppBillCalculator() {
                                             ) : (
                                                 <span className="flex items-center gap-2 text-sm">
                                                     <label htmlFor={planId} className="text-stone-600">Plan</label>
-                                                    <select id={planId} value={r.plan.id} onChange={(e) => setApp(a.id, { plan: e.target.value, on: true })} className="rounded-lg border border-stone-300 bg-white px-2 py-1 text-charcoal focus:border-cognac focus:outline-none focus:ring-2 focus:ring-cognac/30">
+                                                    <select id={planId} value={r.plan.id} onChange={(e) => setApp(a.id, { plan: e.target.value, on: true })} className="rounded-lg border border-stone-500 bg-white px-2 py-1 text-charcoal focus:border-cognac focus:outline-none focus:ring-1 focus:ring-cognac">
                                                         {a.plans.map((p) => (
                                                             <option key={p.id} value={p.id}>{p.name}{p.quote ? " (enter price)" : p.minimumSpend && !p.base ? ` (${usd(p.minimumSpend)} minimum spend)` : ` ${p.from ? "from " : ""}${usd(p.base)}`}</option>
                                                         ))}
@@ -147,7 +147,7 @@ export default function AppBillCalculator() {
                                         {r.plan.quote && (
                                             <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
                                                 <label htmlFor={priceId} className="text-stone-600">Your price ($ a month)</label>
-                                                <input id={priceId} type="number" inputMode="decimal" min={0} step="0.01" value={sel?.custom ?? ""} onChange={(e) => setApp(a.id, { custom: cleanNumber(e.target.value, 1_000_000), on: true })} className="w-32 rounded-lg border border-stone-300 bg-white px-2 py-1 text-charcoal focus:border-cognac focus:outline-none focus:ring-2 focus:ring-cognac/30" />
+                                                <input id={priceId} type="number" inputMode="decimal" min={0} step="0.01" value={sel?.custom ?? ""} onChange={(e) => setApp(a.id, { custom: cleanNumber(e.target.value, 1_000_000), on: true })} className="w-32 rounded-lg border border-stone-500 bg-white px-2 py-1 text-charcoal focus:border-cognac focus:outline-none focus:ring-1 focus:ring-cognac" />
                                             </div>
                                         )}
                                         {on && (

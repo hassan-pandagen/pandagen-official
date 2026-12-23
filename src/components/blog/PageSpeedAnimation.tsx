@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useStepHighlight } from "@/hooks/useStepHighlight";
 
 const CHECKS = [
   {
@@ -26,25 +26,14 @@ const CHECKS = [
 ];
 
 export default function PageSpeedAnimation() {
-  const [activeCheck, setActiveCheck] = useState(0);
-
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return;
-    }
-
-    const timer = window.setInterval(() => {
-      setActiveCheck((step) => (step + 1) % CHECKS.length);
-    }, 2100);
-
-    return () => window.clearInterval(timer);
-  }, []);
+  const [ref, activeCheck] = useStepHighlight(CHECKS.length);
 
   return (
     <div
+      ref={ref}
       role="img"
       aria-label="Performance verification sequence separating real-user Core Web Vitals, controlled lab tests, root-cause diagnosis, and repeated verification"
-      className="relative w-full aspect-[4/3] sm:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 to-white"
+      className="relative w-full md:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 to-white"
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(180,83,9,0.09),transparent_52%)]" />
       <div className="relative flex h-full flex-col px-5 py-5 md:px-9 md:py-7">

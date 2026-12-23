@@ -1696,3 +1696,28 @@ Left for January:
 - After the deploy: axe on the live site. The 62 problems on 8 pages found on 23 December are fixed in an earlier commit that isn't live yet.
 
 Check back 6 and 20 January 2027.
+
+## 23 December 2026: accessibility check of our own site
+
+Tool: axe-core 4.11.1 (WCAG 2.0, 2.1 and 2.2 A and AA rules, target size switched on) plus our own scripts pressing real keys in Chromium, on a local production build. This is our own testing, not an outside audit, and no one has used the site with a screen reader yet.
+
+Passed before any change, all 189 sitemap pages:
+- Desktop axe at 1280 px: 0 problems.
+- 320 px wide (the same as 400% zoom), with and without the WCAG text-spacing settings: no page scrolls sideways.
+- Every page has a skip link, one H1, one main area, a page language and a text description on every image.
+- Menus, dropdowns, popup form and cookie settings: focus moves in, Escape closes, focus goes back. Contact form errors are written in words and tied to their fields. The video review has captions and a transcript.
+
+Found and fixed:
+- Form field outlines were 1.5:1 to 2.4:1 against the page (3:1 needed). Now at least 5.1:1 on all 81 fields checked. Hint text was 2.5:1 to 3.4:1 on some fields (4.5:1 needed). Now at least 6.2:1.
+- Tab walked out of the open chat window, because the focus loop counted a link inside its closed privacy section.
+- Language links in the phone menu were 2.07:1.
+- The chat button could cover a focused control, and covered Cookies and Security at the bottom of the French and German pages.
+- Seven posts had a diagram cut off on phones, by up to half at 390 px. They now grow to fit. The platform picture on website-portability lost its bottom edge too.
+- Those diagrams changed for as long as the page was open. Each now plays once, in under five seconds, and stops.
+
+After the fixes: 0 axe problems on 189 pages, and 48 full keyboard walks (24 page types, desktop and phone) with no trap, no unnamed control and a visible focus change at every stop.
+
+Open:
+- The homepage background drifts and the chat button hops, both without a stop control except the system's reduced-motion setting (WCAG 2.2.2). Both were design choices, so the owner decides.
+- A person using a screen reader (NVDA and VoiceOver) still has to go through the main pages and forms.
+- Repeat axe on the live site after the deploy.

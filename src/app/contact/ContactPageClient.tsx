@@ -287,7 +287,7 @@ export default function ContactPageClient() {
   );
 }
 
-const inputClass = "w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-base font-normal text-charcoal placeholder:text-stone-400 outline-none transition-colors focus:border-cognac focus:ring-2 focus:ring-cognac/15";
+const inputClass = "w-full rounded-xl border border-stone-500 bg-white px-4 py-3 text-base font-normal text-charcoal outline-none transition-colors focus:border-cognac focus:ring-1 focus:ring-cognac";
 
 function ContactField({ label, id, hint, required = false, children }: {
   label: string; id: string; hint?: string; required?: boolean; children: React.ReactNode;

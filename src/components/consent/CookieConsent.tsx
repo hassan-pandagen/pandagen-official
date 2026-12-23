@@ -90,7 +90,8 @@ export default function CookieConsent() {
     const root = document.documentElement;
     const update = () => {
       const covered = Math.max(0, Math.ceil(window.innerHeight - banner.getBoundingClientRect().top));
-      root.style.scrollPaddingBottom = `${covered + 16}px`;
+      // 84 = the 16px gap, the chat button that sits on top of the banner, and 16px above it.
+      root.style.scrollPaddingBottom = `${covered + 84}px`;
       root.style.setProperty("--cookie-banner-clearance", `${covered + 16}px`);
       document.body.style.paddingBottom = `${covered}px`;
     };

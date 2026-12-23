@@ -934,7 +934,8 @@ export function LocaleFooter({
         </div>
       </div>
 
-      <div className="border-t border-stone-200 bg-white py-5">
+      {/* The extra space keeps the last links clear of the floating chat button. */}
+      <div className="border-t border-stone-200 bg-white pb-24 pt-5">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 text-xs font-medium uppercase tracking-wide text-stone-600 md:flex-row md:items-center md:justify-between">
           <span>&copy; 2026 PandaCodeGen. All rights reserved.</span>
           <div className="flex flex-wrap gap-5">
