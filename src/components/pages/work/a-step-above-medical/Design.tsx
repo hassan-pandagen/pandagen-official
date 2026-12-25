@@ -126,12 +126,14 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           <Link href="/work" style={{ color: T.quiet }}>Work</Link> / A Step Above Medical / {details.status}
         </p>
         <WorkCaseTitle>A Step Above Medical</WorkCaseTitle>
+        {/* Phones only: the form starts below the first screen there, and the cookie box covers the bottom of it. */}
+        <a href="#free-audit" className={styles.auditJump}>Get a free audit <ArrowDown size={18} aria-hidden="true" /></a>
         <p className="mt-3 text-sm" style={{ color: T.body }}>Case study updated <time dateTime={details.contentUpdatedOn}>December 1, 2026</time></p>
         <p className="mt-3 max-w-[42rem]" style={{ fontFamily: BODY, fontWeight: 700, color: T.ink, fontSize: "1.4rem", lineHeight: 1.3 }}>
           A complete training management system for a phlebotomy and IV therapy school.
         </p>
-        <p className="mt-6 max-w-[50rem] text-[17px] leading-[1.65]" style={{ color: T.body }}>{RESULT_LINE}</p>
         </div>
+        <p className={`${styles.openingResult} mt-6 max-w-[50rem] text-[17px] leading-[1.65]`} style={{ color: T.body }}>{RESULT_LINE}</p>
         {/* 26 Dec 2026, Imran: the Meta ad points here, so the form sits above the video. */}
         <div className={styles.openingForm}><FreeAuditForm formId="asam_free_audit" leadLabel="ASAM page - free audit" /></div>
         <nav className={styles.contents} aria-label="In this case study">
