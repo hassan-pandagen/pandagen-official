@@ -113,7 +113,8 @@ export function buildIngestPayload({ fields, tracking, context }: LeadForwardInp
     timeline: fields.timeline,
     details: fields.details,
     attribution: present({
-      landing_page: fields.landingPage,
+      // The CRM refuses the whole lead when this passes 500 characters, which a Meta ad link can.
+      landing_page: fields.landingPage.slice(0, 500),
       first_visit: fields.firstVisit,
       submitted_from: fields.submittedFrom,
       event_source_url: fields.submittedFrom ? `${context.origin}${fields.submittedFrom}` : "",

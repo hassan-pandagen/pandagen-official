@@ -4,11 +4,12 @@ How the site's forms, chat and booking buttons keep their state. Written 14 Nov 
 
 ## Lead forms
 
-Every enquiry goes to `/api/submit-quote`. Five places send one:
+Every enquiry goes to `/api/submit-quote`. Six places send one:
 
 | Form | File | `leadSource` |
 |---|---|---|
 | Hero form (French and German homepages, via `LocalePage`) | `src/components/forms/HeroLeadForm.tsx` | `hero_form` |
+| Free-audit form (A Step Above Medical case study, for the Meta ad) | `src/components/forms/FreeAuditForm.tsx` | `hero_form`, with "ASAM page - free audit" as the first line of the message |
 | Contact page | `src/app/contact/ContactPageClient.tsx` | `contact_page` |
 | Quote modal (every "Talk to the founders" button) | `src/components/ui/QuoteModal.tsx` | `quote_modal` |
 | Chat, "Leave your email or phone" form | `src/components/assistant/AskAssistant.tsx` (`submitLead`) | `assistant` |

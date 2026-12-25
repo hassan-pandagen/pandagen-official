@@ -126,3 +126,10 @@ test('never throws, and never writes the visitor\'s details to the log', async (
     assert.ok(!logged.includes(secret), `log must not contain ${secret}`);
   }
 });
+
+test('a long ad link is shortened, because the CRM refuses a landing page over 500 characters', () => {
+  const landingPage = `/work/a-step-above-medical?utm_content=after_the_click_v6&fbclid=${'x'.repeat(600)}`;
+  const { attribution } = buildIngestPayload({ ...input, fields: { ...input.fields, landingPage } });
+  assert.equal(attribution.landing_page.length, 500);
+  assert.ok(attribution.landing_page.includes('utm_content=after_the_click_v6'));
+});

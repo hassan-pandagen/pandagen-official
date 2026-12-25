@@ -17,7 +17,7 @@ messages, entered URLs, or field values to Google Analytics.
 | `lead_form_submitted` | The server confirmed success. |
 | `generate_lead` | GA4's recommended lead event, emitted with the confirmed success. |
 
-Current form identifiers are `quote_modal`, `contact_page`, and
+Current form identifiers are `quote_modal`, `contact_page`, `asam_free_audit`, and
 `audit_report_email`.
 
 Event parameters are deliberately limited to identifiers and aggregate counts:

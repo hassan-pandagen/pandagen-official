@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import ServicePreviewEnlarge from "@/components/pages/services/ServicePreviewEnlarge";
 import QuoteModalButton from "@/components/ui/QuoteModalButton";
+import FreeAuditForm from "@/components/forms/FreeAuditForm";
 import { ArrowRight, ArrowDown, Check } from "lucide-react";
 import type { CSSProperties, ReactNode } from "react";
 import styles from "./Design.module.css";
@@ -119,6 +120,8 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
     <PreviewShell condensed footerLinksOnly>
       <div className={styles.page} style={{ "--case-paper": T.paper, "--case-surface": T.paperHi, "--case-ink": T.ink, "--case-body": T.body, "--case-quiet": T.quiet, "--case-rule": T.rule, "--case-accent": T.accentText, "--case-dark": T.dark, "--case-on-dark": T.onDark, "--case-muted-dark": T.onDarkQuiet, "--case-dark-accent": T.onDarkAccent } as CSSProperties}>
       <WorkCaseOpening>
+        <div className={styles.opening}>
+        <div>
         <p className="mb-6 text-[12px] uppercase tracking-[0.12em]" style={{ fontFamily: MONO, color: T.quiet }}>
           <Link href="/work" style={{ color: T.quiet }}>Work</Link> / A Step Above Medical / {details.status}
         </p>
@@ -128,12 +131,16 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
           A complete training management system for a phlebotomy and IV therapy school.
         </p>
         <p className="mt-6 max-w-[50rem] text-[17px] leading-[1.65]" style={{ color: T.body }}>{RESULT_LINE}</p>
+        </div>
+        {/* 26 Dec 2026, Imran: the Meta ad points here, so the form sits above the video. */}
+        <div className={styles.openingForm}><FreeAuditForm formId="asam_free_audit" leadLabel="ASAM page - free audit" /></div>
         <nav className={styles.contents} aria-label="In this case study">
           <a href="#asam-results">Booking results <ArrowDown size={14} aria-hidden="true" /></a>
           <a href="#asam-before-after">Before and after <ArrowDown size={14} aria-hidden="true" /></a>
           <a href="#a-step-above-medical-walkthrough">See the workflow <ArrowDown size={14} aria-hidden="true" /></a>
           <a href="#case-study-faq-title">Questions <ArrowDown size={14} aria-hidden="true" /></a>
         </nav>
+        </div>
         <div id="asam-results" className={styles.results}>
           <figure className={styles.video}>
             <video
