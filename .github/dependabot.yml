@@ -9,7 +9,8 @@ updates:
       development-dependencies:
         dependency-type: development
     ignore:
-      # TypeScript 7 is a new compiler; stay on 5.x until Next.js supports it.
+      # TypeScript 7 does the type check ("@typescript/native"). "typescript" is an alias
+      # for TypeScript 6, which the ESLint rules still need (Next.js ESLint docs, 27 Dec 2026).
       - dependency-name: typescript
         update-types: ["version-update:semver-major"]
       # Node types follow the Node version the site runs on (24), not the newest.
