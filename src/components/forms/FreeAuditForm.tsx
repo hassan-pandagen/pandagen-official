@@ -113,7 +113,7 @@ export default function FreeAuditForm({ formId, leadLabel }: { formId: string; l
             </div>
             <label className={LABEL}>
               What is your goal? <span className="text-cognac">*</span>
-              <input required type="text" name="goal" maxLength={300} autoComplete="off" className={FIELD} />
+              <input required type="text" name="goal" maxLength={300} autoComplete="off" placeholder="Example: more class bookings" className={FIELD} />
             </label>
 
             <div aria-hidden="true" className="absolute -left-[10000px] h-px w-px overflow-hidden">

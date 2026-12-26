@@ -160,11 +160,11 @@ export default function CookieConsent() {
           aria-label="Cookie and privacy choices"
           data-cookie-control
           style={{ zIndex: 2147483000 }}
-          className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-5xl rounded-2xl border border-stone-300 bg-white p-4 shadow-2xl sm:inset-x-6 sm:bottom-6 sm:p-5"
+          className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-5xl rounded-2xl border border-stone-300 bg-white p-3 shadow-2xl sm:inset-x-6 sm:bottom-6 sm:p-5"
         >
-          <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-col gap-2.5 sm:gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex max-w-2xl items-start gap-3">
-              <span className="mt-0.5 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-stone-100 text-charcoal">
+              <span className="mt-0.5 hidden h-10 w-10 shrink-0 sm:inline-flex items-center justify-center rounded-full bg-stone-100 text-charcoal">
                 <Cookie className="h-5 w-5" aria-hidden="true" />
               </span>
               <div>
@@ -186,9 +186,14 @@ export default function CookieConsent() {
                     stacked buttons were the height. The granular option moved into the
                     sentence as a real button, which drops a whole row without touching
                     the reject-accept balance. If you put it back in the grid, measure
-                    the banner against the hero button before shipping. */}
-                <h2 className="font-bold text-charcoal">Your privacy choices</h2>
-                <p className="mt-1 text-sm leading-6 text-stone-600">
+                    the banner against the hero button before shipping.
+
+                    27 Dec 2026, third pass (owner): on phones it still covered most of the
+                    free-audit form on the A Step Above Medical page, where the Meta ad lands.
+                    The icon, padding and line height shrink below `sm`; the words and the two
+                    buttons are unchanged. */}
+                <h2 className="text-sm font-bold text-charcoal sm:text-base">Your privacy choices</h2>
+                <p className="text-sm leading-5 text-stone-600 sm:mt-1 sm:leading-6">
                   Optional analytics, advertising and scheduling stay off until you allow them.{" "}
                   <button
                     type="button"
