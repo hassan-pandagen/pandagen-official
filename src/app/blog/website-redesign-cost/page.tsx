@@ -200,6 +200,8 @@ export default function WebsiteRedesignCostPage() {
                         <Link href="/pricing" className="text-cognac hover:underline">pricing page</Link>, and the inputs that move a
                         quote between them are broken down in our{" "}
                         <Link href="/blog/how-much-does-a-website-cost" className="text-cognac hover:underline">website cost guide</Link>.
+                        If you&apos;d rather hand the job over, see{" "}
+                        <Link href="/services/website-redesign" className="text-cognac hover:underline">how we handle a website redesign</Link>.
                     </BlogText>
                     <BlogText>
                         Before comparing any two redesign quotes, check they are quoting the same project. A proposal

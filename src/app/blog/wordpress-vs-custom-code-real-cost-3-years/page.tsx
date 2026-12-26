@@ -260,7 +260,8 @@ export default function WordPressVsCustomCostPage() {
                         commerce extensions, outside services, support retainers, and taxes or overages. Work from what
                         was billed, not from the list of installed plugins. The table below lists the lines people most
                         often miss. Public list prices can differ from what you pay on a contracted, grandfathered,
-                        promotional or usage-based plan, so the invoice wins.
+                        promotional or usage-based plan, so the invoice wins. To compare your total with other kinds of
+                        site, see <Link href="/blog/website-monthly-running-cost" className="text-cognac hover:underline">typical monthly bills for WordPress, website builders and custom sites</Link>.
                     </BlogText>
 
                     <p className="mb-2 mt-6 font-bold text-charcoal">Cost lines people forget</p>

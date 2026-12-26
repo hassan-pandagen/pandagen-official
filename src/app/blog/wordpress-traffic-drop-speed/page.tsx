@@ -280,6 +280,8 @@ export default function WordPressTrafficDropPage() {
                         held its traffic. Check release, hosting and plugin logs, and whether the affected pages share a
                         template. Pinning the problem on one plugin is covered in our{" "}
                         <Link href="/blog/how-to-fix-slow-wordpress" className="text-cognac hover:underline">WordPress plugin audit guide</Link>.
+                        If the affected pages are built with Divi and they&apos;ve slowed down, start with{" "}
+                        <Link href="/blog/divi-theme-slow" className="text-cognac hover:underline">what usually makes a Divi site slow</Link>.
                     </BlogText>
 
                     <BlogHeader id="wordpress-checks">WordPress settings to check against the drop date</BlogHeader>

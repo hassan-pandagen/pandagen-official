@@ -205,7 +205,7 @@ export default function NextjsSanityStackPage() {
                             is small and rarely changes, because you&apos;d be running two systems for little gain.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Updated December 18, 2026. We build sites on this stack; three of them are listed below with
+                            Updated December 18, 2026. We <Link href="/services/nextjs-development" className="underline">build Next.js and Sanity sites</Link>; three of them are listed below with
                             what Sanity does in each.
                         </p>
                       </div>

@@ -204,6 +204,8 @@ export default function WhiteLabelDevelopmentGuide() {
                         build, and the data model and logins for an internal tool. If a GoHighLevel client mainly needs
                         a better site, start with{" "}
                         <Link href="/blog/best-website-builder-for-gohighlevel-agencies" className="text-cognac hover:underline">our comparison of website builders for GoHighLevel agencies</Link>.
+                        If that client hasn&apos;t chosen a platform, see{" "}
+                        <Link href="/blog/gohighlevel-vs-wordpress" className="text-cognac hover:underline">how GoHighLevel and WordPress compare for a website</Link>.
                     </BlogText>
 
                     <BlogHeader id="models">Referral, white-label or joint venture: which model fits?</BlogHeader>

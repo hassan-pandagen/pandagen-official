@@ -272,7 +272,7 @@ export default function WebsiteCostGuide() {
 
                     <BlogHeader id="monthly">What does a website cost per month?</BlogHeader>
                     <BlogText>
-                        About {usd((BUDGET.hosting + BUDGET.email) / 12)} a month after the first year, in the example above: $20 for hosting and $14 for email for two people. Add the yearly domain renewal, and a database (where logins and bookings are stored) from $25 a month if you need one. You pay those providers directly from accounts in your name. If you take our Website Care &amp; SEO Plan, from $500 a month, hosting is included on our account, and it can move to your own account if you leave the plan.
+                        About {usd((BUDGET.hosting + BUDGET.email) / 12)} a month after the first year, in the example above: $20 for hosting and $14 for email for two people. Add the yearly domain renewal, and a database (where logins and bookings are stored) from $25 a month if you need one. You pay those providers directly from accounts in your name. If you take our Website Care &amp; SEO Plan, from $500 a month, hosting is included on our account, and it can move to your own account if you leave the plan. We compare <Link href="/blog/website-monthly-running-cost" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">website costs per month by type of site</Link> in a separate guide.
                     </BlogText>
                     <BlogText>
                         Business email is separate. Microsoft 365 Business Basic was {spec("microsoft-365-business-basic-price").value} when we read the price in {asOf("microsoft-365-business-basic-price")}.

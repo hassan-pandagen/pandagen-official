@@ -608,7 +608,8 @@ export default function WebsiteRebuildCostPage() {
                     <BlogText>
                         If we fail to deliver the signed scope, we refund 100 percent of the fees paid under
                         it. The code, domain and hosting are yours once you&apos;ve paid in full. Starter includes 15 days of free support
-                        after launch, and Growth and Scale include 30. Work beyond the standard tiers is scoped through
+                        after launch, and Growth and Scale include 30. Hosting and other bills start at launch, so check{" "}
+                        <Link href="/blog/website-monthly-running-cost" className={linkClass}>what you&apos;ll pay each month once the site is live</Link>. Work beyond the standard tiers is scoped through
                         our <Link href="/services/custom-engineering" className={linkClass}>custom engineering service</Link>.
                     </BlogText>
                     <InsightBox variant="info" label="What to ask for before you trust an outcome claim">

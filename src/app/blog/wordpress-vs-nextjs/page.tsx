@@ -262,7 +262,7 @@ export default function WordPressVsNextJsPage() {
                         through payment, staff work and customer updates, so your team doesn&apos;t copy the same details
                         between a form, a spreadsheet, an email and an accounting system. WordPress can do this with
                         plugins, integrations and custom development, and that works when their features fit. When
-                        several tools need workarounds to follow your rules, we build a Next.js website and staff portal
+                        several tools need workarounds to follow your rules, we <Link href="/services/nextjs-development" className="text-cognac hover:underline">build a Next.js website and staff portal</Link>
                         around the whole journey.
                     </BlogText>
                     <figure className="my-8 rounded-2xl border border-cognac/20 bg-cognac/5 p-6">

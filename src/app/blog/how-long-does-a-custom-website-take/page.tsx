@@ -290,7 +290,7 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>How long does a redesign or migration take?</BlogHeader>
                     <BlogText>
-                        A redesign that keeps your URLs and content can fit the same ranges as a new site. A migration adds
+                        A <Link href="/services/website-redesign" className="text-cognac hover:underline">redesign that keeps your URLs and content</Link> can fit the same ranges as a new site. A migration adds
                         a URL inventory, redirect mapping, content moves, analytics checks and monitoring after the
                         switch, so we scope it individually, and a large one can run past 6 weeks. The MyCustomPatches
                         rebuild below, a decade-old WordPress store moved to Next.js, is one example.
