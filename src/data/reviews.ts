@@ -98,7 +98,7 @@ export const CLIENT_REVIEWS: readonly ClientReview[] = [
         date: 'October 25, 2026',
         publishedOn: '2026-10-25',
         href: 'https://clutch.co/profile/panda-code-gen#reviews',
-        outcomes: 'In his October 25, 2026 Clutch review, Dillon Lynch reported a launch on October 20, live card payments tested end to end, payment and refund sync to QuickBooks Online, five automated student emails, certificates for two courses, and more than 100 scheduled classes managed in one system.',
+        outcomes: 'In his October 25, 2026 Clutch review, Dillon Lynch reported a launch on October 20, live card payments tested end to end, payment and refund sync to QuickBooks Online, five types of automated student email, certificates for two courses, and more than 100 scheduled classes managed in one system.',
     },
     {
         // 2 Dec 2026: Trustpilot review from both owners, text supplied by the owner from the

@@ -57,6 +57,10 @@ export const MIGRATION_PROJECT_DETAILS = {
     // published). The monthly budget setting stayed the same; actual spend did not.
     // 20 Nov 2026: Imran confirmed 27% (the published line had said "about 25%").
     adBudgetNote: "Google Ads spend rose about 27% between the two periods.",
+    // 27 Dec 2026: from our own project records. First home page saved 11 August 2026, booking
+    // system and staff portal started 8 September, live 20 October. Use this instead of the
+    // website delivery ranges: a site with bookings, payments or a portal is scoped individually.
+    buildTime: "A Step Above Medical's website and booking system took ten weeks, from the first version of the home page on 11 August to launch on 20 October 2026.",
     // 20 Nov 2026: moved here from the case study (Design.tsx) so blog posts can quote it
     // without retyping. Source: Imran's Google Ads audit, 19 Nov 2026. The 559 homepage-view
     // "conversions" in the month before launch were approved for publication by Imran on

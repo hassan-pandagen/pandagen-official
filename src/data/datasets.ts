@@ -252,7 +252,29 @@ export const datasets: DatasetEntry[] = [
         format: "application/json",
         keywords: ["QuickBooks integration", "integration cost", "QuickBooks API"],
     },
+    {
+        folder: "nonprofit-website-prices-2026-12",
+        posts: [],
+        page: "/services/nonprofit-website-design",
+        name: "Published starting prices for nonprofit websites, 45 companies (27 December 2026)",
+        description: "What companies that build nonprofit websites publish as a price, read on their own pages on 27 December 2026. 45 of 114 publish one: 42 give a starting price for the build, from $49 to $50,000 with a median of about $2,600, and three charge by the month only. Eight of the 42 also need a monthly plan. Company names are removed. Includes the 20 searches and the collection script.",
+        collected: "2026-12-27",
+        variableMeasured: "Lowest published price in US dollars for a nonprofit website with more than one page, what it covers and any monthly plan it needs, per company",
+        measurementTechnique: "20 US Google searches, two result pages each; prices read by hand on each company's own pages",
+        file: "dataset.json",
+        format: "application/json",
+        keywords: ["nonprofit website design", "nonprofit website cost", "website prices"],
+    },
 ];
+
+/** Counts from health-center-homepage-axe-2026-12, shown on several pages. Never name a health center or a plug-in maker. */
+export const healthCenterCheck = { drawn: 150, read: 126, failed: 106, contrast: 77, links: 65, pictures: 21, zoom: 17, plugin: 39, pluginFailed: 32, noPlugin: 87, noPluginFailed: 74 };
+
+/** Counts from nonprofit-website-prices-2026-12. Never name a company behind them. */
+export const nonprofitPriceCheck = {
+    read: 114, publish: 45, build: 42, middle: 2600, monthlyOnly: 3, monthlyOnlyFrom: 65, monthlyToo: 8, monthlyTooFrom: 49, monthlyTooTo: 299, sayPages: 19, fiveOrFewer: 12,
+    bands: [["Under $1,000", 9], ["$1,000 to $2,499", 6], ["$2,500 to $4,999", 13], ["$5,000 to $9,999", 3], ["$10,000 to $15,000", 10], ["$50,000", 1]] as [string, number][],
+};
 
 export const datasetFolderUrl = (folder: string) => `${REPO}/tree/main/docs/research/datasets/${folder}`;
 

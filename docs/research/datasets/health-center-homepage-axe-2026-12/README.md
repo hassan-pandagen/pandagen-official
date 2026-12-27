@@ -1,6 +1,6 @@
 # Automatic accessibility check of 126 US health center home pages (27 Dec 2026)
 
-Used on /services/website-accessibility.
+Used on /services/website-accessibility, with a shorter version on /services/medical-website-design and /blog/web-accessibility-statistics-2026.
 
 - Sample: HRSA's public list, Health Center Service Delivery Sites, read 27 Dec 2026: 15,958 sites under 1,415 Health Center Program grants, 1,291 different websites. We left out government, university and military addresses, which left 1,273, and drew 150 at random with `sample.py`.
 - Why these: they receive grants from the US health department (HHS), so its Section 504 website rule (45 CFR 84.84) will apply to them from 11 May 2027, or 10 May 2028 with fewer than 15 employees.

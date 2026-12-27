@@ -2811,6 +2811,165 @@
       "reviewDays": 180,
       "source": "https://www.law.cornell.edu/cfr/text/49/380.725"
     },
+    "google-search-generative-ai-control": {
+      "vendor": "Google",
+      "label": "Search generative AI control in Search Console",
+      "value": "includes your site by default",
+      "qualifier": "under Settings; on all websites worldwide as of 31 August 2026; covers AI Overviews, AI Mode and generative AI features in Discover; not a ranking signal elsewhere in Search, and separate from AI training (Google-Extended)",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://support.google.com/webmasters/answer/16908024"
+    },
+    "google-ai-answers-eligibility": {
+      "vendor": "Google",
+      "label": "What a page needs to appear in Google's AI answers",
+      "value": "indexed and eligible to be shown in Google Search with a snippet",
+      "qualifier": "structured data isn't required and Google Search doesn't use llms.txt files",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 90,
+      "source": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    },
+    "openai-search-bot": {
+      "vendor": "OpenAI",
+      "label": "OAI-SearchBot",
+      "value": "sites opted out of it will not be shown in ChatGPT search answers, though can still appear as navigational links",
+      "qualifier": "separate setting from GPTBot, which collects content that may be used for training",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 90,
+      "source": "https://developers.openai.com/api/docs/bots"
+    },
+    "perplexity-search-bot": {
+      "vendor": "Perplexity",
+      "label": "PerplexityBot",
+      "value": "recommends allowing it so your site can appear in Perplexity's search results",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 90,
+      "source": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+    },
+    "anthropic-search-bot": {
+      "vendor": "Anthropic",
+      "label": "Claude-SearchBot",
+      "value": "disabling it may reduce your site's visibility and accuracy in user search results",
+      "qualifier": "ClaudeBot is the separate bot whose content may contribute to training",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 90,
+      "source": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+    },
+    "cloudflare-ai-bot-policies": {
+      "vendor": "Cloudflare",
+      "label": "AI Crawler and Agent access policies",
+      "value": "separate actions for Search, Agent and Training traffic",
+      "qualifier": "under Security, Settings; new domains allow all three by default",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/"
+    },
+    "wioa-provider-list": {
+      "vendor": "US Department of Labor",
+      "label": "Workforce-funded students (WIOA)",
+      "value": "must be included on the state list of eligible training providers and programs",
+      "qualifier": "for training paid from an individual training account",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.law.cornell.edu/cfr/text/20/680.410"
+    },
+    "wioa-provider-report": {
+      "vendor": "US Department of Labor",
+      "label": "What a listed training provider reports to the state",
+      "value": "at least every 2 years",
+      "qualifier": "performance and cost information for students funded under WIOA, including credentials, tuition and fees, and completion rate; the governor can ask for more; registered apprenticeships are excepted",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.law.cornell.edu/cfr/text/20/680.490"
+    },
+    "stripe-us-card-fee": {
+      "vendor": "Stripe",
+      "label": "US online card payments",
+      "value": "{percent:%} + {cents} cents per successful payment",
+      "qualifier": "domestic cards, standard pricing",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://stripe.com/pricing",
+      "amounts": {
+        "percent": 2.9,
+        "cents": 30
+      }
+    },
+    "stripe-nonprofit-program": {
+      "vendor": "Stripe",
+      "label": "Lower rate for nonprofits",
+      "value": "at least 80%",
+      "qualifier": "share of a registered nonprofit's Stripe payments that has to be tax-deductible donations before it can apply; tickets, memberships, tuition, registration fees and auction payments don't count; Stripe decides and doesn't publish the rate",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://support.stripe.com/questions/nonprofit-pricing-program"
+    },
+    "paypal-donation-fee": {
+      "vendor": "PayPal",
+      "label": "US donations, Donate button and checkout",
+      "value": "{percent:%} + {cents} cents",
+      "qualifier": "donations from US payers, standard rate",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://www.paypal.com/us/business/paypal-business-fees",
+      "amounts": {
+        "percent": 2.89,
+        "cents": 49
+      }
+    },
+    "paypal-charity-fee": {
+      "vendor": "PayPal",
+      "label": "US charity transactions",
+      "value": "{percent:%} + {cents} cents",
+      "qualifier": "charities PayPal has approved for its charity rate, donations from US payers",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://www.paypal.com/us/business/paypal-business-fees",
+      "amounts": {
+        "percent": 1.99,
+        "cents": 49
+      }
+    },
+    "square-api-fee": {
+      "vendor": "Square",
+      "label": "Card payments inside your own website",
+      "value": "{percent:%} + {cents} cents",
+      "qualifier": "payments taken in a website or app through Square's payments APIs, on every plan",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://squareup.com/us/en/pricing",
+      "amounts": {
+        "percent": 2.9,
+        "cents": 30
+      }
+    },
+    "square-online-fee": {
+      "vendor": "Square",
+      "plan": "Free",
+      "label": "Online card payments on Square's own pages",
+      "value": "{percent:%} + {cents} cents",
+      "qualifier": "Free plan; the paid plans charge 2.9% + 30 cents",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://squareup.com/us/en/pricing",
+      "amounts": {
+        "percent": 3.3,
+        "cents": 30
+      }
+    },
+    "donorbox-standard-fee": {
+      "vendor": "Donorbox",
+      "plan": "Standard",
+      "label": "Platform fee on the free plan",
+      "value": "{percent:%}",
+      "qualifier": "on top of the card fee; up to 3.95% with add-ons",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://donorbox.org/plans/pricing",
+      "amounts": {
+        "percent": 2.95
+      }
+    },
     "epa-renovator-notice": {
       "vendor": "EPA",
       "label": "Renovator (RRP) course notices",

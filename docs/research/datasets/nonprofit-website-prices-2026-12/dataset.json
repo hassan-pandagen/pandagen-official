@@ -1,0 +1,290 @@
+{
+  "collected": "2026-12-27",
+  "country": "US",
+  "searches": [
+    "nonprofit website design",
+    "nonprofit website design company",
+    "nonprofit website design agency",
+    "nonprofit website design services",
+    "nonprofit website design pricing",
+    "nonprofit website design cost",
+    "nonprofit website design packages",
+    "affordable nonprofit website design",
+    "nonprofit website redesign",
+    "nonprofit website redesign cost",
+    "nonprofit web development",
+    "nonprofit web development company",
+    "website design for nonprofits starting at",
+    "website design for nonprofit organizations",
+    "wordpress website design for nonprofits",
+    "small nonprofit website design price",
+    "how much does a nonprofit website cost",
+    "charity website design agency usa",
+    "church and nonprofit website design pricing",
+    "nonprofit website design flat fee"
+  ],
+  "resultPagesPerSearch": 2,
+  "websitesFound": 178,
+  "websitesOpened": 145,
+  "companiesThatBuildNonprofitWebsites": 126,
+  "readable": 114,
+  "publishAPrice": 45,
+  "priceForTheBuild": 42,
+  "monthlyOnly": 3,
+  "noPrice": 69,
+  "lowestUsd": 49,
+  "medianUsd": 2599.5,
+  "highestUsd": 50000,
+  "middleHalfUsd": [
+    1290,
+    10000
+  ],
+  "withoutRanges": {
+    "count": 36,
+    "medianUsd": 2500.0,
+    "highestUsd": 15000
+  },
+  "alsoNeedAMonthlyPlan": 8,
+  "companiesPerBand": {
+    "Under $1,000": 9,
+    "$1,000 to $2,499": 6,
+    "$2,500 to $4,999": 13,
+    "$5,000 to $9,999": 3,
+    "$10,000 to $15,000": 10,
+    "$50,000": 1
+  },
+  "prices": [
+    {
+      "startingPriceUsd": 49,
+      "covers": "Your current site rebuilt with its own content",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 349,
+      "covers": "5 pages",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 490,
+      "covers": "5 pages",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 500,
+      "covers": "3 to 5 pages",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 500,
+      "covers": "A small starter site, only for registered 501(c)(3) groups",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 599,
+      "covers": "Up to 10 pages",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 599.99,
+      "covers": "5 pages",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 795,
+      "covers": "6 pages, paid in full",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 850,
+      "covers": "A new site",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 1000,
+      "covers": "Up to 5 pages",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 1290,
+      "covers": "A nonprofit website",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 1500,
+      "covers": "A demo design in your branding, up to 75 old pages carried over",
+      "basis": "fixed price",
+      "monthlyPlanFromUsd": 75
+    },
+    {
+      "startingPriceUsd": 1500,
+      "covers": "Up to 5 pages",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 1999,
+      "covers": "A complete website, designed and written",
+      "basis": "fixed price",
+      "monthlyPlanFromUsd": 99
+    },
+    {
+      "startingPriceUsd": 2499,
+      "covers": "A template site with 5 pages",
+      "basis": "fixed price",
+      "monthlyPlanFromUsd": 49
+    },
+    {
+      "startingPriceUsd": 2500,
+      "covers": "Up to 5 pages",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 2500,
+      "covers": "A custom website",
+      "basis": "fixed price",
+      "monthlyPlanFromUsd": 100
+    },
+    {
+      "startingPriceUsd": 2500,
+      "covers": "5 to 8 pages",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 2500,
+      "covers": "Up to 5 pages",
+      "basis": "fixed price",
+      "monthlyPlanFromUsd": 299
+    },
+    {
+      "startingPriceUsd": 2500,
+      "covers": "A custom site",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 2500,
+      "covers": "Up to 5 pages",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 2699,
+      "covers": "Set-up of a full site",
+      "basis": "starting price",
+      "monthlyPlanFromUsd": 98
+    },
+    {
+      "startingPriceUsd": 3000,
+      "covers": "3 to 5 pages, after the seller's 25% nonprofit discount",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 3500,
+      "covers": "The core pages, first year of hosting included",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 3500,
+      "covers": "Up to 5 pages",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 3999,
+      "covers": "A home page and up to 10 content pages",
+      "basis": "starting price",
+      "monthlyPlanFromUsd": 99
+    },
+    {
+      "startingPriceUsd": 4500,
+      "covers": "A package made for nonprofits",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 4500,
+      "covers": "A full rebuild as one fixed project",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 5310,
+      "covers": "A complete website, after the seller's own discount from $8,160",
+      "basis": "starting price",
+      "monthlyPlanFromUsd": 65
+    },
+    {
+      "startingPriceUsd": 6500,
+      "covers": "A site on the seller's nonprofit framework, copy included",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 8000,
+      "covers": "Messaging ($3,000) plus design of up to 10 pages ($5,000)",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 10000,
+      "covers": "A custom website",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 10000,
+      "covers": "The basic version of the seller's ready-made site",
+      "basis": "fixed price"
+    },
+    {
+      "startingPriceUsd": 10000,
+      "covers": "A redesign",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 12000,
+      "covers": "A full website",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 12000,
+      "covers": "10 to 15 pages",
+      "basis": "low end of the seller's own range"
+    },
+    {
+      "startingPriceUsd": 12000,
+      "covers": "A marketing website",
+      "basis": "low end of the seller's own range"
+    },
+    {
+      "startingPriceUsd": 15000,
+      "covers": "A nonprofit website",
+      "basis": "low end of the seller's own range"
+    },
+    {
+      "startingPriceUsd": 15000,
+      "covers": "Most of the seller's website projects",
+      "basis": "low end of the seller's own range"
+    },
+    {
+      "startingPriceUsd": 15000,
+      "covers": "A website",
+      "basis": "starting price"
+    },
+    {
+      "startingPriceUsd": 15000,
+      "covers": "A small site on the seller's own framework",
+      "basis": "low end of the seller's own range"
+    },
+    {
+      "startingPriceUsd": 50000,
+      "covers": "A nonprofit website redesign",
+      "basis": "low end of the seller's own range"
+    }
+  ],
+  "monthlyOnlyPrices": [
+    {
+      "perMonthUsd": 65,
+      "covers": "Design included, you make the edits"
+    },
+    {
+      "perMonthUsd": 95,
+      "covers": "Design, hosting and edits, no fixed term"
+    },
+    {
+      "perMonthUsd": 149,
+      "covers": "Design, hosting and edits, 12 months minimum"
+    }
+  ]
+}

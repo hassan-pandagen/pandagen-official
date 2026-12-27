@@ -9,7 +9,7 @@ import ServicePackage from "./ServicePackage";
 import ServiceSearchFoundations from "./ServiceSearchFoundations";
 import ServiceHeroActions from "./ServiceHeroActions";
 import ServiceRules from "./ServiceRules";
-import { aiOrders, aiRevenue, monthly, usd, window_ } from "@/data/ai-referral-facts";
+import { monthly, usd, window_ } from "@/data/ai-referral-facts";
 import { spec } from "@/data/spec-facts";
 import ServicePreviewEnlarge from "./ServicePreviewEnlarge";
 import { CmsPreviewLegend, CmsPreviewMarkers } from "./CmsPreviewAnnotations";
@@ -47,7 +47,7 @@ const TOPIC: Record<string, string> = {
 const STACK_LINE = "Our usual stack is Next.js, Sanity and Supabase, and we also build on the platform or cloud you already use when it fits better.";
 
 // Pages where the stack sentence does not belong: no build is being chosen there.
-const NO_STACK_LINE = new Set(["medical-website-design", "website-maintenance", "ai-seo", "nextjs-development", "website-accessibility"]);
+const NO_STACK_LINE = new Set(["training-business-websites", "medical-website-design", "website-maintenance", "ai-seo", "nextjs-development", "website-accessibility"]);
 
 const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: string }>> = {
   "training-business-websites": {
@@ -61,7 +61,7 @@ const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: st
     label: "See how the Ladies 4 Jesus editor works",
   },
   "ai-seo": {
-    text: `From ${window_.label}, Panda Patches recorded ${aiOrders} orders worth ${usd(aiRevenue)} as coming from AI assistants such as ChatGPT. Read again on ${monthly.recordedOnLabel}, after some order sources were corrected, the total was ${usd(monthly.repullOfStudyWindow.aiRevenueUsd)}. Our co-founder owns the store.`,
+    text: `From ${window_.label}, Panda Patches recorded ${usd(monthly.repullOfStudyWindow.aiRevenueUsd)} in sales from AI assistants such as ChatGPT. Our co-founder owns the store.`,
     href: "/blog/ai-referral-revenue-2026",
     label: "See how we counted them",
   },
@@ -154,7 +154,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
       </dl>
       <div className="mt-5 flex flex-wrap gap-6">
         <Link href="/blog/ai-search-visibility-tracking#measure-ai-search-visibility" className={s.textLink}>How we measure AI visibility</Link>
-        <Link href="/work/a-step-above-medical#search-visibility" className={s.textLink}>See the ASAM search observations</Link>
+        <Link href="/work/a-step-above-medical#search-visibility" className={s.textLink}>See A Step Above Medical&apos;s search visibility</Link>
         <Link href="/blog/ai-referral-revenue-2026" className={s.textLink}>How Panda Patches tracks sales from AI referrals</Link>
       </div>
     </div></section>}
@@ -162,7 +162,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     {service.slug === "ai-seo" && <GoogleAiVisibilityProof />}
 
     <section id="work" className={`${s.section} ${s.sectionAlt} ${v.workSection}`}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.workTitle} /></h2></div><p>{service.workIntro}</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.workTitle} /></h2></div>{service.workIntro.includes("\n\n") ? <div className={v.introParas}>{service.workIntro.split("\n\n").map((para) => <p key={para}>{para}</p>)}</div> : <p>{service.workIntro}</p>}</FadeIn>
       <div className={`${v.workGrid} ${service.secondWork ? v.workPair : ""}`}>
         <FadeIn><Link href={service.workHref} className={v.workImageLink}><EditorScreenshot notes={false} src={service.workImage} alt={service.workAlt} width={1912} height={914} sizes="(min-width: 900px) 56vw, 100vw" /></Link><div className={v.workCaption}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{"Project"} / {service.workName}</p><p>{service.workDescription}</p></div><Link href={service.workHref} className={s.textLink}>Explore {service.workName} ↗</Link>{service.workExtraLink && <a href={service.workExtraLink.href} className={s.textLink}>{service.workExtraLink.label} ↗</a>}</div><EditorPreviewNotes enlargeUnannotated src={service.workImage} alt={service.workAlt} /><p className={v.caveat}>{service.workCaveat}</p></FadeIn>
         {service.secondWork ? <FadeIn delay={2}>
@@ -194,9 +194,9 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
         <p style={{ maxWidth: 760, marginBottom: 14, fontSize: 17, lineHeight: 1.65, color: "#3a3733" }}>{service.finding.intro}</p>
         <table role="table" className={v.changes}>
           <thead role="rowgroup"><tr role="row">{service.finding.head.map((h) => <th key={h} role="columnheader" scope="col">{h}</th>)}</tr></thead>
-          <tbody role="rowgroup">{service.finding.rows.map(([what, pages]) => <tr key={what} role="row"><th role="rowheader" scope="row" style={{ width: "auto" }}>{what}</th><td role="cell" data-label="Pages">{pages}</td></tr>)}</tbody>
+          <tbody role="rowgroup">{service.finding.rows.map(([what, pages]) => <tr key={what} role="row"><th role="rowheader" scope="row" style={{ width: "auto" }}>{what}</th><td role="cell" data-label={service.finding?.head[1]}>{pages}</td></tr>)}</tbody>
         </table>
-        <p className={v.caveat}>{service.finding.note} <a href={service.finding.link.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{service.finding.link.label}<span className="sr-only"> (opens in a new tab)</span></a></p>
+        <p className={v.caveat}>{service.finding.note} {service.finding.link.href.startsWith("/") ? <Link href={service.finding.link.href} className="underline underline-offset-4">{service.finding.link.label}</Link> : <a href={service.finding.link.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{service.finding.link.label}<span className="sr-only"> (opens in a new tab)</span></a>}</p>
       </FadeIn>}
       {!isMedical && details}
     </div></section>
@@ -207,7 +207,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
 
 
     {service.paths.length > 0 && <section id="approach" className={s.section}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.slug === "ai-seo" && !service.pathIntro ? "Answer engine optimization (AEO) helps search engines surface direct answers. Generative engine optimization (GEO) helps AI tools find and cite relevant pages. We plan both in one monthly service." : `${service.pathIntro ?? "We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing."}${NO_STACK_LINE.has(service.slug) ? "" : ` ${STACK_LINE}`}`}</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.slug === "ai-seo" && !service.pathIntro ? "Answer engine optimization (AEO) makes a page easy to quote when someone asks a question. Generative engine optimization (GEO) makes your business easy for AI tools to find and describe. The work overlaps, so we plan both in one monthly service. We're a web agency, so we make the page changes ourselves." : `${service.pathIntro ?? "We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing."}${NO_STACK_LINE.has(service.slug) ? "" : ` ${STACK_LINE}`}`}</p></FadeIn>
       <div className={v.pathGrid}>{service.paths.map(([label, title, body]) => <div className={v.path} key={title}><span className={`${s.eyebrow} ${v.eyebrow}`}>{label}</span><h3>{title}</h3><p>{body}</p></div>)}</div>
     </div></section>}
 
@@ -218,7 +218,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     <section id="scope" className={`${s.section} ${s.sectionDark}`}><div className={s.wrap}>
       <div className={v.scopeGrid}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>{!service.price.startsWith("From") ? "Project pricing" : "Starting price"}</p><p className={v.price}><PriceAmount value={service.price} onDark /></p><p className={v.priceNote}>{!service.price.startsWith("From") ? "The price is agreed before work starts." : "Starting point, not an instant quote."}</p></div><div><h2 className={s.heading}><HeadingEmphasis text={service.priceTitle} onDark /></h2><p className={v.scopeCopy}>{service.priceCopy}</p><SlidingActions variant="line" className={s.heroActions}><QuoteModalButton cta={`preview_${service.slug}_scope`} location={service.slug} className={s.buttonLight}>Talk to the founders <span aria-hidden="true">↗</span></QuoteModalButton><Link href="/pricing" className={v.darkLink}>See pricing <span aria-hidden="true">↗</span></Link></SlidingActions></div></div>
       <div className={v.scopeNotes}>{service.scopeNotes.map(([title, body]) => <div key={title}><b>{title}</b><p>{body}</p></div>)}</div>
-      {service.costs && <div className={v.runCosts}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>After launch</p><h3 className={v.runTitle}><HeadingEmphasis text={service.costs.title} onDark /></h3><p className={v.runIntro}>The build is a one-off. These are the bills that continue, so add them up before you compare quotes.</p></div><div><div className={v.runList}>{service.costs.lines.map(([label, detail]) => <div key={label}><p>{label}</p><span>{detail}</span></div>)}</div>{service.costs.note && <p className={v.runNote}>{service.costs.note}</p>}{service.costs.links && <div className={v.runLinks}>{service.costs.links.map((link) => <Link key={link.href} href={link.href} className={v.darkLink}>{link.label} ↗</Link>)}</div>}</div></div>}
+      {service.costs && <div id="running-costs" className={v.runCosts}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>After launch</p><h3 className={v.runTitle}><HeadingEmphasis text={service.costs.title} onDark /></h3><p className={v.runIntro}>{service.costs.intro ?? "The build is a one-off. These are the bills that continue, so add them up before you compare quotes."}</p></div><div><div className={v.runList}>{service.costs.lines.map(([label, detail]) => <div key={label}><p>{label}</p><span>{detail}</span></div>)}</div>{service.costs.note && <p className={v.runNote}>{service.costs.note}</p>}{service.costs.links && <div className={v.runLinks}>{service.costs.links.map((link) => <Link key={link.href} href={link.href} className={v.darkLink}>{link.label} ↗</Link>)}</div>}</div></div>}
     </div></section>
 
     {isMedical && <section aria-label="Website editing and technical setup" className={s.section}><div className={s.wrap}>{details}</div></section>}

@@ -118,7 +118,7 @@ export default function Page() {
     <p>Before you pay anyone, us included, try the free connector on a month of sales. If your bookkeeper stops retyping, you&apos;re done. Thinking about a whole new system? <Link href="/blog/build-vs-buy-software-2026-cost-comparison">Compare building one with renting one</Link> first.</p>
 
     <h2 id="chatgpt-and-claude">Can ChatGPT or Claude do this instead?</h2>
-    <p>They do a different job. If you use QuickBooks Online in the US, you can connect {fact("intuit-chatgpt-connection", "ChatGPT")} or {fact("intuit-claude-connection", "Claude")} to your books, then ask about your finances, run a report or prepare an invoice by chatting. By default, Claude asks for your approval before it changes or sends anything. With either one, check what you&apos;ve allowed it to change.</p>
+    <p>No, they do a different job. If you use QuickBooks Online in the US, you can connect {fact("intuit-chatgpt-connection", "ChatGPT")} or {fact("intuit-claude-connection", "Claude")} to your books, then ask about your finances, run a report or prepare an invoice by chatting. By default, Claude asks for your approval before it changes or sends anything. With either one, check what you&apos;ve allowed it to change.</p>
     <p>That helps when you have a question. A sync runs without being asked: ours checks every 30 minutes and sends any new payment, with the class and the city on the receipt. Intuit also has {fact("intuit-mcp-beta", "a beta tool, called an MCP server")}, that lets AI tools you choose work with your QuickBooks data. We checked all three on Intuit&apos;s own pages in {asOf("intuit-claude-connection")}.</p>
 
     <h2 id="how-to-connect">How do you connect to the QuickBooks API?</h2>

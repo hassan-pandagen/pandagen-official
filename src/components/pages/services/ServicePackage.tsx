@@ -10,7 +10,7 @@ const PARTS: readonly [string, string][] = [
   ["Backend and client portal", "Customer logins, staff roles and records, built around how your business already works."],
   ["Bookings and payments", "Live times, online payment, confirmations and reminders, where your business needs them."],
   // Google's guide to its AI features (May 2026) says no special schema or AI files are needed; clear, crawlable answers are what count.
-  ["AI-search setup", "We put the answers your customers need on pages Google and ChatGPT can read. Each service decides which sources to show."],
+  ["AI-search setup", "We put clear answers about what you do on pages Google and ChatGPT can read. Each service decides which sources it shows."],
   ["Care & SEO, if you want it", "Hosting, fixes, support, 4 blog posts a month and on-page SEO, from $500 a month. Optional; the site keeps working without it."],
 ];
 
@@ -73,7 +73,7 @@ export default function ServicePackage({ slug }: { slug: string }) {
           work separately. Fixed
           price in writing before work starts. Websites are paid 30 / 70; business systems 30 / 40 / 30, with the last 30% after a live
           test. If we fail to deliver your signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Free support after launch: 15 days on the $1,500 website, 30 days on
-          everything else. Your accounts are in your name.
+          everything else. Your accounts are in your name, except hosting if you take it with our care plan.
         </p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 16, marginTop: 24 }}>
           <WrittenCheckButton className={s.button} location="service_package">Get your free written check</WrittenCheckButton>

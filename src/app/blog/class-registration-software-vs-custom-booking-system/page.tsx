@@ -2,7 +2,7 @@ import { alternatesFor } from "@/lib/i18n/config";
 import Image from "next/image";
 import Link from "next/link";
 import StackGuide, { GuideTable, stackGuideMetadata } from "@/components/blog/StackGuide";
-import { asOf, spec } from "@/data/spec-facts";
+import { amount, asOf, spec } from "@/data/spec-facts";
 import { COMMERCIAL } from "@/data/company-facts";
 import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 import { BlogList } from "@/components/ui/BlogStyles";
@@ -40,7 +40,7 @@ export default function Page() {
   const home = spec("enrollware-home");
   const systemPrice = COMMERCIAL.find(f => f.label === "Website + operations system")!.value.match(/From (\$[\d,]+)/)![1];
   const asam = MIGRATION_PROJECT_DETAILS.aStepAboveMedical;
-  const buildWeeks = COMMERCIAL.find(f => f.label === "Delivery, Scale")!.value.split(".")[0];
+  const systemMonthly = amount("vercel-pro-price", "monthly") + Number(spec("supabase-pro-price").value.match(/\$(\d+)/)![1]);
   const carePlan = COMMERCIAL.find(f => f.label === "Ongoing services")!.value.match(/Website Care & SEO Plan, from (\$[\d,]+ a month)/)![1];
   const cprenroll100 = (usd("cprenroll-pricing") + 100 * usd("cprenroll-pricing", 1)) * 36;
   const src = (href: string, label: string) => <a href={href} target="_blank" rel="noopener noreferrer">{label}</a>;
@@ -76,6 +76,7 @@ export default function Page() {
       <p>
           A custom system may be worth the cost when booking, certificates, group bookings and bookkeeping spill across several tools. To see what that looks like in practice, <a href="#worked-example">follow one group booking</a> through a date change, a refund and a certificate. <Link href="/work/a-step-above-medical">One phlebotomy and IV therapy school</Link> that moved to a system we built went from 7 website bookings in the 30 days before launch to 37 in the 30 days after. Its Google Ads spend rose about 27% over the same time, so we can&apos;t say how much of that came from the website.</p>
       <p>Below are the features to check and the ways vendors charge, followed by reviews of eight tools and a custom build in the same format, with prices checked on each vendor&apos;s own pricing page in {checked}.</p>
+      <p>The best class registration software for you depends on who issues your cards, how many registrations you take a month and whether payments must reach your accounts.</p>
       <p><strong>Quick picks from the published plans:</strong></p>
       <ul>
         <li>CPR school on a small budget: <a href="#cprenroll">CPR Enroll</a> or <a href="#joincpr">JoinCPR</a></li>
@@ -96,31 +97,33 @@ export default function Page() {
     </nav>
 
     <h2 id="what-is">What class registration software is</h2>
-    <p>Class registration software is a cloud tool that publishes a training provider&apos;s class schedule, takes bookings and payments, and keeps the roster for each session. You&apos;ll also see it sold as class enrollment software, a class register or a class registration app. Training centers use it to replace enquiry forms, emailed payment links and spreadsheets.
+    <p>Class registration software is a cloud tool that publishes a training provider&apos;s class schedule, takes bookings and payments, and keeps the roster for each session. You&apos;ll also see it sold as class enrollment software, course or training registration software, class sign-up software, a class register or a class registration app. Training centers use it to replace enquiry forms, emailed payment links and spreadsheets. This guide is for training schools and class providers, not for school districts enrolling pupils.
     </p>
     <p>
         Some tools built for CPR and first aid, such as Enrollware, also connect to the certifying bodies, such as the American Heart Association (AHA), for eCards, which are digital certification cards. Others only keep the card numbers and expiry dates.</p>
-    <p>Most tools charge a monthly fee and host everything for you. You can be taking bookings within days, the vendor fixes the bugs, and nobody on your side needs to manage a database. For a school with one course type and one location, that is often all it needs.</p>
+    <p>Most tools charge a monthly fee and host everything for you. The vendor fixes the bugs, and nobody on your side needs to manage a database. Ask each one how long set-up takes. For a school with one course type and one location, that is often all it needs.</p>
 
     <h2 id="features">Features to look for</h2>
     <p>Look for booking on your own site, payment at booking, seat limits, group bookings, certification cards, attendance, reminders, accounting sync and data export. Check each one against your own week before you book a demo. A feature only counts if it works for the way your school already runs.</p>
     <BlogList items={[
-      <><strong>Booking on your own website.</strong> An embedded widget or booking page keeps students on your site and lets your advertising and search tracking see the booking.</>,
+      <><strong>Booking on your own website.</strong> An embedded widget or booking page keeps students on your site while they choose a class and pay.</>,
       <><strong>Payment at the moment of booking.</strong> Payment holds the seat, so you stop chasing payment links by email.</>,
       <><strong>Seat limits and waitlists.</strong> Each class closes at its capacity, and an unpaid checkout releases its seat.</>,
       <><strong>Group and employer bookings.</strong> An employer often books six staff at once, and each attendee needs their own record and signed terms.</>,
+      <><strong>Several locations.</strong> Each class needs its own address, instructor and seat limit. Ask whether a second location costs more.</>,
       <><strong>Certification cards.</strong> CPR schools need AHA, Red Cross or HSI cards. Other courses need your own certificate template, issued once a student completes.</>,
       <><strong>Attendance.</strong> Instructors mark who attended, which decides who gets a certificate.</>,
       <><strong>Cancellations and transfers.</strong> Students cancel or move to another date without a phone call, and the seat goes back on sale. Ask how the tool handles refunds and credits.</>,
       <><strong>Renewal reminders.</strong> CPR and first aid cards expire, so a notice before the expiry date brings students back for a renewal class.</>,
       <><strong>Reminders.</strong> Automatic emails, and texts where offered, with the date, venue and anything the student must bring.</>,
       <><strong>Accounting sync.</strong> Payments and refunds appear in QuickBooks or Xero without anyone retyping them. <Link href="/work/a-step-above-medical">One phlebotomy school&apos;s system</Link> syncs every 30 minutes. We explain that sync, and what Intuit charges, in <Link href="/blog/quickbooks-api-integration">our QuickBooks integration guide</Link>.</>,
+      <><strong>Connections to other software.</strong> Ask whether the tool has an API or a Zapier link. Either one can pass each booking to your email list or customer records without retyping.</>,
       <><strong>Exporting your data.</strong> Students, classes, payments, attendance and certificates, as spreadsheets, so you can leave.</>,
     ]} />
-    <p>Certificates are where many schools outgrow their tool. If your certificates aren&apos;t AHA, Red Cross or HSI cards, ask each vendor to show you its template feature with one of your own course names. Booking on your own site also decides what your ads can measure, so ask how a paid registration reaches your ads account before you sign.</p>
+    <p>Check certificates early. If yours aren&apos;t AHA, Red Cross or HSI cards, ask each vendor to show you its template feature with one of your own course names. Booking on your own site also decides what your ads can measure, so ask how a paid registration reaches your ads account before you sign.</p>
 
     <h2 id="pricing-models">How class registration software is priced</h2>
-    <p>Starting prices for class registration software run from {money(usd("acuity-pricing"))} to {money(usd("regpack-pricing"))} a month across the eight tools we checked in {checked}, and two of them add a fee for each registration. Vendors charge in six main ways, so the same school can pay very different amounts. Stripe, Square or PayPal charge card processing on top in every model we checked.</p>
+    <p>Starting prices for class registration software run from {money(usd("acuity-pricing"))} to {money(usd("regpack-pricing"))} a month across the eight tools we checked in {checked}, and two of them add a fee for each registration. Vendors charge in six main ways, so the same school can pay very different amounts. The payment company, such as Stripe, Square, PayPal or Authorize.net, charges for card processing on top in every model we checked.</p>
     <GuideTable caption={`How class registration tools charge, from vendor pricing pages checked ${checked}`} headers={["Pricing model", "How it works", "Watch for"]} rows={[
       ["Flat monthly fee", "One price, unlimited students and classes", "Features left out of the single plan"],
       ["Tiers by registrations", "The fee rises with student registrations each month", "A busy month can move you to a dearer plan"],
@@ -165,7 +168,7 @@ export default function Page() {
     <p>If three or four of these apply, count the hours your staff spend on them each week. The three-year section shows how to price that time.</p>
 
     <h2 id="workflow">From booking to renewal: the workflow</h2>
-    <p>A CPR or healthcare training school runs the same eight steps for every class. Check which of them a tool handles and which stay manual.</p>
+    <p>A CPR or healthcare training school usually runs these eight steps for each class. Check which of them a tool handles and which stay manual.</p>
     <ol>
       <li>The student finds the class on your website or the tool&apos;s class page.</li>
       <li>The student books a seat and pays, or joins the waitlist when the class is full.</li>
@@ -178,12 +181,12 @@ export default function Page() {
     </ol>
 
     <h2 id="compared">Eight tools and a custom build compared</h2>
-    <p>Every price below comes from the vendor&apos;s own pricing page, checked in {checked}. Vendors change prices, so check the page again on the day you decide. We list the tools in no particular order.</p>
+    <p>Enrollware and ClassByte handle certification cards, and Regpack and Acuity Scheduling sync with accounting software. None of the eight lists both on the pages we read. Every price below comes from the vendor&apos;s own pricing page, checked in {checked}. Vendors change prices, so check the page again on the day you decide. We list the tools in no particular order.</p>
     <GuideTable caption={`Class registration software compared, prices checked ${checked}`} headers={["Option", "Best for", "Not ideal for", "Published price", "Certification cards", "Accounting sync"]} rows={[
       ["CPR Enroll", "CPR schools that want every feature at a low base price", "Schools with high online volume on Standard, unless students pay the fee", `${money(usd("cprenroll-pricing"))} a month + ${money(usd("cprenroll-pricing", 1))} per student-paid online enrollment, or ${money(usd("cprenroll-pricing", 2))} a month flat`, "Records card numbers and expiry; the certifying body issues the card", "Not listed"],
       ["JoinCPR", "Independent CPR instructors and training sites", "Schools that need cards issued or an accounting link", `${money(usd("joincpr-price"))} a month, one plan`, "No, the certifying body issues them", "No; CSV and PDF exports"],
       ["Enrollware", "AHA, Red Cross and HSI training centers", "Courses outside CPR and first aid", `${money(usd("enrollware-pricing"))} to ${money(usd("enrollware-pricing", 3))} a month by registrations`, "AHA, Red Cross and HSI eCards", "Not listed"],
-      ["ClassByte", "CPR centers that sell to employers", "Schools that need accounting sync today", `${money(usd("classbyte-price"))} a month`, "Issues student cards", "Listed as coming soon"],
+      ["ClassByte", "CPR centers that sell to employers", "Schools that need accounting sync today", `${money(usd("classbyte-price"))} a month`, "Lists student cards and eCards. Ask which ones", "Listed as coming soon"],
       ["CourseStorm", "Continuing education and community programs", "High-volume schools, given the per-registration fee", `${money(usd("coursestorm-pricing"))} to ${money(usd("coursestorm-pricing", 3))} a month + $${usd("coursestorm-pricing", 4)} a registration`, "Not listed", "Not listed"],
       ["Regpack", "Programs that need payment plans and accounting sync", "Small schools, given the annual commitment", `${money(usd("regpack-pricing"))} or ${money(usd("regpack-pricing", 1))} a month, billed annually`, "Not listed", "QuickBooks, Xero and Sage"],
       ["Bookwhen", "Low-cost group and course bookings", "Certification and accounting", `Free for free events, then ${money(usd("bookwhen-pricing"))} to ${money(usd("bookwhen-pricing", 2))} a month`, "Not listed", "Not listed"],
@@ -198,7 +201,7 @@ export default function Page() {
     <p>A score from one or four reviews can change with the next one. Read the count before the stars.</p>
 
     <h2 id="reviews">The reviews</h2>
-    <p>We compared each vendor’s published features and prices. To see how a tool would work at your school, try registering a student, moving them to a different class and issuing their certificate during a demo.</p>
+    <p>Each review covers one tool&apos;s main features, price and best fit, taken from the vendor&apos;s own pages. To see how a tool would work at your school, ask for a demo and try three things: register a student, move them to a different class and issue their certificate.</p>
 
     <h3 id="cprenroll">CPR Enroll</h3>
     <p>CPR Enroll is a low-cost, all-features CPR and first aid class management system built for independent instructors, training centers and multi-location organizations. Its pages list BLS Provider, Heartsaver CPR AED, ACLS, PALS and First Aid among the courses it runs.</p>
@@ -220,7 +223,7 @@ export default function Page() {
     <p><strong>How it compares:</strong> JoinCPR&apos;s pricing page lists the lowest flat price of the CPR tools we checked, with no per-enrollment fee. By its own certification and integrations pages, cards come from the certifying body and there&apos;s no accounting connection, so those steps happen outside it.</p>
 
     <h3 id="enrollware">Enrollware</h3>
-    <p>Enrollware is an established, CPR-focused class management system built for training centers and independent CPR and first aid instructors. {fact("enrollware-home", "Its home page")} describes it as {home.value}, and {src(healthcare.source, "its healthcare page")} says it is tailored for American Heart Association and American Red Cross training centers.</p>
+    <p>Enrollware is {home.value}, according to {fact("enrollware-home", "its home page")}. {src(healthcare.source, "Its healthcare page")} says it&apos;s tailored for American Heart Association and American Red Cross training centers.</p>
     <p>{src(review.source, "SoftwareFinder's review")} describes it as cloud software that lets training centers schedule classes, register attendees, take payments and send out certifications.</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={[`${spec("enrollware-ecards").value}`, "Self-enrollment registration pages", "Integrated payments", "Instructor tracking", "Built-in email campaigns and reminders"]} />
@@ -343,7 +346,7 @@ export default function Page() {
     <p>Plenty of schools don&apos;t need to replace anything. If your registration tool works and the weak point is a slow or confusing website, rebuild the website and link each class to the tool&apos;s booking page. You keep your records and certificates, and students find the right class faster.</p>
 
     <h2 id="data">Data, payments and compliance</h2>
-    <p>Every tool in this guide takes card payments through a processor such as Stripe, Square or PayPal, so card numbers stay with the processor. Course registrations are student records, such as names, contact details, attendance and card numbers. Whether they count as anything more is a question for your compliance advisor. If your students are children, ask who books, who signs the terms and who gets the messages.
+    <p>Every tool in this guide takes card payments through a payment company such as Stripe, Square, PayPal or Authorize.net. Ask each vendor whether payment card details ever pass through its own servers. The tool also holds student records: names, contact details, attendance and certification card numbers. Your compliance advisor can tell you whether more rules apply to them. If your students are children, ask who books, who signs the terms and who gets the messages.
     </p>
     <p>
         If you also collect health information, such as vaccination records or medical forms, ask each vendor how it stores that data and whether it will sign the agreements your compliance advisor requires.</p>
@@ -354,11 +357,11 @@ export default function Page() {
       <><strong>Owners:</strong> the three-year cost, including staff time, and whether you can take your data with you if you leave.</>,
       <><strong>Office and admin staff:</strong> how many steps sit outside the tool each week, such as payment links, certificates, group bookings and bookkeeping.</>,
       <><strong>Instructors:</strong> how attendance is marked on the day and how fast certificates or cards reach students afterwards.</>,
-      <><strong>Whoever runs your ads:</strong> whether the booking happens on your own site, so your ads account can count a paid booking as a conversion.</>,
+      <><strong>Whoever runs your ads:</strong> whether the booking happens on your own site, and how a paid booking reaches your ads account.</>,
     ]} />
 
     <h2 id="by-volume">What each tool costs at 25, 100, 200 and 400 registrations a month</h2>
-    <p>At 25 registrations a month, a flat {money(usd("joincpr-price"))} plan is the cheapest of the five. Tools that charge per registration cost several times more once you pass 200. These are our sums from the prices checked in {checked}, before card processing.</p>
+    <p>At 25 registrations a month, JoinCPR&apos;s flat {money(usd("joincpr-price"))} is the cheapest of the five plans. Past 200 a month, the two that charge per registration, CPR Enroll Standard and CourseStorm Starter, cost several times as much as JoinCPR. These are our sums from the prices checked in {checked}, before card processing.</p>
     <GuideTable caption={`Monthly cost by number of registrations, from published prices checked ${checked}`} headers={["Tool and plan", ...volumes.map(n => `${n} a month`)]} rows={[
       ["JoinCPR", ...volumes.map(() => money(usd("joincpr-price")))],
       ["CPR Enroll Standard, school pays the $2 fee", ...volumes.map(n => money(usd("cprenroll-pricing") + n * usd("cprenroll-pricing", 1)))],
@@ -366,16 +369,16 @@ export default function Page() {
       ["ClassByte", ...volumes.map(() => money(usd("classbyte-price")))],
       ["CourseStorm Starter, paid yearly", ...volumes.map(n => money(Math.round(usd("coursestorm-pricing") + n * usd("coursestorm-pricing", 4))))],
     ]} />
-    <p>CPR Enroll&apos;s Unlimited+ plan is {money(usd("cprenroll-pricing", 2))} a month at any volume. On Standard, the school can pass the $2 fee to students. Price isn&apos;t the whole choice: only some of these tools issue cards, as the comparison table above shows.</p>
+    <p>Two more plans, not in the table, cost the same at any volume: CPR Enroll&apos;s Unlimited+ at {money(usd("cprenroll-pricing", 2))} a month and Enrollware&apos;s unlimited tier at {money(usd("enrollware-pricing", 3))}. On CPR Enroll Standard, the school can pass the $2 fee to students. Price isn&apos;t the whole choice: only some of these tools issue cards, as the comparison table above shows.</p>
 
     <h2 id="three-years">Comparing the cost over three years</h2>
-    <p>Add up three years on each side, and count staff time. The arithmetic below uses the published prices checked in {checked}, before card processing.</p>
+    <p>Over three years, the plans below cost between {money(usd("joincpr-price") * 36)} (JoinCPR) and {money(usd("regpack-pricing") * 36)} (Regpack Growing), at the published prices checked in {checked} and before card processing. Then add your staff time to each one.</p>
     <GuideTable caption={`Three-year subscription cost at published prices, checked ${checked}, before card processing`} headers={["Tool and plan", "Monthly price", "36 months"]} rows={[
       ["CPR Enroll Standard, 100 student-paid enrollments a month, school pays the fee", money(usd("cprenroll-pricing") + 100 * usd("cprenroll-pricing", 1)), money(cprenroll100)],
       ["JoinCPR", money(usd("joincpr-price")), money(usd("joincpr-price") * 36)],
       ["Enrollware, up to 100 registrations a month", money(usd("enrollware-pricing")), money(usd("enrollware-pricing") * 36)],
       ["ClassByte", money(usd("classbyte-price")), money(usd("classbyte-price") * 36)],
-      ["CourseStorm Starter, paid yearly, 100 registrations a month", money(usd("coursestorm-pricing")), money(usd("coursestorm-pricing") * 36 + reg100)],
+      ["CourseStorm Starter, paid yearly, 100 registrations a month", money(usd("coursestorm-pricing") + reg100 / 36), money(usd("coursestorm-pricing") * 36 + reg100)],
       ["Regpack Growing, billed annually", money(usd("regpack-pricing")), money(usd("regpack-pricing") * 36)],
     ]} />
     <p>The line that usually decides it is staff time. As an example, five hours a week of copying bookings into a spreadsheet and making certificates, at $25 an hour, is $6,500 a year.
@@ -384,10 +387,11 @@ export default function Page() {
         If a tool removes that work, the tool wins. If it doesn&apos;t, weigh that figure against a custom build, which is a one-off price plus hosting, database and content editor accounts in your name. In this example, a {systemPrice} build equals about a year and a half of that staff time, before hosting or any monthly plan.</p>
 
     <h2 id="custom-build">What a custom build involves</h2>
-    <p>A custom booking system is a fixed-price project, agreed in writing before work starts. Our larger builds take {buildWeeks.toLowerCase()} once the scope is agreed, and website and business system builds start at {systemPrice}.
+    <p>A custom booking system is a fixed-price project. We agree the scope, price and dates in writing before work starts, and a website with booking, payments or a portal starts at {systemPrice}. {asam.buildTime}
     </p>
     <p>
-        The code and accounts, including the database, the content editor and Google, are yours once you&apos;ve paid in full. Ongoing care is optional: our Website Care &amp; SEO Plan, from {carePlan}, covers hosting, maintenance, fixes and support. Without a plan, the site runs on hosting in your own name.</p>
+        The database, content editor and Google accounts, such as Search Console, are in your name, and the code is yours once you&apos;ve paid in full. Hosting and the database cost from ${systemMonthly} a month, plus your domain and Stripe&apos;s fee on each payment. We list <Link href="/services/training-business-websites#running-costs">each monthly bill for a booking system</Link>. Ongoing care is optional: our Website Care &amp; SEO Plan, from {carePlan}, covers maintenance, fixes and support, with hosting included if you want it.</p>
+    <p>AHA, Red Cross and HSI cards still come from the certifying body. A custom system can keep each card&apos;s number and expiry date, and issue certificates for your own courses.</p>
     <p>The questions to settle before a build are the same as for software: how your current students, upcoming classes and past certificates move across, who does that work, and what happens when you want a change later.</p>
 
     <h2 id="before-you-sign">What to ask before you sign</h2>
@@ -396,11 +400,11 @@ export default function Page() {
       <li><strong>Can I export everything?</strong> Students, classes, payments, attendance and certificates, as spreadsheets.</li>
       <li><strong>Whose name are the accounts in?</strong> The payment account and the database should be yours.</li>
       <li><strong>How do I get my data back if I leave?</strong> Ask for the export format and how long you have to download it after the contract ends.</li>
-      <li><strong>Who can change it, and how fast?</strong> A vendor&apos;s roadmap is theirs. A custom system changes when you ask.</li>
+      <li><strong>Who can change it, and how fast?</strong> A vendor decides what it builds next. With a custom system, ask who makes changes, what they cost and how long a small one takes.</li>
       <li><strong>What uptime do you commit to in writing?</strong> Ask what happens, and what you get back, if the system is down during registration week.</li>
       <li><strong>How fast does support answer?</strong> Get response times for urgent and routine problems, and the hours support is open.</li>
       <li><strong>Who moves our current students and upcoming classes in?</strong> Ask who does it, what it costs and how you check nobody is missing.</li>
-      <li><strong>Can AI assistants such as ChatGPT open our class pages?</strong> We read the robots.txt file, a site&apos;s rules for bots, of the eight tools on 23 December 2026. Seven were readable, and none of those blocks the main AI crawlers. Your own booking page may sit at another address, so ask the vendor to check yours.</li>
+      <li><strong>Can AI assistants such as ChatGPT open our class pages?</strong> On 27 December 2026 we read the robots.txt file, a site&apos;s rules for bots, on all eight vendors&apos; own websites. None of them blocks GPTBot, OAI-SearchBot, ClaudeBot or PerplexityBot. Your own booking page may sit at another address, so ask the vendor to check yours.</li>
     </ol>
 
     <h2>We hope this guide helps</h2>

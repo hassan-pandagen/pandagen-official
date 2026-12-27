@@ -115,10 +115,10 @@ export const SERVICE_OWNERSHIP: Record<string, ServiceOwnership> = {
   },
   "ai-seo": {
     heading: "What do you keep when AI SEO work ends?",
-    intro: "PandaCodeGen's monthly AI SEO work has an agreed scope and is optional. Ending the service does not remove the project files we created or turn off your website. Handover includes documentation and account control. Your proposal names which pages and changes are included in the monthly scope.",
+    intro: "Monthly AI SEO work with PandaCodeGen is optional. If you end it, the page changes stay on your website, the site keeps running, and you keep the files and reports we made. Your proposal names the pages and changes in the monthly scope.",
     answers: [
-      { q: "Do I keep the website changes if I stop monthly SEO work?", a: "Yes. PandaCodeGen's handover terms give you the project files we create, documentation and control of the production accounts, including while you use a care plan. Ending optional monthly work does not disable your website. Hosting and other provider costs need their own arrangements, and your written proposal defines which work the monthly service delivers.", sources: [company] },
-      { q: "Does adding FAQs or AI markup guarantee that AI will cite my website?", a: "No. Google's AI search guidance says special AI files or special structured data are not required. Useful, accessible pages with clear answers and accurate sources remain the foundation. Google and other AI systems decide which pages to use. PandaCodeGen can improve the pages and measure available visibility, but cannot promise citations or rankings.", sources: [{ label: "Google guidance for AI search features", href: "https://developers.google.com/search/docs/appearance/ai-features" }] },
+      { q: "Do I keep the website changes if I stop monthly SEO work?", a: "Yes. The changes stay on your website, and you keep the project files and documentation you've paid for. Hosting and other providers are separate bills that carry on. Your written proposal says what the monthly service delivers.", sources: [company] },
+      { q: "Does adding FAQs or AI markup guarantee that AI will cite my website?", a: "No. Google says structured data isn't required for its AI answers, and there's no special markup to add. What helps is a useful page with clear answers and accurate sources. Google and the other AI companies decide which pages to use, so we can improve yours and measure what shows, but we can't promise citations or rankings.", sources: [{ label: "Google's guide to AI features", href: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" }] },
     ],
   },
 };

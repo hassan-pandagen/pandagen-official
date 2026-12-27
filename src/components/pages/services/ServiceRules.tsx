@@ -5,7 +5,7 @@ import type { ServiceRulesContent } from "./service-data";
 
 /** What official rules ask of this kind of business, with the source beside each one (27 Dec 2026). */
 export default function ServiceRules({ rules }: { rules: ServiceRulesContent }) {
-  return <section id="rules" aria-labelledby="rules-title" className="px-6 py-8 md:px-10 md:py-20" style={{ backgroundColor: T.paperHi }}>
+  return <section id={rules.id ?? "rules"} aria-labelledby="rules-title" className="px-6 py-8 md:px-10 md:py-20" style={{ backgroundColor: T.paperHi }}>
     <div className="mx-auto max-w-[1250px]">
       <div className="grid gap-4 md:grid-cols-2 md:gap-12">
         <h2 id="rules-title" style={{ fontFamily: DISPLAY, fontSize: "clamp(2rem, 3.5vw, 3.5rem)", lineHeight: 1.15, color: T.ink, textWrap: "balance" }}><HeadingEmphasis text={rules.title} /></h2>

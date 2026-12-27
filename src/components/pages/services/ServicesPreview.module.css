@@ -67,6 +67,11 @@
 .review blockquote{font-size:clamp(1.4rem,1.7vw,2rem);line-height:1.35}
 @media(max-width:1050px){.heroGrid{grid-template-columns:minmax(0,1fr)}.heroCopy,.heroVisual{min-width:0}.heroVisual{left:0;width:100%;margin-top:0}}
 
+/* A project story told in two paragraphs (27 Dec 2026); same type as the single intro line. */
+.introParas{display:grid;gap:1em}
+.servicePage .introParas p{max-width:560px;font-size:17px;line-height:1.65;color:#5e5b55}
+@media(max-width:760px){.servicePage .introParas p{color:#3a3733;font-size:clamp(17px,1.3vw,20px)}}
+
 /* Running costs, inside the dark price section (3 Oct 2026). */
 .runCosts{display:grid;grid-template-columns:minmax(240px,.7fr) minmax(0,1.3fr);gap:clamp(30px,6vw,100px);border-top:1px solid rgba(235,233,228,.18);margin-top:54px;padding-top:34px}
 .runTitle{font-family:var(--display),Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2rem,3vw,3.2rem);line-height:.95;letter-spacing:-.015em;color:#ebe9e4;margin-top:12px}
@@ -293,6 +298,6 @@
   .changes tbody, .changes tr, .changes tbody th, .changes td { display: block; width: auto; }
   .changes tr { padding: 14px 0; border-bottom: 1px solid rgba(28, 25, 23, .14); }
   .changes tbody th, .changes td { padding: 3px 0; border: 0; }
-  .changes td { display: grid; grid-template-columns: 4.5rem 1fr; }
+  .changes td { display: grid; grid-template-columns: minmax(4.5rem, max-content) 1fr; column-gap: 12px; }
   .changes td::before { content: attr(data-label); font-weight: 650; }
 }

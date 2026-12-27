@@ -1750,12 +1750,12 @@ New pages:
 - /blog/quickbooks-api-integration. "quickbooks api" has 2,400 searches a month and "quickbooks integration" 720 (Google Keyword Planner, US, read 27 December). Prices and limits come from Intuit, Zapier and Synder; how our sync behaves comes from its code. It sits in the cost topic so its related articles are the booking and build-or-buy guides.
 - /services/website-accessibility. "ada compliant website design" has 390 searches a month and "website accessibility services" 90. The proof is our own testing of two sites we built, and the page says so. No price yet: the owner sets it.
 
-Facts: 39 dated entries added to spec-facts.json. Re-read the HHS and Justice Department dates by 10 February, along with what Intuit says about ChatGPT, Claude and its own beta tool, and the Intuit, Zapier and Synder prices by 25 February.
+Facts: 54 dated entries added to spec-facts.json. Re-read the HHS and Justice Department dates by 10 February, along with what Intuit says about ChatGPT, Claude and its own beta tool. By 25 February: the Intuit, Zapier and Synder prices, the Stripe, PayPal, Square and Donorbox fees, Google's AI setting and Cloudflare's bot settings.
 
 Wording was checked by a second reviewer, one page at a time. We kept "Medicare or Medicaid" because HHS counts all of Medicare, and kept the seven connection steps because people search for them.
 
 Later the same day the two new pages went through all six checkpoint checks, one check at a time, then a similarity check, a reasoning check and the question of whether each needs its own data. Both did:
-- [Health center home pages](datasets/health-center-homepage-axe-2026-12/README.md): 150 websites drawn at random from the government's list of health centers, 126 readable, 106 with at least one WCAG failure on the home page. It's on the accessibility page and linked from the medical page.
+- [Health center home pages](datasets/health-center-homepage-axe-2026-12/README.md): 150 websites drawn at random from the government's list of health centers, 126 readable, 106 with at least one WCAG failure on the home page. It's on the accessibility page in full, and in short form on the medical page, the nonprofit page and the accessibility statistics post.
 - [QuickBooks connection prices](datasets/quickbooks-integration-prices-2026-12/README.md): 96 companies that sell QuickBooks connections, 21 with a starting price, middle $3,000 ($2,250 without the five that are a seller's own estimate). It's in the QuickBooks guide.
 
 | Check | Accessibility page | QuickBooks guide |
@@ -1771,11 +1771,35 @@ Later the same day the two new pages went through all six checkpoint checks, one
 | Own data | Yes, made | Yes, made |
 | Final read, two rounds | Every fix that held up is in | Every fix that held up is in |
 
-The five older pages got a second read and a last check. Training says the ADA rule is about the course, but students have to book it first. Medical and nonprofit now name mobile apps and say some content is exempt. AI SEO gives the corrected November reading beside the August one and says impressions aren't visits or sales. The class registration post says we built the school's system, and that we can't say how much of the rise came from the website. None of the five needs its own data.
+The five older pages first got only a second read and a last check. The owner asked why they hadn't had every check. So on 27 and 28 December each one went through all six, one at a time, then similarity, reasoning, the question of its own data and a final read:
+
+| Check | Training | Medical | Nonprofit | AI SEO | Class registration post |
+|---|---|---|---|---|---|
+| Next question | Added what the system is, several locations, build time, help after launch and who sees student records | Added hosting, several clinics and support; shorter accessibility FAQ | Added the yearly cost, keeping WordPress and build time | Added checking it yourself, the monthly report and access | Added group bookings, free trials and monthly bills |
+| Dealbreakers | Stripe's fee, moving from other tools, card details, ownership | Care plan price, another company's booking tool, staff edits, ownership | Donor and volunteer details, donor database, care after the free days | Mentions on other websites, the first month, what you keep | Bills after a build, AHA and Red Cross cards |
+| Entities | Employers, moving a seat, renewals, Square and PayPal | Doctors, HIPAA-compliant design, patient portal | Redesign, WordPress, Sanity Studio, monthly gifts | GEO wording, Google's two kinds of AI answer | The names people use for the software, connections |
+| Fresh angle | Students paid for by workforce programs (WIOA) | Patient forms and PDFs under the HHS rule | What online giving costs in fees | Which AI bots can reach your site | AHA course updates for CPR schools, left until after January |
+| Answer paragraphs | Reworded | Five rewritten | Opening, cards and the HHS answer | Reworded | Five rewritten |
+| Fact check | 28 of 36 claims accepted | 34 of 44 | 31 of 40 | 32 of 40 | 57 of 70 |
+| Similarity | Overlaps the class post only | Small overlap | Small; look at redesign searches later | The $500 scope was said twice, one cut | Overlap with training is fine; repeats inside the post wait until after January |
+| Reasoning | Each claim tied to a result | Our results put beside accessibility and speed | The payments claim names the store behind it | Both readings of the sales figure explained | Generalisations cut |
+| Own data | Not needed | Not needed, shows the health center results | Yes, made | Not needed | Not needed |
+| Final read | 19 of 25 claims accepted | 20 of 26 | 30 of 38 | 24 of 30 | 22 of 27 |
+
+On the same final read the accessibility page had 36 of 45 claims accepted and the QuickBooks guide 32 of 40. Each claim it didn't accept was then fixed, or checked against the official page or our own records. The reviewer can't open either. It then read every line changed after that, 48 in all: AI SEO, training and medical were ready as they stood, and four small wording points on the other pages are fixed. We kept two lines it wanted softer: the $10,000 system price, which is the owner's wording, and that the HHS website rule covers health centers, because they receive HHS grants.
+
+What that work turned up:
+- [Nonprofit website prices](datasets/nonprofit-website-prices-2026-12/README.md): 114 companies read, 42 with a starting price for the build, middle about $2,600. Ours, $1,500 for up to 7 pages, is below it. The data went on the page now, not after the title test, because the page isn't in the test, sits at place 83 and has no clicks.
+- Build time for a booking system now comes from our own project: ten weeks for A Step Above Medical, from the first version of the home page to launch.
+- The CourseStorm row in the three-year table showed the plan price alone beside a total that included the fee per booking. The monthly column now has both.
+- The shared terms line on every service page now says hosting is the exception to accounts in the client's name, when it comes with the care plan.
+- On phones, some table labels touched the number beside them. Fixed in the shared style.
+
+Before that, the second read had already changed these: training says the ADA rule is about the course, but students have to book it first. Medical and nonprofit name mobile apps and say some content is exempt. The class registration post says we built the school's system, and that we can't say how much of the rise came from the website.
 
 Not taken from the review: a separate page for each data set's method, because each README covers it, and keeping the federal dates on one page only, because every copy reads the same entry in spec-facts.json.
 
-Checks on the final build: types, lint, 14 tests, claims, dates, all guards, release check on 191 addresses and the SEO check, all passed. axe at 390 and 1280 px on the homepage and every changed page: 0 problems. No page scrolls sideways.
+Checks on the final build: types, lint, 181 tests, claims, dates, all guards, release check and the SEO check on 191 addresses, all passed. axe at 390 and 1280 px on the homepage, every service page and the three posts (33 pages): 0 problems. No page scrolls sideways.
 
 Left alone: related cards on 62 older posts are out of date. Rebuilding them would change those pages during the January title test, so only four entries were edited by hand.
 

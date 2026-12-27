@@ -628,6 +628,6 @@ export function serviceOutputs(slug: string): readonly { label: string; detail: 
     { label: "Research and baseline", detail: "Ten buyer questions across one product or service area, up to five priority pages and two agreed AI-search surfaces." },
     { label: "One implemented improvement", detail: "One agreed page improvement or small technical task, verified with a revision round. New articles, larger integrations and a bigger backlog need a separate quote." },
     { label: "Report and review", detail: "A record of the change, observed visibility, measurement limits and the next priority, reviewed with you." },
-    { label: "The work you keep", detail: "You keep the project files and documentation we create. Ending optional monthly SEO does not remove the website changes; hosting and other provider services still need their own arrangements." },
+    { label: "The work you keep", detail: "You keep the files, reports and documentation we create, and the page changes stay if you stop. Hosting and other providers are separate bills." },
   ];
 }

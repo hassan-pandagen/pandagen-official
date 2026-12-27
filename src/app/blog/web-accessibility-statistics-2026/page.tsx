@@ -11,6 +11,7 @@ import { BlogAuthor, BlogHeader, BlogText } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { finding } from "@/data/research-facts";
+import { healthCenterCheck as centers } from "@/data/datasets";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-08-13",
-        modifiedTime: "2026-12-23",
+        modifiedTime: "2026-12-27",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/web-accessibility-statistics-2026")],
@@ -73,7 +74,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath("/blog/web-accessibility-statistics-2026"),
             datePublished: "2026-08-13",
-            dateModified: "2026-12-23",
+            dateModified: "2026-12-27",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -184,12 +185,13 @@ export default function WebAccessibilityStatistics2026Page() {
                                 <tr><th scope="row" className="p-4 align-top font-bold">Links with no text for a screen reader (empty links)</th><td className="p-4 align-top">46.3%</td><td className="p-4 align-top">Same scan</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Buttons with no name for a screen reader (empty buttons)</th><td className="p-4 align-top">30.6%</td><td className="p-4 align-top">Same scan</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">No page language set</th><td className="p-4 align-top">13.5%</td><td className="p-4 align-top">Same scan</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">US health center home pages that failed an automatic check</th><td className="p-4 align-top">{Math.round((centers.failed / centers.read) * 100)}% ({centers.failed} of {centers.read})</td><td className="p-4 align-top">Our own random sample, December 27, 2026</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">US federal cases filed under &quot;ADA-Other&quot;</th><td className="p-4 align-top">9,718 (9,030 the year before)</td><td className="p-4 align-top">12 months to September 30, 2025. Covers far more than websites</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Everything except the last row is from <a href="https://webaim.org/projects/million/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WebAIM&apos;s 2026 report</a>, which was last updated on March 30, 2026. The court figure is from the <a href="https://www.uscourts.gov/data-news/data-tables/2025/09/30/judicial-business/c-2" target="_blank" rel="noopener noreferrer" className="text-cognac underline">federal courts&apos; Table C-2</a>. WCAG stands for Web Content Accessibility Guidelines, the standard most rules refer to.
+                        Everything except the last two rows is from <a href="https://webaim.org/projects/million/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">WebAIM&apos;s 2026 report</a>, which was last updated on March 30, 2026. The health center figure comes from <a href="#health-centers" className="text-cognac underline">our own check</a>. The court figure is from the <a href="https://www.uscourts.gov/data-news/data-tables/2025/09/30/judicial-business/c-2" target="_blank" rel="noopener noreferrer" className="text-cognac underline">federal courts&apos; Table C-2</a>. WCAG stands for Web Content Accessibility Guidelines, the standard most rules refer to.
                     </BlogText>
                     <BlogText>
                         <strong>To quote the main figure accurately:</strong> &quot;95.9% of the top one million home pages had automatically detectable WCAG 2 failures in February 2026, according to WebAIM.&quot; Don&apos;t shorten it to &quot;96% of websites are inaccessible&quot;. The scan didn&apos;t cover whole websites, and it didn&apos;t include people.
@@ -244,9 +246,25 @@ export default function WebAccessibilityStatistics2026Page() {
                         So the number can&apos;t tell you your own risk. Run the checks below, fix what you find, note the dates and ask a lawyer. Private companies publish other counts using their own methods, so check what each one counts before you repeat it.
                     </BlogText>
 
+                    <BlogHeader id="health-centers">What we found on {centers.read} US health center websites</BlogHeader>
+                    <BlogText>
+                        {centers.failed} of the {centers.read} health center home pages we could read ({Math.round((centers.failed / centers.read) * 100)}%) failed at least one WCAG 2.1 test. On December 27, 2026 we drew {centers.drawn} US health centers at random from the public list kept by HRSA, the federal agency that funds them, and ran axe-core, a free testing tool, on their home pages. The other {centers.drawn - centers.read} gave an error, had an address that no longer works, wouldn&apos;t open or asked for a login. The three most common failures were:
+                    </BlogText>
+                    <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
+                        <li>Text with too little contrast, on {centers.contrast} pages.</li>
+                        <li>Links with no name for a screen reader, on {centers.links}.</li>
+                        <li>Pictures with no description, on {centers.pictures}.</li>
+                    </ul>
+                    <BlogText>
+                        Having an accessibility plug-in didn&apos;t prevent it. {centers.plugin} pages loaded one, and {centers.pluginFailed} of those still failed before anyone opened its menu. That&apos;s a small group. We checked home pages only, and an automatic check finds only part of the problems.
+                    </BlogText>
+                    <BlogText>
+                        This figure isn&apos;t comparable with WebAIM&apos;s 95.9%, because the tools use different rules and the samples are different kinds of website. These centers receive federal health grants, so a federal website rule covers them, with dates in May 2027 and May 2028. The <Link href="/services/website-accessibility#health-center-check" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">full results, the method and the dates</Link> are on our accessibility page.
+                    </BlogText>
+
                     <BlogHeader id="our-site">What we found on our own site</BlogHeader>
                     <BlogText>
-                        We scan our own website with axe-core, a free testing tool. A few shared styles caused most of the problems in August.
+                        We scan our own website with the same tool. A few shared styles caused most of the problems in August.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
@@ -264,7 +282,7 @@ export default function WebAccessibilityStatistics2026Page() {
                         A clean result in August didn&apos;t stay clean. New pages and a new design brought new problems, so scan again after every big change. We corrected the December ones the same day, and a second scan of those eight pages found none.
                     </BlogText>
                     <BlogText>
-                        Our count can&apos;t be compared with WebAIM&apos;s, because the two tools use different rules. The useful lesson is that hundreds of errors can come from two or three decisions, so find the shared style first.
+                        Like the health center figure, our own count can&apos;t be compared with WebAIM&apos;s. Hundreds of errors can come from two or three decisions, so find the shared style first.
                     </BlogText>
 
                     <BlogHeader id="check">How to check your own website</BlogHeader>

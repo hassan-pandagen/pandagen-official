@@ -1247,7 +1247,7 @@ export const blogPosts: BlogPost[] = [
     role: "Lead Engineer",
     featured: false,
     illustrationType: 'traffic',
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-27",
     faqs: [
       { question: "What percentage of websites are accessible?", answer: "No scan can tell you. In February 2026, 95.9% of the top one million home pages had at least one failure that software could detect. The other 4.1% aren't proven accessible, because automated tools miss many problems and the scan covered home pages only." },
       { question: "Is web accessibility getting better or worse?", answer: "It got worse in 2026. The share of home pages with detected failures rose from 94.8% to 95.9%, after six years of small improvements. The average number of errors rose from 51 to 56.1 a page." },
