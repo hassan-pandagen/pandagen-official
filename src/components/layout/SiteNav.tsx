@@ -58,6 +58,7 @@ const buying = [
   { name: "WordPress migration", href: "/services/wordpress-migration" },
   { name: "Website redesign", href: "/services/website-redesign" },
   { name: "Website maintenance", href: "/services/website-maintenance" },
+  { name: "Website accessibility", href: "/services/website-accessibility" },
   { name: "Next.js development", href: "/services/nextjs-development" },
   { name: "Online stores", href: "/services/ecommerce" },
   { name: "Custom software", href: "/services/custom-engineering" },

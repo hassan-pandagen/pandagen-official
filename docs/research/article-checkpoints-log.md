@@ -1721,3 +1721,41 @@ After the fixes: 0 axe problems on 189 pages, and 48 full keyboard walks (24 pag
 Open:
 - A person using a screen reader (NVDA and VoiceOver) still has to go through the main pages and forms.
 - Repeat axe on the live site after the deploy.
+
+## 27 December 2026: booking schools, clinics, AI sales and QuickBooks
+
+Owner's go: strengthen the training-school topic, accessibility for clinics and health nonprofits, and the AI SEO page, using what the government has ordered. We checked first which topics already had a page.
+
+Google, 29 November to 26 December, before any of this:
+
+| Page | Views | Place |
+|---|---|---|
+| /blog/class-registration-software-vs-custom-booking-system | 3,629 | 25 |
+| /services/medical-website-design | 244 | 74 |
+| /services/nonprofit-website-design | 232 | 83 |
+| /services/training-business-websites | 96 | 71 |
+| /services/ai-seo | 36 | 21 |
+
+No page showed for any QuickBooks search.
+
+Added to pages we had (titles and H1s unchanged):
+- Training: a section on the rules that apply to a school's website and records (ADA, HHS, OSHA, driver training, EPA, California), each row linked to its official text.
+- Medical: a section on the 2027 accessibility dates, and a shorter FAQ.
+- Nonprofit: one FAQ on the same dates, which says money passed on by a state counts too (45 CFR 84.10).
+- AI SEO: the recorded sales now sit under the intro. The Google Ads comparison came off, because a later reading changed that figure.
+- Class registration post: the 7 to 37 bookings line, with the ads note, near the top; the two CPR tools named beside their prices; one short paragraph on compliance.
+- Links to the new guide from the build-vs-buy, class registration and online booking posts.
+
+New pages:
+- /blog/quickbooks-api-integration. "quickbooks api" has 2,400 searches a month and "quickbooks integration" 720 (Google Keyword Planner, US, read 27 December). Prices and limits come from Intuit, Zapier and Synder; how our sync behaves comes from its code. It sits in the cost topic so its related articles are the booking and build-or-buy guides.
+- /services/website-accessibility. "ada compliant website design" has 390 searches a month and "website accessibility services" 90. The proof is our own testing of two sites we built, and the page says so. No price yet: the owner sets it.
+
+Facts: 33 dated entries added to spec-facts.json. Re-read the HHS and Justice Department dates by 10 February, and the Intuit, Zapier and Synder prices by 25 February.
+
+Wording was checked by a second reviewer, one page at a time. We kept "Medicare or Medicaid" because HHS counts all of Medicare, and kept the seven connection steps because people search for them.
+
+Checks on the final build: types, lint, 14 tests, claims, dates, all guards, release check on 191 addresses and the SEO check, all passed. axe at 390 and 1280 px on the homepage and every changed page: 0 problems. No page scrolls sideways.
+
+Left alone: related cards on 62 older posts are out of date. Rebuilding them would change those pages during the January title test, so only four entries were edited by hand.
+
+Check back 6 January (crawled yet?), 27 January and 10 February. If the accessibility page has no views or enquiries by mid-March, rethink it.

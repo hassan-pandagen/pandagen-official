@@ -32,7 +32,7 @@ export default function SystemProof() {
         </div>
         <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
           <div className="min-w-0">
-            <Link href="/work/a-step-above-medical" className={`${styles.preview} block border border-[rgba(28,25,23,0.16)] p-2 md:p-3`} style={{ backgroundColor: T.paperHi }} aria-label="Explore the A Step Above Medical case study">
+            <Link href="/work/a-step-above-medical" className={`${styles.preview} block border border-[rgba(28,25,23,0.16)] p-2 md:p-3`} style={{ backgroundColor: T.paperHi }}>
               <div className="mb-2 flex flex-wrap items-center justify-between gap-2 px-2 py-2 text-xs uppercase tracking-[0.12em]" style={{ fontFamily: UI }}>
                 <span>A Step Above Medical</span><span className="flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-emerald-700" />Live client project</span>
               </div>

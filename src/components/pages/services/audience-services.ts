@@ -29,6 +29,58 @@ const vercelBaaPrice = spec("vercel-hipaa-baa-price");
 const supabaseHipaaPlan = spec("supabase-hipaa-plan");
 const awsBaa = spec("aws-hipaa-baa");
 
+// 27 Dec 2026, owner: use what the government has ordered. Every date and number below is read
+// from spec-facts.json, which holds the official text it came from. Summary only, never legal advice.
+const hhsLarge = spec("hhs-web-date-15-plus");
+const hhsSmall = spec("hhs-web-date-under-15");
+const hhsRule = { label: "HHS rule, 11 May 2026", href: hhsLarge.source };
+const dojWeb = spec("doj-web-guidance");
+const renovator = spec("epa-renovator-notice");
+const [schoolYears, transcripts] = spec("california-school-records").value.split(", and ");
+
+const medicalRules: ServicePreview["rules"] = {
+  title: "Does the 2027 accessibility deadline apply to your practice?",
+  intro: `If you take Medicare or Medicaid, it does. The US health department (HHS) counts both as federal money and estimates that ${spec("hhs-funded-doctors").value} receive it. Your website then has to meet WCAG 2.1 AA, and so does a booking page or patient portal that another company runs for you.`,
+  rows: [
+    { title: "15 or more employees", body: `Your date is ${hhsLarge.value}. Start with the pages patients need to get care: booking, intake forms, the portal login and your contact details.`, sources: [hhsRule, { label: "HHS on Medicare Part B, May 2024", href: spec("hhs-medicare-part-b").source }] },
+    { title: "Fewer than 15 employees", body: `Your date is ${hhsSmall.value}. HHS moved only the website dates. The duty to serve patients with disabilities already applies.`, sources: [hhsRule] },
+    { title: "Public clinics and health departments", body: `If your clinic is part of a state, city or county government, a Justice Department rule applies as well: ${spec("doj-web-date-50k").value} where the population is 50,000 or more, and ${spec("doj-web-date-smaller").value} for smaller governments and special districts.`, sources: [{ label: "Justice Department rule, April 2026", href: spec("doj-web-date-50k").source }] },
+    { title: "Practices with no federal money", body: "There's no set date. The ADA still applies to medical offices, and the Justice Department points to WCAG as helpful guidance.", sources: [{ label: "Justice Department web guidance", href: dojWeb.source }] },
+  ],
+  note: `We read these on the official texts in ${asOf("hhs-web-date-15-plus")}. Some content is exempt and HHS may still change its rule, so check your own case with a lawyer. We build to WCAG 2.2 AA, which covers 2.1 AA.`,
+  link: { label: "How we test and fix a website for accessibility", href: "/services/website-accessibility" },
+};
+
+const trainingRules: ServicePreview["rules"] = {
+  title: "Which rules apply to a training school's website and records?",
+  intro: "It depends on what you teach, who pays you and which state you're in. These rules cover some common course types. Tell us which apply to you, and your quote lists the records, reminders and exports to match.",
+  rows: [
+    { title: "Courses for a license or certificate", body: "Under the ADA, a private school that runs courses for a license, certification or trade has to offer them in an accessible place and manner, or arrange an accessible alternative. We build booking pages that work with a keyboard and a screen reader, and can add a line telling students how to ask for help.", sources: [{ label: "28 CFR 36.309", href: spec("ada-courses-rule").source }] },
+    { title: "Schools that receive federal health money", body: `If your school gets money from the US health department (HHS), such as a grant, your website and booking pages have to meet WCAG 2.1 AA by ${hhsLarge.value}, or by ${hhsSmall.value} with fewer than 15 employees. That includes booking tools you rent. We build to WCAG 2.2 AA, which covers 2.1 AA.`, sources: [hhsRule] },
+    { title: "Bloodborne pathogens classes", body: `OSHA has employers keep each class's date and content, the trainer's name and qualifications, and the name and job title of everyone who attended, for ${spec("osha-bloodborne-training-records").value}. We can build the portal to export that list for each employer who books.`, sources: [{ label: "29 CFR 1910.1030(h)(2)", href: spec("osha-bloodborne-training-records").source }] },
+    { title: "Truck and bus driver (CDL) schools", body: `When a driver finishes entry-level training, the school reports it to the federal Training Provider Registry ${spec("fmcsa-training-report").value}, and keeps its records for ${spec("fmcsa-training-records").value}. We can have the portal list each finished driver until someone marks the report as sent.`, sources: [{ label: "49 CFR 380.717", href: spec("fmcsa-training-report").source }, { label: "49 CFR 380.725", href: spec("fmcsa-training-records").source }] },
+    { title: "Lead-safe renovation (RRP) courses", body: `The EPA has the training provider send notice ${renovator.value.replace("a class and no", "a class, then a student list with certificate numbers, test scores and photos no")}. Some states run this program themselves. We can add a reminder for both dates and prepare the list.`, sources: [{ label: "40 CFR 745.225", href: renovator.source }] },
+    { title: "State-licensed schools", body: `Each state sets its own rules. In California, for example, approved schools keep student records for ${schoolYears} and ${transcripts.replace("permanently", "for good")}. Some programs that cost $2,500 or less, with no state or federal student aid, are exempt. Ask the state before you assume yours is. We can keep past students searchable and ready to export.`, sources: [{ label: "California records rule", href: spec("california-school-records").source }, { label: "California exemptions (PDF)", href: spec("california-school-exemption").source }] },
+  ],
+  note: `We read each rule on the official text in ${asOf("ada-courses-rule")}. This is a summary, not legal advice, so check your own case with the agency or a lawyer.`,
+  link: { label: "How we test and fix a website for accessibility", href: "/services/website-accessibility" },
+};
+
+// The accessibility page keeps to five short answers; the detail for practices stays on the medical page.
+const accessibilityRules: ServicePreview["rules"] = {
+  title: "What do the rules ask of your website?",
+  intro: "It depends on who funds you and who your visitors are. Find the line that fits, then read the official page beside it.",
+  rows: [
+    { title: "You receive federal health money", body: `The US health department (HHS) counts Medicare and Medicaid as well as grants. Your website has to meet WCAG 2.1 AA by ${hhsLarge.value} if you have 15 or more employees, or by ${hhsSmall.value} with fewer.`, sources: [hhsRule] },
+    { title: "You're a state or local government", body: `The date is ${spec("doj-web-date-50k").value} where the population is 50,000 or more, and ${spec("doj-web-date-smaller").value} for smaller governments and special districts. The standard is WCAG 2.1 AA here too.`, sources: [{ label: "Justice Department rule, April 2026", href: spec("doj-web-date-50k").source }] },
+    { title: "You're any other business open to the public", body: "There's no set date and no detailed technical standard, but the ADA still covers what you offer online. The Justice Department points to WCAG as helpful guidance.", sources: [{ label: "Justice Department web guidance", href: dojWeb.source }] },
+    { title: "Another company runs your booking page or portal", body: "The HHS rule covers those tools as well. Ask the company for its accessibility conformance report. It's the document that explains how a product meets the federal accessibility standards. Get any promise to fix something in writing.", sources: [hhsRule, { label: "Section508.gov on these reports", href: spec("accessibility-conformance-report").source }] },
+    { title: "Someone offers a certificate or an instant fix", body: `There are no ADA certification offices. In April 2025 the Federal Trade Commission approved a final ${spec("ftc-accessibility-order").value} order against a company that said its plug-in could make any website meet WCAG.`, sources: [{ label: "Northeast ADA Center", href: spec("ada-certification").source }, { label: "Federal Trade Commission, April 2025", href: spec("ftc-accessibility-order").source }] },
+  ],
+  note: `We read these on the official pages in ${asOf("hhs-web-date-15-plus")}. This is a summary, not legal advice. HHS may still change its rule, so check your own case with a lawyer.`,
+  link: { label: "See the dates explained for medical practices", href: "/services/medical-website-design#rules" },
+};
+
 const stackCosts: ServicePreview["costs"] = {
   title: "What the stack costs to run.",
   lines: [
@@ -132,6 +184,7 @@ export const audienceServices: ServicePreview[] = [
     // 14 Nov 2026: linked both ways with the training-business page (Imran's brief).
     relatedService: { name: "Training business websites and booking systems", href: "/services/training-business-websites" },
     costs: stackCosts,
+    rules: medicalRules,
   },
   // 14 Nov 2026, Imran's brief: a page for training providers, with A Step Above Medical as
   // the example. The medical page targets practices and clinics; this one targets class-based
@@ -180,6 +233,7 @@ export const audienceServices: ServicePreview[] = [
     scopeNotes: [["Included work", "Your proposal lists the pages, booking rules, portal screens and integrations. Tell us about the manual steps you want to remove. We can include a small feature or automation that fits the build."], ["Your accounts", "Domain, database, payment and accounting accounts in your name."], ["Your team", "Written instructions and a live walkthrough of the staff tasks."]],
     relatedService: { name: "Medical websites for practices and clinics", href: "/services/medical-website-design" },
     costs: stackCosts,
+    rules: trainingRules,
   },
   {
     // 14 Dec 2026: new page for "website maintenance services" and "website maintenance plans"
@@ -432,17 +486,82 @@ export const audienceServices: ServicePreview[] = [
     scopeNotes: [["Included work", "Pages, editor, forms and handover listed in the quote."], ["Your accounts", "Domain, hosting and editor accounts in the organization's name."], ["Your team", "Written instructions and a live walkthrough for staff and volunteers."]],
     relatedService: { name: "Small business website design", href: "/services/small-business-website-design" },
   },
+  {
+    // 27 Dec 2026, owner: accessibility testing and fixes, aimed first at clinics and health nonprofits.
+    // Proof is the 15 Dec 2026 test logs of A Step Above Medical and Ladies 4 Jesus, run again on the live
+    // sites on 27 Dec (Lighthouse 13.8.0, phone view, visitor tracking blocked): 14 and 6 pages, all 100.
+    // Never write "audited", "WCAG conformant" or "ADA compliant": this is our own testing.
+    slug: "website-accessibility", name: "Website accessibility", category: "Website accessibility services",
+    title: "Website accessibility services.", accent: "We test your site, then fix it.",
+    lead: "Some of your patients, clients or donors get around your website with a keyboard, a screen reader or larger text. We test the pages they need, such as booking, contact and forms. You get a written list of what stops them, and we fix it on the site you already have. We work to WCAG 2.2 AA, which covers the 2.1 AA level in the federal rules.",
+    image: "/work/a-step-above-medical-contact-keyboard.webp", imageAlt: "A Step Above Medical contact form with a blue outline around the Your name field, reached with the keyboard", imageCaption: "Client project / A Step Above Medical / Contact form used by keyboard",
+    problemTitle: "What stops people using your website?", problemIntro: "An automated scan catches part of this. We check the rest by hand, on the pages people can't do without.",
+    checks: [
+      ["The keyboard gets lost", "A menu, date picker or upload button that only works with a mouse, or an outline that disappears behind the header."],
+      ["The text is hard to read", "Pale grey words, white text on a light brand color, or a page that breaks when someone zooms in."],
+      ["The screen reader can't explain it", "Form fields with no name, pictures with no description, and links that only say “click here”."],
+      ["The form won't say what's wrong", "A box turns red, with nothing to say which answer needs fixing or how."],
+    ],
+    detailsTitle: "What the accessibility work includes.", detailsIntro: "You can buy the test on its own. If another tester has already sent you a report, we can start with the fixes.",
+    details: [
+      ["Pages chosen with you", "We start with contact, booking, intake and donation forms, and the pages that lead to them."],
+      ["Testing by machine and by hand", "We run two automated checkers, Lighthouse and axe. Then we do the same tasks with only a keyboard, with the page zoomed to 200% and 400%, and with a screen reader reading it out."],
+      ["A written list of problems", "Each one names the page, what happens, the WCAG rule and the fix. Anything that blocks a booking or a form goes first. The list is yours, so another developer can work from it."],
+      ["Fixes on the site you have", "We change the code, colors, headings, labels and forms. You approve a new brand color before it goes live. If your platform won't let us change something, the list says so. If a rebuild would cost less than the fixes, we show you both prices."],
+      ["Pictures and PDFs", "We write the missing picture descriptions on the pages we agreed. We also list the PDF forms people still have to fill in, and quote for turning them into web forms."],
+      ["A second test", "We repeat the same tests after the fixes and give you both sets of results. If you want an accessibility statement on the site, we draft it from those results. It says what's still open and how to ask for help."],
+    ],
+    workTitle: "What a score of 99 didn't show.", workIntro: "We built A Step Above Medical's website, and its pages scored 99 or 100 out of 100 on the automated check. Then we used the forms by hand. Moving back up with the keyboard hid the name and email fields behind the menu bar, and the screen reader said “asterisk” where it should have said “required”. We fixed both.",
+    workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-booking-keyboard.webp", workAlt: "A Step Above Medical class booking form with a blue outline around the Email address field, reached with the keyboard", workHref: "/work/a-step-above-medical",
+    workDescription: "A medical training school that takes bookings and payments online. We tested its contact and booking forms with a keyboard, zoom and a screen reader.", workCaveat: "Independent client. Our own testing, not an outside audit.",
+    secondWork: { name: "Ladies 4 Jesus", image: "/work/ladies-4-jesus-upload-keyboard.webp", alt: "Ladies 4 Jesus story form with a pink outline around the video upload, reached with the keyboard", href: "/work/ladies-4-jesus", description: "A community site where visitors send in stories, photos and videos. We darkened its buttons and grey text, and made the upload buttons work with a keyboard.", caveat: "Independent client. Our own testing, not an outside audit." },
+    changes: { title: "What we found on two client sites, and what changed.", note: "We built both sites, so this is us checking our own work, not an outside audit. Automated scores are Google Lighthouse 13.8.0 accessibility checks in phone view, out of 100, on the live sites: before on 15 December 2026, after on 27 December 2026. A machine can check only part of WCAG, and a later test can still find something new.", rows: [
+      ["Contact form, A Step Above Medical", "Moving back up with the keyboard hid the name and email fields behind the menu bar", "Both stay in view on the way back up"],
+      ["Required fields, A Step Above Medical", "Read out as “asterisk” by the screen reader", "The star is hidden from screen readers, and the field itself is marked as required"],
+      ["Buttons, Ladies 4 Jesus", "White on pink at 2.86 to 1; WCAG AA asks for 4.5 to 1", "5.57 to 1"],
+      ["Photo and video uploads, Ladies 4 Jesus", "A keyboard couldn't reach them", "Reached with the Tab key, with a clear outline"],
+      ["Automated score, A Step Above Medical", "99 or 100 on 12 pages", "100 on 14 pages, including the booking form"],
+      ["Automated score, Ladies 4 Jesus", "93 to 96 on six pages", "100 on the same six pages"],
+    ] },
+    rules: accessibilityRules,
+    pathTitle: "", paths: [],
+    process: { label: "04 / From first look to second test", title: "You see the list before we change anything.", intro: "Hassan or Imran reads what you send and replies in writing, usually within one business day. You approve the pages, the list and the price before each part starts." },
+    steps: [
+      ["Send us your website", "Tell us which pages people rely on, who runs your booking page, and whether you receive federal health money or work under a public contract. Add any accessibility report you already have."],
+      ["Read the free written check", "We look at your main pages and tell you what we'd test first, and whether you need us at all."],
+      ["Approve the test, then the fixes", "You get a fixed price and dates for the test. Once you've read the list, you get the same for the fixes."],
+      ["Compare the two results", "We make the changes, repeat the same tests and give you the before and after."],
+    ],
+    priceTitle: "How much does accessibility testing cost?", price: "Free written quote",
+    priceCopy: "The price depends on how many page layouts, forms and PDFs need testing. Tell us which pages people rely on and we'll send a fixed price for the test. The fixes get their own fixed price once the list is written. Both quotes give dates, so you can check them against your deadline.",
+    faqTitle: "Website accessibility questions: cost, deadlines and proof.", faqIntro: "Your pages, forms and dates go in the written quote.",
+    scopeNotes: [["Included work", "The test, the written list, the fixes you approve and a second test."], ["Quoted separately", "PDF repairs, video captions, new design work and tools another company runs."], ["Your accounts", "The site, hosting and domain stay in your name."]],
+    relatedService: { name: "Medical website design", href: "/services/medical-website-design" },
+  },
 ];
 
 const delivery = (label: string) => fact(label).replace(/\.$/, "");
 
 export const audienceServiceFaqs: Record<string, [string, string][]> = {
+  "website-accessibility": [
+    ["How much do website accessibility services cost?", "It depends on how many page layouts, forms and PDFs need testing. We start with a free written check, then send a fixed price for the test. Once you've read the list of problems, you get a fixed price for the fixes."],
+    ["Can you make our website ADA compliant?", "We can test it and fix what gets in people's way. Nobody can certify it, because there are no ADA certification offices. We work to WCAG 2.2 AA, and WCAG is one of the standards the Justice Department points businesses to. You get the results in writing, so your lawyer can say where you stand."],
+    ["Is there a deadline for our website?", `There is if the US health department (HHS) funds you, including through Medicare or Medicaid: ${hhsLarge.value} with 15 or more employees, and ${hhsSmall.value} with fewer. State and local governments have ${spec("doj-web-date-50k").value} or ${spec("doj-web-date-smaller").value}, depending on population. Other businesses have no set date, but the ADA still applies to them.`],
+    ["Isn't a good automated score enough?", "No. The Justice Department says a clean report from a checker doesn't necessarily mean everything is accessible. On A Step Above Medical, a site we built ourselves, every page we tested scored 99 or 100. We still found two problems by using the forms with a keyboard and a screen reader."],
+    ["Will an accessibility plug-in or overlay fix our site?", "Don't rely on one. A plug-in changes the page in the visitor's browser and leaves your own code as it was. We fix the page itself: the code, colors, labels and headings."],
+    ["Should we ask for WCAG 2.1 or 2.2?", "Ask for 2.2 AA. The federal rules name 2.1 AA, and a page that meets 2.2 also meets 2.1, according to W3C, which writes the standard."],
+    ["Another company built our site. Can you still fix it?", "Yes. We work on WordPress, Shopify, Wix, Squarespace, Webflow and custom sites, and we fix what each platform lets us change. A booking page or patient portal that another company runs is theirs to fix, so we write up what we find and you send it to them."],
+    ["Is this an official audit?", "No. The people who fix your site do the testing. If a funder, an insurer or a court wants an independent audit, hire an outside tester for that part and send us the report. We'll quote the fixes from it."],
+    ["Will the site stay accessible after you finish?", "It can slip. A new picture without a description or a new pop-up can bring a problem back. Your team gets a short checklist for new pages, and we can test the site again when something big changes."],
+    ["What if you don't deliver?", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
+  ],
   "nonprofit-website-design": [
     ["How much does a nonprofit website cost?", `Our published prices start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Those are the prices before the nonprofit rate. Nonprofits get a reduced rate, and it shows as its own line in the written quote, fixed before work starts. We take your word that you're a nonprofit and don't ask for paperwork.`],
     ["What happens when the volunteer who runs the site leaves?", "You keep the written instructions, and we run the editor walkthrough again for whoever takes over. Nonprofits get that extra training at no charge when it's practical."],
     ["Can the website take online donations?", "Yes. We add online giving through a provider such as Stripe, Square, PayPal or Donorbox. We've built Stripe, Square and PayPal payments before, and a donation form uses the same setup. The provider's processing fees are paid to the provider, and your quote names them."],
     ["Can staff and volunteers update the site themselves?", "Yes. We set up the editor for the tasks your team will do, such as posting news, events and stories, show them in a live walkthrough and leave written instructions."],
     ["Will the site be accessible?", "Every build targets WCAG 2.2 AA. We check with automated tools, a keyboard and a screen reader before launch."],
+    ["Does the 2027 accessibility deadline apply to our nonprofit?", `It does if you receive money from the US Department of Health and Human Services (HHS), ${spec("hhs-recipient-pass-through").value}, including Medicaid payments. Your website then has to meet WCAG 2.1 AA by ${hhsLarge.value}, or by ${hhsSmall.value} with fewer than 15 employees, and that includes tools another company runs for you. We build to WCAG 2.2 AA, which covers 2.1 AA. Check your grant agreements for HHS as the source. If it isn't there, that date may not be yours, but the ADA or another funder's terms may still apply, so ask a lawyer.`],
     ["Do you respond to RFPs?", "Yes. Send the RFP and we reply with a table that answers each requirement, a fixed price and the names of the people who'd do the work."],
     ["Which nonprofits have you worked with?", "We rebuilt the Ladies 4 Jesus website. Its owner can now publish devotionals and stories, review submissions and decide what goes live without waiting for a developer."],
   ],
@@ -527,7 +646,7 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["What does a medical website cost to run each month?", `On our usual stack, Vercel Pro hosting is ${vercelPro.value} and Sanity's Free plan is ${sanityFree.value} for most small teams. We add Supabase Pro, ${supabasePro.value}, only when you need logins or records. Prices as of ${asOf("vercel-pro-price")}. On our maintenance or SEO package, hosting is included if you want it.`],
     ["How long does a medical website take?", `Starter builds take ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. Your accepted written terms give the dates for your project.`],
     // 3 Dec 2026, owner: every build targets WCAG 2.2 AA (automated plus keyboard and screen-reader checks).
-    ["Is the website accessible (WCAG and ADA)?", "We build to WCAG 2.2 level AA, the current W3C standard. We run automated checks, then test the key pages with a keyboard and a screen reader. There's no official ADA certification for websites, so we don't promise one."],
+    ["Is the website accessible (WCAG and ADA)?", `We build to WCAG 2.2 level AA, the current W3C standard. We run automated checks, then test the key pages with a keyboard and a screen reader. If you take Medicare or Medicaid, you also have a federal date to meet: ${hhsLarge.value}, or ${hhsSmall.value} with fewer than 15 employees. There's no official ADA certification for websites, so we don't promise one.`],
     ["Can you set up Google Business Profile and local pages for each location?", "Yes, when it's in your scope; the proposal lists and prices the profile work. We set up or improve the Google Business Profile for each location, with the right categories, hours, address and phone, and build a matching location page with MedicalClinic structured data. Your proposal lists the locations. Nobody can guarantee a ranking."],
   ],
   "training-business-websites": [

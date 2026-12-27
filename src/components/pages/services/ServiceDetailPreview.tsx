@@ -8,6 +8,9 @@ import AsamServiceEvidence from "./AsamServiceEvidence";
 import ServicePackage from "./ServicePackage";
 import ServiceSearchFoundations from "./ServiceSearchFoundations";
 import ServiceHeroActions from "./ServiceHeroActions";
+import ServiceRules from "./ServiceRules";
+import { aiOrders, aiRevenue, usd, window_ } from "@/data/ai-referral-facts";
+import { spec } from "@/data/spec-facts";
 import ServicePreviewEnlarge from "./ServicePreviewEnlarge";
 import { CmsPreviewLegend, CmsPreviewMarkers } from "./CmsPreviewAnnotations";
 import annotations from "./CmsPreviewAnnotations.module.css";
@@ -38,13 +41,13 @@ const TOPIC: Record<string, string> = {
   wordpress: "WordPress website", "custom-engineering": "Custom software", "ai-automation": "AI automation", ecommerce: "Online store", shopify: "Shopify store", woocommerce: "WooCommerce store",
   wix: "Wix website", squarespace: "Squarespace website", webflow: "Webflow website", gohighlevel: "GoHighLevel website",
   "ai-seo": "AI SEO", "cms-development": "CMS", "backend-development": "Backend", "small-business-website-design": "Small business website",
-  "medical-website-design": "Medical website", "training-business-websites": "Class booking system", "website-maintenance": "Website maintenance", "website-redesign": "Website redesign", "nextjs-development": "Next.js", "nonprofit-website-design": "Nonprofit website", "landing-page-design": "Landing page",
+  "medical-website-design": "Medical website", "training-business-websites": "Class booking system", "website-maintenance": "Website maintenance", "website-redesign": "Website redesign", "nextjs-development": "Next.js", "nonprofit-website-design": "Nonprofit website", "landing-page-design": "Landing page", "website-accessibility": "Website accessibility",
 };
 // Owner, 3 Dec 2026: not locked to one stack.
 const STACK_LINE = "Our usual stack is Next.js, Sanity and Supabase, and we also build on the platform or cloud you already use when it fits better.";
 
 // Pages where the stack sentence does not belong: no build is being chosen there.
-const NO_STACK_LINE = new Set(["medical-website-design", "website-maintenance", "ai-seo", "nextjs-development"]);
+const NO_STACK_LINE = new Set(["medical-website-design", "website-maintenance", "ai-seo", "nextjs-development", "website-accessibility"]);
 
 const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: string }>> = {
   "training-business-websites": {
@@ -57,6 +60,16 @@ const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: st
     href: "/work/ladies-4-jesus",
     label: "See how the Ladies 4 Jesus editor works",
   },
+  "ai-seo": {
+    text: `From ${window_.label}, Panda Patches recorded ${aiOrders} orders worth ${usd(aiRevenue)} as coming from AI assistants such as ChatGPT. Our co-founder owns the store.`,
+    href: "/blog/ai-referral-revenue-2026",
+    label: "See how we counted them",
+  },
+  "website-accessibility": {
+    text: `Do you take Medicare or Medicaid? Your website has to meet WCAG 2.1 AA by ${spec("hhs-web-date-15-plus").value}, or by ${spec("hhs-web-date-under-15").value} with fewer than 15 employees.`,
+    href: "/services/website-accessibility#rules",
+    label: "See your date and the official text",
+  },
 };
 
 const heroFocus: Record<string, string> = {
@@ -64,7 +77,7 @@ const heroFocus: Record<string, string> = {
   shopify: "speed", woocommerce: "Keep", wix: "without losing", squarespace: "Redesign it", webflow: "safely",
   gohighlevel: "CRM", "ai-seo": "AEO", "cms-development": "without a developer",
   "backend-development": "portals", "small-business-website-design": "founders",
-  "medical-website-design": "clinics", "training-business-websites": "less admin", "website-maintenance": "fixes", "website-redesign": "redirect plan", "nextjs-development": "portals", "nonprofit-website-design": "without", "landing-page-design": "single offers",
+  "medical-website-design": "clinics", "training-business-websites": "less admin", "website-maintenance": "fixes", "website-redesign": "redirect plan", "nextjs-development": "portals", "nonprofit-website-design": "without", "landing-page-design": "single offers", "website-accessibility": "fix it",
 };
 
 export default function ServiceDetailPreview({ service }: { service: ServicePreview }) {
@@ -161,12 +174,11 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
       </div>
       {service.changes && <FadeIn>
         <h3 style={{ fontSize: 22, fontWeight: 650, margin: "48px 0 8px" }}>{service.changes.title}</h3>
-        <div tabIndex={0} role="region" aria-label={service.changes.title} style={{ overflowX: "auto" }}>
-          <table style={{ width: "100%", minWidth: 640, borderCollapse: "collapse", fontSize: 16, lineHeight: 1.55, textAlign: "left" }}>
-            <thead><tr>{["What", "Before", "After"].map((h) => <th key={h} scope="col" style={{ padding: "10px 12px", borderBottom: "1px solid rgba(28,25,23,.3)", fontSize: 13, letterSpacing: ".06em", textTransform: "uppercase" }}>{h}</th>)}</tr></thead>
-            <tbody>{service.changes.rows.map(([what, before, after]) => <tr key={what}><th scope="row" style={{ padding: "12px", borderBottom: "1px solid rgba(28,25,23,.14)", fontWeight: 650, verticalAlign: "top" }}>{what}</th><td style={{ padding: "12px", borderBottom: "1px solid rgba(28,25,23,.14)", verticalAlign: "top" }}>{before}</td><td style={{ padding: "12px", borderBottom: "1px solid rgba(28,25,23,.14)", verticalAlign: "top" }}>{after}</td></tr>)}</tbody>
-          </table>
-        </div>
+        {/* Rows stack on phones, so "After" is never off screen. The roles keep it a table for screen readers once CSS changes the display. */}
+        <table role="table" className={v.changes}>
+          <thead role="rowgroup"><tr role="row">{["What", "Before", "After"].map((h) => <th key={h} role="columnheader" scope="col">{h}</th>)}</tr></thead>
+          <tbody role="rowgroup">{service.changes.rows.map(([what, before, after]) => <tr key={what} role="row"><th role="rowheader" scope="row">{what}</th><td role="cell" data-label="Before">{before}</td><td role="cell" data-label="After">{after}</td></tr>)}</tbody>
+        </table>
         <p className={v.caveat}>{service.changes.note}</p>
       </FadeIn>}
     </div></section>
@@ -180,13 +192,15 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
       {!isMedical && details}
     </div></section>
 
+    {service.rules && <ServiceRules rules={service.rules} />}
+
     {!isMedical && <ServiceSearchFoundations slug={service.slug} />}
 
 
-    <section id="approach" className={s.section}><div className={s.wrap}>
+    {service.paths.length > 0 && <section id="approach" className={s.section}><div className={s.wrap}>
       <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.pathTitle} /></h2></div><p>{service.slug === "ai-seo" && !service.pathIntro ? "Answer engine optimization (AEO) helps search engines surface direct answers. Generative engine optimization (GEO) helps AI tools find and cite relevant pages. We plan both in one monthly service." : `${service.pathIntro ?? "We recommend the scope that addresses the evidence from your site and team, then put the work and boundaries in writing."}${NO_STACK_LINE.has(service.slug) ? "" : ` ${STACK_LINE}`}`}</p></FadeIn>
       <div className={v.pathGrid}>{service.paths.map(([label, title, body]) => <div className={v.path} key={title}><span className={`${s.eyebrow} ${v.eyebrow}`}>{label}</span><h3>{title}</h3><p>{body}</p></div>)}</div>
-    </div></section>
+    </div></section>}
 
     <section className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
       <div className={v.processGrid}><div className={v.processIntro}><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.process?.label.replace(/^\d+ \/ /, "") ?? "The process"}</p><h2 className={s.heading}>{service.process?.title ?? <>{TOPIC[service.slug] ?? "Project"} steps,{" "}<br /><HeadingEmphasis text="from first call to handover." /></>}</h2><p>{service.process?.intro ?? "Each stage creates something you can review. Your proposal names the deliverables and the point where you accept them."}</p>{MIGRATION_SERVICES.has(service.slug) ? <p>Before launch, we check that Google can access the intended public pages, existing links still work, and important images and downloads remain available. <Link href="/blog/will-migrating-hurt-my-seo#migration-seo-checklist" className="underline">See the full migration checklist</Link>.</p> : null}</div><div className={v.processList}>{service.steps.map(([title, body], index) => <div className={v.processStep} key={title}><b>0{index + 1}</b><div><h3>{title}</h3><p>{body}</p></div></div>)}</div></div>
@@ -201,7 +215,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     {isMedical && <section aria-label="Website editing and technical setup" className={s.section}><div className={s.wrap}>{details}</div></section>}
     {isMedical && <ServiceSearchFoundations slug={service.slug} />}
 
-    {service.slug !== "training-business-websites" && service.slug !== "website-maintenance" && service.slug !== "ai-seo" && service.slug !== "ai-automation" && service.slug !== "landing-page-design" && service.slug !== "backend-development" && !isMedical && <ServicePackage slug={service.slug} />}
+    {service.slug !== "training-business-websites" && service.slug !== "website-maintenance" && service.slug !== "ai-seo" && service.slug !== "ai-automation" && service.slug !== "landing-page-design" && service.slug !== "backend-development" && service.slug !== "website-accessibility" && !isMedical && <ServicePackage slug={service.slug} />}
 
     {keeps && <OwnershipCompare platforms={keeps} serviceSlug={service.slug} number="06" />}
 

@@ -389,6 +389,9 @@ export const clusters: Cluster[] = [
       'online-booking-small-business-website',
       // 18 Nov 2026: class registration software or a custom booking system.
       'class-registration-software-vs-custom-booking-system',
+      // 27 Dec 2026: what a QuickBooks connection costs. It sits here so its cards show the booking and
+      // build-or-buy guides; the custom hub filled them with content editor posts.
+      'quickbooks-api-integration',
       // 18 Dec 2026: free RFP template for buyers about to collect quotes.
       'website-rfp-template',
     ],

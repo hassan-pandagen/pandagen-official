@@ -55,7 +55,7 @@ export default function Page() {
       <li>Classes have a set number of seats, and different prices or places.</li>
       <li>People pay a deposit now and the rest later.</li>
       <li>You rent out rooms or a venue, with rules about time, equipment or approval.</li>
-      <li>Staff copy each booking into a spreadsheet or another system.</li>
+      <li>Staff copy each booking into a spreadsheet or another system. If that system is QuickBooks, <Link href="/blog/quickbooks-api-integration">a free connector may be enough</Link>.</li>
       <li>You issue certificates or other papers afterwards.</li>
     </ul>
     <h3>Booking for a venue</h3>

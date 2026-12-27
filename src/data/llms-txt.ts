@@ -133,6 +133,7 @@ const PRIMARY_PAGES = `## Primary pages
 - [Small business website design](${BASE}/services/small-business-website-design)
 - [Website maintenance services and plans](${BASE}/services/website-maintenance)
 - [Website redesign services](${BASE}/services/website-redesign)
+- [Website accessibility testing and fixes](${BASE}/services/website-accessibility)
 - [Next.js development](${BASE}/services/nextjs-development)
 - [Nonprofit website design](${BASE}/services/nonprofit-website-design)
 - [Landing page design services](${BASE}/services/landing-page-design)

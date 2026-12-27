@@ -11,7 +11,14 @@
 // The six title-pilot pages (docs/research/seo-skill-pack-audit-2026-10-04/TITLE_PILOT.md)
 // get no new links here until the pilot reads, so they are left out on purpose.
 export const serviceGuides: Record<string, { title: string; href: string }[]> = {
+  "website-accessibility": [
+    { title: "Accessibility terms in plain words", href: "/blog/web-accessibility-glossary" },
+    { title: "Web accessibility statistics", href: "/blog/web-accessibility-statistics-2026" },
+    { title: "Does the 2027 deadline apply to your practice?", href: "/services/medical-website-design#rules" },
+    { title: "Nonprofit website design", href: "/services/nonprofit-website-design" },
+  ],
   "nonprofit-website-design": [
+    { title: "Website accessibility testing and fixes", href: "/services/website-accessibility" },
     { title: "How much a website costs", href: "/blog/how-much-does-a-website-cost" },
     { title: "What a website costs to run each month", href: "/blog/website-monthly-running-cost" },
     { title: "Do you own your website?", href: "/blog/do-you-own-your-website" },
@@ -44,10 +51,12 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "Budget for the build and monthly costs", href: "/blog/how-to-budget-for-custom-software" },
     { title: "Online booking for a small business website", href: "/blog/online-booking-small-business-website" },
     { title: "Class registration software or a custom booking system", href: "/blog/class-registration-software-vs-custom-booking-system" },
+    { title: "Connecting payments to QuickBooks: cost and limits", href: "/blog/quickbooks-api-integration" },
     { title: "Sanity vs Supabase: CMS, backend or both", href: "/blog/sanity-vs-supabase" },
     { title: "What a website and database cost each month", href: "/blog/website-monthly-running-cost" },
   ],
   "medical-website-design": [
+    { title: "Website accessibility testing and fixes", href: "/services/website-accessibility" },
     { title: "Next.js and Sanity: fit, cost and tradeoffs", href: "/blog/nextjs-sanity-stack" },
     { title: "Sanity vs Supabase: CMS, backend or both", href: "/blog/sanity-vs-supabase" },
     { title: "What a website and database cost each month", href: "/blog/website-monthly-running-cost" },
@@ -77,6 +86,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
   "custom-engineering": [
     { title: "Custom CRM or off-the-shelf: a cost test", href: "/blog/build-vs-buy-software-2026-cost-comparison" },
     { title: "Document a workflow before automating it", href: "/blog/how-to-document-business-workflows" },
+    { title: "What a QuickBooks integration costs", href: "/blog/quickbooks-api-integration" },
     { title: "Choose a content editor, backend or both", href: "/blog/sanity-vs-supabase" },
     { title: "A product catalog website with quote requests", href: "/blog/product-catalog-website-without-cart" },
     { title: "How long a custom website takes", href: "/blog/how-long-does-a-custom-website-take" },

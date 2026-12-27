@@ -2670,6 +2670,325 @@
       "verifiedAt": "2026-12-03",
       "reviewDays": 60,
       "source": "https://neon.com/docs/security/hipaa"
+    },
+    "hhs-web-date-15-plus": {
+      "vendor": "US Department of Health and Human Services",
+      "label": "Section 504 web accessibility date, 15 or more employees",
+      "value": "11 May 2027",
+      "qualifier": "for organizations that receive HHS money; WCAG 2.1 AA; HHS may still change the rule",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 45,
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-05-11/html/2026-09266.htm"
+    },
+    "hhs-web-date-under-15": {
+      "vendor": "US Department of Health and Human Services",
+      "label": "Section 504 web accessibility date, fewer than 15 employees",
+      "value": "10 May 2028",
+      "qualifier": "for organizations that receive HHS money; WCAG 2.1 AA; HHS may still change the rule",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 45,
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-05-11/html/2026-09266.htm"
+    },
+    "hhs-funded-doctors": {
+      "vendor": "US Department of Health and Human Services",
+      "label": "Doctors who receive HHS money, HHS estimate",
+      "value": "about 92% of doctors",
+      "qualifier": "the same estimate gives 43% of dentists and all hospitals",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.govinfo.gov/content/pkg/FR-2024-05-09/html/2024-09237.htm"
+    },
+    "hhs-medicare-part-b": {
+      "vendor": "US Department of Health and Human Services",
+      "label": "Medicare Part B counts as federal financial assistance",
+      "value": "counts as federal financial assistance",
+      "qualifier": "HHS interpretation published 6 May 2024; the June 2026 court notice left it in force",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 90,
+      "source": "https://www.govinfo.gov/content/pkg/FR-2024-05-06/html/2024-08711.htm"
+    },
+    "doj-web-date-50k": {
+      "vendor": "US Department of Justice",
+      "label": "ADA Title II web accessibility date, 50,000 people or more",
+      "value": "26 April 2027",
+      "qualifier": "state and local government; WCAG 2.1 AA",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 45,
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm"
+    },
+    "doj-web-date-smaller": {
+      "vendor": "US Department of Justice",
+      "label": "ADA Title II web accessibility date, smaller governments and special districts",
+      "value": "26 April 2028",
+      "qualifier": "state and local government; WCAG 2.1 AA",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 45,
+      "source": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm"
+    },
+    "doj-web-guidance": {
+      "vendor": "US Department of Justice",
+      "label": "Web guidance for businesses under the ADA",
+      "value": "no detailed technical standard; WCAG is helpful guidance",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 90,
+      "source": "https://www.ada.gov/resources/web-guidance/"
+    },
+    "doj-automated-checkers": {
+      "vendor": "US Department of Justice",
+      "label": "What an automated accessibility checker can tell you",
+      "value": "a clean report does not necessarily mean everything is accessible",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.ada.gov/resources/web-guidance/"
+    },
+    "hhs-recipient-pass-through": {
+      "vendor": "US Department of Health and Human Services",
+      "label": "Money passed on by a state still makes you a recipient",
+      "value": "directly or through your state",
+      "qualifier": "45 CFR 84.10 defines a recipient as anyone the money reaches directly or through another recipient, but not the person it is meant to help",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.law.cornell.edu/cfr/text/45/84.10"
+    },
+    "ada-certification": {
+      "vendor": "Northeast ADA Center",
+      "label": "ADA certification",
+      "value": "there are no ADA certification offices",
+      "qualifier": "the Northeast ADA Center is a member of the ADA National Network; its answer is about products in general",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.northeastada.org/askada/ada-and-product-certifications"
+    },
+    "ftc-accessibility-order": {
+      "vendor": "US Federal Trade Commission",
+      "label": "Final order over claims that a plug-in makes any website meet WCAG",
+      "value": "${penalty:million}",
+      "amounts": { "penalty": 1000000 },
+      "qualifier": "approved 22 April 2025",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million"
+    },
+    "accessibility-conformance-report": {
+      "vendor": "US General Services Administration (Section508.gov)",
+      "label": "Accessibility Conformance Report (ACR)",
+      "value": "a document that explains how a software product meets the Section 508 standards",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.section508.gov/sell/acr/"
+    },
+    "ada-courses-rule": {
+      "vendor": "US Department of Justice",
+      "label": "Private schools offering licensing, certification or trade courses",
+      "value": "accessible place and manner, or an accessible alternative",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.law.cornell.edu/cfr/text/28/36.309"
+    },
+    "osha-bloodborne-training-records": {
+      "vendor": "OSHA",
+      "label": "Bloodborne pathogens training records",
+      "value": "3 years",
+      "qualifier": "dates, contents, trainers' names and qualifications, attendees' names and job titles; the duty is the employer's",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.law.cornell.edu/cfr/text/29/1910.1030"
+    },
+    "fmcsa-training-report": {
+      "vendor": "FMCSA",
+      "label": "Reporting a completed entry-level driver to the Training Provider Registry",
+      "value": "by midnight of the second business day",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.law.cornell.edu/cfr/text/49/380.717"
+    },
+    "fmcsa-training-records": {
+      "vendor": "FMCSA",
+      "label": "Entry-level driver training records",
+      "value": "at least 3 years",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.law.cornell.edu/cfr/text/49/380.725"
+    },
+    "epa-renovator-notice": {
+      "vendor": "EPA",
+      "label": "Renovator (RRP) course notices",
+      "value": "at least 7 business days before a class and no later than 10 business days after it",
+      "qualifier": "after the class the notice lists each student with certificate number, test score and photo; some states run their own program",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.law.cornell.edu/cfr/text/40/745.225"
+    },
+    "california-school-records": {
+      "vendor": "California",
+      "label": "Private school student records",
+      "value": "5 years, and transcripts permanently",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.law.cornell.edu/regulations/california/5-CCR-71930"
+    },
+    "california-school-exemption": {
+      "vendor": "California",
+      "label": "Private school exemption for low-cost programs",
+      "value": "total charges of $2,500 or less, with no state or federal student aid",
+      "qualifier": "for schools that award no degrees; Education Code 94874(f)",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://www.bppe.ca.gov/lawsregs/ppe_act.pdf"
+    },
+    "intuit-api-builder": {
+      "vendor": "Intuit",
+      "plan": "Builder",
+      "label": "QuickBooks Online API, free level",
+      "value": "{credits} CorePlus calls a month at no charge",
+      "qualifier": "every app starts here; calls above the limit are blocked, not billed",
+      "amounts": {
+        "credits": 500000
+      },
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://developer.intuit.com/app/developer/qbo/docs/get-started/partner-faq"
+    },
+    "intuit-api-paid-levels": {
+      "vendor": "Intuit",
+      "plan": "Silver, Gold and Platinum",
+      "label": "QuickBooks Online API, paid levels",
+      "value": "{silver:$}, {gold:$} and {platinum:$} a month",
+      "qualifier": "US rates; include 1 million, 10 million and 75 million CorePlus calls",
+      "amounts": {
+        "silver": 300,
+        "gold": 1700,
+        "platinum": 4500
+      },
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://developer.intuit.com/partners/benefits"
+    },
+    "intuit-api-core-calls": {
+      "vendor": "Intuit",
+      "label": "QuickBooks Online API, Core calls",
+      "value": "unmetered and uncharged",
+      "qualifier": "Core covers most calls that create or update records; CorePlus covers most calls that read them",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://developer.intuit.com/app/developer/qbo/docs/get-started/partner-faq"
+    },
+    "intuit-api-private-apps": {
+      "vendor": "Intuit",
+      "label": "Platform fees for apps that aren't in the marketplace",
+      "value": "the same levels apply",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://developer.intuit.com/app/developer/qbo/docs/get-started/partner-faq"
+    },
+    "intuit-token-life": {
+      "vendor": "Intuit",
+      "label": "QuickBooks Online login tokens",
+      "value": "access token 60 minutes, refresh token 100 days, rolling",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 120,
+      "source": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0"
+    },
+    "intuit-stripe-connector": {
+      "vendor": "Intuit",
+      "label": "Stripe Connector by QuickBooks",
+      "value": "currently free to QuickBooks customers",
+      "qualifier": "imports sales, refunds, payouts and adjustments, and records Stripe's fees to an expense account",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://quickbooks.intuit.com/app/apps/appdetails/stripeconnector/en-us/"
+    },
+    "zapier-professional-price": {
+      "vendor": "Zapier",
+      "plan": "Professional",
+      "label": "Zapier Professional price",
+      "value": "{yearly:$} a month billed yearly, or {monthly:$} billed monthly",
+      "qualifier": "750 tasks a month; the free plan has 100",
+      "amounts": {
+        "yearly": 19.99,
+        "monthly": 29.99
+      },
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://zapier.com/pricing"
+    },
+    "synder-basic-price": {
+      "vendor": "Synder",
+      "plan": "Basic",
+      "label": "Synder Basic price",
+      "value": "{yearly:$} a month billed yearly, or {monthly:$} billed monthly",
+      "qualifier": "up to 500 sales transactions a month",
+      "amounts": {
+        "yearly": 52,
+        "monthly": 65
+      },
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://synder.com/pricing/"
+    },
+    "intuit-api-extra-calls": {
+      "vendor": "Intuit",
+      "plan": "Silver, Gold and Platinum",
+      "label": "QuickBooks Online API, calls above the included amount",
+      "value": "{silver:$.2} per 1,000 on Silver, {gold:$.2} on Gold and {platinum:$.2} on Platinum",
+      "qualifier": "Silver and Gold rates fall at higher volumes; Builder can't buy extra calls",
+      "amounts": {
+        "silver": 3.5,
+        "gold": 1.4,
+        "platinum": 0.25
+      },
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 60,
+      "source": "https://developer.intuit.com/partners/benefits"
+    },
+    "intuit-api-rate-limit": {
+      "vendor": "Intuit",
+      "label": "QuickBooks Online API speed limit",
+      "value": "{minute} requests a minute for each QuickBooks company, and {second} a second for each company and app",
+      "qualifier": "above that Intuit returns error 429 and asks the app to wait 60 seconds",
+      "amounts": {
+        "minute": 500,
+        "second": 10
+      },
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 120,
+      "source": "https://developer.intuit.com/app/developer/qbo/docs/learn/limits-and-throttles"
+    },
+    "intuit-api-request-id": {
+      "vendor": "Intuit",
+      "label": "QuickBooks Online API request IDs",
+      "value": "a repeated request with the same ID returns the first response",
+      "qualifier": "Intuit strongly recommends one on every request that writes, changes or deletes data",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://developer.intuit.com/app/developer/qbo/docs/learn/learn-basic-field-definitions"
+    },
+    "intuit-api-keys": {
+      "vendor": "Intuit",
+      "label": "QuickBooks Online API keys",
+      "value": "a client ID and a client secret, one pair for testing and one for live use",
+      "qualifier": "the live pair appears once Intuit approves a questionnaire",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://developer.intuit.com/app/developer/qbo/docs/get-started/get-client-id-and-client-secret"
+    },
+    "intuit-api-go-live": {
+      "vendor": "Intuit",
+      "label": "QuickBooks Online API, app details for live use",
+      "value": "about 30 minutes to fill in",
+      "qualifier": "asks for links to your terms and privacy policy and the app's web addresses, followed by an assessment questionnaire",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://developer.intuit.com/app/developer/qbo/docs/go-live/publish-app"
+    },
+    "intuit-mcp-beta": {
+      "vendor": "Intuit",
+      "label": "QuickBooks MCP server",
+      "value": "in beta, free at launch to QuickBooks customers for their own company",
+      "qualifier": "US, Canada, UK and Australia; apps for commercial use can't be built on it yet",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 45,
+      "source": "https://developer.intuit.com/app/developer/qbo/docs/get-started/develop-your-mcp-app"
     }
   }
 }

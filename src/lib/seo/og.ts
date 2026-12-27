@@ -169,6 +169,11 @@ const staticPages: Record<string, StaticOgContent> = {
     label: "Landing page service",
     description: "One page for an ad, a launch or a single offer, built around one action, with the form and tracking tested before launch.",
   },
+  "/services/website-accessibility": {
+    title: "Website Accessibility Services",
+    label: "Accessibility service",
+    description: "We test your website with a keyboard, a screen reader and automated checks, list the problems in writing and fix them on the site you have.",
+  },
   "/services/woocommerce": {
     title: "WooCommerce Development, Speed & Migration",
     label: "Woocommerce service",

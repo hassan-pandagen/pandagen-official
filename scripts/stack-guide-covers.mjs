@@ -21,8 +21,12 @@ const covers = {
   "how-to-budget-for-custom-software": ["public/work/panda-patches-crm-new-order.png", "left top"],
   "when-to-rebuild-an-aging-system": ["public/work/enterprise-ops.png", "left top"],
   "supabase-vercel-cost": ["public/work/a-step-above-medical-portal-exports.png", "left top"],
+  // 27 Dec 2026: drawn for this post, with made-up details and no QuickBooks logo.
+  "quickbooks-api-integration": ["assets/blog-photo-sources/payment-to-receipt.webp", "centre"],
 };
+const only = process.argv[2]; // optional: make one cover, e.g. node scripts/stack-guide-covers.mjs quickbooks-api-integration
 for (const [id, [source, position, region]] of Object.entries(covers)) {
+  if (only && id !== only) continue;
   // region: crop to the useful part of a wide screenshot first, so cards show the content.
   // The blog's featured card is narrower than the cover (about 1.27:1) and crops the sides,
   // so a region is shrunk into the middle 952px of a white canvas: every card crop keeps all of it.

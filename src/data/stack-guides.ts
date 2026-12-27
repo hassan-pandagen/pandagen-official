@@ -1,5 +1,5 @@
 import type { BlogPost } from "./blog";
-import { asOf, spec } from "./spec-facts";
+import { amount, asOf, spec } from "./spec-facts";
 
 // 8 Oct 2026: rewritten before launch from the skill-pack audit and the owner's own answers
 // (Ladies 4 Jesus on Sanity's Free plan with three training sessions; most clients come to
@@ -32,6 +32,7 @@ const sgIntro = spec("siteground-startup-intro");
 const sgRenewal = spec("siteground-startup-renewal");
 const bhIntro = spec("bluehost-starter-intro");
 const bhRenewal = spec("bluehost-starter-renewal");
+const quickbooksFree = amount("intuit-api-builder", "credits").toLocaleString("en-US");
 
 export const stackGuidePosts: StackGuidePost[] = [
   {
@@ -215,7 +216,7 @@ export const stackGuidePosts: StackGuidePost[] = [
     metaTitle: "Class Registration Software: 8 Tools Compared",
     // 3 Dec 2026, owner: Discover-graded title used for link previews only; H1 and title tag unchanged.
     socialTitle: "Which Class Registration Software Issues CPR Cards? 8 Tools Checked",
-    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-23", eyebrow: "Booking / Training schools",
+    date: "Nov 18", published: "2026-11-18", lastModified: "2026-12-27", eyebrow: "Booking / Training schools",
     excerpt: "Compare eight class registration tools with a custom booking system. See vendor prices, how fees work and which features training schools should test.",
     category: "Guide", readTime: "19 min", illustrationType: "cost", cardStat: "9 options", cardStatLabel: "Eight tools and a custom build, prices checked on each vendor's site",
     faqs: [
@@ -226,6 +227,23 @@ export const stackGuidePosts: StackGuidePost[] = [
       { question: "Can class registration software sync to QuickBooks?", answer: "Regpack lists native QuickBooks, Xero and Sage sync, and Acuity Scheduling keeps the QuickBooks customer list up to date and syncs payments. ClassByte lists integrations as coming soon. JoinCPR has no accounting integration and exports reports to CSV or PDF." },
       { question: "Can students book on my own website?", answer: "Yes, with most tools. JoinCPR and CourseStorm offer embeddable widgets, Bookwhen offers website integration by iframe or API on every plan, Acuity can be embedded on an existing site, and ClassByte provides HTML snippets." },
       { question: "Is Enrollware a good fit for a phlebotomy school?", answer: "Not clearly. Enrollware describes itself as class management software for CPR and first aid training, so ask for a demo using one of your own phlebotomy courses and certificates before you commit." },
+    ],
+  },
+  {
+    // 27 Dec 2026: QuickBooks guide from the 2027 priorities plan. Facts read that day, spec-facts.json (intuit-*).
+    ...byline, id: "quickbooks-api-integration", title: "QuickBooks API Integration: Cost, Limits and the Free Option",
+    metaTitle: "QuickBooks API Integration: Cost and the Free Option",
+    date: "Dec 27", published: "2026-12-27", lastModified: "2026-12-27", eyebrow: "Accounting / QuickBooks Online",
+    excerpt: "The QuickBooks API is free for most small businesses. See Intuit's limits, when the free Stripe Connector is enough and how a custom sync works.",
+    category: "Guide", readTime: "8 min", illustrationType: "cost", cardStat: quickbooksFree, cardStatLabel: "Free API calls a month on Intuit's Builder level",
+    faqs: [
+      { question: "Is the QuickBooks API free?", answer: `Yes, for most small businesses. Intuit's Builder level has no monthly fee and includes ${quickbooksFree} CorePlus calls a month, which mostly read data. Most calls that create or update records aren't counted. Paid levels start at $${amount("intuit-api-paid-levels", "silver")} a month. Checked in ${asOf("intuit-api-builder")}.` },
+      { question: "How do I get a QuickBooks API key?", answer: "Create an app in an Intuit developer account. You get a client ID and a client secret, which together do the job of an API key. One pair is for testing. The live pair appears once Intuit approves a questionnaire about your app." },
+      { question: "Do I need a developer to connect Stripe to QuickBooks?", answer: "No. Intuit's Stripe Connector brings in Stripe sales, refunds and payouts, and records Stripe's fees as an expense. It's free to QuickBooks customers at the moment. You need a developer when your books need details that Stripe doesn't hold." },
+      { question: "Can I run the Stripe Connector and a custom sync together?", answer: "Not for the same payments. Each one can book the sale, so your income could be counted twice. Use one connection for each source of sales." },
+      { question: "Can a QuickBooks integration sync both ways?", answer: "Yes. The API can read records as well as create them, and Intuit's webhooks tell your system when something changes in QuickBooks. Decide first which system is right when they disagree. The sync we built for A Step Above Medical goes one way, from the booking system to QuickBooks." },
+      { question: "What happens if the connection stops?", answer: "Nothing is lost if the sync keeps track of what it has sent. In ours, the staff portal shows a notice, unsent payments wait, and they go across once someone signs in to QuickBooks again." },
+      { question: "Can AI tools such as ChatGPT connect to QuickBooks?", answer: `Intuit has a QuickBooks MCP server in beta that lets your own AI tools work with your QuickBooks data. At launch it's free to QuickBooks customers in the US, Canada, the UK and Australia, for their own company only. Checked in ${asOf("intuit-mcp-beta")}.` },
     ],
   },
 ];

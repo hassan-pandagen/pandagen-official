@@ -275,7 +275,7 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <BlogHeader id="school-booking-example">A real example: one school&apos;s booking system</BlogHeader>
                     <BlogText>
-                        A Step Above Medical teaches phlebotomy and IV therapy. Its old site had an enquiry form, and staff emailed each student a payment link. The school wanted certificates that go out only after an administrator approves them, and payments that copy into QuickBooks, all in one place. So we built it.
+                        A Step Above Medical teaches phlebotomy and IV therapy. Its old site had an enquiry form, and staff emailed each student a payment link. The school wanted certificates that go out only after an administrator approves them, and <Link href="/blog/quickbooks-api-integration" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">payments that copy into QuickBooks</Link>, all in one place. So we built it.
                     </BlogText>
                     <BlogText>
                         In the 30 days before launch, 7 bookings came through the website. In the first 30 days after, students made 37. The school also spent about 27% more on Google Ads, so the new system isn&apos;t the only reason. <Link href="/work/a-step-above-medical" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Read the case study</Link>, or <Link href="/blog/class-registration-software-vs-custom-booking-system" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">compare class registration tools</Link>.

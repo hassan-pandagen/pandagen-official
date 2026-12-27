@@ -106,8 +106,12 @@ const RELATED_SERVICE: Record<string, { href: string; anchor: string }> = {
     "fix-meta-ad-tracking-2026": { href: "/services/landing-page-design", anchor: "landing page design services" },
     "meta-conversions-api-setup-cost": { href: "/services/landing-page-design", anchor: "landing page design services" },
     "website-rfp-template": { href: "/services/nonprofit-website-design", anchor: "nonprofit website design" },
+    // 27 Dec 2026: the two accessibility posts had no service to point at until this page existed.
+    "web-accessibility-statistics-2026": { href: "/services/website-accessibility", anchor: "website accessibility testing and fixes" },
+    "web-accessibility-glossary": { href: "/services/website-accessibility", anchor: "website accessibility testing and fixes" },
     "how-to-document-business-workflows": { href: "/services/ai-automation", anchor: "AI automation and assistants for business workflows" },
     "build-vs-buy-software-2026-cost-comparison": { href: "/services/custom-engineering", anchor: "custom CRM and custom software development" },
+    "quickbooks-api-integration": { href: "/services/custom-engineering", anchor: "custom CRM and custom software development" },
     "how-to-budget-for-custom-software": { href: "/services/custom-engineering", anchor: "custom CRM and custom software development" },
     "how-to-speed-up-your-website": { href: "/services/wordpress", anchor: "WordPress speed repair, monthly care and redesign" },
 };

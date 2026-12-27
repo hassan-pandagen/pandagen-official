@@ -34,6 +34,7 @@ const titleFocus: Record<string, string> = {
   "website-monthly-running-cost": "Under $50",
   "supabase-vercel-cost": "as You Grow",
   "class-registration-software-vs-custom-booking-system": "Training Schools",
+  "quickbooks-api-integration": "Free Option",
 };
 
 export function stackGuideMetadata(id: string): Metadata {

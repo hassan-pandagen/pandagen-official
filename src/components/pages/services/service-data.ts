@@ -3,6 +3,7 @@ import { WORDPRESS_HOST_MIGRATION } from "@/data/company-facts";
 import { stackServices } from "./stack-services";
 import { audienceServices } from "./audience-services";
 import { asOf, spec } from "@/data/spec-facts";
+import { aiOrders, aiRevenue, aiShareOfAll, row, usd, window_ } from "@/data/ai-referral-facts";
 
 // 3 Oct 2026: the earlier live service pages asked owners to total what the
 // current site costs to run. Carried over as an optional block: prices only
@@ -12,6 +13,16 @@ export type RunningCosts = {
   lines: [string, string][];
   note?: string;
   links?: { label: string; href: string }[];
+};
+
+/** What official rules ask of this kind of business; every row carries its source (27 Dec 2026). */
+export type ServiceRulesContent = {
+  title: string;
+  intro: string;
+  rows: { title: string; body: string; sources: { label: string; href: string }[] }[];
+  note: string;
+  /** Another page on this site that goes further, linked under the note. */
+  link?: { label: string; href: string };
 };
 
 export type ServicePreview = {
@@ -49,6 +60,7 @@ export type ServicePreview = {
   pathIntro?: string;
   /** Replaces the shared intro beside the FAQ heading (14 Dec 2026). */
   faqIntro?: string;
+  /** An empty list drops the section (27 Dec 2026, accessibility page). */
   paths: [string, string, string][];
   process?: { label: string; title: string; intro: string };
   steps: [string, string][];
@@ -62,6 +74,7 @@ export type ServicePreview = {
   scopeNotes: [string, string][];
   relatedService: { name: string; href: string };
   costs?: RunningCosts;
+  rules?: ServiceRulesContent;
 };
 
 export const servicePreviews: ServicePreview[] = [
@@ -325,7 +338,8 @@ export const servicePreviews: ServicePreview[] = [
     checks: [["Buyer questions", "Choose ten questions across one product or service area and up to five priority pages."], ["Page access", "Check whether the answer is in readable HTML, with descriptive headings and appropriate structured data."], ["An improvement shipped", "Agree one page improvement or small technical task, implement it and verify it each month."], ["Measurement limits", "Report changes, visibility signals and enquiries separately; an impression is not a visit or a sale."]],
     detailsTitle: "What we build for AI search.", detailsIntro: "We build AI-search readiness into the page itself: a clear answer near the top of each section, FAQs in the page's HTML with structured data, and facts that match everywhere they appear. If we built your site, this is already in the build and the Care & SEO Plan. If we didn't, the $500 monthly scope adds research, one improvement and a report.",
     details: [["Already in every build", "Every website we build includes clear answers to customer questions, structured data and a short guide file (llms.txt) for AI tools. Google says its AI answers need no special file or markup, so we don't sell the file as a ranking lever. The work goes into clear, crawlable answers with accurate facts, and the Website Care & SEO Plan keeps them current as your services and prices change."], ["How we write for AI answers", "Each section opens with the direct answer in plain words, then the detail. Prices, dates and sources sit next to the claims they support, and the same terms are used on every page, so an AI tool quoting one paragraph gets a complete, accurate answer."], ["How each page is checked", "Every page we write or revise goes through the same checks. We look at its Search Console numbers first, so we only change pages that need it. We list the questions buyers ask next and the worries that stop them, and answer each one once, in a paragraph short enough to quote. Every number and claim is checked against a dated source, and each change is logged with a date to check back on."], ["What you get from it", "Fewer mistakes, because one set of facts feeds your pages, FAQs and AI files. A before-and-after record for every change, so you can see what worked. Pages that answer your buyers' real questions with the evidence beside each claim. And a plain list of what changed, why, and what we didn't do."], ["Tested on our own site first", "You can check our own setup on pandacodegen.com: an /ai-info page about the company, an llms.txt guide, plain-text copies of our service and cost pages for AI tools, and prices and vendor facts kept in one dated source, so our pages, FAQs and AI files say the same thing."], ["Research and baseline", "Choose ten buyer questions across one product or service area, up to five priority pages and two agreed AI-search surfaces. Record what the pages say, what search systems can access and the Search Console numbers before anything changes."], ["One finished change", "Implement one agreed page improvement or small technical task and verify it, with a revision round. The scope states who can publish the change and what requires additional access."], ["Reporting with limits", "Report the change, observed visibility and the next priority. AI answers change between runs, so we repeat the same questions on different days and treat them as dated samples, not measurements. Search impressions are not visits, and nobody can guarantee an AI citation."], ["Work beyond the starting scope", "New articles, broad content production, a source-tracking dashboard, extra markets, large integrations or a bigger implementation backlog need their own quote. The monthly service is optional and does not control whether your site keeps working."]],
-    workTitle: "AI discovery and order-source evidence.", workIntro: "Panda Patches records captured referral information and customer-declared discovery alongside orders. The records show our tracking method, with the source and limits stated.",
+    // 27 Dec 2026, owner: lead with the measured sales. Same figures as /blog/ai-referral-revenue-2026, read from its data file.
+    workTitle: "Sales from AI assistants, recorded order by order.", workIntro: `From ${window_.label}, Panda Patches recorded ${aiOrders} orders worth ${usd(aiRevenue)} as coming from AI assistants, ${aiShareOfAll} of its sales. ChatGPT accounts for ${usd(row("ChatGPT").revenueUsd)} of that. The source comes from the site each visitor clicked from and their own answer to “How did you find us?” It’s one store in one trade, and nobody can promise that an assistant will name you.`,
     workName: "Panda Patches", workImage: "/work/panda-patches.png", workAlt: "Panda Patches online store", workHref: "/work/panda-patches",
     workDescription: "A connected store where customer discovery and referral fields can be reviewed alongside orders.", workCaveat: "Our co-founder Imran owns Panda Patches. Its order records show how buyers found the store. They can’t tell us whether an AI mention caused a sale.",
     pathTitle: "AEO & GEO services.", faqTitle: "AI SEO questions: the work, the cost and what nobody can promise.", faqIntro: "Your buyer questions and pages go in the monthly scope.", paths: [["AEO", "Answer engine optimization services.", "Research the questions buyers ask, then make the answers useful, factual and easy to find on the agreed pages. We review headings, internal links, supporting evidence and appropriate structured data."], ["GEO", "Generative engine optimization services.", "Generative engine optimization is work that helps AI tools find, understand and quote your business. We check how two agreed AI tools describe you, such as Google's AI Overviews, ChatGPT or Perplexity, find missing facts or pages they can't read, and ship one scoped fix. The starting plan doesn't monitor every platform."]],
