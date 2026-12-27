@@ -71,10 +71,10 @@ export default function Page() {
   return <StackGuide id={id}>
     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
       <h2 className="mb-4 text-2xl font-bold text-charcoal">Short answer</h2>
-      <p>Class registration software lets students find a class, book a seat and pay online, and gives your staff the roster, reminders and, in some tools, the certification cards. For a CPR or first aid school with one course type, a ready-made CPR tool is usually enough: CPR Enroll from {money(usd("cprenroll-pricing"))} a month plus a fee for each online enrollment, or JoinCPR at {money(usd("joincpr-price"))} a month flat. General booking tools start lower, from {money(usd("bookwhen-pricing"))} a month, but their pages don&apos;t list CPR cards.
+      <p>Class registration software lets students find a class, book a seat and pay online, and gives your staff the roster, reminders and, in some tools, the certification cards. For a CPR or first aid school with one course type, a ready-made CPR tool may be all you need: CPR Enroll from {money(usd("cprenroll-pricing"))} a month plus a fee for each online enrollment, or JoinCPR at {money(usd("joincpr-price"))} a month flat. Of the eight tools we checked, the general booking ones start lower, from {money(usd("bookwhen-pricing"))} a month, but the pages we read don&apos;t list CPR cards.
       </p>
       <p>
-          A custom system may be worth the cost when booking, certificates, group bookings and bookkeeping spill across several tools. To see what that looks like in practice, <a href="#worked-example">follow one group booking</a> through a date change, a refund and a certificate. <Link href="/work/a-step-above-medical">One phlebotomy and IV therapy school</Link> that moved to its own system went from 7 website bookings in the 30 days before launch to 37 in the 30 days after. Its Google Ads spend rose about 27% over the same time, so the website isn&apos;t the only cause.</p>
+          A custom system may be worth the cost when booking, certificates, group bookings and bookkeeping spill across several tools. To see what that looks like in practice, <a href="#worked-example">follow one group booking</a> through a date change, a refund and a certificate. <Link href="/work/a-step-above-medical">One phlebotomy and IV therapy school</Link> that moved to a system we built went from 7 website bookings in the 30 days before launch to 37 in the 30 days after. Its Google Ads spend rose about 27% over the same time, so we can&apos;t say how much of that came from the website.</p>
       <p>Below are the features to check and the ways vendors charge, followed by reviews of eight tools and a custom build in the same format, with prices checked on each vendor&apos;s own pricing page in {checked}.</p>
       <p><strong>Quick picks from the published plans:</strong></p>
       <ul>
@@ -120,7 +120,7 @@ export default function Page() {
     <p>Certificates are where many schools outgrow their tool. If your certificates aren&apos;t AHA, Red Cross or HSI cards, ask each vendor to show you its template feature with one of your own course names. Booking on your own site also decides what your ads can measure, so ask how a paid registration reaches your ads account before you sign.</p>
 
     <h2 id="pricing-models">How class registration software is priced</h2>
-    <p>Class registration software starts at {money(usd("acuity-pricing"))} to {money(usd("regpack-pricing"))} a month across the eight tools we checked in {checked}, and two of them add a fee for each registration. Vendors charge in six main ways, so the same school can pay very different amounts. Stripe, Square or PayPal charge card processing on top in every model we checked.</p>
+    <p>Starting prices for class registration software run from {money(usd("acuity-pricing"))} to {money(usd("regpack-pricing"))} a month across the eight tools we checked in {checked}, and two of them add a fee for each registration. Vendors charge in six main ways, so the same school can pay very different amounts. Stripe, Square or PayPal charge card processing on top in every model we checked.</p>
     <GuideTable caption={`How class registration tools charge, from vendor pricing pages checked ${checked}`} headers={["Pricing model", "How it works", "Watch for"]} rows={[
       ["Flat monthly fee", "One price, unlimited students and classes", "Features left out of the single plan"],
       ["Tiers by registrations", "The fee rises with student registrations each month", "A busy month can move you to a dearer plan"],
@@ -347,7 +347,7 @@ export default function Page() {
     </p>
     <p>
         If you also collect health information, such as vaccination records or medical forms, ask each vendor how it stores that data and whether it will sign the agreements your compliance advisor requires.</p>
-    <p>If your school receives money from the US health department (HHS), {fact("hhs-web-date-15-plus", "its accessibility rule")} also covers the booking tool you rent. The date is {spec("hhs-web-date-15-plus").value}, or {spec("hhs-web-date-under-15").value} with fewer than 15 employees. Ask each vendor for its accessibility report, often called a VPAT, before you sign. Some courses have record rules of their own, and we list those with the official text under <Link href="/services/training-business-websites#rules">which rules apply to a training school</Link>.</p>
+    <p>If your school receives money from the US health department (HHS), the {fact("hhs-web-date-15-plus", "HHS accessibility rule")} also covers the booking tool you rent. The date is {spec("hhs-web-date-15-plus").value} with 15 or more employees, or {spec("hhs-web-date-under-15").value} with fewer. Ask each vendor for its accessibility report, often called a VPAT, before you sign. Some courses have record rules of their own. We list them, with links to the official text, in our guide to <Link href="/services/training-business-websites#rules">which rules apply to a training school</Link>.</p>
 
     <h2 id="by-role">What to weigh by role</h2>
     <BlogList items={[

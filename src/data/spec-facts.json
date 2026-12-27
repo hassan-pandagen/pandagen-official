@@ -2773,6 +2773,7 @@
       "vendor": "US General Services Administration (Section508.gov)",
       "label": "Accessibility Conformance Report (ACR)",
       "value": "a document that explains how a software product meets the Section 508 standards",
+      "qualifier": "written on the Voluntary Product Accessibility Template, so often called a VPAT",
       "verifiedAt": "2026-12-27",
       "reviewDays": 180,
       "source": "https://www.section508.gov/sell/acr/"
@@ -2989,6 +2990,58 @@
       "verifiedAt": "2026-12-27",
       "reviewDays": 45,
       "source": "https://developer.intuit.com/app/developer/qbo/docs/get-started/develop-your-mcp-app"
+    },
+    "intuit-chatgpt-connection": {
+      "vendor": "Intuit",
+      "label": "Intuit QuickBooks plug-in for ChatGPT",
+      "value": "ask about your finances, run a report and create an invoice from ChatGPT",
+      "qualifier": "QuickBooks Online customers in the US only",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 45,
+      "source": "https://quickbooks.intuit.com/learn-support/en-us/help-article/mobile-and-apps/connect-quickbooks-online-chatgpt/L0RDe9RPd_US_en_US"
+    },
+    "intuit-claude-connection": {
+      "vendor": "Intuit",
+      "label": "Intuit QuickBooks plug-in for Claude",
+      "value": "ask about your books, prepare invoices and get reports from Claude",
+      "qualifier": "US customers only; by default Claude asks for approval before it changes or sends anything",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 45,
+      "source": "https://quickbooks.intuit.com/r/accounting/claude-accounting-guide/"
+    },
+    "intuit-disconnect-app": {
+      "vendor": "Intuit",
+      "label": "Disconnecting an app from QuickBooks Online",
+      "value": "Integrations, Manage integrations, then Disconnect in the Action menu",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://quickbooks.intuit.com/learn-support/en-us/help-article/accountant-access/disconnect-app-change-subscription/L5y72TDf3_US_en_US"
+    },
+    "stripe-payout-batches": {
+      "vendor": "Stripe",
+      "label": "Stripe payouts",
+      "value": "each payout to your bank relates to a batch of payments and other transactions",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 180,
+      "source": "https://docs.stripe.com/reports/payout-reconciliation"
+    },
+    "hhs-web-rule-scope": {
+      "vendor": "US Department of Health and Human Services",
+      "label": "What the Section 504 web rule covers",
+      "value": "websites and mobile apps, including ones another company provides for you",
+      "qualifier": "45 CFR 84.84; WCAG 2.1 A and AA, unless the organization can show it would fundamentally change what it does or be an undue burden",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 90,
+      "source": "https://www.law.cornell.edu/cfr/text/45/84.84"
+    },
+    "hhs-web-rule-exceptions": {
+      "vendor": "US Department of Health and Human Services",
+      "label": "What the Section 504 web rule leaves out",
+      "value": "archived pages, documents and social media posts from before your deadline, password-protected documents about one person, and posts by other people who don't post for you",
+      "qualifier": "45 CFR 84.85; an older document counts if people still use it to apply for or take part in your services",
+      "verifiedAt": "2026-12-27",
+      "reviewDays": 90,
+      "source": "https://www.law.cornell.edu/cfr/text/45/84.85"
     }
   }
 }

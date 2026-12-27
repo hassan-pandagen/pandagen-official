@@ -9,7 +9,7 @@ import ServicePackage from "./ServicePackage";
 import ServiceSearchFoundations from "./ServiceSearchFoundations";
 import ServiceHeroActions from "./ServiceHeroActions";
 import ServiceRules from "./ServiceRules";
-import { aiOrders, aiRevenue, usd, window_ } from "@/data/ai-referral-facts";
+import { aiOrders, aiRevenue, monthly, usd, window_ } from "@/data/ai-referral-facts";
 import { spec } from "@/data/spec-facts";
 import ServicePreviewEnlarge from "./ServicePreviewEnlarge";
 import { CmsPreviewLegend, CmsPreviewMarkers } from "./CmsPreviewAnnotations";
@@ -61,12 +61,12 @@ const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: st
     label: "See how the Ladies 4 Jesus editor works",
   },
   "ai-seo": {
-    text: `From ${window_.label}, Panda Patches recorded ${aiOrders} orders worth ${usd(aiRevenue)} as coming from AI assistants such as ChatGPT. Our co-founder owns the store.`,
+    text: `From ${window_.label}, Panda Patches recorded ${aiOrders} orders worth ${usd(aiRevenue)} as coming from AI assistants such as ChatGPT. Read again on ${monthly.recordedOnLabel}, after some order sources were corrected, the total was ${usd(monthly.repullOfStudyWindow.aiRevenueUsd)}. Our co-founder owns the store.`,
     href: "/blog/ai-referral-revenue-2026",
     label: "See how we counted them",
   },
   "website-accessibility": {
-    text: `Do you take Medicare or Medicaid? Your website has to meet WCAG 2.1 AA by ${spec("hhs-web-date-15-plus").value}, or by ${spec("hhs-web-date-under-15").value} with fewer than 15 employees.`,
+    text: `Do you take Medicare or Medicaid? Your website and any mobile app have to meet WCAG 2.1 AA by ${spec("hhs-web-date-15-plus").value} with 15 or more employees, or by ${spec("hhs-web-date-under-15").value} with fewer.`,
     href: "/services/website-accessibility#rules",
     label: "See your date and the official text",
   },
@@ -189,6 +189,15 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     <section id="review" className={`${s.section} ${v.reviewSection}`}><div className={s.wrap}>
       <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><h2 className={v.storyTitle}><HeadingEmphasis text={service.problemTitle} /></h2></div><p>{service.problemIntro}</p></FadeIn>
       <div className={`${v.checkGrid} ${isMedical ? v.medicalChecks : ""}`}>{service.checks.map(([title, body]) => <div className={v.check} key={title}><h3>{title}</h3><p>{body}</p></div>)}</div>
+      {service.finding && <FadeIn>
+        <h3 id={service.finding.id} style={{ fontSize: 22, fontWeight: 650, margin: "56px 0 8px" }}>{service.finding.title}</h3>
+        <p style={{ maxWidth: 760, marginBottom: 14, fontSize: 17, lineHeight: 1.65, color: "#3a3733" }}>{service.finding.intro}</p>
+        <table role="table" className={v.changes}>
+          <thead role="rowgroup"><tr role="row">{service.finding.head.map((h) => <th key={h} role="columnheader" scope="col">{h}</th>)}</tr></thead>
+          <tbody role="rowgroup">{service.finding.rows.map(([what, pages]) => <tr key={what} role="row"><th role="rowheader" scope="row" style={{ width: "auto" }}>{what}</th><td role="cell" data-label="Pages">{pages}</td></tr>)}</tbody>
+        </table>
+        <p className={v.caveat}>{service.finding.note} <a href={service.finding.link.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{service.finding.link.label}<span className="sr-only"> (opens in a new tab)</span></a></p>
+      </FadeIn>}
       {!isMedical && details}
     </div></section>
 

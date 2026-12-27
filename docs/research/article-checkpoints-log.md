@@ -1750,9 +1750,30 @@ New pages:
 - /blog/quickbooks-api-integration. "quickbooks api" has 2,400 searches a month and "quickbooks integration" 720 (Google Keyword Planner, US, read 27 December). Prices and limits come from Intuit, Zapier and Synder; how our sync behaves comes from its code. It sits in the cost topic so its related articles are the booking and build-or-buy guides.
 - /services/website-accessibility. "ada compliant website design" has 390 searches a month and "website accessibility services" 90. The proof is our own testing of two sites we built, and the page says so. No price yet: the owner sets it.
 
-Facts: 33 dated entries added to spec-facts.json. Re-read the HHS and Justice Department dates by 10 February, and the Intuit, Zapier and Synder prices by 25 February.
+Facts: 39 dated entries added to spec-facts.json. Re-read the HHS and Justice Department dates by 10 February, along with what Intuit says about ChatGPT, Claude and its own beta tool, and the Intuit, Zapier and Synder prices by 25 February.
 
 Wording was checked by a second reviewer, one page at a time. We kept "Medicare or Medicaid" because HHS counts all of Medicare, and kept the seven connection steps because people search for them.
+
+Later the same day the two new pages went through all six checkpoint checks, one check at a time, then a similarity check, a reasoning check and the question of whether each needs its own data. Both did:
+- [Health center home pages](datasets/health-center-homepage-axe-2026-12/README.md): 150 websites drawn at random from the government's list of health centers, 126 readable, 106 with at least one WCAG failure on the home page. It's on the accessibility page and linked from the medical page.
+- [QuickBooks connection prices](datasets/quickbooks-integration-prices-2026-12/README.md): 96 companies that sell QuickBooks connections, 21 with a starting price, middle $3,000 ($2,250 without the five that are a seller's own estimate). It's in the QuickBooks guide.
+
+| Check | Accessibility page | QuickBooks guide |
+|---|---|---|
+| Next question | Added whether we test every page. How long a test takes needs the owner's figures | Added what the API does, how long a build takes and what other sellers charge |
+| Dealbreakers | Added what access we need and patient information. Our price is still open | Added part payments, how to disconnect and who owns the code. Our price for a system someone already runs is still open |
+| Entities | WCAG spelled out, Section 504, money passed on, VPAT, alt text | OAuth 2.0, idempotency, Stripe payout batches |
+| Fresh angle | What the HHS rule leaves out (45 CFR 84.85) | Connecting ChatGPT or Claude to QuickBooks |
+| Answer paragraphs | Opening and FAQs reworded to answer first | Section openings reworded to answer first |
+| Fact check | Staff numbers beside each date, mobile apps named, small-group note on plug-ins | Price levels and extra calls reworded, private apps and test calls confirmed with Intuit |
+| Similarity | Overlaps the medical and nonprofit pages on dates only, and they link here | No harmful overlap; sync detail stays on this page |
+| Reasoning | Our results, not our effort, beside each claim | The seller price check, estimates counted separately |
+| Own data | Yes, made | Yes, made |
+| Final read, two rounds | Every fix that held up is in | Every fix that held up is in |
+
+The five older pages got a second read and a last check. Training says the ADA rule is about the course, but students have to book it first. Medical and nonprofit now name mobile apps and say some content is exempt. AI SEO gives the corrected November reading beside the August one and says impressions aren't visits or sales. The class registration post says we built the school's system, and that we can't say how much of the rise came from the website. None of the five needs its own data.
+
+Not taken from the review: a separate page for each data set's method, because each README covers it, and keeping the federal dates on one page only, because every copy reads the same entry in spec-facts.json.
 
 Checks on the final build: types, lint, 14 tests, claims, dates, all guards, release check on 191 addresses and the SEO check, all passed. axe at 390 and 1280 px on the homepage and every changed page: 0 problems. No page scrolls sideways.
 

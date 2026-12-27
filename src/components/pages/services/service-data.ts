@@ -38,6 +38,8 @@ export type ServicePreview = {
   problemTitle: string;
   problemIntro: string;
   checks: [string, string][];
+  /** A result from our own published data set, shown under the checks (27 Dec 2026). Rows are [what, pages]. */
+  finding?: { id: string; title: string; intro: string; head: [string, string]; rows: [string, string][]; note: string; link: { label: string; href: string } };
   detailsTitle: string;
   detailsIntro: string;
   details: [string, string][];
@@ -332,7 +334,7 @@ export const servicePreviews: ServicePreview[] = [
     slug: "ai-seo", name: "AI SEO & GEO", category: "AI SEO, AEO & GEO services",
     relatedService: { name: "CMS website development", href: "/services/cms-development" },
     title: "AI SEO services.", accent: "Generative engine optimization and AEO.",
-    lead: "Some buyers now ask ChatGPT or Google's AI answers which business to call. For small businesses with a working website, our AI SEO work covers generative engine optimization (GEO) and answer engine optimization (AEO): ten buyer questions, one shipped improvement a month and an honest report, from $500 a month. If we built your site, the AI-search setup is already in it, and the Website Care & SEO Plan keeps it current.",
+    lead: "Some buyers now ask ChatGPT or Google's AI answers which business to call. For small businesses with a working website, our AI SEO work covers generative engine optimization (GEO) and answer engine optimization (AEO): ten buyer questions, one shipped improvement a month and a report on what changed, from $500 a month. If we built your site, the AI-search setup is already in it, and the Website Care & SEO Plan keeps it current.",
     image: pandaPatchesAiProof.src, imageAlt: pandaPatchesAiProof.alt, imageCaption: "Panda Patches / Founder-affiliated / Search Console screenshot",
     problemTitle: "Is your business missing from AI answers?", problemIntro: `Google says optimizing for its AI answers is still SEO. So we start with what AI tools actually read: clear answers on crawlable pages and accurate business facts. It can be worth it. Orbit Media found AI visitors to 97 B2B sites were about 3x more likely to become leads, though Google still sent about 100 times more traffic (read ${asOf("orbit-media-ai-lead-rate")}).`,
     checks: [["Buyer questions", "Choose ten questions across one product or service area and up to five priority pages."], ["Page access", "Check whether the answer is in readable HTML, with descriptive headings and appropriate structured data."], ["An improvement shipped", "Agree one page improvement or small technical task, implement it and verify it each month."], ["Measurement limits", "Report changes, visibility signals and enquiries separately; an impression is not a visit or a sale."]],

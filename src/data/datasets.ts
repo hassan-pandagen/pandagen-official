@@ -8,6 +8,7 @@ const SITE = "https://www.pandacodegen.com";
 type DatasetEntry = {
     folder: string;
     posts: string[];
+    page?: string; // a page outside the blog, such as "/services/website-accessibility"
     name: string;
     description: string;
     collected: string; // YYYY-MM-DD
@@ -226,18 +227,53 @@ export const datasets: DatasetEntry[] = [
         format: "text/csv",
         keywords: ["Elementor", "SEO", "heading structure", "PageSpeed Insights"],
     },
+    {
+        folder: "health-center-homepage-axe-2026-12",
+        posts: [],
+        page: "/services/website-accessibility",
+        name: "Automatic accessibility check of 126 US health center home pages (27 December 2026)",
+        description: "Home pages of US health centers that hold a federal Health Center Program grant, drawn at random from HRSA's public list and checked once with axe-core 4.14.1 against its WCAG 2.0 and 2.1 A and AA rules. 106 of the 126 pages read (84%) failed at least one check: text contrast on 77 pages, links with no name on 65, pictures with no description on 21. 32 of the 39 pages that loaded an accessibility plug-in failed, and 74 of the 87 without one. No health center is named. Includes the sampling, scanning and counting scripts.",
+        collected: "2026-12-27",
+        variableMeasured: "Failed axe-core rules and failing elements per home page, and whether an accessibility plug-in loaded",
+        measurementTechnique: "axe-core 4.14.1 in headless Chrome at 1280 x 900, one load per page, random sample of 150 from HRSA's Health Center Service Delivery Sites list, 126 readable",
+        file: "dataset.json",
+        format: "application/json",
+        keywords: ["website accessibility", "WCAG 2.1", "health centers", "Section 504"],
+    },
+    {
+        folder: "quickbooks-integration-prices-2026-12",
+        posts: ["quickbooks-api-integration"],
+        name: "Published starting prices for QuickBooks integrations, 21 sellers (27 December 2026)",
+        description: "What companies that connect other systems to QuickBooks publish as a starting price, read on their own pages on 27 December 2026. 21 of 96 publish one, from $350 to $50,000, with a median of $3,000. Six price one-way and two-way connections separately, and 13 give a build time. Company names are removed. Includes the 32 searches and the collection script.",
+        collected: "2026-12-27",
+        variableMeasured: "Starting price in US dollars, what it covers, direction of the sync and published build time per seller",
+        measurementTechnique: "32 US Google searches, two result pages each; prices read by hand on each seller's own pages",
+        file: "dataset.json",
+        format: "application/json",
+        keywords: ["QuickBooks integration", "integration cost", "QuickBooks API"],
+    },
 ];
 
+export const datasetFolderUrl = (folder: string) => `${REPO}/tree/main/docs/research/datasets/${folder}`;
+
 export function datasetSchemas(postId: string) {
+    return schemas(`/blog/${postId}`, d => d.posts.includes(postId));
+}
+
+export function pageDatasetSchemas(path: string) {
+    return schemas(path, d => d.page === path);
+}
+
+function schemas(path: string, used: (d: DatasetEntry) => boolean) {
     return datasets
-        .filter(d => d.posts.includes(postId))
+        .filter(used)
         .map(d => ({
             "@type": "Dataset",
-            "@id": `${SITE}/blog/${postId}#dataset-${d.folder}`,
+            "@id": `${SITE}${path}#dataset-${d.folder}`,
             name: d.name,
             description: d.description,
-            url: `${SITE}/blog/${postId}`,
-            sameAs: `${REPO}/tree/main/docs/research/datasets/${d.folder}`,
+            url: `${SITE}${path}`,
+            sameAs: datasetFolderUrl(d.folder),
             license: "https://creativecommons.org/licenses/by/4.0/",
             isAccessibleForFree: true,
             creator: { "@type": "Organization", name: "PandaCodeGen", url: SITE },

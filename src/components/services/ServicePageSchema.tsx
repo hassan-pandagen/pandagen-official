@@ -8,6 +8,7 @@ function publishedStartingPrice(slug: string): number | null {
   return match ? Number(match[1].replace(/,/g, "")) : null;
 }
 import { serviceOutputs, OWNERSHIP_ON_HANDOVER, SERVICE_PORTABILITY } from "@/data/platform-portability";
+import { pageDatasetSchemas } from "@/data/datasets";
 
 type ServicePageSchemaProps = {
   path: string;
@@ -73,6 +74,7 @@ export default function ServicePageSchema({ path, name, description, breadcrumb,
             })),
           }]
         : []),
+      ...pageDatasetSchemas(path),
     ],
   };
 

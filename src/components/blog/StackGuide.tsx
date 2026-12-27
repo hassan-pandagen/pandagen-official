@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { blogPosts } from "@/data/blog";
 import { stackGuidePosts } from "@/data/stack-guides";
+import { datasetSchemas } from "@/data/datasets";
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import { postCrumbs } from "@/data/hubs";
@@ -55,6 +56,7 @@ export default function StackGuide({ id, children }: { id: string; children: Rea
   const schema = { "@context": "https://schema.org", "@graph": [
     { "@type": "Article", "@id": `${url}#article`, headline: post.title, description: post.excerpt, datePublished: post.published, dateModified: post.lastModified, image: ogImageUrlForPath(`/blog/${id}`), mainEntityOfPage: url, inLanguage: "en-US", author: { "@type": "Person", "@id": (AUTHORS[post.author] ?? AUTHORS.Hassan).schemaId, name: (AUTHORS[post.author] ?? AUTHORS.Hassan).name, url: `https://www.pandacodegen.com${(AUTHORS[post.author] ?? AUTHORS.Hassan).href}` }, publisher: { "@id": "https://www.pandacodegen.com/#organization" } },
     { "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: (post.faqs ?? []).map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
+    ...datasetSchemas(id),
   ] };
   return <main className={s.main}><article className={s.article}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
