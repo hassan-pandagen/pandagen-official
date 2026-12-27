@@ -66,7 +66,7 @@ const added = [
   },
   {
     label: "Deliveries confirmed by the carrier",
-    body: "DHL shipments are checked daily and marked delivered from the carrier's own record, so the review request goes out after a real delivery, not a guessed one.",
+    body: "DHL shipments are checked every 30 minutes and marked delivered from the carrier's own record, so the review request goes out after a real delivery, not a guessed one.",
   },
 ];
 

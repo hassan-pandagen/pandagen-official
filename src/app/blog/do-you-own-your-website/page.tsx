@@ -223,7 +223,7 @@ export default function DoYouOwnYourWebsitePage() {
                         <li>If they agree, have a lawyer read the assignment before you both sign, especially if the site matters to your income.</li>
                     </ol>
                     <BlogText>
-                        If your developer has disappeared, start with the domain. Contact the registrar with proof that the business is yours, then the hosting company. Save a copy of every public page and download any exports you can reach.
+                        If your developer has disappeared, start with the domain. Contact the registrar with proof that the business is yours, then the hosting company. Save a copy of every public page and download any exports you can reach. We also read <Link href="/services/website-takeover#accounts" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what 16 services say about getting your account back</Link> and which proof each one asks for.
                     </BlogText>
 
                     <BlogHeader>What a developer can fairly keep</BlogHeader>

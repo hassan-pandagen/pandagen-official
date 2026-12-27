@@ -1,7 +1,7 @@
 import Link from "next/link";
 import StackGuide, { GuideTable, stackGuideMetadata } from "@/components/blog/StackGuide";
 import { amount, asOf, spec } from "@/data/spec-facts";
-import { COMMERCIAL, startingPrice } from "@/data/company-facts";
+import { COMMERCIAL, SUPPORT_CALENDAR_DAYS, startingPrice } from "@/data/company-facts";
 import { datasetFolderUrl } from "@/data/datasets";
 
 // 27 Dec 2026, owner's go ("go hard on ASAM like"): the QuickBooks piece of the priorities plan.
@@ -114,7 +114,7 @@ export default function Page() {
     <p>Six of the 21 also price syncing both ways, and that costs two to three times as much as one way. Our sync for A Step Above Medical only goes one way. Thirteen say how long the work takes: from four working days to 12 weeks, and nine of them say four weeks or less.</p>
     <p>We found the sellers through 32 US Google searches, such as &ldquo;quickbooks integration services pricing&rdquo;, and left ourselves out. {src(datasetFolderUrl("quickbooks-integration-prices-2026-12"), "The prices and the full list of searches")} are on GitHub, without company names.</p>
     <h3>What does it cost with us?</h3>
-    <p>From {connectionPrice}, to send payments and refunds from one system you already use into QuickBooks Online. If one receipt for each payment and each refund is all your books need, that&apos;s your starting price. It&apos;s low because it leaves out invoices, discounts, sales tax and syncing both ways. Those cost more.</p>
+    <p>From {connectionPrice}, to send payments and refunds from one system you already use into QuickBooks Online. If one receipt for each payment and each refund is all your books need, that&apos;s your starting price. Both sellers under $1,000 in the table only set up a ready-made connector. Ours is built for your system, and it&apos;s low because it leaves out invoices, discounts, sales tax and syncing both ways. Those cost more. You get {SUPPORT_CALENDAR_DAYS.starter} calendar days of free support after it goes live.</p>
     <p>How your system shares its payments, how many ways you take money and how much has already been typed in by hand can move the price too. We check all of that for free, then give you a fixed price in writing. If you&apos;re buying a new website with bookings, payments and a portal, QuickBooks sync is included when you need it, and those start at {systemPrice}.</p>
     <p>Intuit&apos;s access costs nothing at the volumes above. The sync has to run somewhere, though. If your system can&apos;t run it, you also need a hosting account, such as {fact("vercel-pro-price", "Vercel Pro")} at {spec("vercel-pro-price").value}. The other running cost is attention: someone has to notice a failed payment, reconnect a lapsed login and update the sync when you add a service. Agree who does that before launch.</p>
     <p>Before you pay anyone, us included, try the free connector on a month of sales. If your bookkeeper stops retyping, you&apos;re done. Thinking about a whole new system? <Link href="/blog/build-vs-buy-software-2026-cost-comparison">Compare building one with renting one</Link> first.</p>

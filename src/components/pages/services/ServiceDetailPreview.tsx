@@ -35,19 +35,20 @@ import type { ServicePreview } from "./service-data";
 import { previewFaqs } from "./preview-faqs";
 import s from "@/components/redesign/CommercialPreview.module.css";
 import v from "./ServicesPreview.module.css";
+import t from "./DataTable.module.css";
 
 // 4 Dec 2026 template pass (tothbot): section headings name the page topic, not "Questions people ask."
 const TOPIC: Record<string, string> = {
   wordpress: "WordPress website", "custom-engineering": "Custom software", "ai-automation": "AI automation", ecommerce: "Online store", shopify: "Shopify store", woocommerce: "WooCommerce store",
   wix: "Wix website", squarespace: "Squarespace website", webflow: "Webflow website", gohighlevel: "GoHighLevel website",
   "ai-seo": "AI SEO", "cms-development": "CMS", "backend-development": "Backend", "small-business-website-design": "Small business website",
-  "medical-website-design": "Medical website", "training-business-websites": "Class booking system", "website-maintenance": "Website maintenance", "website-redesign": "Website redesign", "nextjs-development": "Next.js", "nonprofit-website-design": "Nonprofit website", "landing-page-design": "Landing page", "website-accessibility": "Website accessibility",
+  "medical-website-design": "Medical website", "training-business-websites": "Class booking system", "website-maintenance": "Website maintenance", "website-redesign": "Website redesign", "nextjs-development": "Next.js", "nonprofit-website-design": "Nonprofit website", "landing-page-design": "Landing page", "website-accessibility": "Website accessibility", "website-takeover": "Website takeover",
 };
 // Owner, 3 Dec 2026: not locked to one stack.
 const STACK_LINE = "Our usual stack is Next.js, Sanity and Supabase, and we also build on the platform or cloud you already use when it fits better.";
 
 // Pages where the stack sentence does not belong: no build is being chosen there.
-const NO_STACK_LINE = new Set(["training-business-websites", "medical-website-design", "website-maintenance", "ai-seo", "nextjs-development", "website-accessibility"]);
+const NO_STACK_LINE = new Set(["training-business-websites", "medical-website-design", "website-maintenance", "ai-seo", "nextjs-development", "website-accessibility", "website-takeover"]);
 
 const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: string }>> = {
   "training-business-websites": {
@@ -70,6 +71,11 @@ const HERO_PROOF: Partial<Record<string, { text: string; href: string; label: st
     href: "/services/website-accessibility#rules",
     label: "See your date and the official text",
   },
+  "website-takeover": {
+    text: `Check one thing today: whose name your domain is registered in. If it's a .com in your name, ICANN's rules give the registrar ${spec("icann-transfer-code").value} to send you its transfer code once you ask.`,
+    href: "/services/website-takeover#accounts",
+    label: "See which accounts you can get back yourself",
+  },
 };
 
 const heroFocus: Record<string, string> = {
@@ -77,7 +83,7 @@ const heroFocus: Record<string, string> = {
   shopify: "speed", woocommerce: "Keep", wix: "without losing", squarespace: "Redesign it", webflow: "safely",
   gohighlevel: "CRM", "ai-seo": "AEO", "cms-development": "without a developer",
   "backend-development": "portals", "small-business-website-design": "founders",
-  "medical-website-design": "clinics", "training-business-websites": "less admin", "website-maintenance": "fixes", "website-redesign": "redirect plan", "nextjs-development": "portals", "nonprofit-website-design": "without", "landing-page-design": "single offers", "website-accessibility": "fix it",
+  "medical-website-design": "clinics", "training-business-websites": "less admin", "website-maintenance": "fixes", "website-redesign": "redirect plan", "nextjs-development": "portals", "nonprofit-website-design": "without", "landing-page-design": "single offers", "website-accessibility": "fix it", "website-takeover": "someone else built",
 };
 
 export default function ServiceDetailPreview({ service }: { service: ServicePreview }) {
@@ -175,7 +181,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
       {service.changes && <FadeIn>
         <h3 style={{ fontSize: 22, fontWeight: 650, margin: "48px 0 8px" }}>{service.changes.title}</h3>
         {/* Rows stack on phones, so "After" is never off screen. The roles keep it a table for screen readers once CSS changes the display. */}
-        <table role="table" className={v.changes}>
+        <table role="table" className={t.table}>
           <thead role="rowgroup"><tr role="row">{["What", "Before", "After"].map((h) => <th key={h} role="columnheader" scope="col">{h}</th>)}</tr></thead>
           <tbody role="rowgroup">{service.changes.rows.map(([what, before, after]) => <tr key={what} role="row"><th role="rowheader" scope="row">{what}</th><td role="cell" data-label="Before">{before}</td><td role="cell" data-label="After">{after}</td></tr>)}</tbody>
         </table>
@@ -192,7 +198,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
       {service.finding && <FadeIn>
         <h3 id={service.finding.id} style={{ fontSize: 22, fontWeight: 650, margin: "56px 0 8px" }}>{service.finding.title}</h3>
         <p style={{ maxWidth: 760, marginBottom: 14, fontSize: 17, lineHeight: 1.65, color: "#3a3733" }}>{service.finding.intro}</p>
-        <table role="table" className={v.changes}>
+        <table role="table" className={t.table}>
           <thead role="rowgroup"><tr role="row">{service.finding.head.map((h) => <th key={h} role="columnheader" scope="col">{h}</th>)}</tr></thead>
           <tbody role="rowgroup">{service.finding.rows.map(([what, pages]) => <tr key={what} role="row"><th role="rowheader" scope="row" style={{ width: "auto" }}>{what}</th><td role="cell" data-label={service.finding?.head[1]}>{pages}</td></tr>)}</tbody>
         </table>
@@ -212,7 +218,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     </div></section>}
 
     <section className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
-      <div className={v.processGrid}><div className={v.processIntro}><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.process?.label.replace(/^\d+ \/ /, "") ?? "The process"}</p><h2 className={s.heading}>{service.process?.title ?? <>{TOPIC[service.slug] ?? "Project"} steps,{" "}<br /><HeadingEmphasis text="from first call to handover." /></>}</h2><p>{service.process?.intro ?? "Each stage creates something you can review. Your proposal names the deliverables and the point where you accept them."}</p>{MIGRATION_SERVICES.has(service.slug) ? <p>Before launch, we check that Google can access the intended public pages, existing links still work, and important images and downloads remain available. <Link href="/blog/will-migrating-hurt-my-seo#migration-seo-checklist" className="underline">See the full migration checklist</Link>.</p> : null}</div><div className={v.processList}>{service.steps.map(([title, body], index) => <div className={v.processStep} key={title}><b>0{index + 1}</b><div><h3>{title}</h3><p>{body}</p></div></div>)}</div></div>
+      <div className={v.processGrid}><div className={v.processIntro}><p className={`${s.eyebrow} ${v.eyebrow}`}>{service.process?.label.replace(/^\d+ \/ /, "") ?? "The process"}</p><h2 className={s.heading}>{service.process?.title ?? <>{TOPIC[service.slug] ?? "Project"} steps,{" "}<br /><HeadingEmphasis text="from first call to handover." /></>}</h2><p>{service.process?.intro ?? "Each stage creates something you can review. Your proposal names the deliverables and the point where you accept them."}</p>{MIGRATION_SERVICES.has(service.slug) ? <p>Before launch, we check that Google can open every page you want found, that your old links still work, and that images and downloads still open. <Link href="/blog/will-migrating-hurt-my-seo#migration-seo-checklist" className="underline">See the full migration checklist</Link>.</p> : null}</div><div className={v.processList}>{service.steps.map(([title, body], index) => <div className={v.processStep} key={title}><b>0{index + 1}</b><div><h3>{title}</h3><p>{body}</p></div></div>)}</div></div>
     </div></section>
 
     <section id="scope" className={`${s.section} ${s.sectionDark}`}><div className={s.wrap}>
@@ -224,7 +230,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
     {isMedical && <section aria-label="Website editing and technical setup" className={s.section}><div className={s.wrap}>{details}</div></section>}
     {isMedical && <ServiceSearchFoundations slug={service.slug} />}
 
-    {service.slug !== "training-business-websites" && service.slug !== "website-maintenance" && service.slug !== "ai-seo" && service.slug !== "ai-automation" && service.slug !== "landing-page-design" && service.slug !== "backend-development" && service.slug !== "website-accessibility" && !isMedical && <ServicePackage slug={service.slug} />}
+    {service.slug !== "training-business-websites" && service.slug !== "website-maintenance" && service.slug !== "ai-seo" && service.slug !== "ai-automation" && service.slug !== "landing-page-design" && service.slug !== "backend-development" && service.slug !== "website-accessibility" && service.slug !== "website-takeover" && !isMedical && <ServicePackage slug={service.slug} />}
 
     {keeps && <OwnershipCompare platforms={keeps} serviceSlug={service.slug} number="06" />}
 

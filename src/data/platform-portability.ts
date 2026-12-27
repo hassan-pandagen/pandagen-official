@@ -407,7 +407,7 @@ export const PLATFORM_PORTABILITY: readonly PortabilityFact[] = [
     quote: "Your export file will include your posts, pages, and comments but will not include your theme design, customizations, or plugins.",
     also: { sourceUrl: "https://wordpress.com/support/restore/download-backup/", quote: "This feature is available on sites with the WordPress.com Business and Commerce plans." } },
   { platform: "wordpress-com", item: "pages", status: "exports", checkedAt: C,
-    detail: "Tools, Export downloads an content file with your pages, posts, comments, categories and tags.",
+    detail: "Tools, Export downloads a content file with your pages, posts, comments, categories and tags.",
     sourceUrl: "https://wordpress.com/support/export/",
     quote: "This file contains your posts, pages, comments, categories, and tags, plus links to your media files (not the actual files)." },
   { platform: "wordpress-com", item: "posts", status: "exports", checkedAt: C,
@@ -521,7 +521,7 @@ const STORE_DATA: OurBuildCell = {
 /** The rows after Products repeat less: same system, same accounts. */
 const STORE_DATA_SAME: OurBuildCell = {
   status: "account",
-  detail: "In the same store system or database as your products, under accounts you control.",
+  detail: "In the same store system or database as your products, under accounts you control. If you keep the CRM or store you use now, they stay there.",
   basis: [OWNERSHIP, STACK_DATA],
 };
 
@@ -568,17 +568,17 @@ export const OUR_BUILD: Record<PortabilityItem, OurBuildCell> = {
   }),
   domain: checked({
     status: "account",
-    detail: "Control of the production accounts is part of handover. Hosting moves to your own account on request or when an engagement ends.",
+    detail: "Control of the production accounts is part of handover. If we host the site for you, hosting moves to your own account when you ask or when the work ends.",
     basis: [OWNERSHIP, HOSTING],
   }),
 };
 
 /** What else is handed over, listed under the table and in the Service schema's serviceOutput. */
 export const OUR_HANDOVER: readonly { label: string; detail: string; basis: Basis[] }[] = [
-  checked({ label: "Code and design files", detail: "The project code and design files we create for you.", basis: [OWNERSHIP] }),
+  checked({ label: "Code and design files", detail: "The project code and design files we create for you. They're yours once you've paid in full.", basis: [OWNERSHIP] }),
   checked({ label: "Written instructions", detail: "Instructions handed over with the project files. If you take a care plan later, we keep sharing the documentation with you.", basis: [OWNERSHIP, CARE_PLAN] }),
   checked({ label: "Training on your editor", detail: "An editing walkthrough at handover, so your team can update the site. Every build that uses Sanity includes training on Sanity Studio and written documentation for it. On Starter, the content editor is set up, documented, and we train you on it.", basis: [WALKTHROUGH, SANITY_TRAINING, STARTER_TRAINING] }),
-  checked({ label: "Your accounts", detail: "Control of the production accounts. Hosting moves to your own account on request or when an engagement ends.", basis: [OWNERSHIP, HOSTING] }),
+  checked({ label: "Your accounts", detail: "Control of the production accounts. If we host the site for you, hosting moves to your own account when you ask or when the work ends.", basis: [OWNERSHIP, HOSTING] }),
   checked({ label: "No required care plan", detail: "Your build keeps working without a PandaCodeGen care plan. Hosting and other provider services still need their own arrangements.", basis: [NO_SUBSCRIPTION, HOSTING, THIRD_PARTY] }),
 ];
 

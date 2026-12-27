@@ -3201,6 +3201,240 @@
       "verifiedAt": "2026-12-27",
       "reviewDays": 90,
       "source": "https://www.law.cornell.edu/cfr/text/45/84.85"
+    },
+    "icann-transfer-code": {
+      "vendor": "ICANN",
+      "label": "Transfer code for a domain",
+      "value": "five calendar days",
+      "qualifier": "the longest a registrar may take after the registered name holder asks; generic endings such as .com, not country codes; a transfer can still be refused in listed cases, such as within 60 days of registration or of a previous transfer",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en"
+    },
+    "godaddy-registrant-recovery": {
+      "vendor": "GoDaddy",
+      "label": "Recovery for a listed registrant",
+      "value": "a color copy of a government photo ID",
+      "qualifier": "for someone listed as the registrant who can't get into the account; business documents as well if a company is listed",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://www.godaddy.com/help/regain-access-to-my-domain-or-my-godaddy-account-4043"
+    },
+    "google-business-ownership-request": {
+      "vendor": "Google",
+      "label": "Business Profile ownership request",
+      "value": "3 days",
+      "qualifier": "how long the current owner has to respond; after that you may have the option to claim the profile",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://support.google.com/business/answer/4566671?hl=en"
+    },
+    "google-analytics-no-admin": {
+      "vendor": "Google",
+      "label": "Analytics account with no admin",
+      "value": "an analytics.txt file on your site",
+      "qualifier": "proof that you own every site in the account, sent with Google's form",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://support.google.com/analytics/answer/15191460?hl=en"
+    },
+    "google-search-console-lost-owner": {
+      "vendor": "Google",
+      "label": "Search Console after the only owner leaves",
+      "value": "verify the site yourself, then remove the previous owner's verification",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://support.google.com/webmasters/answer/9008080?hl=en"
+    },
+    "google-tag-manager-no-admin": {
+      "vendor": "Google",
+      "label": "Tag Manager account with no admin",
+      "value": "30 days",
+      "qualifier": "the account is deleted, and users with read access have this long to export it",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://support.google.com/tagmanager/answer/6107011?hl=en"
+    },
+    "wordpress-password-database": {
+      "vendor": "WordPress.org",
+      "label": "Resetting a WordPress password without the old login",
+      "value": "through the site's database or by FTP",
+      "qualifier": "needs access to the hosting",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://wordpress.org/documentation/article/reset-your-password/"
+    },
+    "wordpress-com-transfer": {
+      "vendor": "WordPress.com",
+      "label": "Who can transfer a site",
+      "value": "only the site owner",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://wordpress.com/support/transfer-a-site/"
+    },
+    "wordpress-com-proof": {
+      "vendor": "WordPress.com",
+      "label": "Proof for account recovery",
+      "value": "a transaction ID from a payment, an activation link or a two-step code",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://wordpress.com/support/account-recovery/verify-ownership/"
+    },
+    "squarespace-owner-unavailable": {
+      "vendor": "Squarespace",
+      "label": "When the current owner is unavailable",
+      "value": "each request is reviewed individually",
+      "qualifier": "may ask for photo ID, business documents, billing records or the account ID",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://support.squarespace.com/hc/en-us/articles/115009089107-Verify-ownership-of-your-Squarespace-account"
+    },
+    "wix-site-ownership": {
+      "vendor": "Wix",
+      "label": "Who owns a site on a paid plan",
+      "value": "typically whoever's billing details paid for it",
+      "qualifier": "in a dispute Wix may ask for an ID or a business license",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://support.wix.com/en/article/wix-site-and-content-ownership"
+    },
+    "wix-ownership-dispute": {
+      "vendor": "Wix",
+      "label": "Ownership requests from someone else",
+      "value": "may not be granted if you didn't create the site",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://support.wix.com/en/article/wix-account-and-site-ownership-disputes"
+    },
+    "webflow-agency-workspace": {
+      "vendor": "Webflow",
+      "label": "A site in an agency's Workspace",
+      "value": "the Workspace owns the site",
+      "qualifier": "if the agency can't be reached, Webflow can't transfer or export the site, and in some cases may release the domain; contracts aren't accepted as proof",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://help.webflow.com/hc/en-us/articles/46084277246483-Site-ownership"
+    },
+    "wpengine-owner-unavailable": {
+      "vendor": "WP Engine",
+      "label": "When the only owner is unavailable",
+      "value": "very limited ways to help",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://wpengine.com/support/users/"
+    },
+    "github-repository-transfer": {
+      "vendor": "GitHub",
+      "label": "Transferring a repository",
+      "value": "administrator access",
+      "qualifier": "the invitation expires after one day",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository"
+    },
+    "vercel-project-transfer": {
+      "vendor": "Vercel",
+      "label": "Transferring a project",
+      "value": "an owner of the team it's leaving",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://vercel.com/docs/projects/transferring-projects"
+    },
+    "vercel-account-recovery": {
+      "vendor": "Vercel",
+      "label": "Account recovery form",
+      "value": "has an option for a business account, team or project",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://vercel.com/accountrecovery"
+    },
+    "shopify-store-owner": {
+      "vendor": "Shopify",
+      "label": "Store owner",
+      "value": "one owner per store",
+      "qualifier": "the owner or an organization administrator makes the change",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/change-transfer-ownership"
+    },
+    "square-account-owner": {
+      "vendor": "Square",
+      "label": "Transferring an account",
+      "value": "only account owners",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://squareup.com/help/us/en/article/7675-transfer-ownership-of-your-square-account"
+    },
+    "lovable-code-any-plan": {
+      "vendor": "Lovable",
+      "label": "Keeping the code outside Lovable",
+      "value": "in your own repository, on any plan",
+      "qualifier": "the database is exported separately, without stored files, Edge Function code or secrets; ownership passes to a member of the workspace",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://docs.lovable.dev/introduction/faq"
+    },
+    "anthropic-api-training-default": {
+      "vendor": "Anthropic",
+      "label": "Training on what businesses send through the API",
+      "value": "not used by default",
+      "qualifier": "commercial products, including the API; sending feedback or opting in changes that",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training"
+    },
+    "anthropic-api-retention": {
+      "vendor": "Anthropic",
+      "label": "How long API inputs and outputs are kept",
+      "value": "within 30 days",
+      "qualifier": "deleted automatically; exceptions include stored files, usage-policy reviews and legal requirements",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data"
+    },
+    "openai-api-training-default": {
+      "vendor": "OpenAI",
+      "label": "Training on API data",
+      "value": "not used unless you opt in",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://developers.openai.com/api/docs/guides/your-data"
+    },
+    "openai-api-log-retention": {
+      "vendor": "OpenAI",
+      "label": "How long abuse-monitoring logs are kept",
+      "value": "up to 30 days",
+      "qualifier": "some features keep data longer, such as the Responses API when storing is left on",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://developers.openai.com/api/docs/guides/your-data"
+    },
+    "anthropic-spend-limit": {
+      "vendor": "Anthropic",
+      "label": "Monthly spend limit on the API",
+      "value": "requests are refused until the limit resets or is raised",
+      "qualifier": "set for the organization or for one workspace",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://platform.claude.com/docs/en/api/rate-limits"
+    },
+    "openai-hard-spend-limit": {
+      "vendor": "OpenAI",
+      "label": "Monthly spend limit on the API",
+      "value": "only stops requests when the hard limit is switched on",
+      "qualifier": "by default a spend limit only watches the spending; a hard limit isn't instant, so spending can pass it slightly",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://help.openai.com/en/articles/9186755-managing-your-work-in-the-api-platform-with-projects"
+    },
+    "google-site-move-redirects": {
+      "vendor": "Google",
+      "label": "How long to keep redirects after a site move",
+      "value": "at least 1 year",
+      "qualifier": "generally, and longer where possible; permanent server-side redirects straight to the final address, and not many old addresses to one unrelated page such as the home page",
+      "verifiedAt": "2026-12-28",
+      "reviewDays": 90,
+      "source": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
     }
   }
 }

@@ -11,6 +11,7 @@ import TopicUpLink from "@/components/blog/TopicUpLink";
 import { BlogAuthor, BlogHeader, BlogList, BlogText, InsightBox } from "@/components/ui/BlogStyles";
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
+import { wordpressMovePrices } from "@/data/datasets";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const QuoteModalButton = dynamicImport(() => import("@/components/ui/QuoteModalButton"));
@@ -193,7 +194,9 @@ export default function WordPressMigrationCostPage() {
                     <InsightBox variant="info" label="Why this page publishes only our own tiers">
                         The prices above are ours. We do not publish a market-wide range for a WordPress migration,
                         because ranges like that mix unlike project types, scopes, regions and levels of finish, and a
-                        figure stated without a defined sample and scope is not something a buyer can plan against. When you
+                        figure stated without a defined sample and scope is not something a buyer can plan against. What we do have is a
+                        count: on 28 December 2026, {wordpressMovePrices.publish} companies published their own price for moving a WordPress site to custom code,
+                        and the middle one was about ${wordpressMovePrices.middle.toLocaleString("en-US")}. <Link href="/services/wordpress-migration#market-prices" className="underline underline-offset-4">See the price table and its limits</Link>. When you
                         see an average elsewhere, check whether it mixes free host transfers with full platform
                         rebuilds. Establish which
                         job you are buying first, then use our tiers as a starting point and let the accepted written

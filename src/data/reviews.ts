@@ -93,7 +93,7 @@ export const CLIENT_REVIEWS: readonly ClientReview[] = [
         websiteUrl: 'https://astepabovemed.com/',
         quote: 'They delivered on time everything that was requested.',
         snippet: 'They delivered on time everything that was requested.',
-        name: 'Dillon Lynch, Founder, A Step Above Medical',
+        name: 'Dillon Lynch, Co-founder, A Step Above Medical', // owner, 28 Dec 2026; Clutch itself prints Founder
         platform: 'Clutch',
         date: 'October 25, 2026',
         publishedOn: '2026-10-25',

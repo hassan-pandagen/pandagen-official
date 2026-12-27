@@ -109,6 +109,10 @@ const RELATED_SERVICE: Record<string, { href: string; anchor: string }> = {
     // 27 Dec 2026: the two accessibility posts had no service to point at until this page existed.
     "web-accessibility-statistics-2026": { href: "/services/website-accessibility", anchor: "website accessibility testing and fixes" },
     "web-accessibility-glossary": { href: "/services/website-accessibility", anchor: "website accessibility testing and fixes" },
+    // 28 Dec 2026: readers stuck with an unfinished or AI-built site, or leaving a developer.
+    "ai-built-website-checklist": { href: "/services/website-takeover", anchor: "website rescue and takeover services" },
+    "lovable-site-not-showing-on-google": { href: "/services/website-takeover", anchor: "website rescue and takeover services" },
+    "website-portability": { href: "/services/website-takeover", anchor: "website takeover services" },
     "how-to-document-business-workflows": { href: "/services/ai-automation", anchor: "AI automation and assistants for business workflows" },
     "build-vs-buy-software-2026-cost-comparison": { href: "/services/custom-engineering", anchor: "custom CRM and custom software development" },
     "quickbooks-api-integration": { href: "/services/custom-engineering", anchor: "custom CRM and custom software development" },

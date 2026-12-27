@@ -30,6 +30,7 @@ const serviceGroups = [
     services: [
       ["website-redesign", "Website redesign", "A website redesign with a redirect plan for your old URLs."],
       ["website-maintenance", "Website maintenance", "Updates, fixes, support and content each month, for any site."],
+      ["website-takeover", "Website rescue and takeover", "Take over a site someone else built, then finish, fix or run it."],
       ["website-accessibility", "Website accessibility", "Test your site with a keyboard and screen reader, then fix it."],
       ["wordpress-migration", "WordPress to Next.js migration", "Plan how your content, links and integrations carry across."],
       ["wix", "Wix websites", "Fix layout issues, redesign the site or plan a migration."],

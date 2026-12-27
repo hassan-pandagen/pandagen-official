@@ -48,7 +48,8 @@ const ADS_FIX = MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adsFix;
 // 1 Dec 2026: the owners' 25-second video review (WhatsApp, recorded in the Bahamas). The quote is
 // word for word from the recording (transcribed locally, names corrected). "Six-fold" stays in their
 // words only and always sits beside the measured counts; never restate it as our claim.
-// Titles: "owners" (owner, 1 Dec 2026); Dillon is "Founder" on Clutch, Jaime "Owner" in our references.
+// Titles: "owners" (owner, 1 Dec 2026). Dillon is "Founder" on Clutch and "Co-founder" on our pages
+// (owner, 28 Dec 2026); Jaime is "Owner" in our references.
 // Spelling: "Jaime", confirmed by their own signature on the 2 Dec 2026 Trustpilot review.
 export const VIDEO_REVIEW = {
   src: "/work/a-step-above-medical-video-review.mp4",

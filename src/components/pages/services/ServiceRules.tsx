@@ -20,7 +20,7 @@ export default function ServiceRules({ rules }: { rules: ServiceRulesContent }) 
           </div>
         </div>)}
       </div>
-      <p className="mt-5 max-w-[55rem] text-[15px] leading-[1.65] md:mt-6" style={{ color: T.body }}>{rules.note}</p>
+      <p className="mt-5 max-w-[55rem] text-[15px] leading-[1.65] md:mt-6" style={{ color: T.body }}>{rules.note}{rules.data && <>{" "}<a href={rules.data.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4" style={{ color: T.accentText }}>{rules.data.label}<span className="sr-only"> (opens in a new tab)</span></a></>}</p>
       {rules.link && <p className="mt-4 text-[16px]"><Link href={rules.link.href} className="font-semibold underline underline-offset-4" style={{ color: T.accentText }}>{rules.link.label}</Link></p>}
     </div>
   </section>;

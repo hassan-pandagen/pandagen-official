@@ -169,6 +169,11 @@ const staticPages: Record<string, StaticOgContent> = {
     label: "Landing page service",
     description: "One page for an ad, a launch or a single offer, built around one action, with the form and tracking tested before launch.",
   },
+  "/services/website-takeover": {
+    title: "Website Rescue and Takeover",
+    label: "Website takeover",
+    description: "We take over a website someone else built: get the accounts into your name, check the code, then finish it, fix it or look after it.",
+  },
   "/services/website-accessibility": {
     title: "Website Accessibility Services",
     label: "Accessibility service",

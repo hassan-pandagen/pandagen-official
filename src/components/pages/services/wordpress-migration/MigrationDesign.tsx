@@ -17,25 +17,21 @@ import QuoteModalButton from "@/components/ui/QuoteModalButton";
 import FaqRows from "@/components/ui/FaqRows";
 import { migrationFaqs } from "@/data/wordpress-migration-faqs";
 export { migrationFaqs } from "@/data/wordpress-migration-faqs";
-import { COMMERCIAL } from "@/data/company-facts";
+import { startingPrice } from "@/data/company-facts";
+import { datasetFolderUrl, wordpressMovePrices as prices } from "@/data/datasets";
 import { requiredMetric } from "@/data/case-study-facts";
 import { CLIENT_REVIEWS } from "@/data/reviews";
 import { asOf, spec } from "@/data/spec-facts";
 import s from "@/components/redesign/CommercialPreview.module.css";
 import v from "./MigrationPreview.module.css";
+import t from "../DataTable.module.css";
 
-
-function fact(label: string) {
-  const value = COMMERCIAL.find(item => item.label === label)?.value;
-  if (!value) throw new Error(`Missing commercial fact: ${label}`);
-  return value;
-}
 
 const stages = [
   { title: "List every URL and plugin", body: "We crawl the live site and pull the WordPress export: pages, posts, images, forms, titles, descriptions and every URL Google has indexed. Each plugin gets a line saying what replaces it. That list is the scope you sign." },
-  { title: "Build while the current site stays live", body: "The replacement takes shape on staging. Your team reviews its content, editing workflow and key journeys before we change the public site." },
-  { title: "Test every redirect and form", body: "We run every old URL against the new site and check it lands on the right page in one hop. We also check HTTP and www versions, canonical tags, internal links, structured data, forms, bookings and analytics against the signed scope." },
-  { title: "Switch over, then watch", body: "The launch plan assigns cutover, monitoring and rollback responsibilities. We inspect live behaviour and Search Console after the switch; search outcomes remain outside any agency's control." },
+  { title: "Build while the current site stays live", body: "We build the new site on a private address while your current one keeps running. Your team checks the words, tries the editor and tests the forms before anything changes in public." },
+  { title: "Test every redirect and form", body: "We run every old URL against the new site and check it lands on the right page in one hop. On A Step Above Medical's move, all 123 old addresses Google had listed reached a live page, and none took more than one redirect (tested 10 December 2026). We also check HTTP and www versions, canonical tags, internal links, structured data, forms, bookings and analytics against the signed scope." },
+  { title: "Switch over, then watch", body: "The plan names who makes the switch, who watches it, and how to go back if something breaks. Afterwards we check the live site and Search Console for errors. No agency controls what Google does next." },
 ];
 
 // 3 Oct 2026: carried over from the earlier live page, which asked owners to total
@@ -62,9 +58,9 @@ const ownerQuotes = [
 ] as const;
 
 const paths = [
-  { label: "Start", title: "Build the WordPress site you need.", body: "If straightforward pages, forms and editing cover the job, we can build a WordPress site around that scope. You do not need a migration or a custom stack to get a useful site.", note: "Explore WordPress website builds", href: "/services/wordpress" },
-  { label: "Improve", title: "Fix the part slowing you down.", body: "An oversized image, a slow integration or a few unnecessary plugins may call for targeted work. We look at the cause before recommending a rebuild.", note: "See WordPress speed repair and monthly care", href: "/services/wordpress" },
-  { label: "Migrate", title: "Move when the structure holds you back.", body: "If publishing, checkout or operations depend on fragile plugins and manual handoffs, we can plan a replacement around the workflow you need.", note: "See how the move works", href: "#process" },
+  { label: "Start", title: "Build the WordPress site you need.", body: "If you need plain pages, a form and an editor you already know, we build the site in WordPress. You don't have to move.", note: "Explore WordPress website builds", href: "/services/wordpress" },
+  { label: "Improve", title: "Fix the part slowing you down.", body: "The cause may be an oversized image, a slow connected tool or a few plugins you don't need. We find it first and quote that repair.", note: "See WordPress speed repair and monthly care", href: "/services/wordpress" },
+  { label: "Migrate", title: "Move when the structure holds you back.", body: "If publishing, checkout or daily work depends on fragile plugins and copying things by hand, we can plan a replacement around the way you work.", note: "See how the move works", href: "#process" },
 ] as const;
 
 export function WordPressMigrationPreview() {
@@ -95,7 +91,7 @@ export function WordPressMigrationPreview() {
           screenshot side by side below it; replaces the 8 Oct left-column heading. */}
       <p className={`${s.eyebrow} ${v.eyebrow}`}>WordPress to Next.js migration services</p><h1 className={`${v.heroTitle} ${v.heroTitleWide}`}><span className={v.heroTitleFirst}>Move from WordPress to Next.js.</span>{" "}<span style={{ color: "#1c1917" }}><HeadingEmphasis text="Keep your links, posts and leads." phrase="Keep" /></span></h1>
       <div className={v.heroGrid}>
-        <div><p className={v.heroLead}>Your website&apos;s job is to bring in enquiries and sales. If yours mostly brings in plugin updates, we move it to Next.js without throwing away what Google already knows: every old URL listed, a redirect for each one that changes, and the same titles, posts and internal links. Forms and bookings are rebuilt and tested before launch, and the new site gets the AI-search setup: clear answers to customer questions, structured data and an llms.txt file for AI tools. This service ends with a site off WordPress. A host-to-host move, or a WordPress site built or fixed, is on <Link href="/services/wordpress">WordPress websites</Link>.</p><ServiceHeroActions
+        <div><p className={v.heroLead}>PandaCodeGen is a WordPress to Next.js migration agency. We move your site to custom code you own, from {startingPrice("Starter")} for up to 7 pages. We list every old URL, redirect each one that changes, and bring your titles, posts and internal links across. Forms are rebuilt and tested before launch. The new site gets the AI-search setup: clear answers to customer questions, structured data and an llms.txt file for AI tools. If you want to stay on WordPress or only change host, see <Link href="/services/wordpress">WordPress websites</Link>.</p><ServiceHeroActions
           cta="wp_preview_hero"
           location="wordpress_migration"
           enquiryLabel="Talk to the founders"
@@ -116,7 +112,7 @@ export function WordPressMigrationPreview() {
     </div></header>
 
     <section id="client-work" className={`${s.section} ${v.clientWork}`}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>01 / See the work</p><h2 className={v.narrativeTitle}>Off WordPress. Fixed in weeks.</h2></div><p>MyCustomPatches moved from an older WordPress site to a custom quote-request site (customers ask for a quote; there is no online checkout). The owner, Matt Conner, put it this way on Clutch: &ldquo;I&apos;ve had issues with wordpress and now everything is fixed.&rdquo; The changeover had no recorded downtime.</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>01 / See the work</p><h2 className={v.narrativeTitle}>MyCustomPatches moved off WordPress in about 22 days.</h2></div><p>MyCustomPatches moved from an older WordPress site to a custom quote-request site (customers ask for a quote; there is no online checkout). The owner, Matt Conner, put it this way on Clutch: &ldquo;I&apos;ve had issues with wordpress and now everything is fixed.&rdquo; The changeover had no recorded downtime.</p></FadeIn>
       <div className={v.proofGrid}>
         <FadeIn><EditorScreenshot enlargeUnannotated src="/work/mycustompatches-product-template.png" alt="MyCustomPatches product template on the completed site" width={1912} height={914} sizes="(min-width: 900px) 54vw, 100vw" className={v.proofImage} /><div className={v.proofFacts}><div><strong>{requiredMetric("mycustompatches", "delivery-days")}</strong><span>Recorded delivery</span></div><div><strong>{requiredMetric("mycustompatches", "templates")}</strong><span>Distinct templates rebuilt</span></div><div><strong>{requiredMetric("mycustompatches", "downtime")}</strong><span>Recorded downtime at launch</span></div></div><Link href="/work/mycustompatches" className={v.imageLink}>Explore the complete project record ↗</Link></FadeIn>
         <FadeIn delay={2}><figure className={v.review}><p className={v.reviewLabel}>In the client&apos;s words</p><blockquote>“{review.snippet}”</blockquote><figcaption><p>{review.name}{" "}<br /><a href={review.href} target="_blank" rel="noopener noreferrer">Read the verified Clutch review ↗</a></p></figcaption></figure><p className={v.proofNote}>That delivery time and cutover result describe this project. Your site gets its own written scope and launch plan.</p></FadeIn>
@@ -128,43 +124,53 @@ export function WordPressMigrationPreview() {
     <QuotedIn />
 
     <section id="decision" className={`${s.section} ${v.decision}`}><div className={s.wrap}>
-      <div className={v.decisionIntro}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>02 / Decide what the site needs</p><h2>Start. Improve.{" "}<br /><span>Or migrate.</span></h2></div><p>Tell us what is working and what is getting in the way. We will explain the fit and cost of each relevant option before you choose a platform.</p></div>
+      <div className={v.decisionIntro}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>02 / Decide what the site needs</p><h2>Fix WordPress,{" "}<br /><span>or move off it.</span></h2></div><p>Tell us what works and what gets in the way. We&apos;ll say which of these fits and what it costs before you choose a platform.</p></div>
       <div className={v.pathStack}>{renderPath(0)}</div><div className={v.pathSpacer} aria-hidden="true" />
-      <p className={v.decisionNote}>We can document migration controls and measure the new site. Rankings, traffic and recovery timing remain decisions for search engines.</p>
+      <p className={v.decisionNote}>We test the move and measure the new site. Your rankings and traffic are still up to Google.</p>
     </div></section>
 
     <ServiceSearchFoundations slug="wordpress-migration" />
     <AsamServiceEvidence />
 
     <section id="owner-voices" className={`${s.section} ${v.voices}`}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>From owners on Reddit</p><h2 className={v.narrativeTitle}>A decade of plugins.</h2></div><p>One line from an r/nextjs thread, where a WordPress owner asked how to move on. They are a Reddit user, not our client, quoted word for word as checked on 3 October 2026.</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>From owners on Reddit</p><h2 className={v.narrativeTitle}>One WordPress owner on a decade of plugins.</h2></div><p>One line from an r/nextjs thread, where a WordPress owner asked how to move on. They are a Reddit user, not our client, quoted word for word as checked on 3 October 2026.</p></FadeIn>
       <div className={v.voiceGrid}>{ownerQuotes.map((quote) => <FadeIn key={quote.text}><figure className={v.voice}><blockquote>{quote.text}</blockquote><figcaption><span>{quote.who}</span><a href={THREAD} target="_blank" rel="noopener noreferrer">Read the thread ↗</a></figcaption></figure></FadeIn>)}</div>
     </div></section>
 
     <section id="running-costs" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
       <div className={v.costGrid}>
-        <div><p className={`${s.eyebrow} ${v.eyebrow}`}>03 / What you pay today</p><h2 className={v.costTitle}>Add up what{" "}<br />the site costs.</h2><p className={v.processLead}>Hosting, plugin licences and maintenance usually arrive as separate bills, and few owners have added them up. That total is what any change has to beat, so it&apos;s the figure we quote against.</p></div>
+        <div><p className={`${s.eyebrow} ${v.eyebrow}`}>03 / What you pay today</p><h2 className={v.costTitle}>Add up what{" "}<br />the site costs.</h2><p className={v.processLead}>Hosting, plugin licences and maintenance usually arrive as separate bills. We add them up with you and compare the total with what a new site costs to build and run.</p></div>
         <div>
           <div className={v.costList}>{costLines.map(([label, source], index) => <div key={label}><b aria-hidden="true">0{index + 1}</b><p>{label}</p><span>{source}</span></div>)}</div>
-          <div className={v.costNote}><h3>What changes after a rebuild</h3><p>Keeping and improving WordPress keeps these lines. A move to a custom build removes the plugin licences and plugin updates, but not hosting: a commercial Next.js site on Vercel&apos;s Pro plan starts at {spec("vercel-pro-price").value} ({spec("vercel-pro-price").qualifier}, as of {asOf("vercel-pro-price")}), and dependency updates take the place of plugin updates.</p></div>
+          <div className={v.costNote}><h3>What changes after a rebuild</h3><p>A small custom site usually costs about $20 a month to run, plus your yearly domain renewal. That&apos;s Vercel&apos;s Pro plan at {spec("vercel-pro-price").value}, with one seat and the same amount of usage included (read {asOf("vercel-pro-price")}), and the Sanity editor on its free plan for up to 20 people. More seats or heavy use cost extra. The plugin licences and plugin updates go. The site&apos;s code still needs updates. Our Website Care &amp; SEO Plan does that from $500 a month, hosting included, or you can use a developer you choose. If you stay on WordPress, the bills in the list stay too. If you keep it only as the editor, you still pay for its hosting and updates.</p></div>
           <div className={v.costAction}><QuoteModalButton cta="wp_preview_costs" location="wordpress_migration" className={s.textLink}>Send us your renewal list and we&apos;ll total it ↗</QuoteModalButton></div>
         </div>
       </div>
     </div></section>
 
     <section id="process" className={s.section}><div className={s.wrap}>
-      <div className={v.processGrid}><div className={v.processIntro}><p className={`${s.eyebrow} ${v.eyebrow}`}>04 / The move</p><h2 className={v.processTitle}>A move with{" "}<br />a plan.</h2><p className={v.processLead}>WordPress&apos;s own export file carries posts, pages, comments, categories, tags and users. It doesn&apos;t carry your theme&apos;s design or what your plugins do, so the plan names how each form, slider, booking tool and SEO plugin setting is rebuilt in Next.js before we quote.</p><p className={v.processLead}>The search side gets the same care: every old URL, title, description and canonical tag is listed, each changed address gets a permanent redirect, and the redirects stay live for at least a year, as Google asks. Rankings can fluctuate during a move. We test the old links and monitor Search Console for errors. <Link href="/blog/will-migrating-hurt-my-seo#migration-seo-checklist" className="underline">See the full migration checklist</Link>.</p></div><div className={v.processList}>{stages.map((stage, index) => <div className={v.processStep} key={stage.title}><b>0{index + 1}</b><div><h3>{stage.title}</h3><p>{stage.body}</p></div></div>)}</div></div>
+      <div className={v.processGrid}><div className={v.processIntro}><p className={`${s.eyebrow} ${v.eyebrow}`}>04 / The move</p><h2 className={v.processTitle}>What moves from WordPress, and what we rebuild.</h2><p className={v.processLead}>WordPress&apos;s own export file carries posts, pages, comments, categories, tags and users. It doesn&apos;t carry your theme&apos;s design or what your plugins do, so the plan names how each form, slider, booking tool and SEO plugin setting is rebuilt in Next.js before we quote.</p><p className={v.processLead}>The search side gets the same care: every old URL, title, description and canonical tag is listed, each changed address gets a permanent redirect, and the redirects stay live for at least a year, as Google asks. Rankings can fluctuate during a move. We test the old links and monitor Search Console for errors. <Link href="/blog/will-migrating-hurt-my-seo#migration-seo-checklist" className="underline">See the full migration checklist</Link>.</p></div><div className={v.processList}>{stages.map((stage, index) => <div className={v.processStep} key={stage.title}><b>0{index + 1}</b><div><h3>{stage.title}</h3><p>{stage.body}</p></div></div>)}</div></div>
     </div></section>
 
     <section className={`${s.section} ${s.sectionDark}`}><div className={s.wrap}>
-      <div className={v.scopeGrid}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>05 / Starting price</p><p className={v.scopePrice}><PriceAmount value="$1,500" onDark /></p><p className={v.scopeQualifier}>Starter, up to 7 pages. Growth from $3,500 covers 8 to 20 pages with the full content move and redirect map; Scale starts at $5,000. Paid 30% to start and 70% at launch.</p></div><div><h2 className={v.scopeTitle}>Know the scope.{" "}<br /><span><HeadingEmphasis text="Own the result." phrase="Own" onDark /></span></h2><p className={v.scopeCopy}>Your fixed price names the pages, redirects, checks and third-party costs, in writing, before work begins. If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Accounts stay in your name.</p><div className={s.heroActions}><Link href="/pricing" className={s.buttonLight}>Explore all starting scopes ↗</Link><QuoteModalButton cta="wp_preview_scope" location="wordpress_migration" className={s.buttonLight}>Talk to the founders ↗</QuoteModalButton></div></div></div>
-      <div className={v.scopeList}><div><b>01 / Written scope</b><p>The inventory, deliverables and exclusions are named.</p></div><div><b>02 / Handover check</b><p>{fact("Performance acceptance")}</p></div><div><b>03 / Your control</b><p>{fact("Ownership on handover")}</p></div></div>
+      <div className={v.scopeGrid}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>05 / Starting price</p><p className={v.scopePrice}><PriceAmount value="$1,500" onDark /></p><p className={v.scopeQualifier}>Starter, up to 7 pages. Growth from $3,500 covers 8 to 20 pages with the full content move and redirect map; Scale starts at $5,000. Paid 30% to start and 70% at launch.</p></div><div><h2 className={v.scopeTitle}>What a WordPress{" "}<br /><span><HeadingEmphasis text="migration costs." phrase="costs" onDark /></span></h2><p className={v.scopeCopy}>You get one fixed price in writing before work begins. It names the pages, redirects, checks and third-party costs. If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Free support runs 15 days after launch on a site of up to 7 pages and 30 days on a larger one. The domain and editor are in your name. So is the hosting, unless you take it with our care plan.</p><div className={s.heroActions}><Link href="/pricing" className={s.buttonLight}>Explore all starting scopes ↗</Link><QuoteModalButton cta="wp_preview_scope" location="wordpress_migration" className={s.buttonLight}>Talk to the founders ↗</QuoteModalButton></div></div></div>
+      <div className={v.scopeList}><div><b>01 / Written scope</b><p>What we build, what moves and what isn&apos;t included.</p></div><div><b>02 / Handover check</b><p>We aim for 90 or more in Google&apos;s Lighthouse speed test, on mobile and desktop, for the pages named in your quote. We run it three times before handover. It&apos;s a lab test, so it doesn&apos;t promise rankings or sales.</p></div><div><b>03 / Your control</b><p>The code and design files are yours once you&apos;ve paid in full, and the accounts are in your name. The ownership table further down goes through each part.</p></div></div>
+    </div></section>
+
+    {/* 28 Dec 2026: our own count of published prices (docs/research/datasets/wordpress-move-prices-2026-12). Never name the companies. */}
+    <section id="market-prices" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Prices we found / 28 December 2026</p><h2 className={v.narrativeTitle}>What do other companies charge to move a WordPress site?</h2></div><p>About ${prices.middle.toLocaleString("en-US")} is the middle starting price. We ran 20 US Google searches and found {prices.publish} companies that publish their own price for moving a WordPress site to custom code, such as Next.js or Astro.</p></FadeIn>
+      <table role="table" className={t.table}>
+        <thead role="rowgroup"><tr role="row">{["Lowest price for the move", "Companies"].map((h) => <th key={h} role="columnheader" scope="col">{h}</th>)}</tr></thead>
+        <tbody role="rowgroup">{prices.bands.map(([band, n]) => <tr key={band} role="row"><th role="rowheader" scope="row" style={{ width: "auto" }}>{band}</th><td role="cell" data-label="Companies">{n} of {prices.publish}</td></tr>)}</tbody>
+      </table>
+      <p className={v.marketNote}>Only {prices.sayPages} of the {prices.publish} say how many pages the price covers. For {prices.eightOrFewer} of those it&apos;s eight pages or fewer, with a middle price of ${prices.eightOrFewerMiddle.toLocaleString("en-US")}. Ours starts at {startingPrice("Starter")} for up to 7 pages. And {prices.keepWordPress} of the {prices.publish} keep WordPress as the editor, so you still pay to host and update it. Ask every company for the page count and the yearly running cost. These companies aren&apos;t an average of the whole market, and we don&apos;t name them. <a href={datasetFolderUrl("wordpress-move-prices-2026-12")} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">See the prices and how we collected them<span className="sr-only"> (opens in a new tab)</span></a></p>
     </div></section>
 
     <OwnershipCompare platforms={SERVICE_PORTABILITY["wordpress-migration"]} serviceSlug="wordpress-migration" number="06" alt={false} />
 
     <section id="questions" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
-      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>07 / Before you decide</p><h2 className={v.narrativeTitle}>Questions worth asking.</h2></div><p>We answer these against your real website and put the project-specific answers into the quote.</p></FadeIn>
+      <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>07 / Before you decide</p><h2 className={v.narrativeTitle}>WordPress migration questions: cost, search and timing.</h2></div><p>We answer these against your real website and put the project-specific answers into the quote.</p></FadeIn>
       <FaqRows faqs={migrationFaqs().map(({ q, a }) => ({ question: q, answer: a }))} />
       <nav className={v.guides} aria-label="WordPress migration guides">
         <Link href="/blog/when-to-rebuild-an-aging-system">When to fix or rebuild a business system</Link>

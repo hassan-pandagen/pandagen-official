@@ -265,7 +265,49 @@ export const datasets: DatasetEntry[] = [
         format: "application/json",
         keywords: ["nonprofit website design", "nonprofit website cost", "website prices"],
     },
+    {
+        folder: "website-account-recovery-rules-2026-12",
+        posts: [],
+        page: "/services/website-takeover",
+        name: "Getting back into a website account when its holder can't be reached: the published rules of 16 services (28 December 2026)",
+        description: "What 16 services behind small business websites say about giving a business control of an account when the developer who holds it can't be reached, read on their own help pages on 28 December 2026. 5 publish a route the business can use with proof, 7 look at proof case by case or can help only in limited ways, and 4 describe no way in without the current holder. Includes the proof each one asks for, the ICANN rule for domain names and a source for every row.",
+        collected: "2026-12-28",
+        variableMeasured: "Whether a published recovery route exists, what the page says and the proof it asks for, per service",
+        measurementTechnique: "Read by hand on each service's own help pages, including its pages on ownership disputes and account recovery where it has them",
+        file: "dataset.json",
+        format: "application/json",
+        keywords: ["website ownership", "account recovery", "domain transfer", "website takeover"],
+    },
+    {
+        folder: "wordpress-move-prices-2026-12",
+        posts: [],
+        page: "/services/wordpress-migration",
+        name: "Published prices for moving a WordPress site to custom code, 37 companies (28 December 2026)",
+        description: "What companies charge to move a WordPress site to Next.js, Astro or another custom front end, read on their own pages on 28 December 2026. 37 publish their own price, from $350 to about $64,000 with a median of about $3,100. 15 say how many pages it covers, and five keep WordPress as the editor. Company names are removed. Includes the 20 searches and the collection script.",
+        collected: "2026-12-28",
+        variableMeasured: "Lowest published price in US dollars for moving a WordPress site to a custom front end, the pages it covers and whether WordPress stays as the editor, per company",
+        measurementTechnique: "20 US Google searches, two result pages each; prices read by hand on each company's own pages; other currencies converted at European Central Bank rates",
+        file: "dataset.json",
+        format: "application/json",
+        keywords: ["WordPress migration cost", "WordPress to Next.js", "website prices"],
+    },
+    {
+        folder: "landing-page-prices-2026-12",
+        posts: [],
+        page: "/services/landing-page-design",
+        name: "Published prices for one landing page, 39 companies (28 December 2026)",
+        description: "What companies charge to design and build one landing page, read on their own pages on 28 December 2026. 39 publish their own price, from $30 to $6,000 with a median of about $700. 13 include writing the words, eight expect the client to supply them and 18 don't say. Company names are removed. Includes the 20 searches.",
+        collected: "2026-12-28",
+        variableMeasured: "Lowest published price in US dollars for one landing page, designed and built, and who writes the words, per company",
+        measurementTechnique: "20 US Google searches, two result pages each; prices read by hand on each company's own pages; other currencies converted at European Central Bank rates",
+        file: "dataset.json",
+        format: "application/json",
+        keywords: ["landing page cost", "landing page pricing", "landing page design"],
+    },
 ];
+
+/** Counts from website-account-recovery-rules-2026-12, shown on /services/website-takeover. */
+export const accountRecoveryRules = { read: 16, setRoute: 5, caseByCase: 7, none: 4 };
 
 /** Counts from health-center-homepage-axe-2026-12, shown on several pages. Never name a health center or a plug-in maker. */
 export const healthCenterCheck = { drawn: 150, read: 126, failed: 106, contrast: 77, links: 65, pictures: 21, zoom: 17, plugin: 39, pluginFailed: 32, noPlugin: 87, noPluginFailed: 74 };
@@ -274,6 +316,18 @@ export const healthCenterCheck = { drawn: 150, read: 126, failed: 106, contrast:
 export const nonprofitPriceCheck = {
     read: 114, publish: 45, build: 42, middle: 2600, monthlyOnly: 3, monthlyOnlyFrom: 65, monthlyToo: 8, monthlyTooFrom: 49, monthlyTooTo: 299, sayPages: 19, fiveOrFewer: 12,
     bands: [["Under $1,000", 9], ["$1,000 to $2,499", 6], ["$2,500 to $4,999", 13], ["$5,000 to $9,999", 3], ["$10,000 to $15,000", 10], ["$50,000", 1]] as [string, number][],
+};
+
+/** Counts from wordpress-move-prices-2026-12. Never name a company behind them. */
+export const wordpressMovePrices = {
+    publish: 37, middle: 3100, lowest: 350, sayPages: 15, eightOrFewer: 8, eightOrFewerMiddle: 2000, keepWordPress: 5,
+    bands: [["Under $1,000", 5], ["$1,000 to $2,499", 7], ["$2,500 to $4,999", 13], ["$5,000 to $9,999", 7], ["$10,000 to $25,000", 4], ["About $64,000", 1]] as [string, number][],
+};
+
+/** Counts from landing-page-prices-2026-12. Never name a company behind them. */
+export const landingPagePrices = {
+    publish: 39, middle: 700, lowest: 30, highest: 6000, wordsIncluded: 13, youSupplyWords: 8, wordsNotStated: 18,
+    bands: [["Under $300", 7], ["$300 to $599", 9], ["$600 to $999", 8], ["$1,000 to $2,499", 10], ["$2,500 to $6,000", 5]] as [string, number][],
 };
 
 export const datasetFolderUrl = (folder: string) => `${REPO}/tree/main/docs/research/datasets/${folder}`;

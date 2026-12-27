@@ -1,0 +1,254 @@
+{
+  "title": "Getting back into a website account when the person who holds it can't be reached: what 16 services say",
+  "read_on": "2026-12-28",
+  "question": "The developer holds the account and can't be reached. Do the service's own help pages give the business a way to get control?",
+  "answers": {
+    "set route": "A published route the business can use with proof",
+    "case by case": "Support reviews proof, or says it can help only in limited ways",
+    "none described": "The pages we read describe no way in without the current holder"
+  },
+  "counts": {
+    "services": 16,
+    "set route": 5,
+    "case by case": 7,
+    "none described": 4
+  },
+  "domain_rule": {
+    "rule": "ICANN: a registrar must give the registered name holder the transfer code within five calendar days of being asked. It can still refuse a transfer in listed cases, such as within 60 days of registration or of a previous transfer. Covers generic endings such as .com, not country codes.",
+    "source": "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en"
+  },
+  "services": [
+    {
+      "service": "GoDaddy",
+      "used_for": "Domain registrar",
+      "answer": "set route",
+      "what_the_page_says": "An Account Recovery request, for someone listed as the registrant who can't get into the account.",
+      "proof": "A color copy of a government photo ID, plus business documents if a company is listed.",
+      "sources": [
+        {
+          "label": "GoDaddy Help",
+          "url": "https://www.godaddy.com/help/regain-access-to-my-domain-or-my-godaddy-account-4043"
+        }
+      ]
+    },
+    {
+      "service": "Google Business Profile",
+      "used_for": "Google listing",
+      "answer": "set route",
+      "what_the_page_says": "Request ownership. The current owner has 3 days to respond, and after that you may have the option to claim the profile.",
+      "proof": "Google's business verification.",
+      "sources": [
+        {
+          "label": "Google Business Profile Help",
+          "url": "https://support.google.com/business/answer/4566671?hl=en"
+        }
+      ]
+    },
+    {
+      "service": "Google Search Console",
+      "used_for": "Search reports",
+      "answer": "set route",
+      "what_the_page_says": "Verify the site yourself, then remove the previous owner's verification.",
+      "proof": "A file or tag on the site, or a record at the domain provider.",
+      "sources": [
+        {
+          "label": "Search Console Help",
+          "url": "https://support.google.com/webmasters/answer/9008080?hl=en"
+        }
+      ]
+    },
+    {
+      "service": "Google Analytics",
+      "used_for": "Visitor reports",
+      "answer": "set route",
+      "what_the_page_says": "Google's form for an account that nobody can administer.",
+      "proof": "An analytics.txt file on every site in the account.",
+      "sources": [
+        {
+          "label": "Analytics Help",
+          "url": "https://support.google.com/analytics/answer/15191460?hl=en"
+        }
+      ]
+    },
+    {
+      "service": "WordPress on your own hosting",
+      "used_for": "Website editor",
+      "answer": "set route",
+      "what_the_page_says": "Reset the administrator password through the database or by FTP.",
+      "proof": "Access to the hosting account.",
+      "sources": [
+        {
+          "label": "WordPress.org documentation",
+          "url": "https://wordpress.org/documentation/article/reset-your-password/"
+        }
+      ]
+    },
+    {
+      "service": "Squarespace",
+      "used_for": "Website builder",
+      "answer": "case by case",
+      "what_the_page_says": "Only the current owner can transfer a site in its settings. When the owner is unavailable, support reviews each request.",
+      "proof": "Photo ID, business documents, billing records or the account ID.",
+      "sources": [
+        {
+          "label": "Squarespace on verifying ownership",
+          "url": "https://support.squarespace.com/hc/en-us/articles/115009089107-Verify-ownership-of-your-Squarespace-account"
+        },
+        {
+          "label": "Squarespace on changing the owner",
+          "url": "https://support.squarespace.com/hc/en-us/articles/206537197-Change-the-site-owner"
+        }
+      ]
+    },
+    {
+      "service": "Wix",
+      "used_for": "Website builder",
+      "answer": "case by case",
+      "what_the_page_says": "Ownership of a site on a paid plan is typically tied to the billing details of whoever paid. Wix may not grant access to someone who didn't create the site.",
+      "proof": "An ID or a business license.",
+      "sources": [
+        {
+          "label": "Wix on site ownership",
+          "url": "https://support.wix.com/en/article/wix-site-and-content-ownership"
+        },
+        {
+          "label": "Wix on ownership disputes",
+          "url": "https://support.wix.com/en/article/wix-account-and-site-ownership-disputes"
+        }
+      ]
+    },
+    {
+      "service": "WordPress.com",
+      "used_for": "Website builder",
+      "answer": "case by case",
+      "what_the_page_says": "Only the site owner can transfer a site. A recovery form for the owner's account is reviewed by staff.",
+      "proof": "A transaction ID from a payment, an activation link or a two-step code.",
+      "sources": [
+        {
+          "label": "WordPress.com on transfers",
+          "url": "https://wordpress.com/support/transfer-a-site/"
+        },
+        {
+          "label": "WordPress.com on proving ownership",
+          "url": "https://wordpress.com/support/account-recovery/verify-ownership/"
+        }
+      ]
+    },
+    {
+      "service": "Square",
+      "used_for": "Payments",
+      "answer": "case by case",
+      "what_the_page_says": "Only account owners can transfer the account. An authorized representative can ask support for help with access.",
+      "proof": "The email address or phone number on file. US owners can also use a photo ID.",
+      "sources": [
+        {
+          "label": "Square on transfers",
+          "url": "https://squareup.com/help/us/en/article/7675-transfer-ownership-of-your-square-account"
+        },
+        {
+          "label": "Square on getting back in",
+          "url": "https://squareup.com/help/us/en/article/8672-recover-access-to-your-square-account"
+        }
+      ]
+    },
+    {
+      "service": "WP Engine",
+      "used_for": "Hosting",
+      "answer": "case by case",
+      "what_the_page_says": "If the only owner is unavailable, WP Engine says the ways it can help are very limited.",
+      "proof": "Not stated on the page we read.",
+      "sources": [
+        {
+          "label": "WP Engine on account owners",
+          "url": "https://wpengine.com/support/users/"
+        }
+      ]
+    },
+    {
+      "service": "Webflow",
+      "used_for": "Website builder",
+      "answer": "case by case",
+      "what_the_page_says": "A site belongs to the Workspace it sits in. If the agency can't be reached, Webflow can't transfer or export the site. In some cases it may release the domain.",
+      "proof": "Proof that you own the domain. Contracts aren't accepted.",
+      "sources": [
+        {
+          "label": "Webflow on site ownership",
+          "url": "https://help.webflow.com/hc/en-us/articles/46084277246483-Site-ownership"
+        }
+      ]
+    },
+    {
+      "service": "Vercel",
+      "used_for": "Hosting",
+      "answer": "case by case",
+      "what_the_page_says": "Only an owner of the team can transfer a project. A recovery form has an option for a business account, team or project.",
+      "proof": "Not stated on the page we read.",
+      "sources": [
+        {
+          "label": "Vercel on transfers",
+          "url": "https://vercel.com/docs/projects/transferring-projects"
+        },
+        {
+          "label": "Vercel's recovery form",
+          "url": "https://vercel.com/accountrecovery"
+        }
+      ]
+    },
+    {
+      "service": "Google Tag Manager",
+      "used_for": "Tracking tags",
+      "answer": "none described",
+      "what_the_page_says": "An account with no admin is deleted. Users with read access have 30 days to export it. If nobody has read access, you start again.",
+      "proof": "",
+      "sources": [
+        {
+          "label": "Tag Manager Help",
+          "url": "https://support.google.com/tagmanager/answer/6107011?hl=en"
+        }
+      ]
+    },
+    {
+      "service": "GitHub",
+      "used_for": "Website code",
+      "answer": "none described",
+      "what_the_page_says": "Transferring a repository needs administrator access, and the invitation expires after one day. GitHub says an organization's projects can become inaccessible if its only owner can't be reached.",
+      "proof": "",
+      "sources": [
+        {
+          "label": "GitHub on transfers",
+          "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository"
+        },
+        {
+          "label": "GitHub on sole owners",
+          "url": "https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/maintaining-ownership-continuity-for-your-organization"
+        }
+      ]
+    },
+    {
+      "service": "Shopify",
+      "used_for": "Online store",
+      "answer": "none described",
+      "what_the_page_says": "A store has one owner. That owner, or an organization administrator, makes the change.",
+      "proof": "",
+      "sources": [
+        {
+          "label": "Shopify on store owners",
+          "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/change-transfer-ownership"
+        }
+      ]
+    },
+    {
+      "service": "Lovable",
+      "used_for": "AI website builder",
+      "answer": "none described",
+      "what_the_page_says": "Ownership passes to a member of the workspace. The code can be kept in your own repository on any plan. The database is exported separately, without stored files, Edge Function code or secrets.",
+      "proof": "",
+      "sources": [
+        {
+          "label": "Lovable's FAQ",
+          "url": "https://docs.lovable.dev/introduction/faq"
+        }
+      ]
+    }
+  ]
+}

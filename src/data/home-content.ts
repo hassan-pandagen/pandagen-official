@@ -28,6 +28,7 @@ Custom websites start at ${startingPrice("Starter")}. [See pricing and what's in
 - [Small business website design](${SITE_URL}/services/small-business-website-design)
 - [Website maintenance services and plans](${SITE_URL}/services/website-maintenance)
 - [Website redesign services](${SITE_URL}/services/website-redesign)
+- [Website rescue and takeover](${SITE_URL}/services/website-takeover)
 - [Website accessibility testing and fixes](${SITE_URL}/services/website-accessibility)
 - [Next.js development](${SITE_URL}/services/nextjs-development)
 - [Nonprofit website design](${SITE_URL}/services/nonprofit-website-design)

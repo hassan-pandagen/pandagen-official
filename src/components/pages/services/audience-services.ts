@@ -2,7 +2,7 @@ import type { ServicePreview } from "./service-data";
 import { COMMERCIAL, POST_LAUNCH_SUPPORT_SUMMARY, SIGNED_SCOPE_REFUND, SUPPORT_CALENDAR_DAYS, startingPrice } from "@/data/company-facts";
 import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 import { amount, asOf, spec } from "@/data/spec-facts";
-import { datasetFolderUrl, healthCenterCheck as homeCheck, nonprofitPriceCheck as priceCheck } from "@/data/datasets";
+import { accountRecoveryRules as recovery, datasetFolderUrl, healthCenterCheck as homeCheck, landingPagePrices, nonprofitPriceCheck as priceCheck } from "@/data/datasets";
 
 // 12 Oct 2026, owner: two hiring pages the Search Console check found missing.
 // "small business website design" (about 3,600 US searches a month, owner-supplied seodata
@@ -21,6 +21,9 @@ const fact = (label: string) => {
 };
 const tier = (label: "Starter" | "Growth" | "Scale") => fact(label).replace(/^From \$[\d,]+\.\s*/, "");
 const asam = MIGRATION_PROJECT_DETAILS.aStepAboveMedical;
+// 28 Dec 2026: the case study's long disclosure talks about Search Console figures these pages don't show.
+const asamLive = "Independent client project, now live.";
+const YOUR_ACCOUNTS = "The domain, database and editor are in your name. So is the hosting, unless you take it with our care plan.";
 const vercelPro = spec("vercel-pro-price");
 const sanityFree = spec("sanity-free-plan");
 const supabasePro = spec("supabase-pro-price");
@@ -110,6 +113,28 @@ const givingRules: ServicePreview["rules"] = {
     { title: "Who pays the fee?", body: "Your organization does, because the provider takes it out of each gift. Some providers, Donorbox among them, let you ask donors to add the fee to their gift. Your quote names the provider we'd set up and what it charges.", sources: [{ label: "Donorbox's prices", href: spec("donorbox-standard-fee").source }] },
   ],
   note: `US prices, read on the providers' own pages in ${asOf("paypal-donation-fee")}. Gifts from cards issued in other countries can cost more.`,
+};
+
+// 28 Dec 2026: what each service's own help pages say when the developer who holds the account can't be reached.
+const numberWord = ["none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+const source = (label: string, id: string) => ({ label, href: spec(id).source });
+const accountRules: ServicePreview["rules"] = {
+  id: "accounts",
+  title: "Can you get your accounts back without your old developer?",
+  intro: `Often, yes, if you can prove that the domain, the business or the payments are yours. We read the help pages of ${recovery.read} services on 28 December 2026. ${numberWord[recovery.setRoute][0].toUpperCase()}${numberWord[recovery.setRoute].slice(1)} give you a set way back in, ${numberWord[recovery.caseByCase]} look at proof case by case or can help only a little, and ${numberWord[recovery.none]} describe no way in without the person who holds the account.`,
+  rows: [
+    { title: "Domain name: yes, if it's in your name", body: `Under ICANN's rules for .com and other endings that aren't country codes, the registrar has to give the registered holder a transfer code within ${spec("icann-transfer-code").value} of being asked. GoDaddy also has a recovery request for anyone listed as the registrant, and asks for a photo ID. If the domain is in your developer's name, ask them to release it before anything else.`, sources: [source("ICANN's questions for domain holders", "icann-transfer-code"), source("GoDaddy on getting back in", "godaddy-registrant-recovery")] },
+    { title: "Google: usually yes, except for Tag Manager", body: `You can ask for a Business Profile that someone else holds. They have ${spec("google-business-ownership-request").value} to respond, and after that you may be able to claim it. For Analytics, you prove the site is yours by adding a small file to it. For Search Console, you verify the site yourself and then remove the old owner. A Tag Manager account with no admin is deleted, and anyone who can still view it has ${spec("google-tag-manager-no-admin").value} to export it.`, sources: [source("Business Profile", "google-business-ownership-request"), source("Analytics", "google-analytics-no-admin"), source("Search Console", "google-search-console-lost-owner"), source("Tag Manager", "google-tag-manager-no-admin")] },
+    { title: "WordPress: yes, if you can get into the hosting", body: "On your own hosting, the admin password can be reset through the site's database, so you don't need the old login. WordPress.com is a separate service. There, only the site's owner can transfer it, and a payment you made can help prove the account is yours.", sources: [source("WordPress.org on passwords", "wordpress-password-database"), source("WordPress.com on transfers", "wordpress-com-transfer"), source("WordPress.com on proof", "wordpress-com-proof")] },
+    { title: "Squarespace and Wix: with proof, case by case", body: "Squarespace looks at each request on its own when the owner can't be reached. Wix usually goes by whose billing details paid for the plan, and it may turn down someone who didn't create the site.", sources: [source("Squarespace on proving ownership", "squarespace-owner-unavailable"), source("Wix on site ownership", "wix-site-ownership"), source("Wix on disputes", "wix-ownership-dispute")] },
+    { title: "Webflow: the domain perhaps, the site no", body: "A site belongs to the Workspace it sits in. If that's your agency's and they can't be reached, Webflow says it can't transfer or export the site for you, though it may release the domain. Plan to rebuild the pages in a Workspace of your own.", sources: [source("Webflow on site ownership", "webflow-agency-workspace")] },
+    { title: "Hosting and code: ask while they still answer", body: "WP Engine says it can do very little if the only owner can't be reached. GitHub needs administrator access to move the code. Vercel needs an owner of the team the site is leaving, though it has a recovery form for business accounts. Ask to be made an owner, or at least for a full copy of the code and the database.", sources: [source("WP Engine", "wpengine-owner-unavailable"), source("GitHub", "github-repository-transfer"), source("Vercel on transfers", "vercel-project-transfer"), source("Vercel's recovery form", "vercel-account-recovery")] },
+    { title: "Shopify, Square and Lovable: through the current owner", body: "A Shopify store has one owner, and that person or an organization administrator makes the change. On Square, only the owner can transfer the account. A Lovable project passes to a member of its workspace, though on any plan the code can be kept in a repository of your own.", sources: [source("Shopify", "shopify-store-owner"), source("Square", "square-account-owner"), source("Lovable", "lovable-code-any-plan")] },
+    { title: "What to have ready", body: "A photo ID, your company's papers, and a statement or receipt that shows whose card paid. GoDaddy, Squarespace, Wix and Webflow each ask for some of these. Webflow says it can't accept a contract as proof.", sources: [source("GoDaddy", "godaddy-registrant-recovery"), source("Squarespace", "squarespace-owner-unavailable"), source("Wix", "wix-site-ownership"), source("Webflow", "webflow-agency-workspace")] },
+  ],
+  note: "These are the companies' own published pages, and they change, so open the link before you act. This isn't legal advice. If someone refuses to hand over something you've paid for, speak to a lawyer.",
+  data: { label: `See all ${recovery.read} services, with the proof each one asks for`, href: datasetFolderUrl("website-account-recovery-rules-2026-12") },
+  link: { label: "Check what you own and what your contract should say", href: "/blog/do-you-own-your-website" },
 };
 
 const stackCosts: ServicePreview["costs"] = {
@@ -224,7 +249,7 @@ export const audienceServices: ServicePreview[] = [
     ],
     workTitle: "Booking, payments and a staff portal, live at a medical training school.", workIntro: "At A Step Above Medical, people book a place and pay online, and staff manage bookings, payments and records in a separate team portal. A practice often needs the same parts. Our practice demo, a design concept for a fictional practice, shows how a patient could choose a treatment and request a consultation.",
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical live course website", workHref: "/work/a-step-above-medical",
-    workDescription: asam.summary, workCaveat: asam.disclosure,
+    workDescription: asam.summary, workCaveat: asamLive,
     secondWork: { name: "Medical practice demo", image: "/work/medical-template-hero.png", alt: "Medical practice website demo homepage with treatment navigation", href: "/work/medical-template", description: "Follow a patient from a treatment page to a consultation request.", caveat: "Design concept for a fictional practice." },
     pathTitle: "Improve your site or build a new one.", pathIntro: "If your current site can be improved, we start there. A new build is for when the pages, booking or editing can't be fixed in place.", faqIntro: "Your practice's booking system, locations and compliance needs go in the written quote.",
     paths: [
@@ -272,7 +297,7 @@ export const audienceServices: ServicePreview[] = [
       ["Certificates and accounting", "Staff approve completion in the portal, and the system generates and emails certificates from your template. If you need QuickBooks Online, we can sync payments and refunds as part of the build."],
       ["Moving off your old site and booking tool", "We list every page and course URL on your current site and redirect each old address to its new page, so old links and bookmarks still work. Search listings can take a few weeks to update. Upcoming classes and student records come across from your current booking tool, and both run side by side until a live booking test passes. A Step Above Medical moved from The Events Calendar, Event Tickets and Ninja Forms on WordPress."],
     ],
-    workTitle: "Class registration and certificates for a medical school.", workIntro: `A Step Above Medical teaches phlebotomy and IV therapy. ${asam.firstMonthResult} ${asam.adBudgetNote} So the website isn't the only cause.\n\nBefore the move, the site ran on WordPress, and staff confirmed each student's place and sent a payment link by hand. Now students choose a class and pay online with Stripe, staff manage class lists and certificates in one portal, and payments sync to QuickBooks every 30 minutes. Founder Dillon Lynch told us on 21 November 2026, in his words and not our count: "We did 6x technically since the business launched the new website."`,
+    workTitle: "Class registration and certificates for a medical school.", workIntro: `A Step Above Medical teaches phlebotomy and IV therapy. ${asam.firstMonthResult} ${asam.adBudgetNote} So the website isn't the only cause.\n\nBefore the move, the site ran on WordPress, and staff confirmed each student's place and sent a payment link by hand. Now students choose a class and pay online with Stripe, staff manage class lists and certificates in one portal, and payments sync to QuickBooks every 30 minutes. The school's co-founder, Dillon Lynch, told us on 21 November 2026, in his words and not our count: "We did 6x technically since the business launched the new website."`,
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
     workDescription: "A course website, a content editor and a staff portal for classes, students, payments and certificates. Rebuilt from WordPress with Next.js, Sanity and Supabase.", workCaveat: "Independent client project, live since 20 October 2026. The picture was captured before launch.",
     // 21 Dec 2026, owner: show Dillon's own Clutch review (and what it reports) beside the project, not a separate client's.
@@ -304,21 +329,21 @@ export const audienceServices: ServicePreview[] = [
     // plan takes sites built by someone else, and hosting is included only when we host.
     slug: "website-maintenance", name: "Website maintenance", category: "Website maintenance services",
     title: "Website maintenance services.", accent: "Updates, fixes and someone to ask.",
-    lead: "Monthly website maintenance from $500, for sites we built and sites someone else built. The Website Care & SEO Plan covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. If you only want the upkeep, without the blog posts and SEO, we offer that for less. Every client gets a written report each month. You work directly with Hassan and Imran, and your domain, logins and code stay yours.",
+    lead: "We look after your website from $500 a month, whether we built it or someone else did. The Website Care & SEO Plan covers updates, security patches, fixes, support, 4 blog posts and on-page SEO, with a written report every month. If you only want the upkeep, it costs less. You talk to Hassan and Imran directly, and your domain, logins and code stay yours.",
     image: "/work/ladies-4-jesus-sections.png", imageAlt: "Ladies 4 Jesus community page with stories, devotionals and questions sections, a client website", imageCaption: "Client website / Ladies 4 Jesus / Moved from WordPress",
-    problemTitle: "Who looks after your website right now?", problemIntro: "Many small business websites have nobody watching them after launch. These are the four things we check first on a site we're asked to take over. The first review is free and in writing.",
+    problemTitle: "Who looks after your website right now?", problemIntro: "If the answer is nobody, four things need a check: updates, backups and access, forms and bookings, and how the site is doing in search. We look at those first on any site we're asked to take over. The review is free and in writing.",
     checks: [
       ["Updates", "Which plugins, libraries or framework versions are behind, and which of them have published security fixes."],
       ["Backups and access", "Where backups are kept, who can restore one, and who holds the domain, hosting and admin logins."],
       ["Forms and bookings", "Whether an enquiry sent today reaches the right inbox. We test it instead of assuming."],
       ["Search health", "What Search Console reports: pages Google hasn't indexed, one page living at two addresses, and searches sitting just off page one."],
     ],
-    detailsTitle: "What the Website Care & SEO Plan covers.", detailsIntro: "One plan, from $500 a month. Your written scope lists what's included for your site.",
+    detailsTitle: "What the Website Care & SEO Plan covers.", detailsIntro: "From $500 a month you get updates and security patches, fixes and support, weekly backups, 4 blog posts, on-page SEO and a monthly report. Hosting is included when we host the site. Your written scope lists what applies to yours.",
     details: [
-      ["Updates and security", "We watch for security advisories that affect your site, apply the relevant updates, test what the update touched and tell you what changed. We coordinate with your hosting provider when needed."],
+      ["Updates and security", "On WordPress we update the core, the theme and the plugins. On a custom site it's the framework and its libraries. We watch for security advisories that affect your site, test what each update touched and tell you what changed."],
       // 14 Dec 2026, owner: response times are our standard support terms; month to month with 30 days' notice;
       // weekly backups, daily backups with automatic restore at extra charge; a broken update is rolled back and fixed free.
-      ["Fixes and support", "Bugs and small problems are fixed as they come up, and you can ask the founders questions directly. Support runs 9 to 5 US Eastern time. Urgent problems are acknowledged within 1 hour in those hours and within 4 hours outside them. The plan includes 2 developer hours a month for small changes. New pages and features are quoted separately."],
+      ["Fixes and support", "Bugs and small problems are fixed as they come up, and you can ask the founders questions directly. Support runs 9 to 5 US Eastern time. Urgent problems are acknowledged within 1 hour in those hours and within 4 hours outside them. That's how soon we start, and the fix takes as long as the problem needs. The plan includes 2 developer hours a month for small changes. New pages and features are quoted separately."],
       // Sources read 14 Dec 2026: supabase.com/docs/guides/platform/backups ("Pro Plan projects can access the last 7 days of daily backups",
       // "Database backups do not include objects you store via the Storage API"); developers.cloudflare.com/d1/reference/time-travel/
       // ("up to 30 days in the past (Workers Paid plan)").
@@ -333,7 +358,7 @@ export const audienceServices: ServicePreview[] = [
     ],
     workTitle: "One month of care for a training school.", workIntro: "On 30 November 2026 we sent A Step Above Medical a 10-page report under its maintenance plan. It covered four things: the 10 business listings we set up, how the site was doing in Google search, a review of the Google Business Profile with a fix for each problem, and that month's security work, which was a Next.js security patch on the website and the booking portal, library updates and 15 new automated tests. Their Search Console showed 153 unpaid Google clicks in September (30 days) and 685 in 1 to 28 November (28 days). The site was rebuilt and relaunched on 20 October, between the two, so the rise isn't the plan's doing alone.",
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
-    workDescription: asam.summary, workCaveat: "Independent client, on our maintenance plan. The search figures come from the client's Search Console, as given in the 30 November report we sent them.",
+    workDescription: asam.summary, workCaveat: "An independent client. We built the site and look after it on this plan. The search figures come from the client's Search Console, as given in the 30 November report we sent them.",
     // 14 Dec 2026: a shortened copy of the 30 Nov report with private details removed (contact names,
     // account notes, the profile findings, the search-by-search tables and the security specifics).
     workExtraLink: { label: "See a sample monthly report", href: "/resources/sample-monthly-website-report.html" },
@@ -347,44 +372,44 @@ export const audienceServices: ServicePreview[] = [
     steps: [
       ["Send us your site", "Share the address and who looks after it today. We review it free and reply in writing."],
       ["Agree what the plan covers", "We list the updates, backups, hosting and content we're taking on, and what stays with you. The monthly price is fixed in writing."],
-      ["We take over the upkeep", "You give us the access we need. The domain, hosting and logins stay in your name."],
+      ["We take over the upkeep", "You give us the access we need. The domain and logins stay in your name. If we host the site, it moves to your account when you ask or when the plan ends."],
       ["Get a report each month", "The report says what we updated and fixed and how the site is doing in Google search. You approve every blog post, and you can ask Hassan or Imran about anything we changed."],
     ],
     priceTitle: "How much does website maintenance cost?", price: "From $500 / month",
     priceCopy: "The Website Care & SEO Plan starts at $500 a month and covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts and on-page SEO. The SEO + Google Ads Plan starts at $1,300 a month. Both are optional: no build requires a plan.",
-    scopeNotes: [["Included work", "The updates, fixes, content and hosting listed in your written scope."], ["Your accounts", "Domain, hosting and admin logins stay in your name."], ["Your approval", "You approve every blog post and every ad change first."]],
+    scopeNotes: [["Included work", "The updates, fixes, content and hosting listed in your written scope."], ["Your accounts", "The domain and admin logins stay in your name. So does the hosting, unless we host the site for you."], ["Your approval", "You approve every blog post and every ad change first."]],
     relatedService: { name: "WordPress speed repair, care and redesign", href: "/services/wordpress" },
   },
   {
     // 14 Dec 2026: new page for "landing page design services" (Keyword Planner, US, 480 a month).
     slug: "landing-page-design", name: "Landing pages", category: "Landing page design services",
     title: "Landing page design services.", accent: "For ads, launches and single offers.",
-    lead: "Send us your ad and the action you want people to take. We’ll build the page around that call, booking or enquiry and test it on mobile before the campaign starts. With your design and copy, a page on your existing site starts at $500. That includes setting up and testing one conversion on Google Ads or Meta.",
+    lead: "We design and build landing pages for ads, launches and single offers. If you bring the design and copy, a page on your existing site starts at $500, including one conversion set up and tested on Google Ads or Meta. Send us your ad and the action you want people to take, and we'll build the page around it.",
     image: "/work/emblematic-studio-quote-start.png", imageAlt: "Emblematic Studio start a project page asking for the product, a short note and contact details", imageCaption: "Client project / Emblematic Studio / Quote request page",
-    problemTitle: "What should the page get a visitor to do?", problemIntro: "A landing page has one job. Before design starts we agree these four things, so the page isn't trying to do everything at once.",
-    checks: [
-      ["One offer", "What the page sells and who it's for, said in the first screen."],
-      ["One action", "Call, book or fill in a form. Anything that pulls the visitor away comes off the page."],
-      ["Proof", "Reviews, results or credentials you can back up, placed beside the action."],
-      ["Tracking", "Which form fills, calls and bookings count as a lead, agreed before launch."],
-    ],
-    detailsTitle: "What landing page design includes.", detailsIntro: "The written quote lists the sections, form and tracking for your page.",
+    problemTitle: "What should the page get a visitor to do?", problemIntro: "One thing: call, book or fill in a form. We agree these four points before design starts, so the page isn't trying to do everything at once.",
+    checks: [["One offer", "What the page sells and who it's for, said on the first screen in the same words as your ad."], ["One action", "One call to action: call, book or fill in a form. Anything that pulls the visitor away comes off the page."], ["Proof", "Reviews, results or credentials you can back up, placed beside the action."], ["Tracking", "Which form fills, calls and bookings count as a lead, agreed before launch."]],
+    finding: {
+      id: "landing-page-prices", title: "What do other companies charge for a landing page?",
+      intro: `About $${landingPagePrices.middle} is the middle price for one landing page, designed and built. On 28 December 2026 we ran 20 US Google searches and found ${landingPagePrices.publish} companies that publish their own price, from $${landingPagePrices.lowest} to $${landingPagePrices.highest.toLocaleString("en-US")}.`,
+      head: ["Price for one landing page", "Companies"],
+      rows: landingPagePrices.bands.map(([band, n]): [string, string] => [band, `${n} of ${landingPagePrices.publish}`]),
+      note: `Ask who writes the words. ${landingPagePrices.wordsIncluded} of the ${landingPagePrices.publish} include them, ${landingPagePrices.youSupplyWords} expect you to supply them and ${landingPagePrices.wordsNotStated} don't say. Our $500 is for building the page from your design and copy, so add the design or the words before you compare it with these. The companies aren't an average of the whole market, and we don't name them.`,
+      link: { label: "See the prices and how we collected them", href: datasetFolderUrl("landing-page-prices-2026-12") },
+    },
+    detailsTitle: "What landing page design includes.", detailsIntro: "You get the page itself, one form or booking link, testing on phone and desktop, and tracking for one action. Your written quote lists every section.",
     details: [
       ["Words and layout", "We agree who writes the words. If we draft them, we work from your notes and you approve every line before launch."],
-      ["Forms and booking", "A short form, a click-to-call button or a booking step. We've built online booking with Stripe payments, and we link your existing scheduler if you have one."],
-      ["Speed and mobile", "The page is built mobile first and tested for speed on agreed devices before launch."],
+      ["Forms and booking", "A short form, a click-to-call button or a booking step. If you already have a scheduler, we link it. Booking with card payments is a larger build, from $10,000, like the one we built for A Step Above Medical."],
+      ["Speed and mobile", "We design the phone version first, and test the page's speed on agreed devices before launch."],
       ["Conversion tracking", "Choose one action to track, such as a form submission. We set it up in Google Ads or Meta and test that it counts once. That’s included in the $500."],
       ["On your site or on its own", "The page can sit on the website you already have, or we build it as a small site of its own. Your quote says which."],
-      ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
+      ["Support after launch", `A landing page on its own small site includes ${SUPPORT_CALENDAR_DAYS.starter} calendar days of free support from launch. On any page we build, bugs in the work we delivered stay covered afterward, and new features are quoted separately.`],
     ],
     workTitle: "From product choice to quote request.", workIntro: "On Emblematic Studio’s website, visitors choose a product and use one form to ask for a quote. The enquiry includes the product choices the visitor already made.",
     workName: "Emblematic Studio", workImage: "/work/emblematic-studio-quote-form.png", workAlt: "Emblematic Studio quote request form with product choices and contact fields", workHref: "/work/emblematic-studio",
     workDescription: "The quote form keeps the chosen product with the enquiry, so the team can respond with the details in hand.", workCaveat: "Independent client. The enquiry flow is part of the full product site.", reviewId: "emblematic-studio",
-    pathTitle: "Fix the page you have, or build a new one.", pathIntro: "If your current page gets clicks but few enquiries, a fix can cost less than a new page. We say which one we'd do and why.",
-    paths: [
-      ["Improve", "Fix a page that isn't converting", "Review the offer, the form and the speed of the page you have before rebuilding it."],
-      ["Build", "A new landing page", "One page planned and designed around one action, with the form and tracking tested."],
-    ],
+    pathTitle: "Fix the page you have, or build a new one.", pathIntro: "If you already get clicks but few enquiries, a fix can cost less than a new page. We look at the page you have first, then quote the fix, the new page or both.",
+    paths: [["Improve", "Fix a page that isn't converting", "We review the offer, the form and the speed of the page you have before suggesting a new one."], ["Build", "A new landing page", "One page planned and designed around one action, with the form and tracking tested."]],
     process: { label: "04 / From offer to live page", title: "A test lead goes through before launch.", intro: "Tell us the offer, agree the page and price in writing, review it on a private link, and launch once a test enquiry has come through." },
     steps: [
       ["Tell us the offer", "What you're selling, who it's for and where the visitors will come from."],
@@ -393,9 +418,9 @@ export const audienceServices: ServicePreview[] = [
       ["Launch after a test lead", "We send a test enquiry through the form and check that it reaches you."],
     ],
     priceTitle: "How much does a landing page cost?", price: "From $500",
-    priceCopy: `The $500 covers one page on your existing site with your design, copy and one form or booking link. We test the page on mobile and desktop and check that Google Ads or Meta records your chosen conversion. We quote new copy separately. If you need a standalone site, our Starter package begins at ${startingPrice("Starter")}.`,
+    priceCopy: `The $500 covers one page on your existing site, with your design and copy and one form or booking link. We test it on mobile and desktop and check that Google Ads or Meta records your chosen conversion. If you need the design or the words as well, we quote those separately. A standalone site starts at ${startingPrice("Starter")}.`,
     faqTitle: "Landing page questions: cost, tracking and timing.", faqIntro: "Your offer, form and tracking go in the written quote.",
-    scopeNotes: [["Included work", "Sections, form, tracking and handover listed in the quote."], ["Your accounts", "Domain, hosting and ad accounts stay in your name."], ["After launch", "Written instructions for changing the text and images."]],
+    scopeNotes: [["Included work", "Sections, form, tracking and handover listed in the quote."], ["Your accounts", "Your domain and ad accounts stay in your name. On your existing site, the hosting doesn't change."], ["After launch", "Written instructions for changing the text and images."]],
     relatedService: { name: "Small business website design", href: "/services/small-business-website-design" },
   },
   {
@@ -404,29 +429,30 @@ export const audienceServices: ServicePreview[] = [
     // redesign" with the small business page; all three link to each other.
     slug: "website-redesign", name: "Website redesign", category: "Website redesign services",
     title: "Website redesign services.", accent: "With a redirect plan for old URLs.",
-    lead: `Show us a page that loads slowly, looks dated or no longer brings in enquiries. We’ll review how visitors get from that page to your contact form or checkout, then plan the redesign around those steps. We list the old links before work starts. Prices start at ${startingPrice("Starter")}, fixed in writing for your project.`,
+    lead: `We redesign your website from ${startingPrice("Starter")}, on the platform you have or as a new build. First we list every page and address, so the ones that bring visitors are kept or redirected. Then we plan the new pages around how people reach your contact form or checkout. You see the site on a private link before launch, and the price is fixed in writing first.`,
     image: "/work/mycustompatches-process.png", imageAlt: "MyCustomPatches process section with four production stages, a client site moved from WordPress", imageCaption: "Independent client / MyCustomPatches / Moved from WordPress",
-    problemTitle: "What should the redesign fix?", problemIntro: "A redesign that only changes how the site looks can lose the traffic the old one earned. We check these four things first, and our free written check tells you what we found.",
+    problemTitle: "What should the redesign fix?", problemIntro: "Fix what stops people getting in touch, and keep what already brings them. A redesign that only changes how the site looks can lose the traffic the old one earned, so we check four things first and send you what we found, free.",
     checks: [
-      ["What already works", "The pages that bring calls and enquiries, and the addresses that rank. These are kept or redirected, never dropped."],
+      ["What already works", "The pages that bring calls and enquiries, and the addresses that rank. We keep the ones that work and redirect each one that changes."],
       ["What visitors struggle with", "Slow pages, a confusing menu, forms that fail on a phone. We test the main journeys on phone and desktop."],
       ["What you can't edit", "The text, images and pages you have to ask a developer to change today."],
       ["What the platform limits", "Whether the problem is the design or the platform under it. That decides between a redesign in place and a rebuild."],
     ],
-    detailsTitle: "What a website redesign includes.", detailsIntro: "The written quote lists the pages, features and handover for your site. These are our starting prices for a redesign, in place or rebuilt. Which one applies depends on how many page layouts change, how much content moves and how many addresses need redirects.",
+    detailsTitle: "What a website redesign includes.", detailsIntro: "A redesign includes new page layouts, your content moved across, redirects for every address that changes, testing and a walkthrough. The starting prices are the same in place or rebuilt. What moves yours is how many layouts change, how much content moves and how many addresses need redirects.",
     details: [
       [`Starter, from ${startingPrice("Starter")}`, tier("Starter")],
       [`Growth, from ${startingPrice("Growth")}`, tier("Growth")],
       [`Scale, from ${startingPrice("Scale")}`, tier("Scale")],
       ["Redesign on your current platform", "If WordPress, Wix, Squarespace or Webflow still fits, we redesign the site there: new layouts, clearer service pages and working forms. It starts from the same three prices, and the free written check says which one fits."],
-      ["Redirects and search listings", "We list every URL, keep the addresses that already work, and redirect each one that changes to its new page, and carry over page titles and descriptions. We test the redirects, internal links and canonical tags before launch, and watch Search Console afterwards. We flag any pages Google has trouble finding."],
+      ["Redirects and search listings", "We list every URL and keep the addresses that already work. Each one that changes gets a permanent redirect to the closest new page, not to the home page, and page titles and descriptions carry over. On A Step Above Medical's move, all 123 addresses Google had listed still reached a live page when we tested them on 10 December 2026. After launch we watch Search Console and flag any page Google has trouble finding."],
+      ["Accessibility", "Every build targets WCAG 2.2 AA. We run automated checks, then test the key pages with a keyboard and a screen reader."],
       ["Content", "We agree who writes the words and supplies the photos. Existing pages and posts move across. New copy and photography are quoted if you need them."],
       ["If we don't deliver", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
     ],
     workTitle: "A WordPress site rebuilt, and the month after.", workIntro: `A Step Above Medical's website was rebuilt from WordPress with Next.js and Sanity, with online booking added. ${asam.firstMonthResult} ${asam.adBudgetNote} The website wasn't the only thing that changed.`,
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
-    workDescription: asam.summary, workCaveat: asam.disclosure,
+    workDescription: asam.summary, workCaveat: asamLive,
     secondWork: { name: "Ladies 4 Jesus", image: "/work/ladies-4-jesus.png", alt: "Ladies 4 Jesus publishing website", href: "/work/ladies-4-jesus", description: "A WordPress community website rebuilt with Next.js and Sanity, so the owner can publish content and moderate visitor submissions without a developer.", caveat: "Independent client." },
     // 14 Dec 2026: the look barely changed on this project (owner), so the comparison is what did change.
     // Old-site scores: our baseline report to the client, 17 Oct 2026. Live scores: docs/research/datasets/asam-pagespeed-2026-12-13.json.
@@ -445,9 +471,9 @@ export const audienceServices: ServicePreview[] = [
     ],
     priceTitle: "How much does a website redesign cost?", price: `From ${startingPrice("Starter")}`,
     // 14 Dec 2026: one definition with /blog/website-redesign-cost. The three starting prices apply to a redesign in place or a rebuild; scope sets the tier.
-    priceCopy: `A website redesign starts at ${startingPrice("Starter")} for a small site with a few page layouts, ${startingPrice("Growth")} for more layouts, more content and redirects for your old addresses, and ${startingPrice("Scale")} for larger sites with integrations or a staged launch. The same starting prices apply whether we redesign the site where it is or rebuild it. A website with a client portal, bookings or payments is a business system, from $10,000. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
+    priceCopy: `A website redesign starts at ${startingPrice("Starter")} for a small site with a few page layouts, ${startingPrice("Growth")} for more layouts, more content and redirects for your old addresses, and ${startingPrice("Scale")} for larger sites with integrations or a staged launch. The same starting prices apply whether we redesign the site where it is or rebuild it. A small store on Shopify's or WooCommerce's own checkout follows the same three prices. A website with bookings, payments and a client portal is a business system, from $10,000. Websites are paid 30 percent at onboarding and 70 percent at launch.`,
     faqTitle: "Website redesign questions: cost, rankings and timing.", faqIntro: "Your pages, platform and content go in the written quote.",
-    scopeNotes: [["Included work", "Pages, redirects, content responsibilities and forms listed in the quote."], ["Your accounts", "Domain, hosting and editor accounts in your name."], ["Your team", "Written instructions and a live walkthrough of the editing tasks."]],
+    scopeNotes: [["Included work", "Pages, redirects, content responsibilities and forms listed in the quote."], ["Your accounts", "The domain and editor are in your name. So is the hosting, unless you take it with our care plan."], ["Your team", "Written instructions and a live walkthrough of the editing tasks."]],
     relatedService: { name: "Small business website design", href: "/services/small-business-website-design" },
   },
   {
@@ -456,9 +482,9 @@ export const audienceServices: ServicePreview[] = [
     // keeps the "best next.js agency" searches it already ranks for; the two link to each other.
     slug: "nextjs-development", name: "Next.js development", category: "Next.js development services",
     title: "Next.js development company.", accent: "Websites, stores and portals.",
-    lead: `Custom websites start at ${startingPrice("Starter")}. A site with bookings, payments and a staff or customer portal starts at $10,000. We build in Next.js, usually with Sanity so you can edit pages and Supabase for logins and records. Hassan and Imran give you a fixed price in writing.`,
+    lead: `We build websites, online stores and customer portals in Next.js. Websites start at ${startingPrice("Starter")}, and a site with bookings, payments and a staff or customer portal starts at $10,000. You edit the pages yourself, usually in Sanity, and Supabase holds the logins and records. Hassan and Imran give you a fixed price in writing.`,
     image: "/work/a-step-above-medical-portal-classes.png", imageAlt: "A Step Above Medical staff portal showing the class schedule", imageCaption: "Client build / A Step Above Medical / Next.js website and portal",
-    problemTitle: "Is Next.js the right choice for your project?", problemIntro: "Next.js isn't the answer to every website. These are the questions we go through before recommending it.",
+    problemTitle: "Is Next.js the right choice for your project?", problemIntro: "Next.js suits sites that need a custom design, fast pages or connections to other systems. Before we recommend it, we check four things: who edits the site, what it connects to, where it's hosted and whether something simpler would do.",
     checks: [
       ["Who edits the site", "Next.js needs a content editor added for people who don't code. We set up Sanity for the pages and fields your team will change."],
       ["What it connects to", "Payments, bookings, a CRM or accounting. We list each connection and who pays for it."],
@@ -467,19 +493,19 @@ export const audienceServices: ServicePreview[] = [
     ],
     detailsTitle: "What we build with Next.js.", detailsIntro: "The written proposal lists the pages, features and accounts for your project.",
     details: [
-      [`Starter, from ${startingPrice("Starter")}`, tier("Starter")],
-      [`Growth, from ${startingPrice("Growth")}`, tier("Growth")],
-      [`Scale, from ${startingPrice("Scale")}`, tier("Scale")],
-      ["A website with a business system, from $10,000", "A custom website and a staff or customer portal with online bookings, payments and automated emails. We include QuickBooks sync when your workflow needs it."],
-      ["Moving to Next.js", "From WordPress, Wix, Squarespace or Webflow. We list every old URL, redirect each one to its new page and carry over titles and descriptions."],
-      ["Search and AI-search setup", "Every build includes clear answers to customer questions, structured data and an llms.txt file for AI tools."],
-      ["Security updates", "Under a maintenance or SEO plan, we watch for Next.js security advisories, apply the patched release, test what it touched and tell you what changed."],
+      ["Websites", `From ${startingPrice("Starter")} for up to 7 pages, with an editor for your words, photos and business details. ${startingPrice("Growth")} covers 8 to 20 pages and a full move from your old site. Larger catalogues, subscriptions or a second language start at ${startingPrice("Scale")}.`],
+      ["A website with a business system, from $10,000", "Customers book and pay online, and your staff or customers log in to a portal. Emails go out on their own. We include QuickBooks sync when your workflow needs it."],
+      ["Moving to Next.js", "From WordPress, Wix, Squarespace or Webflow. We list every old URL, give each one a permanent redirect to its new page and carry over titles and descriptions."],
+      ["Speed at handover", "We aim for 90 or more in Google's Lighthouse test, on mobile and desktop, for the pages named in your quote. We run it three times before handover. It's a lab test, so it doesn't promise rankings or sales."],
+      ["Search and AI-search setup", "Your text is in the page's HTML from the start, so Google and AI tools can read it without running JavaScript. Every build also includes clear answers to customer questions, structured data and an llms.txt file."],
+      ["Accessibility", "We build to WCAG 2.2 AA. Before launch, the key pages go through automated checks, then a person tests them with a keyboard and a screen reader."],
+      ["Security updates", "On our care plan, we watch for Next.js security advisories, apply the patched release, test what it touched and tell you what changed. In November 2026 that was a security patch on A Step Above Medical's website and booking portal."],
       ["Support after launch", POST_LAUNCH_SUPPORT_SUMMARY],
     ],
-    workTitle: "Next.js builds that are live.", workIntro: `${asam.summary} ${asam.firstMonthResult} ${asam.adBudgetNote} The website wasn't the only thing that changed.`,
+    workTitle: "Next.js builds that are live.", workIntro: `A Step Above Medical's website moved from WordPress to Next.js and Sanity, and its staff portal runs on Supabase. ${asam.bookingResult} ${asam.adBudgetNote} The website wasn't the only thing that changed.`,
     workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
-    workDescription: "A course website, a content editor and a staff portal for classes, students, payments and certificates.", workCaveat: asam.disclosure,
-    secondWork: { name: "Ladies 4 Jesus", image: "/work/ladies-4-jesus.png", alt: "Ladies 4 Jesus publishing website", href: "/work/ladies-4-jesus", description: "A WordPress community website rebuilt with Next.js and Sanity, so the owner can publish content and moderate visitor submissions without a developer.", caveat: "Independent client." },
+    workDescription: "A course website, a content editor and a staff portal for classes, students, payments and certificates.", workCaveat: asamLive,
+    secondWork: { name: "Ladies 4 Jesus", image: "/work/ladies-4-jesus.png", alt: "Ladies 4 Jesus publishing website", href: "/work/ladies-4-jesus", description: "Moved from WordPress to Next.js. The owner writes the devotionals, and nothing visitors send in goes public until the owner approves it.", caveat: "Independent client." },
     pathTitle: "A new build, or a move to Next.js.", pathIntro: "Both end in the same place: a Next.js site your team can edit.",
     paths: [
       ["Build", "A new Next.js site", "Designed and built for your pages, content and editing needs."],
@@ -493,9 +519,10 @@ export const audienceServices: ServicePreview[] = [
       ["Launch with a walkthrough", "We hand over access and written instructions, and show your team the editor live."],
     ],
     priceTitle: "How much does Next.js development cost?", price: `From ${startingPrice("Starter")}`,
-    priceCopy: `A Next.js website starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages, and ${startingPrice("Scale")} for larger sites and stores. A website with a business system starts at $10,000. Websites are paid 30 percent at onboarding and 70 percent at launch. The price is fixed in writing before work starts.`,
+    priceCopy: `A Next.js website starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages, and ${startingPrice("Scale")} for larger sites. A small store on Shopify's own checkout follows the same three prices. A custom checkout, a portal or a booking system starts at $10,000. Websites are paid 30 percent at onboarding and 70 percent at launch. The price is fixed in writing before work starts.`,
     faqTitle: "Next.js development questions: cost, editing and ownership.", faqIntro: "Your pages, integrations and hosting go in the written proposal.",
-    scopeNotes: [["Included work", "Pages, editor, integrations and handover listed in the proposal."], ["Your accounts", "Domain, hosting, database and editor accounts in your name."], ["Your team", "Written instructions and a live walkthrough of the editing tasks."]],
+    scopeNotes: [["Included work", "Pages, editor, integrations and handover listed in the proposal."], ["Your accounts", YOUR_ACCOUNTS], ["Your team", "Written instructions and a live walkthrough of the editing tasks."]],
+    costs: stackCosts,
     relatedService: { name: "Custom software and CRM development", href: "/services/custom-engineering" },
   },
   {
@@ -564,7 +591,7 @@ export const audienceServices: ServicePreview[] = [
     // Never write "audited", "WCAG conformant" or "ADA compliant": this is our own testing.
     slug: "website-accessibility", name: "Website accessibility", category: "Website accessibility services",
     title: "Website accessibility services.", accent: "We test your site, then fix it.",
-    lead: "We test your website for people who use a keyboard, a screen reader or larger text, then fix what stops them. You get a written list of what we find on the pages they need, such as booking, contact and forms, and we make the changes on the site you already have. We work to the Web Content Accessibility Guidelines (WCAG) 2.2 AA, which covers the 2.1 AA level in the federal rules.",
+    lead: `We test your website for people who use a keyboard, a screen reader or larger text, then fix what stops them. The test starts at ${startingPrice("Accessibility test")} for up to five pages or forms, such as booking, contact and intake. You get a written list of what we find, and we make the changes on the site you already have. We work to the Web Content Accessibility Guidelines (WCAG) 2.2 AA, which covers the 2.1 AA level in the federal rules.`,
     image: "/work/a-step-above-medical-contact-keyboard.webp", imageAlt: "A Step Above Medical contact form with a blue outline around the Your name field, reached with the keyboard", imageCaption: "Client project / A Step Above Medical / Contact form used by keyboard",
     problemTitle: "What stops people using your website?", problemIntro: "Look for four things: a keyboard that gets lost, text that's hard to read, parts a screen reader can't name, and a form that won't say what's wrong. An automated scan catches some of this. We check the rest by hand.",
     checks: [
@@ -616,11 +643,85 @@ export const audienceServices: ServicePreview[] = [
       ["Approve the test, then the fixes", "You get a fixed price and dates for the test. Once you've read the list, you get the same for the fixes."],
       ["Compare the two results", "We make the changes, repeat the same tests and give you the before and after."],
     ],
-    priceTitle: "How much does accessibility testing cost?", price: "Free written quote",
-    priceCopy: "The price depends on how many page layouts, forms and PDFs need testing. Tell us which pages people rely on and we'll send a fixed price for the test. The fixes get their own fixed price once the list is written. Both quotes give dates, so you can check them against your deadline.",
+    priceTitle: "How much does accessibility testing cost?", price: `From ${startingPrice("Accessibility test")}`,
+    priceCopy: "That covers the test and the written list for up to five pages or forms. More pages, more forms or a set of PDFs cost more, and you get the exact price in writing after the free check. The fixes get their own fixed price once you've read the list, and that includes a second test. Both quotes give dates, so you can check them against your deadline.",
     faqTitle: "Website accessibility questions: cost, deadlines and proof.", faqIntro: "Your pages, forms and dates go in the written quote.",
     scopeNotes: [["Included work", "The test, the written list, the fixes you approve and a second test."], ["Quoted separately", "PDF repairs, video captions, new design work and tools another company runs."], ["Your accounts", "The site, hosting and domain stay in your name."]],
     relatedService: { name: "Medical website design", href: "/services/medical-website-design" },
+  },
+  {
+    // 28 Dec 2026, owner: a page for taking over a website someone else built, with A Step Above Medical as the
+    // example. The school came to us with a live WordPress site to move to Next.js, so say that, and never call
+    // its old site unfinished or rescued. Code check: $500 fixed, off the bill if they hire us within 30 days.
+    // seodata.dev, US, a month: "website rescue" 70, "website code audit" 70, "website transfer service" 30.
+    slug: "website-takeover", name: "Website takeover", category: "Website rescue & takeover services",
+    title: "Website rescue and takeover.", accent: "We take over a site someone else built.",
+    lead: `We take over websites whose developer has stopped answering, sites that were never finished, and ones an AI tool built most of before it got stuck. We find out what you have, help you get the accounts into your name, then finish the site, fix it or look after it. The first written check is free. If the code needs a full read, that's ${startingPrice("Code check")}, fixed, and it comes off the bill if you hire us for the work within 30 days.`,
+    image: "/images/website-takeover-account-list.webp", imageAlt: "Example account list with five rows: the domain name is yours, the hosting, website editor, code and database are in the old developer's name, and nobody knows who holds the Google listing. Each row has a next step.", imageCaption: "Example of the account list you get / Not a real client",
+    problemTitle: "Which of these is your website?", problemIntro: "A website usually needs someone new for one of four reasons: the developer has gone quiet, it was never finished, an AI tool got you most of the way, or you inherited it. Tell us which is yours, because each one starts in a different place.",
+    checks: [
+      ["Your developer has gone quiet", "Emails and calls go unanswered, and you're not sure who holds the domain, the hosting or the logins."],
+      ["It was never finished", "You've paid for part of it. Some pages work, the booking or payment step doesn't, and nobody can tell you what's left to do."],
+      ["An AI tool got you most of the way", "The screens look right, but the login, the payments or the database needs a developer, and you don't know if it's safe to open to customers."],
+      ["You inherited it", "You bought the business or took over the job. The site came with no notes, and the accounts still use someone else's email address."],
+    ],
+    finding: {
+      id: "code-check", title: `The code check: what you get for ${startingPrice("Code check")}.`,
+      intro: `The code check costs ${startingPrice("Code check")}, fixed. It's for one website or web app that someone else started, or an AI tool built, and nobody finished. We read the code and use the site the way your customers would. You get a written list, so you can decide before you pay for more work, from us or from anyone else.`,
+      head: ["What we check", "You find out"],
+      rows: [
+        ["What works today", "Each page, form, login and payment, tried the way a customer would, and which of them fail."],
+        ["What's missing", "What still has to be built to reach the site you asked for, in the order we'd do it."],
+        ["What isn't safe", "Passwords or keys left in the code, private records a stranger could open, and parts with known security holes."],
+        ["Whether others can run it", "If the site starts from the code you hold, and what you still need if it doesn't, such as settings, the database or your uploaded pictures."],
+        ["Whose accounts it uses", "The hosting, database, email and payment accounts the code is connected to, and whose name each one is in."],
+        ["What finishing would cost", "A fixed price to finish it, and the price to start again if that would cost less."],
+      ],
+      note: "The price comes off the bill if you hire us for that work within 30 days. If the project is too big for it, we tell you before you pay.",
+      link: { label: "Eight things you can check yourself first", href: "/blog/ai-built-website-checklist" },
+    },
+    detailsTitle: "What a website takeover includes.", detailsIntro: "You may not need all of it. Your written quote lists the parts we'll do and the price.",
+    details: [
+      ["A list of every account", "Domain and DNS (the settings that point your web address and your email), hosting, website editor, code, database, email, Google and payments. For each one we write down whose name it's in, who pays for it and what to do next. The domain comes first, because whoever controls it can send your web address and your email somewhere else."],
+      ["The accounts in your name", "You make each request, because these companies deal with the account holder or someone who can prove they own it. We help you word it, tell you what proof to have ready and do the technical part once you're in. We don't open accounts that aren't yours."],
+      ["A full copy first", "Before we change a live site, we copy its files and database and list its page addresses, so it can be put back."],
+      ["The unfinished parts", "Pages, bookings, payments, logins or a link to another system. We build on what's there if the code is worth keeping. You see it on a private link and approve it before customers do."],
+      ["Clean-up", "We remove old users and keys, change the passwords, apply the updates and take out what the site doesn't use. Then we test the forms and payments again."],
+      ["Notes for whoever comes next", "Where everything is, how to publish a change, what each service costs and when it renews. They're written for another developer too, so you're not tied to us."],
+    ],
+    workTitle: "A live WordPress site we took over and moved.", workIntro: "A Step Above Medical, a medical training school, came to us with a WordPress site that was already live. Students sent an enquiry, and the team replied by email with a payment link. We moved the pages to Next.js, kept the look students knew, and added online booking, payment and a staff portal. The new site went live on 20 October 2026.\n\nWe've also helped a medical practice move its website into its own hosting account.",
+    workName: "A Step Above Medical", workImage: "/work/a-step-above-medical-preview-homepage.png", workAlt: "A Step Above Medical course website, captured before launch", workHref: "/work/a-step-above-medical",
+    workDescription: "The website and booking system that replaced the school's WordPress site. Staff run classes, students, payments and certificates from their own portal.", workCaveat: "Independent client. We still look after the site.",
+    reviewId: "a-step-above-medical-trustpilot",
+    changes: { title: "What the old site was made of, and what does each job now.", note: "The school's owner confirmed each row on 21 October 2026.", rows: [
+      ["Booking and payment", "An enquiry form, then a payment link sent by email", "Students book a class and pay on the website"],
+      ["Class schedule", "Three WordPress plugins: The Events Calendar, Events Calendar Pro and Event Tickets", "The staff portal holds the schedule, enrolment and payments"],
+      ["Forms", "Ninja Forms", "Booking and contact forms built into the website"],
+      ["Email records", "WP Mail Logging", "Email and activity logs in the portal"],
+      ["Certificates", "Made by hand", "Issued from the portal once an administrator approves them"],
+      ["Accounting", "Not connected to the website", "Payments and refunds go to QuickBooks automatically"],
+      ["Page design and custom code", "The Divi page builder and the Code Snippets plugin", "A Next.js website, with every code change recorded"],
+    ] },
+    rules: accountRules,
+    pathTitle: "Keep it, finish it or move it.", pathIntro: "The free check says which one we'd choose for your site, and why.",
+    paths: [
+      ["Keep", "We look after it", "For a site that works and has nobody to run it. Our Website Care & SEO Plan covers updates, fixes, support, blog posts, on-page SEO and a monthly report, from $500 a month, whoever built the site. Upkeep on its own costs less."],
+      ["Finish", "We complete the build", `For a site that's worth finishing. The ${startingPrice("Code check")} code check comes first, then a fixed price for what's left.`],
+      ["Move", "We rebuild it in your own accounts", `For a site nobody can export, or code that would cost more to finish than to replace. From ${startingPrice("Starter")} for up to 7 pages, with your old page addresses redirected.`],
+    ],
+    process: { label: "04 / From first message to handover", title: "What happens after you get in touch.", intro: "You approve each price before that part starts, and nothing on a live site changes until you say so." },
+    steps: [
+      ["Tell us what you have", "The site's address, who built it, which logins you hold and what's broken or missing. Don't send passwords yet."],
+      ["Read the free written check", "We look at the site from the outside and tell you which accounts to ask for first, and whether it looks worth keeping."],
+      ["Get control of the accounts", "The domain first, then the hosting, then the rest. You make the requests and we help with each one."],
+      ["Approve the price", "Small fixes are quoted straight away. An unfinished site gets the code check first, then a fixed price to finish it."],
+      ["Test it, launch it, keep the notes", "We try the forms, payments and logins with you, check that Google can read the pages, put the site live and hand over the notes. Your quote says how long free support lasts. Bugs in our own work stay covered after that."],
+    ],
+    priceTitle: "How much does it cost to take over a website?", price: `From ${startingPrice("Code check")}`,
+    priceCopy: `The first written check is free, and the code check is ${startingPrice("Code check")}, fixed. Our care plan starts at $500 a month, and a rebuild starts at ${startingPrice("Starter")} for up to 7 pages. We price the finishing work after the code check, because any figure we gave before reading the code would be a guess. Three things move it: how much is left to build, whether the code runs without the old developer's accounts, and which logins, payments or private records it handles. You get every price in writing before you pay.`,
+    faqTitle: "Website takeover questions: missing developers, logins and cost.", faqIntro: "General answers. Your own accounts, code and price go in the written check.",
+    scopeNotes: [["Included in the code check", "Reading the code, using the site and the written list, for one website or web app."], ["Quoted separately", "Finishing the work, repairs, new features and a move to another platform."], ["Your accounts", "The domain and logins are in your business name, and you receive the code we write. If we host the site, it moves to your account when you ask."]],
+    relatedService: { name: "Website maintenance", href: "/services/website-maintenance" },
   },
 ];
 
@@ -628,7 +729,7 @@ const delivery = (label: string) => fact(label).replace(/\.$/, "");
 
 export const audienceServiceFaqs: Record<string, [string, string][]> = {
   "website-accessibility": [
-    ["How much do website accessibility services cost?", "The test has a fixed price, set by how many page layouts, forms and PDFs need testing. You get it in writing after a free check. Once you've read the list of problems, the fixes get their own fixed price."],
+    ["How much do website accessibility services cost?", `Our test starts at ${startingPrice("Accessibility test")} for up to five pages or forms. That covers the automated checkers, the checks by keyboard, zoom and screen reader, and the written list of problems. More pages cost more, and you get the exact price in writing after a free check. Once you've read the list, the fixes get their own fixed price, which includes a second test.`],
     ["Do you test every page?", "No. We test the pages people need most: contact, booking, intake and donation forms, and the pages that lead to them. We choose them with you and list them in the quote. Pages built on the same layout often share its problems, so fixing the layout helps all of them. The other pages stay untested, so tell us if your lawyer or funder needs the whole site covered."],
     ["Can you make our website ADA compliant?", "We can test it and fix what gets in people's way, but nobody can certify it, because there are no ADA certification offices. We work to WCAG 2.2 AA, and the Justice Department says WCAG gives businesses helpful guidance. You get the results in writing, so your lawyer can say where you stand."],
     ["Is there a deadline for our website?", `There is if the US health department (HHS) funds you, including through Medicare or Medicaid: ${hhsLarge.value} with 15 or more employees, and ${hhsSmall.value} with fewer. State and local governments have dates of their own. Other businesses have no set date, but the ADA still applies to them.`],
@@ -640,6 +741,22 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["Is this an official audit?", "No. The people who fix your site do the testing. If a funder, an insurer or a court wants an independent audit, hire an outside tester for that part and send us the report. We'll quote the fixes from it."],
     ["Will the site stay accessible after you finish?", "Not automatically. A new picture without a description or a new pop-up can bring a problem back. Some of it can be prevented: on A Step Above Medical's site, the editor won't publish a course or article picture without a description. Your team gets a short checklist for new pages, and we can test the site again when something big changes."],
     ["What if you don't deliver?", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
+  ],
+  "website-takeover": [
+    ["What does a website takeover cost?", `It starts with a free written check. A full read of the code is ${startingPrice("Code check")}, fixed, and it comes off the bill if you hire us for that work within 30 days. Finishing the site you have gets a fixed price, based on what the code check found. Our care plan starts at $500 a month, and a rebuild at ${startingPrice("Starter")} for up to 7 pages.`],
+    ["How long does it take to take over a website?", `Your quote for the code check gives the date you'll have the written list. After that, it depends on how much is left to do. A rebuild of up to 7 pages typically takes ${delivery("Delivery, Starter").toLowerCase()}, and one of 8 to 20 pages ${delivery("Delivery, Growth").toLowerCase()}. Getting an account back can be the slow part. A registrar has up to ${spec("icann-transfer-code").value} to send a transfer code, and a website builder's support team decides in its own time.`],
+    ["My web developer disappeared. What should I do first?", "Find out whose name your domain is registered in, because the domain controls your web address and your email. If it's yours, ask the registrar for access yourself. Then save a copy of every page, and put your invoices, card statements and company papers in one folder, because support teams ask for them."],
+    ["My website is down or hacked right now. Can you help?", "Yes. Send us the address and say it's urgent, and tell us whether you can still get into the hosting, because that's where a repair starts. We look at what happened, then send you a price to clean it up, update it and close the way in. A founder reads each message and usually replies within one business day."],
+    ["What if the old developer won't hand over the logins?", "Some accounts you can get back yourself. A registrar has to deal with you if the domain is registered in your name, and Google has its own routes for business listings and reports. A website builder account usually needs the current owner. We help with each request, but we can't open an account that isn't yours, and an argument about money or ownership is one for a lawyer."],
+    ["Can you finish a website another developer started?", "Yes, once you have the code and the accounts it runs on. We work with WordPress, Shopify, Next.js and React, and with sites on Wix, Squarespace, Webflow and GoHighLevel. The code check tells you what's missing and what finishing would cost. If the site uses something we don't work with, the free check says so."],
+    ["Can you fix an app built with Lovable, Bolt or another AI tool?", "Yes. We read the code first, then test the parts your customers depend on: logins, payments, private records and emails. Lovable lets you keep the code in your own repository on any plan, so set that up if you haven't, and export the database too. From there we can finish the app where it is or move it to hosting you control."],
+    ["Will you have to start again from scratch?", "No, unless that costs less than finishing what's there, or the site is in an account nobody can export. You see both prices and choose. Your text and photos carry over, and so does the domain once it's in your name."],
+    ["Will my website go offline while you take over?", "We plan the work so it stays up. The live site keeps running while we work on a private copy, and we switch over after you approve it. If a step needs a short break, we agree the time with you first."],
+    ["Will I lose my place on Google?", "Not because someone new looks after the site, since its addresses stay the same. A rebuild can change them, so we list each old address first, keep the ones that work and redirect the others to the closest new page. After we moved A Step Above Medical, we tested the 123 old addresses Google had listed, on 10 December 2026, and all of them ended on a live page. Rankings can still move after a rebuild, and nobody can promise where they'll settle."],
+    ["How do I give you access safely?", "Add us as a user in each account, with our own login, so you can remove us whenever you like. Don't email passwords. If an account allows only one login, we agree a safe way to share it, and you change the password when we finish."],
+    ["Do I own the code my last developer wrote?", "Not always. In the US, paying for a website doesn't by itself give you the copyright in the code. That generally takes a signed, written transfer, so look for the word “assignment” in your contract. If you can't find it, ask a lawyer before we build on that code."],
+    ["How do I know you won't disappear as well?", "If we did, you'd still have the whole site. The domain and logins are in your name, you receive the code we write, and the notes are clear enough for another developer to work from. You also pay in stages: a rebuild is 30% at the start and 70% at launch. If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
+    ["Do I have to take your care plan afterwards?", "No. You can run the site yourself from the notes, or hire anyone you like. If you'd rather we looked after it, the plan starts at $500 a month, runs month to month and can be cancelled with 30 days' notice."],
   ],
   "nonprofit-website-design": [
     ["How much does a nonprofit website cost?", `A new site or a redesign starts at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. Those are the prices before the nonprofit rate. Nonprofits get a reduced rate, and it shows as its own line in the written quote, fixed before work starts. We take your word that you're a nonprofit and don't ask for paperwork.`],
@@ -656,47 +773,52 @@ export const audienceServiceFaqs: Record<string, [string, string][]> = {
     ["Which nonprofits have you worked with?", "We rebuilt the Ladies 4 Jesus website. Its owner can now publish devotionals and stories, review submissions and decide what goes live without waiting for a developer."],
   ],
   "landing-page-design": [
-    ["How much does a landing page cost?", `One page on your existing website starts at $500 with your design and copy. That covers a form or booking link, mobile and desktop testing, and tracking for one conversion on Google Ads or Meta. We quote new copy separately. A standalone site starts at ${startingPrice("Starter")}.`],
-    ["What is the difference between a landing page and a website?", "A website has many pages and many jobs. A landing page has one: take a visitor from an ad, an email or a search to one action, such as a call, a booking or a form. It usually has no menu, so nothing pulls the visitor away."],
+    ["How much does a landing page cost?", `From $500 for one page on your existing website, when you bring the design and copy. That covers a form or booking link, testing on mobile and desktop, and tracking for one conversion on Google Ads or Meta. If you need the design or the words as well, we quote those separately. A standalone site starts at ${startingPrice("Starter")}.`],
+    ["What is the difference between a landing page and a website?", "A landing page has one job, and a website has many. A landing page takes a visitor from an ad, an email or a search to one action, such as a call, a booking or a form. It usually has no menu, so nothing pulls the visitor away."],
     ["Can you build a landing page on my existing website?", "Yes. If your site runs on WordPress, Webflow, Wix, Squarespace or Shopify, we build the page there so it keeps your domain and design. If that doesn't suit, we build it as a small site of its own."],
     ["Do you set up tracking for Google Ads and Meta?", "Yes. The $500 price includes one conversion on your choice of Google Ads or Meta. For example, if you want to track enquiries, we send a test lead and check that your ad account records it once."],
-    ["Who writes the words on the landing page?", "We agree that before work starts. If we draft them, we work from your notes and you approve every line before launch."],
-    ["How long does a landing page take?", `A Starter build typically takes ${delivery("Delivery, Starter").toLowerCase()}. The accepted written terms give the dates for your project.`],
+    ["Who writes the words on the landing page?", "You do, or we do. We agree which before work starts. If we draft them, we work from your notes, you approve every line before launch, and the writing is quoted separately."],
+    ["How long does a landing page take?", `A landing page on its own small site typically takes ${delivery("Delivery, Starter").toLowerCase()}. For a page on your existing site, the date goes in your written quote, so tell us when your campaign starts.`],
+    ["What if my landing page gets clicks but few enquiries?", "Send it to us, whoever built it. We review the offer, the form and the speed, and check that a test lead gets counted. Then we tell you whether a fix or a new page would cost less. Nobody can promise a conversion rate."],
+    ["Who owns the landing page?", "You do. The design files and code we create for it are yours once you've paid in full, and your domain and ad accounts stay in your name."],
     ["What if you don't deliver?", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
   ],
   "website-redesign": [
     ["How much does a website redesign cost?", `A website redesign starts at ${startingPrice("Starter")} for a small site with a few page layouts, ${startingPrice("Growth")} for more layouts, more content and redirects for your old addresses, and ${startingPrice("Scale")} for larger sites with integrations or a staged launch. The same starting prices apply whether we redesign the site where it is or rebuild it. The price is fixed in writing before work starts.`],
-    ["Will a website redesign hurt my Google rankings?", "It can if addresses, titles or internal links change without a plan. We list every URL before the redesign and redirect any that change. Google asks for those redirects to stay live for at least a year (Google's site move guide, read 21 November 2026). Rankings can shift during a move, so we check that Google can still reach your pages."],
+    ["Will a website redesign hurt my Google rankings?", `It can if addresses, titles or internal links change without a plan. We list every URL before the redesign and redirect any that change. Google asks for those redirects to stay live for ${spec("google-site-move-redirects").value} (its site move guide, read in ${asOf("google-site-move-redirects")}). It also says to expect rankings to move around for a while. Nobody can promise a position, so we check that Google can still reach your pages.`],
     ["Should I redesign my website or rebuild it?", "Redesign in place when the platform still does what you need and the problem is layout, content or forms. Rebuild when the platform is the limit: you can't edit it, it's slow in ways a redesign won't fix, or it can't connect to the tools you use. Our free written check says which we'd choose."],
     ["Can you redesign my site on WordPress, Wix, Squarespace or Webflow?", "Yes. If the platform still fits, we redesign the site where it is, from the same starting prices. You keep your editor, your plan and your addresses."],
-    ["How long does a website redesign take?", `A Starter redesign typically takes ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
+    ["How long does a website redesign take?", `A Starter redesign typically takes ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. A redesign that adds a business system takes longer. ${asam.buildTime} Your written terms give the dates for your project.`],
     ["Do I have to rewrite all my content?", "No. Existing pages and posts move across, and we agree which ones need new words. If you want new copy or photography, we quote it."],
     // 14 Dec 2026 (ChatGPT review): four questions a redesign buyer asks before enquiring.
-    ["How many revisions are included in a website redesign?", "Your written terms say how many review rounds are included and what each one covers. We correct anything that falls short of the agreed scope. New features, extra pages or a change of direction after approval are quoted separately before work continues."],
+    ["How many revisions are included in a website redesign?", "Three rounds of design revisions. We also correct anything that falls short of the agreed scope, and small layout fixes after launch are covered during your free support period. New features, extra pages or a change of direction after approval are quoted before work continues."],
     // 14 Dec 2026, Keyword Planner (US): "website redesign agency" 390.
     ["What should I ask a website redesign agency before I hire one?", "Ask for four things in writing: the list of every page and address on your current site, which addresses will change and where each one redirects, the fixed price, and what you'll be able to edit yourself afterwards. That's how we scope every redesign."],
     ["Can you redesign a website another agency built?", "Yes. We start with a free written check of the site as it is, then say whether to redesign it where it is or rebuild it."],
-    ["Will my website go offline, and do I keep my domain and email?", "No, and yes. We build the new site on a private link while your current site stays live, and switch over at launch once you've approved the preview. The domain stays in your name, and we change only the records that point to the website, so your email keeps working."],
+    ["Will my website go offline, and do I keep my domain and email?", "Your website stays up, and you keep your domain and email. We build the new site on a private link while the current one is live, then switch over once you've approved the preview. We change only the domain records that point to the website, so your email keeps working."],
     ["What if you don't deliver?", "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days."],
   ],
   "nextjs-development": [
-    ["How much does a Next.js website cost?", `Our Next.js builds start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites and stores. A website with bookings, payments and a staff or customer portal starts at $10,000. The price is fixed in writing before work starts.`],
-    ["Should I use Next.js or WordPress?", "Next.js suits sites that need a custom design, fast pages or connections to other systems. WordPress is often quicker and cheaper when its themes and plugins cover the job. We build on both and say which we'd pick for your site."],
+    ["How much does a Next.js website cost?", `Our Next.js builds start at ${startingPrice("Starter")} for up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages and ${startingPrice("Scale")} for larger sites. A website with bookings, payments and a staff or customer portal starts at $10,000. The price is fixed in writing before work starts.`],
+    ["What does a Next.js website cost to run each month?", `About $${amount("vercel-pro-price", "monthly")} a month for most small sites. That's Vercel Pro hosting, and the Sanity editor is ${sanityFree.value} on its free plan. Logins, bookings or records add a Supabase database, ${supabasePro.value}. The domain is a separate yearly bill. On our care plan, hosting is included if you want it. These are the vendors' prices as of ${asOf("vercel-pro-price")}.`],
+    ["Should I use Next.js or WordPress?", "Choose Next.js for a custom design, fast pages or connections to other systems. WordPress is often quicker and cheaper when its themes and plugins cover the job. We build on both and say which we'd pick for your site."],
     ["Can my team edit a Next.js website?", "Yes. We add a Sanity editor for the pages, images and fields you'll change, show you the tasks in a live walkthrough and give you written instructions."],
-    ["Do you only work with Next.js, Sanity and Supabase?", "No. That's our usual stack. We also build on Payload CMS, an open-source editor that runs inside the Next.js app and keeps your content in your own database. We'd choose it over Sanity when you want the editor and the data on your own hosting, with no separate editor service. And we build on the platform or cloud you already use when it fits better."],
-    ["Who owns the code?", "You do. You receive the project code and design files we create for you, plus documentation and control of the production accounts."],
-    ["How long does a Next.js build take?", `Starter builds typically take ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. The accepted written terms give the dates for your project.`],
-    ["Who keeps Next.js updated after launch?", "On a maintenance or SEO plan, we do: we watch for security advisories, apply the patched release and test what it touched. Without a plan, the site keeps working and updates are your team's job or quoted work."],
+    ["Do you only work with Next.js, Sanity and Supabase?", "No, that's our usual stack. We also build on Payload, an open-source editor that installs inside the Next.js app and keeps your content in your own database. We'd choose it when you want the editor and the data on your own hosting. If you already use another cloud, such as Azure, AWS or Google Cloud, we can build there."],
+    ["Who owns the code, and can another developer take over?", "You own it once you've paid in full, and any Next.js developer can take over. We hand over the project code, the design files, written documentation and control of the production accounts. Third-party services keep their own terms."],
+    ["How long does a Next.js build take?", `Starter builds typically take ${delivery("Delivery, Starter").toLowerCase()}, Growth ${delivery("Delivery, Growth").toLowerCase()} and Scale ${delivery("Delivery, Scale").split(".")[0].toLowerCase()}. A site with bookings and a portal takes longer. ${asam.buildTime} Your written terms give the dates for your project.`],
+    ["Who keeps Next.js updated after launch?", "On our care plan, we do: we watch for security advisories, apply the patched release and test what it touched. Without a plan, the site keeps working and updates are your team's job or quoted work."],
   ],
   "website-maintenance": [
     ["How much does website maintenance cost?", "Our Website Care & SEO Plan starts at $500 a month. It covers updates, security patches, fixes, support, 2 developer hours, 4 blog posts a month and on-page SEO. The SEO + Google Ads Plan, from $1,300 a month, adds Google Ads management, with ad spend paid to Google directly."],
     ["Do you maintain websites you didn't build?", "Yes. The plan takes sites built by someone else as well as ours, on WordPress or another platform. We review the site first and list the platform, plugins, backups and logins we're taking on, so you see what the plan covers before you commit."],
-    ["What does website maintenance include?", "Updates and security patches, fixes for bugs and small problems, direct support from the founders, 2 developer hours a month, 4 blog posts you approve, on-page SEO and upkeep of the AI-search setup. You get a written report every month, and we can track something extra if it's simple to add. New pages and features are quoted separately."],
+    ["What does website maintenance include?", "Updates and security patches, fixes, weekly backups, support from the founders, 2 developer hours, 4 blog posts you approve, on-page SEO and a written report, every month. Hosting is included when we host the site. New pages and features are quoted separately."],
+    ["Can I have the upkeep without the blog posts and SEO?", "Yes, and it costs less than $500 a month. You keep the updates, security patches, fixes, support and monthly report. We look at your site free first, then give you one fixed monthly price in writing."],
+    ["My site is hacked or down. Can you fix it before we agree a plan?", "Yes. We review the site, clean it up, apply the security patches and updates, and harden it against the same problem. Every case is different, so we quote that work after the review. You don't have to take a monthly plan."],
     ["Is hosting included in the maintenance plan?", "Yes, when we host the site. If it stays on your own host, we agree in writing what takes hosting's place in the plan, or we lower the monthly price."],
-    ["Do I need a maintenance plan after you build my website?", "No. No build requires a plan, and the site keeps working without one. Bugs in the work we delivered stay covered. The plan is for owners who want updates, content and SEO handled every month."],
+    ["Do I need a maintenance plan after you build my website?", "No. No build requires a plan, and the site keeps working without one. We still fix bugs in the work we delivered at no charge. The plan is for owners who want updates, content and SEO handled every month."],
     ["Do you maintain WordPress websites?", "Yes. We update the core, theme and plugins, check backups and fix what breaks. If the site is slow, we audit it free and tell you what we'd change and what it would cost before you pay anything."],
     ["Is there a contract, and how do I cancel?", "Plans run month to month. You can cancel with 30 days' notice, and the site stays yours."],
-    ["What do the 2 developer hours cover?", "Small fixes and changes, such as a new section on a page or a change to a form. If a request needs more than 2 hours, we quote the extra before doing it. Upkeep of the AI-search setup doesn't use those hours."],
+    ["What do the 2 developer hours cover?", "The 2 developer hours a month cover small changes, such as a new section on a page or an extra field on a form. If a request needs more, we quote the extra before doing it. Upkeep of the AI-search setup doesn't use those hours."],
     ["What happens if an update breaks my site?", "We roll the update back and fix the problem at no charge. We test what each update touches before and after applying it, and the monthly report lists every update we made."],
     ["What happens if I stop the plan?", "The site stays yours and keeps working. You already hold your own copy of the code, documentation and accounts. If we host the site, hosting moves to an account in your name."],
   ],

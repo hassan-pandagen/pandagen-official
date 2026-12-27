@@ -11,6 +11,12 @@
 // The six title-pilot pages (docs/research/seo-skill-pack-audit-2026-10-04/TITLE_PILOT.md)
 // get no new links here until the pilot reads, so they are left out on purpose.
 export const serviceGuides: Record<string, { title: string; href: string }[]> = {
+  "website-takeover": [
+    { title: "Do you own your website?", href: "/blog/do-you-own-your-website" },
+    { title: "Eight checks for an AI-built website", href: "/blog/ai-built-website-checklist" },
+    { title: "What each website builder lets you take with you", href: "/blog/website-portability" },
+    { title: "Compare developer quotes before paying a deposit", href: "/blog/cheap-web-developer" },
+  ],
   "website-accessibility": [
     { title: "Accessibility terms in plain words", href: "/blog/web-accessibility-glossary" },
     { title: "Web accessibility statistics", href: "/blog/web-accessibility-statistics-2026" },
@@ -24,6 +30,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "Do you own your website?", href: "/blog/do-you-own-your-website" },
   ],
   "website-redesign": [
+    { title: "Take over a website someone else built", href: "/services/website-takeover" },
     { title: "Website redesign cost and what moves it", href: "/blog/website-redesign-cost" },
     { title: "What a website rebuild costs", href: "/blog/website-rebuild-cost-2026" },
     { title: "What a website move means for SEO", href: "/blog/will-migrating-hurt-my-seo" },
@@ -36,6 +43,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "The WordPress to Next.js migration steps", href: "/blog/how-to-migrate-wordpress-to-nextjs" },
   ],
   "website-maintenance": [
+    { title: "Take over a website someone else built", href: "/services/website-takeover" },
     { title: "What a website costs to run each month", href: "/blog/website-monthly-running-cost" },
     { title: "How to fix a slow WordPress site", href: "/blog/how-to-fix-slow-wordpress" },
     { title: "WordPress plugin security", href: "/blog/wordpress-plugin-security-2026" },
@@ -93,7 +101,6 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "What a $5,000 custom website includes", href: "/blog/custom-website-5000-whats-included" },
     { title: "Checks for a website built with AI tools", href: "/blog/ai-built-website-checklist" },
     { title: "Check that you own your website", href: "/blog/do-you-own-your-website" },
-    { title: "Custom CRM or off-the-shelf: a cost test", href: "/blog/build-vs-buy-software-2026-cost-comparison" },
   ],
   ecommerce: [
     { title: "Shopify store speed optimization that works", href: "/blog/shopify-store-speed-optimization" },
@@ -103,6 +110,19 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "Shopify or a custom website", href: "/blog/shopify-vs-custom-website" },
     { title: "Shopify sales declining? Find where orders drop off", href: "/blog/shopify-slow-losing-sales" },
     { title: "Check ad tracking against actual orders", href: "/blog/fix-meta-ad-tracking-2026" },
+    { title: "What Google's Universal Commerce Protocol means for your store", href: "/blog/google-universal-commerce-protocol-what-it-means-for-your-store" },
+  ],
+  "landing-page-design": [
+    { title: "Why Meta ad tracking misses sales", href: "/blog/fix-meta-ad-tracking-2026" },
+    { title: "What the Meta Conversions API costs to set up", href: "/blog/meta-conversions-api-setup-cost" },
+    { title: "Add online booking to your website", href: "/blog/online-booking-small-business-website" },
+    { title: "What a website costs, by size", href: "/blog/how-much-does-a-website-cost" },
+  ],
+  shopify: [
+    { title: "Shopify store speed optimization that works", href: "/blog/shopify-store-speed-optimization" },
+    { title: "Is the Dawn theme slowing your store?", href: "/blog/shopify-dawn-theme-slow" },
+    { title: "Shopify sales declining? Find where orders drop off", href: "/blog/shopify-slow-losing-sales" },
+    { title: "Shopify or a custom website", href: "/blog/shopify-vs-custom-website" },
     { title: "What Google's Universal Commerce Protocol means for your store", href: "/blog/google-universal-commerce-protocol-what-it-means-for-your-store" },
   ],
   woocommerce: [

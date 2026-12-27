@@ -25,11 +25,19 @@ const tiers = [
   { name: "Growth", summary: "8 to 20 pages or a site migration", note: "More content or a full move", detail: fact("Growth"), timing: fact("Delivery, Growth") },
   { name: "Scale", summary: "21+ pages or a complex store", note: "A larger or connected build", detail: fact("Scale"), timing: fact("Delivery, Scale") },
 ] as const;
-// 14 Dec 2026, owner: a landing page on a site the client already has, from $500.
-const landingOffer = fact("Landing page");
-// 28 Dec 2026, owner: connecting a system the client already runs to QuickBooks, from $1,000.
-const quickBooksOffer = fact("QuickBooks connection");
-const quickBooksPrice = startingPrice("QuickBooks connection");
+// Single jobs on a site or system the client already has. Landing page: owner, 14 Dec 2026; the other
+// three: owner, 28 Dec 2026. They sit below the website packages, in smaller type, so a buyer who
+// needs a website isn't pulled towards a $500 job. Prices and terms are read from COMMERCIAL.
+const smallJobs = ([
+  ["landing-page", "Landing page", "/services/landing-page-design", "What a landing page includes"],
+  ["code-check", "Code check", "/services/website-takeover#code-check", "What the code check covers"],
+  ["accessibility-test", "Accessibility test", "/services/website-accessibility", "How we test a website"],
+  ["quickbooks-connection", "QuickBooks connection", "/blog/quickbooks-api-integration", "How a QuickBooks connection works"],
+] as const).map(([id, name, href, link]) => {
+  const price = startingPrice(name);
+  const from = fact(name).startsWith("From ");
+  return { id, name, href, link, price, from, terms: fact(name).replace(from ? `From ${price}. ` : `${price}, fixed. `, "") };
+});
 const systemOffer = fact("Website + operations system");
 const systemPriceMatch = systemOffer.match(/^From (\$[\d,]+)\./)?.[1];
 if (!systemPriceMatch) throw new Error("Missing website and operations system starting price.");
@@ -37,6 +45,7 @@ const systemPrice: string = systemPriceMatch;
 
 const questions = [
   "Which package should I start with?",
+  "What does it cost to take over a website someone else built?",
   "What can I change myself, and what still needs you?",
   "When do I pay?",
   "Can I pay for my website in monthly installments?",
@@ -71,7 +80,6 @@ export function PricingPreview() {
         <p className={v.heroCopy}>These are starting prices. Before work begins, you get a written quote listing what we’ll build, how you’ll test it and the final price.</p>
       </div>
       <nav className={v.startingPrices} aria-label="Starting prices">
-        <a href="#landing-page"><span>Landing page on your site</span><strong>From <PriceAmount value="$500" onDark /></strong></a>
         {tiers.map(tier => (
           <a key={tier.name} href={`#${tier.name.toLowerCase()}`}>
             <span>{tier.summary}</span>
@@ -79,11 +87,12 @@ export function PricingPreview() {
           </a>
         ))}
         <a href="#systems"><span>Website + operations system</span><strong>From <PriceAmount value={systemPrice} onDark /></strong></a>
+        <a href="#smaller-jobs"><span>A smaller job on your current site</span><strong>From <PriceAmount value={smallJobs[0].price} onDark /></strong></a>
       </nav>
     </div></header>
 
     <section id="find-your-fit" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
-      <FadeIn className={s.sectionHead}><div><h2 className={s.heading}>What are you building?</h2></div><p>You do not need to know your page count yet. Start with the kind of work; we will identify the closest published scope after seeing what the site needs to do.</p></FadeIn>
+      <FadeIn className={s.sectionHead}><div><h2 className={s.heading}>What are you building?</h2></div><p>You do not need to know your page count yet. Start with the kind of work; we will identify the closest published scope after seeing what the site needs to do. Already have a site? See the <a href="#smaller-jobs" className="underline underline-offset-4">smaller jobs</a>.</p></FadeIn>
       <div className={v.pathGrid}>
         <FadeIn delay={1}><a href="#starter" className={v.pathCard}><div><span className={s.eyebrow}>A first or smaller site</span><strong>A focused website.</strong><p>Core pages and an editor for the words and images your team changes.</p></div><span>Explore Starter ↗</span></a></FadeIn>
         <FadeIn delay={2}><a href="#growth" className={v.pathCard}><div><span className={s.eyebrow}>A fuller website or migration</span><strong>More to connect.</strong><p>More content, a tailored editor, or an existing site with URLs to move.</p></div><span>Explore Growth ↗</span></a></FadeIn>
@@ -94,16 +103,6 @@ export function PricingPreview() {
     <section id="scopes" className={s.section}><div className={s.wrap}>
       <div className={s.sectionHead}><div><h2 className={s.heading}>Starting prices and scope</h2></div><p>These are starting prices, not instant quotes. Page count helps place a project; content, integrations, approvals and migration risk set its actual scope. WordPress sites start from the same prices; repairs are quoted separately.</p></div>
       <div className={s.tierList}>
-        <FadeIn className={`${s.tier} ${v.tierAnchor}`} id="landing-page">
-          <div><span className={s.tag}>A smaller job / One page</span><h3 className={s.tierName}>Landing page</h3></div>
-          <div><p className={s.tierBody}>{landingOffer.replace("From $500. ", "")}</p><p className={s.tierMeta}><Link href="/services/landing-page-design" className={s.textLink}>What a landing page includes ↗</Link></p></div>
-          <div><p className={s.tierPrice}><PriceAmount value="$500" /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p></div>
-        </FadeIn>
-        <FadeIn className={`${s.tier} ${v.tierAnchor}`} id="quickbooks-connection">
-          <div><span className={s.tag}>A smaller job / One system</span><h3 className={s.tierName}>QuickBooks connection</h3></div>
-          <div><p className={s.tierBody}>{quickBooksOffer.replace(`From ${quickBooksPrice}. `, "")}</p><p className={s.tierMeta}><Link href="/blog/quickbooks-api-integration" className={s.textLink}>How a QuickBooks connection works ↗</Link></p></div>
-          <div><p className={s.tierPrice}><PriceAmount value={quickBooksPrice} /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p></div>
-        </FadeIn>
         {tiers.map(tier => {
         const price = startingPrice(tier.name);
         return <FadeIn className={`${s.tier} ${v.tierAnchor}`} id={tier.name.toLowerCase()} key={tier.name}>
@@ -121,6 +120,13 @@ export function PricingPreview() {
       </FadeIn>
       <p style={{ maxWidth: 760, marginTop: 28, fontSize: 15, lineHeight: 1.65, color: "#5E5B55" }}>{fact("Above that range")} Delivery ranges overlap; the accepted written terms set your project&apos;s dates, and <Link href="/blog/how-long-does-a-custom-website-take" className={s.textLink}>our timeline guide</Link> shows what moves them. {fact("Payment structure")} <Link href="/services/wordpress" className={s.textLink}>Explore WordPress website builds ↗</Link></p>
       <div className={s.rail}><a href="#quote">How quotes work ↓</a><a href="#questions" className={s.questionJump}>Common questions ↓</a><Link href="/services/wordpress-migration">WordPress migration example ↗</Link></div>
+      <div id="smaller-jobs" className={v.jobsHead}><h2>Smaller jobs on the site you have</h2><p>You don&apos;t need a new website for any of these. Each one gets its price in writing before you pay.</p></div>
+      <div className={v.jobs}>{smallJobs.map(job => <article key={job.id} id={job.id} className={v.job}>
+        <h3>{job.name}</h3>
+        <p className={v.jobPrice}>{job.from ? "From " : ""}<PriceAmount value={job.price} />{job.from ? "" : " fixed"}</p>
+        <p>{job.terms}</p>
+        <Link href={job.href} className={s.textLink}>{job.link} <span aria-hidden="true">↗</span></Link>
+      </article>)}</div>
     </div></section>
 
     <section id="quote" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
@@ -128,10 +134,10 @@ export function PricingPreview() {
       <div className={s.numberGrid}>
         <div className={s.numberItem}><span className={s.eyebrow}>Before work</span><strong>Scope.</strong><p>We list pages, content, integrations, responsibilities and what is outside the build.</p></div>
         <div className={s.numberItem}><span className={s.eyebrow}>Before handover</span><strong>Checks.</strong><p>We test the agreed pages, forms and connections, and record the speed checks before handover.</p><details className={v.measurement}><summary>How we measure performance</summary><p>{fact("Performance acceptance")}</p></details></div>
-        <div className={s.numberItem}><span className={s.eyebrow}>After launch</span><strong>Control.</strong><p>{fact("Ownership on handover")} Support and hosting are agreed separately.</p></div>
+        <div className={s.numberItem}><span className={s.eyebrow}>After launch</span><strong>Control.</strong><p>{fact("Ownership on handover")} Hosting, and support after the free days, are agreed separately.</p></div>
       </div>
       <div className={v.costComparison} aria-label="Build costs, monthly plans and provider bills">
-        <div className={v.costRow}><div><span className={s.eyebrow}>One-time</span><h3>Your build</h3></div><p>Landing pages from <PriceAmount value="$500" />. QuickBooks connections from <PriceAmount value={quickBooksPrice} />. Custom websites from <PriceAmount value="$1,500" />. Website and operations systems from <PriceAmount value="$10,000" />. Your written proposal sets the fixed price, inclusions and payment stages.</p></div>
+        <div className={v.costRow}><div><span className={s.eyebrow}>One-time</span><h3>Your build</h3></div><p>Smaller jobs from <PriceAmount value={smallJobs[0].price} />. Custom websites from <PriceAmount value="$1,500" />. Website and operations systems from <PriceAmount value="$10,000" />. Your written proposal sets the fixed price, inclusions and payment stages.</p></div>
         <div className={v.costRow}><div><span className={s.eyebrow}>Optional monthly plan</span><h3>Care and growth</h3></div><div><p>This is not what your site costs to run. The plan pays for ongoing growth work: keyword research and on-page SEO, 4 blog posts a month, updates, fixes and 2 developer hours, with hosting included. Website Care &amp; SEO from <PriceAmount value="$500" /> a month. SEO + Google Ads from <PriceAmount value="$1,300" /> a month.</p><details className={v.measurement}><summary>What the plans include</summary><p>{fact("Ongoing services")}</p></details></div></div>
         <div className={v.costRow}><div><span className={s.eyebrow}>Provider bills</span><h3>What the site costs to run</h3></div><div><p>{fact("Hosting")}</p><p>Any database, email, paid software or other provider charges are itemised in your proposal. Google Ads spend is paid directly to Google, separately from our plan fee. <Link href="/blog/website-monthly-running-cost" className="underline">What you&apos;ll pay each month after launch</Link> goes through each bill.</p></div></div>
       </div>

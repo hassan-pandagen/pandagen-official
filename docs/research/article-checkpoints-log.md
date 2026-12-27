@@ -1809,7 +1809,7 @@ Check back 6 January (crawled yet?), 27 January and 10 February. If the accessib
 
 Confirmed by the owner: ten weeks for A Step Above Medical's website and system, "except hosting if you take it with our care plan" in the shared terms line, and the accessibility page's FAQ on access and patient information.
 
-- **QuickBooks connection, from $1,000** (the owner said "1000 or 1200"). It covers one system already in use, one way, payments and refunds. It lives once, in COMMERCIAL, and shows on /pricing, in the guide, on the custom software page, on /ai-info and in llms.txt. How long it takes and how many days of support come with it aren't decided, so no page says.
+- **QuickBooks connection, from $1,000** (the owner said "1000 or 1200"). It covers one system already in use, one way, payments and refunds. It lives once, in COMMERCIAL, and shows on /pricing, in the guide, on the custom software page, on /ai-info and in llms.txt. How long it takes and how many days of support come with it weren't decided at that point. Later the same day the owner set the price at $800, with the time and support days (next entry).
 - **YouTube** is in the footer, on the contact page, on the French and German pages and in the profile list search engines read. The Sanity Exchange profile came out of that list because it answers 410 Gone.
 - **Homepage cards:** a dark block slides to the card under the mouse or the Tab key, the same effect as the main buttons. It jumps when reduced motion is on, and phones never load the second copy of the text.
 
@@ -1824,3 +1824,81 @@ Confirmed by the owner: ten weeks for A Step Above Medical's website and system,
 | Kept on purpose | "Bookings, payments and a portal", because the $10,000 package has all three |
 
 Checks on the final build: types, lint, 181 tests, claims, dates, all guards, release check and the SEO check on 191 addresses, all passed. axe at 390 and 1280 px on the homepage and eight other changed pages, and again on the homepage with the dark block showing: 0 problems.
+
+### 28 December 2026: three prices, a take-over page and every check on 14 service pages
+
+The owner answered six questions, and this is what followed.
+
+- **Prices.** A QuickBooks connection is now from $800, down from the $1,000 above. It takes about two days, including the wait for Intuit's approval, and comes with 15 calendar days of free support. An accessibility test of up to five pages or forms is from $600. Reading an unfinished site's code costs $500, fixed, and comes off the bill if they hire us for that work within 30 days. All three live in COMMERCIAL, and /pricing has a new "Smaller jobs" block (#smaller-jobs).
+- **New page: /services/website-takeover**, for a site someone else built or left unfinished. "website rescue" and "website code audit" have 70 searches a month each (seodata, US, read 28 December). The example is A Step Above Medical, described as what it was: a live WordPress site we moved to Next.js.
+- **Dillon Lynch** is "Co-founder", not "Founder".
+
+Three new data sets, all from 28 December:
+- [Getting back into website accounts](datasets/website-account-recovery-rules-2026-12/README.md). The help pages of 16 services: 5 give the owner a set way back in, 7 look at proof case by case, 4 describe no way in. On the take-over page.
+- [Prices for moving a WordPress site to custom code](datasets/wordpress-move-prices-2026-12/README.md). 37 companies publish one, middle about $3,100. On the WordPress migration page, with a link from the box in /blog/wordpress-migration-cost that said we don't publish a market range.
+- [Prices for one landing page](datasets/landing-page-prices-2026-12/README.md). 39 companies publish one, middle about $700. On the landing page service.
+
+The 14 service pages from December had one review each. Now each has been through every check, one at a time. Titles, H1s and addresses didn't change. Baselines are Search Console, 29 November to 27 December: views, then average place. None of the 14 had a click in that time.
+
+| Check | Maintenance | Redesign | Next.js | AI automation | Take-over |
+|---|---|---|---|---|---|
+| Baseline | 10 views, place 70 | 7, place 16 | 6, place 29 | 1, place 10 | New page |
+| Next question | Upkeep without the posts and SEO; a hacked site | Same prices in place or rebuilt | What the stack costs a month | Is our data used to train the AI | How long it takes; getting accounts back |
+| Dealbreakers | No plan is ever required; what 2 developer hours cover | Moving off email and domain worries; what the price includes | Who owns the code, and who can take over | The spending cap; who holds the AI keys | Will you disappear as well; do I need your plan |
+| Entities | Core, theme and plugins; security advisories | WCAG 2.2 AA, permanent redirects | Payload, database cost, security patches | MCP server, model usage bill | Transfer code, registrar, DNS |
+| Fresh angle | A "traffic dropped?" check: needs the owner | A record of the old site before it goes: needs the owner | Form labels AI agents can read: needs the owner | Product feeds for AI shopping: needs the owner | Whether AI crawlers can get in: needs the owner |
+| Answer paragraphs | Opening and answers lead with the price or the answer | Same | Same, and one "Websites" card instead of three | Same | Same, twice |
+| Fact check, first read | 3 of 12 claims accepted | 5 of 15 | 4 of 14 | 4 of 12 | 4 of 16 |
+| Similarity | Under 10% | 22.6% with Next.js, now 14.9% | Same pair | Under 10% | Under 10% |
+| Reasoning | Search results tied to the client's own report | Old addresses tied to our own test of 123 | School result beside the claim | Unsupported "most owners" lines cut | School's move described as what it was |
+| Own data | A second named client result would help more | Uses our 123-address test | A second named client result would help more | Has its own already | Yes, made: accounts at 16 services |
+| Final read | Nothing wrong | Redirects in the $1,500 price: a question for the owner | Ownership answer now says "once you've paid in full" | Order system named as our co-founder's store; the spending-cap answer corrected | Care plan named, with what's in it |
+
+| Check | Shopify | Landing page | Ecommerce | WooCommerce | CMS |
+|---|---|---|---|---|---|
+| Baseline | 4 views, place 20 | None, Google doesn't know the page | 15, place 19 | 39, place 65 | 21, place 48 |
+| Next question | Who owns the store; stay on WooCommerce or move | How long it takes; what if clicks don't turn into enquiries | WooCommerce or Shopify, and what each costs to run | Will the store go down during the switch; QuickBooks and CRM links | Add an editor to the site we have; how long it takes |
+| Dealbreakers | Payment fees, order history, losing rankings | Who writes the words; who owns the page | Custom checkout priced, from $10,000 | Four prices in place of two; repairs quoted after a free check | A $5,000 level, and what later changes cost |
+| Entities | Shopify Payments, collections, Admin API | Google Ads and Meta conversion, click-to-call | Tax, shipping and returns as text | Separate extensions, order history, subscriptions | Headless CMS explained in plain words |
+| Fresh angle | Buying inside Google's AI: used | ChatGPT visits as their own source: needs the owner | Product feeds for AI shopping: needs the owner | Which pages AI tools quote before and after a move: needs the owner | A monthly refresh list: needs the owner |
+| Answer paragraphs | Opening and answers rewritten | Same | Same | Same | Same |
+| Fact check, first read | 5 of 16 claims accepted | 4 of 14 | 5 of 19 | 6 of 21 | 5 of 20 |
+| Similarity | 9.8% with ecommerce | Under 8% | 9.8% with Shopify | 10.0% with Webflow | 9.4% with Webflow |
+| Reasoning | Labelled demo store and our 44-store speed test | Price tied to exactly what it covers | One reading date on the page, not two | Second example has its own checkout | 123-address test tied to "none went to the home page" |
+| Own data | Has it: 44 live stores | Yes, made: 39 published prices | Has its own already | Has it: 15 timed runs | Uses our 123-address test |
+| Final read | The answer on Google's AI contradicted itself: fixed | Card payments now named as a $10,000 build | Nothing wrong | Nothing to change | Nothing to change |
+
+| Check | Custom software | GoHighLevel | Backend | Webflow | WordPress migration |
+|---|---|---|---|---|---|
+| Baseline | 4 views, place 40 | 14, place 43 | 9, place 21 | 14, place 33 | 139, place 59 |
+| Next question | Which tools it connects to; how data is kept safe | What a replacement costs and how long it takes | Card and health records; what support covers | How long a move takes; is the old Editor gone | What the site costs a month after the move; which price a store falls under |
+| Dealbreakers | What if we don't get what we signed for | Who fixes a lead that doesn't arrive; what if the plan has no API | Uploaded files aren't in the database backup; who can add staff | A price for the move in the opening | Support days and the care plan's price were missing |
+| Entities | CRM explained; Stripe, Square, QuickBooks, DHL, FedEx | HighLevel and GHL named together; permanent redirects | Postgres, APIs, roles | Next.js and Sanity in the opening | "Migration agency", custom code and WooCommerce named |
+| Fresh angle | A table against HubSpot and Salesforce: answered with our published sums | What to ask before you hire: used | What to ask a portal builder: used | AI crawlers after a move: needs the owner | Form labels AI agents can read: needs the owner |
+| Answer paragraphs | Opening, cost and school answers rewritten | Six rewritten | Six rewritten | Six rewritten | Six rewritten |
+| Fact check, first read | 6 of 20 claims accepted | 6 of 19 | 5 of 19 | 5 of 18 | 6 of 18 |
+| Similarity | 11.6% with backend | 9.6% with Webflow | Same pair as custom software | 10.0% with WooCommerce | 7.6% with Next.js |
+| Reasoning | Last 30% not due until the live test | Each timing labelled as our own trial account | "Not tied to one vendor" cut back to what exports | Partner prices described as what partners list | WordPress's own bills stay if it's kept as the editor |
+| Own data | A second named client result would help more | Has it: 60 timed runs | A dated test of the access rules would help more | Has it: 2,105 partner prices, now with bands | Yes, made: 37 published prices |
+| Final read | Our own app and our co-founder's store told apart | Nothing to change | Nothing to change | The store in the example is named | "Yours once you've paid in full"; the example's owner named |
+
+The fact-check scores are low because the reviewer can't open a vendor's page or our own records, so most of the rest were marked "confirm". Each of those was checked against the vendor's page, our records or a published post, then fixed or kept.
+
+What the work turned up, all fixed:
+- Two headings promised more than we can: WooCommerce said "without losing orders or links" and ecommerce "without losing rankings".
+- Prices that disagreed between pages: WooCommerce showed two of its four, and a custom checkout had no price. It's from $10,000.
+- The CRM case study said DHL parcels are checked daily. The schedule in the code says every 30 minutes.
+- The GoHighLevel page said contacts move to a new database. They stay in HighLevel unless the client changes CRM.
+- The WordPress page said its hosting bill goes after a move. It stays when WordPress is kept as the editor.
+- The backup answers didn't say that uploaded files aren't in the database backup.
+- The redesign page said the written terms set how many review rounds there are. /pricing says three.
+- "Most owners..." lines with nothing behind them, and slogan headings, on several pages.
+- Two answers linked to the page they were on.
+
+Not taken: "bookings, payments or a portal" for the $10,000 system, because the package has all three. One sentence for hosting on every page, because the two in use say different things: whose name it's in, and when it moves. And "from $1,000" for QuickBooks, which the reviewer still had from earlier in the day.
+
+Open, for the owner: whether the $1,500 price covers moving an old site of up to 7 pages with its redirects. Most pages and the calculator say it does. The Growth line on /pricing and one line in /blog/how-much-does-a-website-cost say a move starts at $3,500.
+
+Checks on the final build: types, lint, 181 tests, claims, dates, all eight guards, the release check and the SEO check on 192 addresses, all passed. axe at 390 and 1280 px on every service page and /pricing (33 pages) and on nine other changed pages (five posts, the French and German class guides, two case studies): 0 problems. No page we photographed scrolls sideways. The pictures showed two spacing bugs in the shared service page style, both fixed: two links under a work card touched, and the first line under a steps heading sat too close to it. The most alike pair, redesign and Next.js, shares 14.9% of its wording, down from 22.6%.
+
+Check back 6 January (crawled yet?), 27 January and 10 February.

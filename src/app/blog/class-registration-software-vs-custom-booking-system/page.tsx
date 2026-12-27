@@ -314,7 +314,7 @@ export default function Page() {
       "A student calls about a missing certificate. Staff can see the signed paperwork, payment history and emails on that student's page. They can check whether the certificate still needs approval or the email failed.",
     ]} />
     <p>Ask the vendor to show you the student records too. The school can export spreadsheets from its own database.</p>
-    <p>In his Clutch review, founder Dillon Lynch reported more than 100 scheduled classes managed in one system, and wrote: &ldquo;They delivered on time everything that was requested.&rdquo; <Link href="/work/a-step-above-medical#medical-daily-workflow">See how staff handle registrations</Link>.</p>
+    <p>In his Clutch review, the school&apos;s co-founder, Dillon Lynch, reported more than 100 scheduled classes managed in one system, and wrote: &ldquo;They delivered on time everything that was requested.&rdquo; <Link href="/work/a-step-above-medical#medical-daily-workflow">See how staff handle registrations</Link>.</p>
     <p><strong>Pricing:</strong> a course website and staff portal with bookings, payments, automated emails, attendance and certificates starts at {systemPrice}. We include QuickBooks sync when you need it and can include small automations in the written scope. <Link href="/pricing#systems">See the package and how we quote it</Link>. Hosting is included with our maintenance or SEO plan.</p>
     <p><strong>Best for:</strong> schools that teach in several cities, issue their own certificates, take employer group bookings or need payments in their accounts.</p>
     <p><strong>Not ideal for:</strong> a school with one course type, one location and standard AHA or Red Cross cards. A monthly tool from the list above costs less and starts sooner.</p>

@@ -9,7 +9,7 @@
  * should-not-migrate) were added 28 Aug 2026. They answer the standing sales
  * objections on the page rather than only on a call.
  */
-import { POST_LAUNCH_SUPPORT } from "./company-facts";
+import { POST_LAUNCH_SUPPORT, startingPrice } from "./company-facts";
 import { buyerQuestion } from "./buyer-questions";
 
 export interface PricingFaq {
@@ -49,6 +49,11 @@ export const pricingFaqs: PricingFaq[] = [
   {
     q: "Which package should I start with?",
     a: "Starter begins at $1,500 for up to 7 pages, and you can edit your own words, images and business details. Growth begins at $3,500 for 8 to 20 pages, adds a content model built around your own collections, and if you are moving from another platform, every old link forwards to the right new page. Scale begins at $5,000 for more than 20 pages, or a large catalogue, subscriptions or custom commerce logic, or more than one language. Anything bigger is quoted after a call. A small store is not automatically Scale: a simple catalogue of a few products starts at Starter. Pick the closest one. Extra pages or features are priced and written into your quote before anything starts. If none of these match what you have, call +1 (302) 773-8982 or email info@pandacodegen.com and we will quote it.",
+  },
+  {
+    // 28 Dec 2026: goes with the code check and /services/website-takeover.
+    q: "What does it cost to take over a website someone else built?",
+    a: `If the site is live, start with the free written check, and we quote the fixes from what we find. After that we can look after it on a monthly plan, from $500 a month. If the site was never finished, or an AI tool built it, the code check is a fixed ${startingPrice("Code check")}. You get a written list and a price to finish it, and the ${startingPrice("Code check")} comes off the bill if you hire us for that work within 30 days.`,
   },
   {
     q: "Do I need a long contract for every project?",

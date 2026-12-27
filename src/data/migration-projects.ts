@@ -53,6 +53,8 @@ export const MIGRATION_PROJECT_DETAILS = {
     // quote the counts without them. The 7 are bookings made through the old website only;
     // phone bookings and staff-added bookings are excluded from both periods.
     firstMonthResult: "From 20 September to 19 October, the 30 days before launch, 7 bookings came through the old website. From 20 October to 18 November, the first 30 days on the new system, students made 37 bookings online, the portal sent 170 automated student emails, and 9 certificates went out after an administrator approved each student's completion. Both counts include website bookings only, not bookings taken by phone or added by staff.",
+    // 28 Dec 2026: the bookings on their own, for pages where the longer sentence buried the result.
+    bookingResult: "In the 30 days before launch, 7 bookings came through the old website. In the first 30 days on the new system, students made 37 online. Both counts leave out bookings taken by phone or added by staff.",
     // 19 Nov 2026: Google Ads account, same two windows: spend rose about 27% (amounts not
     // published). The monthly budget setting stayed the same; actual spend did not.
     // 20 Nov 2026: Imran confirmed 27% (the published line had said "about 25%").

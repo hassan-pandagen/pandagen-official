@@ -73,7 +73,7 @@ export default function ServicePackage({ slug }: { slug: string }) {
           work separately. Fixed
           price in writing before work starts. Websites are paid 30 / 70; business systems 30 / 40 / 30, with the last 30% after a live
           test. If we fail to deliver your signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Free support after launch: 15 days on the $1,500 website, 30 days on
-          everything else. Your accounts are in your name, except hosting if you take it with our care plan.
+          larger builds. Your accounts are in your name, except hosting if you take it with our care plan.
         </p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 16, marginTop: 24 }}>
           <WrittenCheckButton className={s.button} location="service_package">Get your free written check</WrittenCheckButton>
