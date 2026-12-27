@@ -94,6 +94,8 @@ remotion/assets/*.mov
 *.webm
 # Client video reviews shown on the site (owner-approved, small files).
 !public/work/*-video-review.mp4
+# The homepage work reel.
+!public/work/pandacodegen-reel-720.mp4
 
 # GSC + AirOps + analytics exports (never commit; data is local-only research)
 *.csv

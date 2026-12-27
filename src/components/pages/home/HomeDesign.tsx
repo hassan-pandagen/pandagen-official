@@ -12,7 +12,7 @@ import { monthly, monthlyAiAverage } from "@/data/ai-referral-facts";
 import { HOME_HEADLINE, HOME_INTRO } from "@/data/home-content";
 import PaperShader from "@/components/visual/PaperShader";
 import SelectedWork from "@/components/redesign/SelectedWork";
-import WorkCard from "@/components/redesign/WorkCard";
+import HomeReel from "@/components/redesign/HomeReel";
 import HowWeWork from "@/components/redesign/HowWeWork";
 import ServicesGroups from "@/components/redesign/ServicesGroups";
 import SlidingActions, { SlidingLabel } from "@/components/ui/SlidingActions";
@@ -31,7 +31,8 @@ import { T } from "@/components/redesign/tokens";
 //
 // The H1 words and separate custom-build/WordPress price line are preserved.
 // The owner approved the shorter explanation below on 10 October 2026. The
-// opening pairs founder/work actions with a larger project preview.
+// opening pairs founder/work actions with the 60-second work reel, which took the place
+// of a project slideshow on 27 December 2026.
 
 
 const INK = T.ink;
@@ -87,24 +88,26 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
         />
 
       <section className="relative">
-        <div className="relative mx-auto flex max-w-[1600px] flex-col justify-start gap-7 px-6 pb-6 pt-6 md:gap-8 md:px-10 md:pb-8 lg:pt-6">
-          {/* 14 Nov 2026, Imran's brief: the lead moves from websites to websites and
-              business systems, with A Step Above Medical as the proof. The small-website
-              offer stays, as the second option (the price line below the buttons). */}
-          <h1
-            className="hero-h1"
-            style={{ fontFamily: "var(--display), Georgia, serif", fontWeight: condensed ? 400 : 700, color: INK, fontSize: "var(--hero-size)", lineHeight: "var(--hero-lh)", letterSpacing: "var(--hero-ls)" }}
-          >
-            {/* 21 Nov 2026, Imran's decision: "The system behind your website" leads, with
-                AI search as the second line (the paragraph below). */}
-            <span className="block text-balance">{HOME_HEADLINE[0]}</span>{" "}
-            <span className="block">
-              <HeadingEmphasis text={HOME_HEADLINE[1]} phrase="your website" />
-            </span>
-          </h1>
-
+        <div className="relative mx-auto max-w-[1600px] px-6 pb-6 pt-6 md:px-10 md:pb-8">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,.85fr)_minmax(0,1.15fr)] lg:gap-12 xl:gap-16">
             <div className="min-w-0">
+              {/* 14 Nov 2026, Imran's brief: the lead moves from websites to websites and
+                  business systems, with A Step Above Medical as the proof. The small-website
+                  offer stays, as the second option (the price line below the buttons).
+                  27 Dec 2026, owner: the video starts beside "your website". On a desktop the
+                  first line runs over the top of the video's column. The second line stays in
+                  its own column, so with enlarged text it wraps and never goes under the video. */}
+              <h1
+                className="hero-h1 mb-7 md:mb-8 lg:-mr-10 xl:-mr-14"
+                style={{ fontFamily: "var(--display), Georgia, serif", fontWeight: condensed ? 400 : 700, color: INK, fontSize: "var(--hero-size)", lineHeight: "var(--hero-lh)", letterSpacing: "var(--hero-ls)" }}
+              >
+                {/* 21 Nov 2026, Imran's decision: "The system behind your website" leads, with
+                    AI search as the second line (the paragraph below). */}
+                <span className="block text-balance lg:whitespace-nowrap">{HOME_HEADLINE[0]}</span>{" "}
+                <span className="block">
+                  <HeadingEmphasis text={HOME_HEADLINE[1]} phrase="your website" />
+                </span>
+              </h1>
               <p className="max-w-[34rem] text-[18px] leading-[1.55] md:text-[20px]" style={{ color: BODY }}>
                 {HOME_INTRO}
               </p>
@@ -138,8 +141,8 @@ export default async function HeroPreview({ searchParams }: { searchParams: Prom
 
             </div>
 
-            <div className="min-w-0">
-              <WorkCard />
+            <div className="min-w-0 lg:pt-[calc(var(--hero-size)*var(--hero-lh)+1rem)]">
+              <HomeReel />
               <AsamCompactProof />
             </div>
           </div>
