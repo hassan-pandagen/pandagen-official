@@ -27,6 +27,9 @@ const tiers = [
 ] as const;
 // 14 Dec 2026, owner: a landing page on a site the client already has, from $500.
 const landingOffer = fact("Landing page");
+// 28 Dec 2026, owner: connecting a system the client already runs to QuickBooks, from $1,000.
+const quickBooksOffer = fact("QuickBooks connection");
+const quickBooksPrice = startingPrice("QuickBooks connection");
 const systemOffer = fact("Website + operations system");
 const systemPriceMatch = systemOffer.match(/^From (\$[\d,]+)\./)?.[1];
 if (!systemPriceMatch) throw new Error("Missing website and operations system starting price.");
@@ -96,6 +99,11 @@ export function PricingPreview() {
           <div><p className={s.tierBody}>{landingOffer.replace("From $500. ", "")}</p><p className={s.tierMeta}><Link href="/services/landing-page-design" className={s.textLink}>What a landing page includes ↗</Link></p></div>
           <div><p className={s.tierPrice}><PriceAmount value="$500" /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p></div>
         </FadeIn>
+        <FadeIn className={`${s.tier} ${v.tierAnchor}`} id="quickbooks-connection">
+          <div><span className={s.tag}>A smaller job / One system</span><h3 className={s.tierName}>QuickBooks connection</h3></div>
+          <div><p className={s.tierBody}>{quickBooksOffer.replace(`From ${quickBooksPrice}. `, "")}</p><p className={s.tierMeta}><Link href="/blog/quickbooks-api-integration" className={s.textLink}>How a QuickBooks connection works ↗</Link></p></div>
+          <div><p className={s.tierPrice}><PriceAmount value={quickBooksPrice} /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p></div>
+        </FadeIn>
         {tiers.map(tier => {
         const price = startingPrice(tier.name);
         return <FadeIn className={`${s.tier} ${v.tierAnchor}`} id={tier.name.toLowerCase()} key={tier.name}>
@@ -123,7 +131,7 @@ export function PricingPreview() {
         <div className={s.numberItem}><span className={s.eyebrow}>After launch</span><strong>Control.</strong><p>{fact("Ownership on handover")} Support and hosting are agreed separately.</p></div>
       </div>
       <div className={v.costComparison} aria-label="Build costs, monthly plans and provider bills">
-        <div className={v.costRow}><div><span className={s.eyebrow}>One-time</span><h3>Your build</h3></div><p>Landing pages from <PriceAmount value="$500" />. Custom websites from <PriceAmount value="$1,500" />. Website and operations systems from <PriceAmount value="$10,000" />. Your written proposal sets the fixed price, inclusions and payment stages.</p></div>
+        <div className={v.costRow}><div><span className={s.eyebrow}>One-time</span><h3>Your build</h3></div><p>Landing pages from <PriceAmount value="$500" />. QuickBooks connections from <PriceAmount value={quickBooksPrice} />. Custom websites from <PriceAmount value="$1,500" />. Website and operations systems from <PriceAmount value="$10,000" />. Your written proposal sets the fixed price, inclusions and payment stages.</p></div>
         <div className={v.costRow}><div><span className={s.eyebrow}>Optional monthly plan</span><h3>Care and growth</h3></div><div><p>This is not what your site costs to run. The plan pays for ongoing growth work: keyword research and on-page SEO, 4 blog posts a month, updates, fixes and 2 developer hours, with hosting included. Website Care &amp; SEO from <PriceAmount value="$500" /> a month. SEO + Google Ads from <PriceAmount value="$1,300" /> a month.</p><details className={v.measurement}><summary>What the plans include</summary><p>{fact("Ongoing services")}</p></details></div></div>
         <div className={v.costRow}><div><span className={s.eyebrow}>Provider bills</span><h3>What the site costs to run</h3></div><div><p>{fact("Hosting")}</p><p>Any database, email, paid software or other provider charges are itemised in your proposal. Google Ads spend is paid directly to Google, separately from our plan fee. <Link href="/blog/website-monthly-running-cost" className="underline">What you&apos;ll pay each month after launch</Link> goes through each bill.</p></div></div>
       </div>

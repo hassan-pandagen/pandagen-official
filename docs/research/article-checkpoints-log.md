@@ -1761,7 +1761,7 @@ Later the same day the two new pages went through all six checkpoint checks, one
 | Check | Accessibility page | QuickBooks guide |
 |---|---|---|
 | Next question | Added whether we test every page. How long a test takes needs the owner's figures | Added what the API does, how long a build takes and what other sellers charge |
-| Dealbreakers | Added what access we need and patient information. Our price is still open | Added part payments, how to disconnect and who owns the code. Our price for a system someone already runs is still open |
+| Dealbreakers | Added what access we need and patient information. Our price is still open | Added part payments, how to disconnect and who owns the code. Our price for a system someone already runs came on 28 December (below) |
 | Entities | WCAG spelled out, Section 504, money passed on, VPAT, alt text | OAuth 2.0, idempotency, Stripe payout batches |
 | Fresh angle | What the HHS rule leaves out (45 CFR 84.85) | Connecting ChatGPT or Claude to QuickBooks |
 | Answer paragraphs | Opening and FAQs reworded to answer first | Section openings reworded to answer first |
@@ -1804,3 +1804,23 @@ Checks on the final build: types, lint, 181 tests, claims, dates, all guards, re
 Left alone: related cards on 62 older posts are out of date. Rebuilding them would change those pages during the January title test, so only four entries were edited by hand.
 
 Check back 6 January (crawled yet?), 27 January and 10 February. If the accessibility page has no views or enquiries by mid-March, rethink it.
+
+### 28 December 2026: the owner's answers, a QuickBooks price and the homepage cards
+
+Confirmed by the owner: ten weeks for A Step Above Medical's website and system, "except hosting if you take it with our care plan" in the shared terms line, and the accessibility page's FAQ on access and patient information.
+
+- **QuickBooks connection, from $1,000** (the owner said "1000 or 1200"). It covers one system already in use, one way, payments and refunds. It lives once, in COMMERCIAL, and shows on /pricing, in the guide, on the custom software page, on /ai-info and in llms.txt. How long it takes and how many days of support come with it aren't decided, so no page says.
+- **YouTube** is in the footer, on the contact page, on the French and German pages and in the profile list search engines read. The Sanity Exchange profile came out of that list because it answers 410 Gone.
+- **Homepage cards:** a dark block slides to the card under the mouse or the Tab key, the same effect as the main buttons. It jumps when reduced motion is on, and phones never load the second copy of the text.
+
+| Check on the guide's price text | Result |
+|---|---|
+| Evidence | The price is the owner's. The hosting price is on Vercel's own page, read 22 December. "Customer records" was listed as an extra and came out: the sync we built adds the customer with their first payment |
+| Next question and dealbreakers | Added a line that tells readers whether theirs is the $1,000 job, and that the sync needs somewhere to run |
+| Entities, fresh angle, similarity, own data | No change. The price sits beside our own count of 21 sellers |
+| Short answer and FAQ | The cost FAQ now opens with the range ($1,000 to $5,000). Both places say the same thing about our price |
+| Wording scan | No em dashes, and none of its flagged phrases are in the new text |
+| Second reviewer | Two reads. The first found the customer point and three unclear lines, all fixed. The second said ready |
+| Kept on purpose | "Bookings, payments and a portal", because the $10,000 package has all three |
+
+Checks on the final build: types, lint, 181 tests, claims, dates, all guards, release check and the SEO check on 191 addresses, all passed. axe at 390 and 1280 px on the homepage and eight other changed pages, and again on the homepage with the dark block showing: 0 problems.

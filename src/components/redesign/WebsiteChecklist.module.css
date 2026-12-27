@@ -1,0 +1,34 @@
+/* 28 Dec 2026, owner: the moving fill from the main buttons (SlidingActions), on the card grid.
+   A dark copy of every card lies over the light ones. --x --y --w --h cut a window in it that
+   slides to the card under the mouse or the keyboard, so the text turns light at the block's edge. */
+.spot {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  clip-path: inset(var(--y) calc(100% - var(--x) - var(--w)) calc(100% - var(--y) - var(--h)) var(--x));
+  transition: opacity 180ms ease-out;
+}
+
+.spot[data-on="true"] {
+  opacity: 1;
+}
+
+/* Only from card to card. Coming in from outside, it appears where the mouse is. */
+.spot[data-slide="true"] {
+  transition: opacity 180ms ease-out, clip-path 300ms cubic-bezier(.22, .73, .27, 1);
+}
+
+@starting-style {
+  .spot[data-on="true"] {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spot,
+  .spot[data-slide="true"] {
+    transition: none;
+  }
+}

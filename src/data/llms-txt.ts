@@ -91,6 +91,7 @@ Updated ${PROJECT_PRACTICES_UPDATED.label}. Full buyer answers: ${BASE}/ai-info/
 
 - Minimum project size: ${COMMERCIAL.find(fact => fact.label === 'Minimum project size')!.value}
 - Landing page: ${fact(COMMERCIAL, 'Landing page')}
+- QuickBooks connection to a system you already use: ${fact(COMMERCIAL, 'QuickBooks connection')}
 - Website payment plans and monthly installments: ${fact(COMMERCIAL, 'Installments')}
 - Custom website starting prices: ${customPrices} ${fact(COMMERCIAL, 'Above that range')} WordPress websites start from the same prices. Repairs and focused improvements are quoted to their own scope.
 - Ongoing work is separate from a build and always optional: the Website Care & SEO Plan starts at $500 a month and the SEO + Google Ads Plan at $1,300 a month (ad spend paid to Google directly). No build requires a subscription.

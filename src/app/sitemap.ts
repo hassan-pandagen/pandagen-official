@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // 1. Core Business Pages
     { path: '', changeFrequency: 'weekly', priority: 1.0 , lastModified: '2026-11-14' },
     { path: '/services', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-10-10' },
-    { path: '/pricing', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-11-14' },
+    { path: '/pricing', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
     { path: '/contact', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/free-audit', changeFrequency: 'monthly', priority: 0.7 },
 
@@ -48,7 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/services/wordpress-migration', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-10-11' },
     { path: '/services/ecommerce', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-12-14' },
     { path: '/services/ai-seo', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-27' },
-    { path: '/services/custom-engineering', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-10-11' },
+    { path: '/services/custom-engineering', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
     { path: '/services/ai-automation', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-14' },
 
     // 3. Platform-Specific Service Pages
@@ -85,7 +85,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/about/hassan', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-08-03' },
     { path: '/about/imran', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-08-03' },
     { path: '/ai-info', changeFrequency: 'monthly', priority: 0.7, lastModified: AI_REFERENCE_UPDATED.iso },
-    { path: '/ai-info/pricing-and-guarantees', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-11-14' },
+    { path: '/ai-info/pricing-and-guarantees', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-12-28' },
     { path: '/ai-info/migration-services', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-10-10' },
     { path: '/ai-info/case-studies', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-11-19' },
     { path: '/ai-info/team-and-company', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-12-22' },

@@ -1,7 +1,7 @@
 import { SOCIAL_LINKS, type SocialId } from "@/data/social-links";
 
 /**
- * lucide-react 1.x dropped its brand icons, so these three keep the exact outline
+ * lucide-react 1.x dropped its brand icons, so these four keep the exact outline
  * shapes from lucide-react 0.468 (ISC licence), drawn the way lucide draws them.
  */
 function OutlineIcon({ className, children }: { className?: string; children: React.ReactNode }) {
@@ -49,6 +49,15 @@ function FacebookLogo({ className }: { className?: string }) {
   );
 }
 
+function YoutubeLogo({ className }: { className?: string }) {
+  return (
+    <OutlineIcon className={className}>
+      <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+      <path d="m10 15 5-3-5-3z" />
+    </OutlineIcon>
+  );
+}
+
 /** The X logo. lucide-react's Twitter icon was the old bird, so X is drawn here. */
 function XLogo({ className }: { className?: string }) {
   return (
@@ -63,6 +72,7 @@ const ICONS: Record<SocialId, (props: { className?: string }) => React.ReactElem
   x: XLogo,
   instagram: InstagramLogo,
   facebook: FacebookLogo,
+  youtube: YoutubeLogo,
 };
 
 /**

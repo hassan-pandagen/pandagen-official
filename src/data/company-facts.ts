@@ -140,6 +140,10 @@ export const COMMERCIAL: readonly Fact[] = [
     { label: 'Starter', value: 'From $1,500. Up to 7 pages, with a content editor for your words, images and business details. Set up, documented, and we train you on it.' },
     // 14 Dec 2026, owner: landing page price. Service page: /services/landing-page-design.
     { label: 'Landing page', value: 'From $500. We build one page on your existing site using your design and copy, with one form or booking link. We test it on mobile and desktop and include setup and testing for one conversion on Google Ads or Meta. We quote new copy separately. A standalone site falls under Starter.' },
+    // 28 Dec 2026, owner: from $1,000 to connect a system the client already runs. Page: /blog/quickbooks-api-integration.
+    // The sync is still included in the $10,000 system below when the workflow needs it. Don't list customer
+    // records as an extra: our sync adds the customer with their first payment (asam-portal, quickbooks/sync.ts).
+    { label: 'QuickBooks connection', value: 'From $1,000. We connect one system you already use, such as your booking software, to QuickBooks Online, so its payments and refunds reach your books without retyping. The sync runs one way, into QuickBooks. Invoices, discounts, sales tax or syncing both ways cost more. We check your system for free first, then give you a fixed price in writing.' },
     { label: 'Growth', value: 'From $3,500. 8 to 20 pages, a content model built around your own collections, full migration with redirect map.' },
     { label: 'Scale', value: 'From $5,000. More than 20 pages, a large catalogue, subscriptions or custom commerce logic, or more than one language. A small store is not automatically this tier: a simple catalogue of a few products starts at Starter.' },
     // 8 Oct 2026: owner confirmed fixed pricing for agreed scope, with separately approved additions.
@@ -211,7 +215,7 @@ export const OFFER_LINE =
 // header). Keep project details here so both surfaces use the same terms.
 // Prices in these lists are read from COMMERCIAL (10 Oct 2026, code review), so a tier
 // price change reaches llms.txt and /ai-info without a second edit.
-export function startingPrice(tier: 'Starter' | 'Growth' | 'Scale'): string {
+export function startingPrice(tier: 'Starter' | 'Growth' | 'Scale' | 'QuickBooks connection'): string {
     const price = COMMERCIAL.find((fact) => fact.label === tier)?.value.match(/From (\$[\d,]+)/)?.[1];
     if (!price) throw new Error(`Missing starting price for ${tier} in COMMERCIAL`);
     return price;
@@ -483,6 +487,9 @@ export const REFERENCE_LINKS: readonly { href: string; title: string; body: stri
  * wrong HQ address (Austin, not Stafford -- the same error already corrected
  * once, see the FACTS_VERIFIED note below) and a stale $48K/mo revenue figure
  * against the current $55K+/mo. Do not add it until it's claimed and fixed.
+ *
+ * 28 Dec 2026: added the YouTube channel (it opens and carries our name) and removed the
+ * Sanity Exchange profile, whose address now answers 410 Gone.
  */
 export const ORGANIZATION_PROFILES: readonly string[] = [
     // 4 Dec 2026: Wikidata item created by Hassan (COI declared on his user page).
@@ -491,6 +498,7 @@ export const ORGANIZATION_PROFILES: readonly string[] = [
     'https://x.com/PandaCodeGen',
     'https://www.instagram.com/pandacodegen_/',
     'https://www.facebook.com/PandaCodeGen',
+    'https://www.youtube.com/channel/UC1y9XKVWNpLJMh28zGf5C8w',
     'https://clutch.co/profile/panda-code-gen',
     'https://www.goodfirms.co/company/panda-code-gen',
     'https://www.trustpilot.com/review/pandacodegen.com',
@@ -499,7 +507,6 @@ export const ORGANIZATION_PROFILES: readonly string[] = [
     'https://www.sortlist.com/agency/pandacodegen',
     'https://www.crunchbase.com/organization/pandacodegen',
     'https://www.f6s.com/pandacodegen',
-    'https://www.sanity.io/exchange/community/pandacodegen',
     'https://www.behance.net/pandacodegen',
     'https://dev.to/pandacodegen',
     'https://pandacodegen.hashnode.dev',

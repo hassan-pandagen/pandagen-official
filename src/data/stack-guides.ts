@@ -1,4 +1,5 @@
 import type { BlogPost } from "./blog";
+import { startingPrice } from "./company-facts";
 import { amount, asOf, spec } from "./spec-facts";
 
 // 8 Oct 2026: rewritten before launch from the skill-pack audit and the owner's own answers
@@ -239,7 +240,7 @@ export const stackGuidePosts: StackGuidePost[] = [
     excerpt: "The QuickBooks API is free up to 500,000 read calls a month. See Intuit's limits, 21 sellers' starting prices and when the free Stripe Connector is enough.",
     category: "Guide", readTime: "10 min", illustrationType: "cost", cardStat: quickbooksFree, cardStatLabel: "Free API calls a month on Intuit's Builder level",
     faqs: [
-      { question: "How much does a QuickBooks integration cost?", answer: "Most sellers don't say. Of 96 we read on 27 December 2026, 21 publish a starting price, and 16 of those fall between $1,000 and $5,000. Setting up a ready-made connector starts at $350. Six of the 21 also price syncing both ways, at two to three times as much as one way." },
+      { question: "How much does a QuickBooks integration cost?", answer: `Most published prices start between $1,000 and $5,000. On 27 December 2026 we read 96 sellers: 21 give a starting price, and the middle one is $3,000, or $2,250 without five that are estimates. Setting up a ready-made connector starts at $350. Syncing both ways costs two to three times as much, going by the six sellers that price it. Ours starts at ${startingPrice("QuickBooks connection")}, to send one system's payments and refunds into QuickBooks Online.` },
       { question: "How long does a QuickBooks integration take?", answer: "Sellers who publish a time say four working days to 12 weeks. That's 13 of the 21 with a starting price, and nine of them say four weeks or less. Agree the rules with your bookkeeper before the work starts, because each change to them changes the build." },
       { question: "Is the QuickBooks API free?", answer: `Yes, for most small businesses. Intuit's Builder level has no monthly fee and includes up to ${quickbooksFree} calls a month that read data. Paid levels start at $${amount("intuit-api-paid-levels", "silver")} a month. Checked in ${asOf("intuit-api-builder")}.` },
       { question: "How do I get a QuickBooks API key?", answer: "Create an app in an Intuit developer account. You get a client ID and a client secret, which together do the job of an API key. One pair is for testing. The live pair appears once Intuit approves a questionnaire about your app." },

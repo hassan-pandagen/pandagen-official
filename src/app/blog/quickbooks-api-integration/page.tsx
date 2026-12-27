@@ -1,7 +1,7 @@
 import Link from "next/link";
 import StackGuide, { GuideTable, stackGuideMetadata } from "@/components/blog/StackGuide";
 import { amount, asOf, spec } from "@/data/spec-facts";
-import { COMMERCIAL } from "@/data/company-facts";
+import { COMMERCIAL, startingPrice } from "@/data/company-facts";
 import { datasetFolderUrl } from "@/data/datasets";
 
 // 27 Dec 2026, owner's go ("go hard on ASAM like"): the QuickBooks piece of the priorities plan.
@@ -30,12 +30,13 @@ export default function Page() {
   const usd = (factId: string, key: string) => `$${n(amount(factId, key))}`;
   const usd2 = (factId: string, key: string) => `$${amount(factId, key).toFixed(2)}`;
   const systemPrice = COMMERCIAL.find(f => f.label === "Website + operations system")!.value.match(/From (\$[\d,]+)/)![1];
+  const connectionPrice = startingPrice("QuickBooks connection"); // owner, 28 Dec 2026
 
   return <StackGuide id={id}>
     <section data-speakable="true" className="my-10 rounded-2xl border border-cognac/20 bg-cognac/5 p-7">
       <h2 className="mb-4 text-2xl font-bold text-charcoal">Short answer</h2>
       <p>The QuickBooks Online API, which lets other software read and write your books, is free for most small businesses. Intuit, which makes QuickBooks, gives every app up to {n(free)} calls a month that read data, and it doesn&apos;t count most calls that create or update a record.</p>
-      <p>What you pay for is the person who builds the connection. We read the websites of 96 companies that sell one, and 21 publish a starting price. The middle one is $3,000, or $2,250 without the five that are estimates in a cost guide.</p>
+      <p>What you pay for is the person who builds the connection. We read the websites of 96 companies that sell one, and 21 publish a starting price. The middle one is $3,000, or $2,250 without the five that are estimates in a cost guide. Ours starts at {connectionPrice}, to send one system&apos;s payments and refunds into QuickBooks Online.</p>
       <p>If all you want is Stripe sales in your books, use Intuit&apos;s Stripe Connector first. It&apos;s free to QuickBooks customers at the moment. Pay for a custom connection when your books need something Stripe doesn&apos;t hold, such as cash paid at the door, or the class or job each payment was for.</p>
       <p>We built one for <Link href="/work/a-step-above-medical">A Step Above Medical</Link>, a training school, and it sends payments and refunds to QuickBooks every 30 minutes. Below is how it works, and the problems we planned for.</p>
     </section>
@@ -113,8 +114,9 @@ export default function Page() {
     <p>Six of the 21 also price syncing both ways, and that costs two to three times as much as one way. Our sync for A Step Above Medical only goes one way. Thirteen say how long the work takes: from four working days to 12 weeks, and nine of them say four weeks or less.</p>
     <p>We found the sellers through 32 US Google searches, such as &ldquo;quickbooks integration services pricing&rdquo;, and left ourselves out. {src(datasetFolderUrl("quickbooks-integration-prices-2026-12"), "The prices and the full list of searches")} are on GitHub, without company names.</p>
     <h3>What does it cost with us?</h3>
-    <p>QuickBooks sync is included when you need it in a website with bookings, payments and a portal, and those start at {systemPrice}. Connecting a system you already run is a smaller job, quoted on its own after a free written check. What moves that price is how your system shares its payments, how many ways you take money, and how much has already been typed in by hand.</p>
-    <p>Intuit&apos;s access costs nothing at the volumes above. The running cost is attention: someone has to notice a failed payment, reconnect a lapsed login and update the sync when you add a service. Agree who does that before launch.</p>
+    <p>From {connectionPrice}, to send payments and refunds from one system you already use into QuickBooks Online. If one receipt for each payment and each refund is all your books need, that&apos;s your starting price. It&apos;s low because it leaves out invoices, discounts, sales tax and syncing both ways. Those cost more.</p>
+    <p>How your system shares its payments, how many ways you take money and how much has already been typed in by hand can move the price too. We check all of that for free, then give you a fixed price in writing. If you&apos;re buying a new website with bookings, payments and a portal, QuickBooks sync is included when you need it, and those start at {systemPrice}.</p>
+    <p>Intuit&apos;s access costs nothing at the volumes above. The sync has to run somewhere, though. If your system can&apos;t run it, you also need a hosting account, such as {fact("vercel-pro-price", "Vercel Pro")} at {spec("vercel-pro-price").value}. The other running cost is attention: someone has to notice a failed payment, reconnect a lapsed login and update the sync when you add a service. Agree who does that before launch.</p>
     <p>Before you pay anyone, us included, try the free connector on a month of sales. If your bookkeeper stops retyping, you&apos;re done. Thinking about a whole new system? <Link href="/blog/build-vs-buy-software-2026-cost-comparison">Compare building one with renting one</Link> first.</p>
 
     <h2 id="chatgpt-and-claude">Can ChatGPT or Claude do this instead?</h2>
