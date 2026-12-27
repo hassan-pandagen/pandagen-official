@@ -105,7 +105,7 @@ const articleSchema = {
                 { "@type": "CreativeWork", "name": "Webflow Pricing", "url": "https://webflow.com/pricing" },
                 { "@type": "CreativeWork", "name": "Webflow May 2026 Pricing Update", "url": "https://help.webflow.com/hc/en-us/articles/51059955082387-Updated-pricing-and-simplified-plans-for-May-2026" },
                 { "@type": "CreativeWork", "name": "Webflow Status Page", "url": "https://status.webflow.com" },
-                { "@type": "Dataset", "description": "Incidents published on Webflow status pages in the 12 months ending December 11, 2026.", "name": "Webflow published incidents, 12 months to 11 December 2026", "url": "https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" }
+                { "@type": "Dataset", "description": "Incidents published on Webflow status pages in the 12 months ending December 11, 2026.", "name": "Webflow published incidents, 12 months to 11 December 2026", "url": "https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12", "creator": { "@type": "Organization", "name": "PandaCodeGen", "url": "https://www.pandacodegen.com" }, "license": "https://creativecommons.org/licenses/by/4.0/" }
             ]
         },
         {
