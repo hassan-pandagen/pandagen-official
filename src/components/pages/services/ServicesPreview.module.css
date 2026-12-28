@@ -299,3 +299,4 @@
 
 .pairReview { margin-top: 48px; }
 .pairReview .review { min-height: 0; }
+.pairReview .review > p:first-child { padding-right: 60px; }

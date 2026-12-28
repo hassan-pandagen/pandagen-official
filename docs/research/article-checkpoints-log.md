@@ -1888,8 +1888,8 @@ What the work turned up, all fixed:
 - Three lines promised more than we can: the WooCommerce heading "without losing orders or links", the GoHighLevel heading "Move the site without losing rankings" and the ecommerce opening "without losing the product pages Google already knows".
 - Prices that disagreed between pages: WooCommerce showed two of its four, and a custom checkout had no price. It's from $10,000.
 - The CRM case study said DHL parcels are checked daily. The schedule in the code says every 30 minutes.
-- The GoHighLevel page said contacts move to a new database. They stay in HighLevel unless the client changes CRM.
-- The WordPress page said its hosting bill goes after a move. It stays when WordPress is kept as the editor.
+- The ownership table on the GoHighLevel page put contacts in the same system as the products. They stay in HighLevel unless the client changes CRM.
+- The WordPress page said a move ends the plugin licences and updates, with no exception. When WordPress is kept as the editor, its hosting and updates still have to be paid for.
 - The backup answers didn't say that uploaded files aren't in the database backup.
 - The redesign page said the written terms set how many review rounds there are. /pricing says three.
 - "Most owners..." lines with nothing behind them, and slogan headings, on several pages.
