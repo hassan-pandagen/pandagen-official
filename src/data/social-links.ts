@@ -25,3 +25,6 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
   { id: "facebook", label: "PandaCodeGen on Facebook", href: "https://www.facebook.com/PandaCodeGen" },
   { id: "youtube", label: "PandaCodeGen on YouTube", href: "https://www.youtube.com/channel/UC1y9XKVWNpLJMh28zGf5C8w" },
 ];
+
+/** The same profiles as one line of text, for /ai-info, llms.txt and llms-full.txt. */
+export const SOCIAL_LINKS_TEXT = SOCIAL_LINKS.map((s) => `${s.label.replace("PandaCodeGen on ", "")} (${s.href})`).join(", ");

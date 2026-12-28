@@ -1,15 +1,17 @@
 "use client";
 
-import { useState } from "react";
+import { useSubmission } from "@/hooks/useSubmission";
+
+const FALLBACK = "We could not record that just now. Please email info@pandacodegen.com.";
 
 export default function DoNotShareForm() {
-  const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
-  const [message, setMessage] = useState("");
+  const submission = useSubmission();
 
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const email = String(new FormData(event.currentTarget).get("email") ?? "").trim();
-    setState("sending");
+    const attempt = submission.start();
+    if (attempt === null) return;
     try {
       const response = await fetch("/api/do-not-share", {
         method: "POST",
@@ -17,19 +19,17 @@ export default function DoNotShareForm() {
         body: JSON.stringify({ email }),
       });
       if (response.ok) {
-        setState("done");
+        submission.succeed(attempt);
         return;
       }
       const body = (await response.json().catch(() => null)) as { error?: string } | null;
-      setMessage(body?.error ?? "We could not record that just now. Please email info@pandacodegen.com.");
-      setState("error");
+      submission.fail(attempt, body?.error ?? FALLBACK);
     } catch {
-      setMessage("We could not record that just now. Please email info@pandacodegen.com.");
-      setState("error");
+      submission.fail(attempt, FALLBACK);
     }
   }
 
-  if (state === "done") {
+  if (submission.status === "sent") {
     return (
       <p role="status" className="rounded-xl border border-stone-300 bg-white p-5 text-charcoal">
         Done. We will not share information linked to that email address with advertising platforms, including for
@@ -39,7 +39,7 @@ export default function DoNotShareForm() {
   }
 
   return (
-    <form onSubmit={submit} className="space-y-4" noValidate>
+    <form onSubmit={submit} className="space-y-4">
       <label htmlFor="dns-email" className="block text-sm font-semibold text-charcoal">
         The email address you used with us
       </label>
@@ -54,14 +54,14 @@ export default function DoNotShareForm() {
       />
       <button
         type="submit"
-        disabled={state === "sending"}
+        disabled={submission.status === "sending"}
         className="rounded-full bg-charcoal px-6 py-3 text-sm font-semibold text-white disabled:opacity-60"
       >
-        {state === "sending" ? "Sending…" : "Do not share my information"}
+        {submission.status === "sending" ? "Sending…" : "Do not share my information"}
       </button>
-      {state === "error" && (
+      {submission.status === "error" && (
         <p role="alert" className="text-sm text-red-700">
-          {message}
+          {submission.error}
         </p>
       )}
     </form>

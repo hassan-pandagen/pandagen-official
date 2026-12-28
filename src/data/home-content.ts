@@ -45,6 +45,8 @@ ${fact("Ongoing services")}
 ## Terms
 
 - ${fact("Payment structure")}
+- ${fact("Payment methods")}
+- ${fact("Contract and NDA")}
 - ${fact("Refunds")}
 - ${fact("Ownership on handover")}
 - US Eastern business hours; your named lead answers the same day. Three past clients take reference calls before you sign.

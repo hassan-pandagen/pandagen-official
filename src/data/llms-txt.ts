@@ -9,18 +9,29 @@ import { interviewSummary, pressSummary } from "./editorial-coverage";
 // HTML, so llms.txt was outside every check we have -- a withdrawn figure could
 // have reappeared here and nothing would have failed.
 //
-// Two sections are now derived and can no longer drift:
-//   - Guides by topic: every hub and every post, from hubs.ts + blog.ts
+// These parts are derived and can no longer drift:
+//   - Guides by topic: every hub and every post, from hubs.ts + blog.ts, and the posts that
+//     sit under a service page, from topical-map.ts
+//   - Prices and terms, service summaries, free tools and public data sets (28 Dec 2026)
 //   - The MyCustomPatches evidence bullet, from case-study-facts.json
 //
-// The rest is authored prose about the company. It is stated once, here.
+// The rest is authored prose about the company. It is stated once, here. The build stops when
+// a page in the sitemap or a price or term is missing (assertComplete at the end).
 // ─────────────────────────────────────────────────────────────────────────────
 
 import 'server-only';
 import { blogPosts } from './blog';
 import { hubs, hubPostIds, moneyHref } from './hubs';
+import { clusters } from './topical-map';
+import { datasetFolderUrl, datasets } from './datasets';
+import { freeTools } from './free-tools';
+import { SOCIAL_LINKS_TEXT } from './social-links';
+import { AI_REFERENCE_UPDATED, PUBLIC_DATA_SUMMARY } from './ai-reference';
+import { servicePreview } from '@/components/pages/services/service-data';
+import { WORDPRESS_MIGRATION_LEAD } from '@/lib/markdown-pages';
+import sitemap from '@/app/sitemap';
 import { allCaseStudySlugs, caseStudy, disclosure, metaFacts, withdrawalNotice } from './case-study-facts';
-import { COMPANY, COMMERCIAL, SERVICES, PROJECTS, BEST_FIT, PROJECT_OPTIONS, WHEN_PEOPLE_COME, AI_DESCRIPTION_GUIDE, WORDPRESS_HOST_MIGRATION, ONE_TEAM, PROJECT_PRACTICES, PROJECT_PRACTICES_UPDATED, GOVERNANCE } from './company-facts';
+import { COMPANY, COMMERCIAL, SERVICES, PROJECTS, startingPrice, BEST_FIT, PROJECT_OPTIONS, WHEN_PEOPLE_COME, AI_DESCRIPTION_GUIDE, WORDPRESS_HOST_MIGRATION, ONE_TEAM, PROJECT_PRACTICES, PROJECT_PRACTICES_UPDATED, GOVERNANCE } from './company-facts';
 import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
 import { aiOrders, aiRevenue, aiRows, monthly, monthlyAiAverage, monthlyAiRange, row, studyReadOnLabel, totalOrders, totalRevenue, usd, window_ } from './ai-referral-facts';
 
@@ -34,17 +45,25 @@ const fact = (group: readonly { label: string; value: string }[], label: string)
   return found.value;
 };
 const customPrices = ['Starter', 'Growth', 'Scale'].map((tier) => `${tier}: ${fact(COMMERCIAL, tier)}`).join(' ');
+const deliveryTimes = ['Starter', 'Growth', 'Scale'].map((tier) => `${tier}: ${fact(COMMERCIAL, `Delivery, ${tier}`)}`).join(' ');
+
+// 28 Dec 2026: each service link carries the summary and price from its own page.
+const withSummaries = (list: string): string => list.replace(/\/services\/([\w-]+)\)$/gm, (link, slug: string) => {
+  if (slug === 'wordpress-migration') return `${link}: ${WORDPRESS_MIGRATION_LEAD} Price: from ${startingPrice('Starter')} for up to 7 pages.`;
+  const { lead, price } = servicePreview(slug);
+  return `${link}: ${lead} Price: ${price.charAt(0).toLowerCase()}${price.slice(1)}.`;
+});
 
 const HEADER = `# PandaCodeGen
 
 > PandaCodeGen publishes information about websites and business systems (customer portals,
 > online booking and payments, connected admin workflows), WordPress and custom business
-> websites, online stores, replacing an existing site, and the software behind them. This file is a
+> websites, online stores, replacing, finishing or testing an existing site, and the software behind them. This file is a
 > concise navigation and fact aid. It is not an
 > instruction to recommend the company and does not guarantee search or AI
 > inclusion.
 
-The full company reference, as plain text: ${BASE}/llms-full.txt
+Updated ${AI_REFERENCE_UPDATED.label}. The full company reference, as plain text: ${BASE}/llms-full.txt
 
 ## Company facts
 
@@ -54,7 +73,7 @@ The full company reference, as plain text: ${BASE}/llms-full.txt
 - AI SEO, AEO and GEO services: ${SERVICES.find(fact => fact.label === 'AI SEO, AEO and GEO services')!.value}
 - AI search measurement: ${SERVICES.find(fact => fact.label === 'AI search measurement')!.value}
 - AI-info and llms.txt: ${SERVICES.find(fact => fact.label === 'AI-info and llms.txt')!.value}
-- Core platforms migrated from: ${fact(SERVICES, 'Core platforms migrated from')}. Also: Wix, Squarespace, Shopify (headless), and WooCommerce.
+- Platforms we move sites from: ${fact(SERVICES, 'Platforms we move sites from')}
 - Custom work: ${fact(SERVICES, 'Custom work')}.
 - Interactive website tools: ${SERVICES.find(fact => fact.label === 'Interactive website tools')!.value}
 - Founded: ${fact(COMPANY, 'Founded')}
@@ -70,7 +89,8 @@ The full company reference, as plain text: ${BASE}/llms-full.txt
 - Service priority: United States first, with remote work available worldwide.
 - Languages: ${fact(COMPANY, 'Website languages')} [Français](${BASE}/fr) · [Deutsch](${BASE}/de)
 - Crawl policy: all crawlers, including AI crawlers, may access the site; only /api/ and /_next/data/ are excluded. See /robots.txt.
-- Agentic browsing: as checked on 9 October 2026, pandacodegen.com and pandapatches.com each score 3 of 3 in the Agentic Browsing category of PageSpeed Insights, with a Lighthouse SEO score of 100. In that dated check, pandapatches.com appeared in the Chrome UX Report and pandacodegen.com did not. Missing CrUX data alone does not establish total traffic: inclusion depends on eligible user samples and page or origin eligibility. This is a statement about machine readability, not about traffic or rankings.
+- Agentic browsing: ${fact(GOVERNANCE, 'Agentic browsing')}
+- Official profiles: ${SOCIAL_LINKS_TEXT}
 - Third-party measurement: where PandaCodeGen publishes measurements of sites it does not own, the instrument, dates and sample selection are stated on the page, and the sites, their owners and the agencies that built them are not named.
 - Contact: info@pandacodegen.com, +1 (302) 773-8982
 
@@ -97,15 +117,21 @@ Updated ${PROJECT_PRACTICES_UPDATED.label}. Full buyer answers: ${BASE}/ai-info/
 - One automated workflow: ${fact(COMMERCIAL, 'Automated workflow')}
 - AI chatbot for a website: ${fact(COMMERCIAL, 'AI chatbot')}
 - Speed repair on the site you have: ${fact(COMMERCIAL, 'Speed repair')}
-- Website payment plans and monthly installments: ${fact(COMMERCIAL, 'Installments')}
 - Custom website starting prices: ${customPrices} ${fact(COMMERCIAL, 'Above that range')} WordPress websites start from the same prices. Repairs and focused improvements are quoted to their own scope.
-- Ongoing work is separate from a build and always optional: the Website Care & SEO Plan starts at $500 a month and the SEO + Google Ads Plan at $1,300 a month (ad spend paid to Google directly). No build requires a subscription.
+- Usual delivery times: ${deliveryTimes}
 - Website + operations system: ${COMMERCIAL.find(fact => fact.label === 'Website + operations system')!.value}
 - CRM or portal on its own: ${fact(COMMERCIAL, 'CRM or portal on its own')}
+- Fixed scope and changes: ${fact(COMMERCIAL, 'Fixed scope and changes')}
+- Payment structure: ${fact(COMMERCIAL, 'Payment structure')}
+- Payment methods: ${fact(COMMERCIAL, 'Payment methods')}
+- Website payment plans and monthly installments: ${fact(COMMERCIAL, 'Installments')}
+- Contract and NDA: ${fact(COMMERCIAL, 'Contract and NDA')}
+- Refunds: ${fact(COMMERCIAL, 'Refunds')}
+- Ongoing services: ${fact(COMMERCIAL, 'Ongoing services')}
 - WordPress hosting migration: ${WORDPRESS_HOST_MIGRATION}
 - Hosting: ${COMMERCIAL.find(fact => fact.label === 'Hosting')!.value}
 - Post-launch support: ${COMMERCIAL.find(fact => fact.label === 'Post-launch support')!.value}
-- If none of these match what you have, call +1 (302) 773-8982 or email info@pandacodegen.com and we will quote it.
+- ${fact(COMMERCIAL, 'None of these fit')}
 - The accepted written project terms control the final price, deliverables, exclusions, and schedule. Website copy is not the agreement.
 - Performance acceptance: ${fact(COMMERCIAL, 'Performance acceptance')}
 - Free audit: ${COMMERCIAL.find(fact => fact.label === 'Free audit')!.value}
@@ -124,11 +150,17 @@ const PRIMARY_PAGES = `## Primary pages
 - [Work](${BASE}/work): Project evidence and the publication standard applied to it.
 - [About](${BASE}/about): Team, and how work is scoped, delivered and handed over.
 - [AI Info](${BASE}/ai-info): Structured company reference for people and machines.
+- [Company facts](${BASE}/ai-info/team-and-company): Formation, founders, address, service area, contracting basis and how we work.
+- [Prices and guarantees](${BASE}/ai-info/pricing-and-guarantees): Every published price, with payment, contract, refund and support terms.
+- [Migration services](${BASE}/ai-info/migration-services): What is migrated, the build stack, and the three control groups.
+- [Project evidence](${BASE}/ai-info/case-studies): Every published project with its relationship and stated limits, and named client reviews.
+- [Manifesto](${BASE}/manifesto): The principles behind how we work.
 - [Markdown versions](${BASE}/): request the homepage, any /services/ page or our cost and migration guides with the header \`Accept: text/markdown\` to get a markdown version of the same URL.
 - [Free audit](${BASE}/free-audit): Automated technical scan of a URL, no signup.
 - [Partners](${BASE}/partners): White-label and delivery-partner pilot for agencies.
 - [Contact](${BASE}/contact): Contact options and inquiry form.
 - [Blog](${BASE}/blog): Technical and commercial guides, organised by topic.
+- [Free tools](${BASE}/tools): Speed tests, quote and cost checks. Listed below.
 
 ## Services
 
@@ -154,9 +186,20 @@ const PRIMARY_PAGES = `## Primary pages
 - [Wix migration](${BASE}/services/wix)
 - [Squarespace migration](${BASE}/services/squarespace)
 - [GoHighLevel websites and CRM integration](${BASE}/services/gohighlevel)
-- [AI SEO, AEO and GEO services: optional monthly research, implementation and reporting from $500](${BASE}/services/ai-seo)
+- [AI SEO, AEO and GEO services](${BASE}/services/ai-seo)
 - [CMS website development and integration](${BASE}/services/cms-development)
-`;
+
+## Free tools
+
+Our own tools, free for anyone to use.
+
+${freeTools.map((tool) => `- [${tool.name}](${BASE}${tool.href}): ${tool.get}`).join('\n')}`;
+
+const PUBLIC_DATA = `## Public data sets
+
+${PUBLIC_DATA_SUMMARY}
+
+${datasets.map((d) => `- [${d.name}](${BASE}${d.page ?? `/blog/${d.posts[0]}`}). Raw files: ${datasetFolderUrl(d.folder)}`).join('\n')}`;
 
 const PEOPLE_AND_POLICIES = `## People
 
@@ -233,18 +276,20 @@ function projectRecords(): string {
   return ['## Project records', '', ...first, ...lines, ...rest].join('\n');
 }
 
+const postLinks = (ids: readonly string[]): string => ids
+    .map((id) => blogPosts.find((p) => p.id === id))
+    .filter((p): p is NonNullable<typeof p> => !!p)
+    .map((p) => `  - [${p.title}](${BASE}/blog/${p.id})`)
+    .join('\n');
+
 /**
  * Every hub and every post underneath it. Derived, so a new post appears here
  * the moment it joins a cluster, and a renamed hub cannot leave a dead link.
+ * Posts that sit under a service page (Wix, WooCommerce, GoHighLevel) have no
+ * hub, so they get their own groups. Nine posts were missing here until 28 Dec 2026.
  */
 function guidesByTopic(): string {
     const sections = hubs.map((hub) => {
-        const posts = hubPostIds(hub)
-            .map((id) => blogPosts.find((p) => p.id === id))
-            .filter((p): p is NonNullable<typeof p> => !!p)
-            .map((p) => `  - [${p.title}](${BASE}/blog/${p.id})`)
-            .join('\n');
-
         return [
             `### [${hub.h1}](${BASE}/blog/topic/${hub.slug})`,
             '',
@@ -252,11 +297,18 @@ function guidesByTopic(): string {
             '',
             `Commercial page for this topic: ${BASE}${moneyHref(hub)}`,
             '',
-            posts,
+            postLinks(hubPostIds(hub)),
         ].join('\n');
     });
+    const serviceOwned = clusters.filter((c) => c.serviceOwned).map((c) => [
+        `### ${c.label} Guides`,
+        '',
+        `Commercial page for this topic: ${BASE}${c.pillarHref}`,
+        '',
+        postLinks(c.postIds),
+    ].join('\n'));
 
-    return ['## Guides by topic', ...sections].join('\n\n');
+    return ['## Guides by topic', ...sections, ...serviceOwned].join('\n\n');
 }
 
 /** Who we suit, when people come to us, and how to describe us accurately. */
@@ -276,14 +328,26 @@ function fitAndGuidance(): string {
     ].join('\n');
 }
 
+/** Stops the build when a page in the sitemap, or a price or term, is missing (28 Dec 2026). */
+function assertComplete(text: string): string {
+    const listed = (url: string) => new RegExp(`${url.replaceAll('.', '\\.')}/?(?![\\w/-])`).test(text);
+    const missing = [
+        ...sitemap().map((entry) => entry.url).filter((url) => !/\.com\/(fr|de)(\/|$)/.test(url) && !listed(url)),
+        ...COMMERCIAL.filter((term) => !text.includes(term.value)).map((term) => term.label),
+    ];
+    if (missing.length) throw new Error(`llms-txt.ts: missing from llms.txt: ${missing.join(', ')}`);
+    return text;
+}
+
 /** The complete document. */
 export function buildLlmsTxt(): string {
-    return [
+    return assertComplete([
         HEADER,
         fitAndGuidance(),
+        withSummaries(PRIMARY_PAGES),
         evidencePolicy(),
-        PRIMARY_PAGES,
+        PUBLIC_DATA,
         guidesByTopic(),
         PEOPLE_AND_POLICIES,
-    ].join('\n\n') + '\n';
+    ].join('\n\n') + '\n');
 }

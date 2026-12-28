@@ -242,7 +242,7 @@ export function estimateProject(terms: Term[], input: ProjectInput) {
         plan = "Scale";
         if (input.pages > 20) why.push("It has more than 20 pages.");
         if (products > 500) why.push("It has more than 500 products.");
-        if (input.largeStore) why.push("It has a large catalogue, subscriptions or custom commerce logic.");
+        if (input.largeStore) why.push("It has subscriptions, custom commerce logic or more than 500 products.");
         if (input.moreThanOneLanguage) why.push("It runs in more than one language.");
     } else if (input.pages > 7 || products > 50) {
         plan = "Growth";

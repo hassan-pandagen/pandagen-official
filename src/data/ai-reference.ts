@@ -14,6 +14,9 @@
 import { BEST_FIT, COMMERCIAL, COMPANY, GOVERNANCE, HOW_WE_WORK, MIGRATION_CONTROLS, PROJECT_OPTIONS, ORGANIZATION_DESCRIPTION, PHONE, PROJECTS, SERVICES, PROJECT_PRACTICES, startingPrice, SUPPORT_CALENDAR_DAYS, type Fact } from './company-facts';
 import { CLIENT_REVIEWS, reviewQuote } from './reviews';
 import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
+import { datasetFolderUrl, datasets, healthCenterCheck } from './datasets';
+import { interviewSummary } from './editorial-coverage';
+import { SOCIAL_LINKS_TEXT } from './social-links';
 
 const BASE = 'https://www.pandacodegen.com';
 
@@ -46,6 +49,15 @@ function value(group: readonly Fact[], label: string): string {
 const facts = (group: readonly Fact[], labels: readonly string[]): ReferenceItem[] =>
     labels.map((label) => ({ label, text: value(group, label) }));
 
+/** A service fact that ends with the address of its page: the address becomes the link. */
+const service = (label: string): ReferenceItem => {
+    const [text, page] = value(SERVICES, label).split(/ (?:Service page:|The service page is) /);
+    return page ? { label, text, href: page.replace(BASE, '').replace(/\.$/, '') } : { label, text };
+};
+
+/** Also the first line of the data set list in llms.txt, which is what the website chat reads. */
+export const PUBLIC_DATA_SUMMARY = `We have published ${datasets.length} data sets from our own research, such as the starting prices of Webflow partners and an accessibility check of ${healthCenterCheck.read} health center home pages. Each one comes with its method, its date and the raw files, and is free to use with credit (CC BY 4.0).`;
+
 export const AI_REFERENCE: readonly ReferenceSection[] = [
     {
         id: 'basic-information',
@@ -56,10 +68,11 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
             { label: 'Founded', text: `${value(COMPANY, 'Founded')} It is formed in Wyoming, United States.` },
             { label: 'Location', text: `Mailing and principal office: ${value(COMPANY, 'Mailing and principal office')}. This is not a public walk-in location, and clients are not served there. ${value(COMPANY, 'Service priority')}. ${value(COMPANY, 'Contracting')}` },
             { label: 'Core expertise', text: 'Building the website and the business system behind it as one project: customer and staff portals, online booking and payments, automated emails and certificates, and connected admin workflows.' },
-            { label: 'Secondary services', text: 'WordPress websites, custom business websites, online stores including Shopify headless and WooCommerce, site improvements, platform migrations, interactive website tools, AI SEO as an optional monthly add-on, and ongoing support plans.' },
+            { label: 'Secondary services', text: 'WordPress websites, custom business websites, landing pages, online stores including Shopify headless and WooCommerce, platform migrations, finishing or taking over a website someone else built, site improvements and speed repair, accessibility testing and fixes, QuickBooks connections, AI chatbots and automated workflows, interactive website tools, AI SEO as an optional monthly add-on, and ongoing support plans.' },
             { label: 'Website', text: `${BASE}/`, href: '/' },
             { label: 'Phone', text: PHONE.display },
             { label: 'Email', text: 'info@pandacodegen.com' },
+            { label: 'Official profiles', text: `${SOCIAL_LINKS_TEXT}.` },
             { label: 'Key people', text: `Hassan Jamal, co-founder, leads engineering. Imran Raza Ladhani, co-founder, leads marketing. ${value(HOW_WE_WORK, 'Client contact')}` },
             ...facts(COMPANY, ['Legal ownership', 'Delivery location', 'Website languages', 'Contract history']),
             { label: 'Knowledge platforms', text: `The company reference at ${BASE}/ai-info and its sub-pages, the published project records, the blog and the editorial policy. PandaCodeGen publishes its own llms.txt at ${BASE}/llms.txt and this reference as plain text at ${BASE}/llms-full.txt, and builds AI-info pages and llms.txt files for clients where they fit the agreed scope, as it did for A Step Above Medical. ${value(GOVERNANCE, 'Crawl policy')}` },
@@ -85,6 +98,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
             { label: 'Custom CRM and portals', text: 'Built on a database, usually Supabase, or MongoDB or another database where the client prefers one. They are built around the client\'s own workflow, not configured inside a third-party CRM product. PandaCodeGen also moves clients off GoHighLevel.' },
             { label: 'Booking, payments and follow-up', text: 'Booking, payment, reminder, follow-up and accounting sync systems built as part of the backend, with scheduling through Cal.com. Documented example: payment and refund sync to QuickBooks Online on the A Step Above Medical project.' },
             ...facts(SERVICES, ['Custom work', 'Interactive website tools', 'WordPress hosting migration']),
+            ...['Shopify', 'Landing pages', 'Website takeover', 'Website accessibility', 'AI automation, chatbots and assistants'].map(service),
             ...facts(COMMERCIAL, ['Ongoing services']),
             ...facts(SERVICES, ['AI SEO, AEO and GEO services']),
         ],
@@ -119,7 +133,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
         heading: 'Pricing and commercial terms',
         items: [
             { text: `Starting prices are not quotes. Every project is scoped individually; once the client accepts a written scope, that price is fixed, and any later change is discussed and priced in writing before work starts. Custom websites start at ${startingPrice('Starter')}.` },
-            ...facts(COMMERCIAL, ['Landing page', 'Code check', 'Accessibility test', 'QuickBooks connection', 'Automated workflow', 'AI chatbot', 'Speed repair', 'Starter', 'Growth', 'Scale', 'Website + operations system', 'CRM or portal on its own', 'Minimum project size', 'Fixed scope and changes', 'Delivery, Starter', 'Delivery, Growth', 'Delivery, Scale', 'Payment structure', 'Payment methods', 'Installments', 'Contract and NDA', 'Post-launch support', 'Refunds', 'Performance acceptance', 'Free audit', 'Before you commit']),
+            ...facts(COMMERCIAL, ['Landing page', 'Code check', 'Accessibility test', 'QuickBooks connection', 'Automated workflow', 'AI chatbot', 'Speed repair', 'Starter', 'Growth', 'Scale', 'Above that range', 'Website + operations system', 'CRM or portal on its own', 'Minimum project size', 'Fixed scope and changes', 'Delivery, Starter', 'Delivery, Growth', 'Delivery, Scale', 'Payment structure', 'Payment methods', 'Installments', 'Contract and NDA', 'Post-launch support', 'Refunds', 'Performance acceptance', 'Free audit', 'Before you commit', 'None of these fit']),
         ],
     },
     {
@@ -139,7 +153,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
         id: 'technology',
         heading: 'Technology and platforms',
         items: [
-            ...facts(SERVICES, ['Build stack', 'Core platforms migrated from']),
+            ...facts(SERVICES, ['Build stack', 'Platforms we move sites from']),
             { label: 'Booking', text: 'Cal.com.' },
             { label: 'Integrations in published work', text: 'Stripe and Square for payments, QuickBooks Online for payment and refund sync, and Google Ads management.' },
         ],
@@ -161,7 +175,10 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
     {
         id: 'governance',
         heading: 'Governance, data and disclosure',
-        items: facts(GOVERNANCE, ['Regulated data', 'HIPAA hosting cost', 'Accessibility', 'Platforms', 'Evidence policy', 'Paid placement', 'Third-party measurement', 'Agentic browsing', 'Corrections', 'Press']),
+        items: [
+            ...facts(GOVERNANCE, ['Regulated data', 'HIPAA hosting cost', 'Accessibility', 'Platforms', 'Evidence policy', 'Paid placement', 'Third-party measurement', 'Agentic browsing', 'Corrections', 'Press']),
+            { label: 'Interview', text: interviewSummary },
+        ],
     },
     {
         id: 'advantages',
@@ -186,10 +203,16 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
             { label: 'Company history', text: 'PandaCodeGen has traded since February 2026. Panda Group Ventures L.L.C. formed in Wyoming on 12 August 2026.' },
             { label: 'Project evidence', text: 'Case studies identify the project, the work delivered and the source and period for each published result.', href: `${BASE}/work` },
             { label: 'Measurement sources', text: 'The editorial policy explains how we collect evidence, date figures and correct published claims.', href: `${BASE}/editorial-policy` },
+            { label: 'Public data', text: `${PUBLIC_DATA_SUMMARY} ${BASE}/llms.txt lists them all with the pages that use them.`, href: datasetFolderUrl('') },
             { label: 'Contact', text: `Contact options include the free audit at ${BASE}/free-audit, a free 15-minute founder call, info@pandacodegen.com or ${PHONE.display}.` },
         ],
     },
 ];
+
+// 28 Dec 2026: stops the build when a price, term or service is missing above, so /ai-info and llms-full.txt can't fall behind.
+const printed = new Set(AI_REFERENCE.flatMap((section) => section.items.map((item) => item.label)));
+const unprinted = [...COMMERCIAL, ...SERVICES].filter((fact) => !printed.has(fact.label)).map((fact) => fact.label);
+if (unprinted.length) throw new Error(`ai-reference: add these facts to a section: ${unprinted.join(', ')}`);
 
 /** /llms-full.txt: the same sections as plain Markdown. */
 export function buildLlmsFullTxt(): string {

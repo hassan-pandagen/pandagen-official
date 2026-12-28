@@ -446,8 +446,8 @@ export const clusters: Cluster[] = [
       // already sits in both its platform cluster and this one, which is why that post
       // reaches llms.txt and this one did not. The `woocommerce` cluster is
       // serviceOwned, so hubForPost() returns null for anything living only there and
-      // the post is invisible to guidesByTopic(). Same gap still applies to
-      // woocommerce-too-slow; left alone until Experiment 1 reads on 8 Sep 2026.
+      // the post was invisible to guidesByTopic() until 28 Dec 2026, when llms.txt
+      // got its own groups for posts that sit under a service page.
       'woocommerce-low-conversion-rate',
       'meta-conversions-api-setup-cost',
       'fix-meta-ad-tracking-2026',

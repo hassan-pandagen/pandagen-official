@@ -53,7 +53,7 @@ export const pricingFaqs: PricingFaq[] = [
   {
     // 28 Dec 2026: goes with the code check and /services/website-takeover.
     q: "What does it cost to take over a website someone else built?",
-    a: `If the site is live, start with the free written check, and we quote the fixes from what we find. After that we can look after it on a monthly plan, from $500 a month. If the site was never finished, or an AI tool built it, the code check is a fixed ${startingPrice("Code check")}. You get a written list and a price to finish it, and the ${startingPrice("Code check")} comes off the bill if you hire us for that work within 30 days.`,
+    a: `It starts with a free written check, whatever state the site is in. If it's live, we quote the fixes from what we find, and we can then look after it on a monthly plan, from $500 a month. If it was never finished, or an AI tool built it, the next step is the code check, a fixed ${startingPrice("Code check")}. You get a written list and a price to finish it, and the ${startingPrice("Code check")} comes off the bill if you hire us for that work within 30 days.`,
   },
   {
     // 28 Dec 2026, owner: the old answer said most projects need no signed contract.

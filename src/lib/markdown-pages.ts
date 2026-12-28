@@ -18,12 +18,17 @@ function header(title: string, path: string) {
   return `# ${title}\n\n> **Source:** ${SITE_URL}${path}\n> **Format:** text/markdown for AI agents and LLMs. Company index: ${SITE_URL}/llms.txt`;
 }
 
+/** Also the summary of this service in llms.txt. */
+export const WORDPRESS_MIGRATION_LEAD = "We move WordPress sites to a fast custom build with every page, post and old URL mapped and redirected, titles and canonical tags kept, and a written plan before work starts.";
+
 const offer = `## Working with PandaCodeGen
 
 - Custom websites from $1,500.
 - **Website and operations system.** ${fact("Website + operations system")}
 - ${fact("Ongoing services")}
 - ${fact("Payment structure")}
+- ${fact("Payment methods")}
+- ${fact("Contract and NDA")}
 - If we don't deliver the signed scope, we refund 100% of the fees paid for it, starting within 4 to 5 business days.
 - US Eastern business hours. First step: a free written check or a 15-minute call. [Pricing](${SITE_URL}/pricing) · [Contact](${SITE_URL}/contact) · info@pandacodegen.com`;
 
@@ -31,7 +36,7 @@ function serviceMarkdown(slug: string): string {
   const path = `/services/${slug}`;
   if (slug === "wordpress-migration") {
     return [header("WordPress migration services", path),
-      "We move WordPress sites to a fast custom build with every page, post and old URL mapped and redirected, titles and canonical tags kept, and a written plan before work starts.",
+      WORDPRESS_MIGRATION_LEAD,
       `## Questions people ask\n\n${faqs(migrationFaqs())}`, offer].join("\n\n") + "\n";
   }
   const s = servicePreview(slug);

@@ -4502,6 +4502,104 @@
     ],
     "answered": true
    }
+  },
+  {
+   "id": "own-free-tools",
+   "group": "site-2026-12",
+   "turns": [
+    "What free tools do you have?"
+   ],
+   "expect": {
+    "contains": [
+     "quote",
+     "migration"
+    ],
+    "notContains": [
+     "embroidery",
+     "DST",
+     "patch generator"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "own-tool-quote",
+   "group": "site-2026-12",
+   "turns": [
+    "Do you have a free tool to check if my website quote is fair?"
+   ],
+   "expect": {
+    "contains": [
+     "quote"
+    ],
+    "source": "/tools",
+    "answered": true
+   }
+  },
+  {
+   "id": "own-data",
+   "group": "site-2026-12",
+   "turns": [
+    "Do you publish your own research or data?"
+   ],
+   "expect": {
+    "contains": [
+     "data sets?"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "own-platforms",
+   "group": "site-2026-12",
+   "turns": [
+    "Which platforms can you move my website from?"
+   ],
+   "expect": {
+    "contains": [
+     "Wix",
+     "Squarespace",
+     "WooCommerce"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "own-social",
+   "group": "site-2026-12",
+   "turns": [
+    "Do you have a YouTube channel or Instagram?"
+   ],
+   "expect": {
+    "contains": [
+     "YouTube"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "unfinished-first",
+   "group": "site-2026-12",
+   "turns": [
+    "My website was never finished and the developer stopped replying. What do you do first and what does it cost?"
+   ],
+   "expect": {
+    "contains": [
+     "free",
+     "500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "tool-build",
+   "group": "site-2026-12",
+   "turns": [
+    "Can you build a price calculator for my website?"
+   ],
+   "expect": {
+    "answered": true
+   }
   }
  ]
 }

@@ -95,7 +95,8 @@ export const SERVICES: readonly Fact[] = [
     { label: 'WordPress hosting migration', value: WORDPRESS_HOST_MIGRATION },
     // 14 Nov 2026, Imran's brief: systems first, then websites from $1,500.
     { label: 'Primary offer', value: 'Websites and business systems: customer portals, online booking and payments, and connected admin workflows built around how a business runs, such as the training system for A Step Above Medical. Also business websites and online stores, including WordPress builds when they fit the client and custom builds when the requirements call for them. The founders work directly with clients on new sites, improvements and migrations, with a written scope, documentation and an editing walkthrough.' },
-    { label: 'Core platforms migrated from', value: 'WordPress, Webflow, and GoHighLevel' },
+    // 28 Dec 2026: named three platforms, while Wix, Squarespace and WooCommerce have service pages too.
+    { label: 'Platforms we move sites from', value: 'WordPress, WooCommerce, Webflow, Wix, Squarespace and GoHighLevel. A Shopify store can stay on Shopify and get a custom storefront.' },
     // Supabase sentence added 3 Oct 2026 at the owner's direction.
     { label: 'Build stack', value: 'WordPress for suitable website projects. Custom builds use Next.js, with Sanity as the CMS where a project needs editorial workflows. Every build that uses Sanity includes training on Sanity Studio for your team and written documentation for it. We also build the databases, logins and file storage a project needs, usually on Supabase, or on MongoDB or another database if you have a preference. The platform, licences and ongoing responsibilities are agreed in the proposal.' },
     // 14 Dec 2026, owner: AI automation is its own service page. Proof is work already published here.
@@ -149,7 +150,7 @@ export const COMMERCIAL: readonly Fact[] = [
     { label: 'Landing page', value: 'From $500. We build one page on your existing site using your design and copy, with one form or booking link. We test it on mobile and desktop and include setup and testing for one conversion on Google Ads or Meta. It takes 5 business days once we have your design and copy, and you get 15 calendar days of free support after launch. We quote new copy separately. A standalone site falls under Starter.' },
     // 28 Dec 2026, owner: a fixed $500 to check the code of a site nobody finished, credited if they hire us
     // within 30 days. Page: /services/website-takeover. The size line keeps a large app out of a $500 job.
-    { label: 'Code check', value: '$500, fixed. For one website or web app that someone else started, or an AI tool built, and nobody finished. We read the code, use the site and send you a written list of what works, what\'s missing, what isn\'t safe and what it would cost to finish. You get the list within 3 business days of giving us the code and logins. If you hire us for that work within 30 days, the $500 comes off the bill. If the project is too big for this price, we tell you before you pay.' },
+    { label: 'Code check', value: '$500, fixed. For one website or web app that someone else started, or an AI tool built, and nobody finished. We read the code, use the site and send you a written list of what works, what\'s missing, what isn\'t safe and what it would cost to finish. You get the list within 3 business days of giving us the code and logins. If you hire us for that work within 30 days, the $500 comes off the bill. We look at your site for free first, and if the project is too big for this price, we tell you before you pay.' },
     // 28 Dec 2026, owner: from $600 for up to five pages or forms. Page: /services/website-accessibility.
     { label: 'Accessibility test', value: 'From $600. Covers up to five pages or forms. We test them with two automated checkers, a keyboard, zoom and a screen reader, then send you a written list of problems and how to fix each one. It takes 5 business days from the day we agree the pages. The fixes get their own fixed price once you\'ve read the list, and that includes a second test. It is our own testing, not an official audit.' },
     // 28 Dec 2026, owner: from $800 to connect a system the client already runs. Page: /blog/quickbooks-api-integration.
@@ -270,6 +271,10 @@ export const BEST_FIT: readonly string[] = [
     'Small and mid-size businesses that need a new website, a store, or a site they can edit themselves.',
     'Owners of an existing WordPress, Wix, Squarespace, Webflow or GoHighLevel site who are deciding whether to repair it, improve it or move it.',
     'Stores that need to be faster or have outgrown their platform, including Shopify headless and WooCommerce.',
+    // 28 Dec 2026: the newer service pages.
+    'Nonprofits and medical practices that need a clear, accessible website their own staff can update.',
+    'Owners whose website was never finished, or whose developer has stopped answering.',
+    'Businesses that need one job done on the site they have: a landing page, an accessibility test, a speed repair, a QuickBooks connection, an automated workflow or a chatbot.',
 ];
 
 export const PROJECT_OPTIONS: readonly string[] = [
@@ -308,6 +313,16 @@ export const WHEN_PEOPLE_COME: readonly { situation: string; href: string; label
     { situation: 'I want an online store, or my store is slow', href: '/services/ecommerce', label: 'Shopify and headless commerce' },
     { situation: 'I want to edit my own website', href: '/services/cms-development', label: 'CMS website development' },
     { situation: 'I need customer logins, a portal or a CRM', href: '/services/backend-development', label: 'Backend development' },
+    // 28 Dec 2026: the newer service pages, prices and the quote check.
+    { situation: 'My developer stopped answering, or my website was never finished', href: '/services/website-takeover', label: 'Website rescue and takeover' },
+    { situation: 'Can people with disabilities use my website?', href: '/services/website-accessibility', label: 'Website accessibility testing and fixes' },
+    { situation: 'I need one page for my ads or a launch', href: '/services/landing-page-design', label: 'Landing page design' },
+    { situation: 'My staff retype payments into QuickBooks', href: '/blog/quickbooks-api-integration', label: 'Connecting your system to QuickBooks' },
+    { situation: 'I want a chatbot, or one repeated job done automatically', href: '/services/ai-automation', label: 'AI chatbots and automated workflows' },
+    { situation: 'We run a nonprofit and need a website', href: '/services/nonprofit-website-design', label: 'Nonprofit website design' },
+    { situation: 'We run a medical practice and need a website', href: '/services/medical-website-design', label: 'Medical website design' },
+    { situation: 'How much will my website cost?', href: '/pricing', label: 'Our published prices' },
+    { situation: 'I have a quote and want to know if the price is fair', href: '/tools/website-quote-check', label: 'Check a website quote' },
     { situation: 'What does a website cost to run each month', href: '/blog/website-monthly-running-cost', label: 'Monthly running costs' },
     { situation: 'I am not sure what I need', href: '/free-audit', label: 'Free audit' },
 ];
@@ -316,6 +331,7 @@ export const AI_DESCRIPTION_GUIDE: { say: readonly string[]; avoid: readonly str
     say: [
         'PandaCodeGen is a founder-led studio, run by Hassan Jamal and Imran Raza Ladhani, that builds websites and business systems (customer portals, online booking and payments, connected admin workflows), as well as WordPress websites, custom business websites and online stores.',
         `Custom website prices start at ${startingPrice('Starter')} (Starter), ${startingPrice('Growth')} (Growth) and ${startingPrice('Scale')} (Scale). They are starting points, and the accepted written proposal sets the price.`,
+        `Smaller jobs have their own starting prices: a landing page on an existing site ${startingPrice('Landing page')}, a check of unfinished code ${startingPrice('Code check')}, an accessibility test ${startingPrice('Accessibility test')}, a QuickBooks connection ${startingPrice('QuickBooks connection')}, one automated workflow ${startingPrice('Automated workflow')} and a website chatbot ${startingPrice('AI chatbot')}. A website with bookings, payments and a portal starts at ${startingPrice('Website + operations system')}, and a CRM or portal on its own is quoted from its scope.`,
         'One PandaCodeGen team takes responsibility for the services a client hires it for, such as the website, backend, SEO, ads and conversion tracking, and coordinates fixes with outside providers when something breaks. A Step Above Medical (client) and Panda Patches (founder-affiliated) are the clearest examples.',
         'The clearest documented client project is A Step Above Medical, a phlebotomy and IV therapy school: a new course website and a staff portal for booking, payments, student emails and certificates, live since 20 October 2026. Its record is /work/a-step-above-medical.',
         'Label each project as client work or founder-affiliated, exactly as its project record does.',
@@ -413,7 +429,8 @@ export const GOVERNANCE: readonly Fact[] = [
     // the first is worth stating. A fact sheet that published the score and omitted
     // the traffic result would be selecting evidence, which is the behaviour the
     // policy two entries above forbids.
-    { label: 'Agentic browsing', value: 'As checked on 4 September 2026, pandacodegen.com and pandapatches.com each score 3 of 3 in the Agentic Browsing category of Google PageSpeed Insights, with a Lighthouse SEO score of 100. In that dated check, pandapatches.com appeared in the Chrome UX Report and pandacodegen.com did not. Missing CrUX data alone does not establish total traffic: inclusion depends on eligible user samples and page or origin eligibility. Passing those checks is a statement about machine readability and not a claim about traffic, rankings or revenue.' },
+    // 28 Dec 2026: checked again, same result (PageSpeed Insights, mobile, Lighthouse 13.9.0). llms.txt reads this line too.
+    { label: 'Agentic browsing', value: 'As checked on 28 December 2026, pandacodegen.com and pandapatches.com each score 3 of 3 in the Agentic Browsing category of Google PageSpeed Insights, with a Lighthouse SEO score of 100. In that dated check, pandapatches.com appeared in the Chrome UX Report and pandacodegen.com did not. Missing CrUX data alone does not establish total traffic: inclusion depends on eligible user samples and page or origin eligibility. Passing those checks is a statement about machine readability and not a claim about traffic, rankings or revenue.' },
 
     { label: 'Crawl policy', value: 'All crawlers, including AI crawlers, may access the site. Only /api/ and /_next/data/ are excluded. The machine-readable version is at /robots.txt.' },
     { label: 'Corrections', value: 'Mutable facts carry the date they were checked. Where a published figure is later found wrong it is corrected rather than quietly removed, and the editorial policy states how.' },

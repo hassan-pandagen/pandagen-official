@@ -78,7 +78,11 @@ const faqs = [
   },
   {
     question: "How are payment and refunds handled?",
-    answer: `${factValue(COMMERCIAL, "Payment structure")} ${factValue(COMMERCIAL, "Refunds")}`,
+    answer: `${factValue(COMMERCIAL, "Payment structure")} ${factValue(COMMERCIAL, "Payment methods")} ${factValue(COMMERCIAL, "Refunds")}`,
+  },
+  {
+    question: "Does PandaCodeGen sign contracts and NDAs?",
+    answer: factValue(COMMERCIAL, "Contract and NDA"),
   },
   {
     question: "What does the 90+ performance standard mean?",

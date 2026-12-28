@@ -63,6 +63,8 @@ const SKIP_SECTIONS = /guides by topic|verification note/i;
 function pageFor(title: string): string {
   if (/commercial|pricing|price/i.test(title)) return `${BASE}/pricing`;
   if (/service/i.test(title)) return `${BASE}/services`;
+  if (/free tools/i.test(title)) return `${BASE}/tools`;
+  if (/public data/i.test(title)) return `${BASE}/ai-info`;
   if (/polic|verification/i.test(title)) return `${BASE}/editorial-policy`;
   if (/work|project|case/i.test(title)) return `${BASE}/work`;
   if (/guide/i.test(title)) return `${BASE}/blog`;
@@ -75,6 +77,8 @@ function pageFor(title: string): string {
 const SITE_SOURCE_LABELS: [RegExp, string][] = [
   [/commercial terms/i, "Pricing and terms"],
   [/^services$/i, "Our services"],
+  [/^free tools$/i, "Free tools"],
+  [/^public data sets$/i, "Our data sets"],
   [/polic/i, "Editorial policy"],
   [/verification/i, "How we check claims"],
   [/project records/i, "Our work"],
@@ -125,8 +129,10 @@ function llmsPassages(): Passage[] {
     if (h) {
       flush();
       title = h[1].replace(/\[|\]\([^)]*\)/g, "").trim();
-    } else {
-      buf.push(line);
+    } else if (title !== "Public data sets" || !line.startsWith("- ")) {
+      // Of the data sets, the chat needs the summary, not every link. The service pages are
+      // indexed in full below, so that list only needs their names.
+      buf.push(title === "Services" ? line.replace(/(\]\([^)]+\)):.*$/, "$1") : line);
     }
   }
   flush();
@@ -542,6 +548,15 @@ const TOPICS: Topic[] = [
       /\b(ai|chat ?gpt|claude|lovable|copilot)[- ](built|generated|written|made|coded|tools?)\b|\b(use|using|with|by) (ai|chat ?gpt|claude|copilot)\b.*\b(build|code|design|write|make|work|projects?|sites?|websites?)\b/i.test(q),
     pin: (p) => p.id.startsWith("site-") && /^- AI-assisted development/m.test(p.text),
     probe: "Do you use AI to build websites?",
+  },
+  // 28 Dec 2026: "What free tools do you have?" got the tools we built for Panda Patches.
+  {
+    name: "free tools",
+    ask: (q) =>
+      /\b(free|online|your) (\w+ )?(tools?|calculators?|checkers?|checklists?|templates?)\b|\b(do|have) you (have|got|offer) .{0,30}\b(tools?|calculators?|checklists?|templates?)\b/i.test(q) &&
+      !/\b(build|make|create|add)\b/i.test(q),
+    pin: (p) => p.id.startsWith("site-free-tools-"),
+    probe: "What free tools do you have?",
   },
   // 28 Dec 2026: asked for MyCustomPatches' legal name, the assistant said it couldn't speak about the
   // company, because nothing in the question matched our record of it.
