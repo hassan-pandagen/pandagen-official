@@ -200,6 +200,16 @@
       "historicalOk": false,
       "source": "src/data/company-facts.ts (COMMERCIAL: Starter, Growth, Scale)",
       "correctedOn": "2026-12-28"
+    },
+    {
+      "id": "contract-by-email-only",
+      "vendor": "PandaCodeGen (own terms)",
+      "retiredAssertion": "Most projects run on a short written quote accepted by email, and only regulated or complex work needs a signed agreement.",
+      "whatChanged": "Owner, 28 Dec 2026: a project starts with a short quote by email, then more talks. A small job can start once the quote is accepted, and a bigger project gets a signed contract, which usually includes an NDA.",
+      "pattern": "most projects run on a short written quote|only regulated or complex work needs",
+      "historicalOk": false,
+      "source": "src/data/company-facts.ts (COMMERCIAL: Contract and NDA)",
+      "correctedOn": "2026-12-28"
     }
   ]
 }

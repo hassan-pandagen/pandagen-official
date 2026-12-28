@@ -452,7 +452,7 @@ const TOPICS: Topic[] = [
     expand: "what happens before you quote written quote",
     pin: (p) =>
       p.id.startsWith("pricing-") &&
-      /^(what happens before you quote|do i need a long contract|when do i pay|what support is included)/i.test(p.title),
+      /^(what happens before you quote|will we sign a contract|when do i pay|what support is included)/i.test(p.title),
     probe: "How can I have a new website?",
   },
   {

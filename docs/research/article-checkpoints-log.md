@@ -2016,3 +2016,31 @@ Waiting for the owner: which payment methods we take, how many products make a "
 Also fixed: the tier table on the WordPress cost post was wider than its column, so a computer screen cut off the fourth column while the text said to read it. Twenty other pages have a table a little or a lot wider than its column. They scroll sideways, and wait for the owner's word.
 
 Checks on the final build: types, lint, 191 tests, claims, dates, all eight guards, the release check and the SEO check on 192 addresses, all passed. axe at 390 and 1280 px on the 14 pages that changed: 0 problems.
+
+### 28 December 2026, late: tables that fit, our own accessibility test, payments, contracts and store sizes
+
+The owner said go on six points. Layout, labels and short price lines changed. No title, H1 or page date did.
+
+**Tables.** One rule in `src/app/globals.css` now covers every table in a scroll box, so no post needs its own. On a computer a table fits its column and the text wraps. On a phone two-column tables fit, and tables with three or more columns scroll sideways inside their own box, with a fade at the edge while more columns are hidden. The fade goes when the box has keyboard focus. That follows W3C's reflow guide (a data table may scroll in its own box, but each cell has to fit the screen), the US Web Design System's scrollable table and Adrian Roselli's pattern. Measured on 286 tables on 121 pages at 320, 390, 768, 1024 and 1280 px:
+
+- Computer: 22 tables in 19 posts were cut off. Now none, and no word splits.
+- Phone, 320 px: 101 tables had a cell wider than the screen. Now none.
+- Tablet, 768 px: three six-column tables still scroll a little.
+
+**Our own accessibility test.** On `5c808380` axe found no WCAG failure on 192 pages, but it can't see everything. Found by other tests or by eye, and fixed:
+
+- Two small price lines on the homepage were too faint on phones (4.17 to 1, the rule is 4.5). Now about 5.2 at worst. Line numbers in code boxes went from 3.8 to about 6.9.
+- At 320 px, 41 posts lost the end of their breadcrumb and four other spots lost a few letters. Text now wraps, and none of the 192 pages cuts off text at 320, 360, 390, 768 or 1280 px.
+- On /work, two thumbnails on a phone both read "Panda Patches...". The names wrap now.
+- The homepage video has a short text saying what it shows. No caption file: it has music only and the owner decided against one.
+- The cookie bar came before the "Skip to main content" link. The skip link is first now, then the cookie choices.
+- 172 scroll boxes were all called "Scrollable table". Each now has its own name. Empty corner headers became plain cells in seven posts and the stack guides, and five labels sat on elements that some screen readers skip.
+- The EmDash post had an empty cell in its import table. It now says "Not counted", because our data has no number for it.
+
+Left alone: `top-nextjs-agencies-2026` and `website-migration-cost-2026`, which are in the January title test.
+
+Nobody has tested our own site with a screen reader yet. The owner tested A Step Above Medical by hand.
+
+**Payments, contracts and NDAs** (owner): card through Square, PayPal, bank transfer or check. Projects start with a short quote by email and go back and forth from there. A small job starts once the quote is accepted, and a bigger one gets a signed contract, which usually includes an NDA. Any client who wants an NDA gets one. This is on /pricing, on the AI info page and in the chat, and we never say who has signed one. The chat had passed "Do you take checks?" and "Do you accept Wise?" on to the founders. It now names the four ways to pay, and says so when someone asks about a way we don't take.
+
+**Checks on the finished build.** axe on 192 pages at 390 and at 1280 px: no WCAG failure. One best-practice note is left, on `top-nextjs-agencies-2026`. In the morning the best-practice notes covered 191 of the 192 pages. The chat answered 19 new questions and 53 older price, payment and contract answers with no wrong price or term. Types, lint, 191 tests, claims, dates, all eight guards, the release check and the SEO check on 192 addresses passed.

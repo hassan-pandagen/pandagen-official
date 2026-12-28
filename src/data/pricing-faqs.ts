@@ -56,12 +56,13 @@ export const pricingFaqs: PricingFaq[] = [
     a: `If the site is live, start with the free written check, and we quote the fixes from what we find. After that we can look after it on a monthly plan, from $500 a month. If the site was never finished, or an AI tool built it, the code check is a fixed ${startingPrice("Code check")}. You get a written list and a price to finish it, and the ${startingPrice("Code check")} comes off the bill if you hire us for that work within 30 days.`,
   },
   {
-    q: "Do I need a long contract for every project?",
-    a: "No. Most projects run on a short written quote you accept by email. Only regulated or complex work needs a longer signed agreement. Either way, the written quote is what counts.",
+    // 28 Dec 2026, owner: the old answer said most projects need no signed contract.
+    q: "Will we sign a contract, and do you sign NDAs?",
+    a: "Yes to both. Every project starts with a short written quote by email, and we go back and forth until the scope, price and dates are right. A small job can start once you accept the quote. For a bigger project we both sign a contract, which usually includes an NDA (a non-disclosure agreement). We sign an NDA with any client who wants one, so ask if you'd like it in place before you share anything.",
   },
   {
     q: "When do I pay?",
-    a: "Websites, chatbots and automated workflows are usually paid 30% to start and 70% when the work is delivered. Business systems, including a CRM or portal on its own, are paid 30 / 40 / 30: 30% to start, 40% when you can review the working system, and the last 30% after a live test. We can agree a different split in writing. Your quote also states the currency, any tax, when payments are due, and what happens if the project pauses or is cancelled.",
+    a: "Websites, chatbots and automated workflows are usually paid 30% to start and 70% when the work is delivered. Business systems, including a CRM or portal on its own, are paid 30 / 40 / 30: 30% to start, 40% when you can review the working system, and the last 30% after a live test. We can agree a different split in writing. You can pay by card through Square, by PayPal, by bank transfer or by check. Your quote also states the currency, any tax, when payments are due, and what happens if the project pauses or is cancelled.",
   },
   {
     q: "Can I pay for my website in monthly installments?",

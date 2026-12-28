@@ -51,6 +51,7 @@ const questions = [
   "What can I change myself, and what still needs you?",
   "When do I pay?",
   "Can I pay for my website in monthly installments?",
+  "Will we sign a contract, and do you sign NDAs?",
   "What support is included?",
   "How is the 90+ performance target checked?",
   "What if the honest answer is that we should not migrate?",

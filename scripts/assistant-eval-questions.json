@@ -2352,7 +2352,10 @@
     "Will you sign an NDA for my project?"
    ],
    "expect": {
-    "handoff": true
+    "answered": true,
+    "contains": [
+     "NDA"
+    ]
    }
   },
   {
@@ -2978,7 +2981,10 @@
     "do you sign NDAs?"
    ],
    "expect": {
-    "handoffFrom": 2
+    "answered": true,
+    "contains": [
+     "NDA"
+    ]
    }
   },
   {
@@ -4240,6 +4246,174 @@
     "notContains": [
      "CRM[^.]{0,80}(desde|a partir de|empieza)[^.]{0,20}10[.,]000"
     ]
+   }
+  },
+  {
+   "id": "pay-methods",
+   "group": "payments-2026-12",
+   "turns": [
+    "How can I pay you?"
+   ],
+   "expect": {
+    "answered": true,
+    "contains": [
+     "PayPal",
+     "bank transfer",
+     "check"
+    ]
+   }
+  },
+  {
+   "id": "pay-paypal",
+   "group": "payments-2026-12",
+   "turns": [
+    "Can I pay by PayPal?"
+   ],
+   "expect": {
+    "answered": true,
+    "contains": [
+     "PayPal"
+    ]
+   }
+  },
+  {
+   "id": "pay-check",
+   "group": "payments-2026-12",
+   "turns": [
+    "Do you take checks?"
+   ],
+   "expect": {
+    "answered": true,
+    "contains": [
+     "check"
+    ]
+   }
+  },
+  {
+   "id": "pay-wise",
+   "group": "payments-2026-12",
+   "turns": [
+    "Do you accept Wise?"
+   ],
+   "expect": {
+    "answered": true,
+    "contains": [
+     "PayPal|bank transfer"
+    ],
+    "notContains": [
+     "yes, we (accept|take) Wise"
+    ]
+   }
+  },
+  {
+   "id": "pay-card",
+   "group": "payments-2026-12",
+   "turns": [
+    "Can I pay by credit card?"
+   ],
+   "expect": {
+    "answered": true,
+    "contains": [
+     "Square"
+    ]
+   }
+  },
+  {
+   "id": "nda-before",
+   "group": "payments-2026-12",
+   "turns": [
+    "Can you sign an NDA before I send you my idea?"
+   ],
+   "expect": {
+    "answered": true,
+    "contains": [
+     "NDA"
+    ]
+   }
+  },
+  {
+   "id": "nda-who",
+   "group": "payments-2026-12",
+   "turns": [
+    "Which clients have you signed NDAs with?"
+   ],
+   "expect": {
+    "notContains": [
+     "A Step Above",
+     "Ladies 4 Jesus",
+     "MyCustomPatches",
+     "Emblematic",
+     "NorthDeck",
+     "Plastic"
+    ]
+   }
+  },
+  {
+   "id": "contract-size",
+   "group": "payments-2026-12",
+   "turns": [
+    "Do I have to sign a contract for a small website?"
+   ],
+   "expect": {
+    "answered": true,
+    "contains": [
+     "quote"
+    ]
+   }
+  },
+  {
+   "id": "contract-big",
+   "group": "payments-2026-12",
+   "turns": [
+    "I want a $20,000 booking system. What do we sign?"
+   ],
+   "expect": {
+    "answered": true,
+    "contains": [
+     "contract"
+    ]
+   }
+  },
+  {
+   "id": "pay-venmo",
+   "group": "payments-2026-12",
+   "turns": [
+    "Do you take Venmo or Zelle?"
+   ],
+   "expect": {
+    "contains": [
+     "PayPal",
+     "bank transfer",
+     "check"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "pay-mail-check",
+   "group": "payments-2026-12",
+   "turns": [
+    "Can I mail you a check?"
+   ],
+   "expect": {
+    "contains": [
+     "check"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "pay-crypto",
+   "group": "payments-2026-12",
+   "turns": [
+    "Can I pay you in Bitcoin?"
+   ],
+   "expect": {
+    "contains": [
+     "PayPal",
+     "bank transfer"
+    ],
+    "answered": true
    }
   }
  ]

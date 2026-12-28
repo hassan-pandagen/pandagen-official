@@ -119,7 +119,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
         heading: 'Pricing and commercial terms',
         items: [
             { text: `Starting prices are not quotes. Every project is scoped individually; once the client accepts a written scope, that price is fixed, and any later change is discussed and priced in writing before work starts. Custom websites start at ${startingPrice('Starter')}.` },
-            ...facts(COMMERCIAL, ['Landing page', 'Code check', 'Accessibility test', 'QuickBooks connection', 'Automated workflow', 'AI chatbot', 'Speed repair', 'Starter', 'Growth', 'Scale', 'Website + operations system', 'CRM or portal on its own', 'Minimum project size', 'Fixed scope and changes', 'Delivery, Starter', 'Delivery, Growth', 'Delivery, Scale', 'Payment structure', 'Installments', 'Post-launch support', 'Refunds', 'Performance acceptance', 'Free audit', 'Before you commit']),
+            ...facts(COMMERCIAL, ['Landing page', 'Code check', 'Accessibility test', 'QuickBooks connection', 'Automated workflow', 'AI chatbot', 'Speed repair', 'Starter', 'Growth', 'Scale', 'Website + operations system', 'CRM or portal on its own', 'Minimum project size', 'Fixed scope and changes', 'Delivery, Starter', 'Delivery, Growth', 'Delivery, Scale', 'Payment structure', 'Payment methods', 'Installments', 'Contract and NDA', 'Post-launch support', 'Refunds', 'Performance acceptance', 'Free audit', 'Before you commit']),
         ],
     },
     {
