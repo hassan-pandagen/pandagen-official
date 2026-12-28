@@ -13,12 +13,12 @@ const PROJECTS = [
   {
     name: "Website",
     price: "$1,500",
-    body: "A custom website with a content editor you use yourself. Pay 30 / 70.",
+    body: "A custom website with a content editor you use yourself. You pay 30% to start and 70% at launch.",
   },
   {
     name: "Moving your website",
     price: "$1,500",
-    body: "Off WordPress, Wix, Squarespace or Shopify, with every page and post mapped and a redirect for every old URL. MC Patches moved off WordPress with us. The price depends on how many pages you have, and blog posts don't add to it.",
+    body: "Off WordPress, Wix, Squarespace or Shopify, with every page and post mapped and a redirect for every old URL. MC Patches moved off WordPress with us. That price covers up to 7 pages, and 8 to 20 pages start at $3,500. A new or small blog doesn't change it, and one with hundreds of posts gets its own price.",
   },
 ];
 

@@ -182,7 +182,7 @@ export default function WordPressMigrationCostPage() {
                         </p>
                         <BlogList
                             items={[
-                                "Starter begins at $1,500 for a small, bounded migration of up to 7 pages, with or without a blog.",
+                                "Starter begins at $1,500 for a small, bounded migration of up to 7 pages, with or without a small blog.",
                                 "Growth begins at $3,500 for 8 to 20 pages, more page layouts or integration work.",
                                 "Scale begins at $5,000 for larger or more operationally sensitive scope.",
                                 "Bigger stores, apps, regulated data and unusual integrations are priced on their own.",

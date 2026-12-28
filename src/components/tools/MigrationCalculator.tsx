@@ -111,11 +111,13 @@ export default function MigrationCalculator({ terms }: { terms: Term[] }) {
               </p>
             </div>
             <div className="rounded-xl border border-cognac/40 bg-cognac/5 p-5">
-              <h3 className="text-lg font-bold">What we&apos;d start this at: {usd(estimate.startsAtUsd)}</h3>
+              <h3 className="text-lg font-bold">What we&apos;d start this at: {usd(estimate.startsAtUsd)}{n.posts >= 100 && ", plus your old blog"}</h3>
               <p className="mt-2 leading-7">That&apos;s our {estimate.plan} plan. {estimate.why.join(" ")}</p>
               <p className="mt-2 leading-7 text-stone-700">{estimate.includes}</p>
               {estimate.delivery && <p className="mt-2 leading-7 text-stone-700">Usual delivery: {estimate.delivery}</p>}
               {estimate.notes.map((note) => <p key={note} className="mt-2 leading-7 text-stone-700">{note}</p>)}
+              {/* 28 Dec 2026, owner: a site with 300 old posts isn't a 7-page website. No exact limit was given, so this warns from 100 and says "expect". */}
+              {n.posts >= 100 && <p className="mt-2 leading-7">This price includes a small blog. With {plural(n.posts, "blog post", "blog posts")} to move, expect a higher quote.</p>}
               {n.products > 0 && estimate.plan !== "Scale" && estimate.plan !== "Website + operations system" && (
                 <p className="mt-2 leading-7 text-stone-700">A store with a few products starts on the plan above. A large catalogue starts on Scale, from $5,000.</p>
               )}

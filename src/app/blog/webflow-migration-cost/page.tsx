@@ -47,7 +47,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-25",
-        modifiedTime: "2026-12-12",
+        modifiedTime: "2026-12-28",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/webflow-migration-cost")],
@@ -75,7 +75,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-25",
-            dateModified: "2026-12-12",
+            dateModified: "2026-12-28",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -112,7 +112,7 @@ const articleSchema = {
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-03-25",
-            dateModified: "2026-12-12",
+            dateModified: "2026-12-28",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -152,9 +152,9 @@ export default function WebflowMigrationCostPage() {
                             It depends which way you&apos;re moving. To move a site onto Webflow, Webflow&apos;s own Certified
                             Partners list a median starting price of {money(PARTNERS.all.median)}, and half of them list
                             between {money(PARTNERS.all.q1)} and {money(PARTNERS.all.q3)}. To move off Webflow onto a custom
-                            build, our tiers start at $1,500, $3,500 and $5,000. In both directions, the number of distinct
-                            templates, how your CMS collections connect and what has to keep working after launch move the
-                            price more than page count does.
+                            build, our prices start at $1,500 for up to 7 pages, $3,500 for 8 to 20 pages and $5,000 for
+                            larger sites. In both directions, the number of distinct templates, how your CMS collections
+                            connect and what has to keep working after launch can raise the price from there.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Webflow plan prices read on Webflow&apos;s pricing page on December 5, 2026. Partner prices are our count of Webflow&apos;s Certified Partner directory on the same day. The Enterprise listing, the Basic plan limits and the CMS import rules were last read on August 2, 2026 and haven&apos;t been rechecked since.
@@ -304,7 +304,8 @@ export default function WebflowMigrationCostPage() {
                         once. The three hundred posts inside it are data and travel with the import. It is why a product
                         catalog, a case-study library and a team directory can cost more between them than four
                         hundred pages sitting inside any one of them, and why counting every post as a page overstates
-                        the job. A blog on its own doesn&apos;t change our price.
+                        the job. A small blog doesn&apos;t change our price. One with hundreds of posts gets its own, because
+                        we check every post after the import.
                     </BlogText>
                     <BlogText>
                         Build a route inventory that assigns every URL to a template, content

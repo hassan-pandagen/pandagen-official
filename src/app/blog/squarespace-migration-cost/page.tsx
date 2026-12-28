@@ -162,13 +162,13 @@ export default function SquarespaceMigrationCostPage() {
                             How much does it cost to <span className="italic text-cognac">migrate from Squarespace?</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Our fixed prices start at $1,500 for a small presentation site, $3,500 for a larger
-                            marketing site, and $5,000 for stores or sites that connect several systems. A blog
-                            doesn&apos;t add to any of them.
-                            What moves a Squarespace site up a tier is what Squarespace won&apos;t export: store,
+                            Our prices start at $1,500 for up to 7 pages, $3,500 for 8 to 20 pages, and $5,000 for
+                            larger sites and large catalogues, fixed in writing before we start. A small store can
+                            start at $1,500, and a small blog doesn&apos;t add to the price.
+                            What can raise it is what Squarespace won&apos;t export: store,
                             portfolio, album and index pages aren&apos;t in its export file, and product images
-                            don&apos;t come with the product CSV, so those parts are rebuilt by hand. Page count
-                            matters less than the kinds of pages you have.
+                            don&apos;t come with the product CSV, so those parts are rebuilt by hand. When you
+                            compare quotes, look at what kinds of pages you have as well as how many.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             Squarespace export rules checked {asOf("squarespace-export-scope")}; pricing and terms checked December 28, 2026.
@@ -250,7 +250,7 @@ export default function SquarespaceMigrationCostPage() {
                     </BlogText>
 
                     <BlogQuote>
-                        How many pages you have is the wrong first question. What kind of pages they are is the right one.
+                        Count your pages first. Then ask what kind of pages they are, because that&apos;s what raises the price.
                     </BlogQuote>
 
                     <BlogHeader>What makes a Squarespace migration cost more</BlogHeader>
@@ -268,10 +268,10 @@ export default function SquarespaceMigrationCostPage() {
                         ]}
                     />
                     <BlogText>
-                        A blog isn&apos;t on that list. Squarespace&apos;s export carries one blog with its posts, so our
-                        price follows your pages, not your posts. Each post still gets a check after the move, and a
-                        redirect if its address changes. If you&apos;re comparing quotes, ask whether the other company
-                        charges by the post.
+                        A small blog isn&apos;t on that list. Squarespace&apos;s export carries one blog with its posts, so
+                        it doesn&apos;t add to our price. We still check each post after the move and redirect it if its
+                        address changes, so a blog with hundreds of posts gets its own price. If you&apos;re comparing
+                        quotes, ask whether the other company charges by the post.
                     </BlogText>
 
                     <BlogHeader>Moving to WordPress, Shopify or custom code</BlogHeader>

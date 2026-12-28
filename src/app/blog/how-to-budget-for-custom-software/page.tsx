@@ -29,7 +29,7 @@ export default function Page() {
       ["First year", "$16,000", "$10,540, plus the cost of someone to keep it updated and fixed"],
     ]} />
     <p>The $45 is Vercel hosting at $20 and a Supabase database at $25, with Resend email and the Sanity editor on their free plans, from the vendors&apos; price pages in December 2026. See <Link href="/blog/website-monthly-running-cost">what our usual setup costs to run</Link>. It goes up with traffic and data. Card fees, texts and AI use are extra in both columns. The two aren&apos;t equal: the care plan includes updates and fixes, and the $45 doesn&apos;t. Either way, we fix bugs in the work we delivered at no charge. What you&apos;d pay someone for is security updates, changes and new features.</p>
-    <p>On systems from $10,000, you pay 30% to start, 40% when the system is ready for you to review, and 30% after it passes a live test and launches. See <Link href="/pricing">our prices</Link>.</p>
+    <p>With us, you pay for a system in stages: 30% to start, 40% when it&apos;s ready for you to review, and 30% after it passes a live test and launches. On a project of $5,000 or more, you can instead pay 30% to start, 20% before launch and the rest in up to six monthly payments after launch. See <Link href="/pricing">our prices</Link>.</p>
     <h2>What happens when you go over a service&apos;s limit?</h2>
     <p>Some services charge you more and some stop working until next month. Ask which one you&apos;d prefer before launch. We read these pages in December 2026:</p>
     <GuideTable caption="What six common services do when you use more than your plan includes" headers={["Service", "What it charges", "Past the limit"]} rows={[

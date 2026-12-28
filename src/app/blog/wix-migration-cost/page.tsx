@@ -29,7 +29,7 @@ const canonicalUrl = `https://www.pandacodegen.com/blog/${postId}`;
 const title = "Wix Migration Cost: What It Really Costs to Move Off Wix";
 const description =
     "Moving off Wix starts at $1,500 for up to 7 pages. Why it's a rebuild, what Wix lets you export, how long it takes, and how to leave with your domain and email.";
-const modified = "2026-11-30";
+const modified = "2026-12-28";
 
 export const dynamic = "force-static";
 
@@ -187,7 +187,7 @@ export default function WixMigrationCostPage() {
                             Moving off Wix starts at $1,500 with us for a site of up to 7 pages, and costs more as the
                             layouts, data and features grow, because a Wix migration is a rebuild, not a
                             transfer. Wix lets you export your data, but not your design, layouts or page settings, so
-                            those are recreated by hand. Price the distinct layouts and features, not the page count.
+                            those are recreated by hand. When you compare quotes, count your layouts and features as well as your pages.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">Wix export and domain rules checked against Wix&apos;s help center; Google guidance checked November 30, 2026.</p>
                       </div>
@@ -208,7 +208,7 @@ export default function WixMigrationCostPage() {
                             items={[
                                 "Our Wix migrations start at $1,500 for up to 7 pages and $3,500 for 8 to 20 pages.",
                                 "Wix exports your data (CMS items, products, orders, contacts) but not your design or layouts.",
-                                "Price is driven by distinct layouts, data and features like bookings or members, not page count.",
+                                "Your page count sets the starting price. Distinct layouts, data and features such as member areas can raise it.",
                                 "Each changed Wix address needs a redirect to its closest relevant page on the new host, because Wix's redirects stop when the domain moves.",
                                 "Move the domain and email last, after the new site works.",
                             ]}
@@ -218,9 +218,11 @@ export default function WixMigrationCostPage() {
                     <BlogHeader id="how-much">How much does a Wix migration cost?</BlogHeader>
                     <BlogText>
                         A Wix migration costs from $1,500 for a site of up to 7 pages, and from $3,500 for 8 to 20
-                        pages. Both include moving your content and redirecting your old addresses. Larger sites, online stores, bookings and member
-                        areas start at $5,000 and are quoted after we&apos;ve seen the site. These are our own fixed
-                        prices, agreed in writing before we start, not a market average.
+                        pages. Both include moving your content and redirecting your old addresses. Larger sites and
+                        large catalogues start at $5,000. Your own booking system, with payments and a portal, starts at
+                        $10,000, but a ready-made booking tool such as Calendly fits any of these prices. A small blog doesn&apos;t change the price. One with hundreds of posts gets its own,
+                        because Wix doesn&apos;t export posts and we copy them by hand. These are our own prices, fixed in
+                        writing before we start, not a market average.
                     </BlogText>
                     <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">
@@ -235,7 +237,8 @@ export default function WixMigrationCostPage() {
                             <tbody className="text-stone-700">
                                 <tr><td className="p-3 border border-stone-200 font-semibold">Starter</td><td className="p-3 border border-stone-200">$1,500</td><td className="p-3 border border-stone-200">Up to 7 pages</td><td className="p-3 border border-stone-200">About 1 to 2 weeks</td></tr>
                                 <tr className="bg-stone-50"><td className="p-3 border border-stone-200 font-semibold">Growth</td><td className="p-3 border border-stone-200">$3,500</td><td className="p-3 border border-stone-200">8 to 20 pages</td><td className="p-3 border border-stone-200">About 2 to 4 weeks</td></tr>
-                                <tr><td className="p-3 border border-stone-200 font-semibold">Scale</td><td className="p-3 border border-stone-200">$5,000</td><td className="p-3 border border-stone-200">Larger sites, stores, bookings, member areas</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
+                                <tr><td className="p-3 border border-stone-200 font-semibold">Scale</td><td className="p-3 border border-stone-200">$5,000</td><td className="p-3 border border-stone-200">Larger sites and large catalogues</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
+                                <tr className="bg-stone-50"><td className="p-3 border border-stone-200 font-semibold">Business system</td><td className="p-3 border border-stone-200">$10,000</td><td className="p-3 border border-stone-200">Bookings, payments and a customer or staff portal</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -307,9 +310,9 @@ export default function WixMigrationCostPage() {
                         </table>
                     </div>
 
-                    <BlogHeader id="page-count">Why page count is the wrong way to price a Wix site</BlogHeader>
+                    <BlogHeader id="page-count">Why page count alone doesn&apos;t price a Wix site</BlogHeader>
                     <BlogText>
-                        Price a Wix site by its distinct layouts, not its page count. We learned this scoping and
+                        Page count sets our starting price, and the number of distinct layouts decides how far it goes up. We learned this scoping and
                         rebuilding a magazine published on Wix, with eight content categories, on Next.js with Sanity
                         as the editor. The page count was never the problem.
                     </BlogText>

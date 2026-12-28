@@ -39,7 +39,7 @@ export const metadata: Metadata = {
         description: "Move WordPress to Next.js and protect search traffic: list every URL, redirect changed pages, carry over metadata, crawl staging, then monitor Search Console.",
         type: "article",
         publishedTime: "2026-03-11",
-        modifiedTime: "2026-12-04T00:00:00-05:00",
+        modifiedTime: "2026-12-28T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/how-to-migrate-wordpress-to-nextjs",
         images: [ogImageForPath("/blog/how-to-migrate-wordpress-to-nextjs")],
@@ -61,7 +61,7 @@ const articleSchema = {
             "description": "Move WordPress to Next.js and protect search traffic: list every URL, redirect changed pages, carry over metadata, crawl staging, then monitor Search Console.",
             "image": ogImageUrlForPath("/blog/how-to-migrate-wordpress-to-nextjs"),
             "datePublished": "2026-03-11T00:00:00-05:00",
-            "dateModified": "2026-12-04T00:00:00-05:00",
+            "dateModified": "2026-12-28T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -105,7 +105,7 @@ const articleSchema = {
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "primaryImageOfPage": { "@type": "ImageObject", "url": ogImageUrlForPath("/blog/how-to-migrate-wordpress-to-nextjs") },
             "datePublished": "2026-03-11T00:00:00-05:00",
-            "dateModified": "2026-12-04T00:00:00-05:00",
+            "dateModified": "2026-12-28T00:00:00-05:00",
             "breadcrumb": { "@id": "https://www.pandacodegen.com/blog/how-to-migrate-wordpress-to-nextjs#breadcrumb" },
             "inLanguage": "en-US"
         },
@@ -456,7 +456,7 @@ export default function MigrateWordPressToNextJSPage() {
                     <section className="mb-10" id="hiring-a-migration-team">
                         <h2 className="text-3xl font-bold mb-4">Hiring It Out: Cost, Timeline and How to Choose a Team</h2>
                         <BlogText>
-                            A WordPress to Next.js migration from us starts at {startingPrice("Starter")}, at a fixed price agreed before work starts. The price follows page count, not the number of blog posts, because posts move in bulk.
+                            A WordPress to Next.js migration from us starts at {startingPrice("Starter")}, at a fixed price agreed before work starts. The price follows your page count. A small blog doesn&apos;t add to it, because posts move in bulk. A blog with hundreds of posts gets its own price, since we check every post after the move.
                         </BlogText>
                         <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Scrollable table">
                             <table className="w-full text-sm border border-stone-200 rounded-xl overflow-hidden">

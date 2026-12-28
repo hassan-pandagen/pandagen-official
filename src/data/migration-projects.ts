@@ -11,7 +11,7 @@
  */
 export const MIGRATION_PROJECT_DETAILS = {
   pandaPatches: {
-    contentUpdatedOn: "2026-10-30",
+    contentUpdatedOn: "2026-12-28",
     status: "Live",
     summary: "We rebuilt our own WordPress and WooCommerce store with Next.js, a Sanity content editor, custom product pricing and checkout. A custom Supabase backend connects the storefront to a separate operations system for orders, production, payments and reporting.",
     paymentHistory: "Panda Patches started with Stripe. We later moved its payments to Square, which is the current provider.",

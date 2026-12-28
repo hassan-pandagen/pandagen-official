@@ -44,7 +44,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-30",
-        modifiedTime: "2026-12-12",
+        modifiedTime: "2026-12-28",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/website-redesign-cost")],
@@ -67,7 +67,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-04-30",
-            dateModified: "2026-12-12",
+            dateModified: "2026-12-28",
             image: ogImageUrlForPath(`/blog/${postId}`),
             author: {
                 "@type": "Person",
@@ -102,7 +102,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-04-30",
-            dateModified: "2026-12-12",
+            dateModified: "2026-12-28",
             inLanguage: "en-US",
         },
         {
@@ -135,12 +135,12 @@ export default function WebsiteRedesignCostPage() {
                             How much does a <span className="italic text-cognac">website redesign cost?</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            We price a same-platform redesign from $1,500 for a small set of templates, rising with a
-                            reusable design system, heavy content, integrations or a staged rollout. The number of templates and approvers moves the price
-                            more than the page count does. If the platform changes too, it&apos;s a migration or a
+                            We price a same-platform redesign from $1,500 for up to 7 pages and from $3,500 for 8 to 20.
+                            More templates, more approvers, a reusable design system, heavy content, integrations or a
+                            staged rollout can raise it. If the platform changes too, it&apos;s a migration or a
                             rebuild, and that costs more.
                         </p>
-                        <p className="mt-4 text-xs text-stone-500">Reviewed December 11, 2026.</p>
+                        <p className="mt-4 text-xs text-stone-500">Our prices checked December 28, 2026.</p>
                       </div>
                       <div data-article-hero-screen>
                         <BlogCoverFigure id="website-redesign-cost" />
@@ -179,7 +179,7 @@ export default function WebsiteRedesignCostPage() {
                     <BlogHeader id="cost">How much does a website redesign cost?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Our three tiers are below. These are our own prices, not a market survey. Scope moves a project between tiers, and page count is the weakest guide to which one fits.
+                            Our three tiers are below. These are our own prices, not a market survey. Your page count sets the starting price. Templates, content and integrations decide how far it goes up.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -188,10 +188,10 @@ export default function WebsiteRedesignCostPage() {
                                 <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Starting point</th><th className="p-4">Potential fit</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Small, bounded redesign with a limited template set</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">More templates, deeper UX and a reusable design system</td></tr>
-                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Larger content, integrations, governance or staged rollout</td></tr>
-                                <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Applications, commerce, regulated journeys or multi-market systems</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Up to 7 pages with a limited set of templates</td></tr>
+                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">8 to 20 pages, more templates, deeper UX and a reusable design system</td></tr>
+                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, integrations, governance or a staged rollout</td></tr>
+                                <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Applications, custom checkouts, regulated journeys or multi-market systems</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -257,7 +257,7 @@ export default function WebsiteRedesignCostPage() {
                     <BlogHeader id="variables">What changes the price of a redesign?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Four variables set the price of a redesign, and page count is not one of them: how deep the experience work goes, how much design system you are buying, how much content has to be written or restructured, and how much delivery work sits behind the finished templates. Settle those four before anyone counts pages.
+                            Your page count sets our starting price, and four things can raise it: how much new design each kind of page needs, whether you want a reusable set of colors, fonts and buttons (a design system), how much text has to be written or restructured, and how much build work sits behind the finished pages. Your quote lists each one.
                         </BlogText>
                     </div>
                     <BlogList
@@ -269,8 +269,7 @@ export default function WebsiteRedesignCostPage() {
                         ]}
                     />
                     <BlogText>
-                        Those four variables are what carry a redesign from our Starter tier up to Scale, and
-                        raw page count is the weakest predictor of where it lands. Ten pages using ten templates can be
+                        Those four can carry a small site well past its starting price. Ten pages using ten templates can be
                         more work than one hundred pages generated from a stable content model. Ask each provider to expose the
                         templates, components, content responsibilities and review process behind the price.
                     </BlogText>

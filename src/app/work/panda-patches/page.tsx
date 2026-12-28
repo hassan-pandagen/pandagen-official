@@ -1,6 +1,6 @@
 import { ogImageForPath, ogImageUrlForPath } from "@/lib/seo/og";
 import type { Metadata } from "next";
-import { FOUNDING_DATE, ORGANIZATION_DESCRIPTION, ORGANIZATION_PROFILES } from "@/data/company-facts";
+import { FOUNDING_DATE, ORGANIZATION_DESCRIPTION, ORGANIZATION_PROFILES, startingPrice } from "@/data/company-facts";
 import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 import { PandaPatchesCaseStudyPreview as RedesignPandaPatchesCaseStudy } from "@/components/pages/work/panda-patches/Design";
 
@@ -43,7 +43,8 @@ const pageFaqs: { question: string; answer: string }[] = [
     },
     {
         question: "How much does it cost to build a custom e-commerce platform like this?",
-        answer: "A custom e-commerce platform with a real-time pricing engine, CMS, Square checkout (card, Apple Pay, Google Pay, Cash App Pay, and Afterpay BNPL), an AI mockup generator, a customer portal, and a full server-side conversion-tracking stack starts at $15,000 to $30,000 depending on complexity. The owner estimates Panda Patches' current tooling at about $55/month (Supabase ~$25, Vercel ~$20, and ~$10 for the AI patch generator); this is not a reconciled accounting total.",
+        // 28 Dec 2026, owner: no price range for a store this size here. Prices stay as published on /pricing.
+        answer: `We quote it from your scope. Panda Patches, our co-founder Imran's store, has live pricing, its own checkout, an AI patch generator, a customer portal and a staff CRM, and a store with all of that costs well above our starting prices. Yours may need far less. A small store on Shopify's or WooCommerce's own checkout starts at ${startingPrice("Starter")}, and one with a custom checkout, customer portal or order system starts at ${startingPrice("Website + operations system")}. The owner estimates the tools Panda Patches runs on at about $55 a month: about $25 for Supabase, $20 for Vercel and $10 for the AI patch generator. That's an estimate, not an accounting total.`,
     },
     {
         question: "What tools did the custom platform replace?",

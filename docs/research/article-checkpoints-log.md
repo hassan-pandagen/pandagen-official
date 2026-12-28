@@ -1943,3 +1943,47 @@ The cost table in the build or buy post was slightly wider than its column on de
 Checks on the final build: types, lint, 181 tests, claims, dates, all eight guards, the release check and the SEO check on 192 addresses, all passed. axe at 390 and 1280 px on 52 pages (every service page, /pricing, the AI info pages and each post that changed): 0 problems. No page we photographed scrolls sideways. A scan of all 195 built pages found no page that prices a CRM or a portal alone.
 
 Check back 6 January (crawled yet?), 27 January and 10 February.
+
+### 28 December 2026, evening: five more answers from the owner, and one page-count rule
+
+What the owner settled:
+
+- A chatbot or a workflow usually takes 2 weeks, with 15 calendar days of support, paid 30 / 70. If one is more complicated, we agree the dates first.
+- A redesign follows the same page counts and prices as our other websites: $1,500 for up to 7 pages, $3,500 for 8 to 20, $5,000 for larger sites.
+- A CRM or portal on its own is paid 30 / 40 / 30, or on the installment plan when the quote is $5,000 or more.
+- A site with 300 old posts isn't a 7-page website. Setting up a new blog or moving a small one still doesn't change the price. An old blog with hundreds of posts gets its own price in the quote. No exact limit was given, so the migration calculator warns from 100 posts and says "expect a higher quote".
+- The $15,000 to $30,000 range is gone from the Panda Patches case study. The answer now says what that store has, that a store with all of it costs well above our starting prices, and where a smaller one starts.
+
+What the rereads turned up, all fixed:
+
+- Wix cost post: bookings and member areas at $5,000. /pricing, the calculator and the Webflow page put a site with its own bookings, payments and portal at $10,000. The post now also says a ready-made booking tool such as Calendly fits any price, as two other posts already did.
+- Squarespace cost post: every store at $5,000. A small store starts at $1,500 with us. Its opening also said "a blog doesn't add to any of them", with no limit.
+- The redesign, Wix, Squarespace and Webflow cost posts and two FAQ answers said page count doesn't set the price ("page count is not one of them", "Why page count is the wrong way to price a Wix site"), beside prices set by page count. They now say it sets the starting price, and that layouts, content and features can raise it. The Wix post keeps the lesson from our own magazine rebuild.
+- The CRM and backend pages said "either way you pay 30 / 40 / 30, or you can spread it", which hid that the installment plan has its own split: 30% to start, 20% before launch, the rest in up to six monthly payments.
+- Webflow and CMS pages: "bookings" at $10,000 now reads "your own booking system".
+- Price text on the Wix, Webflow, AI and redesign pages is split into short paragraphs.
+
+Five retired claims were added and one reworded, so the retired-claims guard fails if the old lines come back. Titles and H1s are unchanged. One H2 changed, on the Wix post. Dates moved to 28 December on the Wix, redesign, Webflow and leaving-Webflow posts, the WordPress to Next.js guide and the Panda Patches case study, because their price answers changed.
+
+Baseline, 29 November to 27 December (views, place; no clicks on any): Wix cost 164, 37.7; Squarespace cost 28, 20.1; Webflow cost 68, 21.3; WordPress cost 89, 52.3; redesign cost 68, 8.2; leaving Webflow 124, 22.0; WordPress to Next.js guide 299, 55; website cost 29, 44.6; custom software budget none; Wix or custom 45, 18.7; services: Wix 38, 40.9, Webflow 14, 32.6, redesign 7, 15.6, WordPress move 139, 59.0; calculator 34, 20.2; Panda Patches 17, 13.8; /pricing 42, 9.4.
+
+| Check | What it found | What we did |
+|---|---|---|
+| Next question | When the 2 weeks start, and how many posts count as "hundreds" | Needs the owner. The chatbot answer now adds what's covered after the free support |
+| Dealbreakers | Whether a small Wix or Webflow site with simple bookings really costs $10,000 | Answered: a ready-made booking tool fits any price |
+| Entities | Not run again: a price correction adds no new topic | Nothing |
+| Fresh angle | Not run again, for the same reason | Nothing |
+| Answer paragraphs | The chatbot time answer opened with a fragment | It now opens with a full sentence that repeats the question |
+| Fact check | 10 passages reviewed, 29 points raised: 16 taken, 7 need the owner, 4 were already answered on the page, 2 not taken | See below |
+| Similarity | Not measured again: only price lines changed | Nothing |
+| Data set idea | Not asked again | Counting the posts in our own moves could set the limit later |
+| Evidence | Every price and time is the owner's or already on /pricing | All match company-facts.ts |
+| AI wording scan | 128 new sentences | Nothing to change |
+| Can it be quoted alone? | Panda Patches wasn't named as our co-founder's store in the price answer | Now it is |
+| People first | "Our fixed prices start at" could be read as a set price | Now "our prices start at, fixed in writing before we start" |
+
+Already on the page: the AI provider's bill (next paragraph of the same price box), who gets the code on the installment plan (same answer), how long a Wix move takes (the table below the answer) and when the Wix export rules were read. Not taken: a custom checkout alone at a different price, because $10,000 is the owner's rule for stores, and a line on how to send the scope, because every page has the form. "Under $5,000 you pay 30 / 40 / 30" was wrong for websites, which are paid 30 / 70. Waiting for the owner: when the 2 weeks start, a post limit, a typical monthly AI bill, a size for "large catalogue", what happens when an installment is late, and whether the live test applies on the installment plan.
+
+Checks on the final build: types, lint, 181 tests, claims, dates, all eight guards, the release check and the SEO check on 192 addresses, all passed. axe at 390 and 1280 px on the 32 pages that changed: 0 problems. No page we photographed scrolls sideways. A scan of the built pages found no old price line left.
+
+Check back 6 January (crawled yet?), 27 January and 10 February.
