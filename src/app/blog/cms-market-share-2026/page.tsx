@@ -195,7 +195,7 @@ export default function CmsMarketShare2026Page() {
                     <BlogText>
                         Quote {wp.now.value}% for the share of websites with a known CMS, or 37.6% for the share of all websites. Both are correct. The first leaves out the 34.3% of sites where W3Techs couldn&apos;t detect a CMS.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Which figure should you quote?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Question</th><th scope="col" className="p-4">WordPress</th><th scope="col" className="p-4">What&apos;s being counted</th></tr>
@@ -264,7 +264,7 @@ export default function CmsMarketShare2026Page() {
                     <BlogText>
                         Mostly to hosted site builders and to Shopify. A hosted builder, such as Wix or Squarespace, is one you rent: the company keeps your site online. Before that WordPress was gaining share too, from 60% in January 2018 to {wp.top.value}% in January 2022.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Where did the share go?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">January 2022 to December 2026</th><th scope="col" className="p-4">Change in points</th></tr>

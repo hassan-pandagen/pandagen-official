@@ -69,7 +69,7 @@ export default function WorkReel({ id, number, title, description, projects, dar
                 {active.external ? "Open the preview build" : "Explore the project"}<ArrowUpRight size={18} aria-hidden="true" />
                 {active.external && <span className="sr-only"> (opens in a new tab)</span>}
               </Link>
-              <div className={styles.controls} aria-label={`Browse ${title.toLowerCase()}`}>
+              <div className={styles.controls} role="group" aria-label={`Browse ${title.toLowerCase()}`}>
                 <button type="button" onClick={previous} aria-label="Previous project"><ArrowLeft size={20} aria-hidden="true" /></button>
                 <button type="button" onClick={next} aria-label="Next project"><ArrowRight size={20} aria-hidden="true" /></button>
               </div>

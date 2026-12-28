@@ -275,7 +275,7 @@ export default function NextjsHostingZeroCostPage() {
 
                         {/* Comparison Table */}
                         <p className="md:hidden text-xs font-bold text-cognac mt-4 mb-2 swipe-hint">← Swipe to see more →</p>
-                        <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Table: What a WordPress invoice bundles that a Vercel invoice doesn't">
                             <table className="w-full border-collapse text-sm min-w-[560px] responsive-stack-table">
                                 <thead>
                                     <tr className="bg-stone-100">
@@ -366,11 +366,11 @@ export default function NextjsHostingZeroCostPage() {
                             Guidelines page. So treat 100 GB as a real monthly limit: go past it and that feature pauses.
                         </BlogText>
 
-                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What happens when you hit 100 GB">
                             <table className="w-full min-w-[680px] border-collapse text-left text-sm">
                                 <thead className="bg-stone-100 text-charcoal">
                                     <tr>
-                                        <th className="p-4">&nbsp;</th>
+                                        <td className="p-4"></td>
                                         <th className="p-4">Hobby (free)</th>
                                         <th className="p-4">Pro</th>
                                     </tr>
@@ -540,7 +540,7 @@ export default function NextjsHostingZeroCostPage() {
                             check whether a cached file is still current. The only server code is a contact form, and we assume its function usage stays
                             inside the {spec("vercel-pro-price").value} usage credit.
                         </InsightBox>
-                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: A worked example: a three-person team's monthly Vercel bill">
                             <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                                 <thead className="bg-stone-100 text-charcoal">
                                     <tr><th className="p-4">Line</th><th className="p-4">How it is worked out</th><th className="p-4">Monthly</th></tr>
@@ -597,7 +597,7 @@ export default function NextjsHostingZeroCostPage() {
                             build&apos;s time is rounded up to the next whole minute{" ("}<a href="https://vercel.com/docs/builds/managing-builds" target="_blank" rel="nofollow noopener noreferrer" className="text-cognac hover:underline font-medium">Vercel&apos;s build docs</a>,
                             read on 9 December 2026). One minute of build time therefore costs:
                         </BlogText>
-                        <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Table: What we actually pay for Vercel Pro">
                             <table className="w-full border-collapse text-sm min-w-[480px] responsive-stack-table">
                                 <thead>
                                     <tr className="bg-stone-100">

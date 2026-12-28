@@ -36,10 +36,10 @@ export default function Breadcrumb({ items, schemaId }: BreadcrumbProps) {
       />
 
       {/* Visual Breadcrumb */}
-      <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm mb-6">
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm mb-6">
         {items.map((item, index) => (
           <div key={item.href ?? index} className="flex items-center gap-2">
-            {index > 0 && <ChevronRight aria-hidden="true" className="w-4 h-4 text-stone-600" />}
+            {index > 0 && <ChevronRight aria-hidden="true" className="w-4 h-4 shrink-0 text-stone-600" />}
             {index === items.length - 1 ? (
               <span className="text-charcoal font-semibold">{item.label}</span>
             ) : (

@@ -145,7 +145,7 @@ export default function WebsiteQuoteCheckPage() {
           <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-700">
             The price is only half of a quote. The other half is what the seller promises in writing. We read every listing and counted how many promise these four things.
           </p>
-          <div className="mt-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+          <div className="mt-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: what Upwork and Fiverr sellers promise in writing">
             <table className="w-full text-left">
               <thead>
                 <tr className="border-b border-stone-300 text-sm">

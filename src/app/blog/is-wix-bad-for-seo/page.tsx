@@ -229,7 +229,7 @@ export default function IsWixBadForSEOPage() {
                             list of Wix SEO problems worth knowing about.
                         </BlogText>
                     </div>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What can you control for SEO on Wix?">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
@@ -471,7 +471,7 @@ export default function IsWixBadForSEOPage() {
                             for SEO&rdquo; on its own isn&apos;t a reason, because the evidence above doesn&apos;t support it.
                         </BlogText>
                     </div>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: When is leaving Wix worth it for SEO?">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>

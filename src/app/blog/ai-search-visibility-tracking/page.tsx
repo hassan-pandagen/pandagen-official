@@ -166,7 +166,7 @@ export default function AiSearchVisibilityTracking() {
                     <BlogText>
                         With three assistants that gives you 45 answers and a simple count, such as &quot;named in 6 of 45&quot;. Call it your own test. If the three tries disagree, that&apos;s normal: treat a name that turns up once as a maybe and one that turns up every time as a yes. It isn&apos;t a market share, and it won&apos;t match what every customer sees.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Check it this week, free">
                         <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Date</th><th scope="col" className="p-4">Question</th><th scope="col" className="p-4">Assistant</th><th scope="col" className="p-4">Named?</th><th scope="col" className="p-4">Linked?</th><th scope="col" className="p-4">Correct?</th><th scope="col" className="p-4">Who else?</th></tr>
@@ -197,7 +197,7 @@ export default function AiSearchVisibilityTracking() {
                     <BlogText>
                         Track four things separately, once a month: links to your pages, mentions of your name, visits, and enquiries or sales. They answer different questions, so don&apos;t add them up.
                     </BlogText>
-                    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Table: How can a business measure its AI search visibility?">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left font-semibold">Four measures for a business AI visibility scorecard</caption>
                             <thead className="border-b-2 border-stone-300">
@@ -224,7 +224,7 @@ export default function AiSearchVisibilityTracking() {
                     <BlogText>
                         Bing Webmaster Tools (Microsoft&apos;s free site report) shows citations in Copilot and Bing&apos;s AI summaries. Search Console (Google&apos;s free site report) counts AI Overviews and AI Mode, its chat-style search, inside your normal totals. Google Analytics shows visits from AI sites. None of them shows what the answer said about you.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What do the free reports cover?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Report</th><th scope="col" className="p-4">Covers</th><th scope="col" className="p-4">Doesn&apos;t tell you</th></tr>
@@ -247,7 +247,7 @@ export default function AiSearchVisibilityTracking() {
                     <BlogText>
                         One page held 54.1% of our site&apos;s AI impressions: 3,627 of 6,700. We exported Google&apos;s separate AI report on August 19, 2026, covering 77 pages from May 18 to August 13. This is one site in one line of work, so compare the pattern with yours, not the numbers.
                     </BlogText>
-                    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Table: What our own 77 pages showed">
                         <table className="w-full border-collapse text-left text-sm">
                             <caption className="mb-3 text-left text-sm text-stone-500">
                                 AI impressions by URL group. The top page alone produced more than half of the site&apos;s
@@ -274,7 +274,7 @@ export default function AiSearchVisibilityTracking() {
                         <li><strong>It stayed that way.</strong> Ten days later, a second export over a slightly different period had 92 pages, and the top page&apos;s share was 57.8%.</li>
                     </ul>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Some pages were seen by AI and almost never clicked</h3>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Some pages were seen by AI and almost never clicked">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Page</th><th scope="col" className="p-4">AI impressions</th><th scope="col" className="p-4">Ordinary clicks</th></tr>

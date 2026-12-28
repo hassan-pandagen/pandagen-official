@@ -152,7 +152,7 @@ export default function BuildVsBuySoftware2026Page() {
                     <BlogText>
                         Over three years, ten people cost $10,692 on HighLevel, $33,900 on HubSpot Professional and $36,000 on Salesforce Pro Suite. A custom CRM that costs $10,000 to build comes to $28,000 with our care plan.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What does each one cost for ten people?">
                         <table className="w-full min-w-[40rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">Each month</th><th scope="col" className="p-4">One-time cost</th><th scope="col" className="p-4">Over three years</th></tr>
@@ -243,7 +243,7 @@ export default function BuildVsBuySoftware2026Page() {
                     <BlogText>
                         Put your own quotes into this sum. The example uses HubSpot for ten people against a $10,000 build.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How do you work out your own numbers?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Line</th><th scope="col" className="p-4">Example</th></tr>
@@ -306,7 +306,7 @@ export default function BuildVsBuySoftware2026Page() {
                     <BlogText>
                         We read what six vendors&apos; own help pages say you can take with you, on December 23, 2026:
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How do you check you can leave a tool?">
                         <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">CRM</th><th scope="col" className="p-4">Contacts and deals</th><th scope="col" className="p-4">Notes</th><th scope="col" className="p-4">Files</th><th scope="col" className="p-4">Automations</th></tr>

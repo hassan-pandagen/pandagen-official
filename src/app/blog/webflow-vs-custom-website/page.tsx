@@ -175,7 +175,7 @@ export default function WebflowVsCustomWebsitePage() {
                         <Link href="/blog/squarespace-vs-custom-website" className="text-cognac hover:underline">Squarespace vs custom website comparison</Link>{" "}
                         uses the same table for Squarespace.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Webflow vs a custom website: the dealbreakers">
                         <table className="w-full min-w-[760px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">What to check</th><th className="p-4">Webflow</th><th className="p-4">Custom website</th></tr>
@@ -287,7 +287,7 @@ export default function WebflowVsCustomWebsitePage() {
                         These are Webflow&apos;s published list prices in US dollars, per site, plus tax, read from
                         webflow.com/pricing on December 17, 2026:
                     </BlogText>
-                    <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: What does Webflow cost over three years?">
                         <table className="w-full border-collapse text-left text-sm">
                             <thead>
                                 <tr className="border-b border-stone-300">
@@ -390,7 +390,7 @@ export default function WebflowVsCustomWebsitePage() {
                             business case.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Who should stay on Webflow">
                         <table className="w-full min-w-[900px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Business profile</th><th className="p-4">Technical capacity</th><th className="p-4">Content operation</th><th className="p-4">Usually points to</th></tr>

@@ -760,7 +760,6 @@ export default function AskAssistant() {
         }}
         className={`${ui.launcher} ${launcherSeen || open ? "" : ui.nudge}`}
         style={{ display: open ? "none" : undefined }}
-        aria-controls="panda-assistant-panel"
       >
         <AssistantIcon />
         <span className={ui.launcherLabel}>{unread ? "Hassan replied" : "Panda Assistant"}</span>

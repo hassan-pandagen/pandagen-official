@@ -195,7 +195,7 @@ export default function CoreWebVitalsExplainedPage() {
                     </BlogText>
 
                     <BlogHeader id="metrics">What do LCP, INP and CLS mean?</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What do LCP, INP and CLS mean?">
                         <table className="w-full min-w-[41rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Measurement</th><th scope="col" className="p-4">In plain words</th><th scope="col" className="p-4">Good</th><th scope="col" className="p-4">Poor</th><th scope="col" className="p-4">Common causes</th><th scope="col" className="p-4">First thing to try</th></tr>
@@ -222,7 +222,7 @@ export default function CoreWebVitalsExplainedPage() {
                     <BlogText>
                         Far apart. In December 2026 we tested the home pages of 42 live Shopify stores on the Dawn and Horizon themes, three times each on mobile. Google had real-visitor data for 26 of them, and 20 of those 26 missed the 2.5-second mark for main content in the lab but met it with real visitors.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How far apart can they be? We checked 26 stores">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Main content within 2.5 seconds?</th><th scope="col" className="p-4">Stores</th></tr>
@@ -250,7 +250,7 @@ export default function CoreWebVitalsExplainedPage() {
                     <BlogText>
                         Usually because the report covers the last 28 days, so older slow visits still count. If you&apos;ve waited that long, check the rest of this list.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: You fixed it and it still fails. Why?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Check</th><th scope="col" className="p-4">What to do</th></tr>

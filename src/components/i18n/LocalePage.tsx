@@ -921,7 +921,7 @@ export function LocaleFooter({
           <h2 className="mb-5 border-b border-stone-300 pb-3 text-xs font-bold uppercase tracking-widest text-charcoal">
             {dict.common.languageLabel}
           </h2>
-          <LocaleSwitcher label={dict.common.languageLabel} className="text-sm" />
+          <LocaleSwitcher label={`${dict.common.languageLabel} (${locale === "fr" ? "pied de page" : "Fußzeile"})`} className="text-sm" />
           <p className="mt-5 text-sm leading-relaxed text-stone-600">{dict.common.englishSourceNote}</p>
           <Link
             href={routes[page].en}

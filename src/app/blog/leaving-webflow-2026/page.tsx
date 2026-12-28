@@ -379,7 +379,7 @@ export default function LeavingWebflow2026Page() {
                         </BlogText>
 
                         <p className="md:hidden text-xs font-bold text-cognac mt-4 mb-2 swipe-hint">Scroll horizontally to compare</p>
-                        <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Table: Is Webflow too expensive for your site?">
                             <table className="w-full min-w-[620px] border-collapse text-left responsive-stack-table">
                                 <thead>
                                     <tr className="border-b-2 border-stone-300">
@@ -500,7 +500,7 @@ export default function LeavingWebflow2026Page() {
                         <BlogText>
                             We counted Webflow&apos;s <a href="https://status.webflow.com/history" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">status history</a> on December 11, 2026. In the 12 months from December 11, 2025 it logged 41 incidents. 14 of them affected hosted sites, and Webflow rated 5 of those 14 &quot;major&quot;, its second-highest impact level after &quot;critical&quot;. Most incidents were fixed within a few hours (the median across all 41 was 1.9 hours), but the April 14 outage on hosted sites ran for 15.9 hours. A further 5 incidents delayed form notification emails, and two of them, both rated critical, lasted 24.9 hours in February and 40.3 hours in September. Most incidents say &quot;some hosted sites&quot;, so not every site went down each time. The count and script are in our <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/webflow-status-2026-12" target="_blank" rel="noopener noreferrer" className="text-cognac underline underline-offset-2">public dataset</a>.
                         </BlogText>
-                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Webflow's status history over a year">
                             <table className="w-full border-collapse text-left text-sm">
                                 <caption className="px-3 pt-3 text-left text-xs text-stone-500">Webflow status history, December 11, 2025 to December 11, 2026 (counted December 11, 2026)</caption>
                                 <tbody className="divide-y divide-stone-200 text-stone-700">
@@ -560,7 +560,7 @@ export default function LeavingWebflow2026Page() {
                         </BlogText>
 
                         <p className="md:hidden text-xs font-bold text-cognac mt-4 mb-2 swipe-hint">Scroll horizontally to compare</p>
-                        <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Table: Webflow alternatives: where to move next">
                             <table className="w-full min-w-[620px] border-collapse text-left responsive-stack-table">
                                 <thead>
                                     <tr className="border-b-2 border-stone-300">

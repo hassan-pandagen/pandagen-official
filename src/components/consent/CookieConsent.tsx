@@ -19,14 +19,17 @@ const defaultChoices: DraftChoices = {
   functional: false,
 };
 
-// The node the banner renders into: the first child of <body>. Created once, on
-// the client only; the server snapshot is null, so the server HTML is unchanged.
+// The node the banner renders into: right after the skip link, so a keyboard reaches
+// "Skip to main content" first and the cookie choices second. Created once, on the
+// client only; the server snapshot is null, so the server HTML is unchanged.
 let bannerHostNode: HTMLElement | null = null;
 function getBannerHost() {
   if (!bannerHostNode || !bannerHostNode.isConnected) {
     bannerHostNode = document.createElement("div");
     bannerHostNode.dataset.cookieBannerHost = "";
-    document.body.prepend(bannerHostNode);
+    const skipLink = document.querySelector('body > a[href="#main-content"]');
+    if (skipLink) skipLink.after(bannerHostNode);
+    else document.body.prepend(bannerHostNode);
   }
   return bannerHostNode;
 }

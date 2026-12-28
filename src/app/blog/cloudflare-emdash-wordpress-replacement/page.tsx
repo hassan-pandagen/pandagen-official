@@ -259,10 +259,10 @@ export default function CloudflareEmDashPage() {
                     </ul>
 
                     <BlogHeader id="emdash-vs-wordpress">EmDash vs WordPress</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: EmDash vs WordPress">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th scope="col" className="p-4"></th><th scope="col" className="p-4">WordPress</th><th scope="col" className="p-4">EmDash</th></tr>
+                                <tr><td className="p-4"></td><th scope="col" className="p-4">WordPress</th><th scope="col" className="p-4">EmDash</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Changing the design</th><td className="p-4 align-top">Themes and page builders you can buy and switch</td><td className="p-4 align-top">A developer edits the Astro project</td></tr>
@@ -285,7 +285,7 @@ export default function CloudflareEmDashPage() {
                     <BlogText>
                         The software is free. You pay for hosting and for the developer who builds and looks after the site. Workers is Cloudflare&apos;s hosting, and a sandboxed plugin is one that runs with limited access.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What does EmDash cost?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Cost</th><th scope="col" className="p-4">What you pay</th></tr>
@@ -345,7 +345,7 @@ export default function CloudflareEmDashPage() {
                             </BlogText>
                         </div>
 
-                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Migrating from WordPress to EmDash: what we lost in a test">
                             <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                                 <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
                                     WordPress theme test data converted with <code>emdash import wordpress</code> (EmDash 1.7.1), December 8, 2026.
@@ -364,7 +364,7 @@ export default function CloudflareEmDashPage() {
                                     <tr><td className="p-3 font-bold">Password-protected post</td><td className="p-3">1</td><td className="p-3">Became a draft; EmDash has no per-post passwords</td></tr>
                                     <tr><td className="p-3 font-bold">Sticky post</td><td className="p-3">1</td><td className="p-3">No longer marked sticky</td></tr>
                                     <tr><td className="p-3 font-bold">Content blocks</td><td className="p-3">1,022</td><td className="p-3">936 as EmDash blocks, 86 left as plain code (HTML) that someone must check by hand</td></tr>
-                                    <tr><td className="p-3 font-bold">Links and images pointing at the old WordPress address</td><td className="p-3"></td><td className="p-3">193 left in the content</td></tr>
+                                    <tr><td className="p-3 font-bold">Links and images pointing at the old WordPress address</td><td className="p-3">Not counted</td><td className="p-3">193 left in the content</td></tr>
                                 </tbody>
                             </table>
                         </div>
@@ -420,7 +420,7 @@ export default function CloudflareEmDashPage() {
                         No. It was announced on 1 April 2026, and <a href="https://emdashcms.com/blog/emdash-1-0" target="_blank" rel="noopener noreferrer" className="text-cognac underline">the team&apos;s own 1.0 post</a> says a lot of people thought it wasn&apos;t real. It has had eight more feature releases since 1.0 (1.1 to 1.8). The table shows how it&apos;s growing. Downloads include automatic installs, so they don&apos;t tell you how many businesses use it.
                     </BlogText>
 
-                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Is EmDash an April Fools joke?">
                             <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                                 <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
                                     EmDash tracker. Repository figures are for emdash-cms/emdash (MIT licence); open issues include pull requests.

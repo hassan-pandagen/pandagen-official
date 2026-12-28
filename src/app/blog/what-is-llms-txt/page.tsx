@@ -198,7 +198,7 @@ export default function WhatIsLlmsTxtPage() {
                         describes four parts: an H1 with your name (the only required one), a blockquote summary, any
                         optional detail, then H2 sections containing annotated links. This is a complete, valid file:
                     </BlogText>
-                    <pre className="my-6 overflow-x-auto rounded-xl border border-stone-200 bg-stone-50 p-5 text-sm leading-relaxed text-stone-700" tabIndex={0} aria-label="Example llms.txt file"><code>{`# Your Business Name
+                    <pre className="my-6 overflow-x-auto rounded-xl border border-stone-200 bg-stone-50 p-5 text-sm leading-relaxed text-stone-700" tabIndex={0} role="region" aria-label="Example llms.txt file"><code>{`# Your Business Name
 
 > One paragraph: what you do, who it's for and where you work.
 

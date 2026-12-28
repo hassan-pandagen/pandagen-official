@@ -191,7 +191,7 @@ export default function AEOPlaybookPage() {
 
 
                     <BlogHeader id="the-10-tactics">The eleven steps at a glance</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: The eleven steps at a glance">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Step</th><th scope="col" className="p-4">What to do</th><th scope="col" className="p-4">Who does it</th></tr>
@@ -224,10 +224,10 @@ export default function AEOPlaybookPage() {
                     <BlogText>
                         They share most of the work. <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google says</a> the usual search basics still apply to its AI features, and meeting them doesn&apos;t guarantee you&apos;ll appear.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: AEO and SEO: what's the difference?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th scope="col" className="p-4"></th><th scope="col" className="p-4">SEO</th><th scope="col" className="p-4">AEO</th></tr>
+                                <tr><td className="p-4"></td><th scope="col" className="p-4">SEO</th><th scope="col" className="p-4">AEO</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Goal</th><td className="p-4 align-top">A place in search results</td><td className="p-4 align-top">Being linked as a source (a citation) or named (a mention) in an AI answer</td></tr>

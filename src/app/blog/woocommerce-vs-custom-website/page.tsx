@@ -171,7 +171,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                         These are WooCommerce defaults worth checking before you blame the platform. Each one is read
                         from WooCommerce&apos;s own code or docs, with the date we checked it.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: WooCommerce vs a custom website: the dealbreakers">
                         <table className="w-full min-w-[760px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">What to check</th><th className="p-4">WooCommerce default</th><th className="p-4">Custom website</th></tr>
@@ -221,7 +221,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                     <BlogText>
                         Start with the workflows your store must support. A large catalog or a long plugin list alone does not justify a rebuild. Find the task that fails, measure its business cost, and compare fixing it with replacing it.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Four questions that decide this">
                         <table className="w-full min-w-[760px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">What to look at</th><th className="p-4">Staying is probably right</th><th className="p-4">A custom build starts to earn its place</th></tr>
@@ -272,7 +272,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                             Compare these three on what each one asks of your team, because on raw capability they converge and the table stops telling you anything. WooCommerce keeps editing, features and operations in one place. Headless splits the storefront off and leaves the back office where it is. Custom commerce moves every one of those decisions onto whoever builds and runs it.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Requirements-led comparison">
                         <table className="w-full min-w-[1050px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Area</th><th className="p-4">WooCommerce</th><th className="p-4">Headless WooCommerce</th><th className="p-4">Custom commerce</th></tr>

@@ -220,7 +220,7 @@ export default function ShopifyPlusStillSlowPage() {
                     </BlogText>
 
                     <BlogHeader>What to check after apps</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What to check after apps">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Area</th><th scope="col" className="p-4">What to look for</th><th scope="col" className="p-4">Usual fix</th></tr>

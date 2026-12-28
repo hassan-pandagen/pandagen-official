@@ -168,7 +168,7 @@ export default function AiReferralRevenuePage() {
                         Normal Google search brought {usd(row("Google").revenueUsd)} from {row("Google").orders} orders. All AI assistants brought{" "}
                         {usd(aiRevenue)} from {aiOrders} orders. Revenue here means sales before costs, not profit. The table shows the ten largest sources, with the rest added up in one row.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: revenue by source">
                         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
                             <caption className="sr-only">
                                 Orders and revenue by where customers came from, {window_.label}
@@ -232,7 +232,7 @@ export default function AiReferralRevenuePage() {
                         took investment. Each order&apos;s source comes from the same two inputs as above: the site the visitor came from, and
                         the customer&apos;s answer to &ldquo;How did you find us?&rdquo;.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Month by month since the study">
                         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
                             <caption className="sr-only">
                                 Revenue attributed to AI assistants by month, as recorded on {monthly.recordedOnLabel}
@@ -275,7 +275,7 @@ export default function AiReferralRevenuePage() {
                         assistants appear separately, including Google AI Overview, which analytics
                         often can&apos;t tell apart from ordinary Google results.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What each AI assistant produced">
                         <table className="w-full min-w-[30rem] border-collapse text-left text-sm">
                             <caption className="sr-only">Orders, revenue and average order value by AI assistant</caption>
                             <thead className="bg-stone-100 text-charcoal">

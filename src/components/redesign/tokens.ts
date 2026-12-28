@@ -7,7 +7,8 @@
 //
 //   ink on paper            14.41   charcoal is the ink
 //   body on paper            ~11
-//   quiet on paper            5.58   and 4.99 on the shader's darkest (#E0DDD6)
+//   quiet on paper            5.58   not over the homepage background, which gets darker
+//                                    on phones (4.17 there): HomeDesign has its own tone
 //   accentText on paper       7.78   links; cognac itself fell to 4.19 on shadow
 //   white on accent           6.09   cognac is fine as a fill
 //   onDark on dark           14.41

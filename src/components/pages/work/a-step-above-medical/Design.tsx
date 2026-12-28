@@ -254,7 +254,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
         <div className={`${styles.container} ${styles.adsGrid}`}>
           <div>
             <SectionHeading number="03" label="Measuring paid bookings" id="asam-ads-title">How we fixed the Google Ads tracking</SectionHeading>
-            <div className={styles.trackingChange} aria-label="The change in conversion tracking">
+            <div className={styles.trackingChange} role="group" aria-label="The change in conversion tracking">
               <p><span>Before</span>Homepage views</p>
               <ArrowDown size={22} strokeWidth={1.5} aria-hidden="true" />
               <p><span>Now</span>Paid registrations</p>

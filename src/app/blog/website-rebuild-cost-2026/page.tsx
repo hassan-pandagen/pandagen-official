@@ -188,7 +188,7 @@ export default function WebsiteRebuildCostPage() {
                         publish a market-wide range, because one band would average brochure sites, stores and
                         regulated systems together. Write the scope first, then ask two or three providers to quote it.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How much does a website rebuild cost in 2026?">
                         <table className="w-full min-w-[860px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Price</th><th className="p-4">Potential fit</th></tr>
@@ -298,7 +298,7 @@ export default function WebsiteRebuildCostPage() {
                     <BlogText>
                         If only the first is true, that is a migration. If both are true, that is a rebuild. If neither is true and only the look has gone stale, that is a redesign, and it usually costs less because the platform stays.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Rebuild vs redesign vs migration">
                         <table className="w-full min-w-[880px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Project</th><th className="p-4">What changes</th><th className="p-4">What usually stays</th></tr>
@@ -317,10 +317,10 @@ export default function WebsiteRebuildCostPage() {
                         <Link href="/blog/website-migration-cost-2026" className={linkClass}>website migration cost guide</Link>.
                     </BlogText>
                     <h3 className="mt-8 text-xl font-bold text-charcoal">Answer the two questions, then read your cell</h3>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Answer the two questions, then read your cell">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th className="p-4"></th><th className="p-4">The structure still fits the business</th><th className="p-4">The business has outgrown the structure</th></tr>
+                                <tr><td className="p-4"></td><th className="p-4">The structure still fits the business</th><th className="p-4">The business has outgrown the structure</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-4 font-bold">The platform is the problem</td><td className="p-4">Migration: move it and keep it recognizable</td><td className="p-4">Rebuild: new platform, new structure, new design</td></tr>
@@ -537,7 +537,7 @@ export default function WebsiteRebuildCostPage() {
                         shows the format.
                     </BlogText>
                     <h3 className="mt-8 text-xl font-bold text-charcoal">A phased plan, with what each phase must produce</h3>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: A phased plan, with what each phase must produce">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Phase</th><th className="p-4">What happens</th><th className="p-4">Evidence before the next phase starts</th></tr>

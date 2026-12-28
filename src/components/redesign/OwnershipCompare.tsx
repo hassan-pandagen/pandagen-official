@@ -70,7 +70,7 @@ export default function OwnershipCompare({
     </FadeIn>
 
 
-    {content && <div className={o.answers} aria-label="Questions about ownership and moving your website">
+    {content && <div className={o.answers} role="group" aria-label="Questions about ownership and moving your website">
       {content.answers.map(({ q, a, sources }, index) => <article key={q} id={`ownership-${serviceSlug}-${index + 1}`} className={o.answer}>
         <h3>{q}</h3><p>{a}</p>
         <div className={o.sources}>{sources.map(source => <SourceLink key={source.href} href={source.href} label={source.label} context={q} />)}</div>

@@ -240,7 +240,7 @@ export default function DiviThemeSlowPage() {
                             some switched off, so check each one before you buy a plugin.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Divi performance settings: where they are and what to check">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
@@ -389,7 +389,7 @@ export default function DiviThemeSlowPage() {
                         image, then scripts, then layout shift. Each one needs a different fix. Fix the row that
                         fails, retest, then move to the next one.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Read your PageSpeed report in this order">
                         <table className="w-full min-w-[700px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
@@ -426,7 +426,7 @@ export default function DiviThemeSlowPage() {
                             Divi 4. Only four sites ran Divi 5, so this sample can&apos;t compare the versions.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What 37 live Divi sites showed">
                         <table className="w-full min-w-[560px] border-collapse text-left text-sm">
                             <caption className="sr-only">PageSpeed Insights results for 37 live Divi home pages, mobile lab test, December 15, 2026</caption>
                             <thead className="bg-stone-100 text-charcoal">

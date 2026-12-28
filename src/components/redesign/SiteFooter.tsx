@@ -58,9 +58,9 @@ const resources = [
 
 function Heading({ children }: { children: ReactNode }) {
   return (
-    <h3 className="mb-5 text-[12px] uppercase tracking-[0.14em]" style={{ fontFamily: MONO, color: T.onDarkQuiet }}>
+    <h2 className="mb-5 text-[12px] uppercase tracking-[0.14em]" style={{ fontFamily: MONO, color: T.onDarkQuiet }}>
       {children}
-    </h3>
+    </h2>
   );
 }
 

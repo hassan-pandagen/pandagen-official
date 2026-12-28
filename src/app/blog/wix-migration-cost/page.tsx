@@ -224,7 +224,7 @@ export default function WixMigrationCostPage() {
                         because Wix doesn&apos;t export posts and we copy them by hand. These are our own prices, fixed in
                         writing before we start, not a market average.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: How much does a Wix migration cost?">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
@@ -255,7 +255,7 @@ export default function WixMigrationCostPage() {
                         the page layouts or the settings you entered page by page. Those stay inside Wix, in a format
                         only Wix reads, and somebody rebuilds them on the new site.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: What can you export from Wix?">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
@@ -287,7 +287,7 @@ export default function WixMigrationCostPage() {
                         export lists as files. Site members and blog posts don&apos;t export to other platforms, so
                         plan those two first. Checked in Wix&apos;s help center on December 1, 2026:
                     </BlogText>
-                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: What happens to Wix Bookings, Stores, Members, Events, Forms and Blog">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
@@ -339,7 +339,7 @@ export default function WixMigrationCostPage() {
                         leave yet, start with{" "}
                         <Link href="/blog/wix-vs-custom-website" className={inlineLinkClass}>Wix vs a custom website</Link>.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: The four ways to move off Wix">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
@@ -400,7 +400,7 @@ export default function WixMigrationCostPage() {
                         A redirect map is a three-column list. The rows below are examples of the pattern; your own
                         list comes from your site:
                     </BlogText>
-                    <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: How to keep your Google rankings when you leave Wix">
                         <table className="w-full min-w-[560px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>

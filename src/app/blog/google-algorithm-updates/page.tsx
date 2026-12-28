@@ -256,7 +256,7 @@ export default function GoogleAlgorithmUpdatesPage() {
                     <BlogText>
                         Compare one week before the update started with one week after it finished, in Search Console&apos;s Performance report. <a href="https://developers.google.com/search/docs/appearance/core-updates" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Google&apos;s core update guidance</a> recommends the same method. If your business is seasonal, compare with the same weeks last year too.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How to tell whether an update hit you">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">What you see</th><th scope="col" className="p-4">What it suggests</th><th scope="col" className="p-4">Look at next</th></tr>
@@ -305,7 +305,7 @@ export default function GoogleAlgorithmUpdatesPage() {
                     <BlogText>
                         Google has confirmed {UPDATE_STATS.total} ranking updates since {REGISTER_START}, not counting two ranking issues, which are faults it later fixed. The names, dates and rollout times are Google&apos;s. Its dashboard history starts in {REGISTER_START}, so earlier updates aren&apos;t here. We last checked the list on {REGISTER_UPDATED}.
                     </BlogText>
-                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: every confirmed Google update since 2021">
                             <table className="w-full min-w-[34rem] border-collapse text-sm">
                                 <caption className="sr-only">
                                     Confirmed Google Search ranking updates from {REGISTER_START} onward, with rollout start dates and durations, as recorded on the Google Search Status Dashboard.
@@ -321,7 +321,7 @@ export default function GoogleAlgorithmUpdatesPage() {
                                 {years.map(year => (
                                     <tbody key={year}>
                                         <tr>
-                                            <th scope="colgroup" colSpan={4} className="bg-stone-50 px-4 py-2 text-left font-bold text-charcoal">
+                                            <th scope="rowgroup" colSpan={4} className="bg-stone-50 px-4 py-2 text-left font-bold text-charcoal">
                                                 {year}
                                             </th>
                                         </tr>

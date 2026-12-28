@@ -547,6 +547,13 @@
   }
 }
 
+/* The three columns are a few pixels too wide for the narrowest phones with unbroken dates. */
+@media (max-width: 22.4375rem) {
+  .table time {
+    white-space: normal;
+  }
+}
+
 @media (max-width: 40rem) {
   .hero {
     padding-top: 2.5rem;

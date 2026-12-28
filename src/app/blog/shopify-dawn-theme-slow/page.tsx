@@ -291,7 +291,7 @@ export default function ShopifyDawnThemeSlowPage() {
                             gaps don&apos;t separate the themes. Treat these results as directional, not a ranking.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Is Horizon faster than Dawn? What we measured on 42 live stores">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Our sample, December 2026: median across stores, mobile</th><th className="p-4">Dawn (29 stores)</th><th className="p-4">Horizon (13 stores)</th></tr>
@@ -351,7 +351,7 @@ export default function ShopifyDawnThemeSlowPage() {
                         than expected.
                     </BlogText>
 
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What is actually in the page, and who owns it">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Layer</th><th className="p-4">Who controls it</th><th className="p-4">What to do about it</th></tr>
@@ -504,7 +504,7 @@ export default function ShopifyDawnThemeSlowPage() {
                         doing. That last guardrail is the strictest: measure what changed, and do not convert it into a
                         causal revenue claim you cannot support.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: how to check that a fix worked">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Layer</th><th className="p-4">Before and after</th><th className="p-4">Guardrail</th></tr>
@@ -526,7 +526,7 @@ export default function ShopifyDawnThemeSlowPage() {
                     </BlogText>
 
                     <p className="mb-2 mt-4 text-xs font-bold text-cognac md:hidden">Swipe to see more</p>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What moves the number, and what only feels like it does">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Action</th><th className="p-4">Worth doing</th><th className="p-4">How to verify on your store</th></tr>

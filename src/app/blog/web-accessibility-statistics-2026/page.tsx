@@ -171,7 +171,7 @@ export default function WebAccessibilityStatistics2026Page() {
 
 
                     <BlogHeader id="key-statistics">Key accessibility statistics for 2026</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Key accessibility statistics for 2026">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Statistic</th><th scope="col" className="p-4">Figure</th><th scope="col" className="p-4">Sample and date</th></tr>
@@ -222,7 +222,7 @@ export default function WebAccessibilityStatistics2026Page() {
                     <BlogText>
                         Of the six platforms we list, Squarespace and Wix home pages had the fewest detected errors and Shopify had the most. Don&apos;t switch platform because of this table. It shows averages for different groups of sites, and it doesn&apos;t prove the platform caused the errors.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Which website platforms have the fewest errors?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Platform</th><th scope="col" className="p-4">Average detected errors</th><th scope="col" className="p-4">Home pages sampled</th></tr>
@@ -266,7 +266,7 @@ export default function WebAccessibilityStatistics2026Page() {
                     <BlogText>
                         We scan our own website with the same tool. A few shared styles caused most of the problems in August.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What we found on our own site">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Scan in 2026</th><th scope="col" className="p-4">Pages with problems</th><th scope="col" className="p-4">Problems</th><th scope="col" className="p-4">Main causes</th></tr>

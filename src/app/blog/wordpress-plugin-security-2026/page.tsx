@@ -181,7 +181,7 @@ export default function WordPressPluginSecurity2026Page() {
                     <BlogText>
                         Check these four first, because each had a serious flaw or a poisoned download in 2026. A plugin is an add-on that gives your site a feature, such as forms or SEO, and each one has its own author and updates.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Am I affected?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">If you use</th><th scope="col" className="p-4">Do this</th></tr>
@@ -227,7 +227,7 @@ export default function WordPressPluginSecurity2026Page() {
                     <BlogText>
                         About three in ten run an old WordPress version, and about three in ten run a PHP version that no longer gets security fixes. On 22 December 2026 we pulled the version figures WordPress.org publishes for the sites that report to it. Two weeks after WordPress 7.2 came out, half the sites were already on it, but 30.7% still ran a version older than 7.1.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How many WordPress sites are behind on updates?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">What the site runs</th><th scope="col" className="p-4">Share of WordPress sites</th></tr>
@@ -267,7 +267,7 @@ export default function WordPressPluginSecurity2026Page() {
                         Attacks began 0 to 24 days after the fix or the public warning in the five 2026 incidents with a reported attack date, and four of the five began within six days. Jump to one: <a href="#wp-rocket" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WP Rocket</a>, <a href="#patch-available-not-applied" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Super Forms and Elementor Pro</a>, <a href="#rank-math-pro" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">Rank Math PRO</a>, <a href="#what-happened" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the miniOrange login plugin</a> or <a href="#php2shell" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">PHP itself</a>.
                     </BlogText>
 
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: 2026 WordPress incidents and how long sites had to patch">
                         <table className="w-full min-w-[860px] border-collapse text-left text-sm">
                             <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
                                 Dates from each vendor&apos;s advisory or changelog, the CVE record on NVD and the security firms&apos;

@@ -213,7 +213,7 @@ export default function WordPressVsCustomCostPage() {
                         We use three years as a planning window so the upfront build and recurring work appear together. Use a longer or shorter window if that matches your contracts. Every input needs a source for each option and the same accounting rule; label estimates where no quote or invoice exists.
                     </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: The three-year model">
                         <table className="w-full min-w-[1080px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Input</th><th className="p-4">WordPress source</th><th className="p-4">Custom source</th><th className="p-4">Model rule</th></tr>
@@ -265,7 +265,7 @@ export default function WordPressVsCustomCostPage() {
                     </BlogText>
 
                     <p className="mb-2 mt-6 font-bold text-charcoal">Cost lines people forget</p>
-                    <div className="my-4 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-4 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How much does WordPress maintenance cost?">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Line</th><th className="p-4">Who pays</th><th className="p-4">What to check</th></tr>
@@ -335,7 +335,7 @@ export default function WordPressVsCustomCostPage() {
                             email, search or monitoring services; add those if your build uses them. A 15-page site sits
                             inside our Growth tier (8 to 20 pages).
                         </BlogText>
-                        <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: A worked three-year model, with the numbers filled in">
                             <table className="w-full min-w-[34rem] border-collapse text-sm">
                                 <caption className="sr-only">
                                     Illustrative three-year cost model for a 15-page marketing site: managed WordPress

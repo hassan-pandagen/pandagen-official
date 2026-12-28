@@ -177,7 +177,7 @@ export default function WordPressAiSecurityRiskPage() {
                     <BlogText>
                         The risk grows with what the AI is allowed to do. A chatbot that only answers questions can say something wrong. An AI that can edit posts, read orders or manage users can do real damage if someone tricks it or steals its access.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How risky is the AI you've connected?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">What the AI can do</th><th scope="col" className="p-4">Main risk</th><th scope="col" className="p-4">What to set up</th></tr>
@@ -214,7 +214,7 @@ export default function WordPressAiSecurityRiskPage() {
                     <BlogText>
                         Researchers published 16 security flaws in AI Engine between 9 October and 10 December 2026. Version 3.9.9 or later fixes all 16. The plugin had more than 90,000 active installs on 23 December. The current version on 23 December was 4.0.4.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: AI Engine security flaws in 2026">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Type of flaw</th><th scope="col" className="p-4">How many</th></tr>
@@ -239,7 +239,7 @@ export default function WordPressAiSecurityRiskPage() {
                     <BlogText>
                         All five are fixed in version 3.5.0 or later. If the No-Auth URL setting was on, updating isn&apos;t enough: replace the access token and check your user list too. A CVE number is the public ID of a flaw.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Older AI Engine flaws to know about">
                         <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Advisory</th><th className="p-4">Affected version</th><th className="p-4">What an attacker needed</th><th className="p-4">What to do</th></tr>

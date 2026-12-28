@@ -188,7 +188,7 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                         </BlogText>
 
                         {preview && <p className="mb-2 text-xs text-stone-500 sm:hidden">Swipe the table sideways to see every column.</p>}
-                        <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Start with the page that feels slow">
                             <table className="w-full min-w-[32rem] border-collapse text-sm">
                                 <caption className="sr-only">
                                     Which of the twelve diagnostics to start with, by current PageSpeed Insights result.

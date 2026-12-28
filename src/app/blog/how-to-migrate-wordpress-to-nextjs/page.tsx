@@ -350,7 +350,7 @@ export default function MigrateWordPressToNextJSPage() {
                                 <BlogText>
                                     Redirect decisions are a critical part of SEO preservation. Each changed URL with a relevant successor should normally receive a server-side permanent redirect. An intentionally removed URL with no useful replacement can return 404 or 410 instead of sending users to an unrelated page. Record that decision for every URL in the inventory. In <code className="bg-stone-100 px-1 py-0.5 rounded-sm text-sm">next.config.js</code>, add a redirects array:
                                 </BlogText>
-                                <div className="bg-stone-900 text-stone-100 rounded-lg p-4 my-4 text-sm font-mono overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                                <div className="bg-stone-900 text-stone-100 rounded-lg p-4 my-4 text-sm font-mono overflow-x-auto" tabIndex={0} role="region" aria-label="Code: permanent redirects in Next.js">
                                     <pre>{`async redirects() {
   return [
     {
@@ -375,7 +375,7 @@ export default function MigrateWordPressToNextJSPage() {
                                 <BlogText>
                                     Transfer every title tag, meta description, Open Graph tag, and canonical URL from WordPress (via Yoast or Rank Math) to Next.js. In the Next.js App Router, use the metadata API in each <code className="bg-stone-100 px-1 py-0.5 rounded-sm text-sm">page.tsx</code>:
                                 </BlogText>
-                                <div className="bg-stone-900 text-stone-100 rounded-lg p-4 my-4 text-sm font-mono overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                                <div className="bg-stone-900 text-stone-100 rounded-lg p-4 my-4 text-sm font-mono overflow-x-auto" tabIndex={0} role="region" aria-label="Code: page metadata in Next.js">
                                     <pre>{`export const metadata = {
   title: "Your Page Title",
   description: "Your meta description",
@@ -458,7 +458,7 @@ export default function MigrateWordPressToNextJSPage() {
                         <BlogText>
                             A WordPress to Next.js migration from us starts at {startingPrice("Starter")}, at a fixed price agreed before work starts. The price follows your page count. A small blog doesn&apos;t add to it, because posts move in bulk. A blog with hundreds of posts gets its own price, since we check every post after the move.
                         </BlogText>
-                        <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Scrollable table">
+                        <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Table: Hiring It Out: Cost, Timeline and How to Choose a Team">
                             <table className="w-full text-sm border border-stone-200 rounded-xl overflow-hidden">
                                 <thead className="bg-stone-100 text-left"><tr><th className="p-3">Site size</th><th className="p-3">Starting price and scope</th><th className="p-3">Typical delivery</th></tr></thead>
                                 <tbody>

@@ -118,7 +118,7 @@ export default function ShopifyStorefrontDemo() {
       <section className="px-6 py-8 md:px-10 md:py-12" style={{ backgroundColor: T.paperHi }} aria-labelledby="your-store">
         <div className="mx-auto max-w-[1100px] border-t pt-8" style={{ borderColor: T.rule }}>
           <h2 id="your-store" className="text-[22px] font-semibold" style={{ color: T.ink }}>What your own store adds</h2>
-          <div tabIndex={0} role="region" aria-labelledby="your-store" className="mt-5 overflow-x-auto">
+          <div tabIndex={0} role="region" aria-label="Table: what your own store adds" className="mt-5 overflow-x-auto">
             <table className="w-full min-w-[640px] border-collapse text-left text-[16px] leading-[1.55]" style={{ color: T.body }}>
               <thead><tr>{["Part", "In this demo", "On your store"].map((h) => <th key={h} scope="col" style={{ ...cell, color: T.ink }}>{h}</th>)}</tr></thead>
               <tbody>{adds.map(([part, demo, yours]) => <tr key={part}><th scope="row" style={{ ...cell, color: T.ink }}>{part}</th><td style={cell}>{demo}</td><td style={cell}>{yours}</td></tr>)}</tbody>

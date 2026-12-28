@@ -193,7 +193,7 @@ export default function WixVsCustomWebsitePage() {
                     <BlogText>
                         Each Wix row comes from Wix&apos;s own help center or developer docs, with the date we checked it.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Wix vs a custom website: the dealbreakers">
                         <table className="w-full min-w-[760px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">What to check</th><th className="p-4">Wix</th><th className="p-4">Custom website</th></tr>

@@ -71,5 +71,5 @@ export default function StackGuide({ id, children }: { id: string; children: Rea
 }
 
 export function GuideTable({ headers, rows, caption }: { headers: string[]; rows: ReactNode[][]; caption: string }) {
-  return <div className={s.tableWrap} tabIndex={0} role="region" aria-label={caption}><table><caption>{caption}</caption><thead><tr>{headers.map(h => <th key={h} scope="col">{h}</th>)}</tr></thead><tbody>{rows.map((row, i) => <tr key={i}>{row.map((cell, j) => j === 0 ? <th scope="row" key={j}>{cell}</th> : <td key={j}>{cell}</td>)}</tr>)}</tbody></table></div>;
+  return <div className={s.tableWrap} tabIndex={0} role="region" aria-label={caption}><table><caption>{caption}</caption><thead><tr>{headers.map(h => h ? <th key={h} scope="col">{h}</th> : <td key="corner" />)}</tr></thead><tbody>{rows.map((row, i) => <tr key={i}>{row.map((cell, j) => j === 0 ? <th scope="row" key={j}>{cell}</th> : <td key={j}>{cell}</td>)}</tr>)}</tbody></table></div>;
 }

@@ -228,7 +228,7 @@ export default function SquarespaceMigrationCostPage() {
                     <BlogText>
                         Five things set the price. For each one, the right-hand column shows what a quote should be based on, so you can tell a priced scope from a guess.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What sets the price of a Squarespace migration">
                         <table className="w-full min-w-[780px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Scope driver</th><th className="p-4">Questions</th><th className="p-4">Evidence</th></tr>

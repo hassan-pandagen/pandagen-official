@@ -290,7 +290,7 @@ export default function GoHighLevelVsWordPressPage() {
                             sending leads into the same HighLevel account on the other.
                         </BlogText>
                     </div>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: GoHighLevel vs WordPress, side by side">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>
@@ -437,7 +437,7 @@ export default function GoHighLevelVsWordPressPage() {
                             WordPress Standard ($10/mo) = $107/mo.&rdquo;
                         </BlogText>
                     </div>
-                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What does each option cost per month?">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>

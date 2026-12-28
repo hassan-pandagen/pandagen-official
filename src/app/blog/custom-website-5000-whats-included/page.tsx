@@ -169,7 +169,7 @@ export default function CustomWebsite5000Page() {
                     />
 
                     <BlogHeader id="tiers">What does each budget get you?</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What does each budget get you?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Budget</th><th scope="col" className="p-4">What you get from us</th><th scope="col" className="p-4">Time</th></tr>
@@ -191,7 +191,7 @@ export default function CustomWebsite5000Page() {
                     </BlogText>
 
                     <BlogHeader id="included">What&apos;s included in the $5,000?</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What's included in the $5,000?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Part</th><th scope="col" className="p-4">What we do</th></tr>
@@ -284,7 +284,7 @@ export default function CustomWebsite5000Page() {
                     <BlogText>
                         We checked what companies publish. On 23 December 2026 we read 22 pages where a web company lists its own small-business packages:
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How to compare a $5,000 quote with others">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">What the page says</th><th scope="col" className="p-4">Pages out of 22</th></tr>

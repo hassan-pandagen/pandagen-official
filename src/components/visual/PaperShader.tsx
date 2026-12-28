@@ -15,9 +15,10 @@ import { useEffect, useRef } from "react";
 // because WCAG 2.2.2 asks for a stop control on motion that runs any longer.
 //
 // Tones are bounded for legibility, re-measured 24 Sep 2026 for the grey
-// palette (see redesign/tokens.ts). The darkest tone under text, #E0DDD6, keeps
-// the small grey labels (#5E5B55) at 4.99:1 before grain. Only the far right
-// edge, where no small text sits, goes deeper (#D2CEC5). Change the palette,
+// palette (see redesign/tokens.ts). The darkest tone under text is #E0DDD6 before
+// grain. Only the far right edge, where no small text sits, goes deeper (#D2CEC5).
+// 28 Dec 2026: with the grain on top, phones reach rgb(205,203,198) behind the two
+// small price lines, so HomeDesign gives those a darker grey. Change the palette,
 // re-measure on rendered frames, not just the constants.
 //
 // Whatever sits underneath (the CSS gradient fallback) shows until the first

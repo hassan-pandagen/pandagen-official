@@ -166,7 +166,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     />
 
                     <BlogHeader id="what-moves">What stays in GoHighLevel and what moves</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What stays in GoHighLevel and what moves">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Stays in HighLevel</th><th scope="col" className="p-4">Moves to the new site</th></tr>
@@ -231,7 +231,7 @@ export default function KeepHighLevelReplaceWebsiteGuide() {
                     <BlogText>
                         Usually within seconds. On 8 December 2026 we sent test leads into our own HighLevel trial account, the way a website would. HighLevel saved a typical lead in 0.73 seconds, and the workflow created the deal in 6.8 seconds. Two of the 60-run tests each had one run that took about two minutes.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How fast does a lead reach HighLevel? We tested it">
                         <table className="w-full min-w-[820px] border-collapse text-left text-sm">
                             <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
                                 Our HighLevel trial account, 8 December 2026. Timings run from the moment our server sent the request.

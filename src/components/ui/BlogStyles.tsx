@@ -72,7 +72,8 @@ export function InsightBox({ children, variant = "info", label }: { children: Re
 
 // ─── CodeWindow ────────────────────────────────────────────────────────────────
 // Usage: <CodeWindow filename="next.config.js">{"images: { formats: ['image/avif'] }"}</CodeWindow>
-export function CodeWindow({ children, filename = "code" }: { children: string; filename?: string }) {
+// label: what a screen reader calls the box. Give one when two boxes on a page share a filename.
+export function CodeWindow({ children, filename = "code", label }: { children: string; filename?: string; label?: string }) {
   const lines = children.trim().split("\n");
   return (
     <div className="my-10 rounded-2xl overflow-hidden border border-white/20 bg-charcoal shadow-xl">
@@ -84,11 +85,11 @@ export function CodeWindow({ children, filename = "code" }: { children: string; 
         <span className="ml-3 text-[11px] text-white/60 font-mono">{filename}</span>
       </div>
       {/* Code body */}
-      <div className="p-5 overflow-x-auto" tabIndex={0} role="region" aria-label={filename ? `Code: ${filename}` : "Code sample"}>
+      <div className="p-5 overflow-x-auto" tabIndex={0} role="region" aria-label={`Code: ${label ?? filename}`}>
         <pre className="font-mono text-sm leading-relaxed">
           {lines.map((line, i) => (
             <div key={i} className="flex gap-4">
-              <span aria-hidden="true" className="select-none text-white/40 text-xs w-5 shrink-0 text-right pt-0.5">{i + 1}</span>
+              <span aria-hidden="true" className="select-none text-white/60 text-xs w-5 shrink-0 text-right pt-0.5">{i + 1}</span>
               <span className="text-orange-200">{line}</span>
             </div>
           ))}

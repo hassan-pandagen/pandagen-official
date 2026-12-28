@@ -181,7 +181,7 @@ export default function DoYouOwnYourWebsitePage() {
 
 
                     <BlogHeader id="check">Check what you own today</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Check what you own today">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">What</th><th scope="col" className="p-4">How to check</th><th scope="col" className="p-4">You&apos;re in control if</th></tr>

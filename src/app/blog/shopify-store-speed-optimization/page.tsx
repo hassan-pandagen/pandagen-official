@@ -231,7 +231,7 @@ export default function ShopifySpeedOptimizationPage() {
                                 No one Shopify speed number explains every visitor&apos;s experience. Shopify&apos;s Web Performance reports use real-user monitoring data and show loading, interactivity, and visual stability over time. PageSpeed Insights can show Chrome User Experience Report field data for the previous 28-day period when a URL or origin has enough eligible traffic. It also runs Lighthouse in a simulated lab environment. Those views answer different questions.
                             </BlogText>
 
-                            <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Scrollable table">
+                            <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Table: Shopify Speed Score, Core Web Vitals, and PageSpeed Are Different">
                                 <div className="text-xs text-stone-500 mb-2 md:hidden">Scroll to see the full table</div>
                                 <table className="min-w-[650px] w-full border-collapse border border-stone-300 text-sm">
                                     <thead>
@@ -475,7 +475,7 @@ export default function ShopifySpeedOptimizationPage() {
                                 Upgrading your <a href={spec("shopify-plan-basic").source} target="_blank" rel="noopener noreferrer" className={sourceLink}>plan tier</a> doesn&apos;t change the rendering model your theme uses. Basic runs {spec("shopify-plan-basic").value}, Grow {spec("shopify-plan-grow").value}, Advanced {spec("shopify-plan-advanced").value}, and Plus {spec("shopify-plan-plus").value} as of {asOf("shopify-plan-plus")}, and all four serve the same theme through the same storefront rendering path. What changes between tiers is staff accounts, card rates, inventory locations, API rate limits and, on Plus only, full checkout customization, not how fast a Liquid page renders. We cover the specific Plus case in <Link href="/blog/shopify-plus-still-slow" className={sourceLink}>why Plus doesn&apos;t fix a slow storefront</Link>.
                             </BlogText>
 
-                            <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Scrollable table">
+                            <div className="overflow-x-auto my-6" tabIndex={0} role="region" aria-label="Table: Theme Optimization, Theme Refresh, or Headless Shopify?">
                                 <div className="text-xs text-stone-500 mb-2 md:hidden">Scroll to compare options</div>
                                 <table className="min-w-[680px] w-full border-collapse border border-stone-300 text-sm">
                                     <thead>

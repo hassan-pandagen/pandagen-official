@@ -153,7 +153,7 @@ export default function WebsiteDeveloperAgencyPage() {
                     <BlogText>
                         Choose an agency when the job needs design, code and content together. Choose a freelancer for one clear job, and hire in-house for work that never stops.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Agency, freelancer or in-house?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Choice</th><th scope="col" className="p-4">Good for</th><th scope="col" className="p-4">What you still handle</th></tr>
@@ -223,7 +223,7 @@ export default function WebsiteDeveloperAgencyPage() {
                     </BlogText>
 
                     <BlogHeader>Seven questions to ask before you sign</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Seven questions to ask before you sign">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Ask this</th><th scope="col" className="p-4">A good answer</th><th scope="col" className="p-4">Be wary if you hear</th></tr>

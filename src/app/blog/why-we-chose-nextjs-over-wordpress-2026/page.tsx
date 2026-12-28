@@ -150,10 +150,10 @@ export default function WhyWeChooseNextJsPage() {
 
 
                     <BlogHeader id="compare">WordPress or Next.js: side by side</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: WordPress or Next.js: side by side">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th scope="col" className="p-4"></th><th scope="col" className="p-4">WordPress</th><th scope="col" className="p-4">Next.js with an editor</th></tr>
+                                <tr><td className="p-4"></td><th scope="col" className="p-4">WordPress</th><th scope="col" className="p-4">Next.js with an editor</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Editing pages</th><td className="p-4 align-top">Familiar, with layouts you can change yourself</td><td className="p-4 align-top">You change text and photos in fixed boxes. New layouts may need a developer</td></tr>

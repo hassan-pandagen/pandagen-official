@@ -8,7 +8,7 @@ import WrittenCheckButton from "@/components/ui/WrittenCheckButton";
 // can't prove); it states the process. The refund line matches the terms page.
 export default function MoveOffer({ platform }: { platform: string }) {
   return (
-    <aside className="my-10 rounded-xl border border-stone-300 bg-stone-50 p-6 md:p-8">
+    <aside aria-label="Planning a move" className="my-10 rounded-xl border border-stone-300 bg-stone-50 p-6 md:p-8">
       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cognac">Planning a move</p>
       <h2 className="mt-2 text-2xl font-bold text-charcoal">Moving off {platform}? Every page is listed and every old URL redirected.</h2>
       <p className="mt-3 text-stone-700 leading-relaxed">

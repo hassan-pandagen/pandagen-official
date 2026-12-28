@@ -157,7 +157,7 @@ export default function ShopifyStockySunsetPage() {
                     <BlogAuthor name="Hassan Jamal" role="Co-founder and Lead Engineer" postId="shopify-stocky-sunset-date-2026" published="2026-04-25" readTime="6 min read" />
 
                     <BlogHeader id="what-shopify-says-now">Where things stand</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Where things stand">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Date</th><th scope="col" className="p-4">What happened</th></tr>
@@ -214,7 +214,7 @@ export default function ShopifyStockySunsetPage() {
                     <BlogText>
                         Shopify puts its inventory tools in the admin, so there&apos;s no extra app to buy. They cover transfers, purchase orders, stock counts and adjustments. Barcode scanning in a full count is the exception: it needs the paid POS Pro plan. The gaps below come from <a href="https://help.shopify.com/en/manual/inventory-and-locations/transitioning-from-stocky" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify&apos;s own guide</a>, read on December 23, 2026.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What Shopify can and can't do in place of Stocky">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Job</th><th scope="col" className="p-4">In Shopify now</th><th scope="col" className="p-4">What&apos;s missing</th></tr>

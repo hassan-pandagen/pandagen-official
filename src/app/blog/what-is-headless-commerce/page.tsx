@@ -180,10 +180,10 @@ export default function WhatIsHeadlessCommercePage() {
                     </ul>
 
                     <BlogHeader id="traditional-vs-headless">Standard store vs headless store</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Standard store vs headless store">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
-                                <tr><th scope="col" className="p-4"></th><th scope="col" className="p-4">Standard themed store</th><th scope="col" className="p-4">Headless store</th></tr>
+                                <tr><td className="p-4"></td><th scope="col" className="p-4">Standard themed store</th><th scope="col" className="p-4">Headless store</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Design</th><td className="p-4 align-top">A theme you customize</td><td className="p-4 align-top">Any design you can pay to build</td></tr>
@@ -200,7 +200,7 @@ export default function WhatIsHeadlessCommercePage() {
                     <BlogText>
                         The main benefits are design freedom, one set of products across several channels, a better editor for content, and more control over how pages load. Each brings a cost with it.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Benefits of headless commerce, and what each one costs">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Benefit</th><th scope="col" className="p-4">What you gain</th><th scope="col" className="p-4">What it costs you</th></tr>
@@ -259,7 +259,7 @@ export default function WhatIsHeadlessCommercePage() {
                         Lighthouse score counts script work as well as paint time. On product pages the score gap was
                         smaller (62 against 65.5).
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What we measured on 44 live stores">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
                                 Medians. Mobile PageSpeed Insights, Lighthouse 13.7.0, one run per page on December 8, 2026. Real-user
@@ -309,7 +309,7 @@ export default function WhatIsHeadlessCommercePage() {
                         Shopify and BigCommerce run checkout for you. Medusa is software you host yourself, so you control it and you look after it. Ask each vendor which features your storefront can reach through its APIs, because it&apos;s rarely all of them.
                     </BlogText>
 
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Headless commerce platforms">
                         <table className="w-full min-w-[900px] border-collapse text-left text-sm">
                             <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
                                 From each platform&apos;s own documentation, read in December 2026.

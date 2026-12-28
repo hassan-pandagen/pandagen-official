@@ -230,7 +230,7 @@ export default function CookiesPage() {
                 run for every visitor.
               </p>
 
-              <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+              <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Table: cookies and browser storage we use">
                 <table className="w-full min-w-[760px] text-sm border border-stone-200 rounded-lg overflow-hidden">
                   <caption className="sr-only">Current cookie and browser-storage technology inventory</caption>
                   <thead className="bg-stone-50">

@@ -365,7 +365,7 @@ export default function SlowWordPressGuide() {
                             your own numbers, so they say nothing about anybody&apos;s product in general.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: A keep, replace or remove scorecard">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">What you measured</th><th className="p-4">Verdict</th><th className="p-4">What to do</th></tr>
@@ -391,7 +391,7 @@ export default function SlowWordPressGuide() {
                         and its database tables in a single change. That is why a consolidation pass is normally the
                         higher-yield use of an afternoon, provided every capability and its data survives the move.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Why consolidating plugins often beats deleting one at a time">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Overlap to look for</th><th className="p-4">Consolidated outcome</th></tr>

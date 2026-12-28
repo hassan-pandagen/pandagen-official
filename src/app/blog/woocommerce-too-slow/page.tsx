@@ -181,7 +181,7 @@ export default function WooCommerceTooSlowPage() {
                     <BlogText>
                         Checkout, add to cart, the admin area and shop pages each slow down for a different reason, so one plugin rarely fixes them all. Most WooCommerce performance issues show up in one place first. Find your row and run its first check. A mini-cart is the small cart box that updates when you click.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Start with the part that's slow">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">What&apos;s slow</th><th scope="col" className="p-4">Usual cause</th><th scope="col" className="p-4">Check this first</th></tr>
@@ -466,7 +466,7 @@ export default function WooCommerceTooSlowPage() {
                         in the right-hand column before you change anything, because the wrong fix costs time and
                         leaves the store just as slow.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Why are my shop and product pages slow? Eight places to look">
                         <table className="w-full min-w-[980px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Layer</th><th className="p-4">What to inspect</th><th className="p-4">Evidence before changing it</th></tr>
@@ -540,7 +540,7 @@ export default function WooCommerceTooSlowPage() {
                     <BlogText>
                         Repair first. The fixes on this page usually cost less than a new store, and they show you whether the platform is really the problem.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Repair it, change the front end, or replace it?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">Choose it when</th><th scope="col" className="p-4">What it costs you</th></tr>

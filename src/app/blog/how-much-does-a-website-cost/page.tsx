@@ -182,7 +182,7 @@ export default function WebsiteCostGuide() {
                     <BlogText>
                         This example is a five-page business site on our Starter price, hosted by a company called Vercel in the owner&apos;s account, with email for two people. It isn&apos;t a real client.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Website cost breakdown: the first year and after">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Cost</th><th className="p-4">How it is worked out</th><th className="p-4">Year one</th><th className="p-4">Each year after</th></tr>
@@ -200,7 +200,7 @@ export default function WebsiteCostGuide() {
                     </BlogText>
 
                     <BlogHeader id="prices">Our website prices</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Our website prices">
                         <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Plan</th><th scope="col" className="p-4">Price</th><th scope="col" className="p-4">Fits</th><th scope="col" className="p-4">Time</th><th scope="col" className="p-4">To start</th><th scope="col" className="p-4">On delivery</th></tr>
@@ -228,7 +228,7 @@ export default function WebsiteCostGuide() {
                     <BlogText>
                         Use a website builder if the job is simple and you can do the work yourself. Hire a freelancer for a small, clear job. Choose an agency when you need design, code, content and support together.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Which option fits your budget?">
                         <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">What you pay</th><th scope="col" className="p-4">Good when</th><th scope="col" className="p-4">Watch for</th></tr>

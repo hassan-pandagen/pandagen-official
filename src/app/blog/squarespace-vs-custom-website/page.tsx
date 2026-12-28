@@ -189,7 +189,7 @@ export default function SquarespaceVsCustomWebsitePage() {
                     <BlogText>
                         Each Squarespace row comes from Squarespace&apos;s own docs, with the date we checked it.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Squarespace vs a custom website: the dealbreakers">
                         <table className="w-full min-w-[760px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">What to check</th><th className="p-4">Squarespace</th><th className="p-4">Custom website</th></tr>
@@ -290,7 +290,7 @@ export default function SquarespaceVsCustomWebsitePage() {
                     <BlogText>
                         The answer to &ldquo;can the platform do it&rdquo; is usually yes, so the useful question is what it costs to run. Read the add-on model as part of the feature set: scheduling, email campaigns, member areas, review displays and chat are separate products with their own billing, and each one that renders on a page typically loads its own script there. Booking emails and marketing emails are separate products too, so don&apos;t count a marketing-email plan as a booking cost.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Compare features and boundaries">
                         <table className="w-full min-w-[820px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Area</th><th className="p-4">Squarespace question</th><th className="p-4">Custom question</th></tr>

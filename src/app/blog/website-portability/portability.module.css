@@ -1,7 +1,7 @@
 /* 4 Oct 2026: tables for /blog/website-portability. Every cell is rendered from
    src/data/platform-portability.ts. The matrix compares eight platforms and our
    own column, so on wide screens it breaks out of the reading column, and below
-   720px each row stacks into a two-column grid of "platform: status" pairs. The
+   1000px each row stacks into a grid of "platform: status" pairs. The
    explicit ARIA roles in page.tsx keep both tables announced as tables when the
    stacked layout changes their display. */
 
@@ -15,7 +15,8 @@
 .matrix thead th { font-size: 12.5px; font-weight: 650; color: #1c1917; text-align: left; vertical-align: bottom; padding: 12px 6px; border-bottom: 2px solid #1c1917; }
 .matrix thead th a { color: inherit; text-decoration: underline; text-decoration-color: rgba(122, 46, 14, 0.4); text-underline-offset: 3px; }
 .matrix thead th a:hover, .matrix thead th a:focus-visible { color: #7a2e0e; }
-.itemCol { width: 19%; }
+.itemCol { width: 18%; }
+.oursCol { width: 11%; }
 .matrix tbody th { font-size: 13px; font-weight: 650; color: #1c1917; text-align: left; padding: 10px 8px 10px 6px; vertical-align: top; }
 .matrix tbody tr { border-bottom: 1px solid rgba(28, 25, 23, 0.16); }
 .matrix td { padding: 10px 6px; vertical-align: top; font-weight: 600; }
@@ -37,15 +38,15 @@
 .legend li { display: flex; gap: 8px; align-items: baseline; max-width: 100%; }
 .swatch { display: inline-block; flex: none; min-width: 64px; padding: 2px 6px; font-weight: 600; text-align: center; }
 
-@media (max-width: 719px) {
+@media (max-width: 999px) {
   .matrix caption { display: block; }
   .matrix thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
   .matrix, .matrix tbody, .matrix th, .matrix td { display: block; width: 100%; }
-  .matrix tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4px; padding: 16px 0; }
+  .matrix tbody tr { display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: 4px; padding: 16px 0; }
   .matrix tbody th { grid-column: 1 / -1; padding: 0 0 6px; font-size: 15px; }
   .matrix td { padding: 7px 9px; border: 0 !important; }
   .mobileLabel { display: block; font-size: 11px; font-weight: 500; font-style: normal; letter-spacing: 0.02em; margin-bottom: 2px; }
-  .itemCol { width: auto; }
+  .itemCol, .oursCol { width: auto; }
 }
 
 /* Per-platform tables: what the platform's own help pages say, row by row. */

@@ -438,6 +438,11 @@
     opacity: 1;
   }
 
+  /* A long setting or file name in a sentence breaks instead of running off a narrow phone. */
+  code {
+    overflow-wrap: break-word;
+  }
+
   html,
   body {
     max-width: 100vw;
@@ -651,6 +656,103 @@ body {
      Since tables now stack as cards, no horizontal scroll needed. */
   .swipe-hint {
     display: none !important;
+  }
+}
+
+/* Card-style tables on the smallest phones: the label wraps so the value beside it isn't cut off. */
+@media (max-width: 359.98px) {
+  .responsive-stack-table tr > td:not(:first-child) {
+    overflow-wrap: anywhere;
+  }
+  .responsive-stack-table tr > td:not(:first-child)::before {
+    flex-shrink: 1;
+  }
+}
+
+/* ── Every other data table: one rule for the whole site (28 Dec 2026) ──
+   Applies to any <table> placed directly inside a focusable, named scroll box:
+     <div className="overflow-x-auto …" tabIndex={0} role="region" aria-label="…"><table>…
+   That box is the pattern the W3C and the US Web Design System describe for data tables.
+
+   Computers and tablets: the table fits its column and the text wraps, so nothing is cut off.
+   Phones: two columns always fit. Three or more keep readable columns and scroll sideways
+   inside the box. No cell is wider than the box, so a cell never needs scrolling back and
+   forth to read (WCAG 2.2, 1.4.10 Reflow).
+
+   Unlayered, so it beats the min-w-[…] classes still on older tables. New tables need none. */
+[role='region'][tabindex='0']:has(> table:not(.responsive-stack-table)) {
+  container: table-box / inline-size;
+}
+[role='region'][tabindex='0'] > table:not(.responsive-stack-table) {
+  width: 100%;
+  min-width: 0;
+
+  & > caption {
+    max-width: 100cqi;
+  }
+
+  @container table-box (max-width: 29.99rem) {
+    & tr > :is(th, td) {
+      width: auto;
+      padding-inline: 0.75rem;
+      vertical-align: top;
+    }
+
+    &:has(tr > :nth-child(3)) {
+      width: max-content;
+      min-width: 100%;
+
+      & tr > :is(th, td) {
+        max-width: min(15rem, 80cqi);
+        overflow-wrap: anywhere;
+      }
+      & tr > :first-child {
+        max-width: clamp(8rem, 55cqi, 9.5rem);
+      }
+    }
+  }
+
+  /* Small tablets: four or more columns still need the scroll. */
+  @container table-box (min-width: 30rem) and (max-width: 35.99rem) {
+    &:has(tr > :nth-child(4)) {
+      width: max-content;
+      min-width: 100%;
+
+      & tr > :is(th, td) {
+        max-width: 15rem;
+        overflow-wrap: anywhere;
+      }
+      & tr > :first-child {
+        max-width: 9.5rem;
+      }
+    }
+  }
+}
+
+/* While there is more table to the right, that edge fades. The fade goes at the end of the
+   scroll and whenever the keyboard is in the table. A table that fits never shows it, because
+   its scroll timeline is inactive and --table-fade stays at 0. */
+@property --table-fade {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+@keyframes table-fade {
+  0%,
+  85% {
+    --table-fade: 2.25rem;
+  }
+  100% {
+    --table-fade: 0px;
+  }
+}
+@supports (animation-timeline: scroll()) {
+  @media (forced-colors: none) {
+    [role='region'][tabindex='0']:has(> table:not(.responsive-stack-table)):not(:focus-within) {
+      mask-image: linear-gradient(to left, rgb(0 0 0 / 0.15), #000 var(--table-fade));
+      animation: table-fade linear both;
+      animation-timeline: scroll(self inline);
+    }
   }
 }
 

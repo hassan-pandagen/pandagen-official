@@ -182,7 +182,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                 <div className="max-w-3xl mx-auto bg-white rounded-2xl p-6 md:p-10 shadow-sm border border-stone-100">
 
                     <BlogHeader id="comparison-table">The options at a glance</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: The options at a glance">
                         <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">Best for</th><th scope="col" className="p-4">Price</th><th scope="col" className="p-4">If the client leaves</th></tr>
@@ -224,7 +224,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     <BlogText>
                         At month-to-month list prices, 50 client sites cost $297 on HighLevel&apos;s own builder, $981 on Duda White Label and $1,950 on Webflow Premium before its team fee of $24 or $42 a month. For one site, use the prices in the first table.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What do 50 client sites cost a month?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">How we worked it out</th><th scope="col" className="p-4">Monthly total</th></tr>
@@ -283,7 +283,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                     <BlogText>
                         It depends on the builder. WordPress and custom sites can move to another host, HighLevel accounts can&apos;t be transferred, and SiteSwan sites go offline unless it can move them to another reseller. Tell clients this before they sign.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What happens to client sites when you leave?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">What the vendor says</th></tr>

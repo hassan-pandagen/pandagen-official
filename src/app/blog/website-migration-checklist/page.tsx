@@ -254,7 +254,7 @@ export default function WebsiteMigrationChecklistPage() {
                         each old page to its closest new page. Sending everything to the homepage loses the match
                         between the old page and what people searched for.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What is a redirect map?">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <caption className="sr-only">Example redirect map rows, using example.com addresses</caption>
                             <thead className="bg-stone-100 text-charcoal">

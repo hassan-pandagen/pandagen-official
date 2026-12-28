@@ -146,7 +146,7 @@ export default function TopicUpLink({ postId }: { postId: string }) {
     // pushed past the 2-4 the link guard enforces -- and the fix is to have one
     // component own the sibling contract rather than to widen the range.
     return (
-        <aside data-topic-uplink className="mb-0 mt-8 border-y border-stone-300 py-4">
+        <aside data-topic-uplink aria-label="More on this topic" className="mb-0 mt-8 border-y border-stone-300 py-4">
             <p className="leading-relaxed text-stone-700">
                 {hub ? "Part of " : "Topic guide: "}
                 <Link

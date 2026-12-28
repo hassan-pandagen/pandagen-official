@@ -237,7 +237,7 @@ export default function WebflowMigrationCostPage() {
                             Page count decides where you start: up to 7 pages is Starter, 8 to 20 is Growth, and a larger site, a large catalogue or more than one language is Scale. The last column is what moves the price from there. It goes up when the CMS reference graph gets complicated, when something has to be rebuilt because Webflow will not export it, or when more systems have to keep talking to each other after launch.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: The four planning tiers for a Webflow migration">
                         <table className="w-full min-w-[920px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Tier</th><th className="p-4">Starting point</th><th className="p-4">Potential fit</th><th className="p-4">What can move it</th></tr>
@@ -500,7 +500,7 @@ export default function WebflowMigrationCostPage() {
                             Four delivery models, and the column worth reading is the third: what stays your problem in each case. An independent specialist leaves you owning project management and continuity. A studio or an agency absorbs that and charges you for it. An internal team owns all of it, including the cost of whatever they stop doing while the migration runs.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Who should you hire?">
                         <table className="w-full min-w-[860px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Model</th><th className="p-4">Useful when</th><th className="p-4">Buyer must own or verify</th></tr>
@@ -554,7 +554,7 @@ export default function WebflowMigrationCostPage() {
                         Plan names and prices can change, so re-read every figure above on
                         the day you budget, with the monthly and yearly toggle set the way you actually intend to pay.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How much does it cost to host a Webflow site?">
                         <table className="w-full min-w-[680px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr>

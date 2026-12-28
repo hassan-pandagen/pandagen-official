@@ -248,7 +248,7 @@ export default function MetaCAPISetupCostPage() {
                     <BlogText>
                         Scope moves the price, not the platform. These are the drivers to push any vendor on.
                     </BlogText>
-                    <div className="responsive-stack-wrap my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="responsive-stack-wrap my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: What actually moves the price of a custom setup">
                         <table className="responsive-stack-table w-full min-w-[560px] border-collapse text-sm">
                             <thead>
                                 <tr className="border-b border-stone-300 bg-stone-50">
@@ -374,7 +374,7 @@ export default function MetaCAPISetupCostPage() {
                         &ldquo;Accepted&rdquo; means only that. It doesn&apos;t prove deduplication, attribution or that
                         Meta matched the order to an ad. We publish counts only, no customer details.
                     </BlogText>
-                    <div className="responsive-stack-wrap my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="responsive-stack-wrap my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: An example from the founders' own store: 149 of 149 paid orders reached Meta">
                         <table className="responsive-stack-table w-full min-w-[560px] border-collapse text-sm">
                             <thead>
                                 <tr className="border-b border-stone-300 bg-stone-50">

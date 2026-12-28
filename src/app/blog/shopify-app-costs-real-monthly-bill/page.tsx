@@ -285,7 +285,7 @@ export default function ShopifyAppCostsPage() {
                     <BlogText>
                         Prices move. Between October 4 and December 5, 2026, Recharge Starter rose from $99 plus 1.49% and 19&cent; to $149 plus 1.5% and 20&cent; per transaction, and Vitals replaced its single plan with plans set by order count. We log changes like these in our <Link href="/blog/saas-price-increases-2026-tracker" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">list of software price changes</Link>.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Shopify app prices">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Category</th><th className="p-4">App</th><th className="p-4">Published price and the month we last checked it</th><th className="p-4">Source</th></tr>
@@ -328,7 +328,7 @@ export default function ShopifyAppCostsPage() {
                         ones in the table above, checked{" "}
                         {asOf("shopify-app-price-recharge")}.
                     </InsightBox>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: A worked example: one small store's monthly app bill">
                         <table className="w-full min-w-[620px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">App and plan</th><th className="p-4">How the charge is worked out</th><th className="p-4">Monthly cost</th></tr>
@@ -423,7 +423,7 @@ export default function ShopifyAppCostsPage() {
                         </BlogText>
                     </div>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Shopify mobile app builder pricing and store fees</h3>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Shopify mobile app builder pricing and store fees">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Route</th><th className="p-4">Published price or fee, and when we read it</th><th className="p-4">Source</th></tr>
@@ -488,7 +488,7 @@ export default function ShopifyAppCostsPage() {
                             plan you approve in each app.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How Shopify app pricing works">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Pricing model</th><th className="p-4">How it&apos;s billed</th><th className="p-4">Example, checked October 4 or December 5, 2026</th><th className="p-4">What to check</th></tr>
@@ -547,7 +547,7 @@ export default function ShopifyAppCostsPage() {
                     <BlogText>
                         Then decide what to do with each app:
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How to reduce your Shopify app bill">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Decision</th><th scope="col" className="p-4">When it fits</th></tr>

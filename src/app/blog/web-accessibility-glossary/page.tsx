@@ -160,7 +160,7 @@ if (unknownGroups.length) {
 function GroupHeader({ title, count }: { title: string; count: number }) {
     return (
         <div className="mt-16 mb-6 flex items-center gap-4">
-            <h2 className="shrink-0 text-sm font-bold uppercase tracking-widest text-cognac">{title}</h2>
+            <h2 className="text-sm font-bold uppercase tracking-widest text-cognac">{title}</h2>
             <span className="h-px flex-1 bg-stone-200" />
             <span className="shrink-0 text-xs font-medium text-stone-600">{count} terms</span>
         </div>
@@ -375,7 +375,7 @@ export default function WebAccessibilityGlossaryPage() {
                         </p>
 
                     <BlogHeader id="start-here">Start with these four checks</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Start with these four checks">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Check</th><th scope="col" className="p-4">How to do it in a few minutes</th><th scope="col" className="p-4">What to ask your agency</th></tr>

@@ -208,7 +208,7 @@ export default function CompanyReferencePage() {
                 {section.items.map((item, j) => (
                   <div key={j} className={item.label ? "grid gap-2 border-b border-stone-300 py-5 md:grid-cols-[14rem_1fr] md:gap-8" : "border-b border-stone-300 py-5"}>
                     {item.label && <dt className="text-xs font-bold uppercase tracking-[0.15em] text-cognac">{item.label}</dt>}
-                    <dd className="max-w-4xl leading-7 text-stone-700">
+                    <dd className="max-w-4xl leading-7 text-stone-700 wrap-anywhere">
                       {item.text}
                       {item.href && (
                         <>

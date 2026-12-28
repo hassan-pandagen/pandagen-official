@@ -246,7 +246,7 @@ export default function CheapWebDeveloperPage() {
             period that applied to every package appeared in 4 of the 24. Already have a quote?{" "}
             <Link href="/tools/website-quote-check" className="text-cognac hover:underline">Compare it with these listed prices</Link>.
           </BlogText>
-          <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+          <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: what 12 Fiverr website listings promise">
             <table className="w-full min-w-[560px] border-collapse text-sm">
               <caption className="mb-3 text-left text-sm text-stone-500">
                 What 12 Fiverr website listings stated, read by hand on 1 December 2026. Eight were taken in
@@ -290,7 +290,7 @@ export default function CheapWebDeveloperPage() {
             redirects, and none included hosting. Every cheapest package that gave a page count covered one or
             two pages.
           </BlogText>
-          <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+          <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: what 12 Upwork website packages promise">
             <table className="w-full min-w-[420px] border-collapse text-sm">
               <caption className="mb-3 text-left text-sm text-stone-500">
                 What 12 Upwork Project Catalog website packages stated, read by hand on 1 December 2026. Counts
@@ -342,7 +342,7 @@ export default function CheapWebDeveloperPage() {
             <Link href="/blog/website-rfp-template" className="text-cognac hover:underline">website RFP template</Link>{" "}
             asks every developer for the same things, which makes this comparison much easier.
           </BlogText>
-          <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+          <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: How to compare two quotes side by side">
             <table className="w-full min-w-[650px] border-collapse text-sm">
               <thead>
                 <tr className="bg-stone-100">

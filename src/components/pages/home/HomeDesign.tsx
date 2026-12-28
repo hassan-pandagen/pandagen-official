@@ -37,7 +37,10 @@ import { T } from "@/components/redesign/tokens";
 
 const INK = T.ink;
 const BODY = T.body;
-const QUIET = T.quiet; // 4.99:1 on #E0DDD6, the shader's darkest tone under text
+// The two small lines under the buttons. A step darker than T.quiet: on phones the still
+// background picture goes down to rgb(205,203,198) behind them, where T.quiet measured 4.17:1.
+// This one measures 5.19:1 there (28 Dec 2026).
+const QUIET = "oklch(42% 0.0102 84.6)";
 const ACCENT = T.accentText; // text links: 7.78:1 on paper
 const usdWhole = (n: number) => `$${Math.round(n).toLocaleString("en-US")}`;
 

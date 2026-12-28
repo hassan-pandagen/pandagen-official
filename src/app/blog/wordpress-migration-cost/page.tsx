@@ -209,7 +209,7 @@ export default function WordPressMigrationCostPage() {
                             Page count sets where a quote starts: up to 7 pages is Starter, from $1,500, 8 to 20 pages is Growth, from $3,500, and a larger site is Scale, from $5,000. From there, the number of distinct templates, the state of the data and the integrations that have to survive the move decide the price, and those three explain most gaps between two quotes for the same site. Read the fourth column, because that&apos;s where most quotes move.
                         </BlogText>
                     </div>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Which tier your migration lands in">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Tier</th><th className="p-4">Planning range</th><th className="p-4">Potential fit</th><th className="p-4">Common scope expansion</th></tr>

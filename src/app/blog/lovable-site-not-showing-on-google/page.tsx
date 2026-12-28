@@ -235,7 +235,7 @@ export default function LovableSiteNotShowingPage() {
                         ]}
                     />
 
-                    <CodeWindow filename="terminal">{`curl -sS -A "GPTBot" https://yoursite.com/ | head -c 2000`}</CodeWindow>
+                    <CodeWindow filename="terminal" label="fetch your page the way GPTBot does">{`curl -sS -A "GPTBot" https://yoursite.com/ | head -c 2000`}</CodeWindow>
 
                     <InsightBox variant="warning" label="Why that curl can lie to you">
                         This is the trap in most Lovable SEO advice, including the earlier version of this page. Older
@@ -253,7 +253,7 @@ export default function LovableSiteNotShowingPage() {
                         one, every time. Google&apos;s own tool saw the content on both. We built two small test sites on
                         Lovable&apos;s free plan, gave each page a made-up phrase, and repeated the checks on December 22, 2026.
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: We ran this test on two Lovable sites">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Check</th><th className="p-4">New stack (TanStack Start)</th><th className="p-4">Browser-only (React and Vite)</th></tr>
@@ -273,7 +273,7 @@ export default function LovableSiteNotShowingPage() {
                         around that: Lovable&apos;s documentation says any client that asks for Markdown gets a Markdown
                         version, on both stacks. Claude&apos;s web reader read all four test pages that way.
                     </BlogText>
-                    <CodeWindow filename="terminal">{`curl -s -H "Accept: text/markdown" https://yoursite.com/`}</CodeWindow>
+                    <CodeWindow filename="terminal" label="ask for the markdown version of your page">{`curl -s -H "Accept: text/markdown" https://yoursite.com/`}</CodeWindow>
                     <BlogText>
                         The missing-page row needs a fix on a browser-only site. A 200 tells an ordinary visitor or tool that a
                         mistyped or deleted address is a real page, and Google calls that a soft 404. Ask Lovable for a

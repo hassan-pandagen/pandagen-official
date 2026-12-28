@@ -210,7 +210,7 @@ export default function MetaAdTrackingGuide() {
                     />
 
                     <BlogHeader id="causes">The most common causes</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: The most common causes">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Cause</th><th scope="col" className="p-4">Can you fix it?</th><th scope="col" className="p-4">What to do</th></tr>

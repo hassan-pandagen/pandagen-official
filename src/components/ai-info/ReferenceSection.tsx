@@ -10,8 +10,8 @@ import styles from "./ReferenceSection.module.css";
  */
 export function FactTable({ facts, caption }: { facts: readonly Fact[]; caption: string }) {
     return (
-        <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-            <table className="w-full min-w-[34rem] border-collapse text-sm">
+        <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label={`Table: ${caption}`}>
+            <table className="w-full border-collapse text-sm">
                 <caption className="sr-only">{caption}</caption>
                 <tbody>
                     {facts.map(({ label, value }) => (
@@ -19,7 +19,7 @@ export function FactTable({ facts, caption }: { facts: readonly Fact[]; caption:
                             <th scope="row" className="w-56 bg-stone-50 px-4 py-3 text-left font-bold text-charcoal">
                                 {label}
                             </th>
-                            <td className="px-4 py-3 leading-relaxed text-stone-700">{value}</td>
+                            <td className="px-4 py-3 leading-relaxed wrap-anywhere text-stone-700">{value}</td>
                         </tr>
                     ))}
                 </tbody>

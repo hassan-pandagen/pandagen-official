@@ -401,7 +401,7 @@ export default function WillMigratingHurtSeoPage() {
                         </BlogText>
                     </div>
 
-                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: SEO recovery after a migration">
                         <p className="text-xs text-stone-500 mb-2 md:hidden">Swipe to see the full table &rarr;</p>
                         <table className="w-full min-w-[560px] border-collapse text-sm">
                             <thead>

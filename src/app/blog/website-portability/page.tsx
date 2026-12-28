@@ -534,7 +534,7 @@ export default function WebsitePortabilityPage() {
                             <colgroup>
                                 <col className={p.itemCol} />
                                 {ORDER.map((id) => <col key={id} />)}
-                                <col />
+                                <col className={p.oursCol} />
                             </colgroup>
                             <thead role="rowgroup">
                                 <tr role="row">

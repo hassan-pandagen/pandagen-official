@@ -155,7 +155,7 @@ export default function WooCommerceMigrationCostPage() {
 
 
                     <BlogHeader id="data-vs-rebuild">Do you need the data moved, or a new store?</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Do you need the data moved, or a new store?">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Job</th><th scope="col" className="p-4">What you get</th><th scope="col" className="p-4">Typical cost</th></tr>
@@ -175,7 +175,7 @@ export default function WooCommerceMigrationCostPage() {
                     </BlogText>
 
                     <BlogHeader id="tiers">What our WooCommerce migrations cost</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What our WooCommerce migrations cost">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Tier</th><th scope="col" className="p-4">Starts at</th><th scope="col" className="p-4">Fits</th></tr>
@@ -214,7 +214,7 @@ export default function WooCommerceMigrationCostPage() {
                     </BlogText>
 
                     <BlogHeader id="effort">What makes the price go up</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What makes the price go up">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Cheaper to move</th><th scope="col" className="p-4">Dearer to move</th></tr>

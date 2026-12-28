@@ -37,7 +37,7 @@
 .frameImage{position:relative;display:block;aspect-ratio:1.85;overflow:hidden;background:#d8d3ca}
 .frameImage img{object-fit:cover;object-position:top center}
 .frameMeta{display:flex;justify-content:space-between;gap:9px;align-items:center;min-height:45px;padding:7px 3px 0;font-size:12px;font-weight:700;line-height:1.3}
-.frameMeta>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.frameMeta>span:first-child{min-width:0}
 .frameMeta>span:last-child{color:#ad3d0b}
 .projectDirectory{margin-top:4px;font-size:13px}
 .projectDirectory summary{display:list-item;width:max-content;max-width:100%;cursor:pointer;text-decoration:underline;text-underline-offset:3px}

@@ -343,7 +343,7 @@ export default function WhyCompetitorOutranksYouPage() {
                         Once you know which gap it is, you can usually fix it without a rebuild. Here are the seven in one
                         place:
                     </BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Each gap, its sign and its fix">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-3">Gap</th><th className="p-3">The sign</th><th className="p-3">The fix</th></tr>
@@ -498,7 +498,7 @@ export default function WhyCompetitorOutranksYouPage() {
                         features and Bing&apos;s report covers Microsoft&apos;s, but neither covers ChatGPT or Perplexity.
                     </BlogText>
                     <BlogText>Keep the log as a simple sheet with one row per question, per tool, per day:</BlogText>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: How to check what AI tools say about your competitors">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-3">Date</th><th className="p-3">Tool</th><th className="p-3">Question</th><th className="p-3">Brands named</th><th className="p-3">Sources cited</th><th className="p-3">You mentioned?</th></tr>

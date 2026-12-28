@@ -259,7 +259,7 @@ export default function ShopifyHeadlessPage() {
                     </BlogText>
 
                     <BlogHeader id="which-path">Hydrogen, Next.js or a theme: which one?</BlogHeader>
-                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
+                    <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Hydrogen, Next.js or a theme: which one?">
                         <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">Good fit when</th><th scope="col" className="p-4">Hosting cost</th><th scope="col" className="p-4">Who looks after it</th></tr>
