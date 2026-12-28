@@ -73,6 +73,11 @@ test('a project lands on the plan our published terms describe', async () => {
     assert.deepEqual([1, 7, 8, 20, 21].map((pages) => plan({ pages }).startsAtUsd), [1500, 1500, 3500, 3500, 5000]);
     assert.equal(plan({ pages: 5, moreThanOneLanguage: true }).plan, 'Scale');
     assert.equal(plan({ pages: 5, largeStore: true }).startsAtUsd, 5000);
+    // 28 Dec 2026: up to 50 products, 51 to 500, more than 500. The higher of pages and products sets the plan.
+    assert.deepEqual([1, 50, 51, 500, 501].map((products) => plan({ pages: 5, products }).startsAtUsd), [1500, 1500, 3500, 3500, 5000]);
+    assert.equal(plan({ pages: 12, products: 20 }).plan, 'Growth');
+    assert.equal(plan({ pages: 25, products: 60 }).plan, 'Scale');
+    assert.equal(plan({ pages: 5, products: 30, replacesExistingSite: true }).notes.length, 0);
     const system = plan({ pages: 5, needsSystem: true });
     assert.equal(system.startsAtUsd, 10000);
     assert.equal(system.delivery, null);

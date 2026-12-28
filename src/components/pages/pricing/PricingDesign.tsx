@@ -99,7 +99,7 @@ export function PricingPreview() {
       <div className={v.pathGrid}>
         <FadeIn delay={1}><a href="#starter" className={v.pathCard}><div><span className={s.eyebrow}>A first or smaller site</span><strong>A focused website.</strong><p>Core pages, and a blog if you want one, with an editor for your words and images. New, or moved from your old site.</p></div><span>Explore Starter ↗</span></a></FadeIn>
         <FadeIn delay={2}><a href="#growth" className={v.pathCard}><div><span className={s.eyebrow}>A fuller website</span><strong>More to connect.</strong><p>More pages and content, with a tailored editor. New, or moved from your old site.</p></div><span>Explore Growth ↗</span></a></FadeIn>
-        <FadeIn delay={3}><a href="#scale" className={v.pathCard}><div><span className={s.eyebrow}>Commerce or complexity</span><strong>A bigger system.</strong><p>Large catalogues, subscriptions, multiple languages or custom logic.</p></div><span>Explore Scale ↗</span></a></FadeIn>
+        <FadeIn delay={3}><a href="#scale" className={v.pathCard}><div><span className={s.eyebrow}>Commerce or complexity</span><strong>A bigger system.</strong><p>More than 500 products, subscriptions, multiple languages or custom logic.</p></div><span>Explore Scale ↗</span></a></FadeIn>
       </div>
     </div></section>
 

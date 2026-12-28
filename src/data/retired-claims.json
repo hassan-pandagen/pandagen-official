@@ -210,6 +210,16 @@
       "historicalOk": false,
       "source": "src/data/company-facts.ts (COMMERCIAL: Contract and NDA)",
       "correctedOn": "2026-12-28"
+    },
+    {
+      "id": "large-catalogue-without-a-number",
+      "vendor": "PandaCodeGen (own pricing)",
+      "retiredAssertion": "A store with a few products starts at $1,500 and a large catalogue starts at $5,000, with no number of products.",
+      "whatChanged": "28 Dec 2026: the prices now say how many products. Up to 50 products from $1,500, 51 to 500 from $3,500, more than 500 from $5,000. Products, not sizes or colors. The published connector still describes one yes/no input as \"a simple catalogue of a few products is false\", which the pattern lets through until the app is submitted again.",
+      "pattern": "catalog(?:ue)? of a few products(?! is false)|larger? catalog(?:ue)?s? starts? at|sites and large catalog(?:ue)?s|pages or a large catalog(?:ue)?|pages, a large (?:catalog(?:ue)?|store)|usually Scale for a|for larger catalog(?:ue)?s|larger stores are priced on their own scope",
+      "historicalOk": false,
+      "source": "src/data/company-facts.ts (COMMERCIAL: Starter, Growth, Scale)",
+      "correctedOn": "2026-12-28"
     }
   ]
 }

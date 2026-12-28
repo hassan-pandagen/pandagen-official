@@ -572,8 +572,8 @@ export default function ShopifyVsCustomWebsitePage() {
                     <BlogHeader>Use project-specific commercial terms</BlogHeader>
                     <BlogText>
                         PandaCodeGen&apos;s website tiers are $1,500 Starter, $3,500 Growth and Scale from $5,000. An
-                        online store sits in those website tiers, usually Scale for a large catalogue or custom commerce
-                        logic, and is paid 30 percent at onboarding and 70 percent at launch. Builds with bookings, payments and a
+                        online store sits in those website tiers: Starter with up to 50 products, Growth with 51 to 500, and Scale
+                        with more than 500 or custom commerce logic. It is paid 30 percent at onboarding and 70 percent at launch. Builds with bookings, payments and a
                         portal start at $10,000 and are paid 30/40/30, with the last 30 percent after a live booking test. Refund, ownership,
                         performance, support and change-control rights follow the accepted contract, not a generic
                         platform comparison. The{" "}

@@ -163,8 +163,8 @@ export default function SquarespaceMigrationCostPage() {
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Our prices start at $1,500 for up to 7 pages, $3,500 for 8 to 20 pages, and $5,000 for
-                            larger sites and large catalogues, fixed in writing before we start. A small store can
-                            start at $1,500, and a small blog doesn&apos;t add to the price.
+                            larger sites and stores with more than 500 products, fixed in writing before we start. A store
+                            of up to 50 products can start at $1,500, and a small blog doesn&apos;t add to the price.
                             What can raise it is what Squarespace won&apos;t export: store,
                             portfolio, album and index pages aren&apos;t in its export file, and product images
                             don&apos;t come with the product CSV, so those parts are rebuilt by hand. When you

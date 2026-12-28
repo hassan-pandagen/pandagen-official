@@ -140,7 +140,7 @@ export const stackGuidePosts: StackGuidePost[] = [
     faqs: [
       { question: "Can I have a product catalog website without a shopping cart?", answer: "Yes. Each product page has a quote form where the buy button would be, and the request reaches you by email with the product already filled in. It suits custom or made-to-order products." },
       { question: "Can WooCommerce work without a cart?", answer: "Yes. The free version of YITH Request a Quote can hide prices and the Add to cart button on all products (read December 2026), and customers send a list of products for you to price." },
-      { question: "How much does a product catalog website cost?", answer: "Ours start at $1,500 for a simple catalog of a few products. Sites of 8 to 20 pages start at $3,500, and a large catalog starts at $5,000. The price is fixed in writing before we start." },
+      { question: "How much does a product catalog website cost?", answer: "Ours start at $1,500 for a simple catalog of up to 50 products. Sites of 8 to 20 pages, or 51 to 500 products, start at $3,500, and more than 500 products start at $5,000. The price is fixed in writing before we start." },
       { question: "Can customers buy some products and ask for a quote on others?", answer: "Yes. Sell the standard items through a normal checkout and show a quote form on the custom ones. You'll need an online store for the checkout part." },
       { question: "Is the downloadable example client code?", answer: "No. We wrote it as a teaching example, based on the way Emblematic Studio's site is built. It has made-up products and no client data." },
     ],

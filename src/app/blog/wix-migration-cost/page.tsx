@@ -218,8 +218,8 @@ export default function WixMigrationCostPage() {
                     <BlogHeader id="how-much">How much does a Wix migration cost?</BlogHeader>
                     <BlogText>
                         A Wix migration costs from $1,500 for a site of up to 7 pages, and from $3,500 for 8 to 20
-                        pages. Both include moving your content and redirecting your old addresses. Larger sites and
-                        large catalogues start at $5,000. Your own booking system, with payments and a portal, starts at
+                        pages. Both include moving your content and redirecting your old addresses. Larger sites, and
+                        stores with more than 500 products, start at $5,000. Your own booking system, with payments and a portal, starts at
                         $10,000, but a ready-made booking tool such as Calendly fits any of these prices. A small blog doesn&apos;t change the price. One with hundreds of posts gets its own,
                         because Wix doesn&apos;t export posts and we copy them by hand. These are our own prices, fixed in
                         writing before we start, not a market average.
@@ -237,7 +237,7 @@ export default function WixMigrationCostPage() {
                             <tbody className="text-stone-700">
                                 <tr><td className="p-3 border border-stone-200 font-semibold">Starter</td><td className="p-3 border border-stone-200">$1,500</td><td className="p-3 border border-stone-200">Up to 7 pages</td><td className="p-3 border border-stone-200">About 1 to 2 weeks</td></tr>
                                 <tr className="bg-stone-50"><td className="p-3 border border-stone-200 font-semibold">Growth</td><td className="p-3 border border-stone-200">$3,500</td><td className="p-3 border border-stone-200">8 to 20 pages</td><td className="p-3 border border-stone-200">About 2 to 4 weeks</td></tr>
-                                <tr><td className="p-3 border border-stone-200 font-semibold">Scale</td><td className="p-3 border border-stone-200">$5,000</td><td className="p-3 border border-stone-200">Larger sites and large catalogues</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
+                                <tr><td className="p-3 border border-stone-200 font-semibold">Scale</td><td className="p-3 border border-stone-200">$5,000</td><td className="p-3 border border-stone-200">Larger sites, or more than 500 products</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
                                 <tr className="bg-stone-50"><td className="p-3 border border-stone-200 font-semibold">Business system</td><td className="p-3 border border-stone-200">$10,000</td><td className="p-3 border border-stone-200">Bookings, payments and a customer or staff portal</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
                             </tbody>
                         </table>

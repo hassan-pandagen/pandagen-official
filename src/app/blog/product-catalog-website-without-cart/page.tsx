@@ -16,7 +16,7 @@ export default function Page() {
       ["Custom site", "The quote needs file uploads or your own questions, or you want pages designed around the products", "It costs more at the start"],
       ["Online store", "You can set the price without looking at the job, or you need stock and shipping", "You pay for a checkout you may not use"],
     ]} />
-    <p>Our websites start at $1,500, which covers a simple catalog of a few products. Sites of 8 to 20 pages start at $3,500, and a large catalog starts at $5,000. See <Link href="/pricing">our prices</Link>.</p>
+    <p>Our websites start at $1,500, which covers a simple catalog of up to 50 products. Sites of 8 to 20 pages, or 51 to 500 products, start at $3,500, and more than 500 products start at $5,000. See <Link href="/pricing">our prices</Link>.</p>
     <h3>Is a free WooCommerce quote plugin enough?</h3>
     <p>For simple requests, often yes. We read the public descriptions of ten quote plugins on WordPress.org on 23 December 2026. Five say the free version can hide prices, one keeps that for its paid version, and four don&apos;t say. Only one lists file sharing in its free version. The plugins and what we read are in <a href="https://github.com/hassan-pandagen/pandagen-official/tree/main/docs/research/datasets/wordpress-quote-plugins-2026-12" target="_blank" rel="noopener noreferrer">our public data</a>. So if customers need to send artwork, test that before you choose a plugin.</p>
     <h2>Do you need a quote form or a cart?</h2>

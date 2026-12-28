@@ -511,8 +511,9 @@ export default function WooCommerceLowConversionRatePage() {
                         <Link href="/services/woocommerce" className={inlineLink}>
                             WooCommerce service
                         </Link>{" "}
-                        starts with an assessment, so you find out which one you need before you pay for either. New websites
-                        start at $1,500 for up to 7 pages, and larger stores are priced on their own scope.
+                        starts with an assessment, so you find out which one you need before you pay for either. A new store
+                        starts at $1,500 for up to 7 pages and 50 products. One with 51 to 500 products starts at $3,500, and
+                        one with more than 500 at $5,000.
                     </BlogText>
 
                     <BlogHeader id="what-to-ask">What should you ask before accepting a conversion quote?</BlogHeader>

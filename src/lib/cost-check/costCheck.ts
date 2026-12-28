@@ -217,6 +217,8 @@ export type ProjectInput = {
     pages: number;
     /** Staff or customer portal, online bookings or payments built into the site. */
     needsSystem?: boolean;
+    /** Products in the store, not sizes or colors: up to 50 fit Starter, 51 to 500 Growth, more than 500 Scale. */
+    products?: number;
     /** A large catalogue, subscriptions or custom commerce logic. */
     largeStore?: boolean;
     moreThanOneLanguage?: boolean;
@@ -231,25 +233,28 @@ export function estimateProject(terms: Term[], input: ProjectInput) {
         return found;
     };
     const why: string[] = [];
+    const products = input.products ?? 0;
     let plan: "Starter" | "Growth" | "Scale" | "Website + operations system";
     if (input.needsSystem) {
         plan = "Website + operations system";
         why.push("It needs a portal, bookings or payments built into the site.");
-    } else if (input.pages > 20 || input.largeStore || input.moreThanOneLanguage) {
+    } else if (input.pages > 20 || products > 500 || input.largeStore || input.moreThanOneLanguage) {
         plan = "Scale";
         if (input.pages > 20) why.push("It has more than 20 pages.");
+        if (products > 500) why.push("It has more than 500 products.");
         if (input.largeStore) why.push("It has a large catalogue, subscriptions or custom commerce logic.");
         if (input.moreThanOneLanguage) why.push("It runs in more than one language.");
-    } else if (input.pages > 7) {
+    } else if (input.pages > 7 || products > 50) {
         plan = "Growth";
-        why.push("It has 8 to 20 pages.");
+        if (input.pages > 7) why.push("It has 8 to 20 pages.");
+        if (products > 50) why.push("It has 51 to 500 products.");
     } else {
         plan = "Starter";
-        why.push("It has up to 7 pages.");
+        why.push(products ? "It has up to 7 pages and up to 50 products." : "It has up to 7 pages.");
     }
     const includes = term(plan);
     const notes: string[] = [];
-    if (input.replacesExistingSite && plan === "Starter")
+    if (input.replacesExistingSite && plan === "Starter" && !products)
         notes.push("If your old site also has products, the written quote says how they move and whether they add to the price.");
     return {
         plan,

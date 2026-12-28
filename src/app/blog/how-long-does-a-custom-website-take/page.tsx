@@ -242,12 +242,12 @@ export default function WebsiteTimelineGuide() {
                                     <td className="border border-stone-300 px-4 py-3">Design back and forth</td>
                                 </tr>
                                 <tr className="bg-stone-50">
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Growth, 8 to 20 pages (from {startingPrice('Growth')})</td>
+                                    <td className="border border-stone-300 px-4 py-3 font-medium">Growth, 8 to 20 pages or 51 to 500 products (from {startingPrice('Growth')})</td>
                                     <td className="border border-stone-300 px-4 py-3">2 to 4 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Content readiness</td>
                                 </tr>
                                 <tr>
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Scale, more than 20 pages or a large store (from {startingPrice('Scale')})</td>
+                                    <td className="border border-stone-300 px-4 py-3 font-medium">Scale, more than 20 pages or more than 500 products (from {startingPrice('Scale')})</td>
                                     <td className="border border-stone-300 px-4 py-3">3 to 6 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Catalog, integrations, content</td>
                                 </tr>
@@ -269,7 +269,7 @@ export default function WebsiteTimelineGuide() {
                     <BlogText>
                         For a custom site of up to 7 pages, {startingPrice('Starter')} is our Starter price, and it
                         takes 1 to 2 weeks with ready content. It includes a content editor for your words, images,
-                        business details and blog posts, set up and documented, with training. More pages, a large catalogue or more
+                        business details and blog posts, set up and documented, with training. More pages, more than 50 products or more
                         than one language move a site into Growth or Scale. Our breakdown of{" "}
                         <Link href="/blog/custom-website-5000-whats-included" className="text-cognac hover:underline font-medium">what a $5,000 custom website includes</Link>{" "}
                         shows the next step up.

@@ -24,7 +24,7 @@ export default function Page() {
       [link("competitor-socialanimal-migration", "Social Animal"), "From $8,000, or $15,000 for online stores", "6 to 8 weeks, or 10 to 12 for stores and 1,000+ pages", "Sanity or Payload; WordPress can stay as an option", "60 days of monitoring"],
       [link("competitor-luckymedia-migration", "Lucky Media (Dallas, Texas)"), "From $25,000", "6 to 12 weeks for a marketing site", "Contentful or Sanity", "Trains your team and stays on hand"],
       [link("competitor-webvello-migration", "Webvello (Roseville, California)"), "Not published", "Not published; gives a dated plan after listing your pages", "Sanity for most editorial sites", "Weekly checks for a month"],
-      [<Link key="pcg" href="/pricing">PandaCodeGen (Stafford, Texas)</Link>, "From $1,500 (up to 7 pages), $3,500 (8 to 20 pages) or $5,000 (more pages or a large catalogue)", "1 to 2, 2 to 4 or 3 to 6 weeks", "Usually Sanity or Payload", "15 days of free support on Starter, 30 on the others; bugs in our own work are still fixed free after that"],
+      [<Link key="pcg" href="/pricing">PandaCodeGen (Stafford, Texas)</Link>, "From $1,500 (up to 7 pages), $3,500 (8 to 20 pages) or $5,000 (more pages, or more than 500 products)", "1 to 2, 2 to 4 or 3 to 6 weeks", "Usually Sanity or Payload", "15 days of free support on Starter, 30 on the others; bugs in our own work are still fixed free after that"],
     ]} />
     <p>A headless CMS is a separate editing screen that sends your words and images to the website. A redirect, also called a 301, forwards an old address to its new one. All five agencies say on the pages linked above that they set up redirects for old addresses that change.</p>
 
@@ -41,7 +41,7 @@ export default function Page() {
     <p>A small site on a fixed budget fits our Starter or Growth package, or eSEOspace. A large content library or a store may suit an agency priced from $8,000 or more. This is our opinion from the pages above, not a ranking.</p>
     <ul>
       <li><strong>Under about 20 pages:</strong> look at the lower prices first. Social Animal&apos;s own page says it&apos;s the wrong choice for a site under 20 pages with little traffic.</li>
-      <li><strong>An online store or 1,000+ pages:</strong> Social Animal publishes a separate price and timeline for these. Our Scale package covers large catalogues, quoted to scope.</li>
+      <li><strong>An online store or 1,000+ pages:</strong> Social Animal publishes a separate price and timeline for these. Our Scale package covers stores with more than 500 products, quoted to scope.</li>
       <li><strong>You want Contentful as your editor:</strong> Lucky Media names it as one of its two.</li>
       <li><strong>You&apos;re in Europe:</strong> INSYNC is a German agency that prices in euros. It builds with a simpler website tool called Astro and uses Next.js when a site needs a login or changes for each visitor.</li>
       <li><strong>You want to keep the WordPress editor:</strong> eSEOspace and Social Animal both say WordPress can stay behind the new site.</li>

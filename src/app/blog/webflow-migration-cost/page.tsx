@@ -234,7 +234,7 @@ export default function WebflowMigrationCostPage() {
                     <BlogHeader>The four planning tiers for a Webflow migration</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Page count decides where you start: up to 7 pages is Starter, 8 to 20 is Growth, and a larger site, a large catalogue or more than one language is Scale. The last column is what moves the price from there. It goes up when the CMS reference graph gets complicated, when something has to be rebuilt because Webflow will not export it, or when more systems have to keep talking to each other after launch.
+                            Page count decides where you start: up to 7 pages is Starter, 8 to 20 is Growth, and a larger site, more than 500 products or more than one language is Scale. The last column is what moves the price from there. It goes up when the CMS reference graph gets complicated, when something has to be rebuilt because Webflow will not export it, or when more systems have to keep talking to each other after launch.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: The four planning tiers for a Webflow migration">
@@ -245,7 +245,7 @@ export default function WebflowMigrationCostPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Up to 7 pages, with limited templates and integrations</td><td className="p-4">Several linked collections, content cleanup, complex forms and custom behavior</td></tr>
                                 <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">8 to 20 pages, with structured content</td><td className="p-4">Design change, complex CMS, analytics, localization and integrations</td></tr>
-                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, a large catalogue or more than one language</td><td className="p-4">Commerce, user systems, custom applications, data and governance</td></tr>
+                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, more than 500 products or more than one language</td><td className="p-4">Commerce, user systems, custom applications, data and governance</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Requirements outside the standard tiers</td><td className="p-4">Program size, compliance, multiple markets, complex data or ongoing team</td></tr>
                             </tbody>
                         </table>

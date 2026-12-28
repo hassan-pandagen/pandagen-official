@@ -207,8 +207,8 @@ export default function WebsiteCostGuide() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Starter</th><td className="p-4 align-top">$1,500</td><td className="p-4 align-top">Up to 7 pages, with an editor for your text, photos and blog posts</td><td className="p-4 align-top">1 to 2 weeks</td><td className="p-4 align-top">$450</td><td className="p-4 align-top">$1,050</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Growth</th><td className="p-4 align-top">$3,500</td><td className="p-4 align-top">8 to 20 pages, with an editor set up around your own kinds of content, such as services or projects</td><td className="p-4 align-top">2 to 4 weeks</td><td className="p-4 align-top">$1,050</td><td className="p-4 align-top">$2,450</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Scale</th><td className="p-4 align-top">From $5,000</td><td className="p-4 align-top">More than 20 pages, a large store, several languages</td><td className="p-4 align-top">3 to 6 weeks</td><td className="p-4 align-top">From $1,500</td><td className="p-4 align-top">From $3,500</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Growth</th><td className="p-4 align-top">$3,500</td><td className="p-4 align-top">8 to 20 pages or 51 to 500 products, with an editor set up around your own kinds of content, such as services or projects</td><td className="p-4 align-top">2 to 4 weeks</td><td className="p-4 align-top">$1,050</td><td className="p-4 align-top">$2,450</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Scale</th><td className="p-4 align-top">From $5,000</td><td className="p-4 align-top">More than 20 pages, more than 500 products or several languages</td><td className="p-4 align-top">3 to 6 weeks</td><td className="p-4 align-top">From $1,500</td><td className="p-4 align-top">From $3,500</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -218,10 +218,10 @@ export default function WebsiteCostGuide() {
 
                     <BlogHeader id="is-1500-good">Is $1,500 a good price for a website?</BlogHeader>
                     <BlogText>
-                        It&apos;s a fair price for a small site when you know what you want. That means a few pages, text you can supply, and a contact form. A small store can fit too if it has a short catalogue and a standard checkout. If customers ask for a price instead of paying online, <Link href="/blog/product-catalog-website-without-cart" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">a product catalog without a cart</Link> may be all you need.
+                        It&apos;s a fair price for a small site when you know what you want. That means a few pages, text you can supply, and a contact form. A small store can fit too, with up to 50 products and a standard checkout. If customers ask for a price instead of paying online, <Link href="/blog/product-catalog-website-without-cart" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">a product catalog without a cart</Link> may be all you need.
                     </BlogText>
                     <BlogText>
-                        Treat $1,500 as a warning sign if the job has grown and the price hasn&apos;t. A large catalogue, customer logins, a connection to your customer list tool (CRM) or 200 old pages to move won&apos;t fit in that budget. Something gets left out, and it can be testing, forwarding old addresses (redirects) or handing over your accounts. Ask which of those the price includes.
+                        Treat $1,500 as a warning sign if the job has grown and the price hasn&apos;t. Hundreds of products, customer logins, a connection to your customer list tool (CRM) or 200 old pages to move won&apos;t fit in that budget. Something gets left out, and it can be testing, forwarding old addresses (redirects) or handing over your accounts. Ask which of those the price includes.
                     </BlogText>
 
                     <BlogHeader id="who-builds-it">Which option fits your budget?</BlogHeader>

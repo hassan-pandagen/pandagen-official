@@ -47,7 +47,7 @@ export default function MigrationCalculator({ terms }: { terms: Term[] }) {
   const n = { pages: count(pages), posts: count(posts), products: count(products) };
   const links = n.pages + n.posts + n.products;
   const estimate = n.pages
-    ? estimateProject(terms, { pages: n.pages, needsSystem: has("booking") || has("login"), largeStore: has("subscriptions"), moreThanOneLanguage: has("languages"), replacesExistingSite: true })
+    ? estimateProject(terms, { pages: n.pages, products: n.products, needsSystem: has("booking") || has("login"), largeStore: has("subscriptions"), moreThanOneLanguage: has("languages"), replacesExistingSite: true })
     : null;
   const moves = [
     n.pages ? `${plural(n.pages, "page", "pages")} to rebuild` : "",
@@ -118,9 +118,6 @@ export default function MigrationCalculator({ terms }: { terms: Term[] }) {
               {estimate.notes.map((note) => <p key={note} className="mt-2 leading-7 text-stone-700">{note}</p>)}
               {/* 28 Dec 2026, owner: a site with 300 old posts isn't a 7-page website. No exact limit was given, so this warns from 100 and says "expect". */}
               {n.posts >= 100 && <p className="mt-2 leading-7">This price includes a small blog. With {plural(n.posts, "blog post", "blog posts")} to move, expect a higher quote.</p>}
-              {n.products > 0 && estimate.plan !== "Scale" && estimate.plan !== "Website + operations system" && (
-                <p className="mt-2 leading-7 text-stone-700">A store with a few products starts on the plan above. A large catalogue starts on Scale, from $5,000.</p>
-              )}
               <p className="mt-2 leading-7">
                 <Link href="/pricing" className="underline">See what each plan includes</Link>
                 {platform >= 0 && (
