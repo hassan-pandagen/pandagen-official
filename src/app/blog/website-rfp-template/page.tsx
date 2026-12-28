@@ -311,7 +311,7 @@ export default function WebsiteRfpTemplatePage() {
                         {rfpExample.sections.map((section) => (
                             <div key={section.h} className="mb-6 last:mb-0">
                                 <h3 className="mb-2 text-lg font-bold text-charcoal">{section.h}</h3>
-                                <ul className="list-disc space-y-1 pl-6 text-stone-700">
+                                <ul className="list-disc space-y-1 pl-6 text-stone-700 wrap-break-word">
                                     {section.items.map((item) => <li key={item}>{item}</li>)}
                                 </ul>
                                 {section.tip && (

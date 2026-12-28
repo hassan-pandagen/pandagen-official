@@ -19,7 +19,7 @@ const chapters: WalkthroughChapter[] = [
         height: 914,
         alt: "The MyCustomPatches homepage showing category cards for Custom Chenille, PVC, Woven, Leather, Shoes Charm and Embroidery Patches.",
         label: "Category grid",
-        body: "Each category card links straight into that product's own page -- the same shared template every category runs on.",
+        body: "Each category card links straight into that product's own page, on the same shared template every category runs on.",
       },
     ],
   },
@@ -27,9 +27,9 @@ const chapters: WalkthroughChapter[] = [
     id: "product-template",
     label: "Product template",
     title: "One template, every category.",
-    description: "Every product category page runs on the same shared template -- this one's Custom Chenille Patches, but the layout, fields and CTA are identical across all eight.",
+    description: "Every product category page runs on the same shared template. This one's Custom Chenille Patches, but the layout, fields and CTA are identical across all eight.",
     detail: "A photo gallery, a feature checklist, and the specifics that actually change a customer's decision: turnaround time (12 to 14 days standard, 4 to 7 days rush), minimum order quantity (as low as 50 units), and what's included (professional digitization, free revisions).",
-    note: "This is the same ProductPageTemplate component referenced in the migration record -- one template change applies to all eight category pages at once.",
+    note: "This is the same ProductPageTemplate component referenced in the migration record: one template change applies to all eight category pages at once.",
     shots: [
       {
         key: "chenille",
@@ -57,7 +57,7 @@ const chapters: WalkthroughChapter[] = [
         height: 914,
         alt: "The MyCustomPatches 'Your production partner from design to finished patches' page, showing four steps: Submit Your Design, Approve Your Mockup, Production Begins, Receive Ready Patches.",
         label: "Design to production",
-        body: "Four steps, each with its own detail and its own path to a quote -- not one generic “how it works” paragraph.",
+        body: "Four steps, each with its own detail and its own path to a quote, not one generic “how it works” paragraph.",
       },
     ],
   },
@@ -73,7 +73,7 @@ export default function MyCustomPatchesWalkthrough() {
       lead={<>The <strong>storefront</strong> customers browse, the <strong>product template</strong> that runs every category page, and the <strong>order process</strong> behind each purchase.</>}
       navAriaLabel="Explore the MyCustomPatches build"
       chapters={chapters}
-      handoff="Design submitted, mockup approved, patches produced -- the same four-step process and the same product template across all eight categories."
+      handoff="Design submitted, mockup approved, patches produced: the same four-step process and the same product template across all eight categories."
     />
   );
 }

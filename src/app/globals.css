@@ -471,6 +471,11 @@
     outline-offset: 2px;
   }
 
+  /* Only "Skip to main content" puts the cursor here (HtmlShell), so no ring around the whole page. */
+  main:focus-visible {
+    outline: none;
+  }
+
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 100px;
@@ -526,6 +531,14 @@
   }
   p, li {
     text-wrap: pretty;
+  }
+
+  /* At 320px a long word (WOOCOMMERCE, MYCUSTOMPATCHES) fits only at normal spacing. When a reader
+     widens the spacing it breaks instead of being cut off (WCAG 1.4.12). */
+  @media (max-width: 360px) {
+    h1, h2, h3, h4 {
+      overflow-wrap: anywhere;
+    }
   }
 }
 

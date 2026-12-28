@@ -48,11 +48,11 @@ export default function PlatformComparisonAnimation() {
   }, []);
 
   return (
-    <div role="img" aria-label="Interactive comparison of requirements to verify when choosing a hosted platform or a custom Next.js build" className="relative w-full md:aspect-2/1 bg-linear-to-br from-stone-50 to-white rounded-2xl border border-stone-200 overflow-hidden">
+    <div role="img" aria-label="Interactive comparison of requirements to verify when choosing a hosted platform or a custom Next.js build" className="relative w-full md:aspect-2/1 bg-linear-to-br from-stone-50 to-white rounded-2xl border border-stone-200 overflow-clip">
       <style>{`@keyframes rowReveal { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: translateX(0); } } .cmp-row { animation: rowReveal 0.4s ease-out forwards; }`}</style>
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(234,88,12,0.04),transparent_60%)]" />
 
-      <div className="relative h-full flex flex-col px-5 md:px-10 py-4 md:py-6">
+      <div className="relative min-h-full flex flex-col px-5 md:px-10 py-4 md:py-6">
         {/* Title */}
         <div className="text-center mb-2 md:mb-3">
           <span className="text-xs md:text-sm font-bold text-stone-600 uppercase tracking-[0.2em]">Hosted Platform vs Custom Next.js</span>

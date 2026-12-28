@@ -28,7 +28,7 @@ import CaseStudyFaqs, { type CaseStudyFaq } from "@/components/redesign/case-stu
 const built = [
   {
     label: "Nothing goes public until she approves it",
-    body: "Five of the site's nine content types are visitor-submitted -- testimonies, questions, comments, contact messages, content reports. Each is written to the CMS in a pending state by a server-side route, filtered out of every public query until the owner sets it to approved.",
+    body: "Five of the site's nine content types are visitor-submitted: testimonies, questions, comments, contact messages, content reports. Each is written to the CMS in a pending state by a server-side route, filtered out of every public query until the owner sets it to approved.",
   },
   {
     label: "Video uploads that clean up after themselves",
@@ -89,7 +89,7 @@ export function Ladies4JesusCaseStudyPreview({ faqs = [] }: { faqs?: CaseStudyFa
             Also in scope.
           </h2>
           <p className="mt-4 max-w-[42rem] text-[15px] leading-[1.6]" style={{ color: T.quiet }}>
-            No before-and-after performance numbers are quoted here -- nobody recorded the previous platform&apos;s
+            No before-and-after performance numbers are quoted here, because nobody recorded the previous platform&apos;s
             load times or hosting costs before it was replaced, so there&apos;s no baseline to compare a launch
             reading against.
           </p>

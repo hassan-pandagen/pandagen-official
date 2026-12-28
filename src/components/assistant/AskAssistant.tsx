@@ -751,6 +751,7 @@ export default function AskAssistant() {
       <button
         ref={launcherRef}
         type="button"
+        lang="en"
         aria-label={unread ? "Hassan replied. Open Panda Assistant" : "Open Panda Assistant, our AI assistant"}
         aria-haspopup="dialog"
         aria-expanded={open}
@@ -770,7 +771,7 @@ export default function AskAssistant() {
 
       {/* ── Conversation panel ────────────────────────────────────────── */}
       {open && (
-        <div data-assistant-dialog data-lenis-prevent className="fixed inset-0 z-[100] overscroll-contain">
+        <div data-assistant-dialog data-lenis-prevent lang="en" className="fixed inset-0 z-[100] overscroll-contain">
           <div className={ui.backdrop} onClick={close} aria-hidden="true" />
           <div
             ref={panelRef}
@@ -814,7 +815,8 @@ export default function AskAssistant() {
               </div>
             </div>
 
-            <div ref={listRef} role="log" aria-label="Messages" tabIndex={0} aria-live="polite" className={ui.messages}>
+            {/* The replies follow the visitor's language, so the list keeps the page's. */}
+            <div ref={listRef} lang={document.documentElement.lang} role="log" aria-label="Messages" tabIndex={0} aria-live="polite" className={ui.messages}>
               {messages.length === 0 && (
                 <>
                   <div className={ui.welcome}>

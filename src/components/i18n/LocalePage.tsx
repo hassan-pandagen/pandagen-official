@@ -899,7 +899,7 @@ export function LocaleFooter({
               </address>
             </li>
           </ul>
-          <SocialLinks tone="light" className="mt-5" />
+          <div lang="en"><SocialLinks tone="light" className="mt-5" /></div>
         </div>
 
         <div>
@@ -937,7 +937,7 @@ export function LocaleFooter({
       {/* The extra space keeps the last links clear of the floating chat button. */}
       <div className="border-t border-stone-200 bg-white pb-24 pt-5">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 text-xs font-medium uppercase tracking-wide text-stone-600 md:flex-row md:items-center md:justify-between">
-          <span>&copy; 2026 PandaCodeGen. All rights reserved.</span>
+          <span lang="en">&copy; 2026 PandaCodeGen. All rights reserved.</span>
           <div className="flex flex-wrap gap-5">
             <Link href="/privacy" hrefLang="en" lang="en" className="inline-flex min-h-6 items-center hover:text-cognac">
               Privacy

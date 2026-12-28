@@ -43,7 +43,7 @@ const built = [
   },
   {
     label: "Forms with no server to maintain",
-    body: "Quote and contact forms run on React Hook Form with Zod validation, delivered by Web3Forms -- no custom form backend to run. Design-file uploads go straight to Cloudinary.",
+    body: "Quote and contact forms run on React Hook Form with Zod validation, delivered by Web3Forms, so there is no custom form backend to run. Design-file uploads go straight to Cloudinary.",
   },
   {
     label: "A single DNS cutover, not a slow migration",
@@ -65,7 +65,7 @@ export function MyCustomPatchesCaseStudyPreview({ faqs = [] }: { faqs?: CaseStud
         </p>
 
         <p className="mt-6 max-w-[40rem] text-[17px] leading-[1.65]" style={{ color: T.body }}>
-          {clientIdentity("mycustompatches")} ran on WordPress for years before moving to a custom Next.js build --
+          {clientIdentity("mycustompatches")} ran on WordPress for years before moving to a custom Next.js build.
           URL mapping and redirects were planned before cutover. The project record reports no ranking losses
           in the 30-day post-launch monitoring window.
         </p>

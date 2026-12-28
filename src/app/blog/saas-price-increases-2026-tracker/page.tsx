@@ -201,7 +201,7 @@ export default function SaasPriceIncreases2026TrackerPage() {
                             Prices are in US dollars per month, before taxes, discounts and add-ons. Webflow prices are per site.
                             A yearly Webflow price shows the monthly equivalent of the annual bill.
                         </p>
-                        <div className="overflow-hidden rounded-xl border border-stone-900/15">
+                        <div className="overflow-x-auto rounded-xl border border-stone-900/15">
                             <table className="w-full border-collapse text-left text-sm text-charcoal">
                                 <caption className="sr-only">Published monthly list prices before and after the 2026 updates</caption>
                                 <thead className="bg-cognac/10">

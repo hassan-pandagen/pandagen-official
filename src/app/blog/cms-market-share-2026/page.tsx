@@ -210,7 +210,7 @@ export default function CmsMarketShare2026Page() {
                     </BlogText>
 
                     <BlogHeader id="by-year">CMS market share by year, 2015 to 2026</BlogHeader>
-                    <div className="mb-10 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="CMS market share by year">
+                    <div className="relative mb-10 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="CMS market share by year">
                         <table className="w-full text-left text-sm">
                             <caption className="sr-only">
                                 Content management system market share by year, 2015 to 2026, as a percentage of the

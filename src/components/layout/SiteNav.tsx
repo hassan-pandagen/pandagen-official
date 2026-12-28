@@ -132,6 +132,7 @@ export default function SiteNav() {
   const buttonRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
   const topNavRef = useRef<HTMLElement>(null);
+  const headerRef = useRef<HTMLElement>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
 
@@ -158,10 +159,13 @@ export default function SiteNav() {
     const onScroll = () => {
       if (frame) return;
       frame = window.requestAnimationFrame(() => {
+        frame = 0;
+        // The full menu and the menu button swap places here. Not while the keyboard cursor is in the
+        // header: it would vanish along with the one that goes.
+        if (headerRef.current?.querySelector(":focus-visible")) return;
         const compact = window.scrollY > 110;
         setScrolled(compact);
         if (compact) setActiveDropdown(null);
-        frame = 0;
       });
     };
     onScroll();
@@ -179,6 +183,18 @@ export default function SiteNav() {
     document.addEventListener("pointerdown", onPointerDown);
     return () => document.removeEventListener("pointerdown", onPointerDown);
   }, []);
+
+  // Escape closes an open dropdown wherever the cursor is: a mouse opens it without moving the cursor.
+  useEffect(() => {
+    if (!activeDropdown) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      setActiveDropdown(null);
+      if (headerRef.current?.contains(document.activeElement)) dropdownTriggerRef.current?.focus({ preventScroll: true });
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [activeDropdown]);
 
   // Close on navigation, including back/forward, which no link click sees.
   // Adjusted during render rather than in an effect (React's documented pattern
@@ -249,8 +265,8 @@ export default function SiteNav() {
   return (
     <>
       {/* ── Floating bar ─────────────────────────────────────────────────── */}
-      <header onMouseLeave={() => { if (!dropdownRef.current?.contains(document.activeElement)) setActiveDropdown(null); }} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setActiveDropdown(null); }} onKeyDown={(event) => { if (event.key === "Escape" && activeDropdown) { setActiveDropdown(null); dropdownTriggerRef.current?.focus({ preventScroll: true }); } }} className={`sticky top-0 z-[60] flex min-h-[88px] items-center transition-colors duration-500 ${scrolled ? "border-b border-transparent bg-transparent" : "border-b border-[#1C1917]/15 bg-[#EBE9E4]"}`}>
-        <div className={`mx-auto flex w-[calc(100%-16px)] items-center justify-between border px-2 transition-[max-width,min-height,padding,box-shadow,background-color,border-color] duration-500 ease-[cubic-bezier(.22,1,.36,1)] motion-reduce:transition-none min-[380px]:w-[calc(100%-32px)] min-[380px]:px-4 md:px-6 xl:justify-start ${scrolled ? "min-h-[64px] max-w-[560px] gap-2 border-[#1C1917]/15 shadow-[0_14px_40px_-18px_rgba(28,25,23,.5)]" : "min-h-[86px] max-w-[1440px] gap-2 border-transparent sm:gap-6"}`} style={{ backgroundColor: scrolled ? "#EBE9E4" : "transparent" }}>
+      <header ref={headerRef} onMouseLeave={() => { if (!dropdownRef.current?.contains(document.activeElement)) setActiveDropdown(null); }} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setActiveDropdown(null); }} className={`sticky top-0 z-[60] flex min-h-[88px] items-center transition-colors duration-500 ${scrolled ? "border-b border-transparent bg-transparent" : "border-b border-[#1C1917]/15 bg-[#EBE9E4]"}`}>
+        <div className={`mx-auto flex w-[calc(100%-16px)] items-center justify-between border px-2 transition-[max-width,min-height,padding,box-shadow,background-color,border-color] duration-500 ease-[cubic-bezier(.22,1,.36,1)] motion-reduce:transition-none min-[380px]:w-[calc(100%-32px)] min-[380px]:px-4 md:px-6 xl:justify-start ${scrolled ? "min-h-[64px] max-w-[560px] gap-2 sm:min-w-max border-[#1C1917]/15 shadow-[0_14px_40px_-18px_rgba(28,25,23,.5)]" : "min-h-[86px] max-w-[1440px] gap-2 border-transparent sm:gap-6"}`} style={{ backgroundColor: scrolled ? "#EBE9E4" : "transparent" }}>
           <Link prefetch={false} href="/" className={`shrink-0 text-[16px] tracking-[-0.01em] transition-[font-size] duration-500 min-[380px]:text-[18px] sm:text-[21px] ${scrolled ? "sm:text-[19px]" : ""}`} style={{ color: INK, fontFamily: "Zodiak, Georgia, serif", fontWeight: 700 }}>PandaCodeGen<span style={{ color: ACCENT }}>.</span></Link>
           <nav ref={topNavRef} aria-label="Primary navigation" inert={scrolled} className={`hidden min-w-0 items-center gap-1 whitespace-nowrap transition-[max-width,opacity,transform] duration-500 motion-reduce:transition-none xl:ml-[clamp(35px,4vw,85px)] xl:flex ${scrolled ? "pointer-events-none max-w-0 scale-90 overflow-hidden opacity-0" : "max-w-[720px] scale-100 opacity-100"}`}>
             {primary.map((link) => dropdowns[link.name] ? (
@@ -452,6 +468,8 @@ export default function SiteNav() {
         @keyframes work-nav-reveal { from { opacity: .4; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
         @media (prefers-reduced-motion: reduce) { .cta-solid { transition: none; } .work-nav-preview { animation: none; } }
       `}</style>
+      {/* Where "Skip to main content" lands until the scripts have loaded. Empty on purpose: see HtmlShell. */}
+      <div id="main-content" tabIndex={-1} className="outline-hidden" />
     </>
   );
 }

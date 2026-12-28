@@ -151,21 +151,9 @@ export default function RootLayout({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(siteGraph) }}
       />
       <ConsentProvider>
-          {/* Skip-navigation for keyboard + screen reader users (WCAG 2.4.1) */}
-          <a
-            href="#main-content"
-            className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:bg-charcoal focus:text-white focus:px-4 focus:py-2 focus:rounded-md focus:font-bold focus:no-underline focus:outline-2 focus:outline-cognac"
-          >
-            Skip to main content
-          </a>
-
           <ConsentManagedServices />
           <ReferrerBanner referrerMap={referrerMap} />
-          <SmoothScroll>
-            <div id="main-content" tabIndex={-1}>
-              {children}
-            </div>
-          </SmoothScroll>
+          <SmoothScroll>{children}</SmoothScroll>
           <AskAssistant />
           <CookieConsent />
       </ConsentProvider>

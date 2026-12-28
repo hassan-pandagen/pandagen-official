@@ -57,6 +57,8 @@ export default function RestyledShell({ kind, locale, footerLinksOnly = false, c
   return (
     <PreviewShell condensed contentTag="div" showChrome={!isLocale} footerLinksOnly={footerLinksOnly}>
       {isLocale && <LocaleNav locale={locale} />}
+      {/* Where "Skip to main content" lands until the scripts have loaded. Other pages get it from SiteNav. */}
+      {isLocale && <div id="main-content" tabIndex={-1} className="outline-hidden" />}
       <div className={styles.surface} data-kind={kind} data-locale={isLocale ? locale : undefined} lang={isLocale ? locale : undefined}>
         {children}
       </div>

@@ -18,10 +18,10 @@ export default function CostStackAnimation() {
       ref={ref}
       role="img"
       aria-label="Total cost of ownership model covering platform, delivery, operations, change, and exit costs"
-      className="relative w-full md:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 to-white"
+      className="relative w-full md:aspect-2/1 overflow-clip rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 to-white"
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(180,83,9,0.09),transparent_52%)]" />
-      <div className="relative flex h-full flex-col px-5 py-5 md:px-9 md:py-7">
+      <div className="relative flex min-h-full flex-col px-5 py-5 md:px-9 md:py-7">
         <div className="mb-3 text-center">
           <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-cognac">Total cost of ownership</p>
           <p className="mt-1 text-sm font-semibold text-charcoal md:text-base">Compare the same scope over the same time horizon.</p>

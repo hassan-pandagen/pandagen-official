@@ -18,10 +18,10 @@ export default function SignalLeakAnimation() {
       ref={ref}
       role="img"
       aria-label="Conversion measurement controls covering consent, event coverage, payload quality, deduplication, and outcome verification"
-      className="relative w-full md:aspect-2/1 overflow-hidden rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 to-white"
+      className="relative w-full md:aspect-2/1 overflow-clip rounded-2xl border border-stone-200 bg-linear-to-br from-stone-50 to-white"
     >
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(180,83,9,0.09),transparent_52%)]" />
-      <div className="relative flex h-full flex-col px-5 py-5 md:px-9 md:py-7">
+      <div className="relative flex min-h-full flex-col px-5 py-5 md:px-9 md:py-7">
         <div className="mb-3 text-center">
           <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-cognac">Conversion measurement</p>
           <p className="mt-1 text-sm font-semibold text-charcoal md:text-base">Server-side collection adds another path, not perfect attribution.</p>

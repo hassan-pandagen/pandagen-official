@@ -1,2 +1,4 @@
 .title{font-family:var(--display,Anton),Impact,sans-serif;font-size:clamp(2.8rem,6vw,5rem);font-weight:700;line-height:.98;letter-spacing:-.02em;color:#1c1917;overflow-wrap:anywhere}
 .title span{color:#ad3d0b}
+/* MYCUSTOMPATCHES is one word, and at the full size it broke in two on phones up to 365px wide. */
+@media(max-width:400px){.title{font-size:clamp(2.2rem,11.5vw,2.8rem)}}

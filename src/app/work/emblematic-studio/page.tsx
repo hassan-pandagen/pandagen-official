@@ -49,7 +49,7 @@ const pageFaqs: { question: string; answer: string }[] = [
     },
     {
         question: "Why does a 22-product catalogue need a typed registry?",
-        answer: "Because the same 22 products appear in seven places: the desktop mega-menu, the mobile navigation, the catalogue index, the individual product pages, related-product cards, the quote form's options, and the sitemap. Without a single source they drift, and the failure is silent -- a product quietly missing from the quote dropdown, or a sitemap entry for a page that no longer exists. Adding a product here means extending one typed union and one object; everything else follows from it, including the server-side validation that rejects a product value the catalogue does not contain.",
+        answer: "Because the same 22 products appear in seven places: the desktop mega-menu, the mobile navigation, the catalogue index, the individual product pages, related-product cards, the quote form's options, and the sitemap. Without a single source they drift, and the failure is silent: a product quietly missing from the quote dropdown, or a sitemap entry for a page that no longer exists. Adding a product here means extending one typed union and one object; everything else follows from it, including the server-side validation that rejects a product value the catalogue does not contain.",
     },
     {
         question: "What happens to artwork a visitor uploads with a quote?",
@@ -65,7 +65,7 @@ const pageFaqs: { question: string; answer: string }[] = [
     },
     {
         question: "What is deliberately not finished?",
-        answer: "Three things, and they are documented rather than hidden. The quote rate limiter is an in-memory counter, which does not survive a serverless instance restart and is not shared between instances -- adequate as a speed bump, not as durable abuse control. There is no automated test suite, so verification is typecheck, lint, build and manual browser testing. And submitted briefs are not persisted anywhere, so there is no CRM, retention policy or deletion workflow. Each of those is a defensible scope decision for this project, and each becomes a real requirement if volume or obligations change.",
+        answer: "Three things, and they are documented rather than hidden. The quote rate limiter is an in-memory counter, which does not survive a serverless instance restart and is not shared between instances, so it is adequate as a speed bump, not as durable abuse control. There is no automated test suite, so verification is typecheck, lint, build and manual browser testing. And submitted briefs are not persisted anywhere, so there is no CRM, retention policy or deletion workflow. Each of those is a defensible scope decision for this project, and each becomes a real requirement if volume or obligations change.",
     },
 ];
 

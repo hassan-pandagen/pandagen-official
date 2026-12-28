@@ -160,6 +160,7 @@ export default function CookieConsent() {
   const banner = showBanner ? (
         <section
           ref={bannerRef}
+          lang="en"
           aria-label="Cookie and privacy choices"
           data-cookie-control
           style={{ zIndex: 2147483000 }}
@@ -247,6 +248,7 @@ export default function CookieConsent() {
           onClick={() => openPreferences()}
           style={{ zIndex: 2147483000 }}
           className="fixed bottom-4 left-4 z-[90] hidden sm:inline-flex h-11 w-11 items-center justify-center rounded-full border border-stone-300 bg-[#faf7f1] text-stone-600 shadow-md transition-colors hover:border-[#ad3d0b] hover:bg-white hover:text-[#ad3d0b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ad3d0b]"
+          lang="en"
           title="Cookie preferences"
           aria-label="Open cookie preferences"
         >
@@ -256,6 +258,7 @@ export default function CookieConsent() {
 
       <dialog
         ref={dialogRef}
+        lang="en"
         aria-labelledby="cookie-preferences-title"
         aria-describedby="cookie-preferences-description"
         onCancel={(event) => {

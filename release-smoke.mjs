@@ -70,6 +70,12 @@ try {
   expect(home.headers.has("strict-transport-security"), "/: Strict-Transport-Security is missing");
   expect(!home.headers.has("x-powered-by"), "/: framework disclosure header must be disabled");
 
+  // "Skip to main content" has to land after the header, on something empty (29 Dec 2026).
+  for (const path of ["/", "/contact", "/blog/how-much-does-a-website-cost", "/fr", "/__release-smoke_missing_page__"]) {
+    const parts = (await (await request(path)).text()).split('id="main-content"');
+    expect(parts.length === 2 && /<\/(header|nav)>/.test(parts[0]) && /^[^>]*><\/div>/.test(parts[1]), `${path}: the skip link has no empty target after the header`);
+  }
+
   await checkStatus("/robots.txt", 200);
   await checkStatus("/sitemap.xml", 200);
   await checkStatus("/manifest.json", 200);
