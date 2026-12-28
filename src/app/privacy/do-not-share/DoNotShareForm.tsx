@@ -1,6 +1,7 @@
 "use client";
 
 import { useSubmission } from "@/hooks/useSubmission";
+import { focusOnShow } from "@/lib/focusOnShow";
 
 const FALLBACK = "We could not record that just now. Please email info@pandacodegen.com.";
 
@@ -31,7 +32,7 @@ export default function DoNotShareForm() {
 
   if (submission.status === "sent") {
     return (
-      <p role="status" className="rounded-xl border border-stone-300 bg-white p-5 text-charcoal">
+      <p ref={focusOnShow} tabIndex={-1} role="status" className="rounded-xl border border-stone-300 bg-white p-5 text-charcoal outline-hidden">
         Done. We will not share information linked to that email address with advertising platforms, including for
         any enquiry it sends us in future.
       </p>
@@ -54,8 +55,8 @@ export default function DoNotShareForm() {
       />
       <button
         type="submit"
-        disabled={submission.status === "sending"}
-        className="rounded-full bg-charcoal px-6 py-3 text-sm font-semibold text-white disabled:opacity-60"
+        aria-disabled={submission.status === "sending"}
+        className="rounded-full bg-charcoal px-6 py-3 text-sm font-semibold text-white aria-disabled:opacity-60"
       >
         {submission.status === "sending" ? "Sending…" : "Do not share my information"}
       </button>

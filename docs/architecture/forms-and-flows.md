@@ -42,6 +42,10 @@ try {
 
 `submission.reset()` makes any request still in flight stale, so its answer can't change the form. Call it when a dialog closes or a form is cleared. The logic is in `src/lib/forms/submissionGate.ts`, which has no React in it and is unit tested.
 
+The thank-you that replaces a form takes the cursor: put `ref={focusOnShow} tabIndex={-1}` (`src/lib/focusOnShow.ts`) on its heading or message. A form is taller than its thank-you, so without this the message ends up above the screen on a phone.
+
+While it sends, a button gets `aria-disabled={...}`, not `disabled`: a button that switches itself off drops the cursor, so after an error a keyboard visitor has to find it again. `submission.start()` already ignores the extra clicks.
+
 The audit tool's email pop-up (`src/components/audit/AuditEmailGate.tsx`) and the "do not share" form (`src/app/privacy/do-not-share/DoNotShareForm.tsx`) use the same hook, though each posts to its own route.
 
 ## Chat modes

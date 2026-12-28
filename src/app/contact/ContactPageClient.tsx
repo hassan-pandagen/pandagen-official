@@ -14,6 +14,7 @@ import { useRef, useState } from "react";
 import { useLeadFormFunnel } from "@/hooks/useLeadFormFunnel";
 import { useSubmission } from "@/hooks/useSubmission";
 import { submitQuoteLead } from "@/lib/forms/submitQuoteLead";
+import { focusOnShow } from "@/lib/focusOnShow";
 import { DISPLAY, MONO, T } from "@/components/redesign/tokens";
 
 const platforms = [
@@ -195,13 +196,15 @@ export default function ContactPageClient() {
             {isSuccess ? (
               <div className="flex min-h-[460px] flex-col items-center justify-center text-center" role="status" aria-live="polite">
                 <CheckCircle2 className="mb-5 h-12 w-12 text-cognac" aria-hidden="true" />
-                <h2 className="text-3xl font-bold tracking-tight">Your message is with us.</h2>
+                <h2 ref={focusOnShow} tabIndex={-1} className="text-3xl font-bold tracking-tight outline-hidden">Your message is with us.</h2>
                 <p className="mt-4 max-w-sm leading-relaxed text-stone-600">Hassan or Imran will reply by email, usually within one business day.</p>
                 <button type="button" onClick={() => {
                   formFunnel.reset();
                   formLoadedAtRef.current = 0;
                   setFieldErrors({});
                   submission.reset();
+                  // This button goes away with the thank-you, so the cursor moves to the form's heading.
+                  requestAnimationFrame(() => document.getElementById("contact-quote-form")?.focus());
                 }} className="mt-7 min-h-11 rounded-full border border-stone-300 px-5 py-3 text-sm font-semibold hover:border-cognac hover:text-cognac">
                   Send another message
                 </button>
@@ -251,7 +254,7 @@ export default function ContactPageClient() {
                   </div>
                   {submission.error && <div role="alert" className="rounded-xl border border-red-300 bg-red-50 p-4 text-sm text-red-800">{submission.error}</div>}
                   <div>
-                    <button type="submit" disabled={isSubmitting} className="flex min-h-13 w-full items-center justify-center gap-2 rounded-full bg-charcoal px-5 py-4 text-base font-bold text-white transition-colors hover:bg-cognac focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cognac disabled:cursor-not-allowed disabled:opacity-60">
+                    <button type="submit" aria-disabled={isSubmitting} className="flex min-h-13 w-full items-center justify-center gap-2 rounded-full bg-charcoal px-5 py-4 text-base font-bold text-white transition-colors hover:bg-cognac focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cognac aria-disabled:cursor-not-allowed aria-disabled:opacity-60">
                       {isSubmitting ? "Sending…" : "Send your message"} <Send className="h-4 w-4" aria-hidden="true" />
                     </button>
                     <p className="mt-3 text-center text-xs leading-5 text-stone-500">A founder replies, usually within one business day. Every message gets an answer, whether or not it turns into a quote.</p>

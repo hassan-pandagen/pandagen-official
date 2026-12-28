@@ -273,7 +273,7 @@ export default function AuditEmailGate({ isOpen, onClose, url, auditData, leadTo
                     <h2 id="audit-summary-dialog-title" className="text-xl font-bold text-white mb-1">
                       {action === 'review' ? 'Request my free founder review' : 'Email my audit report'}
                     </h2>
-                    <p className="text-stone-600 text-sm font-mono truncate">
+                    <p className="text-stone-300 text-sm font-mono truncate">
                       {url}
                     </p>
 
@@ -355,8 +355,8 @@ export default function AuditEmailGate({ isOpen, onClose, url, auditData, leadTo
 
                       <button
                         type="submit"
-                        disabled={isLoading}
-                        className="w-full py-4 bg-charcoal text-white font-bold text-base rounded-xl hover:bg-stone-800 transition-[background-color,box-shadow,scale] duration-150 ease-out motion-reduce:transition-none flex items-center justify-center gap-2 shadow-lg hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed"
+                        aria-disabled={isLoading}
+                        className="w-full py-4 bg-charcoal text-white font-bold text-base rounded-xl hover:bg-stone-800 transition-[background-color,box-shadow,scale] duration-150 ease-out motion-reduce:transition-none flex items-center justify-center gap-2 shadow-lg hover:shadow-xl aria-disabled:opacity-50 aria-disabled:cursor-not-allowed"
                       >
                         {isLoading ? (
                           <>

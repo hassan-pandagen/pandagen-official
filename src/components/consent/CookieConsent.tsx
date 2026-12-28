@@ -238,8 +238,9 @@ export default function CookieConsent() {
       {bannerHost ? createPortal(banner, bannerHost) : banner}
 
       {/* 12 Oct 2026, owner: hidden on phones (it covered the corner of the text while reading);
-          the footer's "Cookie settings" button reopens the same choices on every screen size. */}
-      {preferences && !preferencesOpen && !chatOpen && (
+          the footer's "Cookie settings" button reopens the same choices on every screen size.
+          It stays while the choices are open, so the cursor can come back to it when they close. */}
+      {preferences && !chatOpen && (
         <button
           type="button"
           data-cookie-control

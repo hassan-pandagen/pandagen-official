@@ -5,6 +5,7 @@ import { PHONE } from "@/data/company-facts";
 import { useLeadFormFunnel } from "@/hooks/useLeadFormFunnel";
 import { useSubmission } from "@/hooks/useSubmission";
 import { submitQuoteLead } from "@/lib/forms/submitQuoteLead";
+import { focusOnShow } from "@/lib/focusOnShow";
 
 const GENERIC_ERROR = `We could not send your request. Please email info@pandacodegen.com or call ${PHONE.display}.`;
 const FIELD =
@@ -22,18 +23,12 @@ export default function FreeAuditForm({ formId, leadLabel }: { formId: string; l
   const isSubmitted = submission.status === "sent";
   const isLoading = submission.status === "sending";
   const formLoadedAtRef = useRef(0);
-  const thanksRef = useRef<HTMLParagraphElement>(null);
   const honeypotId = useId();
   const formFunnel = useLeadFormFunnel({ formId, active: !isSubmitted });
 
   useEffect(() => {
     formLoadedAtRef.current = Date.now();
   }, []);
-
-  // On a phone the button sits below the message that replaces the form, so bring it into view.
-  useEffect(() => {
-    if (isSubmitted) thanksRef.current?.focus();
-  }, [isSubmitted]);
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -76,7 +71,7 @@ export default function FreeAuditForm({ formId, leadLabel }: { formId: string; l
     >
       <h2 id="free-audit-title" className="text-2xl font-bold leading-tight text-charcoal">Get a free audit</h2>
       {isSubmitted ? (
-        <p ref={thanksRef} role="status" tabIndex={-1} className="mt-4 scroll-mt-40 text-lg leading-7 text-charcoal outline-hidden">
+        <p ref={focusOnShow} role="status" tabIndex={-1} className="mt-4 scroll-mt-40 text-lg leading-7 text-charcoal outline-hidden">
           Thank you. Hassan or Imran will email you within 24 hours.
         </p>
       ) : (
@@ -125,8 +120,8 @@ export default function FreeAuditForm({ formId, leadLabel }: { formId: string; l
 
             <button
               type="submit"
-              disabled={isLoading}
-              className="press-feedback flex min-h-12 w-full items-center justify-center bg-charcoal px-6 py-3 font-bold text-white hover:bg-cognac disabled:cursor-not-allowed disabled:opacity-60"
+              aria-disabled={isLoading}
+              className="press-feedback flex min-h-12 w-full items-center justify-center bg-charcoal px-6 py-3 font-bold text-white hover:bg-cognac aria-disabled:cursor-not-allowed aria-disabled:opacity-60"
             >
               {isLoading ? "Sending…" : "Get my free audit"}
             </button>

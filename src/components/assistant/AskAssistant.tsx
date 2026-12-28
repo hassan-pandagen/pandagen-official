@@ -12,6 +12,7 @@ import CalModalButton from "@/components/ui/CalModalButton";
 import { PHONE } from "@/data/company-facts";
 import { trackGAEvent } from "@/components/GoogleAnalytics";
 import { submitQuoteLead } from "@/lib/forms/submitQuoteLead";
+import { focusOnShow } from "@/lib/focusOnShow";
 import { contactIn } from "@/lib/assistant/contact";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -510,8 +511,9 @@ export default function AskAssistant() {
     const lines = messages.filter((m) => m.role === "user").map((m) => `- ${m.content}`);
     setQuotePrefill(fitDetails(`From my conversation with the website assistant:\n${lines.join("\n")}`));
     track("assistant_handoff");
-    setOpen(false);
-    window.dispatchEvent(new Event("open-quote-modal"));
+    // close() puts the cursor back first, so the form can return it there when it closes.
+    close();
+    requestAnimationFrame(() => window.dispatchEvent(new Event("open-quote-modal")));
   }
 
   // The Slack thread is created by the visitor's first message (see
@@ -812,7 +814,7 @@ export default function AskAssistant() {
               </div>
             </div>
 
-            <div ref={listRef} aria-live="polite" className={ui.messages}>
+            <div ref={listRef} role="log" aria-label="Messages" tabIndex={0} aria-live="polite" className={ui.messages}>
               {messages.length === 0 && (
                 <>
                   <div className={ui.welcome}>
@@ -905,7 +907,13 @@ export default function AskAssistant() {
                               // 5 Oct 2026: closing in the same tick unmounted the button before
                               // CalModalButton's handler opened the calendar, so nothing happened.
                               // Close after the click has been handled.
-                              setTimeout(() => setOpen(false), 0);
+                              setTimeout(() => {
+                                setOpen(false);
+                                // With scheduling off, the cookie question opened instead. After it, go back to the chat button.
+                                document.querySelector("dialog[open]")?.addEventListener("close", () => {
+                                  requestAnimationFrame(() => launcherRef.current?.focus({ preventScroll: true }));
+                                }, { once: true });
+                              }, 0);
                             }}
                           >
                             <CalModalButton
@@ -936,12 +944,12 @@ export default function AskAssistant() {
                           </p>
                         )}
                         {leadOpen && leadState === "sent" && (
-                          <p role="status" className="mt-4 text-[15px]" style={{ color: INK }}>
+                          <p ref={focusOnShow} tabIndex={-1} role="status" className="mt-4 text-[15px] outline-hidden" style={{ color: INK }}>
                             Thanks, it&apos;s sent. Hassan will get back to you.
                           </p>
                         )}
                         {leadOpen && leadState !== "sent" && (
-                          <form onSubmit={submitLead} className="relative mt-4 grid gap-3" aria-label="Leave your details for Hassan">
+                          <form ref={focusOnShow} tabIndex={-1} onSubmit={submitLead} className="relative mt-4 grid gap-3 outline-hidden" aria-label="Leave your details for Hassan">
                             <label className="grid gap-1 text-[13px]" style={{ color: BODY }}>
                               Name
                               <input name="name" required maxLength={100} autoComplete="name" className="border px-3 py-2 text-[15px]" style={{ borderColor: QUIET, backgroundColor: T.paper, color: INK }} />
@@ -962,7 +970,7 @@ export default function AskAssistant() {
                               </p>
                             )}
                             <div className="flex flex-wrap items-center gap-3">
-                              <button type="submit" disabled={leadState === "sending"} className="bg-[#7A2E0E] px-5 py-3 text-[15px] font-medium text-white disabled:opacity-60">
+                              <button type="submit" aria-disabled={leadState === "sending"} className="bg-[#7A2E0E] px-5 py-3 text-[15px] font-medium text-white aria-disabled:opacity-60">
                                 {leadState === "sending" ? "Sending..." : "Send to Hassan"}
                               </button>
                               <button type="button" onClick={handoff} className="text-[14px] underline underline-offset-4" style={{ color: BODY }}>
@@ -1032,7 +1040,7 @@ export default function AskAssistant() {
                 <button
                   type="submit"
                   aria-label={messages.length === 0 && !talkingToHassan ? "Send question" : "Send"}
-                  disabled={!panelInput.trim() || loading}
+                  aria-disabled={!panelInput.trim() || loading}
                   className={ui.panelSend}
                   style={{ backgroundColor: INK }}
                 >

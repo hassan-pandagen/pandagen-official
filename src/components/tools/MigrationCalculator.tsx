@@ -97,6 +97,7 @@ export default function MigrationCalculator({ terms }: { terms: Term[] }) {
         {!estimate && <p className="rounded-xl border border-stone-200 bg-white p-5 leading-7 text-stone-700">Enter the number of pages to see what your move involves.</p>}
         {estimate && (
           <>
+            <h2 className="sr-only">Your result</h2>
             <div className="rounded-xl border border-stone-200 bg-white p-5">
               <h3 className="text-lg font-bold">What has to move</h3>
               <ul className="mt-3 list-disc space-y-2 pl-5 leading-7">

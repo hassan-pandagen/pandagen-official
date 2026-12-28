@@ -7,6 +7,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useLeadFormFunnel } from "@/hooks/useLeadFormFunnel";
 import { useSubmission } from "@/hooks/useSubmission";
 import { submitQuoteLead } from "@/lib/forms/submitQuoteLead";
+import { focusOnShow } from "@/lib/focusOnShow";
 import { takeQuotePrefill, type WrittenCheckPrefill } from "@/lib/quotePrefill";
 import { PHONE } from "@/data/company-facts";
 
@@ -250,7 +251,7 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
                     <div className="mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-cognac/10 text-cognac">
                       <CheckCircle2 className="h-10 w-10" />
                     </div>
-                    <h2 id="quote-modal-title" className="mb-2 text-3xl font-bold text-charcoal">
+                    <h2 id="quote-modal-title" ref={focusOnShow} tabIndex={-1} className="mb-2 text-3xl font-bold text-charcoal outline-hidden">
                       {writtenCheck ? <>Thanks for <span className="font-serif italic text-cognac">reaching out.</span></> : <>Message <span className="font-serif italic text-cognac">received.</span></>}
                     </h2>
                     <p id="quote-modal-description" className="text-stone-700">
@@ -381,8 +382,8 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
 
                       <button
                         type="submit"
-                        disabled={isLoading}
-                        className="press-feedback flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-charcoal px-5 py-3 font-bold text-white hover:bg-cognac disabled:cursor-not-allowed disabled:opacity-60"
+                        aria-disabled={isLoading}
+                        className="press-feedback flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-charcoal px-5 py-3 font-bold text-white hover:bg-cognac aria-disabled:cursor-not-allowed aria-disabled:opacity-60"
                       >
                         {isLoading ? "Sending…" : writtenCheck ? "Request my written check" : "Send your message"} <Send aria-hidden="true" className="h-4 w-4" />
                       </button>

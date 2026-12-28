@@ -19,6 +19,7 @@
 .close:hover { background: #1c19170a; }
 .messages { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 24px; scrollbar-width: thin; }
 .messages > * + * { margin-top: 24px; }
+.messages:focus-visible { outline: 2px solid #ad3d0b; outline-offset: -3px; }
 .welcome { padding: 6px 0 14px; }
 .welcome h3 { margin-top: 4px; font-family: inherit; font-size: 30px; line-height: 1.15; letter-spacing: -.035em; font-weight: 600; color: #1c1917; }
 .welcome h3 span { color: #ad3d0b; }
@@ -109,7 +110,7 @@
 .panelWelcome .inputWell { flex-direction: column; align-items: stretch; padding: 12px; }
 .panelWelcome .inputWell textarea { width: 100%; padding: 0; min-height: 58px; }
 .panelSend { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex-shrink: 0; width: 44px; height: 44px; border-radius: 7px; color: #fff; font-size: 12px; font-weight: 600; }
-.panelSend:disabled { opacity: .4; }
+.panelSend[aria-disabled="true"] { opacity: .4; }
 .panelWelcome .panelSend { align-self: flex-end; width: auto; padding-inline: 13px; }
 @media(max-width:600px) {
   .panel.panelWelcome { right: 8px; width: calc(100vw - 16px); max-height: calc(var(--assistant-viewport-height, 100dvh) - 16px - env(safe-area-inset-bottom)); }

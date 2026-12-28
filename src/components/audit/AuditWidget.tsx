@@ -2,11 +2,13 @@
 
 
 
-import { useRef, useState } from "react";
+import { useCallback, useState } from "react";
 
 import Link from "next/link";
 
 import AuditEmailGate from "./AuditEmailGate";
+
+import { focusOnShow } from "@/lib/focusOnShow";
 
 import type { PageSpeedResult } from "@/lib/audit/pagespeed";
 
@@ -61,8 +63,8 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
   const [error, setError] = useState("");
 
   const [action, setAction] = useState<"report" | "review" | null>(null);
-
-  const resultHeading = useRef<HTMLHeadingElement>(null);
+  // Stable, or the pop-up starts over on every render and forgets which button opened it.
+  const closeGate = useCallback(() => setAction(null), []);
 
   // text-base (16px): the two selects inherited 14px from their labels, and iPhone Safari zooms
   // the page when a field under 16px is focused (iPhone pass, 12 Oct 2026).
@@ -72,7 +74,8 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
     e.preventDefault();
 
-    if (loading) return;
+    // `data`: with the results showing, Enter in the locked address box would scan again.
+    if (loading || data) return;
 
     setLoading(true); setError(""); setData(null);
 
@@ -97,8 +100,6 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
       setData(result.data); setTokens({ report: result.leadToken, review: result.reviewToken }); setDelivered({ report: false, review: false });
 
       trackGAEvent("audit_completed", safeAuditAnalyticsSummary(result.data));
-
-      requestAnimationFrame(() => resultHeading.current?.focus());
 
     } catch (err) {
 
@@ -130,7 +131,7 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
       <label htmlFor="audit-url" className="block text-lg font-bold">{shopify ? "Start with your store" : "Start with your website"}</label>
 
-      <input id="audit-url" autoComplete="url" required maxLength={2048} value={url} onChange={e => setUrl(e.target.value)} placeholder={shopify ? "yourstore.com" : "example.com"} className={field} disabled={loading || Boolean(data)} aria-describedby="audit-scope" />
+      <input id="audit-url" autoComplete="url" required maxLength={2048} value={url} onChange={e => setUrl(e.target.value)} placeholder={shopify ? "yourstore.com" : "example.com"} className={field} readOnly={loading || Boolean(data)} aria-describedby="audit-scope" />
 
       {!shopify && <div className="grid gap-4 sm:grid-cols-2">
 
@@ -142,7 +143,7 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
       <p id="audit-scope" className="text-sm leading-6 text-stone-600">One public page plus supporting site files. No login, purchases or form submissions. Results on screen without an email.</p>
 
-      {!data && <button disabled={loading} className="min-h-12 w-full rounded-full bg-charcoal px-5 py-3 font-bold text-white disabled:opacity-60">{loading ? "Checking your page..." : shopify ? "Check my store" : "Check my website"}</button>}
+      {!data && <button aria-disabled={loading} className="min-h-12 w-full rounded-full bg-charcoal px-5 py-3 font-bold text-white aria-disabled:opacity-60">{loading ? "Checking your page..." : shopify ? "Check my store" : "Check my website"}</button>}
 
       <p role="status" aria-live="polite" className="text-sm text-stone-600">{loading ? "Running the technical checks and mobile lab test. This can take up to a minute." : data ? "Your scan is complete." : ""}</p>
 
@@ -152,7 +153,7 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
     {data && <section className="mt-8 space-y-6" aria-labelledby="audit-results">
 
-      <div><h2 id="audit-results" ref={resultHeading} tabIndex={-1} className="text-2xl font-bold">Your findings and next steps</h2><p className="mt-2 break-all text-sm text-stone-600">{url}</p></div>
+      <div><h2 id="audit-results" ref={focusOnShow} tabIndex={-1} className="text-2xl font-bold">Your findings and next steps</h2><p className="mt-2 break-all text-sm text-stone-600">{url}</p></div>
 
       <div className="grid grid-cols-2 gap-3">
 
@@ -204,19 +205,19 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
       <div className="rounded-xl bg-stone-50 p-5"><h3 className="text-xl font-bold">Want a founder's opinion?</h3><p className="my-3 text-sm leading-6">We will review up to three public pages and email up to three prioritized recommendations within 24 hours. Free, with no obligation to hire us.</p>
 
-        <button disabled={delivered.review} onClick={() => setAction("review")} className="min-h-12 w-full rounded-full bg-charcoal px-4 py-3 font-bold text-white disabled:opacity-60">{delivered.review ? "Founder review requested" : "Request my free founder review"}</button>
+        <button aria-disabled={delivered.review} onClick={() => { if (!delivered.review) setAction("review"); }} className="min-h-12 w-full rounded-full bg-charcoal px-4 py-3 font-bold text-white aria-disabled:opacity-60">{delivered.review ? "Founder review requested" : "Request my free founder review"}</button>
 
-        <button disabled={delivered.report} onClick={() => setAction("report")} className="mt-3 min-h-12 w-full rounded-full border border-stone-400 bg-white px-4 py-3 font-semibold disabled:opacity-60">{delivered.report ? "Report sent" : "Email my audit report"}</button>
+        <button aria-disabled={delivered.report} onClick={() => { if (!delivered.report) setAction("report"); }} className="mt-3 min-h-12 w-full rounded-full border border-stone-400 bg-white px-4 py-3 font-semibold aria-disabled:opacity-60">{delivered.report ? "Report sent" : "Email my audit report"}</button>
 
       </div>
 
       <div className="flex flex-wrap gap-4 text-sm underline"><Link href="/blog/how-to-speed-up-your-website">Understand speed findings</Link><Link href="/blog/ai-built-website-checklist">Check what automation misses</Link></div>
 
-      <button onClick={() => { setData(null); setTokens({ report: "", review: "" }); }} className="min-h-11 text-sm underline">Check another page</button>
+      <button onClick={() => { setData(null); setTokens({ report: "", review: "" }); document.getElementById("audit-url")?.focus(); }} className="min-h-11 text-sm underline">Check another page</button>
 
     </section>}
 
-    <AuditEmailGate isOpen={action !== null} onClose={() => setAction(null)} url={url} auditData={data} leadToken={tokens[action ?? "report"]} action={action ?? "report"} platform={platform} goal={goal} onDelivered={(sent) => setDelivered(previous => ({ ...previous, [sent]: true }))} />
+    <AuditEmailGate isOpen={action !== null} onClose={closeGate} url={url} auditData={data} leadToken={tokens[action ?? "report"]} action={action ?? "report"} platform={platform} goal={goal} onDelivered={(sent) => setDelivered(previous => ({ ...previous, [sent]: true }))} />
 
   </div>;
 

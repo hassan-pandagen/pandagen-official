@@ -9,6 +9,7 @@ import { trackGAEvent } from "@/components/GoogleAnalytics";
 import { useLeadFormFunnel } from "@/hooks/useLeadFormFunnel";
 import { useSubmission } from "@/hooks/useSubmission";
 import { QuoteLeadError, submitQuoteLead } from "@/lib/forms/submitQuoteLead";
+import { focusOnShow } from "@/lib/focusOnShow";
 import type { LeadFormCopy } from "@/lib/i18n/dictionaries/types";
 
 const englishCopy: LeadFormCopy = {
@@ -126,7 +127,7 @@ export default function HeroLeadForm({
         {isSubmitted ? (
           <div role="status" aria-live="polite" className="flex h-full min-h-[24rem] flex-col items-center justify-center text-center">
             <CheckCircle2 className="h-12 w-12 text-cognac" aria-hidden="true" />
-            <p className="mt-5 text-xl font-bold text-charcoal">{copy.successHeading}</p>
+            <p ref={focusOnShow} tabIndex={-1} className="mt-5 text-xl font-bold text-charcoal outline-hidden">{copy.successHeading}</p>
             <p className="mt-2 max-w-xs text-sm leading-6 text-stone-600">{copy.successBody}</p>
           </div>
         ) : (
@@ -218,8 +219,8 @@ export default function HeroLeadForm({
 
               <button
                 type="submit"
-                disabled={isLoading}
-                className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-charcoal px-6 font-bold text-white transition-colors hover:bg-cognac disabled:cursor-not-allowed disabled:opacity-70"
+                aria-disabled={isLoading}
+                className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-charcoal px-6 font-bold text-white transition-colors hover:bg-cognac aria-disabled:cursor-not-allowed aria-disabled:opacity-70"
               >
                 {isLoading ? copy.submitting : copy.submit}
                 {isLoading ? null : <Send className="h-4 w-4" aria-hidden="true" />}
