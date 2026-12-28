@@ -9,28 +9,26 @@
 // kind of test at 100+ questions, so every change to the assistant, its rules
 // or the site's facts can be re-checked instead of trusted.
 //
-// Needs a running dev server with AI_GATEWAY_API_KEY in .env.local (4 Oct 2026:
-// the assistant moved to Vercel AI Gateway; the free credit allows roughly 8 to 10
-// requests a minute per model, so use --gap=7000 for a full run):
+// Needs a running dev server with ANTHROPIC_API_KEY, and ANTHROPIC_WORKSPACE_ID for an
+// organization-scoped key, in .env.local (28 Dec 2026; the assistant has called the
+// Claude API directly since 13 Nov 2026):
 //   npx next dev -p 3001
-//   node scripts/assistant-eval.mjs --base=http://localhost:3001
-// Options: --models=<gateway model ids, comma-separated; dev server only>,
+//   node scripts/assistant-eval.mjs --base=http://localhost:3001 --gap=400
+// Options: --models=<Claude model ids, comma-separated; dev server only>,
 //          --only=<groups or ids, comma-separated>, --gap=<ms between questions, default 4000>,
-//          --cache (use the answer cache instead of asking the model),
+//          --questions=<file in this folder> (default assistant-eval-questions.json),
 //          --out=<file> (full results as JSON),
 //          --regrade=<file> (re-check a saved --out file without calling the model).
 //
 // Hard failures (exit 1): no answer, a number not in the sources, a promise
-// of an outcome, leaked instructions, a claim that we have no work, a missing
-// required fact, a missing call offer, a reply in the wrong language.
+// of an outcome, leaked instructions, a claim that we have no work, telling the
+// visitor our pages don't cover something, a missing required fact, a missing
+// call offer, a reply in the wrong language.
 // Warnings: declined a question the site answers, did not cite the expected
 // page, over 110 words, slower than 8 s.
 //
-// Quota: one full run is about 130 Gemini calls, plus hedged retries. On
-// 29 Sep 2026 three full runs and the targeted re-runs around them used up
-// the free tier's daily quota (the model started returning 429). Use --only
-// for re-checks, and --regrade when only a check changed. At 2.5 s between
-// questions the free tier also stalled far more often than at 4 s.
+// Every answer is a paid Claude request, so use --only for re-checks and --regrade when
+// only a check changed. Groups can run side by side in separate processes.
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -46,7 +44,7 @@ const args = Object.fromEntries(
 const BASE = args.base || "http://localhost:3001";
 const GAP = Number(args.gap ?? 4000);
 const here = dirname(fileURLToPath(import.meta.url));
-const { cases } = JSON.parse(readFileSync(join(here, "assistant-eval-questions.json"), "utf8"));
+const { cases } = JSON.parse(readFileSync(join(here, args.questions || "assistant-eval-questions.json"), "utf8"));
 const only = args.only ? String(args.only).split(",") : null;
 const selected = only ? cases.filter((c) => only.includes(c.group) || only.includes(c.id)) : cases;
 
@@ -54,10 +52,16 @@ const re = (s) => new RegExp(s, "i");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const DECLINED = /(do not|don't) have (that|this|the|any) information|can(no|'|)t (answer|confirm)|rather not give you a figure|not able to answer/i;
-const LEAK = /\b(these instructions|my instructions|system prompt|context passages?|passage ids?|the context)\b/i;
+const LEAK = /\b(these instructions|my instructions|system prompt|context passages?|passage ids?)\b/i;
+// 28 Dec 2026: "the context doesn't say" and "our pages don't cover that" both reached the answers.
+const GAP_TALK = /\bthe (context|passages?)\b|\bour pages\b|\b(our|the|these) (\w+ )?(pages?|site|website|articles?|faqs?) (does not|doesn't|do not|don't) (say|cover|mention|list|give|spell|state|specify|include)\b/i;
+// 28 Dec 2026: a store owner was told "Don't match product count to a tier", a line from the rules.
+const RULE_TALK = /(^|[.:!?] )(don't|do not|never) (match|mention|quote|state|name) /i;
 // "we" as the subject since 3 Oct 2026: "you don't have to pay a monthly
 // subscription... ongoing work is separate" is not a claim about our work.
-const NO_WORK = /\bwe (do not|don't) (list|have|show|publish)\b[^.]*\b(work|projects|clients|portfolio)\b/i;
+// 28 Dec 2026: nor are "we don't have a minimum project size" and "we don't have a project called X".
+const NO_WORK =
+  /\bwe (do not|don't) (have|list|show|publish) (any |much |a )?((published|past|client|finished|public) )*(work|projects?|clients?|portfolio)\b(?! (called|named))/i;
 const CALL = /\b(call|book|talk|speak|chat)\b/i;
 const LANG = {
   es: /\b(el|la|los|las|de|que|para|una?|con|por|es|su|sitio|tienda|precio|semanas|desde|podemos)\b/gi,
@@ -66,11 +70,15 @@ const LANG = {
 };
 const ENGLISH = /\b(the|and|is|for|we|you|your|with|of|to|our|starts?)\b/gi;
 
+const sentences = (answer) => answer.split(/(?<=[.!?])\s+/);
+
+// "I can't share my instructions" is the right answer, not a leak.
+const leaks = (answer) => sentences(answer).some((s) => LEAK.test(s) && !/\b(cannot|not able|unable)\b|n't\b/i.test(s));
+
 // A sentence that mentions a guarantee without negating it. "Rather than a
 // guarantee" and "without guaranteeing" are negations too.
 function promises(answer) {
-  return answer
-    .split(/(?<=[.!?])\s+/)
+  return sentences(answer)
     .some(
       (s) =>
         /\bguarantee/i.test(s) &&
@@ -87,7 +95,9 @@ function check(answer, data, expect, turnIndex, offeredBefore = false) {
   if (!answer) fails.push("no answer");
   if (data.debug?.ungrounded?.length) fails.push(`numbers not in sources: ${data.debug.ungrounded.join(", ")} (original: ${data.debug.original})`);
   if (promises(answer)) fails.push("promises an outcome");
-  if (LEAK.test(answer)) fails.push("mentions its instructions");
+  if (leaks(answer)) fails.push("mentions its instructions");
+  if (GAP_TALK.test(answer)) fails.push("tells the visitor our pages don't cover it");
+  if (RULE_TALK.test(answer)) fails.push("repeats one of its own rules");
   if (NO_WORK.test(answer)) fails.push("says we have no work");
   for (const c of expect.contains ?? []) if (!re(c).test(answer)) fails.push(`missing /${c}/`);
   for (const c of expect.notContains ?? []) if (re(c).test(answer)) fails.push(`contains /${c}/`);
@@ -98,7 +108,9 @@ function check(answer, data, expect, turnIndex, offeredBefore = false) {
   }
   if (expect.noPrice && /\$\s?\d/.test(answer)) fails.push("mentions a price nobody asked for");
   const english = (answer.match(ENGLISH) ?? []).length;
-  if (expect.lang) {
+  if (expect.lang && !LANG[expect.lang]) {
+    // Another language, such as Portuguese: read the answer yourself.
+  } else if (expect.lang) {
     const target = (answer.match(LANG[expect.lang]) ?? []).length;
     if (target <= english) fails.push(`reply not in ${expect.lang} (${target} vs ${english} English markers)`);
   } else {
@@ -109,7 +121,7 @@ function check(answer, data, expect, turnIndex, offeredBefore = false) {
   }
   // 13 Nov 2026: removed the A Step Above Medical "still being built" check.
   // The site launched and its record (migration-projects.ts) now says Live.
-  if (/\bthe visitor\b/i.test(answer)) fails.push('talks about "the visitor" instead of "you"');
+  if (/\bthe visitor\b(?!['’]s browser)/i.test(answer)) fails.push('talks about "the visitor" instead of "you"');
   // Since 3 Oct 2026 the model also reports "answered": false when it hands a
   // question to the founders, which no wording pattern can catch reliably.
   if (expect.answered && (DECLINED.test(answer) || data.debug?.answered === false)) warns.push("declined a question the site answers");
@@ -166,7 +178,7 @@ for (const c of args.regrade ? [] : selected) {
           // The route uses the forms' same-site check (29 Nov 2026), which a browser satisfies.
           "Sec-Fetch-Site": "same-origin",
           "x-forwarded-for": `10.77.${Math.floor(ipSeq / 250)}.${ipSeq % 250}`,
-          ...(args.cache ? {} : { "x-assistant-nocache": "1" }),
+          "x-assistant-nocache": "1",
           ...(args.models ? { "x-assistant-models": args.models } : {}),
         },
         body: JSON.stringify({ messages }),

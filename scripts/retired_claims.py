@@ -109,7 +109,10 @@ def load_registry() -> list[dict]:
                 )
                 raise SystemExit(2)
         try:
-            claim["_regex"] = re.compile(claim["pattern"], re.IGNORECASE | re.DOTALL)
+            # JSX wraps long sentences, so a space in a pattern also matches a line break.
+            # 28 Dec 2026: "Page\n    count is the weakest predictor" had got past this guard.
+            pattern = re.sub(r" (?![?*+{])", r"\\s+", claim["pattern"])
+            claim["_regex"] = re.compile(pattern, re.IGNORECASE | re.DOTALL)
         except re.error as exc:
             print(
                 f"retired_claims: entry {claim['id']} has an invalid pattern -- {exc}",

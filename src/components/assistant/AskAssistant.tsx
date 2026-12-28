@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import AssistantIcon from "./AssistantIcon";
-import { assistantWelcome } from "@/lib/assistant/presets";
+import { assistantWelcome, chatPrivacy } from "@/lib/assistant/presets";
 import ui from "./PandaAssistant.module.css";
 import { ArrowUp, ArrowUpRight, X } from "lucide-react";
 import { setQuotePrefill } from "@/lib/quotePrefill";
@@ -1057,9 +1057,7 @@ export default function AskAssistant() {
                 </p>
               ) : (
               <p className="mt-3 text-[12px] leading-[1.5]" style={{ color: QUIET }}>
-                Answers come from an AI and can contain mistakes. Messages go through Vercel to an AI model to be
-                answered, and the model&apos;s provider doesn&apos;t keep them. We keep questions for 90 days, with emails and phone numbers removed,
-                to improve our answers. Our team can also see the conversation in Slack and may join in. Please don&apos;t share sensitive details.{" "}
+                {chatPrivacy}{" "}
                 <Link href="/privacy" onClick={close} className="underline underline-offset-2">
                   Privacy
                 </Link>

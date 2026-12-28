@@ -173,7 +173,7 @@ export default function WebflowMigrationCostPage() {
                         <BlogList
                             items={[
                                 "Two jobs share the name: rebuilding a site into Webflow, and moving off Webflow onto code you own. They are priced differently, so check which one a quote describes.",
-                                "For a 50 to 100 page site we quote after sorting out how many templates you really have and tidying the content, not by multiplying one page price by 100.",
+                                "A 50 to 100 page site starts at our Scale price, $5,000. The final quote depends on how many different templates it really has and how much content needs tidying. We don't multiply a page price by 100.",
                                 "Webflow's code export gives you the front end, not the whole application. Your CMS, store, forms, search, other languages and anything behind a login all need separate work.",
                                 "The signed scope is where the final price, the schedule, who owns what, how you sign it off, support and refund terms all live.",
                             ]}
@@ -182,7 +182,7 @@ export default function WebflowMigrationCostPage() {
 
                     <div className="my-8 grid gap-4 sm:grid-cols-4">
                         {[
-                            { icon: FileCode2, title: "Pages", body: "How many templates you really have, not how many pages." },
+                            { icon: FileCode2, title: "Pages", body: "How many you have, and how many different templates they use." },
                             { icon: Database, title: "Systems", body: "Your CMS, forms, search, store, logins and anything they connect to." },
                             { icon: ListChecks, title: "Acceptance", body: "How you sign it off: content is right, it works, it ranks, people can use it, it is fast." },
                             { icon: Calculator, title: "Operation", body: "What you pay providers, plus support and your own team's time." },
@@ -234,7 +234,7 @@ export default function WebflowMigrationCostPage() {
                     <BlogHeader>The four planning tiers for a Webflow migration</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Four tiers, and the column that decides which one you land in is the last one: what can move it. A Webflow migration climbs a tier when the CMS reference graph gets complicated, when something has to be rebuilt because Webflow will not export it, or when more systems have to keep talking to each other after launch. It rarely climbs because there are more pages.
+                            Page count decides where you start: up to 7 pages is Starter, 8 to 20 is Growth, and a larger site, a large catalogue or more than one language is Scale. The last column is what moves the price from there. It goes up when the CMS reference graph gets complicated, when something has to be rebuilt because Webflow will not export it, or when more systems have to keep talking to each other after launch.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
@@ -243,9 +243,9 @@ export default function WebflowMigrationCostPage() {
                                 <tr><th className="p-4">Tier</th><th className="p-4">Starting point</th><th className="p-4">Potential fit</th><th className="p-4">What can move it</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Small, well-defined migration with limited templates and integrations</td><td className="p-4">Several linked collections, content cleanup, complex forms and custom behavior</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">Larger marketing site or migration with structured content</td><td className="p-4">Design change, complex CMS, analytics, localization and integrations</td></tr>
-                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Multi-template, integration-heavy or higher-risk migration</td><td className="p-4">Commerce, user systems, custom applications, data and governance</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Up to 7 pages, with limited templates and integrations</td><td className="p-4">Several linked collections, content cleanup, complex forms and custom behavior</td></tr>
+                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">8 to 20 pages, with structured content</td><td className="p-4">Design change, complex CMS, analytics, localization and integrations</td></tr>
+                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, a large catalogue or more than one language</td><td className="p-4">Commerce, user systems, custom applications, data and governance</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Requirements outside the standard tiers</td><td className="p-4">Program size, compliance, multiple markets, complex data or ongoing team</td></tr>
                             </tbody>
                         </table>
@@ -270,12 +270,12 @@ export default function WebflowMigrationCostPage() {
                             because it averages four different jobs into one number. A code export dropped onto new
                             hosting, rebuilding the same thing, rebuilding with a new content structure, and moving platform
                             that also changes what the site does are not variations in size. They are different
-                            projects, and only the last two are affected much by page count at all.
+                            projects, and a page count alone can&apos;t tell you which one a price is for.
                         </BlogText>
                     </div>
                     <BlogText>
-                        Three things collapse the range to something you can plan against, and none of them is
-                        the number of URLs. How many genuinely distinct templates and states exist, as opposed to
+                        With us, page count gives you the starting price. Three more things turn it into a number
+                        you can plan against. How many genuinely distinct templates and states exist, as opposed to
                         how many pages use them. How much of the content moves by export and how much has to be
                         rebuilt by hand, which is decided by what Webflow will and will not hand you. And how many
                         connected systems have to keep working on the other side. Price those three and the quote
@@ -292,7 +292,7 @@ export default function WebflowMigrationCostPage() {
                     <BlogHeader id="fifty-to-hundred">Webflow migration cost for a 50 to 100 page website</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Most sites this size land in our Growth or Scale tier (see the table above), and which one depends on template count rather than URL count. Fifty URLs can be five templates repeated
+                            With us, a site this size starts at $5,000, our Scale price, because it has more than 20 pages (see the table above). Where the quote goes from there depends mostly on templates. Fifty URLs can be five templates repeated
                             with different content, or fifty unique layouts with their own interactions, and those are
                             not the same job. Count templates before you budget.
                         </BlogText>
@@ -324,8 +324,8 @@ export default function WebflowMigrationCostPage() {
                         ]}
                     />
                     <BlogText>
-                        A 50 to 100 page site can fit a standard tier when it collapses into a small set of clean
-                        templates. It can also exceed Scale when pages are unique, content is inconsistent or multiple
+                        A 50 to 100 page site can fit the Scale tier when it collapses into a small set of clean
+                        templates. It needs a price of its own when pages are unique, content is inconsistent or multiple
                         business systems must be replaced. The inventory, not the URL count alone, decides.
                     </BlogText>
 
@@ -354,11 +354,10 @@ export default function WebflowMigrationCostPage() {
                     <BlogHeader id="cost-factors">What factors increase the cost of a Webflow migration project?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Six things move a Webflow migration up a tier: the number of genuinely distinct templates,
+                            Page count sets the starting price. Six things move a Webflow migration above it: the number of genuinely distinct templates,
                             the shape of the CMS reference graph, anything Webflow will not export (ecommerce,
                             localization, search, gated content), the integrations that have to keep working on launch
-                            day, the state of the content itself, and the number of people who have to approve it. Page
-                            count is the weakest predictor on that list.
+                            day, the state of the content itself, and the number of people who have to approve it.
                         </BlogText>
                     </div>
                     <BlogList

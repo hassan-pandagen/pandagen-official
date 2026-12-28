@@ -18,7 +18,7 @@ const PROJECTS = [
   {
     name: "Moving your website",
     price: "$1,500",
-    body: "Off WordPress, Wix, Squarespace or Shopify, with every page and post mapped and a redirect for every old URL. MC Patches moved off WordPress with us. That price covers up to 7 pages, and 8 to 20 pages start at $3,500. A new or small blog doesn't change it, and one with hundreds of posts gets its own price.",
+    body: "Off WordPress, Wix, Squarespace or Shopify, with every page and post mapped and a redirect for every old URL. MyCustomPatches moved off WordPress with us. That price covers up to 7 pages, and 8 to 20 pages start at $3,500. A new or small blog doesn't change it, and one with hundreds of posts gets its own price.",
   },
 ];
 

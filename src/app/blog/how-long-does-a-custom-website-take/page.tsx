@@ -304,7 +304,7 @@ export default function WebsiteTimelineGuide() {
 
                     <BlogHeader>What makes a website take longer?</BlogHeader>
                     <BlogText>
-                        What moves the date is unique templates and states, not raw page count, and after that it is content readiness rather than engineering. Seven signals are worth pricing separately. The two most often left out of a first estimate are redirect mapping and search continuity, and both get discovered late enough to hurt.
+                        Page count gives you the range. Unique templates and states move the date inside it, and after that it&apos;s how soon your content is ready. Seven signals are worth pricing separately. The two most often left out of a first estimate are redirect mapping and search continuity, and both get discovered late enough to hurt.
                     </BlogText>
                     <BlogList
                         items={[

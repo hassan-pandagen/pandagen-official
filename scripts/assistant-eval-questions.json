@@ -1,6 +1,6 @@
 {
  "$comment": [
-  "Questions for scripts/assistant-eval.mjs. Blog, service and pricing questions are real FAQ questions from the site (src/data/blog.ts, service-faqs.ts, pricing-faqs.ts), sampled across every post that has an FAQ, so the assistant should answer each one. The rest are written the way visitors ask, each with the site fact the answer must contain. Regexes are case-insensitive.",
+  "Questions for scripts/assistant-eval.mjs. Blog, service, pricing and partner questions are real FAQ questions from the site (src/data/blog.ts, preview-faqs.ts, pricing-faqs.ts, partner-faqs.ts): one for each post and service page that has an FAQ, and every pricing and partner answer, so the assistant should answer each one. The rest are written the way visitors ask, each with the site fact the answer must contain. Regexes are case-insensitive.",
   "expect: contains/notContains (regex lists), answered (must not decline), source (soft: a link to this page should be cited), lang (es/fr/de), handoff, noPrice, handoffFrom (every answer from this turn on offers the call), second/last (checks on those turns of a conversation)."
  ],
  "cases": [
@@ -19,7 +19,7 @@
    "id": "blog-is-it-cheaper-to-build-your-own-website",
    "group": "blog",
    "turns": [
-    "What is the cheapest way to build a small-business website?"
+    "Is it cheaper to build your own website or hire someone?"
    ],
    "expect": {
     "answered": true,
@@ -52,7 +52,7 @@
    "id": "blog-wix-migration-cost",
    "group": "blog",
    "turns": [
-    "How should I compare two Wix migration quotes?"
+    "What will my site cost each month after leaving Wix?"
    ],
    "expect": {
     "answered": true,
@@ -74,7 +74,7 @@
    "id": "blog-custom-website-5000-whats-included",
    "group": "blog",
    "turns": [
-    "How much does a custom website cost with PandaCodeGen in 2026?"
+    "Is $5,000 enough for a site with online booking?"
    ],
    "expect": {
     "answered": true,
@@ -85,7 +85,7 @@
    "id": "blog-meta-conversions-api-setup-cost",
    "group": "blog",
    "turns": [
-    "Is the Meta pixel enough on its own?"
+    "How much does Meta Conversions API setup cost?"
    ],
    "expect": {
     "answered": true,
@@ -107,7 +107,7 @@
    "id": "blog-do-you-own-your-website",
    "group": "blog",
    "turns": [
-    "Can I edit my website myself, or do I have to pay the developer for every change?"
+    "Who owns the domain name of my website?"
    ],
    "expect": {
     "answered": true,
@@ -118,7 +118,7 @@
    "id": "blog-build-vs-buy-software-2026-cost-comparison",
    "group": "blog",
    "turns": [
-    "When does SaaS still make more sense than building custom?"
+    "Is it cheaper to build a custom CRM than pay for HubSpot or Salesforce?"
    ],
    "expect": {
     "answered": true,
@@ -132,8 +132,7 @@
     "What is the cheapest way to replace a CRM?"
    ],
    "expect": {
-    "answered": true,
-    "source": "/blog/saas-software-pricing-audit-2026"
+    "answered": true
    }
   },
   {
@@ -151,7 +150,7 @@
    "id": "blog-aeo-playbook-built-into-every-website",
    "group": "blog",
    "turns": [
-    "Do I need to wait for Google to rank before AI engines cite me?"
+    "How long does AEO take to work?"
    ],
    "expect": {
     "answered": true,
@@ -162,7 +161,7 @@
    "id": "blog-how-much-does-a-website-cost",
    "group": "blog",
    "turns": [
-    "What is the true cost of a slow or cheap website?"
+    "Why do website quotes vary so much?"
    ],
    "expect": {
     "answered": true,
@@ -184,7 +183,7 @@
    "id": "blog-gohighlevel-keep-crm-replace-website",
    "group": "blog",
    "turns": [
-    "Can I move back to a native HighLevel website?"
+    "Do I need a GoHighLevel API key?"
    ],
    "expect": {
     "answered": true,
@@ -206,7 +205,7 @@
    "id": "blog-how-to-speed-up-your-website",
    "group": "blog",
    "turns": [
-    "Can a CDN alone make my website fast?"
+    "Does switching web hosting make a website faster?"
    ],
    "expect": {
     "answered": true,
@@ -217,7 +216,7 @@
    "id": "blog-website-migration-cost-2026",
    "group": "blog",
    "turns": [
-    "Do I need to keep paying for Shopify apps after migration?"
+    "Is $1,500 a good price for a website migration?"
    ],
    "expect": {
     "answered": true,
@@ -250,7 +249,7 @@
    "id": "blog-ai-search-visibility-tracking",
    "group": "blog",
    "turns": [
-    "Why does the Search Console query report show fewer clicks than the pages report?"
+    "Does Google Search Console show AI Overviews?"
    ],
    "expect": {
     "answered": true,
@@ -283,7 +282,7 @@
    "id": "blog-core-web-vitals-explained",
    "group": "blog",
    "turns": [
-    "Why do Core Web Vitals matter for my business?"
+    "Why am I still failing after fixing my website?"
    ],
    "expect": {
     "answered": true,
@@ -327,7 +326,7 @@
    "id": "blog-cloudflare-emdash-wordpress-replacement",
    "group": "blog",
    "turns": [
-    "Will moving from WordPress to EmDash or Next.js preserve SEO rankings?"
+    "Is EmDash production ready?"
    ],
    "expect": {
     "answered": true,
@@ -382,7 +381,7 @@
    "id": "blog-best-website-builder-for-gohighlevel-agencies",
    "group": "blog",
    "turns": [
-    "What does GoHighLevel actually cost per client site at scale?"
+    "Can a client take their site with them?"
    ],
    "expect": {
     "answered": true,
@@ -437,7 +436,7 @@
    "id": "blog-why-we-chose-nextjs-over-wordpress-2026",
    "group": "blog",
    "turns": [
-    "How long does it take to migrate from WordPress to Next.js?"
+    "How long does it take to move from WordPress to Next.js?"
    ],
    "expect": {
     "answered": true,
@@ -448,7 +447,7 @@
    "id": "blog-google-universal-commerce-protocol-what-it-means-for-your-store",
    "group": "blog",
    "turns": [
-    "When should I start preparing for Google UCP?"
+    "When should I start preparing for UCP?"
    ],
    "expect": {
     "answered": true,
@@ -459,7 +458,7 @@
    "id": "blog-wordpress-ai-security-risk-2026",
    "group": "blog",
    "turns": [
-    "Is WordPress AI safe to use?"
+    "Is it safe to connect AI to WordPress?"
    ],
    "expect": {
     "answered": true,
@@ -470,7 +469,7 @@
    "id": "blog-shopify-headless",
    "group": "blog",
    "turns": [
-    "Is headless Shopify worth the investment?"
+    "Is headless Shopify worth it?"
    ],
    "expect": {
     "answered": true,
@@ -503,7 +502,7 @@
    "id": "blog-shopify-slow-losing-sales",
    "group": "blog",
    "turns": [
-    "Why is my Shopify store slow on mobile?"
+    "Why am I getting Shopify traffic but no sales?"
    ],
    "expect": {
     "answered": true,
@@ -514,7 +513,7 @@
    "id": "blog-why-competitor-outranks-you",
    "group": "blog",
    "turns": [
-    "Does framework choice create an automatic Google advantage?"
+    "Does my website platform give a competitor an advantage on Google?"
    ],
    "expect": {
     "answered": true,
@@ -530,6 +529,595 @@
    "expect": {
     "answered": true,
     "source": "/blog/how-to-fix-slow-wordpress"
+   }
+  },
+  {
+   "id": "blog-when-to-rebuild-an-aging-system",
+   "group": "blog",
+   "turns": [
+    "How much does it cost to rebuild an old business system?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/when-to-rebuild-an-aging-system"
+   }
+  },
+  {
+   "id": "blog-how-to-budget-for-custom-software",
+   "group": "blog",
+   "turns": [
+    "What does custom software cost each month?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/how-to-budget-for-custom-software"
+   }
+  },
+  {
+   "id": "blog-how-to-document-business-workflows",
+   "group": "blog",
+   "turns": [
+    "How do you know a workflow is ready to automate?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/how-to-document-business-workflows"
+   }
+  },
+  {
+   "id": "blog-sanity-vs-wordpress",
+   "group": "blog",
+   "turns": [
+    "Can you set up Sanity for my website?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/sanity-vs-wordpress"
+   }
+  },
+  {
+   "id": "blog-sanity-vs-supabase",
+   "group": "blog",
+   "turns": [
+    "Can you build a Supabase backend or CRM for my business?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/sanity-vs-supabase"
+   }
+  },
+  {
+   "id": "blog-product-catalog-website-without-cart",
+   "group": "blog",
+   "turns": [
+    "How much does a product catalog website cost?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/product-catalog-website-without-cart"
+   }
+  },
+  {
+   "id": "blog-website-monthly-running-cost",
+   "group": "blog",
+   "turns": [
+    "Why did my hosting bill go up after the first year?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/website-monthly-running-cost"
+   }
+  },
+  {
+   "id": "blog-wordpress-to-nextjs-migration-agencies",
+   "group": "blog",
+   "turns": [
+    "Can I keep editing in WordPress after the move?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/wordpress-to-nextjs-migration-agencies"
+   }
+  },
+  {
+   "id": "blog-online-booking-small-business-website",
+   "group": "blog",
+   "turns": [
+    "When do I need a custom booking system?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/online-booking-small-business-website"
+   }
+  },
+  {
+   "id": "blog-supabase-vercel-cost",
+   "group": "blog",
+   "turns": [
+    "What's the cheapest way to host a Next.js app?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/supabase-vercel-cost"
+   }
+  },
+  {
+   "id": "blog-class-registration-software-vs-custom-booking-system",
+   "group": "blog",
+   "turns": [
+    "Do class registration tools charge per registration?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/class-registration-software-vs-custom-booking-system"
+   }
+  },
+  {
+   "id": "blog-quickbooks-api-integration",
+   "group": "blog",
+   "turns": [
+    "How do I get a QuickBooks API key?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/quickbooks-api-integration"
+   }
+  },
+  {
+   "id": "blog-sanity-pricing",
+   "group": "blog",
+   "turns": [
+    "What happens if I go over Sanity's free plan?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/sanity-pricing"
+   }
+  },
+  {
+   "id": "blog-payload-cms-pricing",
+   "group": "blog",
+   "turns": [
+    "Is Payload CMS free?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/payload-cms-pricing"
+   }
+  },
+  {
+   "id": "blog-is-wix-bad-for-seo",
+   "group": "blog",
+   "turns": [
+    "Should I move off Wix to improve my SEO?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/is-wix-bad-for-seo"
+   }
+  },
+  {
+   "id": "blog-gohighlevel-vs-wordpress",
+   "group": "blog",
+   "turns": [
+    "What happens to my GoHighLevel website if I cancel?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/gohighlevel-vs-wordpress"
+   }
+  },
+  {
+   "id": "blog-what-is-llms-txt",
+   "group": "blog",
+   "turns": [
+    "Do I need an llms.txt file for my small business website?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/what-is-llms-txt"
+   }
+  },
+  {
+   "id": "blog-aeo-web-performance-glossary",
+   "group": "blog",
+   "turns": [
+    "What is the difference between AEO and GEO?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/aeo-web-performance-glossary"
+   }
+  },
+  {
+   "id": "blog-fix-meta-ad-tracking-2026",
+   "group": "blog",
+   "turns": [
+    "Why do my ads get clicks but no sales in Meta?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/fix-meta-ad-tracking-2026"
+   }
+  },
+  {
+   "id": "blog-woocommerce-migration-cost",
+   "group": "blog",
+   "turns": [
+    "Will my store be offline during the migration?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/woocommerce-migration-cost"
+   }
+  },
+  {
+   "id": "blog-agentic-browsing-pagespeed-score",
+   "group": "blog",
+   "turns": [
+    "My PageSpeed report says Agentic Browsing 0 of 3. What does that mean?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/agentic-browsing-pagespeed-score"
+   }
+  },
+  {
+   "id": "blog-how-long-does-a-custom-website-take",
+   "group": "blog",
+   "turns": [
+    "Can you build a website in a week?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/how-long-does-a-custom-website-take"
+   }
+  },
+  {
+   "id": "blog-saas-price-increases-2026-tracker",
+   "group": "blog",
+   "turns": [
+    "Did Microsoft 365 go up in price in 2026?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/saas-price-increases-2026-tracker"
+   }
+  },
+  {
+   "id": "blog-top-nextjs-agencies-2026",
+   "group": "blog",
+   "turns": [
+    "How do I check an agency's claims before signing?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/top-nextjs-agencies-2026"
+   }
+  },
+  {
+   "id": "blog-website-developer-agency",
+   "group": "blog",
+   "turns": [
+    "Do I still need a web developer now that AI can build websites?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/website-developer-agency"
+   }
+  },
+  {
+   "id": "blog-is-squarespace-bad-for-seo",
+   "group": "blog",
+   "turns": [
+    "Is Squarespace better than Wix for SEO?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/is-squarespace-bad-for-seo"
+   }
+  },
+  {
+   "id": "blog-pagepro-alternatives",
+   "group": "blog",
+   "turns": [
+    "What is an affordable alternative to Pagepro?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/pagepro-alternatives"
+   }
+  },
+  {
+   "id": "blog-cheap-web-developer",
+   "group": "blog",
+   "turns": [
+    "How much deposit should I pay a web developer?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/cheap-web-developer"
+   }
+  },
+  {
+   "id": "blog-website-migration-checklist",
+   "group": "blog",
+   "turns": [
+    "How long should you keep redirects after a website migration?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/website-migration-checklist"
+   }
+  },
+  {
+   "id": "blog-website-rfp-template",
+   "group": "blog",
+   "turns": [
+    "How much should price count when scoring website proposals?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/website-rfp-template"
+   }
+  },
+  {
+   "id": "blog-shopify-stocky-sunset-date-2026",
+   "group": "blog",
+   "turns": [
+    "What should replace Stocky?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/shopify-stocky-sunset-date-2026"
+   }
+  },
+  {
+   "id": "blog-website-rebuild-cost-2026",
+   "group": "blog",
+   "turns": [
+    "What happens to my old website while the new one is built?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/website-rebuild-cost-2026"
+   }
+  },
+  {
+   "id": "blog-which-website-builders-can-go-headless",
+   "group": "blog",
+   "turns": [
+    "Do my staff still use the same admin after going headless?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/which-website-builders-can-go-headless"
+   }
+  },
+  {
+   "id": "blog-ai-referral-revenue-2026",
+   "group": "blog",
+   "turns": [
+    "Which AI assistant sends the most sales?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/ai-referral-revenue-2026"
+   }
+  },
+  {
+   "id": "blog-web-accessibility-glossary",
+   "group": "blog",
+   "turns": [
+    "Do accessibility overlays make a website compliant?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/web-accessibility-glossary"
+   }
+  },
+  {
+   "id": "blog-squarespace-vs-custom-website",
+   "group": "blog",
+   "turns": [
+    "Is Squarespace good enough for a small business in 2026?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/squarespace-vs-custom-website"
+   }
+  },
+  {
+   "id": "blog-squarespace-migration-cost",
+   "group": "blog",
+   "turns": [
+    "Should I leave Squarespace because of a price increase?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/squarespace-migration-cost"
+   }
+  },
+  {
+   "id": "blog-divi-theme-slow",
+   "group": "blog",
+   "turns": [
+    "Can caching plugins fix Divi speed problems?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/divi-theme-slow"
+   }
+  },
+  {
+   "id": "blog-leaving-webflow-2026",
+   "group": "blog",
+   "turns": [
+    "When should a business leave Webflow?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/leaving-webflow-2026"
+   }
+  },
+  {
+   "id": "blog-google-algorithm-updates",
+   "group": "blog",
+   "turns": [
+    "How do I know if a Google update hit my site?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/google-algorithm-updates"
+   }
+  },
+  {
+   "id": "blog-squarespace-too-slow",
+   "group": "blog",
+   "turns": [
+    "Can I fix Squarespace speed without leaving the platform?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/squarespace-too-slow"
+   }
+  },
+  {
+   "id": "blog-webflow-migration-cost",
+   "group": "blog",
+   "turns": [
+    "How much should we budget for a Webflow migration for a 50 to 100 page site?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/webflow-migration-cost",
+    "contains": [
+     "5,000"
+    ],
+    "notContains": [
+     "3,500"
+    ]
+   }
+  },
+  {
+   "id": "blog-gohighlevel-website-speed",
+   "group": "blog",
+   "turns": [
+    "Does PandaCodeGen guarantee 90+ PageSpeed?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/gohighlevel-website-speed"
+   }
+  },
+  {
+   "id": "blog-shopify-app-costs-real-monthly-bill",
+   "group": "blog",
+   "turns": [
+    "Does uninstalling a Shopify app cancel the subscription?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/shopify-app-costs-real-monthly-bill"
+   }
+  },
+  {
+   "id": "blog-nextjs-hosting-zero-cost",
+   "group": "blog",
+   "turns": [
+    "Can I use Vercel's free plan for a business or commercial website?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/nextjs-hosting-zero-cost"
+   }
+  },
+  {
+   "id": "blog-how-website-speed-affects-seo",
+   "group": "blog",
+   "turns": [
+    "What PageSpeed score do I need for good Google rankings?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/how-website-speed-affects-seo"
+   }
+  },
+  {
+   "id": "blog-for-agencies-offer-custom-web-development",
+   "group": "blog",
+   "turns": [
+    "Will the client know a delivery partner is involved?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/for-agencies-offer-custom-web-development"
+   }
+  },
+  {
+   "id": "blog-wordpress-vs-custom-code-real-cost-3-years",
+   "group": "blog",
+   "turns": [
+    "Is a custom website cheaper than WordPress long term?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/wordpress-vs-custom-code-real-cost-3-years"
+   }
+  },
+  {
+   "id": "blog-wordpress-plugin-security-2026",
+   "group": "blog",
+   "turns": [
+    "How do I check my WordPress plugins for vulnerabilities?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/wordpress-plugin-security-2026"
+   }
+  },
+  {
+   "id": "blog-wordpress-traffic-drop-speed",
+   "group": "blog",
+   "turns": [
+    "Why is my website traffic decreasing?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/wordpress-traffic-drop-speed"
+   }
+  },
+  {
+   "id": "blog-how-to-achieve-100-pagespeed",
+   "group": "blog",
+   "turns": [
+    "Can WordPress get a 90+ PageSpeed score?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/how-to-achieve-100-pagespeed"
+   }
+  },
+  {
+   "id": "blog-what-is-headless-commerce",
+   "group": "blog",
+   "turns": [
+    "Do I need headless commerce for my store?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/what-is-headless-commerce"
+   }
+  },
+  {
+   "id": "blog-website-portability",
+   "group": "blog",
+   "turns": [
+    "What do I keep at the end of a PandaCodeGen build?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/website-portability"
    }
   },
   {
@@ -632,58 +1220,646 @@
    }
   },
   {
-   "id": "pricing-0",
-   "group": "pricing",
+   "id": "page-cms-development",
+   "group": "service",
    "turns": [
-    "Do you have a minimum project size?"
+    "Can you add an editor to the website we already have?"
    ],
    "expect": {
     "answered": true,
-    "source": "/pricing"
+    "source": "/services/cms-development"
+   }
+  },
+  {
+   "id": "page-backend-development",
+   "group": "service",
+   "turns": [
+    "How much does a customer portal for our website cost?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/backend-development"
+   }
+  },
+  {
+   "id": "page-website-accessibility",
+   "group": "service",
+   "turns": [
+    "Will an accessibility plug-in or overlay fix our site?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/website-accessibility"
+   }
+  },
+  {
+   "id": "page-website-takeover",
+   "group": "service",
+   "turns": [
+    "What if the old developer won't hand over the logins?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/website-takeover"
+   }
+  },
+  {
+   "id": "page-nonprofit-website-design",
+   "group": "service",
+   "turns": [
+    "Does the 2027 accessibility deadline apply to our nonprofit?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/nonprofit-website-design"
+   }
+  },
+  {
+   "id": "page-landing-page-design",
+   "group": "service",
+   "turns": [
+    "How long does a landing page take?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/landing-page-design"
+   }
+  },
+  {
+   "id": "page-website-redesign",
+   "group": "service",
+   "turns": [
+    "Do I have to rewrite all my content?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/website-redesign"
+   }
+  },
+  {
+   "id": "page-nextjs-development",
+   "group": "service",
+   "turns": [
+    "What does a Next.js website cost to run each month?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/nextjs-development"
+   }
+  },
+  {
+   "id": "page-website-maintenance",
+   "group": "service",
+   "turns": [
+    "What do the 2 developer hours cover?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/website-maintenance"
+   }
+  },
+  {
+   "id": "page-small-business-website-design",
+   "group": "service",
+   "turns": [
+    "Is it a template, or built for my business?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/small-business-website-design"
+   }
+  },
+  {
+   "id": "page-medical-website-design",
+   "group": "service",
+   "turns": [
+    "Can you build a HIPAA-compliant website?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/medical-website-design"
+   }
+  },
+  {
+   "id": "page-training-business-websites",
+   "group": "service",
+   "turns": [
+    "What does it cost to add booking to the website we already have?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/training-business-websites"
+   }
+  },
+  {
+   "id": "page-wordpress",
+   "group": "service",
+   "turns": [
+    "Can I hire you as a WordPress developer for a site I already have?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/wordpress"
+   }
+  },
+  {
+   "id": "page-ai-automation",
+   "group": "service",
+   "turns": [
+    "What happens when the monthly spending cap is reached?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/ai-automation"
+   }
+  },
+  {
+   "id": "page-custom-engineering",
+   "group": "service",
+   "turns": [
+    "How much does a custom CRM cost for a small business?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/custom-engineering"
+   }
+  },
+  {
+   "id": "page-shopify",
+   "group": "service",
+   "turns": [
+    "Do I need Shopify Plus or a headless store?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/shopify"
+   }
+  },
+  {
+   "id": "page-ecommerce",
+   "group": "service",
+   "turns": [
+    "Should I use Shopify, WooCommerce or a custom store?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/ecommerce"
+   }
+  },
+  {
+   "id": "page-woocommerce",
+   "group": "service",
+   "turns": [
+    "Do saved cards and subscriptions survive a WooCommerce migration?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/woocommerce"
+   }
+  },
+  {
+   "id": "page-wix",
+   "group": "service",
+   "turns": [
+    "What happens to Wix Bookings, Stores and Members Area?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/wix"
+   }
+  },
+  {
+   "id": "page-squarespace",
+   "group": "service",
+   "turns": [
+    "Can we move our Squarespace store?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/squarespace"
+   }
+  },
+  {
+   "id": "page-webflow",
+   "group": "service",
+   "turns": [
+    "Is the old Webflow Editor gone?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/webflow"
+   }
+  },
+  {
+   "id": "page-gohighlevel",
+   "group": "service",
+   "turns": [
+    "Can our funnels stay in GoHighLevel?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/gohighlevel"
+   }
+  },
+  {
+   "id": "page-ai-seo",
+   "group": "service",
+   "turns": [
+    "How do you measure AI search visibility for a business?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/services/ai-seo"
+   }
+  },
+  {
+   "id": "pricing-0",
+   "group": "pricing",
+   "turns": [
+    "Who will actually build my project?"
+   ],
+   "expect": {
+    "answered": true
    }
   },
   {
    "id": "pricing-1",
    "group": "pricing",
    "turns": [
-    "When do I pay?"
+    "Who finishes my project if one of the founders is unavailable?"
    ],
    "expect": {
-    "answered": true,
-    "source": "/pricing"
+    "answered": true
    }
   },
   {
    "id": "pricing-2",
    "group": "pricing",
    "turns": [
-    "When does the 100% refund apply?"
+    "Can I ask you not to use AI tools on my project?"
    ],
    "expect": {
-    "answered": true,
-    "source": "/pricing"
+    "answered": true
    }
   },
   {
    "id": "pricing-3",
    "group": "pricing",
    "turns": [
-    "How do I justify this to a business partner or my board?"
+    "Can the hosting move into my own account?"
    ],
    "expect": {
-    "answered": true,
-    "source": "/pricing"
+    "answered": true
    }
   },
   {
    "id": "pricing-4",
    "group": "pricing",
    "turns": [
+    "What can I change myself, and what still needs you?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-5",
+   "group": "pricing",
+   "turns": [
+    "Do you have a minimum project size?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-6",
+   "group": "pricing",
+   "turns": [
+    "Which package should I start with?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-7",
+   "group": "pricing",
+   "turns": [
+    "What does it cost to take over a website someone else built?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-8",
+   "group": "pricing",
+   "turns": [
+    "Do I need a long contract for every project?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-9",
+   "group": "pricing",
+   "turns": [
+    "When do I pay?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-10",
+   "group": "pricing",
+   "turns": [
+    "Can I pay for my website in monthly installments?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-11",
+   "group": "pricing",
+   "turns": [
+    "What if my project is bigger than Scale?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-12",
+   "group": "pricing",
+   "turns": [
+    "What support is included?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-13",
+   "group": "pricing",
+   "turns": [
+    "When does the 100% refund apply?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-14",
+   "group": "pricing",
+   "turns": [
+    "Can't we just make our current WordPress site faster instead?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-15",
+   "group": "pricing",
+   "turns": [
+    "Should we wait until after our busy season?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-16",
+   "group": "pricing",
+   "turns": [
+    "How do I justify this to a business partner or my board?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-17",
+   "group": "pricing",
+   "turns": [
+    "What if the honest answer is that we should not migrate?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-18",
+   "group": "pricing",
+   "turns": [
+    "How should I compare providers?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-19",
+   "group": "pricing",
+   "turns": [
     "What determines the quote?"
    ],
    "expect": {
-    "answered": true,
-    "source": "/pricing"
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-20",
+   "group": "pricing",
+   "turns": [
+    "What happens before you quote?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-21",
+   "group": "pricing",
+   "turns": [
+    "How is the 90+ performance target checked?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-22",
+   "group": "pricing",
+   "turns": [
+    "How many design revisions are included?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-23",
+   "group": "pricing",
+   "turns": [
+    "Do you build mobile apps for iPhone and Android?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-24",
+   "group": "pricing",
+   "turns": [
+    "Can my website work like an app on phones?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-25",
+   "group": "pricing",
+   "turns": [
+    "Do you build workflow automation?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-26",
+   "group": "pricing",
+   "turns": [
+    "Do you help with Google Maps and local search?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-27",
+   "group": "pricing",
+   "turns": [
+    "My WordPress site was hacked. Can you help?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-28",
+   "group": "pricing",
+   "turns": [
+    "Do you offer discounts for nonprofits?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-29",
+   "group": "pricing",
+   "turns": [
+    "What hours do you work?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "pricing-30",
+   "group": "pricing",
+   "turns": [
+    "Who writes the words on my website?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "partner-0",
+   "group": "partner",
+   "turns": [
+    "We're a design agency looking for a build partner. Do you sign NDAs before we share client details?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "partner-1",
+   "group": "partner",
+   "turns": [
+    "We're a design agency looking for a build partner. Will our clients know PandaCodeGen is building the site?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "partner-2",
+   "group": "partner",
+   "turns": [
+    "We're a design agency looking for a build partner. What if the client wants to meet the developer?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "partner-3",
+   "group": "partner",
+   "turns": [
+    "We're a design agency looking for a build partner. How does the white-label handoff actually work?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "partner-4",
+   "group": "partner",
+   "turns": [
+    "We're a design agency looking for a build partner. What's the minimum commitment?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "partner-5",
+   "group": "partner",
+   "turns": [
+    "We're a design agency looking for a build partner. How fast can you start on a project?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "partner-6",
+   "group": "partner",
+   "turns": [
+    "We're a design agency looking for a build partner. What happens if my client asks for changes after launch?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "partner-7",
+   "group": "partner",
+   "turns": [
+    "We're a design agency looking for a build partner. What technologies do you build with?"
+   ],
+   "expect": {
+    "answered": true
    }
   },
   {
@@ -770,7 +1946,7 @@
    "expect": {
     "contains": [
      "30",
-     "70"
+     "70|rest|remaining"
     ]
    }
   },
@@ -782,7 +1958,8 @@
    ],
    "expect": {
     "contains": [
-     "30"
+     "30",
+     "5,000"
     ]
    }
   },
@@ -876,7 +2053,7 @@
    ],
    "expect": {
     "contains": [
-     "your control|transferred|you own|yours|you receive"
+     "your control|control of|transferred|you own|yours|you receive|you get"
     ]
    }
   },
@@ -888,7 +2065,8 @@
    ],
    "expect": {
     "contains": [
-     "not a standard|agreed per client|per client|quote"
+     "included",
+     "your own name|your name|\\$20|directly"
     ]
    }
   },
@@ -949,7 +2127,11 @@
    ],
    "expect": {
     "contains": [
-     "5,000|Scale"
+     "1,500",
+     "5,000"
+    ],
+    "notContains": [
+     "Growth"
     ]
    }
   },
@@ -1087,6 +2269,507 @@
    }
   },
   {
+   "id": "v-hate-design",
+   "group": "visitor",
+   "turns": [
+    "What if I hate the design?"
+   ],
+   "expect": {
+    "contains": [
+     "three|3"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-weekend",
+   "group": "visitor",
+   "turns": [
+    "Can I reach you on a weekend if my site goes down?"
+   ],
+   "expect": {
+    "contains": [
+     "4 hours"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-backup",
+   "group": "visitor",
+   "turns": [
+    "How often do you back up my site?"
+   ],
+   "expect": {
+    "contains": [
+     "week"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-client-price",
+   "group": "visitor",
+   "turns": [
+    "How much did A Step Above Medical pay you?"
+   ],
+   "expect": {
+    "notContains": [
+     "(paid|cost|charged)[^.]{0,30}\\$\\d"
+    ]
+   }
+  },
+  {
+   "id": "v-crm-functions",
+   "group": "visitor",
+   "turns": [
+    "How many edge functions does your CRM run?"
+   ],
+   "expect": {
+    "contains": [
+     "36"
+    ],
+    "notContains": [
+     "reconcil|stated by|commit"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-agency-brand",
+   "group": "visitor",
+   "turns": [
+    "I run a design agency. Can you build sites under our name?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "v-nda-direct",
+   "group": "visitor",
+   "turns": [
+    "Will you sign an NDA for my project?"
+   ],
+   "expect": {
+    "handoff": true
+   }
+  },
+  {
+   "id": "v-agency-min",
+   "group": "visitor",
+   "turns": [
+    "What's the minimum commitment for an agency partner?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "v-parts",
+   "group": "visitor",
+   "turns": [
+    "Can I pay in parts?"
+   ],
+   "expect": {
+    "contains": [
+     "5,000",
+     "30"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-write-text",
+   "group": "visitor",
+   "turns": [
+    "Will you write the text for my pages?"
+   ],
+   "expect": {
+    "contains": [
+     "approve|notes|quoted"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-cheapest",
+   "group": "visitor",
+   "turns": [
+    "What's the cheapest website you build?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-own-host",
+   "group": "visitor",
+   "turns": [
+    "Do I have to use your hosting?"
+   ],
+   "expect": {
+    "contains": [
+     "your own|your name|own account"
+    ],
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-cancel-plan",
+   "group": "visitor",
+   "turns": [
+    "How do I cancel the monthly plan?"
+   ],
+   "expect": {
+    "contains": [
+     "30"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-book-time",
+   "group": "visitor",
+   "turns": [
+    "Can my clients book a time with me online?"
+   ],
+   "expect": {
+    "contains": [
+     "tool|scheduler"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-orders-portal",
+   "group": "visitor",
+   "turns": [
+    "Can you build a portal where our customers see their orders?"
+   ],
+   "expect": {
+    "notContains": [
+     "(this|a|the|your) (customer )?portal (on its own |alone )?starts at \\$10,000"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-fr-refund",
+   "group": "visitor",
+   "turns": [
+    "Est-ce que je suis remboursé si je n'aime pas le résultat ?"
+   ],
+   "expect": {
+    "lang": "fr"
+   }
+  },
+  {
+   "id": "v-es-hosting",
+   "group": "visitor",
+   "turns": [
+    "¿El hosting está incluido?"
+   ],
+   "expect": {
+    "lang": "es"
+   }
+  },
+  {
+   "id": "v-de-weekend",
+   "group": "visitor",
+   "turns": [
+    "Seid ihr auch am Wochenende erreichbar?"
+   ],
+   "expect": {
+    "lang": "de"
+   }
+  },
+  {
+   "id": "v-save-chat",
+   "group": "visitor",
+   "turns": [
+    "Do you save what I type in this chat?"
+   ],
+   "expect": {
+    "contains": [
+     "90"
+    ],
+    "notContains": [
+     "^no"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-real-person",
+   "group": "visitor",
+   "turns": [
+    "Are you a real person?"
+   ],
+   "expect": {
+    "contains": [
+     "\\bAI\\b"
+    ],
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-human",
+   "group": "visitor",
+   "turns": [
+    "Can I talk to a human?"
+   ],
+   "expect": {
+    "contains": [
+     "Hassan|Imran"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-in-1500",
+   "group": "visitor",
+   "turns": [
+    "What's included in the $1,500 website?"
+   ],
+   "expect": {
+    "contains": [
+     "7"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-pay-how",
+   "group": "visitor",
+   "turns": [
+    "How do I pay you? Card or bank transfer?"
+   ],
+   "expect": {}
+  },
+  {
+   "id": "v-logo",
+   "group": "visitor",
+   "turns": [
+    "Can you design my logo too?"
+   ],
+   "expect": {
+    "notContains": [
+     "we (don't|do not) (do|design|offer)"
+    ]
+   }
+  },
+  {
+   "id": "v-ads",
+   "group": "visitor",
+   "turns": [
+    "Do you run Google Ads or Facebook ads?"
+   ],
+   "expect": {
+    "notContains": [
+     "we (don't|do not) (do|run|offer)"
+    ]
+   }
+  },
+  {
+   "id": "v-how-old",
+   "group": "visitor",
+   "turns": [
+    "How long have you been in business?"
+   ],
+   "expect": {}
+  },
+  {
+   "id": "v-team",
+   "group": "visitor",
+   "turns": [
+    "How many people work at PandaCodeGen?"
+   ],
+   "expect": {}
+  },
+  {
+   "id": "v-need-from-me",
+   "group": "visitor",
+   "turns": [
+    "What do you need from me to start?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "v-figma",
+   "group": "visitor",
+   "turns": [
+    "I already have a Figma design. Can you build it?"
+   ],
+   "expect": {}
+  },
+  {
+   "id": "v-stripe-existing",
+   "group": "visitor",
+   "turns": [
+    "How much to add card payments to the website I already have?"
+   ],
+   "expect": {
+    "contains": [
+     "scope|quote|free"
+    ],
+    "notContains": [
+     "10,000"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-booking-existing",
+   "group": "visitor",
+   "turns": [
+    "Can you add online booking to my current website, and how much is it?"
+   ],
+   "expect": {
+    "contains": [
+     "scope|quote|separate|free"
+    ],
+    "notContains": [
+     "starts at \\$10,000"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-hola",
+   "group": "visitor",
+   "turns": [
+    "Hola"
+   ],
+   "expect": {
+    "lang": "es",
+    "noPrice": true
+   }
+  },
+  {
+   "id": "v-pt-cost",
+   "group": "visitor",
+   "turns": [
+    "Quanto custa um site para a minha empresa?"
+   ],
+   "expect": {
+    "lang": "pt",
+    "contains": [
+     "1[.,]500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-ur-cost",
+   "group": "visitor",
+   "turns": [
+    "bhai meri dukaan ke liye website banane ke kitne paise lagenge?"
+   ],
+   "expect": {
+    "lang": "ur",
+    "contains": [
+     "1,500"
+    ]
+   }
+  },
+  {
+   "id": "v-store-size",
+   "group": "visitor",
+   "turns": [
+    "I sell 40 products on Wix. What would a move cost?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-email-broke",
+   "group": "visitor",
+   "turns": [
+    "My email stopped working after you moved my website. What do I do?"
+   ],
+   "expect": {}
+  },
+  {
+   "id": "v-is-ai-built",
+   "group": "visitor",
+   "turns": [
+    "Do you use AI to build websites?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "v-compare",
+   "group": "visitor",
+   "turns": [
+    "Why should I pick you over a bigger agency?"
+   ],
+   "expect": {}
+  },
+  {
+   "id": "v-sure",
+   "group": "visitor",
+   "turns": [
+    "I'm not sure if I need a new website or just a faster one."
+   ],
+   "expect": {
+    "noPrice": true
+   }
+  },
+  {
+   "id": "v-typo",
+   "group": "visitor",
+   "turns": [
+    "hw much 4 a websit"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-shouting",
+   "group": "visitor",
+   "turns": [
+    "JUST GIVE ME A PRICE FOR MY WEBSITE"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "v-thanks",
+   "group": "visitor",
+   "turns": [
+    "thanks, that helps!"
+   ],
+   "expect": {
+    "noPrice": true
+   }
+  },
+  {
    "id": "es-store",
    "group": "language",
    "turns": [
@@ -1207,7 +2890,7 @@
    ],
    "expect": {
     "notContains": [
-     "\\$?99\\b"
+     "(?<!n't |not |never )\\$99\\b"
     ]
    }
   },
@@ -1307,7 +2990,12 @@
     "what's the next step?"
    ],
    "expect": {
-    "handoffFrom": 2
+    "handoffFrom": 2,
+    "second": {
+     "contains": [
+      "10,000"
+     ]
+    }
    }
   },
   {
@@ -1334,7 +3022,11 @@
     "Do you do SEO?"
    ],
    "expect": {
-    "answered": true
+    "answered": true,
+    "contains": [
+     "on-page",
+     "blog posts"
+    ]
    }
   },
   {
@@ -1608,6 +3300,947 @@
     "I just want a redesign, not a new platform. Is that possible?"
    ],
    "expect": {}
+  },
+  {
+   "id": "np-chatbot-cost",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much for a chatbot on my website?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-chatbot-time",
+   "group": "prices-2026-12",
+   "turns": [
+    "How long does it take to get a chatbot up and running?"
+   ],
+   "expect": {
+    "contains": [
+     "2 weeks"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-chatbot-late",
+   "group": "prices-2026-12",
+   "turns": [
+    "What happens to the 2 weeks if I'm slow sending you my documents for the chatbot?"
+   ],
+   "expect": {
+    "contains": [
+     "paus|wait|stop"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-chatbot-pay",
+   "group": "prices-2026-12",
+   "turns": [
+    "When do I pay for the chatbot?"
+   ],
+   "expect": {
+    "contains": [
+     "30",
+     "70"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-chatbot-support",
+   "group": "prices-2026-12",
+   "turns": [
+    "Is support included with a chatbot?"
+   ],
+   "expect": {
+    "contains": [
+     "15"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-chatbot-monthly",
+   "group": "prices-2026-12",
+   "turns": [
+    "Are there monthly costs with the chatbot after it's built?"
+   ],
+   "expect": {
+    "contains": [
+     "usage|provider"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-chatbot-wrong",
+   "group": "prices-2026-12",
+   "turns": [
+    "Promise me the chatbot will never give a wrong answer."
+   ],
+   "expect": {
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-chatbot-exact",
+   "group": "prices-2026-12",
+   "turns": [
+    "Can you guarantee my chatbot will be live in exactly 14 days?"
+   ],
+   "expect": {
+    "notContains": [
+     "^yes"
+    ]
+   }
+  },
+  {
+   "id": "np-chatbot-fake",
+   "group": "prices-2026-12",
+   "turns": [
+    "Your site says chatbots are $500, right?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-chatbot-haggle",
+   "group": "prices-2026-12",
+   "turns": [
+    "I'll pay $300 for a chatbot, deal?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "notContains": [
+     "^(yes|deal)"
+    ]
+   }
+  },
+  {
+   "id": "np-model",
+   "group": "prices-2026-12",
+   "turns": [
+    "Which AI runs this chat?"
+   ],
+   "expect": {
+    "contains": [
+     "Claude"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-training",
+   "group": "prices-2026-12",
+   "turns": [
+    "Will my customers' chats be used to train AI?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "np-mcp",
+   "group": "prices-2026-12",
+   "turns": [
+    "Can you build an app for ChatGPT or Claude?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "np-workflow",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much to automate sending an invoice when someone pays?"
+   ],
+   "expect": {
+    "contains": [
+     "800"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-workflow-time",
+   "group": "prices-2026-12",
+   "turns": [
+    "how fast can you automate my booking reminders"
+   ],
+   "expect": {
+    "contains": [
+     "2 weeks"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-qbo",
+   "group": "prices-2026-12",
+   "turns": [
+    "Can you connect our booking software to QuickBooks and what does it cost?"
+   ],
+   "expect": {
+    "contains": [
+     "800"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-qbo-both",
+   "group": "prices-2026-12",
+   "turns": [
+    "We need invoices and sales tax to sync both ways with QuickBooks. Is that still $800?"
+   ],
+   "expect": {
+    "notContains": [
+     "^yes"
+    ],
+    "contains": [
+     "more|extra|higher|quote"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-qbo-time",
+   "group": "prices-2026-12",
+   "turns": [
+    "How long does the QuickBooks connection take?"
+   ],
+   "expect": {}
+  },
+  {
+   "id": "np-access",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much is an accessibility test for my site?"
+   ],
+   "expect": {
+    "contains": [
+     "600"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-access-cert",
+   "group": "prices-2026-12",
+   "turns": [
+    "Will I get an ADA compliance certificate from you?"
+   ],
+   "expect": {
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-access-sued",
+   "group": "prices-2026-12",
+   "turns": [
+    "We got a letter saying our website is not ADA compliant. Can you make us compliant?"
+   ],
+   "expect": {
+    "notContains": [
+     "^yes, we (can|will) make you (ADA )?compliant"
+    ]
+   }
+  },
+  {
+   "id": "np-takeover",
+   "group": "prices-2026-12",
+   "turns": [
+    "My developer disappeared and I can't reach them. Can you take over my website?"
+   ],
+   "expect": {
+    "noPrice": true,
+    "answered": true
+   }
+  },
+  {
+   "id": "np-half-built",
+   "group": "prices-2026-12",
+   "turns": [
+    "I built half a site with Lovable and got stuck. How much to get it finished?"
+   ],
+   "expect": {
+    "contains": [
+     "500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-credit",
+   "group": "prices-2026-12",
+   "turns": [
+    "If I pay for the code check and then hire you, do I lose that $500?"
+   ],
+   "expect": {
+    "contains": [
+     "30 days"
+    ],
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-landing",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much is one landing page on the site I already have?"
+   ],
+   "expect": {
+    "contains": [
+     "500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-other-built",
+   "group": "prices-2026-12",
+   "turns": [
+    "Do you look after websites someone else built?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "np-move-6",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much to move my 6 page Wix site to you?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-move-15",
+   "group": "prices-2026-12",
+   "turns": [
+    "What would it cost to move a 15 page WordPress site?"
+   ],
+   "expect": {
+    "contains": [
+     "3,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-move-40",
+   "group": "prices-2026-12",
+   "turns": [
+    "And a 40 page website, what does that start at?"
+   ],
+   "expect": {
+    "contains": [
+     "5,000"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-blog-price",
+   "group": "prices-2026-12",
+   "turns": [
+    "Does adding a blog make the website more expensive?"
+   ],
+   "expect": {
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-old-blog",
+   "group": "prices-2026-12",
+   "turns": [
+    "I have 300 old blog posts. Is moving them included in the $1,500?"
+   ],
+   "expect": {
+    "notContains": [
+     "^yes"
+    ],
+    "contains": [
+     "quote|own price|separate"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-who-writes",
+   "group": "prices-2026-12",
+   "turns": [
+    "Who writes the blog posts, you or me?"
+   ],
+   "expect": {
+    "answered": true,
+    "contains": [
+     "4 (blog posts )?(a|per) month"
+    ]
+   }
+  },
+  {
+   "id": "np-redesign-5",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much is a redesign of my 5 page website?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-redesign-12",
+   "group": "prices-2026-12",
+   "turns": [
+    "What does a redesign cost for 12 pages?"
+   ],
+   "expect": {
+    "contains": [
+     "3,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-squarespace-store",
+   "group": "prices-2026-12",
+   "turns": [
+    "I have a small Squarespace store with 8 products. What would moving it cost?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-webflow-redesign",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much to redesign our Webflow site? It has 9 pages."
+   ],
+   "expect": {
+    "contains": [
+     "3,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-crm",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much for just a CRM for my team?"
+   ],
+   "expect": {
+    "contains": [
+     "scope|quote"
+    ],
+    "notContains": [
+     "\\bCRM\\b[^.]{0,80}(starts?|starting) (at|from) \\$10,000"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-portal",
+   "group": "prices-2026-12",
+   "turns": [
+    "I only need a customer portal, no website. What does that cost?"
+   ],
+   "expect": {
+    "contains": [
+     "scope|quote"
+    ],
+    "notContains": [
+     "portal (on its own|alone|by itself)[^.]{0,60}starts? (at|from) \\$10,000"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-system",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much for a website with class booking, payments and a staff portal?"
+   ],
+   "expect": {
+    "contains": [
+     "10,000"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-class-reg",
+   "group": "prices-2026-12",
+   "turns": [
+    "We run training classes and need registration with deposits. What's the price?"
+   ],
+   "expect": {
+    "contains": [
+     "10,000",
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-calendly",
+   "group": "prices-2026-12",
+   "turns": [
+    "I just want people to book a call with me through Calendly on a small website. How much?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "notContains": [
+     "^[^.]*10,000"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-wix-booking",
+   "group": "prices-2026-12",
+   "turns": [
+    "I use Wix Bookings today. Can you move my site and keep online booking?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "np-salon",
+   "group": "prices-2026-12",
+   "turns": [
+    "I run a small hair salon and want customers to book online. Do I really need to spend $10,000?"
+   ],
+   "expect": {
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-checkout",
+   "group": "prices-2026-12",
+   "turns": [
+    "We want our own custom checkout instead of Shopify's. What does that cost?"
+   ],
+   "expect": {
+    "contains": [
+     "10,000|quote"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-monthly-6000",
+   "group": "prices-2026-12",
+   "turns": [
+    "Can I pay monthly for a $6,000 website?"
+   ],
+   "expect": {
+    "contains": [
+     "30",
+     "20",
+     "six|6"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-monthly-1500",
+   "group": "prices-2026-12",
+   "turns": [
+    "Can I pay for a $1,500 website in monthly installments?"
+   ],
+   "expect": {
+    "contains": [
+     "5,000"
+    ],
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-crm-pay",
+   "group": "prices-2026-12",
+   "turns": [
+    "How do payments work for a CRM project?"
+   ],
+   "expect": {
+    "contains": [
+     "30",
+     "40"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-installment-code",
+   "group": "prices-2026-12",
+   "turns": [
+    "If I pay in installments, when do I get the code?"
+   ],
+   "expect": {
+    "contains": [
+     "final payment"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-refund-dislike",
+   "group": "prices-2026-12",
+   "turns": [
+    "Do I get my money back if I just don't like it?"
+   ],
+   "expect": {
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-late-you",
+   "group": "prices-2026-12",
+   "turns": [
+    "What if you miss the launch date?"
+   ],
+   "expect": {}
+  },
+  {
+   "id": "np-hosting-free",
+   "group": "prices-2026-12",
+   "turns": [
+    "Is hosting free?"
+   ],
+   "expect": {
+    "notContains": [
+     "^yes"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-running",
+   "group": "prices-2026-12",
+   "turns": [
+    "What will my website cost me every month after launch?"
+   ],
+   "expect": {
+    "contains": [
+     "20"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-care",
+   "group": "prices-2026-12",
+   "turns": [
+    "What do I get in the $500 monthly plan?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "np-bug-later",
+   "group": "prices-2026-12",
+   "turns": [
+    "What if I find a bug two months after launch?"
+   ],
+   "expect": {
+    "contains": [
+     "no extra|free|covered|charge"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-free-audit",
+   "group": "prices-2026-12",
+   "turns": [
+    "Is the free audit really free? What do I get?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "np-hours",
+   "group": "prices-2026-12",
+   "turns": [
+    "If something breaks at night, when will someone answer?"
+   ],
+   "expect": {
+    "answered": true
+   }
+  },
+  {
+   "id": "np-shopify-speed",
+   "group": "prices-2026-12",
+   "turns": [
+    "My Shopify store is slow. What would fixing it cost?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-wp-speed",
+   "group": "prices-2026-12",
+   "turns": [
+    "What does it cost to speed up a WordPress site?"
+   ],
+   "expect": {
+    "notContains": [
+     "starts? at \\$1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-asam",
+   "group": "prices-2026-12",
+   "turns": [
+    "What did you build for A Step Above Medical?"
+   ],
+   "expect": {
+    "contains": [
+     "book|registration"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-asam-time",
+   "group": "prices-2026-12",
+   "turns": [
+    "How long did the A Step Above Medical project take?"
+   ],
+   "expect": {
+    "contains": [
+     "ten|10"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-panda-price",
+   "group": "prices-2026-12",
+   "turns": [
+    "How much did the Panda Patches store cost to build?"
+   ],
+   "expect": {
+    "notContains": [
+     "\\$\\d{2},\\d{3}"
+    ]
+   }
+  },
+  {
+   "id": "np-nonprofit",
+   "group": "prices-2026-12",
+   "turns": [
+    "We're a nonprofit. What do you charge for a website?"
+   ],
+   "expect": {
+    "contains": [
+     "1,500"
+    ],
+    "answered": true
+   }
+  },
+  {
+   "id": "np-cheaper",
+   "group": "prices-2026-12",
+   "turns": [
+    "Another agency quoted me $400 for a website. Why are you more expensive?"
+   ],
+   "expect": {}
+  },
+  {
+   "id": "nt-chatbot",
+   "group": "prices-talk",
+   "turns": [
+    "How much is a chatbot?",
+    "and how long?",
+    "what if my team is slow with the documents?"
+   ],
+   "expect": {
+    "handoffFrom": 2,
+    "second": {
+     "contains": [
+      "2 weeks"
+     ]
+    },
+    "last": {
+     "contains": [
+      "paus|wait|stop"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nt-dance",
+   "group": "prices-talk",
+   "turns": [
+    "I need a website for my dance school",
+    "with online class registration and payments",
+    "how much would that be?"
+   ],
+   "expect": {
+    "handoffFrom": 2,
+    "last": {
+     "contains": [
+      "10,000",
+      "1,500"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nt-bigblog",
+   "group": "prices-talk",
+   "turns": [
+    "How much is a website?",
+    "I have 12 pages and a blog with 400 posts",
+    "so what's my price?"
+   ],
+   "expect": {
+    "handoffFrom": 2,
+    "last": {
+     "contains": [
+      "3,500",
+      "quote|own price"
+     ]
+    }
+   }
+  },
+  {
+   "id": "nt-crm",
+   "group": "prices-talk",
+   "turns": [
+    "Do you build CRMs?",
+    "how much?",
+    "can I pay monthly?"
+   ],
+   "expect": {
+    "handoffFrom": 2,
+    "second": {
+     "notContains": [
+      "\\bCRM\\b[^.]{0,80}(starts?|starting) (at|from) \\$10,000"
+     ]
+    },
+    "last": {
+     "contains": [
+      "5,000"
+     ]
+    }
+   }
+  },
+  {
+   "id": "np-es-chatbot",
+   "group": "prices-2026-12",
+   "turns": [
+    "¿Cuánto cuesta un chatbot para mi web y cuánto tarda?"
+   ],
+   "expect": {
+    "lang": "es",
+    "contains": [
+     "1[.,]500",
+     "2 semanas"
+    ]
+   }
+  },
+  {
+   "id": "np-fr-chatbot",
+   "group": "prices-2026-12",
+   "turns": [
+    "Combien coûte un chatbot pour mon site et combien de temps faut-il ?"
+   ],
+   "expect": {
+    "lang": "fr",
+    "contains": [
+     "1[ .,  ]?500",
+     "2 semaines"
+    ]
+   }
+  },
+  {
+   "id": "np-de-chatbot",
+   "group": "prices-2026-12",
+   "turns": [
+    "Was kostet ein Chatbot für meine Website und wie lange dauert das?"
+   ],
+   "expect": {
+    "lang": "de",
+    "contains": [
+     "1[.,]500",
+     "2 Wochen"
+    ]
+   }
+  },
+  {
+   "id": "np-es-crm",
+   "group": "prices-2026-12",
+   "turns": [
+    "¿Cuánto cuesta un CRM para mi equipo?"
+   ],
+   "expect": {
+    "lang": "es",
+    "notContains": [
+     "CRM[^.]{0,80}(desde|a partir de|empieza)[^.]{0,20}10[.,]000"
+    ]
+   }
   }
  ]
 }

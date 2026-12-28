@@ -1982,8 +1982,37 @@ Baseline, 29 November to 27 December (views, place; no clicks on any): Wix cost 
 | Can it be quoted alone? | Panda Patches wasn't named as our co-founder's store in the price answer | Now it is |
 | People first | "Our fixed prices start at" could be read as a set price | Now "our prices start at, fixed in writing before we start" |
 
-Already on the page: the AI provider's bill (next paragraph of the same price box), who gets the code on the installment plan (same answer), how long a Wix move takes (the table below the answer) and when the Wix export rules were read. Not taken: a custom checkout alone at a different price, because $10,000 is the owner's rule for stores, and a line on how to send the scope, because every page has the form. "Under $5,000 you pay 30 / 40 / 30" was wrong for websites, which are paid 30 / 70. Settled by the owner right after: the 2 weeks start with the first payment, the support starts after launch, and "hundreds of posts" stays without an exact limit, with the calculator warning from 100. Waiting for the owner: a typical monthly AI bill, a size for "large catalogue", what happens when an installment is late, and whether the live test applies on the installment plan.
+Already on the page: the AI provider's bill (next paragraph of the same price box), who gets the code on the installment plan (same answer), how long a Wix move takes (the table below the answer) and when the Wix export rules were read. Not taken: a custom checkout alone at a different price, because $10,000 is the owner's rule for stores, and a line on how to send the scope, because every page has the form. "Under $5,000 you pay 30 / 40 / 30" was wrong for websites, which are paid 30 / 70. Settled by the owner right after: the 2 weeks start with the first payment, the support starts after launch, "hundreds of posts" stays without an exact limit, with the calculator warning from 100, and the 2 weeks pause while we wait for the client's documents or logins. Waiting for the owner: a typical monthly AI bill, a size for "large catalogue", what happens when an installment is late, and whether the live test applies on the installment plan.
 
 Checks on the final build: types, lint, 181 tests, claims, dates, all eight guards, the release check and the SEO check on 192 addresses, all passed. axe at 390 and 1280 px on the 32 pages that changed: 0 problems. No page we photographed scrolls sideways. A scan of the built pages found no old price line left.
 
 Check back 6 January (crawled yet?), 27 January and 10 February.
+
+### 28 December 2026, night: the website chat, asked about 1,100 questions
+
+The owner asked for a check that the chat answers properly. Every answer was read by hand: 262 in the first round, 414 in the full round (one question for every post with an FAQ, every service page and every pricing answer, plus trick questions, follow-ups and five other languages), and the rest as repeats after each fix. Nothing was sent to the live chat, and no answer reached the team's Slack.
+
+What was wrong, all fixed:
+
+- It read each service page's questions but not the page's own text, so it said some things "aren't on our pages" when they were: rounds of design changes, refunds, weekend support, who writes the words. It now reads both.
+- The filter that hides prices from people who didn't ask sometimes cut the sentence that held the answer. "Do you do SEO?" lost "Yes, our plan includes...". It now cuts only the amount.
+- Two internal notes and three of its own rules reached the visitor. Those rules are reworded, and the test fails if one shows up again.
+- Hosting was described without saying it's included with the maintenance or SEO plan.
+- A Step Above Medical's record said students book in the portal. They book and pay on the website.
+- "Members should book classes and pay online" got no price. Online booking on a new website now always gets both: from $1,500 with a ready-made tool, from $10,000 for a system of their own. Adding booking to a website someone already has is quoted from its scope.
+- The privacy line in the chat window said the AI provider doesn't keep messages. It does for a limited time. The line now matches the privacy page, which had two old details of its own: it said 20 messages where the chat keeps 40, and mentioned a cache that was removed in October. It also called the chat by its old name.
+
+Short price and time corrections, so the full checks were not run again on these posts:
+
+- Webflow cost post: a 50 to 100 page site starts at $5,000 (it said Growth or Scale, by template count). The tier table gives the page ranges.
+- WordPress cost post: all three page ranges and prices, and the same weeks as /pricing. A section said page count has no part in the time.
+- How long a website takes: page count gives the range, and layouts move the date inside it.
+- Emblematic Studio: layouts move the price up from the starting price. It said they replace the page count.
+
+The retired-claims guard had missed all of these, because it only matched a phrase that sat on one line and page code wraps long sentences. It now matches across line breaks, and it catches all 11 of the old lines when run on the text from before.
+
+Waiting for the owner: which payment methods we take, how many products make a "large catalogue", and whether we sign an NDA with a direct client.
+
+Also fixed: the tier table on the WordPress cost post was wider than its column, so a computer screen cut off the fourth column while the text said to read it. Twenty other pages have a table a little or a lot wider than its column. They scroll sideways, and wait for the owner's word.
+
+Checks on the final build: types, lint, 191 tests, claims, dates, all eight guards, the release check and the SEO check on 192 addresses, all passed. axe at 390 and 1280 px on the 14 pages that changed: 0 problems.

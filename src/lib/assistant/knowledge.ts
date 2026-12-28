@@ -23,6 +23,11 @@
 //   - TOPICS below is a small fact map: when a question is about payment,
 //     timelines, our work, store pricing or editing, the passages that answer
 //     it are always sent, whatever the keyword ranking says
+//
+// 28 Dec 2026: a 262-question test found the assistant saying our pages didn't
+// cover things they do, such as who answers at night and what isn't refunded.
+// It read each service page's FAQs but not the page itself, so servicePassages()
+// adds the page's own text, and the /partners answers are in too.
 // ─────────────────────────────────────────────────────────────────────────────
 
 import "server-only";
@@ -30,11 +35,15 @@ import { createHash } from "node:crypto";
 import { buildLlmsTxt } from "@/data/llms-txt";
 import { serviceOwnershipAnswers } from "@/data/service-ownership-answers";
 import { pricingFaqs } from "@/data/pricing-faqs";
+import { partnerFaqs } from "@/data/partner-faqs";
 import { previewFaqs, previewServiceFaqs } from "@/components/pages/services/preview-faqs";
+import { servicePreviews } from "@/components/pages/services/service-data";
 import { migrationFaqs } from "@/data/wordpress-migration-faqs";
 import { blogPosts } from "@/data/blog";
 import { PROJECTS } from "@/data/company-facts";
 import { allCaseStudySlugs, caseStudy, verifiedMetrics } from "@/data/case-study-facts";
+import { BOOKING_SYSTEM, COST } from "./guard";
+import { chatPrivacy } from "./presets";
 
 export interface Passage {
   id: string;
@@ -81,6 +90,22 @@ export function sourceLabel(p: Passage): string {
   return "About PandaCodeGen";
 }
 
+// Long sections become several passages so a question about hosting does not
+// have to carry the whole commercial-terms block to be answered.
+function chunks(lines: string[], limit = 900): string[] {
+  const out: string[] = [];
+  let chunk = "";
+  for (const line of lines) {
+    if ((chunk + "\n" + line).length > limit && chunk) {
+      out.push(chunk.trim());
+      chunk = "";
+    }
+    chunk += "\n" + line;
+  }
+  if (chunk.trim()) out.push(chunk.trim());
+  return out;
+}
+
 function llmsPassages(): Passage[] {
   const out: Passage[] = [];
   const lines = buildLlmsTxt().split("\n");
@@ -89,19 +114,9 @@ function llmsPassages(): Passage[] {
   const flush = () => {
     const body = buf.join("\n").trim();
     if (title && body && !SKIP_SECTIONS.test(title)) {
-      // Long sections become several passages so a question about hosting does
-      // not have to carry the whole commercial-terms block to be answered.
-      const bullets = body.split(/\n(?=- )/);
-      let chunk = "";
-      let n = 0;
-      for (const b of bullets) {
-        if ((chunk + "\n" + b).length > 900 && chunk) {
-          out.push({ id: `site-${slug(title)}-${n++}`, title, text: chunk.trim(), url: pageFor(title) });
-          chunk = "";
-        }
-        chunk += "\n" + b;
-      }
-      if (chunk.trim()) out.push({ id: `site-${slug(title)}-${n}`, title, text: chunk.trim(), url: pageFor(title) });
+      chunks(body.split(/\n(?=- )/)).forEach((text, n) =>
+        out.push({ id: `site-${slug(title)}-${n}`, title, text, url: pageFor(title) }),
+      );
     }
     buf = [];
   };
@@ -134,6 +149,16 @@ function faqPassages(): Passage[] {
       out.push({ id: `svc-${service}-${i}`, title: f.q, text: `${f.q}\n${f.a}`, url: `${BASE}/services/${service}${anchor}` });
     });
   }
+  // The heading says these are partner terms, so a direct client isn't promised them.
+  partnerFaqs.forEach((f, i) =>
+    out.push({
+      id: `partners-${i}`,
+      title: `For agency partners: ${f.q}`,
+      text: `For agencies that resell our work under their own brand. ${f.q}\n${f.a}`,
+      url: `${BASE}/partners`,
+    }),
+  );
+  out.push({ id: "chat-privacy", title: "Privacy policy: this chat", text: chatPrivacy, url: `${BASE}/privacy` });
   for (const p of blogPosts) {
     const url = `${BASE}/blog/${p.id}`;
     out.push({ id: `blog-${p.id}`, title: p.title, text: `${p.title}\n${p.excerpt}`, url });
@@ -144,11 +169,39 @@ function faqPassages(): Passage[] {
   return out;
 }
 
+// What each service page says above its FAQs: what's covered, the price box, the
+// steps, running costs and any official rules.
+function servicePassages(): Passage[] {
+  return servicePreviews.flatMap((s) => {
+    const sections: [string, [string, string][]][] = [
+      [s.detailsTitle, s.details],
+      [s.priceTitle, [[s.price, s.priceCopy], ...s.scopeNotes]],
+      ["How it works", s.steps],
+    ];
+    if (s.costs) sections.push([s.costs.title, s.costs.lines]);
+    if (s.rules) sections.push([s.rules.title, s.rules.rows.map((r): [string, string] => [r.title, r.body])]);
+    return sections.flatMap(([title, rows], part) =>
+      chunks(rows.map(([label, text]) => `${label}: ${text}`)).map((text, n) => ({
+        id: `page-${s.slug}-${part}-${n}`,
+        title: `${s.name}: ${title}`,
+        text,
+        url: `${BASE}/services/${s.slug}`,
+      })),
+    );
+  });
+}
+
 // Our published projects, from the same records /ai-info and /work render. The
 // relationship is part of every passage, so the model cannot describe a
 // founder-affiliated project or a demo as client work. Only verified figures
 // are included; a withdrawn one is not in the data this reads, so it cannot
 // come back through the assistant.
+// 28 Dec 2026: each figure goes out with its date only. The method notes behind
+// them are written for us (file names, a commit, how a count was reconciled), and
+// the assistant repeated one to a visitor who asked about the CRM.
+const recorded = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
 function projectPassages(): Passage[] {
   const out: Passage[] = PROJECTS.map((p) => ({
     id: `work-${slug(p.name)}`,
@@ -162,7 +215,10 @@ function projectPassages(): Passage[] {
     if (!metrics.length) continue;
     const study = caseStudy(s);
     const figures = metrics
-      .map((m) => `${m.label}: ${m.value ?? `${m.before} to ${m.after}`} (${m.method?.note ?? "project record"})`)
+      .map((m) => {
+        const basis = /^owner-reported/i.test(m.method?.note ?? "") ? "reported by the owner, not independently measured" : "project record";
+        return `${m.label}: ${m.value ?? `${m.before} to ${m.after}`} (${basis}${m.method ? `, ${recorded(m.method.date)}` : ""})`;
+      })
       .join("; ");
     out.push({
       id: `work-${s}-figures`,
@@ -232,7 +288,7 @@ let index: Index | null = null;
 
 function getIndex(): Index {
   if (index) return index;
-  const passages = [...llmsPassages(), ...faqPassages(), ...projectPassages()];
+  const passages = [...llmsPassages(), ...faqPassages(), ...servicePassages(), ...projectPassages()];
   const docs = passages.map((p) => tokens(`${p.title} ${p.text}`));
   const df = new Map<string, number>();
   for (const d of docs) for (const t of new Set(d)) df.set(t, (df.get(t) ?? 0) + 1);
@@ -317,11 +373,17 @@ function platformsIn(query: string): string[] {
   return services;
 }
 
-// "packages" and "retainer" added 3 Oct 2026: "Do you have monthly packages?"
-// counted as not asking about cost, so the answer couldn't name the AI SEO price.
-// 16 Dec 2026: "how do I pay you?" is a cost question too; without it the price guard stripped the $10,000 system price.
-const COST = /\b(costs?|prices?|pricing|how much|budget|afford|expensive|cheap|quotes?|rates?|fees?|packages?|retainers?|pay you|how (?:do|would|should|can) (?:i|we) pay|payment (?:plan|schedule|terms))\b|\$/i;
 const PRODUCT_COUNT = /\b\d{2,}\s*(products?|items?|skus?)\b/i;
+
+// Projects the visitor names, by name or by the page's address: "Ladies for Jesus", "northdeck",
+// "enterprise ops". The last word is optional, because people drop "Medical", "Group" and "Studio".
+const squash = (s: string) => s.toLowerCase().replace(/\bfor\b/g, "4").replace(/[^a-z0-9]/g, "");
+function namedProjects(query: string): (typeof PROJECTS)[number][] {
+  const q = squash(query);
+  return PROJECTS.filter((p) =>
+    [p.name.replace(/ (medical|group|studio)$/i, ""), p.href.split("/").pop() ?? ""].some((name) => name && q.includes(squash(name))),
+  );
+}
 
 const TOPICS: Topic[] = [
   {
@@ -344,9 +406,8 @@ const TOPICS: Topic[] = [
     expand: "how long take weeks",
     pin: (p, q) => {
       const named = platformsIn(q);
-      // General planning ranges live in the commercial facts. A named
-      // platform's visible timeline answer takes priority where one exists.
-      if (!named.length) return /commercial terms/i.test(p.title);
+      // The weeks for each package. A named platform's own answer takes priority where one exists.
+      if (!named.length) return /^how long does a small business website take/i.test(p.title);
       return p.id.startsWith("svc-") && /^how long/i.test(p.title) &&
         named.some((s) => p.url === `${BASE}/services/${s}`);
     },
@@ -414,6 +475,82 @@ const TOPICS: Topic[] = [
     pin: (p) => p.id.startsWith("svc-cms-development-") && /^which cms should/i.test(p.title),
     probe: "Can you build a CMS website my team can edit?",
   },
+  // 28 Dec 2026: on these five subjects the assistant missed answers our pages give.
+  {
+    name: "refunds and revisions",
+    ask: (q) =>
+      /\b(refund(s|ed)?|money back|(not|never|isn'?t|aren'?t|wasn'?t) (be )?(happy|satisfied|pleased)|unhappy|dissatisfied|(don'?t|do not|didn'?t|doesn'?t) (just )?like|hate|change my mind|revisions?|rounds?|miss(ed|ing)? (the |a |our |your |my )?(deadline|launch|date|delivery)|runn?(s|ing)? late|(you'?re|you are|it'?s|it is) late|(don'?t|do not|fail to) deliver)\b/i.test(q),
+    expand: "refund signed scope design revisions",
+    pin: (p) => p.id.startsWith("pricing-") && /^(when does the 100% refund apply|how many design revisions)/i.test(p.title),
+    probe: "Do I get my money back if I don't like it?",
+  },
+  {
+    name: "support hours",
+    ask: (q) =>
+      /\b((support|working|office|business|opening) hours|(what|which) hours|time ?zones?|at night|overnight|weekends?|saturdays?|sundays?|holidays?|24\/7|emergenc(y|ies)|urgent(ly)?|respon(d|se)|repl(y|ies)|get back to me|(go(es)?|is|was) down|outage|breaks?|stops? working)\b/i.test(q),
+    expand: "what hours do you work urgent problems acknowledged",
+    pin: (p) => p.id.startsWith("pricing-") && /^(what hours do you work|what support is included)/i.test(p.title),
+    probe: "If something breaks at night, when will someone answer?",
+  },
+  {
+    name: "care plan",
+    ask: (q) =>
+      /\b(care (plan|and seo|& seo)|maintenance|maintain|upkeep|look after|monthly (plans?|packages?|support|service)|(plans?|packages?) (a|per) month|seo plan|cancel|back(ed|ing)? ?(up|ups)|back (my|our|the) (site|website) up|restore)\b|\$ ?500 (a month|monthly|per month|plan)/i.test(q),
+    expand: "website maintenance care plan include",
+    pin: (p) =>
+      p.id.startsWith("page-website-maintenance-0-") ||
+      (p.id.startsWith("svc-website-maintenance-") &&
+        /^(how much does website maintenance cost|what does website maintenance include|is hosting included|is there a contract)/i.test(p.title)),
+    probe: "What do I get in the monthly plan?",
+  },
+  // "Do you do SEO?" used to find only our articles about Wix and Squarespace SEO.
+  {
+    name: "SEO service",
+    ask: (q) =>
+      /\b(do|can|could|will|would) you (guys |also )?(do|offer|provide|handle|sell|manage|improve|fix|help( me| us)?( with)?)\b.{0,40}\b(seo|search engine|google rankings?|rank (higher |better )?(on|in) google)\b|\b(seo|search engine optimi[sz]ation) (services?|help|work|packages?|agency|company|support)\b|\b(your|monthly|ongoing|regular) seo\b/i.test(q),
+    pin: (p) => p.id.startsWith("svc-ai-seo-") && /^do you offer regular seo/i.test(p.title),
+    probe: "Do you do SEO?",
+  },
+  {
+    name: "hosting",
+    ask: (q) => /\bhost(s|ed|ing)?\b/i.test(q),
+    pin: (p) =>
+      (p.id.startsWith("svc-website-maintenance-") && /^is hosting included/i.test(p.title)) ||
+      (p.id.startsWith("pricing-") && /^can the hosting move/i.test(p.title)),
+    probe: "Is hosting free?",
+  },
+  {
+    name: "who writes",
+    ask: (q) =>
+      /\b(who (writes?|provides?|supplies)|(write|writes|writing|written|draft|drafts) (all |any )?(the |my |our |your |of the )?(website |site |web )?(content|copy|text|words|blogs?|posts?|articles?|pages?)|copy ?writ(ing|ers?)|content writing|blog posts?)\b/i.test(q),
+    expand: "who writes the words blog posts",
+    pin: (p) =>
+      (p.id.startsWith("pricing-") && /^(who writes the words|which package should i start with)/i.test(p.title)) ||
+      (p.id.startsWith("svc-website-maintenance-") && /^what does website maintenance include/i.test(p.title)),
+    probe: "Do you write the content or do I?",
+  },
+  {
+    name: "this chat",
+    ask: (q) =>
+      /\b(privacy|gdpr|(save|store|keep|record|log|see|read|share|sell|use)[sd]? (what i|(my|this|the|our) (chats?|messages?|questions?|data|info\w*|details|conversations?))|(are you|am i (talking|chatting|speaking) (to|with)|is this) (a |an |just )?(real |actual )?(human|person|robot|(chat ?)?bot|ai|machine|chat ?gpt|claude))\b/i.test(q),
+    pin: (p) => p.id === "chat-privacy",
+    probe: "Do you save what I type in this chat?",
+  },
+  {
+    name: "AI in our work",
+    ask: (q) =>
+      /\b(ai|chat ?gpt|claude|lovable|copilot)[- ](built|generated|written|made|coded|tools?)\b|\b(use|using|with|by) (ai|chat ?gpt|claude|copilot)\b.*\b(build|code|design|write|make|work|projects?|sites?|websites?)\b/i.test(q),
+    pin: (p) => p.id.startsWith("site-") && /^- AI-assisted development/m.test(p.text),
+    probe: "Do you use AI to build websites?",
+  },
+  // 28 Dec 2026: asked for MyCustomPatches' legal name, the assistant said it couldn't speak about the
+  // company, because nothing in the question matched our record of it.
+  {
+    name: "named project",
+    ask: (q) => namedProjects(q).length > 0,
+    pin: (p, q) => p.id.startsWith("work-") && namedProjects(q).some((project) => p.url === `${BASE}${project.href}`),
+    probe: "Is MyCustomPatches a client of yours?",
+  },
   // 29 Nov 2026: "work" pins up to about twenty passages (project records, every
   // project, and the evidence policy for review questions), so it comes last: placed
   // earlier it took every slot, and "Do you have reviews? How do I get started?" lost
@@ -459,11 +596,25 @@ const IN_ENGLISH: [RegExp, string][] = [
   [/\b(pagos?|pagar|deposito|anticipo|paiements?|payer|acompte|zahlung|anzahlung|bezahlen)\b/, "pay payment deposit"],
   [/\b(migracion|migrar|migrer|umzug|migrieren|migration von)\b/, "migration move"],
   [/\b(portafolio|proyectos|trabajos|realisations|projets|referenzen|projekte)\b/, "portfolio examples your work"],
+  // 28 Dec 2026
+  [/\b(cobran?|gratis|gratuit[aeo]?s?|facturez|kostenlos|berechnen)\b/, "charge free price"],
+  [/\b(reservas?|citas?|reservations?|rendez-vous|buchung(en)?|termine?)\b/, "online booking"],
+  [/\b(reembolsos?|devolucion|remboursements?|rembourse[rz]?|ruckerstattung|geld zuruck)\b/, "refund money back"],
+  [/\b(mantenimiento|entretien|wartung)\b/, "maintenance"],
+  [/\b(horarios?|horaires|arbeitszeiten)\b/, "what hours do you work"],
+  [/\b(fin(es)? de semana|week-ends?|wochenenden?|urgences?|urgencias?|notf[a]lle?|erreichbar|joignables?)\b/, "weekend urgent support hours"],
+  [/\b(alojamiento|hebergement|hebergez)\b/, "hosting"],
+  [/\b(cancelar|annuler|resilier|kundigen)\b/, "cancel monthly plan"],
+  [/\b(referencement|posicionamiento|suchmaschinenoptimierung|(hacen|haceis|ofrecen|ofreceis|(faites|proposez)[- ]vous( du| le)?|(macht|bietet) ihr|(machen|bieten) sie) seo)\b/, "seo services"],
 ];
 
-/** Does this message ask about price, in English, Spanish, French or German? */
-export function asksAboutCost(message: string): boolean {
-  return COST.test(withEnglish(message));
+/**
+ * May this answer name a price? Yes when the visitor asks about cost, or asks for a booking
+ * system, in English, Spanish, French or German.
+ */
+export function mayQuotePrices(message: string): boolean {
+  const query = withEnglish(message);
+  return COST.test(query) || BOOKING_SYSTEM.test(query);
 }
 
 function withEnglish(query: string): string {
@@ -473,7 +624,7 @@ function withEnglish(query: string): string {
 }
 
 /** Core passages, then the fact map's pins, then the best keyword matches. */
-export function retrieve(question: string, k = 6): Retrieval {
+export function retrieve(question: string, k = 8): Retrieval {
   const { passages } = getIndex();
   const query = withEnglish(question);
   const topics = TOPICS.filter((t) => t.ask(query));

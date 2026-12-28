@@ -128,7 +128,7 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "Do you build workflow automation?",
-    a: "Yes. We connect forms, CRMs, payments, email and internal tools so routine steps run on their own. We can work with tools like Zapier or n8n, but we usually build automation in code, because it runs faster and you aren't paying per task. One automated workflow starts at $800, and a chatbot for your website at $1,500. Either one usually takes 2 weeks from your first payment.",
+    a: "Yes. We connect forms, CRMs, payments, email and internal tools so routine steps run on their own. We can work with tools like Zapier or n8n, but we usually build automation in code, because it runs faster and you aren't paying per task. One automated workflow starts at $800, and a chatbot for your website at $1,500. Either one usually takes 2 weeks from your first payment. If we're waiting for your documents or logins, the 2 weeks pause until they arrive.",
   },
   {
     q: "Do you help with Google Maps and local search?",
@@ -144,6 +144,12 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "What hours do you work?",
-    a: "Our team works remotely, and support is available Monday to Friday, 9 a.m. to 5 p.m. Eastern Time. Urgent problems are acknowledged within one support hour.",
+    a: "Our team works remotely, and support is available Monday to Friday, 9 a.m. to 5 p.m. Eastern Time. Urgent problems are acknowledged within 1 hour during those hours and within 4 hours at any other time, weekends included. That's how soon we start, and the fix takes as long as the problem needs.",
+  },
+  {
+    // 28 Dec 2026: visitors ask the assistant this. Same terms as the landing page, small-business
+    // and redesign pages (audience-services.ts).
+    q: "Who writes the words on my website?",
+    a: "You do, or we do. We agree which before work starts. If we draft them, we work from your notes, you approve every line before launch, and the writing is quoted separately. Blog posts work the same way: you write them in your editor, or we write 4 a month on the Website Care & SEO Plan and you approve each one.",
   },
 ];

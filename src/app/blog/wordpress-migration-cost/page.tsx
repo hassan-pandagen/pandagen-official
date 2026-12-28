@@ -206,18 +206,18 @@ export default function WordPressMigrationCostPage() {
                     <BlogHeader id="tiers">Which tier your migration lands in</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Page count sets where a quote starts: Starter covers up to 7 pages on a few repeatable templates, from $1,500. Beyond that, the number of distinct templates, the state of the data and the integrations that have to survive the move decide the tier, and those three explain most gaps between two quotes for the same site. Read the fourth column, because that&apos;s where most quotes move.
+                            Page count sets where a quote starts: up to 7 pages is Starter, from $1,500, 8 to 20 pages is Growth, from $3,500, and a larger site is Scale, from $5,000. From there, the number of distinct templates, the state of the data and the integrations that have to survive the move decide the price, and those three explain most gaps between two quotes for the same site. Read the fourth column, because that&apos;s where most quotes move.
                         </BlogText>
                     </div>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[980px] border-collapse text-left text-sm">
+                        <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Tier</th><th className="p-4">Planning range</th><th className="p-4">Potential fit</th><th className="p-4">Common scope expansion</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Small site, few repeatable templates, a blog if you have one, simple forms</td><td className="p-4">Redesign, custom data, many unique layouts or integrations</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, few repeatable templates, a blog if you have one, simple forms</td><td className="p-4">Redesign, custom data, many unique layouts or integrations</td></tr>
                                 <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">Broader marketing site of 8 to 20 pages, with defined integrations</td><td className="p-4">Complex search, localization, accounts or workflows</td></tr>
-                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Larger content, data, commerce or operational scope</td><td className="p-4">Subscriptions, regulated data, multiple systems or markets</td></tr>
+                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, or larger data, commerce or operational scope</td><td className="p-4">Subscriptions, regulated data, multiple systems or markets</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Application behavior and risk outside a standard website tier</td><td className="p-4">Discovery identifies the appropriate delivery model</td></tr>
                             </tbody>
                         </table>
@@ -469,7 +469,7 @@ export default function WordPressMigrationCostPage() {
                     <BlogHeader id="timeline">How long a WordPress migration takes</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Seven inputs set the duration, and content readiness moves the date more often than engineering does. Nothing on this list is page count. A migration waits on access to the source systems, on stakeholder review, and on data that needs cleaning before it can be reconciled, so start those three early.
+                            A WordPress migration typically takes us 1 to 2 weeks for up to 7 pages, 2 to 4 weeks for 8 to 20 pages and 3 to 6 weeks for a larger site. The seven inputs below decide where in that range you land, and content readiness moves the date more often than engineering does. A migration waits on access to the source systems, on stakeholder review, and on data that needs cleaning before it can be reconciled, so start those three early.
                         </BlogText>
                     </div>
                     <BlogList
