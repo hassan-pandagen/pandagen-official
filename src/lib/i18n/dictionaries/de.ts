@@ -89,7 +89,7 @@ const de: Dictionary = {
     faq: [
       {
         q: "Was kostet eine Migration von WordPress zu Next.js?",
-        a: "Für einen einfachen Umzug mit bis zu sieben Seiten kommt Starter ab 1.500 USD infrage. Bei 8 bis 20 Seiten mit vollständiger Inhaltsübernahme und Weiterleitungsplan beginnt Growth bei 3.500 USD. Vor dem Festpreisangebot prüfen wir die URLs, die zu übertragenden Daten und die Schnittstellen.",
+        a: "Ein Umzug mit bis zu sieben Seiten beginnt bei 1.500 USD (Starter), mit 8 bis 20 Seiten bei 3.500 USD (Growth). In beiden Paketen sind die Übernahme Ihrer Inhalte und die Weiterleitung Ihrer alten Adressen enthalten. Vor dem Festpreisangebot prüfen wir die URLs, die zu übertragenden Daten und die Schnittstellen.",
       },
       {
         q: "Verliere ich bei der Migration meine Rankings?",
@@ -515,6 +515,7 @@ const de: Dictionary = {
         fit: "Websites kleiner Unternehmen, bis zu 7 Seiten.",
         features: [
           "Bis zu 7 individuelle Seiten, mit den im Umfang aufgeführten Templates und Inhaltsverantwortlichkeiten",
+          "Umzug Ihrer bisherigen Website mit bis zu 7 Seiten, einschließlich Weiterleitungen von den alten Adressen",
           "Ein Redaktionswerkzeug für Ihre Texte, Bilder und Geschäftsangaben, für Ihre Seiten eingerichtet, dokumentiert und mit Einweisung",
           "Next.js-Deployment mit dokumentiertem Repository, dokumentierten Umgebungen und Übergabeverantwortlichkeiten",
           "Lighthouse-Zielwert 90+ auf Mobilgeräten und Desktop für die vereinbarten repräsentativen Seiten",

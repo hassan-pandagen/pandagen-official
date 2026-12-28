@@ -65,6 +65,6 @@ export default function Page() {
 
     <h2>What happens if you ask us</h2>
     <p>Send us your website address. We look at your pages, forms and plugins, tell you if staying on WordPress makes more sense, and send a written scope with a fixed price. You pay 30% to start and 70% at launch on any package, or you can spread a project of $5,000 or more <Link href="/pricing">over up to six months</Link>. The site is yours once you&apos;ve paid in full.</p>
-    <p>Redirects for old links are part of Growth and Scale. On a Starter site we agree in the scope which old addresses need one. See what moves in <Link href="/services/wordpress-migration">our WordPress to Next.js migration service</Link> and what changes the bill in the <Link href="/blog/website-migration-cost-2026">migration cost guide</Link>, or <Link href="/contact">send us your address</Link>.</p>
+    <p>Every price includes redirects for your old links, from $1,500 for a site of up to 7 pages. See what moves in <Link href="/services/wordpress-migration">our WordPress to Next.js migration service</Link> and what changes the bill in the <Link href="/blog/website-migration-cost-2026">migration cost guide</Link>, or <Link href="/contact">send us your address</Link>.</p>
   </StackGuide>;
 }

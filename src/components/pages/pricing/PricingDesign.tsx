@@ -21,8 +21,8 @@ function fact(label: string) {
 }
 
 const tiers = [
-  { name: "Starter", summary: "Custom website up to 7 pages", note: "A focused first website", detail: fact("Starter"), timing: fact("Delivery, Starter") },
-  { name: "Growth", summary: "8 to 20 pages or a site migration", note: "More content or a full move", detail: fact("Growth"), timing: fact("Delivery, Growth") },
+  { name: "Starter", summary: "Custom website, up to 7 pages", note: "A focused first website", detail: fact("Starter"), timing: fact("Delivery, Starter") },
+  { name: "Growth", summary: "Custom website, 8 to 20 pages", note: "More pages and content", detail: fact("Growth"), timing: fact("Delivery, Growth") },
   { name: "Scale", summary: "21+ pages or a complex store", note: "A larger or connected build", detail: fact("Scale"), timing: fact("Delivery, Scale") },
 ] as const;
 // Single jobs on a site or system the client already has. Landing page: owner, 14 Dec 2026; the other
@@ -92,10 +92,10 @@ export function PricingPreview() {
     </div></header>
 
     <section id="find-your-fit" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
-      <FadeIn className={s.sectionHead}><div><h2 className={s.heading}>What are you building?</h2></div><p>You do not need to know your page count yet. Start with the kind of work; we will identify the closest published scope after seeing what the site needs to do. Already have a site? See the <a href="#smaller-jobs" className="underline underline-offset-4">smaller jobs</a>.</p></FadeIn>
+      <FadeIn className={s.sectionHead}><div><h2 className={s.heading}>What are you building?</h2></div><p>You do not need to know your page count yet. Start with the kind of work; we will identify the closest published scope after seeing what the site needs to do. Only need one job on your current site? See the <a href="#smaller-jobs" className="underline underline-offset-4">smaller jobs</a>.</p></FadeIn>
       <div className={v.pathGrid}>
-        <FadeIn delay={1}><a href="#starter" className={v.pathCard}><div><span className={s.eyebrow}>A first or smaller site</span><strong>A focused website.</strong><p>Core pages and an editor for the words and images your team changes.</p></div><span>Explore Starter ↗</span></a></FadeIn>
-        <FadeIn delay={2}><a href="#growth" className={v.pathCard}><div><span className={s.eyebrow}>A fuller website or migration</span><strong>More to connect.</strong><p>More content, a tailored editor, or an existing site with URLs to move.</p></div><span>Explore Growth ↗</span></a></FadeIn>
+        <FadeIn delay={1}><a href="#starter" className={v.pathCard}><div><span className={s.eyebrow}>A first or smaller site</span><strong>A focused website.</strong><p>Core pages with an editor for your words and images. New, or moved from your old site.</p></div><span>Explore Starter ↗</span></a></FadeIn>
+        <FadeIn delay={2}><a href="#growth" className={v.pathCard}><div><span className={s.eyebrow}>A fuller website</span><strong>More to connect.</strong><p>More pages and content, with a tailored editor. New, or moved from your old site.</p></div><span>Explore Growth ↗</span></a></FadeIn>
         <FadeIn delay={3}><a href="#scale" className={v.pathCard}><div><span className={s.eyebrow}>Commerce or complexity</span><strong>A bigger system.</strong><p>Large catalogues, subscriptions, multiple languages or custom logic.</p></div><span>Explore Scale ↗</span></a></FadeIn>
       </div>
     </div></section>

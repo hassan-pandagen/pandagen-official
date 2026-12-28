@@ -44,7 +44,7 @@ const ask = [
 const faqs = [
   {
     q: "How much does a website migration cost?",
-    a: `It depends on how much has to move. Our own prices start at ${startingPrice("Starter")} for a site of up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages with a full migration and redirect map, and ${startingPrice("Scale")} for more than 20 pages, a large catalogue or more than one language. These are starting prices. The written proposal sets the final price before work starts.`,
+    a: `It depends on how much has to move. Our own prices start at ${startingPrice("Starter")} for a site of up to 7 pages, ${startingPrice("Growth")} for 8 to 20 pages, and ${startingPrice("Scale")} for more than 20 pages, a large catalogue or more than one language. Redirects for your old addresses are included. These are starting prices. The written proposal sets the final price before work starts.`,
   },
   {
     q: "What is a redirect, and why does the number matter?",

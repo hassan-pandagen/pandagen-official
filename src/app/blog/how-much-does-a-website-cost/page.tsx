@@ -48,7 +48,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-05-12",
-        modifiedTime: "2026-12-23",
+        modifiedTime: "2026-12-28",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/how-much-does-a-website-cost")],
@@ -74,7 +74,7 @@ const articleSchema = {
             description,
             image: ogImageUrlForPath(`/blog/${postId}`),
             datePublished: "2026-05-12",
-            dateModified: "2026-12-23",
+            dateModified: "2026-12-28",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -108,7 +108,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-05-12",
-            dateModified: "2026-12-23",
+            dateModified: "2026-12-28",
             inLanguage: "en-US",
         },
         {
@@ -207,13 +207,13 @@ export default function WebsiteCostGuide() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Starter</th><td className="p-4 align-top">$1,500</td><td className="p-4 align-top">Up to 7 pages, with an editor for your text and photos</td><td className="p-4 align-top">1 to 2 weeks</td><td className="p-4 align-top">$450</td><td className="p-4 align-top">$1,050</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Growth</th><td className="p-4 align-top">$3,500</td><td className="p-4 align-top">8 to 20 pages, moving an existing site, a full list forwarding old addresses to new ones</td><td className="p-4 align-top">2 to 4 weeks</td><td className="p-4 align-top">$1,050</td><td className="p-4 align-top">$2,450</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Growth</th><td className="p-4 align-top">$3,500</td><td className="p-4 align-top">8 to 20 pages, with an editor set up around your own kinds of content, such as services or projects</td><td className="p-4 align-top">2 to 4 weeks</td><td className="p-4 align-top">$1,050</td><td className="p-4 align-top">$2,450</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Scale</th><td className="p-4 align-top">From $5,000</td><td className="p-4 align-top">More than 20 pages, a large store, several languages</td><td className="p-4 align-top">3 to 6 weeks</td><td className="p-4 align-top">From $1,500</td><td className="p-4 align-top">From $3,500</td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        Starter includes an editor for your own words, images and business details. It doesn&apos;t include moving an old site: that starts with Growth. You can spread a project of $5,000 or more: 30% to start, 20% by launch and the other 50% in up to six months, with no interest. If you only need one page on a website you already have, <Link href="/services/landing-page-design" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">a landing page</Link> starts at $500. A business system with <Link href="/blog/online-booking-small-business-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">online bookings</Link>, payments and a login area for customers or staff starts at $10,000 and is paid in three stages: 30%, 40% and 30%. An ordinary store checkout isn&apos;t that kind of system, so a small store can still fit the lower prices. The price is fixed once we agree a written list of what&apos;s included (the scope), and extra work starts only after you approve its price. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> and our <Link href="/services/small-business-website-design" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">small business website page</Link> show what&apos;s included.
+                        Starter includes an editor for your own words, images and business details. Moving an old website is included in all three, and so is forwarding its old addresses to the new pages. You can spread a project of $5,000 or more: 30% to start, 20% by launch and the other 50% in up to six months, with no interest. If you only need one page on a website you already have, <Link href="/services/landing-page-design" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">a landing page</Link> starts at $500. A business system with <Link href="/blog/online-booking-small-business-website" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">online bookings</Link>, payments and a login area for customers or staff starts at $10,000 and is paid in three stages: 30%, 40% and 30%. An ordinary store checkout isn&apos;t that kind of system, so a small store can still fit the lower prices. The price is fixed once we agree a written list of what&apos;s included (the scope), and extra work starts only after you approve its price. The <Link href="/pricing" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">pricing page</Link> and our <Link href="/services/small-business-website-design" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">small business website page</Link> show what&apos;s included.
                     </BlogText>
 
                     <BlogHeader id="is-1500-good">Is $1,500 a good price for a website?</BlogHeader>
@@ -264,7 +264,7 @@ export default function WebsiteCostGuide() {
                     <ul className="my-6 list-disc space-y-3 pl-6 leading-relaxed text-stone-700">
                         <li><strong>Different page designs.</strong> Ten location pages that share a layout are quick. Ten pages that each work differently aren&apos;t.</li>
                         <li><strong>Writing and photos.</strong> The price is lower when you supply finished text and pictures.</li>
-                        <li><strong>Moving an old site.</strong> Every old address needs a new home, or you lose visitors from Google and other sites.</li>
+                        <li><strong>How much there is to move.</strong> Every old address needs a new home, or you lose visitors from Google and other sites, so 200 old pages cost more than five.</li>
                         <li><strong>Connections.</strong> Bookings, payments, a CRM or stock system each need setup and testing.</li>
                         <li><strong>Languages and legal needs.</strong> Translation, accessibility checks and data covered by special rules, such as health records, take extra time.</li>
                         <li><strong>A rushed date.</strong> Work done in a hurry can cost more. See <Link href="/blog/how-long-does-a-custom-website-take" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">how long a custom website takes</Link>.</li>

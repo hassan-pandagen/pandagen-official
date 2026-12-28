@@ -194,7 +194,7 @@ export default function WebsiteRebuildCostPage() {
                                 <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Price</th><th className="p-4">Potential fit</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, new design and platform, simple structure, few integrations</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, new design and platform, simple structure, few integrations, with your old addresses redirected</td></tr>
                                 <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">8 to 20 pages, a CMS (the editor your team uses to change pages), blog migration and a redirect map, a list that sends each old address to its new page</td></tr>
                                 <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Broader systems, integrations, content and launch risk</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Applications, commerce, compliance, multiple markets or program governance</td></tr>

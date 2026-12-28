@@ -163,7 +163,7 @@ export const stackGuidePosts: StackGuidePost[] = [
   },
   {
     ...byline, id: "wordpress-to-nextjs-migration-agencies", title: "WordPress to Next.js Migration Agencies Compared (2026)",
-    date: "Oct 24", published: "2026-10-24", lastModified: "2026-12-23", eyebrow: "Agencies / WordPress to Next.js",
+    date: "Oct 24", published: "2026-10-24", lastModified: "2026-12-28", eyebrow: "Agencies / WordPress to Next.js",
     excerpt: "Who migrates WordPress sites to Next.js, what each says it costs and who each one fits, taken from their own pages. We're one of them, and we say so.",
     category: "Agency", readTime: "6 min", illustrationType: "cost", cardStat: "5 agencies", cardStatLabel: "Compared from their own pages",
     faqs: [

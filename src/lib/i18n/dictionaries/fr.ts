@@ -89,7 +89,7 @@ const fr: Dictionary = {
     faq: [
       {
         q: "Combien coûte une migration de WordPress vers Next.js ?",
-        a: "Une migration simple de sept pages maximum peut relever du forfait Starter, à partir de 1 500 USD. Pour 8 à 20 pages avec transfert complet des contenus et plan de redirections, Growth commence à 3 500 USD. Nous vérifions les URL, les données et les intégrations avant de fixer le prix par écrit.",
+        a: "Une migration de sept pages maximum démarre à 1 500 USD (Starter), et une migration de 8 à 20 pages à 3 500 USD (Growth). Les deux forfaits comprennent le transfert de vos contenus et la redirection de vos anciennes adresses. Nous vérifions les URL, les données et les intégrations avant de fixer le prix par écrit.",
       },
       {
         q: "Vais-je perdre mon référencement en migrant ?",
@@ -515,6 +515,7 @@ const fr: Dictionary = {
         fit: "Sites de petite entreprise, jusqu'à 7 pages.",
         features: [
           "Jusqu'à 7 pages sur mesure, avec les gabarits et les responsabilités de contenu listés dans le périmètre",
+          "Migration de votre site actuel de 7 pages maximum, avec redirection des anciennes adresses",
           "Un éditeur de contenu pour vos textes, vos images et vos coordonnées, configuré pour vos pages, documenté et accompagné d'une formation",
           "Déploiement Next.js avec dépôt, environnements et responsabilités de remise documentés",
           "Objectif de performance Lighthouse 90+ sur mobile et ordinateur pour les pages représentatives convenues",

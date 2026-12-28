@@ -312,8 +312,8 @@ export default function PayloadCmsPricingPage() {
                     <BlogText>
                         The build is usually the biggest cost. Our published starting prices apply to Payload builds:
                         websites from {startingPrice("Starter")} for up to 7 pages, {startingPrice("Growth")} for 8 to 20
-                        pages with a full migration, and from $10,000 for a website with bookings, payments and a staff
-                        or customer portal. The price is fixed in writing after a free written check. The{" "}
+                        pages, and from $10,000 for a website with bookings, payments and a staff
+                        or customer portal. Moving an old site, with its redirects, is included. The price is fixed in writing after a free written check. The{" "}
                         <Link href="/pricing" className={sourceLinkClass}>pricing page</Link> lists what each tier includes.
                     </BlogText>
 

@@ -139,7 +139,9 @@ export const COMMERCIAL: readonly Fact[] = [
     // named field list, not "a CMS", so the support load stays bounded on the
     // cheapest tier. Growth keeps its distance through migration and a content
     // model built for the client's own collections, not through basic editing.
-    { label: 'Starter', value: 'From $1,500. Up to 7 pages, with a content editor for your words, images and business details. Set up, documented, and we train you on it.' },
+    // 28 Dec 2026, owner: the $1,500 also covers moving an old site of up to 7 pages, with redirects for its
+    // old addresses. Growth now differs by page count and content model, not by migration.
+    { label: 'Starter', value: 'From $1,500. Up to 7 pages, with a content editor for your words, images and business details. Set up, documented, and we train you on it. If you already have a site of up to 7 pages, moving it and redirecting its old addresses is included.' },
     // 14 Dec 2026, owner: landing page price. Service page: /services/landing-page-design.
     { label: 'Landing page', value: 'From $500. We build one page on your existing site using your design and copy, with one form or booking link. We test it on mobile and desktop and include setup and testing for one conversion on Google Ads or Meta. We quote new copy separately. A standalone site falls under Starter.' },
     // 28 Dec 2026, owner: a fixed $500 to check the code of a site nobody finished, credited if they hire us
@@ -152,7 +154,7 @@ export const COMMERCIAL: readonly Fact[] = [
     // The sync is still included in the $10,000 system below when the workflow needs it. Don't list customer
     // records as an extra: our sync adds the customer with their first payment (asam-portal, quickbooks/sync.ts).
     { label: 'QuickBooks connection', value: 'From $800. We connect one system you already use, such as your booking software, to QuickBooks Online, so its payments and refunds reach your books without retyping. The sync runs one way, into QuickBooks. Invoices, discounts, sales tax or syncing both ways cost more. We check your system for free first, then give you a fixed price and dates in writing. You get 15 calendar days of free support after it goes live.' },
-    { label: 'Growth', value: 'From $3,500. 8 to 20 pages, a content model built around your own collections, full migration with redirect map.' },
+    { label: 'Growth', value: 'From $3,500. 8 to 20 pages and a content model built around your own collections. Moving your old site and redirecting its old addresses is included.' },
     { label: 'Scale', value: 'From $5,000. More than 20 pages, a large catalogue, subscriptions or custom commerce logic, or more than one language. A small store is not automatically this tier: a simple catalogue of a few products starts at Starter.' },
     // 8 Oct 2026: owner confirmed fixed pricing for agreed scope, with separately approved additions.
     { label: 'Fixed scope and changes', value: 'The price is fixed once the written scope is agreed. Additional work is priced separately and starts only after the client approves the scope and price change in writing. An expanded scope can increase the total project price.' },

@@ -110,6 +110,16 @@
       "historicalOk": false,
       "source": "src/data/company-facts.ts (POST_LAUNCH_SUPPORT)",
       "correctedOn": "2026-10-10"
+    },
+    {
+      "id": "site-move-starts-with-growth",
+      "vendor": "PandaCodeGen (own pricing)",
+      "retiredAssertion": "Moving an old site, or redirecting its old addresses, starts with the $3,500 Growth package.",
+      "whatChanged": "Owner, 28 Dec 2026: the $1,500 Starter price covers moving an old site of up to 7 pages, with redirects for its old addresses. The site had said both things: the migration page and the calculator started a move at $1,500, while /pricing, the website cost post, the WordPress agencies post and the CMS page tied moves or redirects to $3,500. About 30 other price lines named the move and the redirects beside the $3,500 price only. The pattern fires on that wording, so a larger site that sits in Growth because of its page count stays allowed.",
+      "pattern": "moving an old site: that starts with Growth|redirects?[^.]{0,40}\\bpart of (?:Growth|the \\$3,500)|8 to 20 pages or a site migration|8 to 20 pages,?(?: with)? (?:the |a )?full (?:content )?(?:migration|move)\\b|more content and redirects for your old addresses",
+      "historicalOk": false,
+      "source": "src/data/company-facts.ts (COMMERCIAL: Starter, Growth)",
+      "correctedOn": "2026-12-28"
     }
   ]
 }

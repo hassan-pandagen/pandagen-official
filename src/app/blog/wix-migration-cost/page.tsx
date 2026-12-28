@@ -218,7 +218,7 @@ export default function WixMigrationCostPage() {
                     <BlogHeader id="how-much">How much does a Wix migration cost?</BlogHeader>
                     <BlogText>
                         A Wix migration costs from $1,500 for a site of up to 7 pages, and from $3,500 for 8 to 20
-                        pages with a full migration and redirect map. Larger sites, online stores, bookings and member
+                        pages. Both include moving your content and redirecting your old addresses. Larger sites, online stores, bookings and member
                         areas start at $5,000 and are quoted after we&apos;ve seen the site. These are our own fixed
                         prices, agreed in writing before we start, not a market average.
                     </BlogText>
@@ -234,7 +234,7 @@ export default function WixMigrationCostPage() {
                             </thead>
                             <tbody className="text-stone-700">
                                 <tr><td className="p-3 border border-stone-200 font-semibold">Starter</td><td className="p-3 border border-stone-200">$1,500</td><td className="p-3 border border-stone-200">Up to 7 pages</td><td className="p-3 border border-stone-200">About 1 to 2 weeks</td></tr>
-                                <tr className="bg-stone-50"><td className="p-3 border border-stone-200 font-semibold">Growth</td><td className="p-3 border border-stone-200">$3,500</td><td className="p-3 border border-stone-200">8 to 20 pages, full migration and redirect map</td><td className="p-3 border border-stone-200">About 2 to 4 weeks</td></tr>
+                                <tr className="bg-stone-50"><td className="p-3 border border-stone-200 font-semibold">Growth</td><td className="p-3 border border-stone-200">$3,500</td><td className="p-3 border border-stone-200">8 to 20 pages</td><td className="p-3 border border-stone-200">About 2 to 4 weeks</td></tr>
                                 <tr><td className="p-3 border border-stone-200 font-semibold">Scale</td><td className="p-3 border border-stone-200">$5,000</td><td className="p-3 border border-stone-200">Larger sites, stores, bookings, member areas</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
                             </tbody>
                         </table>
@@ -459,7 +459,7 @@ export default function WixMigrationCostPage() {
                     <BlogHeader id="how-long">How long does a Wix migration take?</BlogHeader>
                     <BlogText>
                         A Wix migration takes about 1 to 2 weeks for a site of up to 7 pages, and about 2 to 4 weeks
-                        for 8 to 20 pages with a full redirect map. Bigger sites with stores or bookings get a dated
+                        for 8 to 20 pages. Bigger sites with stores or bookings get a dated
                         schedule after scoping.
                     </BlogText>
                     <BlogText>

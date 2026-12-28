@@ -182,7 +182,7 @@ export default function WooCommerceMigrationCostPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="p-4 align-top font-bold">Starter</th><td className="p-4 align-top">$1,500</td><td className="p-4 align-top">A small catalogue, one payment provider and simple shipping</td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold">Growth</th><td className="p-4 align-top">$3,500</td><td className="p-4 align-top">More pages and products, product options, and a full redirect list</td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold">Growth</th><td className="p-4 align-top">$3,500</td><td className="p-4 align-top">More pages and products, and product options</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Scale</th><td className="p-4 align-top">$5,000</td><td className="p-4 align-top">Large catalogues, search and filters, or several connected systems</td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold">Quoted separately</th><td className="p-4 align-top">Price on request, after we&apos;ve seen the store</td><td className="p-4 align-top">Magento stores, subscriptions, bookings, several countries, or data covered by special rules such as health records</td></tr>
                             </tbody>
