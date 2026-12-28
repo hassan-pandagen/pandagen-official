@@ -188,10 +188,10 @@ export default function WebsiteRedesignCostPage() {
                                 <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Starting point</th><th className="p-4">Potential fit</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Up to 7 pages with a limited set of templates</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">8 to 20 pages, more templates, deeper UX and a reusable design system</td></tr>
-                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, integrations, governance or a staged rollout</td></tr>
-                                <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Applications, custom checkouts, regulated journeys or multi-market systems</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Starter</th><td className="p-4">$1,500</td><td className="p-4">Up to 7 pages with a limited set of templates</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Growth</th><td className="p-4">$3,500</td><td className="p-4">8 to 20 pages, more templates, deeper UX and a reusable design system</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Scale</th><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, integrations, governance or a staged rollout</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Custom</th><td className="p-4">Scoped separately</td><td className="p-4">Applications, custom checkouts, regulated journeys or multi-market systems</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -322,9 +322,9 @@ export default function WebsiteRedesignCostPage() {
                                 <tr><th className="p-4">Project</th><th className="p-4">Main change</th><th className="p-4">Use it when</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Redesign</td><td className="p-4">Experience and visual system</td><td className="p-4">The existing platform still satisfies the requirements</td></tr>
-                                <tr><td className="p-4 font-bold">Migration</td><td className="p-4">Platform or infrastructure</td><td className="p-4">The approved structure and design can mostly remain</td></tr>
-                                <tr><td className="p-4 font-bold">Rebuild</td><td className="p-4">Platform plus material site rework</td><td className="p-4">Both the foundation and experience need to change</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Redesign</th><td className="p-4">Experience and visual system</td><td className="p-4">The existing platform still satisfies the requirements</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Migration</th><td className="p-4">Platform or infrastructure</td><td className="p-4">The approved structure and design can mostly remain</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Rebuild</th><td className="p-4">Platform plus material site rework</td><td className="p-4">Both the foundation and experience need to change</td></tr>
                             </tbody>
                         </table>
                     </div>

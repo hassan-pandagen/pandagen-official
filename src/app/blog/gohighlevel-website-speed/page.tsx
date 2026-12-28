@@ -549,7 +549,7 @@ export default function HighLevelSpeedGuide() {
                             Keeping the CRM and replacing only the frontend is a real option, and most of these conversations should end there, not with a full platform move. The table compares the two. It comes down to whether your constraint is the pages themselves or the workflows your team runs behind them.
                         </BlogText>
                     </div>
-                    <p className="md:hidden text-xs font-bold text-cognac mt-4 mb-2 swipe-hint">&larr; Swipe to see more &rarr;</p>
+                    <p aria-hidden="true" className="md:hidden text-xs font-bold text-cognac mt-4 mb-2 swipe-hint">&larr; Swipe to see more &rarr;</p>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: When to keep HighLevel and replace the frontend">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
@@ -560,11 +560,11 @@ export default function HighLevelSpeedGuide() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">What you control</td><td data-label="Keep optimizing" className="p-4">Media, fonts, layout depth, embeds, third-party scripts, HighLevel&apos;s own optimization toggles</td><td data-label="Hybrid" className="p-4">Rendering, caching, delivery, bundle size, and everything in the left column</td></tr>
-                                <tr><td className="p-4 font-bold">What stays fixed</td><td data-label="Keep optimizing" className="p-4">How the page is rendered and delivered</td><td data-label="Hybrid" className="p-4">Contacts, workflows, calendars, pipelines stay in HighLevel</td></tr>
-                                <tr><td className="p-4 font-bold">Effort</td><td data-label="Keep optimizing" className="p-4">Hours, repeatable in-house, no integration work</td><td data-label="Hybrid" className="p-4">A custom build from $1,500, plus connecting it to HighLevel and testing it</td></tr>
-                                <tr><td className="p-4 font-bold">Ongoing ownership</td><td data-label="Keep optimizing" className="p-4">None added</td><td data-label="Hybrid" className="p-4">Integration monitoring, vendor-change ownership, a tested recovery plan</td></tr>
-                                <tr><td className="p-4 font-bold">Right call when</td><td data-label="Keep optimizing" className="p-4">Your own content and embeds are the measured cause, or search isn&apos;t an acquisition channel</td><td data-label="Hybrid" className="p-4">The realistic fixes are done, requirements are still missed, and the residual causes are architectural</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">What you control</th><td data-label="Keep optimizing" className="p-4">Media, fonts, layout depth, embeds, third-party scripts, HighLevel&apos;s own optimization toggles</td><td data-label="Hybrid" className="p-4">Rendering, caching, delivery, bundle size, and everything in the left column</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">What stays fixed</th><td data-label="Keep optimizing" className="p-4">How the page is rendered and delivered</td><td data-label="Hybrid" className="p-4">Contacts, workflows, calendars, pipelines stay in HighLevel</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Effort</th><td data-label="Keep optimizing" className="p-4">Hours, repeatable in-house, no integration work</td><td data-label="Hybrid" className="p-4">A custom build from $1,500, plus connecting it to HighLevel and testing it</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Ongoing ownership</th><td data-label="Keep optimizing" className="p-4">None added</td><td data-label="Hybrid" className="p-4">Integration monitoring, vendor-change ownership, a tested recovery plan</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Right call when</th><td data-label="Keep optimizing" className="p-4">Your own content and embeds are the measured cause, or search isn&apos;t an acquisition channel</td><td data-label="Hybrid" className="p-4">The realistic fixes are done, requirements are still missed, and the residual causes are architectural</td></tr>
                             </tbody>
                         </table>
                     </div>

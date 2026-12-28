@@ -215,7 +215,7 @@ export default function SpeedAndSeoGuide() {
                                 {claims.map((row) => (
                                     <tr key={row.claim}>
                                         <th scope="row" className="p-4 font-bold">{row.claim}</th>
-                                        <td className="p-4"><strong>{row.verdict}</strong> {row.detail}</td>
+                                        <td className="p-4"><strong>{row.verdict}</strong> <span>{row.detail}</span></td>
                                         <td className="p-4">{row.check}</td>
                                     </tr>
                                 ))}

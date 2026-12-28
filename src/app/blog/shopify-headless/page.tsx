@@ -164,8 +164,7 @@ export default function ShopifyHeadlessPage() {
                             Headless Shopify cost in 2026: <span className="italic text-cognac">every line on the bill</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Headless means the shop your customers see is built separately from Shopify, which still runs products, orders and checkout. Going headless adds no Shopify charge. You still pay for your plan (Basic is{" "}
-                            {spec("shopify-plan-basic").value}), and Shopify&apos;s headless tools and hosting are free on
+                            Headless means the shop your customers see is built separately from Shopify, which still runs products, orders and checkout. Going headless adds no Shopify charge. You still pay for your plan (Basic is {spec("shopify-plan-basic").value}), and Shopify&apos;s headless tools and hosting are free on
                             paid plans. What costs money is building the new storefront, from $5,000 with us, and
                             looking after it every year. You don&apos;t need Shopify Plus, and most stores don&apos;t need to go headless, because a theme already does what they need. You can also <a href="#headless-to-native" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">go back to a normal theme</a> later.
                         </p>
@@ -189,8 +188,7 @@ export default function ShopifyHeadlessPage() {
                     <div data-speakable="true">
                         <BlogText>
                             Shopify charges nothing extra for going headless. The build and the upkeep are the real
-                            cost. The first four lines are Shopify&apos;s own prices, for the US, read in{" "}
-                            {asOf("shopify-plan-basic")}. The last four depend on your store, which is why quotes differ
+                            cost. The first four lines are Shopify&apos;s own prices, for the US, read in {asOf("shopify-plan-basic")}. The last four depend on your store, which is why quotes differ
                             so much.
                         </BlogText>
                     </div>
@@ -201,20 +199,20 @@ export default function ShopifyHeadlessPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
-                                    <td className="p-4 font-bold">Shopify plan</td>
+                                    <th scope="row" className="row-head p-4 font-bold">Shopify plan</th>
                                     <td className="p-4">
                                         Basic {spec("shopify-plan-basic").value} ({yearly("shopify-plan-basic")}), Grow {spec("shopify-plan-grow").value} ({yearly("shopify-plan-grow")}),
                                         Advanced {spec("shopify-plan-advanced").value} ({yearly("shopify-plan-advanced")}), Plus from {spec("shopify-plan-plus").value}
                                     </td>
                                     <td className="p-4">The plan you&apos;d pay for anyway. Going headless doesn&apos;t force you onto a higher one.</td>
                                 </tr>
-                                <tr><td className="p-4 font-bold">Hydrogen</td><td className="p-4">$0</td><td className="p-4">{spec("shopify-hydrogen-license").value}. Shopify&apos;s free toolkit for building the storefront. You can host it on Oxygen or anywhere else.</td></tr>
-                                <tr><td className="p-4 font-bold">Oxygen hosting</td><td className="p-4">No extra charge</td><td className="p-4">On {spec("shopify-oxygen-hosting").value.replace("no extra charge on paid plans: ", "")}. Oxygen is Shopify&apos;s hosting for Hydrogen stores.</td></tr>
-                                <tr><td className="p-4 font-bold">Headless channel and Storefront API</td><td className="p-4">Free channel</td><td className="p-4">The connection that lets your new storefront read products and take orders from Shopify. Shopify doesn&apos;t cap normal shopper visits, but it caps how many checkouts can start each minute. Tell your developer before a very big sale.</td></tr>
-                                <tr><td className="p-4 font-bold">Hosting outside Oxygen</td><td className="p-4">Vercel Pro {spec("vercel-pro-price").value}, plus usage</td><td className="p-4">Only if you don&apos;t use Oxygen, for example because you build in Next.js. <Link href="/blog/nextjs-hosting-zero-cost" className={inlineLinkClass}>What Vercel really costs</Link> breaks down the usage side.</td></tr>
-                                <tr><td className="p-4 font-bold">Storefront apps</td><td className="p-4">Varies</td><td className="p-4">Apps that add boxes or buttons to your pages need replacing or rebuilding. <Link href="/blog/shopify-app-costs-real-monthly-bill" className={inlineLinkClass}>Audit the app bill first</Link>.</td></tr>
-                                <tr><td className="p-4 font-bold">The build</td><td className="p-4">Your written quote</td><td className="p-4">Ours starts at the Scale tier, $5,000. A store with its own content system, search, accounts and migration is quoted after a scoping call.</td></tr>
-                                <tr><td className="p-4 font-bold">Upkeep</td><td className="p-4">Your team&apos;s or a supplier&apos;s time</td><td className="p-4">Shopify changes how other software connects to it every three months, so a developer has to update the store at least once a year, plus security updates and fixes.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Hydrogen</th><td className="p-4">$0</td><td className="p-4">{spec("shopify-hydrogen-license").value}. Shopify&apos;s free toolkit for building the storefront. You can host it on Oxygen or anywhere else.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Oxygen hosting</th><td className="p-4">No extra charge</td><td className="p-4">On {spec("shopify-oxygen-hosting").value.replace("no extra charge on paid plans: ", "")}. Oxygen is Shopify&apos;s hosting for Hydrogen stores.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Headless channel and Storefront API</th><td className="p-4">Free channel</td><td className="p-4">The connection that lets your new storefront read products and take orders from Shopify. Shopify doesn&apos;t cap normal shopper visits, but it caps how many checkouts can start each minute. Tell your developer before a very big sale.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Hosting outside Oxygen</th><td className="p-4">Vercel Pro {spec("vercel-pro-price").value}, plus usage</td><td className="p-4">Only if you don&apos;t use Oxygen, for example because you build in Next.js. <Link href="/blog/nextjs-hosting-zero-cost" className={inlineLinkClass}>What Vercel really costs</Link> breaks down the usage side.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Storefront apps</th><td className="p-4">Varies</td><td className="p-4">Apps that add boxes or buttons to your pages need replacing or rebuilding. <Link href="/blog/shopify-app-costs-real-monthly-bill" className={inlineLinkClass}>Audit the app bill first</Link>.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">The build</th><td className="p-4">Your written quote</td><td className="p-4">Ours starts at the Scale tier, $5,000. A store with its own content system, search, accounts and migration is quoted after a scoping call.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Upkeep</th><td className="p-4">Your team&apos;s or a supplier&apos;s time</td><td className="p-4">Shopify changes how other software connects to it every three months, so a developer has to update the store at least once a year, plus security updates and fixes.</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -378,14 +376,14 @@ export default function ShopifyHeadlessPage() {
                                 <tr><th className="p-4">Cost line</th><th className="p-4">What the vendor&apos;s page says</th><th className="p-4">Last read</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Shopify Basic, Grow and Advanced</td><td className="p-4">{spec("shopify-plan-basic").value}, {spec("shopify-plan-grow").value} and {spec("shopify-plan-advanced").value}, US prices</td><td className="p-4">{spec("shopify-plan-basic").verifiedAt}</td></tr>
-                                <tr><td className="p-4 font-bold">Shopify Plus</td><td className="p-4">From {spec("shopify-plan-plus").value}</td><td className="p-4">{spec("shopify-plan-plus").verifiedAt}</td></tr>
-                                <tr><td className="p-4 font-bold">Oxygen hosting</td><td className="p-4">No extra charge on paid plans; not on Agentic plans</td><td className="p-4">2026-12-23</td></tr>
-                                <tr><td className="p-4 font-bold">Oxygen worker limits</td><td className="p-4">10 MB or less, 30 seconds of CPU time per request, 128 MB of memory</td><td className="p-4">2026-12-14</td></tr>
-                                <tr><td className="p-4 font-bold">Headless channel</td><td className="p-4">Free on the Shopify App Store</td><td className="p-4">2026-12-14</td></tr>
-                                <tr><td className="p-4 font-bold">Storefront API, buyer traffic</td><td className="p-4">No fixed request-per-minute limit; checkout creation is throttled per minute</td><td className="p-4">2026-12-14</td></tr>
-                                <tr><td className="p-4 font-bold">Shopify API versions</td><td className="p-4">A new version every three months, each supported for at least 12 months</td><td className="p-4">2026-12-14</td></tr>
-                                <tr><td className="p-4 font-bold">Vercel Pro</td><td className="p-4">{spec("vercel-pro-price").value}, plus usage</td><td className="p-4">{spec("vercel-pro-price").verifiedAt}</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Shopify Basic, Grow and Advanced</th><td className="p-4">{spec("shopify-plan-basic").value}, {spec("shopify-plan-grow").value} and {spec("shopify-plan-advanced").value}, US prices</td><td className="p-4">{spec("shopify-plan-basic").verifiedAt}</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Shopify Plus</th><td className="p-4">From {spec("shopify-plan-plus").value}</td><td className="p-4">{spec("shopify-plan-plus").verifiedAt}</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Oxygen hosting</th><td className="p-4">No extra charge on paid plans; not on Agentic plans</td><td className="p-4">2026-12-23</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Oxygen worker limits</th><td className="p-4">10 MB or less, 30 seconds of CPU time per request, 128 MB of memory</td><td className="p-4">2026-12-14</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Headless channel</th><td className="p-4">Free on the Shopify App Store</td><td className="p-4">2026-12-14</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Storefront API, buyer traffic</th><td className="p-4">No fixed request-per-minute limit; checkout creation is throttled per minute</td><td className="p-4">2026-12-14</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Shopify API versions</th><td className="p-4">A new version every three months, each supported for at least 12 months</td><td className="p-4">2026-12-14</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Vercel Pro</th><td className="p-4">{spec("vercel-pro-price").value}, plus usage</td><td className="p-4">{spec("vercel-pro-price").verifiedAt}</td></tr>
                             </tbody>
                         </table>
                     </div>

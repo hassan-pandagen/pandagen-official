@@ -94,15 +94,15 @@ export default function FreeAuditForm({ formId, leadLabel }: { formId: string; l
           >
             <div className="grid gap-3.5 sm:grid-cols-2">
               <label className={LABEL}>
-                Name <span className="text-cognac">*</span>
+                Name <span aria-hidden="true" className="text-cognac">*</span>
                 <input required type="text" name="name" maxLength={100} autoComplete="name" className={FIELD} />
               </label>
               <label className={LABEL}>
-                Email <span className="text-cognac">*</span>
+                Email <span aria-hidden="true" className="text-cognac">*</span>
                 <input required type="email" name="email" maxLength={254} autoComplete="email" className={FIELD} />
               </label>
               <label className={LABEL}>
-                Business name <span className="text-cognac">*</span>
+                Business name <span aria-hidden="true" className="text-cognac">*</span>
                 <input required type="text" name="businessName" maxLength={200} autoComplete="organization" className={FIELD} />
               </label>
               <label className={LABEL}>
@@ -112,7 +112,7 @@ export default function FreeAuditForm({ formId, leadLabel }: { formId: string; l
               </label>
             </div>
             <label className={LABEL}>
-              What is your goal? <span className="text-cognac">*</span>
+              What is your goal? <span aria-hidden="true" className="text-cognac">*</span>
               <input required type="text" name="goal" maxLength={300} autoComplete="off" placeholder="Example: more class bookings" className={FIELD} />
             </label>
 

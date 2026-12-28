@@ -249,7 +249,7 @@ export default function SanityPricingPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 {planRows.map(([row, f, g, e]) => (
                                     <tr key={row}>
-                                        <td className="p-4 font-semibold">{row}</td>
+                                        <th scope="row" className="row-head p-4 font-semibold">{row}</th>
                                         <td className="p-4">{f}</td>
                                         <td className="p-4">{g}</td>
                                         <td className="p-4">{e}</td>
@@ -259,8 +259,7 @@ export default function SanityPricingPage() {
                         </table>
                     </div>
                     <BlogText>
-                        Paying monthly is the only option on Free and Growth: {billing.value}. Enterprise has{" "}
-                        {enterprise.value.replace(/^custom pricing, with /, "")}.
+                        Paying monthly is the only option on Free and Growth: {billing.value}. Enterprise has {enterprise.value.replace(/^custom pricing, with /, "")}.
                     </BlogText>
 
                     <BlogHeader>What counts as an API request in Sanity?</BlogHeader>
@@ -310,7 +309,7 @@ export default function SanityPricingPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 {usageRows.map(([row, asam, panda, l4j, limit]) => (
                                     <tr key={row}>
-                                        <td className="p-4 font-semibold">{row}</td>
+                                        <th scope="row" className="row-head p-4 font-semibold">{row}</th>
                                         <td className="p-4">{asam}</td>
                                         <td className="p-4">{panda}</td>
                                         <td className="p-4">{l4j}</td>

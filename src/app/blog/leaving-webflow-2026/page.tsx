@@ -397,7 +397,7 @@ export default function LeavingWebflow2026Page() {
                                         ["Change cost", "Design and implementation time", "Discovery, rebuild, QA, cutover, training"],
                                     ].map(([label, current, replacement]) => (
                                         <tr key={label} className="border-b border-stone-200 last:border-b-0">
-                                            <td className="py-3 pr-4 font-medium">{label}</td>
+                                            <th scope="row" className="row-head py-3 pr-4 font-medium">{label}</th>
                                             <td data-label="Current Webflow stack" className="py-3 px-4">{current}</td>
                                             <td data-label="Replacement stack" className="py-3 pl-4">{replacement}</td>
                                         </tr>
@@ -504,12 +504,12 @@ export default function LeavingWebflow2026Page() {
                             <table className="w-full border-collapse text-left text-sm">
                                 <caption className="px-3 pt-3 text-left text-xs text-stone-500">Webflow status history, December 11, 2025 to December 11, 2026 (counted December 11, 2026)</caption>
                                 <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-3">All published incidents</td><td className="p-3 font-semibold">41</td></tr>
-                                <tr><td className="p-3">Incidents affecting hosted sites</td><td className="p-3 font-semibold">14 (5 rated major)</td></tr>
-                                <tr><td className="p-3">Form notification email incidents</td><td className="p-3 font-semibold">5 (2 rated critical)</td></tr>
-                                <tr><td className="p-3">Median time from open to resolved, all incidents</td><td className="p-3 font-semibold">1.9 hours</td></tr>
-                                <tr><td className="p-3">Longest hosted-site incident (April 14, 2026)</td><td className="p-3 font-semibold">15.9 hours</td></tr>
-                                <tr><td className="p-3">Longest form email incident (September 21, 2026)</td><td className="p-3 font-semibold">40.3 hours</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">All published incidents</th><td className="p-3 font-semibold">41</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">Incidents affecting hosted sites</th><td className="p-3 font-semibold">14 (5 rated major)</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">Form notification email incidents</th><td className="p-3 font-semibold">5 (2 rated critical)</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">Median time from open to resolved, all incidents</th><td className="p-3 font-semibold">1.9 hours</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">Longest hosted-site incident (April 14, 2026)</th><td className="p-3 font-semibold">15.9 hours</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">Longest form email incident (September 21, 2026)</th><td className="p-3 font-semibold">40.3 hours</td></tr>
                                 </tbody>
                             </table>
                         </div>
@@ -579,7 +579,7 @@ export default function LeavingWebflow2026Page() {
                                         ["Cost", "What is the equivalent 36-month total?", "Assumption-based cost model"],
                                     ].map(([requirement, question, evidence]) => (
                                         <tr key={requirement} className="border-b border-stone-200 last:border-b-0">
-                                            <td className="py-3 pr-4 font-medium">{requirement}</td>
+                                            <th scope="row" className="row-head py-3 pr-4 font-medium">{requirement}</th>
                                             <td data-label="Question" className="py-3 px-4">{question}</td>
                                             <td data-label="Evidence" className="py-3 pl-4">{evidence}</td>
                                         </tr>

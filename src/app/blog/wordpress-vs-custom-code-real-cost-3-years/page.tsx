@@ -219,13 +219,13 @@ export default function WordPressVsCustomCostPage() {
                                 <tr><th className="p-4">Input</th><th className="p-4">WordPress source</th><th className="p-4">Custom source</th><th className="p-4">Model rule</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Initial work</td><td className="p-4">Repair or rebuild quote</td><td className="p-4">Discovery, build and migration quote</td><td className="p-4">Same capabilities and acceptance</td></tr>
-                                <tr><td className="p-4 font-bold">Providers</td><td className="p-4">Hosting, CDN, backup and services invoices</td><td className="p-4">Hosting, CMS, database, search and services quotes</td><td className="p-4">Current plan and expected usage</td></tr>
-                                <tr><td className="p-4 font-bold">Software</td><td className="p-4">Theme and plugin renewals</td><td className="p-4">Paid packages and provider licenses</td><td className="p-4">Contracted renewal, tax and currency</td></tr>
-                                <tr><td className="p-4 font-bold">Labor</td><td className="p-4">Updates, QA, content and support hours</td><td className="p-4">Releases, dependency work, content and support hours</td><td className="p-4">Same fully loaded rate</td></tr>
-                                <tr><td className="p-4 font-bold">Roadmap</td><td className="p-4">Configure, extend or replace</td><td className="p-4">Build or integrate</td><td className="p-4">Same approved future features</td></tr>
-                                <tr><td className="p-4 font-bold">Risk</td><td className="p-4">Evidence-led contingency</td><td className="p-4">Evidence-led contingency</td><td className="p-4">Same method, separate risk profile</td></tr>
-                                <tr><td className="p-4 font-bold">Exit</td><td className="p-4">Export and handoff</td><td className="p-4">Data, code, accounts and documentation</td><td className="p-4">Include work expected within period</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Initial work</th><td className="p-4">Repair or rebuild quote</td><td className="p-4">Discovery, build and migration quote</td><td className="p-4">Same capabilities and acceptance</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Providers</th><td className="p-4">Hosting, CDN, backup and services invoices</td><td className="p-4">Hosting, CMS, database, search and services quotes</td><td className="p-4">Current plan and expected usage</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Software</th><td className="p-4">Theme and plugin renewals</td><td className="p-4">Paid packages and provider licenses</td><td className="p-4">Contracted renewal, tax and currency</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Labor</th><td className="p-4">Updates, QA, content and support hours</td><td className="p-4">Releases, dependency work, content and support hours</td><td className="p-4">Same fully loaded rate</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Roadmap</th><td className="p-4">Configure, extend or replace</td><td className="p-4">Build or integrate</td><td className="p-4">Same approved future features</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Risk</th><td className="p-4">Evidence-led contingency</td><td className="p-4">Evidence-led contingency</td><td className="p-4">Same method, separate risk profile</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Exit</th><td className="p-4">Export and handoff</td><td className="p-4">Data, code, accounts and documentation</td><td className="p-4">Include work expected within period</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -271,12 +271,12 @@ export default function WordPressVsCustomCostPage() {
                                 <tr><th className="p-4">Line</th><th className="p-4">Who pays</th><th className="p-4">What to check</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Annual theme and plugin renewals</td><td className="p-4">Whoever bought the licence, often on a personal card</td><td className="p-4">The licence is in the business&apos;s name</td></tr>
-                                <tr><td className="p-4 font-bold">Support retainer running since launch</td><td className="p-4">Monthly, to an agency or freelancer</td><td className="p-4">What it still covers</td></tr>
-                                <tr><td className="p-4 font-bold">Staging site and backups</td><td className="p-4">Bundled with hosting, or a plugin</td><td className="p-4">Someone has tested a restore</td></tr>
-                                <tr><td className="p-4 font-bold">Domain and email</td><td className="p-4">The registrar and the email provider</td><td className="p-4">The domain is registered to the business</td></tr>
-                                <tr><td className="p-4 font-bold">Custom side: framework and package upgrades</td><td className="p-4">Developer hours or a care plan</td><td className="p-4">Who runs them, and how often</td></tr>
-                                <tr><td className="p-4 font-bold">Custom side: email sending, search, monitoring</td><td className="p-4">Each provider</td><td className="p-4">The accounts are in your name</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Annual theme and plugin renewals</th><td className="p-4">Whoever bought the licence, often on a personal card</td><td className="p-4">The licence is in the business&apos;s name</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Support retainer running since launch</th><td className="p-4">Monthly, to an agency or freelancer</td><td className="p-4">What it still covers</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Staging site and backups</th><td className="p-4">Bundled with hosting, or a plugin</td><td className="p-4">Someone has tested a restore</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Domain and email</th><td className="p-4">The registrar and the email provider</td><td className="p-4">The domain is registered to the business</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Custom side: framework and package upgrades</th><td className="p-4">Developer hours or a care plan</td><td className="p-4">Who runs them, and how often</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Custom side: email sending, search, monitoring</th><td className="p-4">Each provider</td><td className="p-4">The accounts are in your name</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -358,7 +358,7 @@ export default function WordPressVsCustomCostPage() {
                                         ["Three-year total", "$4,550 to $12,600", "$7,820 to $13,100"],
                                     ].map(([line, wp, custom], idx, arr) => (
                                         <tr key={line} className={`border-t border-stone-200 align-top ${idx === arr.length - 1 ? "bg-stone-50 font-bold text-charcoal" : ""}`}>
-                                            <td className="px-4 py-3">{line}</td>
+                                            <th scope="row" className={`row-head px-4 py-3 ${idx === arr.length - 1 ? "font-bold" : "font-normal"}`}>{line}</th>
                                             <td className="px-4 py-3">{wp}</td>
                                             <td className="px-4 py-3">{custom}</td>
                                         </tr>

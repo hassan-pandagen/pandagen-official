@@ -279,11 +279,9 @@ export default function AuditEmailGate({ isOpen, onClose, url, auditData, leadTo
 
                     {issueCount > 0 && (
                       <p className="text-stone-300 text-sm mt-3">
-                        We found{" "}
-                        <span className="text-orange-300 font-bold">
+                        We found <span className="text-orange-300 font-bold">
                           {issueCount} issue{issueCount !== 1 ? "s" : ""}
-                        </span>{" "}
-                        flagged by this automated check.
+                        </span> flagged by this automated check.
                       </p>
                     )}
                   </div>

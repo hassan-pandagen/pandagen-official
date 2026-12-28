@@ -212,14 +212,12 @@ export default function WooCommerceTooSlowPage() {
                     </BlogText>
                     <BlogText>
                         Which request you see depends on where the button is. On shop and category pages, the
-                        &ldquo;Enable AJAX add to cart buttons on archives&rdquo; setting, on by default, sends the{" "}
-                        <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax=add_to_cart</code> request above.
+                        &ldquo;Enable AJAX add to cart buttons on archives&rdquo; setting, on by default, sends the <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax=add_to_cart</code> request above.
                     </BlogText>
                     <BlogText>
                         On a single product page in a classic theme, the default template submits the product form
                         instead, so the shopper waits for the whole product page to be rebuilt on the server. If
-                        &ldquo;Redirect to the cart page after successful addition&rdquo; is ticked under{" "}
-                        <strong>WooCommerce, Settings, Products</strong>, they wait for the cart page as
+                        &ldquo;Redirect to the cart page after successful addition&rdquo; is ticked under <strong>WooCommerce, Settings, Products</strong>, they wait for the cart page as
                         well. Both settings were read from{" "}
                         <a href="https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/admin/settings/class-wc-settings-products.php" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>WooCommerce&apos;s source code</a>{" "}
                         on October 4, 2026.
@@ -259,15 +257,13 @@ export default function WooCommerceTooSlowPage() {
                     </BlogText>
                     <BlogText>
                         On the
-                        classic checkout, typing in an address field queues a{" "}
-                        <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax=update_order_review</code> request
+                        classic checkout, typing in an address field queues a <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax=update_order_review</code> request
                         one second after the last keystroke, and changing the shipping method sends it straight away.
                         Each one recalculates shipping, then totals, then rebuilds the order summary and payment section
                         on the server.
                     </BlogText>
                     <BlogText>
-                        On the block checkout, address changes go to the Store API&apos;s{" "}
-                        <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">cart/update-customer</code> endpoint
+                        On the block checkout, address changes go to the Store API&apos;s <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">cart/update-customer</code> endpoint
                         inside a batch request, a new shipping method sends another Store API request, and both return
                         the whole cart. Changing the payment method doesn&apos;t send a request on its own. Sources,
                         read October 4, 2026:{" "}
@@ -284,8 +280,7 @@ export default function WooCommerceTooSlowPage() {
                         and payment APIs among the data that can only come from the server.
                     </BlogText>
                     <BlogText>
-                        Check that shipping{" "}
-                        <strong>Debug mode</strong> is off on a live store. It&apos;s under WooCommerce, Settings, Shipping, Shipping settings. WooCommerce&apos;s own setting text says it
+                        Check that shipping <strong>Debug mode</strong> is off on a live store. It&apos;s under WooCommerce, Settings, Shipping, Shipping settings. WooCommerce&apos;s own setting text says it
                         bypasses the shipping rate cache, so every recalculation starts from scratch. The caching and the
                         setting are both in{" "}
                         <a href="https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/class-wc-shipping.php" target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>WooCommerce&apos;s shipping code</a>.
@@ -308,8 +303,7 @@ export default function WooCommerceTooSlowPage() {
                     </div>
                     <ol className="my-6 list-decimal space-y-3 pl-6 text-lg leading-relaxed text-stone-700">
                         <li>
-                            Open Chrome DevTools, go to the Network panel and pick the Fetch/XHR filter. Type{" "}
-                            <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax</code> in the filter box on a
+                            Open Chrome DevTools, go to the Network panel and pick the Fetch/XHR filter. Type <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc-ajax</code> in the filter box on a
                             classic store, or <code className="mx-1 rounded bg-stone-100 px-1.5 py-0.5 text-[0.9em]">wc/store</code> on a
                             block checkout.
                         </li>
@@ -402,9 +396,9 @@ export default function WooCommerceTooSlowPage() {
                                 <tbody>
                                     {t.rows.map((r) => (
                                         <tr key={r[0]}>
-                                            {r.map((c, i) => (
-                                                <td key={i} className="p-3 border border-stone-300 align-top">{c}</td>
-                                            ))}
+                                            {r.map((c, i) => i === 0
+                                                ? <th key={i} scope="row" className="row-head p-3 border border-stone-300 align-top font-normal">{c}</th>
+                                                : <td key={i} className="p-3 border border-stone-300 align-top">{c}</td>)}
                                         </tr>
                                     ))}
                                 </tbody>
@@ -472,14 +466,14 @@ export default function WooCommerceTooSlowPage() {
                                 <tr><th className="p-4">Layer</th><th className="p-4">What to inspect</th><th className="p-4">Evidence before changing it</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Hosting</td><td className="p-4">How many visitors the server handles at once, how much power and memory it has, and how far it is from your customers</td><td className="p-4">Resource graphs, queueing and server traces</td></tr>
-                                <tr><td className="p-4 font-bold">Caching</td><td className="p-4">Saved copies of pages, database results (object cache) and files, in the browser and on a CDN</td><td className="p-4">Whether pages come from a saved copy, and why some don&apos;t</td></tr>
-                                <tr><td className="p-4 font-bold">Extensions</td><td className="p-4">Queries, hooks, assets, scheduled work and remote calls</td><td className="p-4">Profile with controlled enable and disable tests</td></tr>
-                                <tr><td className="p-4 font-bold">Theme and builder</td><td className="p-4">Number of page elements (DOM size), CSS, JavaScript, fonts and template work</td><td className="p-4">Coverage, trace and rendered comparison</td></tr>
-                                <tr><td className="p-4 font-bold">Media</td><td className="p-4">Dimensions, formats, variants, eager loading and CDN delivery</td><td className="p-4">Request waterfall and visual quality checks</td></tr>
-                                <tr><td className="p-4 font-bold">Database</td><td className="p-4">Slow queries, indexes, settings loaded on every page (autoloaded data), sessions and table growth</td><td className="p-4">Query logs, how the database runs each slow query (explain plans) and a list of tables</td></tr>
-                                <tr><td className="p-4 font-bold">Third parties</td><td className="p-4">Analytics, ads, chat, reviews, search and payment scripts</td><td className="p-4">Consent-state waterfall and failure simulation</td></tr>
-                                <tr><td className="p-4 font-bold">Operations</td><td className="p-4">Cron, imports, feeds, backups, scans and concurrent admin work</td><td className="p-4">Job timing, locks, queues and resource overlap</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Hosting</th><td className="p-4">How many visitors the server handles at once, how much power and memory it has, and how far it is from your customers</td><td className="p-4">Resource graphs, queueing and server traces</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Caching</th><td className="p-4">Saved copies of pages, database results (object cache) and files, in the browser and on a CDN</td><td className="p-4">Whether pages come from a saved copy, and why some don&apos;t</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Extensions</th><td className="p-4">Queries, hooks, assets, scheduled work and remote calls</td><td className="p-4">Profile with controlled enable and disable tests</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Theme and builder</th><td className="p-4">Number of page elements (DOM size), CSS, JavaScript, fonts and template work</td><td className="p-4">Coverage, trace and rendered comparison</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Media</th><td className="p-4">Dimensions, formats, variants, eager loading and CDN delivery</td><td className="p-4">Request waterfall and visual quality checks</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Database</th><td className="p-4">Slow queries, indexes, settings loaded on every page (autoloaded data), sessions and table growth</td><td className="p-4">Query logs, how the database runs each slow query (explain plans) and a list of tables</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Third parties</th><td className="p-4">Analytics, ads, chat, reviews, search and payment scripts</td><td className="p-4">Consent-state waterfall and failure simulation</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Operations</th><td className="p-4">Cron, imports, feeds, backups, scans and concurrent admin work</td><td className="p-4">Job timing, locks, queues and resource overlap</td></tr>
                             </tbody>
                         </table>
                     </div>

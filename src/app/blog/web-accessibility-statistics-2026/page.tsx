@@ -147,8 +147,7 @@ export default function WebAccessibilityStatistics2026Page() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Accessibility</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Web accessibility statistics 2026:{" "}
-                            <span className="italic text-cognac">what the data actually shows</span>
+                            Web accessibility statistics 2026: <span className="italic text-cognac">what the data actually shows</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             In February 2026, 95.9% of the top one million home pages had at least one accessibility failure that a free testing tool could detect, up from 94.8% in 2025. A failure is a barrier that can stop someone reading, clicking or finishing an order. The average page had 56.1 errors. Low-contrast text was the most

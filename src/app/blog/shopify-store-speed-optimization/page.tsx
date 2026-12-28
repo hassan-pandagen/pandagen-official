@@ -242,9 +242,9 @@ export default function ShopifySpeedOptimizationPage() {
                                         </tr>
                                     </thead>
                                     <tbody>
-                                        <tr><td className="p-3 border border-stone-300 font-medium">Shopify Web Performance</td><td className="p-3 border border-stone-300">Real shopper trends and Shopify events</td><td className="p-3 border border-stone-300">Needs enough traffic and can be delayed</td></tr>
-                                        <tr><td className="p-3 border border-stone-300 font-medium">PSI field data</td><td className="p-3 border border-stone-300">28-day CrUX experience at URL or origin level</td><td className="p-3 border border-stone-300">May be unavailable or aggregated at origin level</td></tr>
-                                        <tr><td className="p-3 border border-stone-300 font-medium">Lighthouse lab score</td><td className="p-3 border border-stone-300">Reproducing and diagnosing a page under controlled conditions</td><td className="p-3 border border-stone-300">One simulated run is not Google&apos;s ranking input</td></tr>
+                                        <tr><th scope="row" className="row-head p-3 border border-stone-300 font-medium">Shopify Web Performance</th><td className="p-3 border border-stone-300">Real shopper trends and Shopify events</td><td className="p-3 border border-stone-300">Needs enough traffic and can be delayed</td></tr>
+                                        <tr><th scope="row" className="row-head p-3 border border-stone-300 font-medium">PSI field data</th><td className="p-3 border border-stone-300">28-day CrUX experience at URL or origin level</td><td className="p-3 border border-stone-300">May be unavailable or aggregated at origin level</td></tr>
+                                        <tr><th scope="row" className="row-head p-3 border border-stone-300 font-medium">Lighthouse lab score</th><td className="p-3 border border-stone-300">Reproducing and diagnosing a page under controlled conditions</td><td className="p-3 border border-stone-300">One simulated run is not Google&apos;s ranking input</td></tr>
                                     </tbody>
                                 </table>
                             </div>
@@ -486,9 +486,9 @@ export default function ShopifySpeedOptimizationPage() {
                                         </tr>
                                     </thead>
                                     <tbody>
-                                        <tr><td className="p-3 border border-stone-300 font-medium">Optimize current theme</td><td className="p-3 border border-stone-300">The theme supports the required journey and a few diagnosed bottlenecks dominate</td><td className="p-3 border border-stone-300">Repeated patches can become difficult to maintain</td></tr>
-                                        <tr><td className="p-3 border border-stone-300 font-medium">Refresh the theme</td><td className="p-3 border border-stone-300">The current theme is outdated or heavily modified, but Shopify&apos;s theme model still fits</td><td className="p-3 border border-stone-300">Features, app blocks, analytics, and SEO details can be missed in migration</td></tr>
-                                        <tr><td className="p-3 border border-stone-300 font-medium">Headless storefront</td><td className="p-3 border border-stone-300">The experience needs custom workflows or channel architecture that a theme cannot support cleanly</td><td className="p-3 border border-stone-300">More engineering, integration, monitoring, and ownership responsibility</td></tr>
+                                        <tr><th scope="row" className="row-head p-3 border border-stone-300 font-medium">Optimize current theme</th><td className="p-3 border border-stone-300">The theme supports the required journey and a few diagnosed bottlenecks dominate</td><td className="p-3 border border-stone-300">Repeated patches can become difficult to maintain</td></tr>
+                                        <tr><th scope="row" className="row-head p-3 border border-stone-300 font-medium">Refresh the theme</th><td className="p-3 border border-stone-300">The current theme is outdated or heavily modified, but Shopify&apos;s theme model still fits</td><td className="p-3 border border-stone-300">Features, app blocks, analytics, and SEO details can be missed in migration</td></tr>
+                                        <tr><th scope="row" className="row-head p-3 border border-stone-300 font-medium">Headless storefront</th><td className="p-3 border border-stone-300">The experience needs custom workflows or channel architecture that a theme cannot support cleanly</td><td className="p-3 border border-stone-300">More engineering, integration, monitoring, and ownership responsibility</td></tr>
                                     </tbody>
                                 </table>
                             </div>

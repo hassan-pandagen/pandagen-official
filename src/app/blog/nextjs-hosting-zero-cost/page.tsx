@@ -274,7 +274,7 @@ export default function NextjsHostingZeroCostPage() {
                         </BlogText>
 
                         {/* Comparison Table */}
-                        <p className="md:hidden text-xs font-bold text-cognac mt-4 mb-2 swipe-hint">← Swipe to see more →</p>
+                        <p aria-hidden="true" className="md:hidden text-xs font-bold text-cognac mt-4 mb-2 swipe-hint">← Swipe to see more →</p>
                         <div className="my-4 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0" tabIndex={0} role="region" aria-label="Table: What a WordPress invoice bundles that a Vercel invoice doesn't">
                             <table className="w-full border-collapse text-sm min-w-[560px] responsive-stack-table">
                                 <thead>
@@ -286,42 +286,42 @@ export default function NextjsHostingZeroCostPage() {
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td className="p-4 border border-stone-300 font-medium">Monthly Cost</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">Monthly Cost</th>
                                         <td data-label="WordPress Hosting" className="p-4 border border-stone-300 text-stone-600">Varies by host and service level</td>
                                         <td data-label="Next.js + Vercel" className="p-4 border border-stone-300 text-stone-600 font-bold">Pro from $20/mo + added seats and usage</td>
                                     </tr>
                                     <tr className="bg-stone-50">
-                                        <td className="p-4 border border-stone-300 font-medium">3-Year Cost</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">3-Year Cost</th>
                                         <td data-label="WordPress Hosting" className="p-4 border border-stone-300 text-stone-600">Calculate from current invoices</td>
                                         <td data-label="Next.js + Vercel" className="p-4 border border-stone-300 text-stone-600 font-bold">From $720 base + added seats and usage</td>
                                     </tr>
                                     <tr>
-                                        <td className="p-4 border border-stone-300 font-medium">Load Time</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">Load Time</th>
                                         <td data-label="WordPress Hosting" className="p-4 border border-stone-300 text-stone-600">Depends on implementation</td>
                                         <td data-label="Next.js + Vercel" className="p-4 border border-stone-300 text-stone-600 font-bold">Depends on implementation</td>
                                     </tr>
                                     <tr className="bg-stone-50">
-                                        <td className="p-4 border border-stone-300 font-medium">PageSpeed Score</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">PageSpeed Score</th>
                                         <td data-label="WordPress Hosting" className="p-4 border border-stone-300 text-stone-600">Measured per page and test profile</td>
                                         <td data-label="Next.js + Vercel" className="p-4 border border-stone-300 text-stone-600 font-bold">Measured per page and test profile</td>
                                     </tr>
                                     <tr>
-                                        <td className="p-4 border border-stone-300 font-medium">Server Crashes</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">Server Crashes</th>
                                         <td data-label="WordPress Hosting" className="p-4 border border-stone-300 text-stone-600">Depends on architecture and service level</td>
                                         <td data-label="Next.js + Vercel" className="p-4 border border-stone-300 text-stone-600 font-bold">Managed resilience; outages remain possible</td>
                                     </tr>
                                     <tr className="bg-stone-50">
-                                        <td className="p-4 border border-stone-300 font-medium">SSL Certificate</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">SSL Certificate</th>
                                         <td data-label="WordPress Hosting" className="p-4 border border-stone-300 text-stone-600">Extra cost on some hosts</td>
                                         <td data-label="Next.js + Vercel" className="p-4 border border-stone-300 text-stone-600 font-bold">Free (automatic)</td>
                                     </tr>
                                     <tr>
-                                        <td className="p-4 border border-stone-300 font-medium">CDN</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">CDN</th>
                                         <td data-label="WordPress Hosting" className="p-4 border border-stone-300 text-stone-600">Extra cost</td>
                                         <td data-label="Next.js + Vercel" className="p-4 border border-stone-300 text-stone-600 font-bold">Built-in global delivery network</td>
                                     </tr>
                                     <tr className="bg-stone-50">
-                                        <td className="p-4 border border-stone-300 font-medium">Maintenance</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">Maintenance</th>
                                         <td data-label="WordPress Hosting" className="p-4 border border-stone-300 text-stone-600">Monthly updates</td>
                                         <td data-label="Next.js + Vercel" className="p-4 border border-stone-300 text-stone-600 font-bold">No server administration; app upkeep remains</td>
                                     </tr>
@@ -376,15 +376,15 @@ export default function NextjsHostingZeroCostPage() {
                                     </tr>
                                 </thead>
                                 <tbody className="divide-y divide-stone-200 text-stone-700">
-                                    <tr><td className="p-4 font-bold">Price</td><td className="p-4">$0</td><td className="p-4">{spec("vercel-pro-price").value}, including {spec("vercel-pro-included").value}</td></tr>
-                                    <tr><td className="p-4 font-bold">Fast Data Transfer</td><td className="p-4">First 100 GB/month included</td><td className="p-4">1 TB/month in the included Flat Rate CDN tier</td></tr>
-                                    <tr><td className="p-4 font-bold">Above the included amount</td><td className="p-4"><strong>Capped. You can&apos;t buy more usage.</strong></td><td className="p-4">With Flat Rate CDN (on by default for new Pro teams): spikes aren&apos;t billed, and a full billing cycle over capacity moves you to the next tier, {spec("vercel-flat-rate-cdn-next-tier").value}. Billed on demand instead: {spec("vercel-fast-data-transfer-on-demand").value}</td></tr>
-                                    <tr><td className="p-4 font-bold">Fast Origin Transfer</td><td className="p-4">First 10 GB/month included</td><td className="p-4">Usage-based, {spec("vercel-fast-origin-transfer-on-demand").value}</td></tr>
-                                    <tr><td className="p-4 font-bold">CDN requests (formerly Edge Requests)</td><td className="p-4">First 1M/month included</td><td className="p-4">1M/month in the included Flat Rate CDN tier; billed on demand, {spec("vercel-cdn-requests-on-demand").value}</td></tr>
-                                    <tr><td className="p-4 font-bold">Deploying seats</td><td className="p-4">Personal account</td><td className="p-4">1 included, then {spec("vercel-pro-additional-seat").value}</td></tr>
-                                    <tr><td className="p-4 font-bold">Read-only viewer seats</td><td className="p-4">Not applicable</td><td className="p-4">Unlimited and free</td></tr>
-                                    <tr><td className="p-4 font-bold">Projects / deployments per day</td><td className="p-4">{spec("vercel-hobby-projects").value} / 100</td><td className="p-4">Unlimited / {spec("vercel-pro-deployments").value}</td></tr>
-                                    <tr><td className="p-4 font-bold">Permitted use</td><td className="p-4">{spec("vercel-hobby-commercial-use").value}</td><td className="p-4">Commercial use permitted</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Price</th><td className="p-4">$0</td><td className="p-4">{spec("vercel-pro-price").value}, including {spec("vercel-pro-included").value}</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Fast Data Transfer</th><td className="p-4">First 100 GB/month included</td><td className="p-4">1 TB/month in the included Flat Rate CDN tier</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Above the included amount</th><td className="p-4"><strong>Capped. You can&apos;t buy more usage.</strong></td><td className="p-4">With Flat Rate CDN (on by default for new Pro teams): spikes aren&apos;t billed, and a full billing cycle over capacity moves you to the next tier, {spec("vercel-flat-rate-cdn-next-tier").value}. Billed on demand instead: {spec("vercel-fast-data-transfer-on-demand").value}</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Fast Origin Transfer</th><td className="p-4">First 10 GB/month included</td><td className="p-4">Usage-based, {spec("vercel-fast-origin-transfer-on-demand").value}</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">CDN requests (formerly Edge Requests)</th><td className="p-4">First 1M/month included</td><td className="p-4">1M/month in the included Flat Rate CDN tier; billed on demand, {spec("vercel-cdn-requests-on-demand").value}</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Deploying seats</th><td className="p-4">Personal account</td><td className="p-4">1 included, then {spec("vercel-pro-additional-seat").value}</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Read-only viewer seats</th><td className="p-4">Not applicable</td><td className="p-4">Unlimited and free</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Projects / deployments per day</th><td className="p-4">{spec("vercel-hobby-projects").value} / 100</td><td className="p-4">Unlimited / {spec("vercel-pro-deployments").value}</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Permitted use</th><td className="p-4">{spec("vercel-hobby-commercial-use").value}</td><td className="p-4">Commercial use permitted</td></tr>
                                 </tbody>
                             </table>
                         </div>
@@ -413,8 +413,7 @@ export default function NextjsHostingZeroCostPage() {
 
                         <div data-speakable="true">
                             <BlogText>
-                                Vercel Blob, the file-storage product, is free on Hobby within its usage limits:{" "}
-                                {spec("vercel-hobby-blob-included").value}, as of {asOf("vercel-hobby-blob-included")}.
+                                Vercel Blob, the file-storage product, is free on Hobby within its usage limits: {spec("vercel-hobby-blob-included").value}, as of {asOf("vercel-hobby-blob-included")}.
                                 You can create as many Blob stores as you need, and each new store counts as one
                                 advanced operation. Individual files can be {spec("vercel-blob-file-size").value}, so every
                                 access to a file that large is a cache miss.
@@ -449,8 +448,7 @@ export default function NextjsHostingZeroCostPage() {
                         <BlogText>
                             On Pro, Vercel notifies you automatically when usage reaches {spec("vercel-pro-credit-notification").value}. Spend
                             Management, which can notify you, fire a webhook or pause production deployments at a set
-                            spend amount, is a Pro feature. Vercel turns on spend notifications at{" "}
-                            {spec("vercel-pro-spend-notification-default").value} by default for new customers, but
+                            spend amount, is a Pro feature. Vercel turns on spend notifications at {spec("vercel-pro-spend-notification-default").value} by default for new customers, but
                             pausing production when you reach the amount is a separate setting, so check what yours is
                             set to. If a Hobby project is approaching a limit, the two things that
                             move the number most are reducing page weight and serving large media from storage designed
@@ -491,8 +489,7 @@ export default function NextjsHostingZeroCostPage() {
                         <div data-speakable="true">
                             <BlogText>
                                 As of {asOf("vercel-pro-price")}, Vercel Pro is {spec("vercel-pro-price").value} per team,
-                                including {spec("vercel-pro-included").value}. Each extra deploying seat is{" "}
-                                {spec("vercel-pro-additional-seat").value}, and usage past the credit is billed on demand or
+                                including {spec("vercel-pro-included").value}. Each extra deploying seat is {spec("vercel-pro-additional-seat").value}, and usage past the credit is billed on demand or
                                 through Flat Rate CDN tiers. In the{" "}
                                 <a href="#worked-bill" className="text-cognac hover:underline font-medium">worked example below</a>,
                                 a three-person team with {BILL.views.toLocaleString("en-US")} page views a month pays $
@@ -546,22 +543,19 @@ export default function NextjsHostingZeroCostPage() {
                                     <tr><th className="p-4">Line</th><th className="p-4">How it is worked out</th><th className="p-4">Monthly</th></tr>
                                 </thead>
                                 <tbody className="divide-y divide-stone-200 text-stone-700">
-                                    <tr><td className="p-4 font-bold">Platform fee</td><td className="p-4">Includes the first deploying seat and the usage credit</td><td className="p-4">${BILL.platform}</td></tr>
-                                    <tr><td className="p-4 font-bold">Two more deploying seats</td><td className="p-4">{spec("vercel-pro-additional-seat").value}</td><td className="p-4">${BILL.extraSeats * BILL.seatPrice}</td></tr>
-                                    <tr><td className="p-4 font-bold">CDN</td><td className="p-4">{(BILL.views * BILL.pageMb / 1000).toLocaleString("en-US")} GB and {(BILL.views * BILL.requestsPerView).toLocaleString("en-US")} requests, inside the included tier of {spec("vercel-pro-cdn-capacity").value}</td><td className="p-4">$0</td></tr>
-                                    <tr className="bg-stone-50 font-bold text-charcoal"><td className="p-4">Total</td><td className="p-4">Before tax, the domain and anything outside Vercel</td><td className="p-4">${BILL.platform + BILL.extraSeats * BILL.seatPrice}</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Platform fee</th><td className="p-4">Includes the first deploying seat and the usage credit</td><td className="p-4">${BILL.platform}</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">Two more deploying seats</th><td className="p-4">{spec("vercel-pro-additional-seat").value}</td><td className="p-4">${BILL.extraSeats * BILL.seatPrice}</td></tr>
+                                    <tr><th scope="row" className="row-head p-4 font-bold">CDN</th><td className="p-4">{(BILL.views * BILL.pageMb / 1000).toLocaleString("en-US")} GB and {(BILL.views * BILL.requestsPerView).toLocaleString("en-US")} requests, inside the included tier of {spec("vercel-pro-cdn-capacity").value}</td><td className="p-4">$0</td></tr>
+                                    <tr className="bg-stone-50 font-bold text-charcoal"><th scope="row" className="row-head p-4 font-bold">Total</th><td className="p-4">Before tax, the domain and anything outside Vercel</td><td className="p-4">${BILL.platform + BILL.extraSeats * BILL.seatPrice}</td></tr>
                                 </tbody>
                             </table>
                         </div>
                         <BlogText>
-                            The seats cost more than the traffic here. Requests are the number to watch next: at about{" "}
-                            {BILL.requestsPerView} files a page, the included {BILL.includedRequests.toLocaleString("en-US")} requests cover roughly{" "}
-                            {Math.floor(BILL.includedRequests / BILL.requestsPerView).toLocaleString("en-US")} page views, long before the 1 TB of data transfer runs
+                            The seats cost more than the traffic here. Requests are the number to watch next: at about {BILL.requestsPerView} files a page, the included {BILL.includedRequests.toLocaleString("en-US")} requests cover roughly {Math.floor(BILL.includedRequests / BILL.requestsPerView).toLocaleString("en-US")} page views, long before the 1 TB of data transfer runs
                             out. If this site doubled its traffic and stayed over that for a full billing cycle, Vercel
                             would move it to the next Flat Rate CDN tier, {spec("vercel-flat-rate-cdn-next-tier").value},
                             at the start of the following cycle. From then the bill would be ${BILL.platform + BILL.extraSeats * BILL.seatPrice + BILL.nextTier} a month. The same team on Netlify Pro would
-                            pay one $20 fee for all three people, and the question there becomes how many of its{" "}
-                            {spec("netlify-pro-credits").value} that traffic uses.
+                            pay one $20 fee for all three people, and the question there becomes how many of its {spec("netlify-pro-credits").value} that traffic uses.
                         </BlogText>
                         <BlogHeader id="what-we-pay">What we actually pay for Vercel Pro</BlogHeader>
                         <BlogText>
@@ -608,27 +602,27 @@ export default function NextjsHostingZeroCostPage() {
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td className="p-4 border border-stone-300 font-medium">Basic</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">Basic</th>
                                         <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">2</td>
                                         <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.007</td>
                                     </tr>
                                     <tr className="bg-stone-50">
-                                        <td className="p-4 border border-stone-300 font-medium">Standard</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">Standard</th>
                                         <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">4</td>
                                         <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.014</td>
                                     </tr>
                                     <tr>
-                                        <td className="p-4 border border-stone-300 font-medium">Enhanced</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">Enhanced</th>
                                         <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">8</td>
                                         <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.028</td>
                                     </tr>
                                     <tr className="bg-stone-50">
-                                        <td className="p-4 border border-stone-300 font-medium">Turbo</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">Turbo</th>
                                         <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">30</td>
                                         <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.105</td>
                                     </tr>
                                     <tr>
-                                        <td className="p-4 border border-stone-300 font-medium">Elastic</td>
+                                        <th scope="row" className="row-head p-4 border border-stone-300 font-medium">Elastic</th>
                                         <td data-label="vCPUs" className="p-4 border border-stone-300 text-stone-600">4 to 30</td>
                                         <td data-label="Cost per build minute" className="p-4 border border-stone-300 text-stone-600">$0.014 to $0.105</td>
                                     </tr>

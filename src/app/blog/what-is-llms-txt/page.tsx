@@ -136,8 +136,7 @@ export default function WhatIsLlmsTxtPage() {
                             <Bot className="w-3 h-3" /> AI Search
                         </div>
                         <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-4">
-                            What Is llms.txt?{" "}
-                            <span className="font-serif italic text-cognac">Here Is Ours, and Who Actually Reads It</span>
+                            What Is llms.txt? <span className="font-serif italic text-cognac">Here Is Ours, and Who Actually Reads It</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
                             llms.txt is a plain text file that tells AI tools who you are and which of your pages
@@ -249,9 +248,9 @@ export default function WhatIsLlmsTxtPage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-600">
-                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">robots.txt</td><td className="p-3">Which parts of the site may a crawler request?</td><td className="p-3">Yes</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">sitemap.xml</td><td className="p-3">Which pages exist, and when did they change?</td><td className="p-3">Yes</td></tr>
-                                <tr><td className="p-3 font-semibold">llms.txt</td><td className="p-3">Who are you, and which pages matter most?</td><td className="p-3">No</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-semibold">robots.txt</th><td className="p-3">Which parts of the site may a crawler request?</td><td className="p-3">Yes</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-semibold">sitemap.xml</th><td className="p-3">Which pages exist, and when did they change?</td><td className="p-3">Yes</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">llms.txt</th><td className="p-3">Who are you, and which pages matter most?</td><td className="p-3">No</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -274,8 +273,7 @@ export default function WhatIsLlmsTxtPage() {
                         Ahrefs&apos;{" "}
                         <a href="https://ahrefs.com/blog/llmstxt-study/" target="_blank" rel="noopener noreferrer" className={linkClass}>study of 137,210 domains</a>,
                         published 15 June 2026, found that 28% of them had an llms.txt. They all use Ahrefs&apos;
-                        analytics, so the figure for the whole web is probably lower. Of the files it found,{" "}
-                        <strong>97% received no requests of any kind in May 2026</strong>. OAI-SearchBot,
+                        analytics, so the figure for the whole web is probably lower. Of the files it found, <strong>97% received no requests of any kind in May 2026</strong>. OAI-SearchBot,
                         PerplexityBot and Claude&apos;s search crawler together made what Ahrefs calls &ldquo;a couple
                         of hundred&rdquo; requests.
                     </InsightBox>
@@ -332,12 +330,12 @@ export default function WhatIsLlmsTxtPage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-600">
-                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">Shopify</td><td className="p-3">Yes. /llms.txt shows the store&apos;s default agents.md content.</td><td className="p-3">Add an <a href="https://shopify.dev/docs/storefronts/themes/architecture/templates/llms-txt-liquid" target="_blank" rel="noopener noreferrer" className={linkClass}>llms.txt.liquid template</a> to your theme. Shopify recommends keeping its managed file for most stores.</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">Wix</td><td className="p-3">Yes, generated and updated by Wix.</td><td className="p-3">SEO &amp; GEO, then <a href="https://support.wix.com/en/article/understanding-your-sites-llms-txt-file" target="_blank" rel="noopener noreferrer" className={linkClass}>Go to llms.txt</a>. Once you edit it, automatic updates stop.</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">Squarespace</td><td className="p-3">No. It&apos;s off by default, and available on version 7.1.</td><td className="p-3">SEO/AI Visibility, SEO Settings, then the <a href="https://support.squarespace.com/hc/en-us/articles/47434125611277-Create-an-llms-txt-file" target="_blank" rel="noopener noreferrer" className={linkClass}>LLMS.txt tab</a>.</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">Webflow</td><td className="p-3">No. You upload your own.</td><td className="p-3">Site settings, SEO, <a href="https://help.webflow.com/hc/en-us/articles/43240104183315-Upload-an-llms-txt-file-to-your-site" target="_blank" rel="noopener noreferrer" className={linkClass}>LLMs.txt</a>. The file must be under 100 KB, and you need to publish the site afterwards.</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3 font-semibold">WordPress</td><td className="p-3">Only if a plugin adds it.</td><td className="p-3"><a href="https://yoast.com/features/llms-txt/" target="_blank" rel="noopener noreferrer" className={linkClass}>Yoast SEO</a> can generate and refresh one, including in the free version. Or upload a file to the site root.</td></tr>
-                                <tr><td className="p-3 font-semibold">Next.js</td><td className="p-3">No.</td><td className="p-3">Put llms.txt in the public folder, or generate it from your site&apos;s data.</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-semibold">Shopify</th><td className="p-3">Yes. /llms.txt shows the store&apos;s default agents.md content.</td><td className="p-3">Add an <a href="https://shopify.dev/docs/storefronts/themes/architecture/templates/llms-txt-liquid" target="_blank" rel="noopener noreferrer" className={linkClass}>llms.txt.liquid template</a> to your theme. Shopify recommends keeping its managed file for most stores.</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-semibold">Wix</th><td className="p-3">Yes, generated and updated by Wix.</td><td className="p-3">SEO &amp; GEO, then <a href="https://support.wix.com/en/article/understanding-your-sites-llms-txt-file" target="_blank" rel="noopener noreferrer" className={linkClass}>Go to llms.txt</a>. Once you edit it, automatic updates stop.</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-semibold">Squarespace</th><td className="p-3">No. It&apos;s off by default, and available on version 7.1.</td><td className="p-3">SEO/AI Visibility, SEO Settings, then the <a href="https://support.squarespace.com/hc/en-us/articles/47434125611277-Create-an-llms-txt-file" target="_blank" rel="noopener noreferrer" className={linkClass}>LLMS.txt tab</a>.</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-semibold">Webflow</th><td className="p-3">No. You upload your own.</td><td className="p-3">Site settings, SEO, <a href="https://help.webflow.com/hc/en-us/articles/43240104183315-Upload-an-llms-txt-file-to-your-site" target="_blank" rel="noopener noreferrer" className={linkClass}>LLMs.txt</a>. The file must be under 100 KB, and you need to publish the site afterwards.</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-semibold">WordPress</th><td className="p-3">Only if a plugin adds it.</td><td className="p-3"><a href="https://yoast.com/features/llms-txt/" target="_blank" rel="noopener noreferrer" className={linkClass}>Yoast SEO</a> can generate and refresh one, including in the free version. Or upload a file to the site root.</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Next.js</th><td className="p-3">No.</td><td className="p-3">Put llms.txt in the public folder, or generate it from your site&apos;s data.</td></tr>
                             </tbody>
                         </table>
                     </div>

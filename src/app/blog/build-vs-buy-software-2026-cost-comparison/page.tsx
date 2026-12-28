@@ -121,8 +121,7 @@ export default function BuildVsBuySoftware2026Page() {
                             <Scale className="w-3 h-3" /> Pricing
                         </div>
                         <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-4">
-                            Custom CRM vs Off-the-Shelf Software:{" "}
-                            <span className="font-serif italic text-cognac">A Full-Cost Test</span>
+                            Custom CRM vs Off-the-Shelf Software: <span className="font-serif italic text-cognac">A Full-Cost Test</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
                             For most small teams, a ready-made CRM is cheaper. Ten people cost about $10,700 over three years

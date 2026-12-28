@@ -44,7 +44,7 @@ function CardFace({ item, checked, colors, iconClass, headingId }: {
         {item.problem}
       </h3>
       <p className="mt-2 text-[15px] leading-[1.6] sm:mt-3" style={{ color: colors.text }}>
-        <strong style={{ fontFamily: MONO, color: colors.heading }}>What we build:</strong> {item.answer}
+        <strong style={{ fontFamily: MONO, color: colors.heading }}>What we build:</strong>{` ${item.answer}`}
       </p>
     </>
   );

@@ -152,8 +152,7 @@ export default function BestWebsiteBuilderForGoHighLevelAgenciesPage() {
                             <Zap className="w-3 h-3" /> GoHighLevel
                         </div>
                         <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-4">
-                            Best Website Builder for{" "}
-                            <span className="font-serif italic text-cognac">GoHighLevel Agencies</span> in 2026
+                            Best Website Builder for <span className="font-serif italic text-cognac">GoHighLevel Agencies</span> in 2026
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
                             For most agencies on GoHighLevel (also called HighLevel), it&apos;s the builder you already have. It&apos;s included in every plan,

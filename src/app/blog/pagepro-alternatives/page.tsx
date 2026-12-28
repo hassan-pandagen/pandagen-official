@@ -233,22 +233,22 @@ export default function PageproAlternativesPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
-                                    <td className="p-4 font-bold">Pagepro</td>
+                                    <th scope="row" className="row-head p-4 font-bold">Pagepro</th>
                                     <td className="p-4">Next.js and Sanity replatforming, CMS migration and SEO preservation, plus Expo</td>
                                     <td className="p-4">Exact team, scope, model, price, timeline, evidence and terms</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold">Naturaily</td>
+                                    <th scope="row" className="row-head p-4 font-bold">Naturaily</th>
                                     <td className="p-4">Custom web, headless, Shopify, ecommerce, design and support</td>
                                     <td className="p-4">Which disciplines are included, exact stack, price and support</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold">Blazity</td>
+                                    <th scope="row" className="row-head p-4 font-bold">Blazity</th>
                                     <td className="p-4">AI, performance, modernization, applications and consulting</td>
                                     <td className="p-4">Engagement entry point, delivery team, acceptance and handover</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold">PandaCodeGen</td>
+                                    <th scope="row" className="row-head p-4 font-bold">PandaCodeGen</th>
                                     <td className="p-4">Business websites, online stores and ongoing website support</td>
                                     <td className="p-4">Accepted scope, capacity, relevant evidence, price and legal terms</td>
                                 </tr>

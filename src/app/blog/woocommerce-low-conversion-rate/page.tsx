@@ -137,8 +137,7 @@ export default function WooCommerceLowConversionRatePage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">WooCommerce</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            WooCommerce low conversion rate:{" "}
-                            <span className="italic text-cognac">diagnose it before you blame speed</span>
+                            WooCommerce low conversion rate: <span className="italic text-cognac">diagnose it before you blame speed</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             A low WooCommerce conversion rate usually has a cause nobody has measured yet, and speed is
@@ -166,8 +165,7 @@ export default function WooCommerceLowConversionRatePage() {
                         <BlogHighlight>
                             A low conversion rate comes from one or more of four causes: traffic quality, offer and
                             pricing, funnel friction, or technical performance.
-                        </BlogHighlight>{" "}
-                        WooCommerce contributes to the last two. All four move the same number, so if you fix the wrong
+                        </BlogHighlight> WooCommerce contributes to the last two. All four move the same number, so if you fix the wrong
                         one you pay for the work and still don&apos;t know why sales are low.
                     </BlogText>
                     <BlogText>
@@ -204,8 +202,7 @@ export default function WooCommerceLowConversionRatePage() {
                     <BlogText>
                         No source we found publishes a reliable WooCommerce conversion rate, and WooCommerce itself
                         doesn&apos;t publish one. The closest transparent figure is from{" "}
-                        <a href="https://www.irpcommerce.com/en/gb/ecommercemarketdata.aspx" target="_blank" rel="nofollow noopener noreferrer" className={inlineLink}>IRP Commerce</a>:{" "}
-                        <BlogHighlight>{spec("irp-conversion-rate-nov-2026").value} in November 2026</BlogHighlight>. It
+                        <a href="https://www.irpcommerce.com/en/gb/ecommercemarketdata.aspx" target="_blank" rel="nofollow noopener noreferrer" className={inlineLink}>IRP Commerce</a>: <BlogHighlight>{spec("irp-conversion-rate-nov-2026").value} in November 2026</BlogHighlight>. It
                         covers B2C stores in Great Britain, Northern Ireland and Ireland on IRP&apos;s own platform, so
                         it isn&apos;t a US, global or WooCommerce average.
                     </BlogText>
@@ -242,8 +239,7 @@ export default function WooCommerceLowConversionRatePage() {
                         Look at four funnel stages, because a single percentage can&apos;t show you where shoppers leave.
                         In GA4, open the{" "}
                         <a href="https://support.google.com/analytics/answer/13128171" target="_blank" rel="noopener noreferrer" className={inlineLink}>Purchase journey report</a>.
-                        It shows how many users drop off between session start, <code>view_item</code>,{" "}
-                        <code>add_to_cart</code>, <code>begin_checkout</code> and <code>purchase</code>. Compare the
+                        It shows how many users drop off between session start, <code>view_item</code>, <code>add_to_cart</code>, <code>begin_checkout</code> and <code>purchase</code>. Compare the
                         last full month with the same month a year ago, or with the month before the drop.
                     </BlogText>
                     <BlogList
@@ -256,8 +252,7 @@ export default function WooCommerceLowConversionRatePage() {
                     />
                     <BlogText>
                         Get these four numbers before you form a theory. If the drop is between product view and add to
-                        cart, work on the checkout won&apos;t recover it. If GA4 shows no <code>add_to_cart</code> or{" "}
-                        <code>begin_checkout</code> events at all, fix the tracking first, because the report has
+                        cart, work on the checkout won&apos;t recover it. If GA4 shows no <code>add_to_cart</code> or <code>begin_checkout</code> events at all, fix the tracking first, because the report has
                         nothing to show you yet.
                     </BlogText>
 
@@ -278,8 +273,7 @@ export default function WooCommerceLowConversionRatePage() {
                     <BlogText>
                         <BlogHighlight>
                             If the rate is flat within every segment but down in aggregate, your traffic mix changed.
-                        </BlogHighlight>{" "}
-                        More of your visitors now come from a group that always converted less. Nothing on the store
+                        </BlogHighlight> More of your visitors now come from a group that always converted less. Nothing on the store
                         broke, and you can only see that after you segment.
                     </BlogText>
                     <BlogText>
@@ -328,8 +322,7 @@ export default function WooCommerceLowConversionRatePage() {
                         <code>wc-cart-fragments.js</code> keeps the mini-cart count accurate by requesting fresh cart
                         contents after the page loads. When that request is slow, the count updates late and an
                         add-to-cart click can look as if it didn&apos;t work. Since WooCommerce 7.8 the script is
-                        enqueued {spec("woocommerce-cart-fragments-default").value}. Checked{" "}
-                        {asOf("woocommerce-cart-fragments-default")}.
+                        enqueued {spec("woocommerce-cart-fragments-default").value}. Checked {asOf("woocommerce-cart-fragments-default")}.
                     </BlogText>
                     <BlogText>
                         WooCommerce changed it because loading the script on every page &ldquo;could severely impact the
@@ -385,8 +378,7 @@ export default function WooCommerceLowConversionRatePage() {
                         never loads the checkout, so it won&apos;t show you this.
                     </BlogText>
                     <BlogText>
-                        Which checkout you have also matters. The Cart and Checkout blocks became the default for{" "}
-                        {spec("woocommerce-blocks-checkout-default").value}, released in November 2023. A store built
+                        Which checkout you have also matters. The Cart and Checkout blocks became the default for {spec("woocommerce-blocks-checkout-default").value}, released in November 2023. A store built
                         before then may still run the older shortcode checkout, along with whatever was hooked into it.
                         Checked {asOf("woocommerce-blocks-checkout-default")}.
                     </BlogText>
@@ -397,15 +389,12 @@ export default function WooCommerceLowConversionRatePage() {
 
                     <BlogHeader id="guest-checkout">Is guest checkout switched off in your WooCommerce settings?</BlogHeader>
                     <BlogText>
-                        Check WooCommerce, Settings, Accounts &amp; Privacy. Guest checkout is{" "}
-                        {spec("woocommerce-guest-checkout-default").value}, and the setting is labelled &ldquo;Enable
+                        Check WooCommerce, Settings, Accounts &amp; Privacy. Guest checkout is {spec("woocommerce-guest-checkout-default").value}, and the setting is labelled &ldquo;Enable
                         guest checkout (recommended)&rdquo;. If yours is off, someone or something turned it off, and
-                        every new customer has to create an account before paying. Checked{" "}
-                        {asOf("woocommerce-guest-checkout-default")}.
+                        every new customer has to create an account before paying. Checked {asOf("woocommerce-guest-checkout-default")}.
                     </BlogText>
                     <BlogText>
-                        Then count the fields. By default the classic checkout has{" "}
-                        {spec("woocommerce-classic-checkout-fields").value} in the billing section. The block checkout
+                        Then count the fields. By default the classic checkout has {spec("woocommerce-classic-checkout-fields").value} in the billing section. The block checkout
                         shows 10 and requires 8, hiding company name and making phone optional. Some countries change
                         which address fields are required. Company name and the second address line are the usual ones
                         to remove, so fewer fields stand between the shopper and the pay button. Compare
@@ -420,8 +409,7 @@ export default function WooCommerceLowConversionRatePage() {
                     </BlogText>
                     <BlogText>
                         WooCommerce isn&apos;t hiding it by default. The setting &ldquo;Hide shipping costs until an address
-                        is entered&rdquo; is {spec("woocommerce-shipping-cost-requires-address-default").value}. Checked{" "}
-                        {asOf("woocommerce-shipping-cost-requires-address-default")}. If your price arrives late, look
+                        is entered&rdquo; is {spec("woocommerce-shipping-cost-requires-address-default").value}. Checked {asOf("woocommerce-shipping-cost-requires-address-default")}. If your price arrives late, look
                         for a setting someone changed, a shipping plugin, or a rate that needs the full address to
                         calculate.
                     </BlogText>
@@ -457,8 +445,7 @@ export default function WooCommerceLowConversionRatePage() {
                         <BlogHighlight>
                             Treat a speed improvement as a hypothesis to test on your own store, not as a result you
                             have already earned.
-                        </BlogHighlight>{" "}
-                        Anyone quoting you a percentage lift before touching your site is selling you someone
+                        </BlogHighlight> Anyone quoting you a percentage lift before touching your site is selling you someone
                         else&apos;s data.
                     </BlogText>
 

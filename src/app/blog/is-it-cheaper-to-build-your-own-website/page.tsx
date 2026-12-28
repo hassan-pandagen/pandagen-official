@@ -86,8 +86,7 @@ export default function IsItCheaperPage() {
                         <Wallet className="w-3 h-3" aria-hidden="true" /> Pricing
                     </div>
                     <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-5">
-                        Is It Cheaper to Build Your Own Website?{" "}
-                        <span className="font-serif italic text-cognac">DIY vs Hiring</span>
+                        Is It Cheaper to Build Your Own Website? <span className="font-serif italic text-cognac">DIY vs Hiring</span>
                     </h1>
                     <p className="text-lg text-stone-600 leading-relaxed mb-6">
                         Yes, in cash. In our example below, building it yourself on a website builder (a service where you pick a template and edit it) costs $380 in the first year. Hiring someone to set it up costs $1,500 more and saves you 32 hours. So in that example,

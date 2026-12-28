@@ -179,12 +179,12 @@ export default function ShopifyVsCustomWebsitePage() {
                                 <tr><th className="p-4">Dealbreaker</th><th className="p-4">Shopify</th><th className="p-4">Custom website</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Monthly platform cost</td><td className="p-4">Basic {spec("shopify-plan-basic").value}, Grow {spec("shopify-plan-grow").value}, Advanced {spec("shopify-plan-advanced").value} (billed monthly); Plus from {spec("shopify-plan-plus").value} on a 3-year term</td><td className="p-4">No platform plan; hosting and services itemized in your proposal</td></tr>
-                                <tr><td className="p-4 font-bold">Payment provider</td><td className="p-4">Limited: a gateway other than Shopify Payments adds a fee of {spec("shopify-third-party-payment-fee").value}</td><td className="p-4">Any processor, with no platform fee on top of its rates</td></tr>
-                                <tr><td className="p-4 font-bold">Checkout changes</td><td className="p-4">Limited: {spec("shopify-checkout-customization-plans").value}</td><td className="p-4">Built to your flow on your payment provider&apos;s checkout or API</td></tr>
-                                <tr><td className="p-4 font-bold">Variants and options</td><td className="p-4">Limited: {spec("shopify-variant-limits").value}; more needs an app or line item properties</td><td className="p-4">No platform cap; limits are set by the data model built for your catalogue</td></tr>
-                                <tr><td className="p-4 font-bold">Apps</td><td className="p-4">Each app can add scripts to your pages and its own charge</td><td className="p-4">Features are built or bought one at a time, with no app layer</td></tr>
-                                <tr><td className="p-4 font-bold">Hosting, security and updates</td><td className="p-4">Shopify runs them</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Monthly platform cost</th><td className="p-4">Basic {spec("shopify-plan-basic").value}, Grow {spec("shopify-plan-grow").value}, Advanced {spec("shopify-plan-advanced").value} (billed monthly); Plus from {spec("shopify-plan-plus").value} on a 3-year term</td><td className="p-4">No platform plan; hosting and services itemized in your proposal</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Payment provider</th><td className="p-4">Limited: a gateway other than Shopify Payments adds a fee of {spec("shopify-third-party-payment-fee").value}</td><td className="p-4">Any processor, with no platform fee on top of its rates</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Checkout changes</th><td className="p-4">Limited: {spec("shopify-checkout-customization-plans").value}</td><td className="p-4">Built to your flow on your payment provider&apos;s checkout or API</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Variants and options</th><td className="p-4">Limited: {spec("shopify-variant-limits").value}; more needs an app or line item properties</td><td className="p-4">No platform cap; limits are set by the data model built for your catalogue</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Apps</th><td className="p-4">Each app can add scripts to your pages and its own charge</td><td className="p-4">Features are built or bought one at a time, with no app layer</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Hosting, security and updates</th><td className="p-4">Shopify runs them</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -197,9 +197,7 @@ export default function ShopifyVsCustomWebsitePage() {
 
                     <BlogHeader>How much does Shopify cost?</BlogHeader>
                     <BlogText>
-                        Shopify&apos;s US plans cost {spec("shopify-plan-basic").value} for Basic ({spec("shopify-plan-basic").qualifier?.split(".")[0]}),
-                        {" "}{spec("shopify-plan-grow").value} for Grow ({spec("shopify-plan-grow").qualifier?.split(".")[0]}) and
-                        {" "}{spec("shopify-plan-advanced").value} for Advanced ({spec("shopify-plan-advanced").qualifier?.split(".")[0]}), as of {asOf("shopify-plan-basic")}.
+                        Shopify&apos;s US plans cost {spec("shopify-plan-basic").value} for Basic ({spec("shopify-plan-basic").qualifier?.split(".")[0]}), {spec("shopify-plan-grow").value} for Grow ({spec("shopify-plan-grow").qualifier?.split(".")[0]}) and {spec("shopify-plan-advanced").value} for Advanced ({spec("shopify-plan-advanced").qualifier?.split(".")[0]}), as of {asOf("shopify-plan-basic")}.
                         Shopify Plus starts at {spec("shopify-plan-plus").value} on a 3-year term, as of {asOf("shopify-plan-plus")}. Apps, themes and payment
                         fees come on top, so your invoices are the real figure.
                     </BlogText>
@@ -389,11 +387,11 @@ export default function ShopifyVsCustomWebsitePage() {
                                 <tr><th className="p-4">Cost</th><th className="p-4">Shopify theme</th><th className="p-4">Headless or custom</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Platform and providers</td><td className="p-4">Plan, apps, payment and optional services</td><td className="p-4">Commerce back end, hosting, CMS, search, email, monitoring and other services</td></tr>
-                                <tr><td className="p-4 font-bold">Implementation</td><td className="p-4">Theme, configuration, content and integrations</td><td className="p-4">Discovery, product design, frontend, APIs, migration and acceptance</td></tr>
-                                <tr><td className="p-4 font-bold">Operation</td><td className="p-4">Merchandising, app administration and theme releases</td><td className="p-4">Engineering, releases, security, monitoring and incident response</td></tr>
-                                <tr><td className="p-4 font-bold">Change and exit</td><td className="p-4">App, theme and platform transition limits</td><td className="p-4">Code, data, provider, license and team dependencies</td></tr>
-                                <tr><td className="p-4 font-bold">Risk</td><td className="p-4">Platform and app constraints</td><td className="p-4">Implementation, integration and maintenance complexity</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Platform and providers</th><td className="p-4">Plan, apps, payment and optional services</td><td className="p-4">Commerce back end, hosting, CMS, search, email, monitoring and other services</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Implementation</th><td className="p-4">Theme, configuration, content and integrations</td><td className="p-4">Discovery, product design, frontend, APIs, migration and acceptance</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Operation</th><td className="p-4">Merchandising, app administration and theme releases</td><td className="p-4">Engineering, releases, security, monitoring and incident response</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Change and exit</th><td className="p-4">App, theme and platform transition limits</td><td className="p-4">Code, data, provider, license and team dependencies</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Risk</th><td className="p-4">Platform and app constraints</td><td className="p-4">Implementation, integration and maintenance complexity</td></tr>
                             </tbody>
                         </table>
                     </div>

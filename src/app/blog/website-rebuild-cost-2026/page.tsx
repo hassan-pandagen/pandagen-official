@@ -194,10 +194,10 @@ export default function WebsiteRebuildCostPage() {
                                 <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Price</th><th className="p-4">Potential fit</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, plus a blog if you want one. New design and platform, an editor for your team, few integrations, and your old addresses redirected</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">8 to 20 pages, an editor (CMS) set up around your own kinds of content, and a redirect map, a list that sends each old address to its new page</td></tr>
-                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Broader systems, integrations, content and launch risk</td></tr>
-                                <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Applications, commerce, compliance, multiple markets or program governance</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Starter</th><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, plus a blog if you want one. New design and platform, an editor for your team, few integrations, and your old addresses redirected</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Growth</th><td className="p-4">From $3,500</td><td className="p-4">8 to 20 pages, an editor (CMS) set up around your own kinds of content, and a redirect map, a list that sends each old address to its new page</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Scale</th><td className="p-4">From $5,000</td><td className="p-4">Broader systems, integrations, content and launch risk</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Custom</th><td className="p-4">Scoped separately</td><td className="p-4">Applications, commerce, compliance, multiple markets or program governance</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -254,8 +254,7 @@ export default function WebsiteRebuildCostPage() {
                     <BlogText>
                         For Panda Patches, the signal was a team handling quotes, order updates and customer messages in email and spreadsheets outside the website. Hassan discussed that
                         decision in his{" "}
-                        <a href="https://ciogrid.com/qa/how-it-leaders-decide-when-to-modernize-aging-systems/" className={linkClass}>CIO Grid contribution on modernizing aging systems</a>.
-                        {" "}Panda Patches is owned by co-founder Imran Raza Ladhani.
+                        <a href="https://ciogrid.com/qa/how-it-leaders-decide-when-to-modernize-aging-systems/" className={linkClass}>CIO Grid contribution on modernizing aging systems</a>. Panda Patches is owned by co-founder Imran Raza Ladhani.
                     </BlogText>
 
                     <BlogHeader id="what-the-money-buys">What a rebuild can change for a business</BlogHeader>
@@ -282,8 +281,7 @@ export default function WebsiteRebuildCostPage() {
                         ))}
                     </div>
                     <BlogText>
-                        Both booking counts are website bookings only, not phone or staff-added bookings.{" "}
-                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote} So the website isn&apos;t the only
+                        Both booking counts are website bookings only, not phone or staff-added bookings. {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote} So the website isn&apos;t the only
                         cause. The case study has the method and the full detail.
                     </BlogText>
 
@@ -304,9 +302,9 @@ export default function WebsiteRebuildCostPage() {
                                 <tr><th className="p-4">Project</th><th className="p-4">What changes</th><th className="p-4">What usually stays</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Redesign</td><td className="p-4">Visual system and selected UX</td><td className="p-4">Platform and much of the content architecture</td></tr>
-                                <tr><td className="p-4 font-bold">Migration</td><td className="p-4">Platform or infrastructure</td><td className="p-4">Much of the approved information architecture and experience</td></tr>
-                                <tr><td className="p-4 font-bold">Rebuild</td><td className="p-4">Platform plus material structure, experience or content system</td><td className="p-4">Only the validated content, brand and business requirements</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Redesign</th><td className="p-4">Visual system and selected UX</td><td className="p-4">Platform and much of the content architecture</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Migration</th><td className="p-4">Platform or infrastructure</td><td className="p-4">Much of the approved information architecture and experience</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Rebuild</th><td className="p-4">Platform plus material structure, experience or content system</td><td className="p-4">Only the validated content, brand and business requirements</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -323,8 +321,8 @@ export default function WebsiteRebuildCostPage() {
                                 <tr><td className="p-4"></td><th className="p-4">The structure still fits the business</th><th className="p-4">The business has outgrown the structure</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">The platform is the problem</td><td className="p-4">Migration: move it and keep it recognizable</td><td className="p-4">Rebuild: new platform, new structure, new design</td></tr>
-                                <tr><td className="p-4 font-bold">The platform is fine</td><td className="p-4">Redesign, if only the look has gone stale</td><td className="p-4">Redesign with new pages and menus, on the platform you have</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">The platform is the problem</th><td className="p-4">Migration: move it and keep it recognizable</td><td className="p-4">Rebuild: new platform, new structure, new design</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">The platform is fine</th><td className="p-4">Redesign, if only the look has gone stale</td><td className="p-4">Redesign with new pages and menus, on the platform you have</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -543,13 +541,13 @@ export default function WebsiteRebuildCostPage() {
                                 <tr><th className="p-4">Phase</th><th className="p-4">What happens</th><th className="p-4">Evidence before the next phase starts</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Discovery</td><td className="p-4">Goals, content audit, access, and a note of which old pages Google and AI assistants already send people to</td><td className="p-4">Signed scope and a content inventory</td></tr>
-                                <tr><td className="p-4 font-bold">Structure</td><td className="p-4">Sitemap and navigation</td><td className="p-4">An approved sitemap</td></tr>
-                                <tr><td className="p-4 font-bold">Design</td><td className="p-4">Layouts for each page type</td><td className="p-4">Signed-off layouts</td></tr>
-                                <tr><td className="p-4 font-bold">Build</td><td className="p-4">Templates, editor, forms and integrations</td><td className="p-4">A staging site (a private test copy) where every template works</td></tr>
-                                <tr><td className="p-4 font-bold">Content and redirects</td><td className="p-4">Content moved in, redirect map written</td><td className="p-4">Every old address has a planned destination</td></tr>
-                                <tr><td className="p-4 font-bold">Testing and launch</td><td className="p-4">Forms, speed, accessibility and redirects checked. Prices, services and contact details are readable text when the page first loads, and no setting blocks search or AI crawlers</td><td className="p-4">The launch checklist passed</td></tr>
-                                <tr><td className="p-4 font-bold">After launch</td><td className="p-4">The support period</td><td className="p-4">Search Console watched, issues closed</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Discovery</th><td className="p-4">Goals, content audit, access, and a note of which old pages Google and AI assistants already send people to</td><td className="p-4">Signed scope and a content inventory</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Structure</th><td className="p-4">Sitemap and navigation</td><td className="p-4">An approved sitemap</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Design</th><td className="p-4">Layouts for each page type</td><td className="p-4">Signed-off layouts</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Build</th><td className="p-4">Templates, editor, forms and integrations</td><td className="p-4">A staging site (a private test copy) where every template works</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Content and redirects</th><td className="p-4">Content moved in, redirect map written</td><td className="p-4">Every old address has a planned destination</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Testing and launch</th><td className="p-4">Forms, speed, accessibility and redirects checked. Prices, services and contact details are readable text when the page first loads, and no setting blocks search or AI crawlers</td><td className="p-4">The launch checklist passed</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">After launch</th><td className="p-4">The support period</td><td className="p-4">Search Console watched, issues closed</td></tr>
                             </tbody>
                         </table>
                     </div>

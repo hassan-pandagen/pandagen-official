@@ -31,8 +31,9 @@ export default function WorkCasePreview({ src, alt, width, height, caption, href
     </figure>
   );
 
+  // Named here because Chrome gives a link around a <figure> no name of its own.
   return href ? (
-    <a href={href} className="group mt-10 block focus-visible:outline-2 focus-visible:outline-offset-4" style={{ outlineColor: T.accentText }}>{preview}</a>
+    <a href={href} aria-label={caption} className="group mt-10 block focus-visible:outline-2 focus-visible:outline-offset-4" style={{ outlineColor: T.accentText }}>{preview}</a>
   ) : (
     <div className="mt-10">{preview}</div>
   );

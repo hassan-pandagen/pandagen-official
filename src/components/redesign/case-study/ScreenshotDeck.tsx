@@ -33,7 +33,7 @@ export default function ScreenshotDeck({ shots, id, project, chapter }: { shots:
                 <EditorScreenshot notes={false} src={shot.src} alt={shot.alt} width={shot.width} height={shot.height} sizes="(min-width: 1536px) 1080px, (min-width: 1024px) 70vw, (min-width: 768px) calc(100vw - 80px), calc(100vw - 48px)" className={styles.image} />
               </a>
               <EditorPreviewNotes src={shot.src} alt={shot.alt} />
-              <div className={styles.footer}><span>{project} / {chapter}</span><span>Open full-size image ↗</span></div>
+              <div className={styles.footer}><span>{project} / {chapter}</span><span aria-hidden="true">Open full-size image ↗</span></div>
             </figure>
           </li>
         ))}

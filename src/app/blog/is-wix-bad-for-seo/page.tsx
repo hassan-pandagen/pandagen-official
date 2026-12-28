@@ -241,7 +241,7 @@ export default function IsWixBadForSEOPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 {controlRows.map(([control, documented, limit]) => (
                                     <tr key={control}>
-                                        <td className="p-4 font-semibold">{control}</td>
+                                        <th scope="row" className="row-head p-4 font-semibold">{control}</th>
                                         <td className="p-4">{documented}</td>
                                         <td className="p-4">{limit}</td>
                                     </tr>
@@ -371,7 +371,7 @@ export default function IsWixBadForSEOPage() {
                         explains how much weight speed carries.
                     </BlogText>
                     <BlogText>
-                        Source and method: {almanac.method} {almanac.limitation} The August 2026 percentages are our
+                        Source and method: {`${almanac.method} ${almanac.limitation}`} The August 2026 percentages are our
                         arithmetic from the counts in HTTP Archive&apos;s{" "}
                         <a href={techReport.source} target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Core Web Vitals Technology Report</a>,
                         which covers a different set of sites from the{" "}
@@ -482,17 +482,17 @@ export default function IsWixBadForSEOPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
-                                    <td className="p-4 font-semibold">Stay</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Stay</th>
                                     <td className="p-4">The seven checks pass and none of Wix&apos;s limits touch what you publish</td>
                                     <td className="p-4">Spend the budget on content and links</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Fix inside Wix</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Fix inside Wix</th>
                                     <td className="p-4">The checks found empty titles, wrong patterns, blocked pages, slow apps or missing redirects</td>
                                     <td className="p-4">Fix them, then compare the same Search Console reports once Google has recrawled the pages</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Move</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Move</th>
                                     <td className="p-4">A named Wix limit blocks a requirement after the fixes, and the move costs less than living with it</td>
                                     <td className="p-4">List every URL, map each to its new address, and agree what done looks like before any build</td>
                                 </tr>

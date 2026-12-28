@@ -292,7 +292,7 @@ const inputClass = "w-full rounded-xl border border-stone-500 bg-white px-4 py-3
 function ContactField({ label, id, hint, required = false, children }: {
   label: string; id: string; hint?: string; required?: boolean; children: React.ReactNode;
 }) {
-  return <div><label htmlFor={id} className="block text-sm font-semibold text-charcoal">{label}{required ? <span className="text-cognac"> *</span> : hint ? <span className="font-normal text-stone-500"> ({hint})</span> : null}</label><div className="mt-2">{children}</div></div>;
+  return <div><label htmlFor={id} className="block text-sm font-semibold text-charcoal">{label}{required ? <span aria-hidden="true" className="text-cognac"> *</span> : hint ? <span className="font-normal text-stone-500"> ({hint})</span> : null}</label><div className="mt-2">{children}</div></div>;
 }
 
 function ContactSelect({ label, id, name, options }: { label: string; id: string; name: string; options: string[] }) {

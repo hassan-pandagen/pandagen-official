@@ -235,10 +235,10 @@ export default function WixMigrationCostPage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-700">
-                                <tr><td className="p-3 border border-stone-200 font-semibold">Starter</td><td className="p-3 border border-stone-200">$1,500</td><td className="p-3 border border-stone-200">Up to 7 pages</td><td className="p-3 border border-stone-200">About 1 to 2 weeks</td></tr>
-                                <tr className="bg-stone-50"><td className="p-3 border border-stone-200 font-semibold">Growth</td><td className="p-3 border border-stone-200">$3,500</td><td className="p-3 border border-stone-200">8 to 20 pages</td><td className="p-3 border border-stone-200">About 2 to 4 weeks</td></tr>
-                                <tr><td className="p-3 border border-stone-200 font-semibold">Scale</td><td className="p-3 border border-stone-200">$5,000</td><td className="p-3 border border-stone-200">Larger sites, or more than 500 products</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
-                                <tr className="bg-stone-50"><td className="p-3 border border-stone-200 font-semibold">Business system</td><td className="p-3 border border-stone-200">$10,000</td><td className="p-3 border border-stone-200">Bookings, payments and a customer or staff portal</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
+                                <tr><th scope="row" className="row-head p-3 border border-stone-200 font-semibold">Starter</th><td className="p-3 border border-stone-200">$1,500</td><td className="p-3 border border-stone-200">Up to 7 pages</td><td className="p-3 border border-stone-200">About 1 to 2 weeks</td></tr>
+                                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-200 font-semibold">Growth</th><td className="p-3 border border-stone-200">$3,500</td><td className="p-3 border border-stone-200">8 to 20 pages</td><td className="p-3 border border-stone-200">About 2 to 4 weeks</td></tr>
+                                <tr><th scope="row" className="row-head p-3 border border-stone-200 font-semibold">Scale</th><td className="p-3 border border-stone-200">$5,000</td><td className="p-3 border border-stone-200">Larger sites, or more than 500 products</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
+                                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-200 font-semibold">Business system</th><td className="p-3 border border-stone-200">$10,000</td><td className="p-3 border border-stone-200">Bookings, payments and a customer or staff portal</td><td className="p-3 border border-stone-200">Set in the written schedule</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -267,7 +267,7 @@ export default function WixMigrationCostPage() {
                             <tbody className="text-stone-700">
                                 {exportRows.map(([what, can, means], i) => (
                                     <tr key={what} className={i % 2 ? "bg-stone-50" : undefined}>
-                                        <td className="p-3 border border-stone-200 font-semibold">{what}</td>
+                                        <th scope="row" className="row-head p-3 border border-stone-200 font-semibold">{what}</th>
                                         <td className="p-3 border border-stone-200">{can}</td>
                                         <td className="p-3 border border-stone-200">{means}</td>
                                     </tr>
@@ -300,7 +300,7 @@ export default function WixMigrationCostPage() {
                             <tbody className="text-stone-700">
                                 {appRows.map(([app, exports, replace, url], i) => (
                                     <tr key={app} className={i % 2 ? "bg-stone-50" : undefined}>
-                                        <td className="p-3 border border-stone-200 font-semibold">{app}</td>
+                                        <th scope="row" className="row-head p-3 border border-stone-200 font-semibold">{app}</th>
                                         <td className="p-3 border border-stone-200">{exports}</td>
                                         <td className="p-3 border border-stone-200">{replace}</td>
                                         <td className="p-3 border border-stone-200"><a href={url} target="_blank" rel="noopener noreferrer" className={inlineLinkClass}>Wix help</a></td>
@@ -351,7 +351,7 @@ export default function WixMigrationCostPage() {
                             <tbody className="text-stone-700">
                                 {routeRows.map(([route, gets, left], i) => (
                                     <tr key={route} className={i % 2 ? "bg-stone-50" : undefined}>
-                                        <td className="p-3 border border-stone-200 font-semibold">{route}</td>
+                                        <th scope="row" className="row-head p-3 border border-stone-200 font-semibold">{route}</th>
                                         <td className="p-3 border border-stone-200">{gets}</td>
                                         <td className="p-3 border border-stone-200">{left}</td>
                                     </tr>
@@ -410,9 +410,9 @@ export default function WixMigrationCostPage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-700">
-                                <tr><td className="p-3 border border-stone-200">/post/how-to-choose-a-photographer</td><td className="p-3 border border-stone-200">/blog/how-to-choose-a-photographer</td><td className="p-3 border border-stone-200">Permanent (301)</td></tr>
-                                <tr className="bg-stone-50"><td className="p-3 border border-stone-200">/blog-1</td><td className="p-3 border border-stone-200">/blog</td><td className="p-3 border border-stone-200">Permanent (301)</td></tr>
-                                <tr><td className="p-3 border border-stone-200">A page you&apos;re dropping</td><td className="p-3 border border-stone-200">Its closest relevant page, never the homepage by default</td><td className="p-3 border border-stone-200">Permanent (301)</td></tr>
+                                <tr><th scope="row" className="row-head p-3 border border-stone-200 font-normal">/post/how-to-choose-a-photographer</th><td className="p-3 border border-stone-200">/blog/how-to-choose-a-photographer</td><td className="p-3 border border-stone-200">Permanent (301)</td></tr>
+                                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-200 font-normal">/blog-1</th><td className="p-3 border border-stone-200">/blog</td><td className="p-3 border border-stone-200">Permanent (301)</td></tr>
+                                <tr><th scope="row" className="row-head p-3 border border-stone-200 font-normal">A page you&apos;re dropping</th><td className="p-3 border border-stone-200">Its closest relevant page, never the homepage by default</td><td className="p-3 border border-stone-200">Permanent (301)</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -447,8 +447,7 @@ export default function WixMigrationCostPage() {
                     <BlogHeader id="domain-email">How to leave Wix and keep your domain and email</BlogHeader>
                     <BlogText>
                         Leave Wix in this order: build and test the new site before you switch DNS, check the website and
-                        email straight after the switch, and cancel Wix only then. Wix&apos;s rules below are as of{" "}
-                        {asOf("wix-domain-transfer-rules")}.
+                        email straight after the switch, and cancel Wix only then. Wix&apos;s rules below are as of {asOf("wix-domain-transfer-rules")}.
                     </BlogText>
                     <ol className="my-6 list-decimal space-y-3 pl-6 text-stone-700 leading-relaxed">
                         <li>Finish and test the new site first. The Wix site disconnects as soon as the domain moves.</li>

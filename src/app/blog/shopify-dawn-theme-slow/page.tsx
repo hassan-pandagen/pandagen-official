@@ -297,13 +297,13 @@ export default function ShopifyDawnThemeSlowPage() {
                                 <tr><th className="p-4">Our sample, December 2026: median across stores, mobile</th><th className="p-4">Dawn (29 stores)</th><th className="p-4">Horizon (13 stores)</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Lighthouse score, home (middle half of stores)</td><td className="p-4">67 (60 to 88)</td><td className="p-4">72 (61 to 85)</td></tr>
-                                <tr><td className="p-4 font-bold">Lighthouse score, product (middle half of stores)</td><td className="p-4">73 (60 to 82)</td><td className="p-4">64 (56 to 91)</td></tr>
-                                <tr><td className="p-4 font-bold">Lab LCP, home / product</td><td className="p-4">5.2 s / 4.3 s</td><td className="p-4">3.3 s / 3.2 s</td></tr>
-                                <tr><td className="p-4 font-bold">Page weight, home / product</td><td className="p-4">3.6 MB / 3.1 MB</td><td className="p-4">4.5 MB / 3.9 MB</td></tr>
-                                <tr><td className="p-4 font-bold">Own JavaScript, home / product</td><td className="p-4">480 KB / 559 KB</td><td className="p-4">527 KB / 610 KB</td></tr>
-                                <tr><td className="p-4 font-bold">Third-party JavaScript, home / product</td><td className="p-4">435 KB / 677 KB</td><td className="p-4">1,061 KB / 1,079 KB</td></tr>
-                                <tr><td className="p-4 font-bold">Real-user LCP, home</td><td className="p-4">1.3 s (14 stores with data)</td><td className="p-4">1.6 s (12 stores with data)</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Lighthouse score, home (middle half of stores)</th><td className="p-4">67 (60 to 88)</td><td className="p-4">72 (61 to 85)</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Lighthouse score, product (middle half of stores)</th><td className="p-4">73 (60 to 82)</td><td className="p-4">64 (56 to 91)</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Lab LCP, home / product</th><td className="p-4">5.2 s / 4.3 s</td><td className="p-4">3.3 s / 3.2 s</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Page weight, home / product</th><td className="p-4">3.6 MB / 3.1 MB</td><td className="p-4">4.5 MB / 3.9 MB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Own JavaScript, home / product</th><td className="p-4">480 KB / 559 KB</td><td className="p-4">527 KB / 610 KB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Third-party JavaScript, home / product</th><td className="p-4">435 KB / 677 KB</td><td className="p-4">1,061 KB / 1,079 KB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Real-user LCP, home</th><td className="p-4">1.3 s (14 stores with data)</td><td className="p-4">1.6 s (12 stores with data)</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -357,10 +357,10 @@ export default function ShopifyDawnThemeSlowPage() {
                                 <tr><th className="p-4">Layer</th><th className="p-4">Who controls it</th><th className="p-4">What to do about it</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">App scripts</td><td className="p-4">App vendors, via app embeds and injected storefront code</td><td className="p-4">Inventory, justify, restrict to the routes that need them, remove the rest</td></tr>
-                                <tr><td className="p-4 font-bold">Platform scripts</td><td className="p-4">Shopify</td><td className="p-4">Budget around them. They are not a theme-level lever</td></tr>
-                                <tr><td className="p-4 font-bold">Media</td><td className="p-4">You, through uploads and section settings</td><td className="p-4">Size, format and loading priority per rendered slot</td></tr>
-                                <tr><td className="p-4 font-bold">Theme and custom code</td><td className="p-4">You and whoever has edited the theme</td><td className="p-4">Compare against a clean preview to isolate what was added</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">App scripts</th><td className="p-4">App vendors, via app embeds and injected storefront code</td><td className="p-4">Inventory, justify, restrict to the routes that need them, remove the rest</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Platform scripts</th><td className="p-4">Shopify</td><td className="p-4">Budget around them. They are not a theme-level lever</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Media</th><td className="p-4">You, through uploads and section settings</td><td className="p-4">Size, format and loading priority per rendered slot</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Theme and custom code</th><td className="p-4">You and whoever has edited the theme</td><td className="p-4">Compare against a clean preview to isolate what was added</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -510,10 +510,10 @@ export default function ShopifyDawnThemeSlowPage() {
                                 <tr><th className="p-4">Layer</th><th className="p-4">Before and after</th><th className="p-4">Guardrail</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Lab</td><td className="p-4">Repeated representative route tests</td><td className="p-4">Same profile and page state</td></tr>
-                                <tr><td className="p-4 font-bold">Field</td><td className="p-4">P75 LCP, INP and CLS after enough traffic</td><td className="p-4">Device and route distribution</td></tr>
-                                <tr><td className="p-4 font-bold">Functional</td><td className="p-4">Browse, variant, cart and checkout flows</td><td className="p-4">No broken feature or event</td></tr>
-                                <tr><td className="p-4 font-bold">Business</td><td className="p-4">Defined funnel and operating metrics</td><td className="p-4">No unsupported causal claim</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Lab</th><td className="p-4">Repeated representative route tests</td><td className="p-4">Same profile and page state</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Field</th><td className="p-4">P75 LCP, INP and CLS after enough traffic</td><td className="p-4">Device and route distribution</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Functional</th><td className="p-4">Browse, variant, cart and checkout flows</td><td className="p-4">No broken feature or event</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Business</th><td className="p-4">Defined funnel and operating metrics</td><td className="p-4">No unsupported causal claim</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -525,22 +525,22 @@ export default function ShopifyDawnThemeSlowPage() {
                         the same profile and the same page state.
                     </BlogText>
 
-                    <p className="mb-2 mt-4 text-xs font-bold text-cognac md:hidden">Swipe to see more</p>
+                    <p aria-hidden="true" className="mb-2 mt-4 text-xs font-bold text-cognac md:hidden">Swipe to see more</p>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What moves the number, and what only feels like it does">
                         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Action</th><th className="p-4">Worth doing</th><th className="p-4">How to verify on your store</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4">Remove apps with no current business owner</td><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Trace the route before and after, then check for leftover theme snippets</td></tr>
-                                <tr><td className="p-4">Resize and compress hero and section images before upload</td><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Compare delivered file size against the rendered slot size in DevTools</td></tr>
-                                <tr><td className="p-4">Stop lazy-loading the above-the-fold LCP image</td><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Confirm the LCP element and its request timing in a trace</td></tr>
-                                <tr><td className="p-4">Restrict app embeds to the routes that use them</td><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Load a product page and a policy page, then diff the script list</td></tr>
-                                <tr><td className="p-4">Remove unused sections, snippets and legacy tracking</td><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Diff against a clean theme preview, and regression-test the purchase flow</td></tr>
-                                <tr><td className="p-4">Switch to another theme marketed as fast</td><td className="p-4 font-bold text-red-600">Rarely</td><td className="p-4">Duplicate the theme, keep the apps, and test before you buy anything</td></tr>
-                                <tr><td className="p-4">Install a speed-optimizer app</td><td className="p-4 font-bold text-red-600">Rarely</td><td className="p-4">Check whether it added a script of its own, and test with it disabled</td></tr>
-                                <tr><td className="p-4">Add a third-party CDN in front of the storefront</td><td className="p-4 font-bold text-red-600">No</td><td className="p-4">Shopify already serves the storefront through its own CDN</td></tr>
-                                <tr><td className="p-4">Upgrade the plan to fix storefront rendering</td><td className="p-4 font-bold text-red-600">No</td><td className="p-4">A plan change does not remove app scripts or oversized media from your routes</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Remove apps with no current business owner</th><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Trace the route before and after, then check for leftover theme snippets</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Resize and compress hero and section images before upload</th><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Compare delivered file size against the rendered slot size in DevTools</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Stop lazy-loading the above-the-fold LCP image</th><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Confirm the LCP element and its request timing in a trace</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Restrict app embeds to the routes that use them</th><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Load a product page and a policy page, then diff the script list</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Remove unused sections, snippets and legacy tracking</th><td className="p-4 font-bold text-green-700">Yes</td><td className="p-4">Diff against a clean theme preview, and regression-test the purchase flow</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Switch to another theme marketed as fast</th><td className="p-4 font-bold text-red-600">Rarely</td><td className="p-4">Duplicate the theme, keep the apps, and test before you buy anything</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Install a speed-optimizer app</th><td className="p-4 font-bold text-red-600">Rarely</td><td className="p-4">Check whether it added a script of its own, and test with it disabled</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Add a third-party CDN in front of the storefront</th><td className="p-4 font-bold text-red-600">No</td><td className="p-4">Shopify already serves the storefront through its own CDN</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Upgrade the plan to fix storefront rendering</th><td className="p-4 font-bold text-red-600">No</td><td className="p-4">A plan change does not remove app scripts or oversized media from your routes</td></tr>
                             </tbody>
                         </table>
                     </div>

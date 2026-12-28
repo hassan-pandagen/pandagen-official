@@ -178,9 +178,7 @@ export default function WixTooSlowPage() {
                     <BlogHeader id="editor-or-site">First: is the site slow, or is the editor slow?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Many &quot;why is Wix so slow&quot; searches are about the builder, not the website.{" "}
-                            <BlogHighlight>Visitors never load the Wix Editor or Wix Studio; they load the published site.</BlogHighlight>{" "}
-                            So a builder that drags while you edit tells you nothing about what a customer gets, and
+                            Many &quot;why is Wix so slow&quot; searches are about the builder, not the website. <BlogHighlight>Visitors never load the Wix Editor or Wix Studio; they load the published site.</BlogHighlight> So a builder that drags while you edit tells you nothing about what a customer gets, and
                             the fixes for the two problems don&apos;t overlap.
                         </BlogText>
                     </div>
@@ -282,7 +280,7 @@ export default function WixTooSlowPage() {
                                     ["Home page weight (median, total bytes transferred)", "3.0 MB; 12 of 59 over 5 MB"],
                                 ].map(([m, n]) => (
                                     <tr key={m}>
-                                        <td className="p-3 border border-stone-300">{m}</td>
+                                        <th scope="row" className="row-head p-3 border border-stone-300 font-normal">{m}</th>
                                         <td className="p-3 border border-stone-300">{n}</td>
                                     </tr>
                                 ))}

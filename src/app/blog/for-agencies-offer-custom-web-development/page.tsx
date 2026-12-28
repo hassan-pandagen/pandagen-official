@@ -368,8 +368,7 @@ export default function WhiteLabelDevelopmentGuide() {
                         <BlogText>
                             Build scope gets negotiated carefully and the month after launch usually gets a sentence.
                             That is the wrong way round, because the build ends and the relationship does not. A client
-                            who emails at nine in the evening about a broken contact form is emailing{" "}
-                            <strong>the agency</strong>, not the delivery partner they have never heard of.
+                            who emails at nine in the evening about a broken contact form is emailing <strong>the agency</strong>, not the delivery partner they have never heard of.
                         </BlogText>
                         <BlogText>
                             Ongoing maintenance is also where a reseller relationship becomes worth having. A one-off

@@ -158,8 +158,7 @@ export default function WhichBuildersHeadlessPage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Research</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            Which website builders can{" "}
-                            <span className="italic text-cognac">actually go headless</span>
+                            Which website builders can <span className="italic text-cognac">actually go headless</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Shopify, WooCommerce and Wix can go headless for both content and a shop. Webflow and
@@ -220,8 +219,7 @@ export default function WhichBuildersHeadlessPage() {
                     <BlogHeader>Do you need to go headless?</BlogHeader>
                     <BlogText>
                         Probably not. The test is whether you can name one thing your current storefront can&apos;t do and that costs you sales or staff time. If you can&apos;t, stay where you are. A small business site or an ordinary shop usually gets more from fixing its theme, apps and images than from a second site to look after. Headless means you pay for the new site (the front end), its hosting and a developer to look after both. Shopify, for example, supports each version of its API for{" "}
-                        <a href="https://shopify.dev/docs/api/usage/versioning" target="_blank" rel="noopener noreferrer" className="text-cognac underline">at least 12 months</a>, so your developer has to update the front end regularly. Budget for upkeep every year and not only for the build.{" "}
-                        It starts to make sense when the back office works well and the storefront is what holds you back: a build-your-own-product tool the theme can&apos;t do, one catalogue feeding several sites, or pages your team can&apos;t change without breaking something. Our guide to{" "}
+                        <a href="https://shopify.dev/docs/api/usage/versioning" target="_blank" rel="noopener noreferrer" className="text-cognac underline">at least 12 months</a>, so your developer has to update the front end regularly. Budget for upkeep every year and not only for the build. It starts to make sense when the back office works well and the storefront is what holds you back: a build-your-own-product tool the theme can&apos;t do, one catalogue feeding several sites, or pages your team can&apos;t change without breaking something. Our guide to{" "}
                         <Link href="/blog/what-is-headless-commerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">what headless commerce is</Link>{" "}
                         goes through the trade-offs, and{" "}
                         <Link href="/blog/shopify-headless" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">the headless Shopify guide</Link>{" "}
@@ -244,16 +242,14 @@ export default function WhichBuildersHeadlessPage() {
 
                     <BlogHeader>Shopify: content and shop from one API</BlogHeader>
                     <BlogText>
-                        Shopify supports headless fully. Its Storefront API returns {spec("shopify-storefront-api-content").value}, so the shop and the blog can come from one place without a second content system.{" "}
-                        Your developer needs to know GraphQL, the query language it uses. A custom storefront hands the customer over to{" "}
+                        Shopify supports headless fully. Its Storefront API returns {spec("shopify-storefront-api-content").value}, so the shop and the blog can come from one place without a second content system. Your developer needs to know GraphQL, the query language it uses. A custom storefront hands the customer over to{" "}
                         <a href="https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart/manage" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Shopify&apos;s checkout through a checkout URL</a>.
                     </BlogText>
 
                     <BlogHeader>WooCommerce: open, but two APIs and your own hosting</BlogHeader>
                     <BlogText>
                         <Link href="/services/woocommerce" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">WooCommerce</Link>{" "}
-                        supports headless through its Store API, which covers products, cart and checkout. Reading products needs no login. Changing a cart needs a temporary password, which your developer sets up. The WordPress REST API supplies the posts and pages.{" "}
-                        WooCommerce has a third API, the WooCommerce REST API, for managing the shop from the back office. It has no cart or checkout, so don&apos;t build a storefront on it.
+                        supports headless through its Store API, which covers products, cart and checkout. Reading products needs no login. Changing a cart needs a temporary password, which your developer sets up. The WordPress REST API supplies the posts and pages. WooCommerce has a third API, the WooCommerce REST API, for managing the shop from the back office. It has no cart or checkout, so don&apos;t build a storefront on it.
                     </BlogText>
                     <BlogText>
                         You also run the server. That gives you the most freedom of the six and the most upkeep: updates, security and any limits your host sets are yours to deal with.
@@ -261,8 +257,7 @@ export default function WhichBuildersHeadlessPage() {
 
                     <BlogHeader>Wix: content, shop and bookings, free to start</BlogHeader>
                     <BlogText>
-                        Wix Headless covers {spec("wix-headless-solutions").value}. It&apos;s free to start, and Wix says you need a premium plan for payments, in-depth analytics and a custom domain. You can send customers to a checkout page Wix hosts, which saves building one.{" "}
-                        If your reason for leaving is speed, headless replaces the pages your visitors see, so it can help if those pages are the slow part. Our{" "}
+                        Wix Headless covers {spec("wix-headless-solutions").value}. It&apos;s free to start, and Wix says you need a premium plan for payments, in-depth analytics and a custom domain. You can send customers to a checkout page Wix hosts, which saves building one. If your reason for leaving is speed, headless replaces the pages your visitors see, so it can help if those pages are the slow part. Our{" "}
                         <Link href="/blog/wix-too-slow" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">guide to slow Wix sites</Link>{" "}
                         covers the fixes to try first.
                     </BlogText>

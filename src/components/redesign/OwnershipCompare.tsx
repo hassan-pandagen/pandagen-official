@@ -18,6 +18,7 @@ import {
 } from "@/data/platform-portability";
 import s from "@/components/redesign/CommercialPreview.module.css";
 import o from "./OwnershipCompare.module.css";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 // 4 Oct 2026: the owner's main selling point is that a build with us carries no
 // platform lock-in. This section states it the checkable way: each platform's
@@ -30,8 +31,8 @@ import o from "./OwnershipCompare.module.css";
 
 function SourceLink({ href, label, context }: { href: string; label: string; context: string }) {
   return href.startsWith("/")
-    ? <Link className={o.source} href={href}>{label}<span className="sr-only"> on {context}</span> ↗</Link>
-    : <a className={o.source} href={href} target="_blank" rel="noopener noreferrer">{label}<span className="sr-only"> on {context} (opens in a new tab)</span> ↗</a>;
+    ? <Link className={o.source} href={href}><ArrowLabel>{label}<span className="sr-only"> on {context}</span></ArrowLabel></Link>
+    : <a className={o.source} href={href} target="_blank" rel="noopener noreferrer"><ArrowLabel>{label}<span className="sr-only"> on {context} (opens in a new tab)</span></ArrowLabel></a>;
 }
 
 function StatusIcon({ status }: { status: "exports" | "partial" | "stays" | "account" }) {
@@ -122,11 +123,11 @@ export default function OwnershipCompare({
       <div className={o.aside}>
         {compared && <>
           <p>Licence notes, from the same check:</p>
-          <ul className={o.licences}>{platforms.map((id) => <li key={id}><b>{PLATFORMS[id].name}.</b> {PLATFORMS[id].licence.detail} <SourceLink href={PLATFORMS[id].licence.sourceUrl} label="Source" context={`${PLATFORMS[id].name} licence terms`} /></li>)}</ul>
+          <ul className={o.licences}>{platforms.map((id) => <li key={id}><b>{PLATFORMS[id].name}.</b>{` ${PLATFORMS[id].licence.detail} `}<SourceLink href={PLATFORMS[id].licence.sourceUrl} label="Source" context={`${PLATFORMS[id].name} licence terms`} /></li>)}</ul>
           <p>Vendor columns describe each platform&apos;s own documented tools, read on {PORTABILITY_CHECKED_LABEL}. Plans and export tools change, so check the linked page before you rely on a row. Our column comes from our published terms; your written proposal states the details for your project, including any third-party licences.</p>
         </>}
         {!compared && <p>Your written proposal states the details for your project, including any third-party licences.</p>}
-        <div className={o.links}><Link href={PORTABILITY_GUIDE.href} className={s.textLink}>{PORTABILITY_GUIDE.label} ↗</Link><Link href="/pricing" className={s.textLink}>{monthly ? "See pricing and scope ↗" : "See what each tier includes ↗"}</Link></div>
+        <div className={o.links}><Link href={PORTABILITY_GUIDE.href} className={s.textLink}><ArrowLabel>{PORTABILITY_GUIDE.label}</ArrowLabel></Link><Link href="/pricing" className={s.textLink}><ArrowLabel>{monthly ? "See pricing and scope" : "See what each tier includes"}</ArrowLabel></Link></div>
       </div>
     </div>
   </div></section>;

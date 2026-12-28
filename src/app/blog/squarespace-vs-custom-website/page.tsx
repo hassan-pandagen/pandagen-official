@@ -195,13 +195,13 @@ export default function SquarespaceVsCustomWebsitePage() {
                                 <tr><th className="p-4">What to check</th><th className="p-4">Squarespace</th><th className="p-4">Custom website</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">APIs</td><td className="p-4">{spec("squarespace-api-scope").value} (checked {asOf("squarespace-api-scope")})</td><td className="p-4">Whatever APIs your build exposes</td></tr>
-                                <tr><td className="p-4 font-bold">Site export</td><td className="p-4">{spec("squarespace-export-scope").value} (checked {asOf("squarespace-export-scope")})</td><td className="p-4">Content sits in a CMS and database you can export</td></tr>
-                                <tr><td className="p-4 font-bold">Product export</td><td className="p-4">{spec("squarespace-product-csv-export").value} (checked {asOf("squarespace-product-csv-export")})</td><td className="p-4">Your own product data and images</td></tr>
-                                <tr><td className="p-4 font-bold">Structured data</td><td className="p-4">{spec("squarespace-structured-data").value} (checked {asOf("squarespace-structured-data")})</td><td className="p-4">You decide which schema each page outputs</td></tr>
-                                <tr><td className="p-4 font-bold">Custom code</td><td className="p-4">Code injection {spec("squarespace-code-injection-plans").value} (checked {asOf("squarespace-code-injection-plans")})</td><td className="p-4">Code anywhere in the build, within your payment provider&apos;s rules at checkout</td></tr>
-                                <tr><td className="p-4 font-bold">Redesign</td><td className="p-4">Template switching is {spec("squarespace-template-switching").value} (checked {asOf("squarespace-template-switching")})</td><td className="p-4">Design layer separate from content, so templates can change while content stays</td></tr>
-                                <tr><td className="p-4 font-bold">Hosting, security and code</td><td className="p-4">Squarespace hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">APIs</th><td className="p-4">{spec("squarespace-api-scope").value} (checked {asOf("squarespace-api-scope")})</td><td className="p-4">Whatever APIs your build exposes</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Site export</th><td className="p-4">{spec("squarespace-export-scope").value} (checked {asOf("squarespace-export-scope")})</td><td className="p-4">Content sits in a CMS and database you can export</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Product export</th><td className="p-4">{spec("squarespace-product-csv-export").value} (checked {asOf("squarespace-product-csv-export")})</td><td className="p-4">Your own product data and images</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Structured data</th><td className="p-4">{spec("squarespace-structured-data").value} (checked {asOf("squarespace-structured-data")})</td><td className="p-4">You decide which schema each page outputs</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Custom code</th><td className="p-4">Code injection {spec("squarespace-code-injection-plans").value} (checked {asOf("squarespace-code-injection-plans")})</td><td className="p-4">Code anywhere in the build, within your payment provider&apos;s rules at checkout</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Redesign</th><td className="p-4">Template switching is {spec("squarespace-template-switching").value} (checked {asOf("squarespace-template-switching")})</td><td className="p-4">Design layer separate from content, so templates can change while content stays</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Hosting, security and code</th><td className="p-4">Squarespace hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -296,11 +296,11 @@ export default function SquarespaceVsCustomWebsitePage() {
                                 <tr><th className="p-4">Area</th><th className="p-4">Squarespace question</th><th className="p-4">Custom question</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Content</td><td className="p-4">Do pages, blogs, portfolios and media fit the editor?</td><td className="p-4">Which structured CMS and preview workflow will be maintained?</td></tr>
-                                <tr><td className="p-4 font-bold">Commerce</td><td className="p-4">Do current plan, payment and product features fit?</td><td className="p-4">Who owns catalog, checkout, tax, fraud and order operation?</td></tr>
-                                <tr><td className="p-4 font-bold">Scheduling and members</td><td className="p-4">Do native or connected services meet the workflow?</td><td className="p-4">Which provider or implementation replaces each function?</td></tr>
-                                <tr><td className="p-4 font-bold">Integrations</td><td className="p-4">Are supported extensions and code injection sufficient?</td><td className="p-4">Who secures, monitors and upgrades each integration?</td></tr>
-                                <tr><td className="p-4 font-bold">Experience</td><td className="p-4">Can the required interface be built and maintained?</td><td className="p-4">Does the requirement justify a custom design system?</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Content</th><td className="p-4">Do pages, blogs, portfolios and media fit the editor?</td><td className="p-4">Which structured CMS and preview workflow will be maintained?</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Commerce</th><td className="p-4">Do current plan, payment and product features fit?</td><td className="p-4">Who owns catalog, checkout, tax, fraud and order operation?</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Scheduling and members</th><td className="p-4">Do native or connected services meet the workflow?</td><td className="p-4">Which provider or implementation replaces each function?</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Integrations</th><td className="p-4">Are supported extensions and code injection sufficient?</td><td className="p-4">Who secures, monitors and upgrades each integration?</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Experience</th><td className="p-4">Can the required interface be built and maintained?</td><td className="p-4">Does the requirement justify a custom design system?</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -374,12 +374,10 @@ export default function SquarespaceVsCustomWebsitePage() {
 
                     <BlogHeader id="exports">What Squarespace&apos;s APIs and exports cover</BlogHeader>
                     <BlogText>
-                        Squarespace&apos;s API and export docs set what a move can carry. It has{" "}
-                        {spec("squarespace-api-scope").value} (checked {asOf("squarespace-api-scope")}). The site export
+                        Squarespace&apos;s API and export docs set what a move can carry. It has {spec("squarespace-api-scope").value} (checked {asOf("squarespace-api-scope")}). The site export
                         is {spec("squarespace-export-scope").value}, and drafts, style settings, custom CSS, and
                         product and video blocks stay behind too (checked {asOf("squarespace-export-scope")}). The
-                        product export covers {spec("squarespace-product-csv-export").value} (checked{" "}
-                        {asOf("squarespace-product-csv-export")}). A custom migration has to inventory and rebuild
+                        product export covers {spec("squarespace-product-csv-export").value} (checked {asOf("squarespace-product-csv-export")}). A custom migration has to inventory and rebuild
                         whatever is left out. For the new site, require content and data export, account control,
                         repository access and documented handover. Our{" "}
                         <Link href="/blog/website-portability" className="text-cognac hover:underline">platform export comparison</Link>{" "}

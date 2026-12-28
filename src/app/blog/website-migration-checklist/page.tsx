@@ -238,7 +238,7 @@ export default function WebsiteMigrationChecklistPage() {
                                     <li key={step} className="flex gap-4 rounded-xl border border-stone-200 p-4">
                                         <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac/10 text-sm font-bold text-charcoal" aria-hidden="true">{phaseStarts[phaseIndex] + i}</span>
                                         <p className="leading-relaxed text-stone-700">
-                                            <strong className="text-charcoal">{step}</strong> {detail}
+                                            <strong className="text-charcoal">{step}</strong>{` ${detail}`}
                                         </p>
                                     </li>
                                 ))}
@@ -261,10 +261,10 @@ export default function WebsiteMigrationChecklistPage() {
                                 <tr><th className="p-4">Old URL</th><th className="p-4">New URL</th><th className="p-4">Type</th><th className="p-4">Why this destination</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4">/services/web-design.html</td><td className="p-4">/services/web-design</td><td className="p-4">301</td><td className="p-4">Same page; .html dropped</td></tr>
-                                <tr><td className="p-4">/blog/2024/05/spring-offer</td><td className="p-4">/blog/spring-offer</td><td className="p-4">301</td><td className="p-4">Same post; date folders removed</td></tr>
-                                <tr><td className="p-4">/old-pricing</td><td className="p-4">/pricing</td><td className="p-4">301</td><td className="p-4">Closest matching page</td></tr>
-                                <tr><td className="p-4">/team/jane</td><td className="p-4">/about</td><td className="p-4">301</td><td className="p-4">Page merged into About</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">/services/web-design.html</th><td className="p-4">/services/web-design</td><td className="p-4">301</td><td className="p-4">Same page; .html dropped</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">/blog/2024/05/spring-offer</th><td className="p-4">/blog/spring-offer</td><td className="p-4">301</td><td className="p-4">Same post; date folders removed</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">/old-pricing</th><td className="p-4">/pricing</td><td className="p-4">301</td><td className="p-4">Closest matching page</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">/team/jane</th><td className="p-4">/about</td><td className="p-4">301</td><td className="p-4">Page merged into About</td></tr>
                             </tbody>
                         </table>
                     </div>

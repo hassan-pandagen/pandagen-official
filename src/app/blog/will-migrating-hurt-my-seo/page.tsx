@@ -143,8 +143,7 @@ export default function WillMigratingHurtSeoPage() {
                             <Search className="w-3 h-3" /> Guide
                         </div>
                         <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-4">
-                            Will Migrating My Website Hurt My SEO?{" "}
-                            <span className="font-serif italic text-cognac">The honest answer, not the sales pitch.</span>
+                            Will Migrating My Website Hurt My SEO? <span className="font-serif italic text-cognac">The honest answer, not the sales pitch.</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
                             Yes, a website migration can cost you search traffic. It usually comes down to three
@@ -221,8 +220,8 @@ export default function WillMigratingHurtSeoPage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-700">
-                                <tr><td className="border border-stone-300 px-4 py-3 font-medium">Clicks</td><td className="border border-stone-300 px-4 py-3">261</td><td className="border border-stone-300 px-4 py-3">1,263</td></tr>
-                                <tr className="bg-stone-50"><td className="border border-stone-300 px-4 py-3 font-medium">Impressions</td><td className="border border-stone-300 px-4 py-3">2,649</td><td className="border border-stone-300 px-4 py-3">23,148</td></tr>
+                                <tr><th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Clicks</th><td className="border border-stone-300 px-4 py-3">261</td><td className="border border-stone-300 px-4 py-3">1,263</td></tr>
+                                <tr className="bg-stone-50"><th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Impressions</th><td className="border border-stone-300 px-4 py-3">2,649</td><td className="border border-stone-300 px-4 py-3">23,148</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -402,7 +401,7 @@ export default function WillMigratingHurtSeoPage() {
                     </div>
 
                     <div className="my-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: SEO recovery after a migration">
-                        <p className="text-xs text-stone-500 mb-2 md:hidden">Swipe to see the full table &rarr;</p>
+                        <p aria-hidden="true" className="text-xs text-stone-500 mb-2 md:hidden">Swipe to see the full table &rarr;</p>
                         <table className="w-full min-w-[560px] border-collapse text-sm">
                             <thead>
                                 <tr className="bg-stone-100 text-left">
@@ -412,15 +411,15 @@ export default function WillMigratingHurtSeoPage() {
                             </thead>
                             <tbody className="text-stone-700">
                                 <tr>
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Launch day</td>
+                                    <th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Launch day</th>
                                     <td className="border border-stone-300 px-4 py-3">Validate status codes, redirects, canonicals, rendered content, analytics, sitemaps, and critical journeys; use rollback criteria if needed.</td>
                                 </tr>
                                 <tr className="bg-stone-50">
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Early monitoring</td>
+                                    <th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Early monitoring</th>
                                     <td className="border border-stone-300 px-4 py-3">Compare crawl, indexing, queries, landing pages, conversions, and errors with the recorded baseline; investigate by page and query.</td>
                                 </tr>
                                 <tr>
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Agreed review window</td>
+                                    <th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Agreed review window</th>
                                     <td className="border border-stone-300 px-4 py-3">Keep monitoring for the period defined in the accepted scope, and treat an unresolved decline as something to diagnose rather than wait out.</td>
                                 </tr>
                             </tbody>

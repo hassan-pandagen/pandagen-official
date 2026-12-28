@@ -318,7 +318,7 @@ export default function QuoteModal({ isOpen, onClose }: QuoteModalProps) {
 
                       {checklistSummary && (
                         <p className="rounded-lg border border-stone-900/15 bg-stone-50 px-3 py-2.5 text-sm leading-6 text-stone-700">
-                          <strong className="text-charcoal">You selected</strong> {checklistSummary}.
+                          <strong className="text-charcoal">You selected</strong>{` ${checklistSummary}.`}
                         </p>
                       )}
 
@@ -427,7 +427,7 @@ function Field({
   return (
     <div>
       <label htmlFor={id} className="block text-sm font-semibold text-charcoal">
-        {label} {required ? <span className="text-cognac">*</span> : hint ? <span className="font-medium normal-case text-stone-600">({hint})</span> : null}
+        {`${label} `}{required ? <span aria-hidden="true" className="text-cognac">*</span> : hint ? <span className="font-medium normal-case text-stone-600">({hint})</span> : null}
       </label>
       <div className="mt-2">{children}</div>
     </div>

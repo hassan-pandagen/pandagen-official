@@ -302,7 +302,7 @@ export default function GoHighLevelVsWordPressPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 {comparisonRows.map(([row, ghl, wp]) => (
                                     <tr key={row}>
-                                        <td className="p-4 font-semibold">{row}</td>
+                                        <th scope="row" className="row-head p-4 font-semibold">{row}</th>
                                         <td className="p-4">{ghl}</td>
                                         <td className="p-4">{wp}</td>
                                     </tr>
@@ -431,8 +431,7 @@ export default function GoHighLevelVsWordPressPage() {
                     <div data-speakable="true">
                         <BlogText>
                             A HighLevel builder site adds nothing to your HighLevel bill. A WordPress site adds hosting and
-                            whatever paid themes or plugins you choose. HighLevel&apos;s WordPress hosting starts at{" "}
-                            {ghlWordPressHosting.value} ($9 a month billed annually), and HighLevel says all of its WordPress
+                            whatever paid themes or plugins you choose. HighLevel&apos;s WordPress hosting starts at {ghlWordPressHosting.value} ($9 a month billed annually), and HighLevel says all of its WordPress
                             hosting plans are in addition to a HighLevel plan. Its own worked example: &ldquo;HighLevel Starter ($97/mo) +
                             WordPress Standard ($10/mo) = $107/mo.&rdquo;
                         </BlogText>
@@ -448,27 +447,27 @@ export default function GoHighLevelVsWordPressPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
-                                    <td className="p-4 font-semibold">HighLevel plan</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">HighLevel plan</th>
                                     <td className="p-4">Starter {ghlStarter.value}, Unlimited {ghlUnlimited.value}, Founder {ghlAgencyPro.value}</td>
                                     <td className="p-4">The same plan. The CRM doesn&apos;t change</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Website software</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Website software</th>
                                     <td className="p-4">Included in every plan</td>
                                     <td className="p-4">WordPress is free under the GPLv2 (or later) license</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Hosting</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Hosting</th>
                                     <td className="p-4">Included</td>
                                     <td className="p-4">HighLevel WordPress hosting from {ghlWordPressHosting.value} (an optional add-on billed on top of a HighLevel plan), or any other host</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Themes and plugins</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Themes and plugins</th>
                                     <td className="p-4">Not applicable</td>
                                     <td className="p-4">WordPress.org lists {wpPlugins.value} free plugins. Paid licences vary</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Upkeep</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Upkeep</th>
                                     <td className="p-4">Your time editing pages</td>
                                     <td className="p-4">Plugin updates, backups, security and fixes, done by you or paid for</td>
                                 </tr>
@@ -487,8 +486,7 @@ export default function GoHighLevelVsWordPressPage() {
                     <BlogHeader id="hosting">What do you get with HighLevel WordPress hosting?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            HighLevel WordPress hosting is an add-on for HighLevel customers, from{" "}
-                            {ghlWordPressHosting.value}. HighLevel&apos;s hosting article lists, for every
+                            HighLevel WordPress hosting is an add-on for HighLevel customers, from {ghlWordPressHosting.value}. HighLevel&apos;s hosting article lists, for every
                             plan, Cloudflare Enterprise CDN, daily backups with one-click restore kept for up to the last 30
                             days, a staging environment and a 24/7 support channel, and the LeadConnector plugin comes
                             installed and connected.

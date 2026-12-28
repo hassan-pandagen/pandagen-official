@@ -12,6 +12,7 @@ import { pricingFaqs } from "@/data/pricing-faqs";
 import { CLIENT_REVIEWS } from "@/data/reviews";
 import s from "@/components/redesign/CommercialPreview.module.css";
 import v from "./PricingPreview.module.css";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 
 function fact(label: string) {
@@ -97,9 +98,9 @@ export function PricingPreview() {
     <section id="find-your-fit" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
       <FadeIn className={s.sectionHead}><div><h2 className={s.heading}>What are you building?</h2></div><p>You do not need to know your page count yet. Start with the kind of work; we will identify the closest published scope after seeing what the site needs to do. Only need one job on your current site? See the <a href="#smaller-jobs" className="underline underline-offset-4">smaller jobs</a>.</p></FadeIn>
       <div className={v.pathGrid}>
-        <FadeIn delay={1}><a href="#starter" className={v.pathCard}><div><span className={s.eyebrow}>A first or smaller site</span><strong>A focused website.</strong><p>Core pages, and a blog if you want one, with an editor for your words and images. New, or moved from your old site.</p></div><span>Explore Starter ↗</span></a></FadeIn>
-        <FadeIn delay={2}><a href="#growth" className={v.pathCard}><div><span className={s.eyebrow}>A fuller website</span><strong>More to connect.</strong><p>More pages and content, with a tailored editor. New, or moved from your old site.</p></div><span>Explore Growth ↗</span></a></FadeIn>
-        <FadeIn delay={3}><a href="#scale" className={v.pathCard}><div><span className={s.eyebrow}>Commerce or complexity</span><strong>A bigger system.</strong><p>More than 500 products, subscriptions, multiple languages or custom logic.</p></div><span>Explore Scale ↗</span></a></FadeIn>
+        <FadeIn delay={1}><a href="#starter" className={v.pathCard}><div><span className={s.eyebrow}>A first or smaller site</span><strong>A focused website.</strong><p>Core pages, and a blog if you want one, with an editor for your words and images. New, or moved from your old site.</p></div><span><ArrowLabel>Explore Starter</ArrowLabel></span></a></FadeIn>
+        <FadeIn delay={2}><a href="#growth" className={v.pathCard}><div><span className={s.eyebrow}>A fuller website</span><strong>More to connect.</strong><p>More pages and content, with a tailored editor. New, or moved from your old site.</p></div><span><ArrowLabel>Explore Growth</ArrowLabel></span></a></FadeIn>
+        <FadeIn delay={3}><a href="#scale" className={v.pathCard}><div><span className={s.eyebrow}>Commerce or complexity</span><strong>A bigger system.</strong><p>More than 500 products, subscriptions, multiple languages or custom logic.</p></div><span><ArrowLabel>Explore Scale</ArrowLabel></span></a></FadeIn>
       </div>
     </div></section>
 
@@ -118,11 +119,11 @@ export function PricingPreview() {
           21 Nov 2026, Imran's decisions: from $10,000. */}
       <FadeIn className={`${s.tier} ${v.tierAnchor} ${v.systemCard}`} id="systems" style={{ marginTop: 28, padding: "28px 24px" }}>
         <div><span className={s.tag}>Custom workflows and portals</span><h3 className={s.tierName}>Website + operations system</h3></div>
-        <div><p className={s.tierBody}>{systemOffer.replace(`From ${systemPrice}. `, "")} Pay 30 / 40 / 30, with the last 30% after a live booking test.</p><p className={s.tierBody} style={{ marginTop: 14 }}><strong>Only need a CRM or a portal?</strong> {fact("CRM or portal on its own")}</p><p className={s.tierMeta}><Link href="/work/a-step-above-medical" className={s.textLink}>See the training system we built ↗</Link></p></div>
+        <div><p className={s.tierBody}>{systemOffer.replace(`From ${systemPrice}. `, "")} Pay 30 / 40 / 30, with the last 30% after a live booking test.</p><p className={s.tierBody} style={{ marginTop: 14 }}><strong>Only need a CRM or a portal?</strong>{` ${fact("CRM or portal on its own")}`}</p><p className={s.tierMeta}><Link href="/work/a-step-above-medical" className={s.textLink}><ArrowLabel>See the training system we built</ArrowLabel></Link></p></div>
         <div><p className={s.tierPrice}><PriceAmount value={systemPrice} /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p><CalModalButton fallbackHref={CAL_BOOKING_URL} className={s.button}>Book a workflow call</CalModalButton></div>
       </FadeIn>
-      <p style={{ maxWidth: 760, marginTop: 28, fontSize: 15, lineHeight: 1.65, color: "#5E5B55" }}>{fact("Above that range")} Delivery ranges overlap; the accepted written terms set your project&apos;s dates, and <Link href="/blog/how-long-does-a-custom-website-take" className={s.textLink}>our timeline guide</Link> shows what moves them. {fact("Payment structure")} <Link href="/services/wordpress" className={s.textLink}>Explore WordPress website builds ↗</Link></p>
-      <div className={s.rail}><a href="#quote">How quotes work ↓</a><a href="#questions" className={s.questionJump}>Common questions ↓</a><Link href="/services/wordpress-migration">WordPress migration example ↗</Link></div>
+      <p style={{ maxWidth: 760, marginTop: 28, fontSize: 15, lineHeight: 1.65, color: "#5E5B55" }}>{fact("Above that range")} Delivery ranges overlap; the accepted written terms set your project&apos;s dates, and <Link href="/blog/how-long-does-a-custom-website-take" className={s.textLink}>our timeline guide</Link> shows what moves them. {fact("Payment structure")} <Link href="/services/wordpress" className={s.textLink}><ArrowLabel>Explore WordPress website builds</ArrowLabel></Link></p>
+      <div className={s.rail}><a href="#quote"><ArrowLabel arrow="↓">How quotes work</ArrowLabel></a><a href="#questions" className={s.questionJump}><ArrowLabel arrow="↓">Common questions</ArrowLabel></a><Link href="/services/wordpress-migration"><ArrowLabel>WordPress migration example</ArrowLabel></Link></div>
       <div id="smaller-jobs" className={v.jobsHead}><h2>Smaller jobs on the site you have</h2><p>You don&apos;t need a new website for any of these. Each one gets its price in writing before you pay.</p></div>
       <div className={v.jobs}>{smallJobs.map(job => <article key={job.id} id={job.id} className={v.job}>
         <h3>{job.name}</h3>
@@ -147,13 +148,13 @@ export function PricingPreview() {
     </div></section>
 
     <section className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
-      <FadeIn className={v.caseBand}><div><Image src="/work/emblematic-studio.png" alt="Emblematic Studio product website built by PandaCodeGen" width={1912} height={914} sizes="(min-width: 900px) 54vw, 100vw" className={v.caseImage} /></div><div><p className={s.eyebrow}>A client project / Emblematic Studio</p><blockquote className={v.caseQuote}>“{review.quote}”</blockquote><p className={v.caseAttribution}>{review.name} · <a href={review.href} target="_blank" rel="noopener noreferrer" className={s.textLink}>{review.platform} review ↗</a></p><Link href="/work/emblematic-studio" className={s.textLink}>See the project ↗</Link></div></FadeIn>
+      <FadeIn className={v.caseBand}><div><Image src="/work/emblematic-studio.png" alt="Emblematic Studio product website built by PandaCodeGen" width={1912} height={914} sizes="(min-width: 900px) 54vw, 100vw" className={v.caseImage} /></div><div><p className={s.eyebrow}>A client project / Emblematic Studio</p><blockquote className={v.caseQuote}>“{review.quote}”</blockquote><p className={v.caseAttribution}>{review.name} · <a href={review.href} target="_blank" rel="noopener noreferrer" className={s.textLink}><ArrowLabel>{review.platform} review</ArrowLabel></a></p><Link href="/work/emblematic-studio" className={s.textLink}><ArrowLabel>See the project</ArrowLabel></Link></div></FadeIn>
     </div></section>
 
     <section id="questions" className={s.section} style={{ scrollMarginTop: 110 }}><div className={s.wrap}>
       <div className={s.sectionHead}><div><h2 className={s.heading}>Pricing questions</h2></div><p>Open a question to read the details behind the starting prices.</p></div>
       <FaqRows faqs={pricingPageFaqs().map(({ q, a }) => ({ question: q, answer: a }))} />
-      <div className={s.heroActions}><QuoteModalButton cta="pricing_preview_close" location="pricing" className={s.button}>Talk to the founders ↗</QuoteModalButton></div>
+      <div className={s.heroActions}><QuoteModalButton cta="pricing_preview_close" location="pricing" className={s.button}><ArrowLabel>Talk to the founders</ArrowLabel></QuoteModalButton></div>
     </div></section>
   </div></PreviewShell>;
 }

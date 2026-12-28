@@ -246,31 +246,31 @@ export default function WordPressAiSecurityRiskPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
-                                    <td className="p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2025-11749" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2025-11749</a></td>
+                                    <th scope="row" className="row-head p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2025-11749" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2025-11749</a></th>
                                     <td className="p-4">3.1.3 and earlier</td>
                                     <td className="p-4">The No-Auth URL setting switched on. It&apos;s off by default</td>
                                     <td className="p-4">Update to 3.1.4 or later, and replace the access token if that setting was ever on</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-8719" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-8719</a></td>
+                                    <th scope="row" className="row-head p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-8719" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-8719</a></th>
                                     <td className="p-4">3.4.9</td>
                                     <td className="p-4">A subscriber login and a valid access token</td>
                                     <td className="p-4">Update to 3.5.0 or later</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-27407" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-27407</a></td>
+                                    <th scope="row" className="row-head p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-27407" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-27407</a></th>
                                     <td className="p-4">3.4.9 and earlier</td>
                                     <td className="p-4">An editor login</td>
                                     <td className="p-4">Update to 3.5.0 or later</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-23802" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-23802</a></td>
+                                    <th scope="row" className="row-head p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-23802" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-23802</a></th>
                                     <td className="p-4">3.3.2 and earlier</td>
                                     <td className="p-4">An editor login</td>
                                     <td className="p-4">Update to 3.3.3 or later</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-0746" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-0746</a></td>
+                                    <th scope="row" className="row-head p-4 font-bold"><a href="https://nvd.nist.gov/vuln/detail/cve-2026-0746" target="_blank" rel="noopener noreferrer" className="font-semibold text-cognac underline decoration-cognac/30 underline-offset-4 hover:decoration-cognac">CVE-2026-0746</a></th>
                                     <td className="p-4">3.3.2 and earlier</td>
                                     <td className="p-4">A basic subscriber login, the plugin&apos;s Public API switched on, and one server setting your host controls (allow_url_fopen)</td>
                                     <td className="p-4">Update to 3.3.3 or later</td>

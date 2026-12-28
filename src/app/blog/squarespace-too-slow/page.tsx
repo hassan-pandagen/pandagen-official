@@ -272,17 +272,11 @@ export default function SquarespaceTooSlowPage() {
                     <BlogHeader>How much does Squarespace page weight cost you?</BlogHeader>
                     <BlogText>
                         Squarespace publishes five specific budgets on its page-size guidance, and they are worth having
-                        in front of you before you start deleting things. In its own words, it says to{" "}
-                        <strong>keep each page on your site to 5 MB or less</strong>, that{" "}
-                        <strong>1 MB is the safest size for cellular connections</strong>, to{" "}
-                        <strong>ensure there are no more than 60 blocks per page</strong>, to{" "}
-                        <strong>keep images below 500 KB with a width of 1500px to 2500px</strong>, and to{" "}
-                        <strong>limit galleries to 50 images each</strong>.
+                        in front of you before you start deleting things. In its own words, it says to <strong>keep each page on your site to 5 MB or less</strong>, that <strong>1 MB is the safest size for cellular connections</strong>, to <strong>ensure there are no more than 60 blocks per page</strong>, to <strong>keep images below 500 KB with a width of 1500px to 2500px</strong>, and to <strong>limit galleries to 50 images each</strong>.
                     </BlogText>
                     <BlogText>
                         Those five are the fastest audit available on this platform because every one of them is
-                        countable without a tool: open the page, count the blocks, check the largest image.{" "}
-                        <strong>They are vendor guidance, not a guarantee of any particular LCP or Lighthouse
+                        countable without a tool: open the page, count the blocks, check the largest image. <strong>They are vendor guidance, not a guarantee of any particular LCP or Lighthouse
                         score</strong>, and a page can sit
                         inside all five and still be slow for a reason further down this list. But a page that breaks
                         them has an explanation before you measure anything, and the 60-block ceiling in particular
@@ -319,7 +313,7 @@ export default function SquarespaceTooSlowPage() {
                                     ["Keep images below 500 KB", "8 of 26 had at least one larger image"],
                                 ].map(([g, n]) => (
                                     <tr key={g}>
-                                        <td className="p-3 border border-stone-300">{g}</td>
+                                        <th scope="row" className="row-head p-3 border border-stone-300 font-normal">{g}</th>
                                         <td className="p-3 border border-stone-300">{n}</td>
                                     </tr>
                                 ))}
@@ -373,9 +367,9 @@ export default function SquarespaceTooSlowPage() {
                                 ["S26", "interior designer", "2.25", "11", "343", "0", "70"],
                                 ].map((r) => (
                                     <tr key={r[0]}>
-                                        {r.map((c, i) => (
-                                            <td key={i} className="p-3 border border-stone-300">{c}</td>
-                                        ))}
+                                        {r.map((c, i) => i === 0
+                                            ? <th key={i} scope="row" className="row-head p-3 border border-stone-300 font-normal">{c}</th>
+                                            : <td key={i} className="p-3 border border-stone-300">{c}</td>)}
                                     </tr>
                                 ))}
                             </tbody>
@@ -473,10 +467,10 @@ export default function SquarespaceTooSlowPage() {
                                 <tr><th className="p-4">Route</th><th className="p-4">State to test</th><th className="p-4">Business guardrail</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Home or landing</td><td className="p-4">Consent, hero, navigation and campaign parameters</td><td className="p-4">Content and analytics remain correct</td></tr>
-                                <tr><td className="p-4 font-bold">Service or product</td><td className="p-4">Gallery, variants, embeds and primary action</td><td className="p-4">Decision content and action work</td></tr>
-                                <tr><td className="p-4 font-bold">Blog or portfolio</td><td className="p-4">Long content, media and related navigation</td><td className="p-4">Crawlability and internal links remain intact</td></tr>
-                                <tr><td className="p-4 font-bold">Form or checkout</td><td className="p-4">Validation, payment, confirmation and tracking</td><td className="p-4">No lost lead, order or duplicate event</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Home or landing</th><td className="p-4">Consent, hero, navigation and campaign parameters</td><td className="p-4">Content and analytics remain correct</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Service or product</th><td className="p-4">Gallery, variants, embeds and primary action</td><td className="p-4">Decision content and action work</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Blog or portfolio</th><td className="p-4">Long content, media and related navigation</td><td className="p-4">Crawlability and internal links remain intact</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Form or checkout</th><td className="p-4">Validation, payment, confirmation and tracking</td><td className="p-4">No lost lead, order or duplicate event</td></tr>
                             </tbody>
                         </table>
                     </div>

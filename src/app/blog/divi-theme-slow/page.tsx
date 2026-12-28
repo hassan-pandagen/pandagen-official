@@ -250,13 +250,13 @@ export default function DiviThemeSlowPage() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Dynamic Module Framework</td><td className="p-4">Loads code only for the modules a page uses.</td><td className="p-4">Open a page from each template and check every module still shows.</td></tr>
-                                <tr><td className="p-4 font-bold">Dynamic CSS and Dynamic Icons</td><td className="p-4">Sends only the styles and icons the page needs.</td><td className="p-4">Look for missing icons and unstyled sections, on pages built with third-party modules first.</td></tr>
-                                <tr><td className="p-4 font-bold">Critical CSS and Critical Threshold Height</td><td className="p-4">Loads the styles for the top of the page first and the rest later. Elegant Themes&apos; Divi 5 launch guide suggests Medium as a starting threshold.</td><td className="p-4">Reload on a phone and watch for a flash of unstyled content below the first screen.</td></tr>
-                                <tr><td className="p-4 font-bold">Defer jQuery and jQuery Migrate</td><td className="p-4">Stops these scripts from holding up the first paint.</td><td className="p-4">Elegant Themes says to test forms, menus, sliders, pop-ups and third-party tools after any deferral.</td></tr>
-                                <tr><td className="p-4 font-bold">Defer Gutenberg Block CSS</td><td className="p-4">Delays the WordPress block styles a Divi page rarely needs at first.</td><td className="p-4">Check blog posts and any page that mixes blocks with Divi.</td></tr>
-                                <tr><td className="p-4 font-bold">Static CSS File Generation (Divi 4)</td><td className="p-4">Saves each page&apos;s styles as a file. In Divi 4 it sits at Theme Options &gt; Builder &gt; Advanced, not in the Performance tab.</td><td className="p-4">Clear it after design changes, or visitors see old styles.</td></tr>
-                                <tr><td className="p-4 font-bold">Clear CSS Cache (Divi 5)</td><td className="p-4">A button at the top right of Theme Options that makes Divi 5 rebuild its saved styles.</td><td className="p-4">Use it after updates and after changing any setting above.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Dynamic Module Framework</th><td className="p-4">Loads code only for the modules a page uses.</td><td className="p-4">Open a page from each template and check every module still shows.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Dynamic CSS and Dynamic Icons</th><td className="p-4">Sends only the styles and icons the page needs.</td><td className="p-4">Look for missing icons and unstyled sections, on pages built with third-party modules first.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Critical CSS and Critical Threshold Height</th><td className="p-4">Loads the styles for the top of the page first and the rest later. Elegant Themes&apos; Divi 5 launch guide suggests Medium as a starting threshold.</td><td className="p-4">Reload on a phone and watch for a flash of unstyled content below the first screen.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Defer jQuery and jQuery Migrate</th><td className="p-4">Stops these scripts from holding up the first paint.</td><td className="p-4">Elegant Themes says to test forms, menus, sliders, pop-ups and third-party tools after any deferral.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Defer Gutenberg Block CSS</th><td className="p-4">Delays the WordPress block styles a Divi page rarely needs at first.</td><td className="p-4">Check blog posts and any page that mixes blocks with Divi.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Static CSS File Generation (Divi 4)</th><td className="p-4">Saves each page&apos;s styles as a file. In Divi 4 it sits at Theme Options &gt; Builder &gt; Advanced, not in the Performance tab.</td><td className="p-4">Clear it after design changes, or visitors see old styles.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Clear CSS Cache (Divi 5)</th><td className="p-4">A button at the top right of Theme Options that makes Divi 5 rebuild its saved styles.</td><td className="p-4">Use it after updates and after changing any setting above.</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -275,8 +275,7 @@ export default function DiviThemeSlowPage() {
                         speed. So a site can be on Divi 5 and still behave like Divi 4 on its most complex pages.
                     </BlogText>
                     <BlogText>
-                        There&apos;s a trap in a lot of Divi speed advice: it tells you to enable{" "}
-                        <strong>Static CSS File Generation</strong>. That setting belongs to <strong>Divi 4</strong>,
+                        There&apos;s a trap in a lot of Divi speed advice: it tells you to enable <strong>Static CSS File Generation</strong>. That setting belongs to <strong>Divi 4</strong>,
                         under Theme Options &gt; Builder &gt; Advanced. Elegant Themes&apos; <a href="https://help.elegantthemes.com/en/articles/12958885-divi-5-theme-options" target="_blank" rel="noopener noreferrer" className={sourceLinkClass}>Divi 5 Theme Options page</a>{" "}
                         describes the Performance tab as dynamic CSS, dynamic icons, critical CSS and deferring
                         scripts, and doesn&apos;t mention Static CSS File Generation. If you&apos;re on Divi 5 and
@@ -399,12 +398,12 @@ export default function DiviThemeSlowPage() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Slow server response</td><td className="p-4">Server and cache</td><td className="p-4">Check caching and hosting on a logged-out page before changing anything in the theme. A faster host helps only when this row fails.</td></tr>
-                                <tr><td className="p-4 font-bold">LCP element is an image</td><td className="p-4">Images</td><td className="p-4">Resize it for the size it shows at, give it dimensions, and don&apos;t let it load late.</td></tr>
-                                <tr><td className="p-4 font-bold">High Total Blocking Time, or slow INP in field data</td><td className="p-4">Scripts</td><td className="p-4">Check the deferral settings in the Performance tab, then delay or remove heavy third-party tags.</td></tr>
-                                <tr><td className="p-4 font-bold">Render-blocking or unused CSS</td><td className="p-4">Divi styling</td><td className="p-4">Turn on Dynamic CSS and Critical CSS in the Performance tab, then retest.</td></tr>
-                                <tr><td className="p-4 font-bold">CLS above 0.1</td><td className="p-4">Dimensions</td><td className="p-4">Give images and embeds dimensions, hold space for banners, and check fonts that arrive late.</td></tr>
-                                <tr><td className="p-4 font-bold">Slow pages after a Divi 5 upgrade</td><td className="p-4">Unsupported modules</td><td className="p-4">List the pages with a module Divi 5 doesn&apos;t support. Those pages load the Divi 4 framework.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Slow server response</th><td className="p-4">Server and cache</td><td className="p-4">Check caching and hosting on a logged-out page before changing anything in the theme. A faster host helps only when this row fails.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">LCP element is an image</th><td className="p-4">Images</td><td className="p-4">Resize it for the size it shows at, give it dimensions, and don&apos;t let it load late.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">High Total Blocking Time, or slow INP in field data</th><td className="p-4">Scripts</td><td className="p-4">Check the deferral settings in the Performance tab, then delay or remove heavy third-party tags.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Render-blocking or unused CSS</th><td className="p-4">Divi styling</td><td className="p-4">Turn on Dynamic CSS and Critical CSS in the Performance tab, then retest.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">CLS above 0.1</th><td className="p-4">Dimensions</td><td className="p-4">Give images and embeds dimensions, hold space for banners, and check fonts that arrive late.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Slow pages after a Divi 5 upgrade</th><td className="p-4">Unsupported modules</td><td className="p-4">List the pages with a module Divi 5 doesn&apos;t support. Those pages load the Divi 4 framework.</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -436,14 +435,14 @@ export default function DiviThemeSlowPage() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Divi version</td><td className="p-4">32 on Divi 4, 4 on Divi 5, 1 not readable</td></tr>
-                                <tr><td className="p-4 font-bold">Lab LCP within 2.5 seconds</td><td className="p-4">5 of 37. The median was about 5.0 seconds on a simulated slow phone, which is slower than most real visits.</td></tr>
-                                <tr><td className="p-4 font-bold">CLS at 0.1 or lower</td><td className="p-4">17 of 37. Eleven were above 0.25.</td></tr>
-                                <tr><td className="p-4 font-bold">Total Blocking Time at 200 ms or lower</td><td className="p-4">17 of 37</td></tr>
-                                <tr><td className="p-4 font-bold">Image savings flagged</td><td className="p-4">100 KiB or more on 22 of 37, and 500 KiB or more on 8</td></tr>
-                                <tr><td className="p-4 font-bold">LCP element</td><td className="p-4">An image on 13 (3 of them background images), text or another element on 24</td></tr>
-                                <tr><td className="p-4 font-bold">Page weight</td><td className="p-4">Median about 2.6 MB</td></tr>
-                                <tr><td className="p-4 font-bold">Performance score</td><td className="p-4">Median 55. Six scored 90 or higher and 13 scored under 50.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Divi version</th><td className="p-4">32 on Divi 4, 4 on Divi 5, 1 not readable</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Lab LCP within 2.5 seconds</th><td className="p-4">5 of 37. The median was about 5.0 seconds on a simulated slow phone, which is slower than most real visits.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">CLS at 0.1 or lower</th><td className="p-4">17 of 37. Eleven were above 0.25.</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Total Blocking Time at 200 ms or lower</th><td className="p-4">17 of 37</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Image savings flagged</th><td className="p-4">100 KiB or more on 22 of 37, and 500 KiB or more on 8</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">LCP element</th><td className="p-4">An image on 13 (3 of them background images), text or another element on 24</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Page weight</th><td className="p-4">Median about 2.6 MB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Performance score</th><td className="p-4">Median 55. Six scored 90 or higher and 13 scored under 50.</td></tr>
                             </tbody>
                         </table>
                     </div>

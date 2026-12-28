@@ -170,8 +170,7 @@ export default function AiBuiltWebsiteChecklistPage() {
                         <ClipboardCheck className="w-3 h-3" aria-hidden="true" /> Guide
                     </div>
                     <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-5">
-                        AI-Built Website Checklist:{" "}
-                        <span className="font-serif italic text-cognac">8 Checks Before Launch</span>
+                        AI-Built Website Checklist: <span className="font-serif italic text-cognac">8 Checks Before Launch</span>
                     </h1>
 <p className="mt-5 text-base leading-7"><Link href="/free-audit" className="underline underline-offset-4">Start the automated checks with our free website audit, then complete the manual launch tests below.</Link></p>
                     <p className="text-lg text-stone-600 leading-relaxed mb-4" data-speakable="true">

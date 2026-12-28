@@ -94,12 +94,12 @@ export default function QuoteCheck({ markets, ownPricing }: { markets: Market[];
             <dl className="mt-3 grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
               <div>
                 <dt className="text-stone-600">{m.entryLabel}</dt>
-                <dd className="text-base font-semibold">{range(m.entry)} <span className="font-normal text-stone-600">(typical price {usd(m.entry.median)})</span></dd>
+                <dd className="text-base font-semibold">{`${range(m.entry)} `}<span className="font-normal text-stone-600">(typical price {usd(m.entry.median)})</span></dd>
               </div>
               {m.top && (
                 <div>
                   <dt className="text-stone-600">{m.topLabel}</dt>
-                  <dd className="text-base font-semibold">{range(m.top)} <span className="font-normal text-stone-600">(typical price {usd(m.top.median)})</span></dd>
+                  <dd className="text-base font-semibold">{`${range(m.top)} `}<span className="font-normal text-stone-600">(typical price {usd(m.top.median)})</span></dd>
                 </div>
               )}
             </dl>

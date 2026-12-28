@@ -241,8 +241,7 @@ export default function WhyCompetitorOutranksYouPage() {
 
                     <h3 id="technical" className="mb-4 mt-8 text-2xl font-bold text-charcoal">3. Crawl, index and rendered-output health</h3>
                     <BlogText>
-                        Work from the rendered output, not the editor view. Where the site is a JavaScript app, our{" "}
-                        guide to{" "}
+                        Work from the rendered output, not the editor view. Where the site is a JavaScript app, our guide to{" "}
                         <Link href="/blog/lovable-site-not-showing-on-google" className="text-cognac hover:underline">
                             why an AI-built site may not show on Google
                         </Link>{" "}
@@ -349,13 +348,13 @@ export default function WhyCompetitorOutranksYouPage() {
                                 <tr><th className="p-3">Gap</th><th className="p-3">The sign</th><th className="p-3">The fix</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-3 font-bold">Intent</td><td className="p-3">You rank with an article where the results show prices, comparisons or booking pages</td><td className="p-3">Build the kind of page the search is asking for</td></tr>
-                                <tr><td className="p-3 font-bold">Content</td><td className="p-3">Your page says what everyone says</td><td className="p-3">Add what only you know: prices, process, results, examples</td></tr>
-                                <tr><td className="p-3 font-bold">Crawl and indexing</td><td className="p-3">The page is missing from Google or keeps dropping out</td><td className="p-3">Fix status codes, canonicals, rendering and duplicates first</td></tr>
-                                <tr><td className="p-3 font-bold">Internal links</td><td className="p-3">Few of your own pages link to it</td><td className="p-3">Link it from service pages and related posts with clear anchor text</td></tr>
-                                <tr><td className="p-3 font-bold">Reputation</td><td className="p-3">Fewer reviews, mentions and accurate listings</td><td className="p-3">Ask real customers for reviews and fix listings; never buy links</td></tr>
-                                <tr><td className="p-3 font-bold">Page experience</td><td className="p-3">Slow, jumpy or hard to use on a phone</td><td className="p-3">Fix the pages that lose visitors, starting with bookings or orders</td></tr>
-                                <tr><td className="p-3 font-bold">Market change</td><td className="p-3">Everyone in the search moved, or tracking changed</td><td className="p-3">Check demand, Google updates and your tracking before editing</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-bold">Intent</th><td className="p-3">You rank with an article where the results show prices, comparisons or booking pages</td><td className="p-3">Build the kind of page the search is asking for</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-bold">Content</th><td className="p-3">Your page says what everyone says</td><td className="p-3">Add what only you know: prices, process, results, examples</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-bold">Crawl and indexing</th><td className="p-3">The page is missing from Google or keeps dropping out</td><td className="p-3">Fix status codes, canonicals, rendering and duplicates first</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-bold">Internal links</th><td className="p-3">Few of your own pages link to it</td><td className="p-3">Link it from service pages and related posts with clear anchor text</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-bold">Reputation</th><td className="p-3">Fewer reviews, mentions and accurate listings</td><td className="p-3">Ask real customers for reviews and fix listings; never buy links</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-bold">Page experience</th><td className="p-3">Slow, jumpy or hard to use on a phone</td><td className="p-3">Fix the pages that lose visitors, starting with bookings or orders</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-bold">Market change</th><td className="p-3">Everyone in the search moved, or tracking changed</td><td className="p-3">Check demand, Google updates and your tracking before editing</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -368,9 +367,7 @@ export default function WhyCompetitorOutranksYouPage() {
                             weight for them.
                         </BlogText>
                         <BlogText>
-                            What won&apos;t explain it is the number most tools show you:{" "}
-                            <strong>&quot;Domain Authority&quot; is a third-party estimate, not a Google metric.</strong>{" "}
-                            Google has said repeatedly that it does not use domain authority. Its ranking systems guide
+                            What won&apos;t explain it is the number most tools show you: <strong>&quot;Domain Authority&quot; is a third-party estimate, not a Google metric.</strong> Google has said repeatedly that it does not use domain authority. Its ranking systems guide
                             says they are designed to work at the level of individual pages, though site-wide signals
                             and classifiers also contribute.
                         </BlogText>
@@ -504,7 +501,7 @@ export default function WhyCompetitorOutranksYouPage() {
                                 <tr><th className="p-3">Date</th><th className="p-3">Tool</th><th className="p-3">Question</th><th className="p-3">Brands named</th><th className="p-3">Sources cited</th><th className="p-3">You mentioned?</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-3">The day of the run</td><td className="p-3">The tool and whether you were logged out</td><td className="p-3">The exact wording, unchanged between runs</td><td className="p-3">Every brand in the answer, in order</td><td className="p-3">Every page the answer links or names</td><td className="p-3">Yes or no</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">The day of the run</th><td className="p-3">The tool and whether you were logged out</td><td className="p-3">The exact wording, unchanged between runs</td><td className="p-3">Every brand in the answer, in order</td><td className="p-3">Every page the answer links or names</td><td className="p-3">Yes or no</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -579,9 +576,7 @@ export default function WhyCompetitorOutranksYouPage() {
                     </BlogText>
                     <BlogText data-speakable="true">{ASAM_SEARCH_EVIDENCE.summary}</BlogText>
                     <BlogText>
-                        The bookings are a separate measurement from the search screenshots, and we keep them apart.{" "}
-                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult}{" "}
-                        {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote} So the website isn&apos;t the only
+                        The bookings are a separate measurement from the search screenshots, and we keep them apart. {`${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.firstMonthResult} ${MIGRATION_PROJECT_DETAILS.aStepAboveMedical.adBudgetNote}`} So the website isn&apos;t the only
                         cause. The full project, including
                         how its ads were fixed, is in the{" "}
                         <Link href="/work/a-step-above-medical" className="text-cognac hover:underline">

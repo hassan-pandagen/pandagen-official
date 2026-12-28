@@ -47,7 +47,7 @@ export default function NotFound() {
     </main>
     <footer className={styles.footer}><div className={styles.footerInner}>
       <Link href="/" className={styles.brand}>PandaCodeGen.</Link>
-      <p className={styles.legal}>© {new Date().getFullYear()} {legalName}</p>
+      <p className={styles.legal}>{`© ${new Date().getFullYear()} ${legalName}`}</p>
       <div className={styles.footerLinks}><Link href="/contact">Contact</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div>
     </div></footer>
   </div></PreviewShell>;

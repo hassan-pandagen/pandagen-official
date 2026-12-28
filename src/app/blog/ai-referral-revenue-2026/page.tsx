@@ -128,15 +128,10 @@ export default function AiReferralRevenuePage() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Research</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            ChatGPT out-earned our Google Ads by{" "}
-                            <span className="italic text-cognac">{chatgptVsGoogleAds}x</span>, March to August 2026
+                            ChatGPT out-earned our Google Ads by <span className="italic text-cognac">{chatgptVsGoogleAds}x</span>, March to August 2026
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Yes, they did for one store our co-founder owns. Over {window_.label}, it recorded{" "}
-                            {usd(chatgpt.revenueUsd)} from ChatGPT and {usd(googleAds.revenueUsd)} from Google Ads, but only{" "}
-                            {googleAds.orders} orders came from the ads. All AI assistants together brought {aiOrders} orders worth{" "}
-                            {usd(aiRevenue)}, or {aiShareOfAll} of revenue. Normal (unpaid) Google search earned far more, at{" "}
-                            {usd(row("Google").revenueUsd)}. This is one store in one trade, so check your own orders before you act.
+                            Yes, they did for one store our co-founder owns. Over {window_.label}, it recorded {usd(chatgpt.revenueUsd)} from ChatGPT and {usd(googleAds.revenueUsd)} from Google Ads, but only {googleAds.orders} orders came from the ads. All AI assistants together brought {aiOrders} orders worth {usd(aiRevenue)}, or {aiShareOfAll} of revenue. Normal (unpaid) Google search earned far more, at {usd(row("Google").revenueUsd)}. This is one store in one trade, so check your own orders before you act.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
                             {provenance.business} is {provenance.relationship.charAt(0).toLowerCase()}
@@ -165,8 +160,7 @@ export default function AiReferralRevenuePage() {
 
                     <BlogHeader>Revenue by source, {window_.label}</BlogHeader>
                     <BlogText>
-                        Normal Google search brought {usd(row("Google").revenueUsd)} from {row("Google").orders} orders. All AI assistants brought{" "}
-                        {usd(aiRevenue)} from {aiOrders} orders. Revenue here means sales before costs, not profit. The table shows the ten largest sources, with the rest added up in one row.
+                        Normal Google search brought {usd(row("Google").revenueUsd)} from {row("Google").orders} orders. All AI assistants brought {usd(aiRevenue)} from {aiOrders} orders. Revenue here means sales before costs, not profit. The table shows the ten largest sources, with the rest added up in one row.
                     </BlogText>
                     <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: revenue by source">
                         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
@@ -226,8 +220,7 @@ export default function AiReferralRevenuePage() {
                         <BlogHighlight>
                             From {monthly.averageLabel}, {provenance.business} averaged {usd(monthlyAiAverage)} a month in
                             revenue from orders that started with AI assistants.
-                        </BlogHighlight>{" "}
-                        Individual months ranged from {usd(monthlyAiRange.low)} to {usd(monthlyAiRange.high)}. There was no
+                        </BlogHighlight> Individual months ranged from {usd(monthlyAiRange.low)} to {usd(monthlyAiRange.high)}. There was no
                         advertising spend on those AI referrals; the website, content and maintenance work behind them still
                         took investment. Each order&apos;s source comes from the same two inputs as above: the site the visitor came from, and
                         the customer&apos;s answer to &ldquo;How did you find us?&rdquo;.
@@ -260,9 +253,7 @@ export default function AiReferralRevenuePage() {
                     <BlogText>
                         These rows were read from the store&apos;s portal on {monthly.recordedOnLabel}, one calendar month at a
                         time. An order counts under the source recorded on that order, so a returning customer who came
-                        back through an AI assistant counts as AI for that order. For the study dates, this later reading gives{" "}
-                        {usd(monthly.repullOfStudyWindow.aiRevenueUsd)} from AI, against the {usd(aiRevenue)} read on {studyReadOnLabel}{" "}
-                        and used above, because some orders&apos; recorded source was corrected in between. September is also $2,950
+                        back through an AI assistant counts as AI for that order. For the study dates, this later reading gives {usd(monthly.repullOfStudyWindow.aiRevenueUsd)} from AI, against the {usd(aiRevenue)} read on {studyReadOnLabel} and used above, because some orders&apos; recorded source was corrected in between. September is also $2,950
                         lower than when we read it on 27 October, after two order amounts were corrected and one order was refunded.
                     </BlogText>
                     <BlogText>
@@ -299,9 +290,7 @@ export default function AiReferralRevenuePage() {
                         </table>
                     </div>
                     <BlogText>
-                        The average order across the whole store is {usd(siteAov)}. ChatGPT sits below that at{" "}
-                        {usd(aov("ChatGPT"))}, so its orders are smaller on average.{" "}
-                        The other five have four orders or fewer each, which is too few to compare.
+                        The average order across the whole store is {usd(siteAov)}. ChatGPT sits below that at {usd(aov("ChatGPT"))}, so its orders are smaller on average. The other five have four orders or fewer each, which is too few to compare.
                     </BlogText>
 
 
@@ -362,8 +351,7 @@ export default function AiReferralRevenuePage() {
 
                     <BlogHeader>Method</BlogHeader>
                     <BlogText>
-                        Source: {provenance.system}. Attribution: {provenance.method} Window: {window_.label}, read on{" "}
-                        {window_.verifiedAt}. Relationship: {provenance.relationship}
+                        Source: {provenance.system}. Attribution: {provenance.method} Window: {window_.label}, read on {window_.verifiedAt}. Relationship: {provenance.relationship}
                     </BlogText>
                     <TopicUpLink postId={postId} />
                     <RelatedPosts currentPostId={postId} />

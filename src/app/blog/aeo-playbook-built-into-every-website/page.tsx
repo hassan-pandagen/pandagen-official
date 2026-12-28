@@ -159,8 +159,7 @@ export default function AEOPlaybookPage() {
                             <Zap className="w-3 h-3" /> AEO
                         </div>
                         <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-4">
-                            AEO Playbook: Build Eligibility for{" "}
-                            <span className="font-serif italic text-cognac">AI Search and Citations</span>
+                            AEO Playbook: Build Eligibility for <span className="font-serif italic text-cognac">AI Search and Citations</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
                             An AEO playbook is the set of jobs that make your website easy for ChatGPT, Perplexity, Copilot and Google&apos;s AI Overviews and AI Mode to read, understand and quote. AEO stands for answer engine optimization. Ours has eleven steps. You can do most of the writing yourself, but the first two need your developer. They improve your chances, but nobody can guarantee an AI tool will mention you.

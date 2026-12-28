@@ -183,8 +183,7 @@ export default function CookiesPage() {
               </p>
               <p className="mt-4">
                 <strong>First-page source.</strong> When you first open a page, the site saves a
-                short note in your browser&apos;s session storage under the name{" "}
-                <code>pcg_first_touch_source</code>. It holds where you came from (a campaign tag in
+                short note in your browser&apos;s session storage under the name <code>pcg_first_touch_source</code>. It holds where you came from (a campaign tag in
                 the link, the referring site or search engine, or &ldquo;Direct&rdquo;), the kind of
                 source (for example search, social or an AI assistant), the address of that first
                 page, and the time you arrived. Session storage is deleted when you close the tab
@@ -245,7 +244,7 @@ export default function CookiesPage() {
                   <tbody className="divide-y divide-stone-200">
                     {rows.map((row) => (
                       <tr key={row.service}>
-                        <td className="px-4 py-3 font-medium text-charcoal">{row.service}</td>
+                        <th scope="row" className="row-head px-4 py-3 font-medium text-charcoal">{row.service}</th>
                         <td className="px-4 py-3">{row.category}</td>
                         <td className="px-4 py-3">{row.examples}</td>
                         <td className="px-4 py-3">{row.duration}</td>

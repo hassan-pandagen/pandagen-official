@@ -13,8 +13,8 @@ export default function ClientReviewEvidence() {
             <figcaption className="mt-3 text-sm leading-relaxed text-stone-700">
               <span className="font-semibold">{review.name}</span>{' · '}
               <a href={review.href} className="text-cognac underline underline-offset-4">{review.platform}, {review.date}</a>{' · '}
-              <Link href={review.caseStudy!} className="text-cognac underline underline-offset-4">View the project</Link>
-              {review.websiteUrl && <>{' · '}<a href={review.websiteUrl} className="text-cognac underline underline-offset-4">Client website</a></>}
+              <Link href={review.caseStudy!} className="text-cognac underline underline-offset-4">View the project<span className="sr-only">{` for ${review.name}`}</span></Link>
+              {review.websiteUrl && <>{' · '}<a href={review.websiteUrl} className="text-cognac underline underline-offset-4">Client website<span className="sr-only">{` of ${review.name}`}</span></a></>}
             </figcaption>
             {review.outcomes && <p className="mt-3 text-sm leading-relaxed text-stone-700">{review.outcomes}</p>}
           </figure>

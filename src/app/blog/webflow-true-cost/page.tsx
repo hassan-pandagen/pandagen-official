@@ -179,9 +179,7 @@ export default function WebflowTrueCostPage() {
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Webflow pricing and running costs</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl"><HeadingEmphasis text={"How much does Webflow cost in 2026?"} /></h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
-                            Webflow&apos;s Basic plan costs {spec("webflow-basic-price").value} and Premium, which adds the CMS, costs{" "}
-                            {spec("webflow-premium-price").value}, both billed yearly; paying monthly, they&apos;re{" "}
-                            {spec("webflow-basic-monthly-price").value.replace(" a month", "")} and {spec("webflow-premium-monthly-price").value}. A store
+                            Webflow&apos;s Basic plan costs {spec("webflow-basic-price").value} and Premium, which adds the CMS, costs {spec("webflow-premium-price").value}, both billed yearly; paying monthly, they&apos;re {spec("webflow-basic-monthly-price").value.replace(" a month", "")} and {spec("webflow-premium-monthly-price").value}. A store
                             needs an Ecommerce plan, from $29 a month billed yearly. Having the site built usually costs more
                             than the plan: in Webflow&apos;s own partner directory on December 5, 2026, the median listed
                             starting price for a project was {money(PARTNERS.summary.all.median)}. The{" "}
@@ -260,11 +258,9 @@ export default function WebflowTrueCostPage() {
                     <BlogHeader id="build-cost">How much does it cost to have a Webflow website built?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Half of Webflow&apos;s Certified Partners list a starting price between {money(PARTNERS.summary.all.q1)} and{" "}
-                            {money(PARTNERS.summary.all.q3)} for a project, and the median is {money(PARTNERS.summary.all.median)}.
+                            Half of Webflow&apos;s Certified Partners list a starting price between {money(PARTNERS.summary.all.q1)} and {money(PARTNERS.summary.all.q3)} for a project, and the median is {money(PARTNERS.summary.all.median)}.
                             On December 5, 2026 we read all {PARTNERS.partners.toLocaleString("en-US")} listings in
-                            Webflow&apos;s <a href="https://webflow.com/certified-partners/browse" className={sourceLinkClass}>Certified Partner directory</a>;{" "}
-                            {PARTNERS.priced.toLocaleString("en-US")} show a &quot;Starting at&quot; price. That price is each
+                            Webflow&apos;s <a href="https://webflow.com/certified-partners/browse" className={sourceLinkClass}>Certified Partner directory</a>; {PARTNERS.priced.toLocaleString("en-US")} show a &quot;Starting at&quot; price. That price is each
                             partner&apos;s self-reported minimum project, so a site with many page templates, a store or
                             integrations will be quoted above it. The count covers Webflow&apos;s own directory only, not every
                             freelancer or agency that builds on Webflow.
@@ -292,11 +288,8 @@ export default function WebflowTrueCostPage() {
                         in our free quote checker.
                     </BlogText>
                     <BlogText>
-                        Webflow agency pricing starts higher than freelancer pricing: a median of {money(PARTNERS.summary.agency.median)}{" "}
-                        against {money(PARTNERS.summary.freelancer.median)}. Partners Webflow labels Enterprise start at a median of{" "}
-                        {money(PARTNERS.summary.enterprise.median)}. Across the directory, {PARTNERS.percentUnder["5000"]}% of partners
-                        list a starting price under $5,000, {PARTNERS.percentUnder["10000"]}% under $10,000 and{" "}
-                        {PARTNERS.percentUnder["20000"]}% under $20,000.
+                        Webflow agency pricing starts higher than freelancer pricing: a median of {money(PARTNERS.summary.agency.median)} against {money(PARTNERS.summary.freelancer.median)}. Partners Webflow labels Enterprise start at a median of {money(PARTNERS.summary.enterprise.median)}. Across the directory, {PARTNERS.percentUnder["5000"]}% of partners
+                        list a starting price under $5,000, {PARTNERS.percentUnder["10000"]}% under $10,000 and {PARTNERS.percentUnder["20000"]}% under $20,000.
                     </BlogText>
                     <BlogText>
                         These are published minimums, not invoices: the directory doesn&apos;t show what clients finally paid.

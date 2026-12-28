@@ -149,7 +149,7 @@ export default function HeroLeadForm({
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <label className="block text-sm font-semibold text-charcoal">
-                  {copy.nameLabel} <span className="text-cognac">*</span>
+                  {copy.nameLabel} <span aria-hidden="true" className="text-cognac">*</span>
                   <input
                     required
                     type="text"
@@ -160,7 +160,7 @@ export default function HeroLeadForm({
                   />
                 </label>
                 <label className="block text-sm font-semibold text-charcoal">
-                  {copy.emailLabel} <span className="text-cognac">*</span>
+                  {copy.emailLabel} <span aria-hidden="true" className="text-cognac">*</span>
                   <input
                     required
                     type="email"
@@ -173,7 +173,7 @@ export default function HeroLeadForm({
               </div>
 
               <label className="block text-sm font-semibold text-charcoal">
-                {copy.detailsLabel}{" "}
+                {`${copy.detailsLabel} `}
                 <span className="font-normal text-stone-500">({copy.urlHint})</span>
                 <textarea
                   name="details"
@@ -185,7 +185,7 @@ export default function HeroLeadForm({
               </label>
 
               <label className="block text-sm font-semibold text-charcoal">
-                {copy.urlLabel}{" "}
+                {`${copy.urlLabel} `}
                 <span className="font-medium normal-case text-stone-500">({copy.urlHint})</span>
                 {/*
                   type="text", not type="url". The browser refuses to submit a

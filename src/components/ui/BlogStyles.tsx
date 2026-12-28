@@ -25,7 +25,7 @@ export function BlogList({ items }: { items: React.ReactNode[] }) {
     <ul className="space-y-3 mb-10">
       {items.map((item, i) => (
         <li key={i} className="flex items-start gap-4 p-4 bg-white border border-stone-200 rounded-xl shadow-card">
-          <div className="mt-1 shrink-0 w-5 h-5 rounded-full bg-charcoal text-white flex items-center justify-center text-[10px] font-bold">✓</div>
+          <div aria-hidden="true" className="mt-1 shrink-0 w-5 h-5 rounded-full bg-charcoal text-white flex items-center justify-center text-[10px] font-bold">✓</div>
           <span className="text-stone-700 leading-relaxed">{item}</span>
         </li>
       ))}
@@ -138,7 +138,7 @@ export function ComparisonGrid({
         <ul className="space-y-2">
           {right.items.map((item, i) => (
             <li key={i} className="flex items-start gap-2 text-sm text-green-900">
-              <span className="text-green-700 mt-0.5 shrink-0">+</span>
+              <span aria-hidden="true" className="text-green-700 mt-0.5 shrink-0">+</span>
               {item}
             </li>
           ))}

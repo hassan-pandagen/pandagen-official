@@ -232,32 +232,32 @@ export default function WebsiteTimelineGuide() {
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Landing page on a site you already have (from {startingPrice('Landing page')})</td>
+                                    <th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Landing page on a site you already have (from {startingPrice('Landing page')})</th>
                                     <td className="border border-stone-300 px-4 py-3">5 business days</td>
                                     <td className="border border-stone-300 px-4 py-3">Your design and words being ready</td>
                                 </tr>
                                 <tr>
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Starter, up to 7 pages (from {startingPrice('Starter')})</td>
+                                    <th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Starter, up to 7 pages (from {startingPrice('Starter')})</th>
                                     <td className="border border-stone-300 px-4 py-3">1 to 2 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Design back and forth</td>
                                 </tr>
                                 <tr className="bg-stone-50">
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Growth, 8 to 20 pages or 51 to 500 products (from {startingPrice('Growth')})</td>
+                                    <th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Growth, 8 to 20 pages or 51 to 500 products (from {startingPrice('Growth')})</th>
                                     <td className="border border-stone-300 px-4 py-3">2 to 4 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Content readiness</td>
                                 </tr>
                                 <tr>
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Scale, more than 20 pages or more than 500 products (from {startingPrice('Scale')})</td>
+                                    <th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Scale, more than 20 pages or more than 500 products (from {startingPrice('Scale')})</th>
                                     <td className="border border-stone-300 px-4 py-3">3 to 6 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Catalog, integrations, content</td>
                                 </tr>
                                 <tr className="bg-stone-50">
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Complex migration</td>
+                                    <th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Complex migration</th>
                                     <td className="border border-stone-300 px-4 py-3">Scoped individually; may exceed 6 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Content volume, redirects</td>
                                 </tr>
                                 <tr>
-                                    <td className="border border-stone-300 px-4 py-3 font-medium">Website with bookings, payments and a portal (from $10,000)</td>
+                                    <th scope="row" className="row-head border border-stone-300 px-4 py-3 font-medium">Website with bookings, payments and a portal (from $10,000)</th>
                                     <td className="border border-stone-300 px-4 py-3">Scoped individually</td>
                                     <td className="border border-stone-300 px-4 py-3">Integrations, payment tests, a live booking test</td>
                                 </tr>
@@ -342,11 +342,11 @@ export default function WebsiteTimelineGuide() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-semibold">Discovery</td><td className="p-4">Approved inventory, risks, requirements and acceptance method</td><td className="p-4">Access and decision owners</td></tr>
-                                <tr><td className="p-4 font-semibold">Content and design</td><td className="p-4">Approved components, routes, states and content</td><td className="p-4">Copy, assets and consolidated review</td></tr>
-                                <tr><td className="p-4 font-semibold">Implementation</td><td className="p-4">Testable release matching the accepted scope</td><td className="p-4">Credentials, vendors and data</td></tr>
-                                <tr><td className="p-4 font-semibold">QA and acceptance</td><td className="p-4">Recorded functional, responsive, accessibility, security and performance results</td><td className="p-4">Stable scope and test environment</td></tr>
-                                <tr><td className="p-4 font-semibold">Cutover and handoff</td><td className="p-4">Production checks, monitoring, documentation and transfer</td><td className="p-4">Launch authority and rollback owners</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-semibold">Discovery</th><td className="p-4">Approved inventory, risks, requirements and acceptance method</td><td className="p-4">Access and decision owners</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-semibold">Content and design</th><td className="p-4">Approved components, routes, states and content</td><td className="p-4">Copy, assets and consolidated review</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-semibold">Implementation</th><td className="p-4">Testable release matching the accepted scope</td><td className="p-4">Credentials, vendors and data</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-semibold">QA and acceptance</th><td className="p-4">Recorded functional, responsive, accessibility, security and performance results</td><td className="p-4">Stable scope and test environment</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-semibold">Cutover and handoff</th><td className="p-4">Production checks, monitoring, documentation and transfer</td><td className="p-4">Launch authority and rollback owners</td></tr>
                             </tbody>
                         </table>
                     </div>

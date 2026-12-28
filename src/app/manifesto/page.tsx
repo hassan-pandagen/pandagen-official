@@ -4,6 +4,7 @@ import PreviewShell from "@/components/redesign/PreviewShell";
 import styles from "@/components/redesign/PrinciplePages.module.css";
 import { ogImageForPath } from "@/lib/seo/og";
 import { PORTABILITY_GUIDE } from "@/data/platform-portability";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 export const metadata: Metadata = {
   title: { absolute: "The PandaCodeGen Manifesto: Why We Build This Way" },
@@ -131,8 +132,8 @@ export default function ManifestoPage() {
                 ))}
               </ul>
               <div className={styles.closingLinks}>
-                <Link href="/pricing">Review example scopes ↗</Link>
-                <Link href="/contact#contact-quote-form">Tell us about your project ↗</Link>
+                <Link href="/pricing"><ArrowLabel>Review example scopes</ArrowLabel></Link>
+                <Link href="/contact#contact-quote-form"><ArrowLabel>Tell us about your project</ArrowLabel></Link>
               </div>
             </div>
           </div>

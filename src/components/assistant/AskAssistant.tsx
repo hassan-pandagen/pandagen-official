@@ -817,7 +817,7 @@ export default function AskAssistant() {
                 <>
                   <div className={ui.welcome}>
 
-                    <h3>{assistantWelcome.heading} <span>{assistantWelcome.accent}</span></h3>
+                    <h3>{`${assistantWelcome.heading} `}<span>{assistantWelcome.accent}</span></h3>
                     <p>{assistantWelcome.body}</p>
                     {!hassanOnline && <Link href="/contact" onClick={close} className={ui.founderLink}>Prefer a person? Talk to the founders <ArrowUpRight size={15} aria-hidden="true" /></Link>}
                   </div>

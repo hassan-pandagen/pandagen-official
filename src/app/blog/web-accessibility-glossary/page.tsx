@@ -349,8 +349,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BookMarked className="h-3 w-3" /> Glossary
                             </div>
                             <h1 className="mb-5 text-4xl font-bold leading-[1.05] tracking-tight text-charcoal md:text-6xl">
-                                The Web Accessibility{" "}
-                                <span className="font-serif italic text-cognac">Glossary</span>
+                                The Web Accessibility <span className="font-serif italic text-cognac">Glossary</span>
                             </h1>
                             <p className="mb-6 max-w-2xl text-lg leading-relaxed text-stone-500 md:text-xl">
                                 Plain-English meanings for {TERMS.length} accessibility terms you&apos;ll meet in audits, quotes and contracts, with
@@ -474,8 +473,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     WCAG is the Web Content Accessibility Guidelines, published by the World Wide Web
                                     Consortium through its Web Accessibility Initiative.
-                                </BlogHighlight>{" "}
-                                Many accessibility laws, contracts and audits refer to it, so it can feel like a law. It isn&apos;t one. It is a technical standard
+                                </BlogHighlight> Many accessibility laws, contracts and audits refer to it, so it can feel like a law. It isn&apos;t one. It is a technical standard
                                 that laws choose to adopt, and the adopting law decides which version, which level and
                                 who it applies to. Read it at{" "}
                                 <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="nofollow noopener noreferrer" className={specLink}>
@@ -500,11 +498,9 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     WCAG is organised under four principles: content must be Perceivable, Operable,
                                     Understandable and Robust.
-                                </BlogHighlight>{" "}
-                                Every success criterion sits under one of them. That structure is more useful than it
+                                </BlogHighlight> Every success criterion sits under one of them. That structure is more useful than it
                                 sounds, because it gives you somewhere to start when you hit a problem with no obvious
-                                rule attached: ask which of the four it breaks and the relevant criteria narrow fast.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it is also how you tell a real audit from
+                                rule attached: ask which of the four it breaks and the relevant criteria narrow fast. <BlogHighlight>Why it matters:</BlogHighlight> it is also how you tell a real audit from
                                 a tool export. An audit reasons about principles. A tool export lists rule identifiers.
                             </Term>
 
@@ -529,12 +525,10 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     A success criterion is a single testable requirement, written as a pass or fail
                                     statement rather than as a technique.
-                                </BlogHighlight>{" "}
-                                WCAG deliberately avoids prescribing how to satisfy them, because the right approach
+                                </BlogHighlight> WCAG deliberately avoids prescribing how to satisfy them, because the right approach
                                 differs by platform and a standard full of implementation advice would date faster than
                                 the requirements themselves. Techniques are published separately and are explicitly
-                                informative rather than required.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it means nobody can tell you there is
+                                informative rather than required. <BlogHighlight>Why it matters:</BlogHighlight> it means nobody can tell you there is
                                 only one compliant way to build something. If they do, they are describing their
                                 preference, not the standard.
                             </Term>
@@ -559,14 +553,11 @@ export default function WebAccessibilityGlossaryPage() {
                             >
                                 <BlogHighlight>
                                     Success criteria are graded A, AA or AAA, and the levels are cumulative.
-                                </BlogHighlight>{" "}
-                                Level A is the floor. Level AA is the usual target, and it&apos;s the level many laws and{" "}
-                                {/* 8 Oct 2026: WCAG 2.2 section 5.2.1 Note 2 says it "is not recommended that Level AAA
+                                </BlogHighlight> Level A is the floor. Level AA is the usual target, and it&apos;s the level many laws and {/* 8 Oct 2026: WCAG 2.2 section 5.2.1 Note 2 says it "is not recommended that Level AAA
                                     conformance be required as a general policy for entire sites", not that AAA "is not required". */}
                                 contracts name. Level AAA is an enhancement that the W3C recommends
                                 against requiring as a general policy for entire sites, because it is not possible to
-                                satisfy for all content.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> if a quote promises AAA everywhere, ask for the list of criteria. Level AA on
+                                satisfy for all content. <BlogHighlight>Why it matters:</BlogHighlight> if a quote promises AAA everywhere, ask for the list of criteria. Level AA on
                                 named pages, with test results, is easier to check.
                             </Term>
 
@@ -585,12 +576,10 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     WCAG 2.2 has been a W3C Recommendation since October 2023, and it is the current
                                     WCAG 2 version.
-                                </BlogHighlight>{" "}
-                                It added nine success criteria, largely covering focus visibility, alternatives to
+                                </BlogHighlight> It added nine success criteria, largely covering focus visibility, alternatives to
                                 dragging, minimum target size and reducing the cognitive load of authentication. It also
                                 obsoleted the old 4.1.1 Parsing criterion, which had become a source of noisy findings
-                                that did not correspond to real barriers.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> if an audit you have been given is
+                                that did not correspond to real barriers. <BlogHighlight>Why it matters:</BlogHighlight> if an audit you have been given is
                                 written against 2.1 and still reports Parsing failures, it is at least a version behind
                                 and possibly a tool export from an old ruleset.
                             </Term>
@@ -618,11 +607,9 @@ export default function WebAccessibilityGlossaryPage() {
                                     A Voluntary Product Accessibility Template is the form a vendor fills in to describe
                                     how their product meets accessibility standards; the completed document is an
                                     Accessibility Conformance Report.
-                                </BlogHighlight>{" "}
-                                It is a useful document for buyers, because it forces a
+                                </BlogHighlight> It is a useful document for buyers, because it forces a
                                 vendor to make specific claims criterion by criterion rather than a general one. The
-                                thing to hold on to is that it is self-reported.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it evidences a claim, and a claim on the
+                                thing to hold on to is that it is self-reported. <BlogHighlight>Why it matters:</BlogHighlight> it evidences a claim, and a claim on the
                                 record is worth something. It does not evidence a test.
                             </Term>
 
@@ -641,11 +628,9 @@ export default function WebAccessibilityGlossaryPage() {
                                     EN 301 549 is the European standard for accessibility requirements in ICT
                                     procurement, and it incorporates WCAG success criteria directly. Section 508 plays a
                                     comparable role for United States federal procurement.
-                                </BlogHighlight>{" "}
-                                Both exist so that a buyer can put a testable requirement into a contract instead of the
+                                </BlogHighlight> Both exist so that a buyer can put a testable requirement into a contract instead of the
                                 word accessible. Which one applies to you, and from when, is a question for a lawyer. The{" "}
-                                <a href="#law" className={specLink}>law section above</a> covers the main US rules.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> the engineering work is the same either
+                                <a href="#law" className={specLink}>law section above</a> covers the main US rules. <BlogHighlight>Why it matters:</BlogHighlight> the engineering work is the same either
                                 way. The paperwork, the deadline and the liability are not, and that part is not ours to
                                 answer.
                             </Term>
@@ -669,10 +654,8 @@ export default function WebAccessibilityGlossaryPage() {
                                     Assistive technology is any software or hardware someone uses to interact with a
                                     computer differently: screen readers, magnifiers, switch devices, voice control,
                                     braille displays.
-                                </BlogHighlight>{" "}
-                                Accessible markup is what lets these tools do their job. That is the whole mechanism:
-                                the tool can only convey what the page exposes.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> the page&apos;s code has to describe each part of the page, so that any device can present your content correctly.
+                                </BlogHighlight> Accessible markup is what lets these tools do their job. That is the whole mechanism:
+                                the tool can only convey what the page exposes. <BlogHighlight>Why it matters:</BlogHighlight> the page&apos;s code has to describe each part of the page, so that any device can present your content correctly.
                             </Term>
 
                             <Term
@@ -696,11 +679,9 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     A screen reader converts a page into speech or braille and lets someone navigate it
                                     by heading, landmark, link or form control.
-                                </BlogHighlight>{" "}
-                                The critical detail is what it reads. It does not read your visual layout; it reads the{" "}
+                                </BlogHighlight> The critical detail is what it reads. It does not read your visual layout; it reads the{" "}
                                 <a href="#accessibility-tree" className="font-medium text-cognac hover:underline">accessibility tree</a>.
-                                A page can look immaculately organised and be completely incoherent through one.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> a visual design review often misses accessibility problems. A designer can approve a page that some people can&apos;t use.
+                                A page can look immaculately organised and be completely incoherent through one. <BlogHighlight>Why it matters:</BlogHighlight> a visual design review often misses accessibility problems. A designer can approve a page that some people can&apos;t use.
                             </Term>
 
                             <Term
@@ -717,10 +698,8 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     The accessibility tree is a simplified map of your page that the browser builds. It lists
                                     each element&apos;s role, name, state and value, and passes them to assistive technology.
-                                </BlogHighlight>{" "}
-                                It is the actual interface between your markup and every assistive tool, which makes it
-                                the thing worth debugging when something is announced wrongly.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> if a button has no name here, a screen
+                                </BlogHighlight> It is the actual interface between your markup and every assistive tool, which makes it
+                                the thing worth debugging when something is announced wrongly. <BlogHighlight>Why it matters:</BlogHighlight> if a button has no name here, a screen
                                 reader user hears &ldquo;button&rdquo; and nothing else.
                             </Term>
 
@@ -744,11 +723,9 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     Keyboard navigation means operating the page with the keyboard alone, moving between
                                     interactive elements with Tab, and focus order is the sequence that produces.
-                                </BlogHighlight>{" "}
-                                The order should follow the meaning of the page rather than the source order left over
+                                </BlogHighlight> The order should follow the meaning of the page rather than the source order left over
                                 from a CSS layout decision. Anything achievable with a mouse should be achievable
-                                without one, and a spot you can&apos;t tab out of (a keyboard trap) fails WCAG 2.1.2, level A.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it&apos;s free, it takes minutes, and it finds problems that scans miss.
+                                without one, and a spot you can&apos;t tab out of (a keyboard trap) fails WCAG 2.1.2, level A. <BlogHighlight>Why it matters:</BlogHighlight> it&apos;s free, it takes minutes, and it finds problems that scans miss.
                             </Term>
 
                             <Term
@@ -756,8 +733,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 name="Visible focus indicator"
                                 example={
                                     <>
-                                        A line of styling code, <code className="rounded bg-stone-100 px-1 py-0.5 text-[13px]">outline: none</code>{" "}
-                                        with nothing put in its place, hides the box that shows keyboard users where they are.
+                                        A line of styling code, <code className="rounded bg-stone-100 px-1 py-0.5 text-[13px]">outline: none</code> with nothing put in its place, hides the box that shows keyboard users where they are.
                                         It&apos;s often added because someone disliked the default ring.
                                     </>
                                 }
@@ -765,12 +741,10 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     The focus indicator is the visible marker showing which element currently has
                                     keyboard focus.
-                                </BlogHighlight>{" "}
-                                Removing the browser default without providing a replacement makes a page unusable by
+                                </BlogHighlight> Removing the browser default without providing a replacement makes a page unusable by
                                 keyboard, because the user can still move focus but can no longer see where it is. WCAG
                                 2.2 tightened this area further, adding criteria about focus not being obscured by
-                                sticky headers and overlays.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> you can style the indicator however you
+                                sticky headers and overlays. <BlogHighlight>Why it matters:</BlogHighlight> you can style the indicator however you
                                 like. The requirement is that one exists and is visible, not that it looks like
                                 Chrome&apos;s.
                             </Term>
@@ -789,10 +763,8 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     A skip link is a link, usually the first focusable element on the page, that jumps
                                     past repeated navigation straight to the main content.
-                                </BlogHighlight>{" "}
-                                It exists so a keyboard or screen reader user does not tab through the same forty
-                                navigation links on every page of your site. Bypassing repeated blocks is WCAG 2.4.1, a level A requirement, and a skip link is the simplest way to satisfy it.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it costs one element and it is the
+                                </BlogHighlight> It exists so a keyboard or screen reader user does not tab through the same forty
+                                navigation links on every page of your site. Bypassing repeated blocks is WCAG 2.4.1, a level A requirement, and a skip link is the simplest way to satisfy it. <BlogHighlight>Why it matters:</BlogHighlight> it costs one element and it is the
                                 clearest signal in the markup that somebody thought about this at all.
                             </Term>
 
@@ -816,12 +788,10 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     prefers-reduced-motion is a CSS media feature, a setting your page&apos;s styles can read, that reports whether someone has asked
                                     their operating system to minimise animation.
-                                </BlogHighlight>{" "}
-                                Respecting it matters because motion causes nausea, dizziness and migraine for people
+                                </BlogHighlight> Respecting it matters because motion causes nausea, dizziness and migraine for people
                                 with balance disorders, and because the preference is already set on their device.
                                 You are not asking them to configure anything; you are choosing whether to read what
-                                they already told the browser.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it is one media query, and ignoring it is
+                                they already told the browser. <BlogHighlight>Why it matters:</BlogHighlight> it is one media query, and ignoring it is
                                 a decision rather than an oversight once you know it exists.
                             </Term>
                         </div>
@@ -860,12 +830,9 @@ export default function WebAccessibilityGlossaryPage() {
                             >
                                 <BlogHighlight>
                                     Contrast ratio is the measured difference in brightness between text and its background.
-                                </BlogHighlight>{" "}
-                                WCAG at level AA asks for at least 4.5:1 for normal-size text and 3:1 for large text,
-                                with 3:1 also applying to interface components and meaningful graphics. Low-contrast text appeared on{" "}
-                                83.9% of home pages in the 2026 WebAIM Million, making it the most common
-                                failure that scan detected.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> many contrast failures can be fixed by choosing a darker or lighter colour. If the
+                                </BlogHighlight> WCAG at level AA asks for at least 4.5:1 for normal-size text and 3:1 for large text,
+                                with 3:1 also applying to interface components and meaningful graphics. Low-contrast text appeared on 83.9% of home pages in the 2026 WebAIM Million, making it the most common
+                                failure that scan detected. <BlogHighlight>Why it matters:</BlogHighlight> many contrast failures can be fixed by choosing a darker or lighter colour. If the
                                 text sits on a photo or a gradient, the background may need to change too.
                             </Term>
 
@@ -890,11 +857,9 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     Alternative text is text describing what an image conveys, read in place of the
                                     image.
-                                </BlogHighlight>{" "}
-                                An image carrying meaning needs a description of that meaning rather than of the
+                                </BlogHighlight> An image carrying meaning needs a description of that meaning rather than of the
                                 picture. A decorative image needs an empty alt attribute so assistive technology skips
-                                it silently. Missing alternative text appeared on 53.1% of home pages in the 2026 data.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> this is the clearest example of the limit
+                                it silently. Missing alternative text appeared on 53.1% of home pages in the 2026 data. <BlogHighlight>Why it matters:</BlogHighlight> this is the clearest example of the limit
                                 of tooling. A machine can tell you the attribute is absent. It cannot tell you the
                                 sentence someone wrote is wrong, and a confidently wrong description is worse than
                                 silence.
@@ -913,11 +878,9 @@ export default function WebAccessibilityGlossaryPage() {
                             >
                                 <BlogHighlight>
                                     A form label is text that says what a field is for, connected to that field in the page&apos;s code. A placeholder is not a label.
-                                </BlogHighlight>{" "}
-                                It disappears the moment somebody types, it is frequently rendered in grey too light to
+                                </BlogHighlight> It disappears the moment somebody types, it is frequently rendered in grey too light to
                                 read, and it is not reliably announced. Missing form input labels appeared on 51% of
-                                home pages in the 2026 data.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> visible labels help everyone. They may help software too: Google&apos;s guide says some AI agents read the same names and roles a screen reader does. Of 30 sites in <Link href="/blog/agentic-browsing-pagespeed-score" className={specLink}>our December 2026 test</Link>, 17 failed Lighthouse&apos;s check of how well agents can use a page.
+                                home pages in the 2026 data. <BlogHighlight>Why it matters:</BlogHighlight> visible labels help everyone. They may help software too: Google&apos;s guide says some AI agents read the same names and roles a screen reader does. Of 30 sites in <Link href="/blog/agentic-browsing-pagespeed-score" className={specLink}>our December 2026 test</Link>, 17 failed Lighthouse&apos;s check of how well agents can use a page.
                             </Term>
 
                             <Term
@@ -933,11 +896,9 @@ export default function WebAccessibilityGlossaryPage() {
                             >
                                 <BlogHighlight>
                                     Link text should make sense read on its own, without the sentence around it.
-                                </BlogHighlight>{" "}
-                                This is not a style preference; it follows directly from how people navigate. Pulling up
+                                </BlogHighlight> This is not a style preference; it follows directly from how people navigate. Pulling up
                                 a list of links is a standard screen reader behaviour, and it strips every link of its
-                                surrounding context by design.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> people can choose the right link without reading the whole page. It may also help search engines understand the linked page.
+                                surrounding context by design. <BlogHighlight>Why it matters:</BlogHighlight> people can choose the right link without reading the whole page. It may also help search engines understand the linked page.
                             </Term>
 
                             <Term
@@ -954,11 +915,9 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     An empty control is a button or link with no text an assistive technology can
                                     announce, usually because it contains only an icon.
-                                </BlogHighlight>{" "}
-                                The fix is an accessible name, through visible text, an aria-label, or alternative text
+                                </BlogHighlight> The fix is an accessible name, through visible text, an aria-label, or alternative text
                                 on the icon image. This is a common casualty of icon-only interface design, and it gets
-                                worse as interfaces get more minimal.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> icon-only controls are usually the most
+                                worse as interfaces get more minimal. <BlogHighlight>Why it matters:</BlogHighlight> icon-only controls are usually the most
                                 important ones on the page: search, menu, close, submit, cart.
                             </Term>
 
@@ -982,13 +941,10 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     Heading structure is the h1 to h6 outline of a page, used by screen reader users to
                                     navigate the way a sighted reader skims.
-                                </BlogHighlight>{" "}
-                                Headings should describe the content beneath them and should be chosen for structure
-                                rather than for visual size, which is what CSS is for. One common mistake to avoid:{" "}
-                                <BlogHighlight>skipping a heading level is not itself a WCAG AA failure</BlogHighlight>,
+                                </BlogHighlight> Headings should describe the content beneath them and should be chosen for structure
+                                rather than for visual size, which is what CSS is for. One common mistake to avoid: <BlogHighlight>skipping a heading level is not itself a WCAG AA failure</BlogHighlight>,
                                 despite how often it is reported as one. The genuine problems are headings that are
-                                missing, inaccurate, or used purely as styling.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> if an audit reports a skipped level as a failure, ask which WCAG criterion it breaks.
+                                missing, inaccurate, or used purely as styling. <BlogHighlight>Why it matters:</BlogHighlight> if an audit reports a skipped level as a failure, ask which WCAG criterion it breaks.
                             </Term>
 
                             <Term
@@ -1004,10 +960,8 @@ export default function WebAccessibilityGlossaryPage() {
                             >
                                 <BlogHighlight>
                                     Page language is a setting in the page&apos;s code (the lang attribute on the html element) that says which language the text is in.
-                                </BlogHighlight>{" "}
-                                Without it a screen reader may apply the wrong pronunciation rules to otherwise perfect
-                                content. It is a level A requirement and it is a single attribute.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it takes one attribute to fix, and it was missing on 13.5% of home pages in
+                                </BlogHighlight> Without it a screen reader may apply the wrong pronunciation rules to otherwise perfect
+                                content. It is a level A requirement and it is a single attribute. <BlogHighlight>Why it matters:</BlogHighlight> it takes one attribute to fix, and it was missing on 13.5% of home pages in
                                 WebAIM&apos;s 2026 scan. The rule is WCAG 3.1.1, level A.
                             </Term>
                         </div>
@@ -1029,11 +983,9 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     Semantic HTML means using the element that already means what you want, rather than
                                     reconstructing it from generic containers.
-                                </BlogHighlight>{" "}
-                                Native elements arrive with keyboard behaviour, focus handling and an accessibility role
+                                </BlogHighlight> Native elements arrive with keyboard behaviour, focus handling and an accessibility role
                                 already implemented. Rebuilding them means reimplementing all of that, correctly, on
-                                every platform, forever.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> most accessibility work is not adding
+                                every platform, forever. <BlogHighlight>Why it matters:</BlogHighlight> most accessibility work is not adding
                                 things. It is stopping the reconstruction of things the browser already gave you.
                             </Term>
 
@@ -1042,8 +994,7 @@ export default function WebAccessibilityGlossaryPage() {
                                 name="ARIA"
                                 example={
                                     <>
-                                        Putting <code className="rounded bg-stone-100 px-1 py-0.5 text-[13px]">role=&quot;button&quot;</code>{" "}
-                                        on a div makes a screen reader announce it as a button. It does not make Enter
+                                        Putting <code className="rounded bg-stone-100 px-1 py-0.5 text-[13px]">role=&quot;button&quot;</code> on a div makes a screen reader announce it as a button. It does not make Enter
                                         or Space activate it. The announcement is now a promise the element does not
                                         keep.
                                     </>
@@ -1059,11 +1010,9 @@ export default function WebAccessibilityGlossaryPage() {
                                     ARIA is a set of attributes that add role, state and property information where
                                     native HTML cannot express it. Its own first rule is not to use it when a native
                                     element would do.
-                                </BlogHighlight>{" "}
-                                That rule exists because ARIA changes what a screen reader says without changing how anything
+                                </BlogHighlight> That rule exists because ARIA changes what a screen reader says without changing how anything
                                 behaves. Badly applied, it makes a page worse than no ARIA at all, because the user is
-                                now given confident, wrong information.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> this is the one term on this page where
+                                now given confident, wrong information. <BlogHighlight>Why it matters:</BlogHighlight> this is the one term on this page where
                                 more is reliably worse.
                             </Term>
 
@@ -1081,11 +1030,9 @@ export default function WebAccessibilityGlossaryPage() {
                                 <BlogHighlight>
                                     Landmarks are regions that let assistive technology jump between the major areas of
                                     a page.
-                                </BlogHighlight>{" "}
-                                Native elements map to them automatically: header becomes banner, nav becomes
+                                </BlogHighlight> Native elements map to them automatically: header becomes banner, nav becomes
                                 navigation, main becomes main, footer becomes contentinfo, aside becomes complementary.
-                                No extra attributes are needed if the right elements are used.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> landmarks let people skip straight to the part they came for.
+                                No extra attributes are needed if the right elements are used. <BlogHighlight>Why it matters:</BlogHighlight> landmarks let people skip straight to the part they came for.
                             </Term>
 
                             <Term
@@ -1100,11 +1047,8 @@ export default function WebAccessibilityGlossaryPage() {
                             >
                                 <BlogHighlight>
                                     Automated testing, or a scan, runs a tool on a page and reports the failures it can detect.
-                                </BlogHighlight>{" "}
-                                It is fast, repeatable and the only practical way to measure many pages, which is
-                                exactly why the WebAIM Million exists. Its boundary is stated by the people who run it:{" "}
-                                {finding("wcag-failure-rate-2026").limitation}{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> a clean automated report is a floor, not
+                                </BlogHighlight> It is fast, repeatable and the only practical way to measure many pages, which is
+                                exactly why the WebAIM Million exists. Its boundary is stated by the people who run it: {`${finding("wcag-failure-rate-2026").limitation} `}<BlogHighlight>Why it matters:</BlogHighlight> a clean automated report is a floor, not
                                 a certificate. Anyone presenting one as proof of conformance is either mistaken or
                                 counting on you not knowing the difference.
                             </Term>
@@ -1128,11 +1072,9 @@ export default function WebAccessibilityGlossaryPage() {
                                     Manual testing covers what a machine cannot judge: whether alternative text is
                                     accurate, whether reading order makes sense, whether an error message explains how
                                     to recover, whether the task can actually be completed.
-                                </BlogHighlight>{" "}
-                                It&apos;s slower, and it finds barriers that scans miss. Testing
+                                </BlogHighlight> It&apos;s slower, and it finds barriers that scans miss. Testing
                                 with people who use assistive technology daily is better still, and different in kind
-                                from a developer trying a screen reader for an afternoon.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> a page can pass a scan and still be impossible to use.
+                                from a developer trying a screen reader for an afternoon. <BlogHighlight>Why it matters:</BlogHighlight> a page can pass a scan and still be impossible to use.
                             </Term>
 
                             <Term
@@ -1148,11 +1090,9 @@ export default function WebAccessibilityGlossaryPage() {
                             >
                                 <BlogHighlight>
                                     WAVE and axe are the two most widely used automated engines.
-                                </BlogHighlight>{" "}
-                                WAVE is published by WebAIM and is the tool behind the annual WebAIM Million study.
+                                </BlogHighlight> WAVE is published by WebAIM and is the tool behind the annual WebAIM Million study.
                                 axe-core is published by Deque and is embedded in many other products, including the
-                                accessibility category in Chrome&apos;s Lighthouse. Both are free to use on a page.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> if you are comparing an error count over
+                                accessibility category in Chrome&apos;s Lighthouse. Both are free to use on a page. <BlogHighlight>Why it matters:</BlogHighlight> if you are comparing an error count over
                                 time, keep the tool constant. Switching engines and reporting the change as progress or
                                 regression is a measurement error, not a result.
                             </Term>
@@ -1174,16 +1114,14 @@ export default function WebAccessibilityGlossaryPage() {
                                     </>
                                 }
                             >
+                                {/* 8 Oct 2026: reworded to what Google's Lighthouse actually says. The old line
+                                    credited Google's documentation with a "perfect score" statement we could not find. */}
                                 <BlogHighlight>
                                     The Lighthouse accessibility score is a number out of 100, weighted from a set of
                                     automated checks.
-                                </BlogHighlight>{" "}
-                                {/* 8 Oct 2026: reworded to what Google's Lighthouse actually says. The old line
-                                    credited Google's documentation with a "perfect score" statement we could not find. */}
-                                Lighthouse&apos;s own report says automatic detection can only detect a subset of
+                                </BlogHighlight> Lighthouse&apos;s own report says automatic detection can only detect a subset of
                                 issues and does not guarantee the accessibility of your web app, so a perfect score is
-                                not proof the page is accessible.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> it&apos;s a quick first check. Don&apos;t accept it as proof that the work is done.
+                                not proof the page is accessible. <BlogHighlight>Why it matters:</BlogHighlight> it&apos;s a quick first check. Don&apos;t accept it as proof that the work is done.
                             </Term>
 
                             <Term
@@ -1201,12 +1139,10 @@ export default function WebAccessibilityGlossaryPage() {
                                     An overlay is a third-party script that attempts to correct accessibility problems
                                     in the browser after the page has loaded, usually sold as a fast route to
                                     compliance.
-                                </BlogHighlight>{" "}
-                                Whatever view you take of the category, the mechanical limit is worth being clear about:
+                                </BlogHighlight> Whatever view you take of the category, the mechanical limit is worth being clear about:
                                 it sits on top of markup it did not author and cannot see your intent. It does not
                                 change the contrast ratio your designer chose, and it does not write the alternative
-                                text nobody wrote. Those remain decisions about your content.{" "}
-                                <BlogHighlight>Why it matters:</BlogHighlight> the sales pitch is that it removes the
+                                text nobody wrote. Those remain decisions about your content. <BlogHighlight>Why it matters:</BlogHighlight> the sales pitch is that it removes the
                                 need for the work on this page. It can leave many failures in place, so ask the vendor about yours one by one.
                             </Term>
                         </div>

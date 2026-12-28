@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { portfolioProjects } from "@/data/portfolio";
 import { DISPLAY, T } from "./tokens";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 const selected = ["/work/a-step-above-medical", "/work/ladies-4-jesus", "/work/emblematic-studio"];
 
@@ -10,7 +11,7 @@ export default function SelectedWork() {
     <div className="mx-auto max-w-[1440px]">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <h2 id="selected-work-title" className="text-3xl md:text-4xl" style={{ fontFamily: DISPLAY, color: T.ink }}>Projects to explore.</h2>
-        <Link href="/work" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" style={{ color: T.accentText }}>View the full portfolio ↗</Link>
+        <Link href="/work" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" style={{ color: T.accentText }}><ArrowLabel>View the full portfolio</ArrowLabel></Link>
       </div>
       <ul className="grid gap-5 md:grid-cols-3">
         {selected.map(href => {

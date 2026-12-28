@@ -295,17 +295,17 @@ export default function IsSquarespaceBadForSEOPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
-                                    <td className="p-4 font-semibold">robots.txt</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">robots.txt</th>
                                     <td className="p-4">Generated. The only documented controls are two checkboxes under Settings, Crawlers</td>
                                     <td className="p-4">Editable through the Robots.txt Editor in the SEO &amp; GEO dashboard</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Structured data</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Structured data</th>
                                     <td className="p-4">Six schema types emitted automatically, which you cannot edit or remove</td>
                                     <td className="p-4">Preset markups on store, booking, blog, event and portfolio pages that you can view and edit, plus your own JSON-LD</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Redirects</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Redirects</th>
                                     <td className="p-4">Pasted line by line. No file import, no programmatic management</td>
                                     <td className="p-4">CSV import (up to 500 at a time) and export in the URL Redirect Manager</td>
                                 </tr>
@@ -478,17 +478,17 @@ export default function IsSquarespaceBadForSEOPage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
-                                    <td className="p-4 font-semibold">Stay</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Stay</th>
                                     <td className="p-4">The site already meets its search, editing, integration, performance and ownership requirements</td>
                                     <td className="p-4">Nothing. Spend the budget on content and demand instead</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Optimize</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Optimize</th>
                                     <td className="p-4">Images, page composition, embeds, metadata, content or internal links explain the measured problem</td>
                                     <td className="p-4">Work the on-page checklist above, then re-measure the same routes</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-semibold">Migrate</td>
+                                    <th scope="row" className="row-head p-4 font-semibold">Migrate</th>
                                     <td className="p-4">Accepted requirements stay blocked after reasonable optimization, and the expected benefit exceeds migration plus operating cost</td>
                                     <td className="p-4">List every web address, decide where each one forwards to, and agree what done looks like before anyone writes code</td>
                                 </tr>

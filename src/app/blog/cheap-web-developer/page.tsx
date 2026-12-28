@@ -154,8 +154,7 @@ export default function CheapWebDeveloperPage() {
             <div data-article-hero-copy>
           <div className="inline-block px-3 py-1 text-xs font-medium bg-stone-100 text-stone-600 rounded-full mb-4">Pricing</div>
           <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-4">
-            Cheap Web Developer:{" "}
-            <span className="font-serif italic text-cognac">How to Hire One Without Getting Burned</span>
+            Cheap Web Developer: <span className="font-serif italic text-cognac">How to Hire One Without Getting Burned</span>
           </h1>
           <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
             A cheap web developer is safe to hire when four things are in writing before you pay: the exact
@@ -263,15 +262,15 @@ export default function CheapWebDeveloperPage() {
                 </tr>
               </thead>
               <tbody>
-                <tr><td className="p-3 border border-stone-300">States who owns the code at the end</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300 font-semibold">1</td></tr>
-                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Lists redirects for an existing site as a step</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
-                <tr><td className="p-3 border border-stone-300">Includes hosting in the price</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
-                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Gives a support period in days for every package</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300 font-semibold">4</td></tr>
-                <tr><td className="p-3 border border-stone-300">Sets a revision limit</td><td className="p-3 border border-stone-300">3</td><td className="p-3 border border-stone-300">3</td><td className="p-3 border border-stone-300 font-semibold">6</td></tr>
-                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Offers milestone payments</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300 font-semibold">2</td></tr>
-                <tr><td className="p-3 border border-stone-300">Explains who pays for licences</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300 font-semibold">2</td></tr>
-                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Contradicts itself or contains an error</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300 font-semibold">3</td></tr>
-                <tr><td className="p-3 border border-stone-300">Cheapest package is a single page</td><td className="p-3 border border-stone-300">7</td><td className="p-3 border border-stone-300">4</td><td className="p-3 border border-stone-300 font-semibold">11</td></tr>
+                <tr><th scope="row" className="row-head p-3 border border-stone-300 font-normal">States who owns the code at the end</th><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300 font-semibold">1</td></tr>
+                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Lists redirects for an existing site as a step</th><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Includes hosting in the price</th><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Gives a support period in days for every package</th><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300 font-semibold">4</td></tr>
+                <tr><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Sets a revision limit</th><td className="p-3 border border-stone-300">3</td><td className="p-3 border border-stone-300">3</td><td className="p-3 border border-stone-300 font-semibold">6</td></tr>
+                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Offers milestone payments</th><td className="p-3 border border-stone-300">0</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300 font-semibold">2</td></tr>
+                <tr><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Explains who pays for licences</th><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300 font-semibold">2</td></tr>
+                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Contradicts itself or contains an error</th><td className="p-3 border border-stone-300">1</td><td className="p-3 border border-stone-300">2</td><td className="p-3 border border-stone-300 font-semibold">3</td></tr>
+                <tr><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Cheapest package is a single page</th><td className="p-3 border border-stone-300">7</td><td className="p-3 border border-stone-300">4</td><td className="p-3 border border-stone-300 font-semibold">11</td></tr>
               </tbody>
             </table>
           </div>
@@ -303,14 +302,14 @@ export default function CheapWebDeveloperPage() {
                 </tr>
               </thead>
               <tbody>
-                <tr><td className="p-3 border border-stone-300">States who owns the code at the end</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
-                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Lists redirects for an existing site</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
-                <tr><td className="p-3 border border-stone-300">Includes hosting in the price</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
-                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Gives a support period in days for every package</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
-                <tr><td className="p-3 border border-stone-300">States refund terms beyond Upwork&apos;s own payment protection</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
-                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Explains who pays for licences</td><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
-                <tr><td className="p-3 border border-stone-300">Cheapest package is one or two pages (11 give a page count)</td><td className="p-3 border border-stone-300 font-semibold">11</td></tr>
-                <tr className="bg-stone-50"><td className="p-3 border border-stone-300">Card shows a star rating, but this project has no reviews</td><td className="p-3 border border-stone-300 font-semibold">4</td></tr>
+                <tr><th scope="row" className="row-head p-3 border border-stone-300 font-normal">States who owns the code at the end</th><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Lists redirects for an existing site</th><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Includes hosting in the price</th><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Gives a support period in days for every package</th><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr><th scope="row" className="row-head p-3 border border-stone-300 font-normal">States refund terms beyond Upwork&apos;s own payment protection</th><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Explains who pays for licences</th><td className="p-3 border border-stone-300 font-semibold">0</td></tr>
+                <tr><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Cheapest package is one or two pages (11 give a page count)</th><td className="p-3 border border-stone-300 font-semibold">11</td></tr>
+                <tr className="bg-stone-50"><th scope="row" className="row-head p-3 border border-stone-300 font-normal">Card shows a star rating, but this project has no reviews</th><td className="p-3 border border-stone-300 font-semibold">4</td></tr>
               </tbody>
             </table>
           </div>
@@ -354,7 +353,7 @@ export default function CheapWebDeveloperPage() {
               <tbody>
                 {scorecard.map(([item, safe, risky], i) => (
                   <tr key={item} className={i % 2 ? "bg-stone-50" : undefined}>
-                    <td className="p-3 border border-stone-300 font-semibold">{item}</td>
+                    <th scope="row" className="row-head p-3 border border-stone-300 font-semibold">{item}</th>
                     <td className="p-3 border border-stone-300">{safe}</td>
                     <td className="p-3 border border-stone-300">{risky}</td>
                   </tr>

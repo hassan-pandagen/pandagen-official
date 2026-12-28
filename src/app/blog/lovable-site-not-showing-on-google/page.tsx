@@ -259,11 +259,11 @@ export default function LovableSiteNotShowingPage() {
                                 <tr><th className="p-4">Check</th><th className="p-4">New stack (TanStack Start)</th><th className="p-4">Browser-only (React and Vite)</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Ordinary request for the page</td><td className="p-4">Headline and phrase present, 6 of 6</td><td className="p-4">Empty root element, 0 of 6</td></tr>
-                                <tr><td className="p-4 font-bold">Same request, asking for Markdown</td><td className="p-4">Headline and phrase present, 6 of 6</td><td className="p-4">Headline and phrase present, 6 of 6</td></tr>
-                                <tr><td className="p-4 font-bold">Google Rich Results Test</td><td className="p-4">Headline and phrase present, 2 of 2</td><td className="p-4">Headline and phrase present, 4 of 4</td></tr>
-                                <tr><td className="p-4 font-bold">A page that doesn&apos;t exist</td><td className="p-4">404, as it should be</td><td className="p-4">200 with an empty page</td></tr>
-                                <tr><td className="p-4 font-bold">Sitemap and canonical tag</td><td className="p-4">Not there</td><td className="p-4">Not there</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Ordinary request for the page</th><td className="p-4">Headline and phrase present, 6 of 6</td><td className="p-4">Empty root element, 0 of 6</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Same request, asking for Markdown</th><td className="p-4">Headline and phrase present, 6 of 6</td><td className="p-4">Headline and phrase present, 6 of 6</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Google Rich Results Test</th><td className="p-4">Headline and phrase present, 2 of 2</td><td className="p-4">Headline and phrase present, 4 of 4</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">A page that doesn&apos;t exist</th><td className="p-4">404, as it should be</td><td className="p-4">200 with an empty page</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Sitemap and canonical tag</th><td className="p-4">Not there</td><td className="p-4">Not there</td></tr>
                             </tbody>
                         </table>
                     </div>

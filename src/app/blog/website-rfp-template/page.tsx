@@ -307,7 +307,7 @@ export default function WebsiteRfpTemplatePage() {
                     <details className="group my-6 rounded-2xl border border-stone-200 bg-white p-6 md:p-8">
                         <summary className="cursor-pointer font-bold text-charcoal">Read the full example ({rfpExample.sections.length} sections)</summary>
                         <p className="mt-6 mb-2 font-serif text-2xl text-charcoal">{rfpExample.title}</p>
-                        <p className="mb-6 rounded-xl bg-cognac/5 p-4 text-sm text-stone-700"><strong className="text-cognac">Example.</strong> {rfpExample.note}</p>
+                        <p className="mb-6 rounded-xl bg-cognac/5 p-4 text-sm text-stone-700"><strong className="text-cognac">Example.</strong>{` ${rfpExample.note}`}</p>
                         {rfpExample.sections.map((section) => (
                             <div key={section.h} className="mb-6 last:mb-0">
                                 <h3 className="mb-2 text-lg font-bold text-charcoal">{section.h}</h3>
@@ -316,7 +316,7 @@ export default function WebsiteRfpTemplatePage() {
                                 </ul>
                                 {section.tip && (
                                     <p className="mt-3 rounded-lg bg-stone-100 p-3 text-sm italic text-stone-600">
-                                        <span className="font-bold not-italic text-cognac">Why it&apos;s written this way:</span> {section.tip}
+                                        <span className="font-bold not-italic text-cognac">Why it&apos;s written this way:</span>{` ${section.tip}`}
                                     </p>
                                 )}
                             </div>

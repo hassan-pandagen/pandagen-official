@@ -273,7 +273,7 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 {companies.map((company) => (
                                     <tr key={company.name}>
-                                        <td className="p-4 align-top font-bold text-charcoal">
+                                        <th scope="row" className="row-head p-4 align-top font-bold text-charcoal">
                                             {company.url === "https://www.pandacodegen.com/services" ? (
                                                 <Link href="/services" className={sourceLinkClass}>{company.name}</Link>
                                             ) : (
@@ -281,7 +281,7 @@ export default function TopCustomWebDevelopmentAgenciesPage() {
                                                     {company.name}
                                                 </a>
                                             )}
-                                        </td>
+                                        </th>
                                         <td className="p-4 align-top">{company.type}</td>
                                         <td className="p-4 align-top">{company.publicFocus}</td>
                                         <td className="p-4 align-top">{company.verify}</td>

@@ -111,7 +111,7 @@ export default function WebsiteMigrationCalculatorPage() {
                 {steps.map(([head, body], i) => (
                   <li key={head} className="flex gap-4">
                     <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cognac text-sm font-bold text-white" aria-hidden="true">{i + 1}</span>
-                    <p className="leading-7 text-stone-700"><strong className="text-charcoal">{head}.</strong> {body}</p>
+                    <p className="leading-7 text-stone-700"><strong className="text-charcoal">{head}.</strong>{` ${body}`}</p>
                   </li>
                 ))}
               </ol>

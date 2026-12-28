@@ -177,13 +177,13 @@ export default function WooCommerceVsCustomWebsitePage() {
                                 <tr><th className="p-4">What to check</th><th className="p-4">WooCommerce default</th><th className="p-4">Custom website</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Checkout</td><td className="p-4">Blocks checkout on {spec("woocommerce-blocks-checkout-default").value}; classic checkout fields: {spec("woocommerce-classic-checkout-fields").value}; guest checkout {spec("woocommerce-guest-checkout-default").value} (checked {asOf("woocommerce-blocks-checkout-default")}; sources: <a href={spec("woocommerce-blocks-checkout-default").source} className="text-cognac hover:underline" target="_blank" rel="noopener noreferrer">blocks default</a>, <a href={spec("woocommerce-classic-checkout-fields").source} className="text-cognac hover:underline" target="_blank" rel="noopener noreferrer">checkout fields</a>)</td><td className="p-4">Built to your flow on your payment provider</td></tr>
-                                <tr><td className="p-4 font-bold">Shipping estimate</td><td className="p-4">&quot;Hide shipping costs until an address is entered&quot; is {spec("woocommerce-shipping-cost-requires-address-default").value} (checked {asOf("woocommerce-shipping-cost-requires-address-default")})</td><td className="p-4">Whatever rule you specify</td></tr>
-                                <tr><td className="p-4 font-bold">Cart fragments</td><td className="p-4">Loaded {spec("woocommerce-cart-fragments-default").value} (checked {asOf("woocommerce-cart-fragments-default")})</td><td className="p-4">No WordPress cart script</td></tr>
-                                <tr><td className="p-4 font-bold">APIs</td><td className="p-4">REST API: {spec("woocommerce-rest-api-scope").value}; Store API: {spec("woocommerce-store-api-scope").value} (checked {asOf("woocommerce-rest-api-scope")})</td><td className="p-4">The API is whatever your build exposes</td></tr>
-                                <tr><td className="p-4 font-bold">Order storage</td><td className="p-4">HPOS {spec("woocommerce-hpos-default").value} (checked {asOf("woocommerce-hpos-default")})</td><td className="p-4">Your own database schema</td></tr>
-                                <tr><td className="p-4 font-bold">Plugins</td><td className="p-4">Each plugin&apos;s developer updates and supports it; you test the updates</td><td className="p-4">Features built or bought one at a time</td></tr>
-                                <tr><td className="p-4 font-bold">Hosting, security and code</td><td className="p-4">You pick the host and keep WordPress, the theme and plugins patched</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Checkout</th><td className="p-4">Blocks checkout on {spec("woocommerce-blocks-checkout-default").value}; classic checkout fields: {spec("woocommerce-classic-checkout-fields").value}; guest checkout {spec("woocommerce-guest-checkout-default").value} (checked {asOf("woocommerce-blocks-checkout-default")}; sources: <a href={spec("woocommerce-blocks-checkout-default").source} className="text-cognac hover:underline" target="_blank" rel="noopener noreferrer">blocks default</a>, <a href={spec("woocommerce-classic-checkout-fields").source} className="text-cognac hover:underline" target="_blank" rel="noopener noreferrer">checkout fields</a>)</td><td className="p-4">Built to your flow on your payment provider</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Shipping estimate</th><td className="p-4">&quot;Hide shipping costs until an address is entered&quot; is {spec("woocommerce-shipping-cost-requires-address-default").value} (checked {asOf("woocommerce-shipping-cost-requires-address-default")})</td><td className="p-4">Whatever rule you specify</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Cart fragments</th><td className="p-4">Loaded {spec("woocommerce-cart-fragments-default").value} (checked {asOf("woocommerce-cart-fragments-default")})</td><td className="p-4">No WordPress cart script</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">APIs</th><td className="p-4">REST API: {spec("woocommerce-rest-api-scope").value}; Store API: {spec("woocommerce-store-api-scope").value} (checked {asOf("woocommerce-rest-api-scope")})</td><td className="p-4">The API is whatever your build exposes</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Order storage</th><td className="p-4">HPOS {spec("woocommerce-hpos-default").value} (checked {asOf("woocommerce-hpos-default")})</td><td className="p-4">Your own database schema</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Plugins</th><td className="p-4">Each plugin&apos;s developer updates and supports it; you test the updates</td><td className="p-4">Features built or bought one at a time</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Hosting, security and code</th><td className="p-4">You pick the host and keep WordPress, the theme and plugins patched</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -228,22 +228,22 @@ export default function WooCommerceVsCustomWebsitePage() {
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr>
-                                    <td className="p-4 font-bold">Catalog</td>
+                                    <th scope="row" className="row-head p-4 font-bold">Catalog</th>
                                     <td className="p-4">Products, variants and bulk updates fit the existing tools</td>
                                     <td className="p-4">Pricing, configuration or fulfillment rules require repeated manual work that a defined custom workflow would remove</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold">Plugin load</td>
+                                    <th scope="row" className="row-head p-4 font-bold">Plugin load</th>
                                     <td className="p-4">Maintained plugins cover the required workflows and updates pass staging checks</td>
                                     <td className="p-4">A long plugin list, renewals adding up, and checkout has broken from an update before</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold">Budget</td>
+                                    <th scope="row" className="row-head p-4 font-bold">Budget</th>
                                     <td className="p-4">Pre-revenue or thin margins, where every dollar belongs in stock or ads</td>
                                     <td className="p-4">You can fund a defined build and the running costs it removes are real money to you</td>
                                 </tr>
                                 <tr>
-                                    <td className="p-4 font-bold">Who fixes it</td>
+                                    <th scope="row" className="row-head p-4 font-bold">Who fixes it</th>
                                     <td className="p-4">No developer on call, and you rely on plugin support and forums</td>
                                     <td className="p-4">You can fund ongoing engineering as well as a CMS your staff can use</td>
                                 </tr>
@@ -278,12 +278,12 @@ export default function WooCommerceVsCustomWebsitePage() {
                                 <tr><th className="p-4">Area</th><th className="p-4">WooCommerce</th><th className="p-4">Headless WooCommerce</th><th className="p-4">Custom commerce</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Editing</td><td className="p-4">WordPress and Woo admin</td><td className="p-4">Woo admin plus preview integration</td><td className="p-4">Chosen CMS and operational interface</td></tr>
-                                <tr><td className="p-4 font-bold">Features</td><td className="p-4">Core plus plugins and custom code</td><td className="p-4">Same backend with frontend API work</td><td className="p-4">Explicitly designed or integrated</td></tr>
-                                <tr><td className="p-4 font-bold">Performance</td><td className="p-4">Depends on implementation and operations</td><td className="p-4">Frontend control with backend and API constraints</td><td className="p-4">Depends on architecture and implementation</td></tr>
-                                <tr><td className="p-4 font-bold">Updates</td><td className="p-4">Core, WordPress, theme and plugins</td><td className="p-4">Woo stack plus frontend dependencies</td><td className="p-4">Updates to the website, its software and connected services</td></tr>
-                                <tr><td className="p-4 font-bold">Ownership</td><td className="p-4">Code, data, licenses and accounts vary</td><td className="p-4">More repositories and deployment boundaries</td><td className="p-4">Defined by contract and provider terms</td></tr>
-                                <tr><td className="p-4 font-bold">Exit</td><td className="p-4">Products export; other data needs inventory</td><td className="p-4">Backend plus frontend and integration handoff</td><td className="p-4">Data, code, documentation and service portability</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Editing</th><td className="p-4">WordPress and Woo admin</td><td className="p-4">Woo admin plus preview integration</td><td className="p-4">Chosen CMS and operational interface</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Features</th><td className="p-4">Core plus plugins and custom code</td><td className="p-4">Same backend with frontend API work</td><td className="p-4">Explicitly designed or integrated</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Performance</th><td className="p-4">Depends on implementation and operations</td><td className="p-4">Frontend control with backend and API constraints</td><td className="p-4">Depends on architecture and implementation</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Updates</th><td className="p-4">Core, WordPress, theme and plugins</td><td className="p-4">Woo stack plus frontend dependencies</td><td className="p-4">Updates to the website, its software and connected services</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Ownership</th><td className="p-4">Code, data, licenses and accounts vary</td><td className="p-4">More repositories and deployment boundaries</td><td className="p-4">Defined by contract and provider terms</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Exit</th><td className="p-4">Products export; other data needs inventory</td><td className="p-4">Backend plus frontend and integration handoff</td><td className="p-4">Data, code, documentation and service portability</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -510,8 +510,7 @@ export default function WooCommerceVsCustomWebsitePage() {
                             days</strong>, with a full crawl validation before DNS cutover and no ranking losses recorded
                             in the 30 days after launch. At the other end,{" "}
                             <Link href="/work/enterprise-ops" className="text-cognac hover:underline font-medium">an operations platform</Link>{" "}
-                            with live profit calculations and real user roles has been in{" "}
-                            <strong>continuous development since November 2025</strong> and is still being added to. Same team, same stack, a very different elapsed time,
+                            with live profit calculations and real user roles has been in <strong>continuous development since November 2025</strong> and is still being added to. Same team, same stack, a very different elapsed time,
                             driven entirely by what was being built.
                         </BlogText>
 

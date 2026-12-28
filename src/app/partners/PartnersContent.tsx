@@ -10,6 +10,7 @@ import FaqRows from "@/components/ui/FaqRows";
 import { POST_LAUNCH_SUPPORT } from "@/data/company-facts";
 import { partnerFaqs } from "@/data/partner-faqs";
 import hover from "./PartnersHover.module.css";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 const anton = { className: "font-anton-face" };
 
@@ -129,7 +130,7 @@ export default function PartnersContent() {
               <p className="mt-4 leading-7 text-stone-700">{item.body}</p>
             </div>
           ))}
-          <Link href="/work" className={`col-span-full mt-5 font-bold text-cognac underline underline-offset-4 ${hover.textAction}`}>Review the work ↗</Link>
+          <Link href="/work" className={`col-span-full mt-5 font-bold text-cognac underline underline-offset-4 ${hover.textAction}`}><ArrowLabel>Review the work</ArrowLabel></Link>
         </div>
       </section>
 

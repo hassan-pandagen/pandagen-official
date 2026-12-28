@@ -173,7 +173,7 @@ export default function WebsiteCostCheckPage() {
               </figcaption>
               <div className={styles.reportBody}>
                 <p className={styles.quoteLabel}>Quote from a UK agency</p>
-                <p className={styles.quote}>{usd(EXAMPLE_AMOUNT)} <span>USD</span></p>
+                <p className={styles.quote}>{`${usd(EXAMPLE_AMOUNT)} `}<span>USD</span></p>
                 <p className={styles.share}><strong>{ukShare}%</strong> of {uk.listings} UK partners list a lower starting price</p>
                 <div className={styles.track} aria-hidden="true">
                   <span style={{ width: `${ukShare}%` }} />

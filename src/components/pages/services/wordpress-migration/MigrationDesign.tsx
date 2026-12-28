@@ -25,6 +25,7 @@ import { asOf, spec } from "@/data/spec-facts";
 import s from "@/components/redesign/CommercialPreview.module.css";
 import v from "./MigrationPreview.module.css";
 import t from "../DataTable.module.css";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 
 const stages = [
@@ -76,7 +77,7 @@ export function WordPressMigrationPreview() {
       <div className={v.pathHead} style={{ top: `${96 + index * 82}px`, zIndex: 6 - index }}>
         <span>0{index + 1}.</span><h3>{path.title}</h3><span className={v.pathArrow} aria-hidden="true">↙</span>
       </div>
-      <div className={v.pathBody}><div><p className={v.pathLabel}>Path {String.fromCharCode(65 + index)} / {path.label}</p><p>{path.body}</p><Link href={path.href} className={v.pathLink}>{path.note} ↗</Link></div></div>
+      <div className={v.pathBody}><div><p className={v.pathLabel}>Path {String.fromCharCode(65 + index)} / {path.label}</p><p>{path.body}</p><Link href={path.href} className={v.pathLink}><ArrowLabel>{path.note}</ArrowLabel></Link></div></div>
       {renderPath(index + 1)}
       {index === paths.length - 1 && <div className={v.pathTail} aria-hidden="true" />}
     </div>;
@@ -107,18 +108,18 @@ export function WordPressMigrationPreview() {
             </Link>
           </div>
         </div>
-        <div className={v.browser}><div className={v.browserBar}><span className={v.dots} aria-hidden="true"><i/><i/><i/></span><span>Completed client work / Ladies 4 Jesus</span></div><EditorScreenshot notes={false} src="/work/ladies-4-jesus.png" alt="Ladies 4 Jesus community homepage after its WordPress rebuild" width={1912} height={914} sizes="(min-width: 901px) 50vw, 100vw" priority /><p className={v.browserCaption}>A WordPress community site rebuilt for owner-managed publishing and moderated submissions. <Link href="/work/ladies-4-jesus">See the case study ↗</Link></p><ServicePreviewEnlarge src="/work/ladies-4-jesus.png" alt="Ladies 4 Jesus community homepage after its WordPress rebuild" /></div>
+        <div className={v.browser}><div className={v.browserBar}><span className={v.dots} aria-hidden="true"><i/><i/><i/></span><span>Completed client work / Ladies 4 Jesus</span></div><EditorScreenshot notes={false} src="/work/ladies-4-jesus.png" alt="Ladies 4 Jesus community homepage after its WordPress rebuild" width={1912} height={914} sizes="(min-width: 901px) 50vw, 100vw" priority /><p className={v.browserCaption}>A WordPress community site rebuilt for owner-managed publishing and moderated submissions. <Link href="/work/ladies-4-jesus"><ArrowLabel>See the case study</ArrowLabel></Link></p><ServicePreviewEnlarge src="/work/ladies-4-jesus.png" alt="Ladies 4 Jesus community homepage after its WordPress rebuild" /></div>
       </div>
     </div></header>
 
     <section id="client-work" className={`${s.section} ${v.clientWork}`}><div className={s.wrap}>
       <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>01 / See the work</p><h2 className={v.narrativeTitle}>MyCustomPatches moved off WordPress in about 22 days.</h2></div><p>MyCustomPatches moved from an older WordPress site to a custom quote-request site (customers ask for a quote; there is no online checkout). The owner, Matt Conner, put it this way on Clutch: &ldquo;I&apos;ve had issues with wordpress and now everything is fixed.&rdquo; The changeover had no recorded downtime.</p></FadeIn>
       <div className={v.proofGrid}>
-        <FadeIn><EditorScreenshot enlargeUnannotated src="/work/mycustompatches-product-template.png" alt="MyCustomPatches product template on the completed site" width={1912} height={914} sizes="(min-width: 900px) 54vw, 100vw" className={v.proofImage} /><div className={v.proofFacts}><div><strong>{requiredMetric("mycustompatches", "delivery-days")}</strong><span>Recorded delivery</span></div><div><strong>{requiredMetric("mycustompatches", "templates")}</strong><span>Distinct templates rebuilt</span></div><div><strong>{requiredMetric("mycustompatches", "downtime")}</strong><span>Recorded downtime at launch</span></div></div><Link href="/work/mycustompatches" className={v.imageLink}>Explore the complete project record ↗</Link></FadeIn>
-        <FadeIn delay={2}><figure className={v.review}><p className={v.reviewLabel}>In the client&apos;s words</p><blockquote>“{review.snippet}”</blockquote><figcaption><p>{review.name}{" "}<br /><a href={review.href} target="_blank" rel="noopener noreferrer">Read the verified Clutch review ↗</a></p></figcaption></figure><p className={v.proofNote}>That delivery time and cutover result describe this project. Your site gets its own written scope and launch plan.</p></FadeIn>
+        <FadeIn><EditorScreenshot enlargeUnannotated src="/work/mycustompatches-product-template.png" alt="MyCustomPatches product template on the completed site" width={1912} height={914} sizes="(min-width: 900px) 54vw, 100vw" className={v.proofImage} /><div className={v.proofFacts}><div><strong>{requiredMetric("mycustompatches", "delivery-days")}</strong><span>Recorded delivery</span></div><div><strong>{requiredMetric("mycustompatches", "templates")}</strong><span>Distinct templates rebuilt</span></div><div><strong>{requiredMetric("mycustompatches", "downtime")}</strong><span>Recorded downtime at launch</span></div></div><Link href="/work/mycustompatches" className={v.imageLink}><ArrowLabel>Explore the complete project record</ArrowLabel></Link></FadeIn>
+        <FadeIn delay={2}><figure className={v.review}><p className={v.reviewLabel}>In the client&apos;s words</p><blockquote>“{review.snippet}”</blockquote><figcaption><p>{review.name}{" "}<br /><a href={review.href} target="_blank" rel="noopener noreferrer"><ArrowLabel>Read the verified Clutch review</ArrowLabel></a></p></figcaption></figure><p className={v.proofNote}>That delivery time and cutover result describe this project. Your site gets its own written scope and launch plan.</p></FadeIn>
       </div>
-      <FadeIn className={v.ladiesReview}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Ladies 4 Jesus / Client review excerpt</p><blockquote>“I am so glad I chose to work with them.”</blockquote></div><div className={v.ladiesAttribution}><Link href="/work/ladies-4-jesus" className={v.ladiesImage}><Image src="/work/ladies-4-jesus-devotionals.png" alt="Ladies 4 Jesus devotional publishing page" width={640} height={306} sizes="(min-width: 900px) 300px, 90vw" /></Link><strong>{ladiesReview.name}</strong><span>Trustpilot, {ladiesReview.date}</span><a href={ladiesReview.href} target="_blank" rel="noopener noreferrer">Read the full review ↗</a><Link href="/work/ladies-4-jesus">See the Ladies 4 Jesus project ↗</Link></div></FadeIn>
-      <FadeIn className={v.related}><Image src="/work/panda-patches.png" alt="Panda Patches storefront" width={640} height={306} sizes="200px" /><div><span className={`${s.eyebrow} ${v.eyebrow}`}>Another WordPress rebuild / Founder-affiliated</span><h3>Panda Patches</h3><p>A storefront, content editor and operations system. Panda Patches shares an owner with PandaCodeGen, so this is first-party work rather than independent client proof.</p></div><Link href="/work/panda-patches" className={s.textLink}>See the build ↗</Link></FadeIn>
+      <FadeIn className={v.ladiesReview}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Ladies 4 Jesus / Client review excerpt</p><blockquote>“I am so glad I chose to work with them.”</blockquote></div><div className={v.ladiesAttribution}><Link href="/work/ladies-4-jesus" className={v.ladiesImage}><Image src="/work/ladies-4-jesus-devotionals.png" alt="Ladies 4 Jesus devotional publishing page" width={640} height={306} sizes="(min-width: 900px) 300px, 90vw" /></Link><strong>{ladiesReview.name}</strong><span>Trustpilot, {ladiesReview.date}</span><a href={ladiesReview.href} target="_blank" rel="noopener noreferrer"><ArrowLabel>Read the full review</ArrowLabel></a><Link href="/work/ladies-4-jesus"><ArrowLabel>See the Ladies 4 Jesus project</ArrowLabel></Link></div></FadeIn>
+      <FadeIn className={v.related}><Image src="/work/panda-patches.png" alt="Panda Patches storefront" width={640} height={306} sizes="200px" /><div><span className={`${s.eyebrow} ${v.eyebrow}`}>Another WordPress rebuild / Founder-affiliated</span><h3>Panda Patches</h3><p>A storefront, content editor and operations system. Panda Patches shares an owner with PandaCodeGen, so this is first-party work rather than independent client proof.</p></div><Link href="/work/panda-patches" className={s.textLink}><ArrowLabel>See the build</ArrowLabel></Link></FadeIn>
     </div></section>
 
     <QuotedIn />
@@ -134,7 +135,7 @@ export function WordPressMigrationPreview() {
 
     <section id="owner-voices" className={`${s.section} ${v.voices}`}><div className={s.wrap}>
       <FadeIn className={`${s.sectionHead} ${v.sectionHead}`}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>From owners on Reddit</p><h2 className={v.narrativeTitle}>One WordPress owner on a decade of plugins.</h2></div><p>One line from an r/nextjs thread, where a WordPress owner asked how to move on. They are a Reddit user, not our client, quoted word for word as checked on 3 October 2026.</p></FadeIn>
-      <div className={v.voiceGrid}>{ownerQuotes.map((quote) => <FadeIn key={quote.text}><figure className={v.voice}><blockquote>{quote.text}</blockquote><figcaption><span>{quote.who}</span><a href={THREAD} target="_blank" rel="noopener noreferrer">Read the thread ↗</a></figcaption></figure></FadeIn>)}</div>
+      <div className={v.voiceGrid}>{ownerQuotes.map((quote) => <FadeIn key={quote.text}><figure className={v.voice}><blockquote>{quote.text}</blockquote><figcaption><span>{quote.who}</span><a href={THREAD} target="_blank" rel="noopener noreferrer"><ArrowLabel>Read the thread</ArrowLabel></a></figcaption></figure></FadeIn>)}</div>
     </div></section>
 
     <section id="running-costs" className={`${s.section} ${s.sectionAlt}`}><div className={s.wrap}>
@@ -143,7 +144,7 @@ export function WordPressMigrationPreview() {
         <div>
           <div className={v.costList}>{costLines.map(([label, source], index) => <div key={label}><b aria-hidden="true">0{index + 1}</b><p>{label}</p><span>{source}</span></div>)}</div>
           <div className={v.costNote}><h3>What changes after a rebuild</h3><p>A small custom site usually costs about $20 a month to run, plus your yearly domain renewal. That&apos;s Vercel&apos;s Pro plan at {spec("vercel-pro-price").value}, with one seat and the same amount of usage included (read {asOf("vercel-pro-price")}), and the Sanity editor on its free plan for up to 20 people. More seats or heavy use cost extra. The plugin licences and plugin updates go. The site&apos;s code still needs updates. Our Website Care &amp; SEO Plan does that from $500 a month, hosting included, or you can use a developer you choose. If you stay on WordPress, the bills in the list stay too. If you keep it only as the editor, you still pay for its hosting and updates.</p></div>
-          <div className={v.costAction}><QuoteModalButton cta="wp_preview_costs" location="wordpress_migration" className={s.textLink}>Send us your renewal list and we&apos;ll total it ↗</QuoteModalButton></div>
+          <div className={v.costAction}><QuoteModalButton cta="wp_preview_costs" location="wordpress_migration" className={s.textLink}><ArrowLabel>Send us your renewal list and we&apos;ll total it</ArrowLabel></QuoteModalButton></div>
         </div>
       </div>
     </div></section>
@@ -153,7 +154,7 @@ export function WordPressMigrationPreview() {
     </div></section>
 
     <section className={`${s.section} ${s.sectionDark}`}><div className={s.wrap}>
-      <div className={v.scopeGrid}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>05 / Starting price</p><p className={v.scopePrice}><PriceAmount value="$1,500" onDark /></p><p className={v.scopeQualifier}>Starter, up to 7 pages. Growth covers 8 to 20 pages from $3,500, and Scale starts at $5,000. Each one includes moving your content and redirecting your old addresses. Paid 30% to start and 70% at launch.</p></div><div><h2 className={v.scopeTitle}>What a WordPress{" "}<br /><span><HeadingEmphasis text="migration costs." phrase="costs" onDark /></span></h2><p className={v.scopeCopy}>You get one fixed price in writing before work begins. It names the pages, redirects, checks and third-party costs. If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Free support runs 15 days after launch on a site of up to 7 pages and 30 days on a larger one. The domain and editor are in your name. So is the hosting, unless you take it with our care plan.</p><div className={s.heroActions}><Link href="/pricing" className={s.buttonLight}>Explore all starting scopes ↗</Link><QuoteModalButton cta="wp_preview_scope" location="wordpress_migration" className={s.buttonLight}>Talk to the founders ↗</QuoteModalButton></div></div></div>
+      <div className={v.scopeGrid}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>05 / Starting price</p><p className={v.scopePrice}><PriceAmount value="$1,500" onDark /></p><p className={v.scopeQualifier}>Starter, up to 7 pages. Growth covers 8 to 20 pages from $3,500, and Scale starts at $5,000. Each one includes moving your content and redirecting your old addresses. Paid 30% to start and 70% at launch.</p></div><div><h2 className={v.scopeTitle}>What a WordPress{" "}<br /><span><HeadingEmphasis text="migration costs." phrase="costs" onDark /></span></h2><p className={v.scopeCopy}>You get one fixed price in writing before work begins. It names the pages, redirects, checks and third-party costs. If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days. Free support runs 15 days after launch on a site of up to 7 pages and 30 days on a larger one. The domain and editor are in your name. So is the hosting, unless you take it with our care plan.</p><div className={s.heroActions}><Link href="/pricing" className={s.buttonLight}><ArrowLabel>Explore all starting scopes</ArrowLabel></Link><QuoteModalButton cta="wp_preview_scope" location="wordpress_migration" className={s.buttonLight}><ArrowLabel>Talk to the founders</ArrowLabel></QuoteModalButton></div></div></div>
       <div className={v.scopeList}><div><b>01 / Written scope</b><p>What we build, what moves and what isn&apos;t included.</p></div><div><b>02 / Handover check</b><p>We aim for 90 or more in Google&apos;s Lighthouse speed test, on mobile and desktop, for the pages named in your quote. We run it three times before handover. It&apos;s a lab test, so it doesn&apos;t promise rankings or sales.</p></div><div><b>03 / Your control</b><p>The code and design files are yours once you&apos;ve paid in full, and the accounts are in your name. The ownership table further down goes through each part.</p></div></div>
     </div></section>
 
@@ -174,17 +175,17 @@ export function WordPressMigrationPreview() {
       <FaqRows faqs={migrationFaqs().map(({ q, a }) => ({ question: q, answer: a }))} />
       <nav className={v.guides} aria-label="WordPress migration guides">
         <Link href="/blog/when-to-rebuild-an-aging-system">When to fix or rebuild a business system</Link>
-        <Link href="/blog/wordpress-migration-cost">What affects a WordPress migration quote ↗</Link>
-        <Link href="/blog/how-to-migrate-wordpress-to-nextjs">The WordPress to Next.js migration steps ↗</Link>
-        <Link href="/blog/will-migrating-hurt-my-seo">What a website move means for SEO ↗</Link>
-        <Link href="/blog/wordpress-vs-nextjs">WordPress or Next.js: requirements and cost ↗</Link>
-        <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years">What WordPress costs over three years ↗</Link>
-        <Link href="/blog/how-to-fix-slow-wordpress">How to fix a slow WordPress site ↗</Link>
-        <Link href="/blog/elementor-kills-seo">Does Elementor hurt SEO? ↗</Link>
-        <Link href="/blog/wordpress-traffic-drop-speed">Why WordPress traffic drops ↗</Link>
-        <Link href="/blog/wordpress-ai-security-risk-2026">WordPress AI plugin security ↗</Link>
+        <Link href="/blog/wordpress-migration-cost"><ArrowLabel>What affects a WordPress migration quote</ArrowLabel></Link>
+        <Link href="/blog/how-to-migrate-wordpress-to-nextjs"><ArrowLabel>The WordPress to Next.js migration steps</ArrowLabel></Link>
+        <Link href="/blog/will-migrating-hurt-my-seo"><ArrowLabel>What a website move means for SEO</ArrowLabel></Link>
+        <Link href="/blog/wordpress-vs-nextjs"><ArrowLabel>WordPress or Next.js: requirements and cost</ArrowLabel></Link>
+        <Link href="/blog/wordpress-vs-custom-code-real-cost-3-years"><ArrowLabel>What WordPress costs over three years</ArrowLabel></Link>
+        <Link href="/blog/how-to-fix-slow-wordpress"><ArrowLabel>How to fix a slow WordPress site</ArrowLabel></Link>
+        <Link href="/blog/elementor-kills-seo"><ArrowLabel>Does Elementor hurt SEO?</ArrowLabel></Link>
+        <Link href="/blog/wordpress-traffic-drop-speed"><ArrowLabel>Why WordPress traffic drops</ArrowLabel></Link>
+        <Link href="/blog/wordpress-ai-security-risk-2026"><ArrowLabel>WordPress AI plugin security</ArrowLabel></Link>
       </nav>
-      <div style={{ marginTop: 30 }}><QuoteModalButton cta="wp_preview_close" location="wordpress_migration" className={s.button}>Talk to the founders ↗</QuoteModalButton></div>
+      <div style={{ marginTop: 30 }}><QuoteModalButton cta="wp_preview_close" location="wordpress_migration" className={s.button}><ArrowLabel>Talk to the founders</ArrowLabel></QuoteModalButton></div>
     </div></section>
   </div></PreviewShell>;
 }

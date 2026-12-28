@@ -188,10 +188,10 @@ export default function WebsiteCostGuide() {
                                 <tr><th className="p-4">Cost</th><th className="p-4">How it is worked out</th><th className="p-4">Year one</th><th className="p-4">Each year after</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Build</td><td className="p-4">Starter tier, one-time, from our published price</td><td className="p-4">{usd(BUDGET.build)}</td><td className="p-4">{usd(0)}</td></tr>
-                                <tr><td className="p-4 font-bold">Hosting</td><td className="p-4">Vercel Pro hosting fee, {spec("vercel-pro-price").value} (read in {asOf("vercel-pro-price")}), twelve months</td><td className="p-4">{usd(BUDGET.hosting)}</td><td className="p-4">{usd(BUDGET.hosting)}</td></tr>
-                                <tr><td className="p-4 font-bold">Email</td><td className="p-4">Microsoft 365 Business Basic, {spec("microsoft-365-business-basic-price").value}, two people, twelve months</td><td className="p-4">{usd(BUDGET.email)}</td><td className="p-4">{usd(BUDGET.email)}</td></tr>
-                                <tr className="bg-stone-50 font-bold text-charcoal"><td className="p-4">Total</td><td className="p-4">Before the domain, tax and any extra work you ask for later</td><td className="p-4">{usd(BUDGET.build + BUDGET.hosting + BUDGET.email)}</td><td className="p-4">{usd(BUDGET.hosting + BUDGET.email)}</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Build</th><td className="p-4">Starter tier, one-time, from our published price</td><td className="p-4">{usd(BUDGET.build)}</td><td className="p-4">{usd(0)}</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Hosting</th><td className="p-4">Vercel Pro hosting fee, {spec("vercel-pro-price").value} (read in {asOf("vercel-pro-price")}), twelve months</td><td className="p-4">{usd(BUDGET.hosting)}</td><td className="p-4">{usd(BUDGET.hosting)}</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Email</th><td className="p-4">Microsoft 365 Business Basic, {spec("microsoft-365-business-basic-price").value}, two people, twelve months</td><td className="p-4">{usd(BUDGET.email)}</td><td className="p-4">{usd(BUDGET.email)}</td></tr>
+                                <tr className="bg-stone-50 font-bold text-charcoal"><th scope="row" className="row-head p-4 font-bold">Total</th><td className="p-4">Before the domain, tax and any extra work you ask for later</td><td className="p-4">{usd(BUDGET.build + BUDGET.hosting + BUDGET.email)}</td><td className="p-4">{usd(BUDGET.hosting + BUDGET.email)}</td></tr>
                             </tbody>
                         </table>
                     </div>

@@ -181,13 +181,13 @@ export default function WebflowVsCustomWebsitePage() {
                                 <tr><th className="p-4">What to check</th><th className="p-4">Webflow</th><th className="p-4">Custom website</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Plan jump</td><td className="p-4">Premium {spec("webflow-premium-price").value}, then Team {spec("webflow-team-price").value} on an annual contract, with nothing in between (checked {asOf("webflow-team-price")})</td><td className="p-4">No plan tiers; more features are scoped work</td></tr>
-                                <tr><td className="p-4 font-bold">Code export</td><td className="p-4">{spec("webflow-code-export-scope").value} (checked {asOf("webflow-code-export-scope")})</td><td className="p-4">Your repository, CMS data and accounts</td></tr>
-                                <tr><td className="p-4 font-bold">Free Starter plan</td><td className="p-4">{spec("webflow-starter-limits").value} (lifetime form cap; checked {asOf("webflow-starter-limits")})</td><td className="p-4">No free tier; hosting is a running cost</td></tr>
-                                <tr><td className="p-4 font-bold">Ecommerce fee</td><td className="p-4">Ecommerce Standard $29 a month billed yearly, with a 2% transaction fee (checked {asOf("webflow-ecommerce-plan-prices")})</td><td className="p-4">Your payment provider&apos;s fees only</td></tr>
-                                <tr><td className="p-4 font-bold">Legacy Editor</td><td className="p-4">Removed August 4, 2026, per Webflow&apos;s deprecation FAQ (not rechecked December 17); editors moved to client or limited seats</td><td className="p-4">The editor roles you specify</td></tr>
-                                <tr><td className="p-4 font-bold">App hosting</td><td className="p-4">Webflow Cloud runs {spec("webflow-cloud-frameworks").value}; DevLink: {spec("webflow-devlink-direction").value} (checked {asOf("webflow-cloud-frameworks")})</td><td className="p-4">Any framework on hosting you choose</td></tr>
-                                <tr><td className="p-4 font-bold">Hosting, security and code</td><td className="p-4">Webflow hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Plan jump</th><td className="p-4">Premium {spec("webflow-premium-price").value}, then Team {spec("webflow-team-price").value} on an annual contract, with nothing in between (checked {asOf("webflow-team-price")})</td><td className="p-4">No plan tiers; more features are scoped work</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Code export</th><td className="p-4">{spec("webflow-code-export-scope").value} (checked {asOf("webflow-code-export-scope")})</td><td className="p-4">Your repository, CMS data and accounts</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Free Starter plan</th><td className="p-4">{spec("webflow-starter-limits").value} (lifetime form cap; checked {asOf("webflow-starter-limits")})</td><td className="p-4">No free tier; hosting is a running cost</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Ecommerce fee</th><td className="p-4">Ecommerce Standard $29 a month billed yearly, with a 2% transaction fee (checked {asOf("webflow-ecommerce-plan-prices")})</td><td className="p-4">Your payment provider&apos;s fees only</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Legacy Editor</th><td className="p-4">Removed August 4, 2026, per Webflow&apos;s deprecation FAQ (not rechecked December 17); editors moved to client or limited seats</td><td className="p-4">The editor roles you specify</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">App hosting</th><td className="p-4">Webflow Cloud runs {spec("webflow-cloud-frameworks").value}; DevLink: {spec("webflow-devlink-direction").value} (checked {asOf("webflow-cloud-frameworks")})</td><td className="p-4">Any framework on hosting you choose</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Hosting, security and code</th><td className="p-4">Webflow hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name in case the builder leaves</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -195,8 +195,7 @@ export default function WebflowVsCustomWebsitePage() {
                     <BlogHeader id="cost-and-speed">How does Webflow compare to custom development on cost and speed?</BlogHeader>
                     <div data-speakable="true">
                         <BlogText>
-                            Webflow costs {spec("webflow-premium-price").value} on Premium or{" "}
-                            {spec("webflow-team-price").value} on Team, billed yearly, while a custom website is a
+                            Webflow costs {spec("webflow-premium-price").value} on Premium or {spec("webflow-team-price").value} on Team, billed yearly, while a custom website is a
                             one-off build plus hosting and upkeep; Webflow agencies list a median starting price of
                             $5,000 (self-reported starting prices, with a different scope from our tiers). On speed,
                             neither has a fixed score, and the details are in the cost and speed sections below.
@@ -247,8 +246,7 @@ export default function WebflowVsCustomWebsitePage() {
                         Traditional Webflow hosting serves the pages you build in the Designer. Webflow Cloud hosts apps
                         built in {spec("webflow-cloud-frameworks").value} (checked {asOf("webflow-cloud-frameworks")}).
                         As of 30 November 2026, Webflow&apos;s pricing page listed Webflow AI, an MCP server and Webflow
-                        Cloud on every site plan from the free Starter up, and AEO agents on the{" "}
-                        {spec("webflow-team-price").value} Team plan. That narrows the gap with a custom build for
+                        Cloud on every site plan from the free Starter up, and AEO agents on the {spec("webflow-team-price").value} Team plan. That narrows the gap with a custom build for
                         small app features and AI-assisted editing.
                     </BlogText>
                     <BlogText>
@@ -259,8 +257,7 @@ export default function WebflowVsCustomWebsitePage() {
 
                     <BlogHeader>Do you own your Webflow site, and can you export it?</BlogHeader>
                     <BlogText>
-                        You own your Webflow content, and Webflow&apos;s code export gives you{" "}
-                        {spec("webflow-code-export-scope").value} (checked {asOf("webflow-code-export-scope")}). So
+                        You own your Webflow content, and Webflow&apos;s code export gives you {spec("webflow-code-export-scope").value} (checked {asOf("webflow-code-export-scope")}). So
                         you can take the design and static pages, but CMS-driven pages, accounts and a store have to be
                         rebuilt.
                     </BlogText>
@@ -279,8 +276,7 @@ export default function WebflowVsCustomWebsitePage() {
 
                     <BlogHeader>What does Webflow cost over three years?</BlogHeader>
                     <BlogText>
-                        Webflow costs {spec("webflow-premium-price").value} on Premium and{" "}
-                        {spec("webflow-team-price").value} on Team, billed yearly, with no plan in between. Over three
+                        Webflow costs {spec("webflow-premium-price").value} on Premium and {spec("webflow-team-price").value} on Team, billed yearly, with no plan in between. Over three
                         years that&apos;s $900 on Premium or $90,000 on Team, before add-ons, seats and commerce fees.
                     </BlogText>
                     <BlogText>
@@ -297,13 +293,13 @@ export default function WebflowVsCustomWebsitePage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-600">
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Starter</td><td className="py-2 pr-4">Free</td><td className="py-2">{spec("webflow-starter-limits").value}</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Basic</td><td className="py-2 pr-4">{spec("webflow-basic-price").value}</td><td className="py-2">Custom domain, {spec("webflow-basic-limits").value}</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Premium</td><td className="py-2 pr-4">{spec("webflow-premium-price").value}</td><td className="py-2">Adds Webflow CMS, selectable bandwidth, site search, code components</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4"><strong>Team</strong> (Platform plan)</td><td className="py-2 pr-4"><strong>{spec("webflow-team-price").value}</strong></td><td className="py-2">Annual contract required. Includes {spec("webflow-team-inclusions").value}; additional sites and extras are quoted by Webflow</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Optimize add-on</td><td className="py-2 pr-4">{spec("webflow-optimize-addon").value}</td><td className="py-2">Scales on page views</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Analyze add-on</td><td className="py-2 pr-4">{spec("webflow-analyze-addon").value}</td><td className="py-2">Scales on sessions</td></tr>
-                                <tr><td className="py-2 pr-4">Localize</td><td className="py-2 pr-4">{spec("webflow-localize-essential").value} or {spec("webflow-localize-advanced").value}</td><td className="py-2">Essential covers 1 to 3 locales, Advanced 1 to 10</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">Starter</th><td className="py-2 pr-4">Free</td><td className="py-2">{spec("webflow-starter-limits").value}</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">Basic</th><td className="py-2 pr-4">{spec("webflow-basic-price").value}</td><td className="py-2">Custom domain, {spec("webflow-basic-limits").value}</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">Premium</th><td className="py-2 pr-4">{spec("webflow-premium-price").value}</td><td className="py-2">Adds Webflow CMS, selectable bandwidth, site search, code components</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal"><strong>Team</strong> (Platform plan)</th><td className="py-2 pr-4"><strong>{spec("webflow-team-price").value}</strong></td><td className="py-2">Annual contract required. Includes {spec("webflow-team-inclusions").value}; additional sites and extras are quoted by Webflow</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">Optimize add-on</th><td className="py-2 pr-4">{spec("webflow-optimize-addon").value}</td><td className="py-2">Scales on page views</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">Analyze add-on</th><td className="py-2 pr-4">{spec("webflow-analyze-addon").value}</td><td className="py-2">Scales on sessions</td></tr>
+                                <tr><th scope="row" className="row-head py-2 pr-4 font-normal">Localize</th><td className="py-2 pr-4">{spec("webflow-localize-essential").value} or {spec("webflow-localize-advanced").value}</td><td className="py-2">Essential covers 1 to 3 locales, Advanced 1 to 10</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -328,8 +324,7 @@ export default function WebflowVsCustomWebsitePage() {
                     <BlogHeader id="agency-prices">What Webflow agencies charge</BlogHeader>
                     <BlogText>
                         Webflow Certified Partners list a starting price on Webflow&apos;s partner directory. We read
-                        every listing on December 5, 2026:{" "}
-                        {spec("webflow-partner-starting-prices").value}. These are self-reported starting prices, not
+                        every listing on December 5, 2026: {spec("webflow-partner-starting-prices").value}. These are self-reported starting prices, not
                         final quotes, and each partner&apos;s scope differs from our tiers. To see where a quote you&apos;ve received sits among
                         them, or to build a first- and second-year Webflow budget, use our free{" "}
                         <Link href="/tools/website-cost-check" className="text-cognac hover:underline">Website Cost Check</Link>.
@@ -396,11 +391,11 @@ export default function WebflowVsCustomWebsitePage() {
                                 <tr><th className="p-4">Business profile</th><th className="p-4">Technical capacity</th><th className="p-4">Content operation</th><th className="p-4">Usually points to</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Solo consultant, brochure site</td><td className="p-4">None in-house</td><td className="p-4">Occasional, self-edited</td><td className="p-4">Webflow</td></tr>
-                                <tr><td className="p-4 font-bold">Small design-led agency</td><td className="p-4">Design-strong, code-light</td><td className="p-4">Frequent visual iteration</td><td className="p-4">Webflow</td></tr>
-                                <tr><td className="p-4 font-bold">Service business running content SEO</td><td className="p-4">None in-house, has a development relationship</td><td className="p-4">Frequent and structured</td><td className="p-4">Custom</td></tr>
-                                <tr><td className="p-4 font-bold">Product marketing site tied to an app</td><td className="p-4">In-house engineering</td><td className="p-4">Must read product or API data</td><td className="p-4">Custom</td></tr>
-                                <tr><td className="p-4 font-bold">Commerce brand with a large catalogue</td><td className="p-4">Varies</td><td className="p-4">High-volume structured records</td><td className="p-4">Custom or hybrid</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Solo consultant, brochure site</th><td className="p-4">None in-house</td><td className="p-4">Occasional, self-edited</td><td className="p-4">Webflow</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Small design-led agency</th><td className="p-4">Design-strong, code-light</td><td className="p-4">Frequent visual iteration</td><td className="p-4">Webflow</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Service business running content SEO</th><td className="p-4">None in-house, has a development relationship</td><td className="p-4">Frequent and structured</td><td className="p-4">Custom</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Product marketing site tied to an app</th><td className="p-4">In-house engineering</td><td className="p-4">Must read product or API data</td><td className="p-4">Custom</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Commerce brand with a large catalogue</th><td className="p-4">Varies</td><td className="p-4">High-volume structured records</td><td className="p-4">Custom or hybrid</td></tr>
                             </tbody>
                         </table>
                     </div>

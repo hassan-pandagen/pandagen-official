@@ -354,17 +354,17 @@ export default function CloudflareEmDashPage() {
                                     <tr><th className="p-3">Item</th><th className="p-3">In the WordPress export</th><th className="p-3">After conversion</th></tr>
                                 </thead>
                                 <tbody className="divide-y divide-stone-200 text-stone-700">
-                                    <tr><td className="p-3 font-bold">Posts and pages</td><td className="p-3">79</td><td className="p-3">79</td></tr>
-                                    <tr><td className="p-3 font-bold">Media files</td><td className="p-3">37</td><td className="p-3">37, downloaded</td></tr>
-                                    <tr><td className="p-3 font-bold">Category and tag assignments</td><td className="p-3">363</td><td className="p-3">363</td></tr>
-                                    <tr><td className="p-3 font-bold">Scheduled post</td><td className="p-3">1</td><td className="p-3">1, still scheduled for its date (January 1, 2030, so still in the future, as the docs require)</td></tr>
-                                    <tr><td className="p-3 font-bold">Comments</td><td className="p-3">33</td><td className="p-3">0</td></tr>
-                                    <tr><td className="p-3 font-bold">Menu items</td><td className="p-3">70</td><td className="p-3">0 (menus are off in the default settings)</td></tr>
-                                    <tr><td className="p-3 font-bold">Pages that sat under another page</td><td className="p-3">13</td><td className="p-3">0 kept their nesting: /level-1/level-2/level-3/ became /pages/level-3</td></tr>
-                                    <tr><td className="p-3 font-bold">Password-protected post</td><td className="p-3">1</td><td className="p-3">Became a draft; EmDash has no per-post passwords</td></tr>
-                                    <tr><td className="p-3 font-bold">Sticky post</td><td className="p-3">1</td><td className="p-3">No longer marked sticky</td></tr>
-                                    <tr><td className="p-3 font-bold">Content blocks</td><td className="p-3">1,022</td><td className="p-3">936 as EmDash blocks, 86 left as plain code (HTML) that someone must check by hand</td></tr>
-                                    <tr><td className="p-3 font-bold">Links and images pointing at the old WordPress address</td><td className="p-3">Not counted</td><td className="p-3">193 left in the content</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Posts and pages</th><td className="p-3">79</td><td className="p-3">79</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Media files</th><td className="p-3">37</td><td className="p-3">37, downloaded</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Category and tag assignments</th><td className="p-3">363</td><td className="p-3">363</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Scheduled post</th><td className="p-3">1</td><td className="p-3">1, still scheduled for its date (January 1, 2030, so still in the future, as the docs require)</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Comments</th><td className="p-3">33</td><td className="p-3">0</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Menu items</th><td className="p-3">70</td><td className="p-3">0 (menus are off in the default settings)</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Pages that sat under another page</th><td className="p-3">13</td><td className="p-3">0 kept their nesting: /level-1/level-2/level-3/ became /pages/level-3</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Password-protected post</th><td className="p-3">1</td><td className="p-3">Became a draft; EmDash has no per-post passwords</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Sticky post</th><td className="p-3">1</td><td className="p-3">No longer marked sticky</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Content blocks</th><td className="p-3">1,022</td><td className="p-3">936 as EmDash blocks, 86 left as plain code (HTML) that someone must check by hand</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">Links and images pointing at the old WordPress address</th><td className="p-3">Not counted</td><td className="p-3">193 left in the content</td></tr>
                                 </tbody>
                             </table>
                         </div>
@@ -430,9 +430,9 @@ export default function CloudflareEmDashPage() {
                                     <tr><th className="p-3">Read on</th><th className="p-3">Latest release</th><th className="p-3">GitHub stars</th><th className="p-3">Forks</th><th className="p-3">Reported problems and code changes waiting</th><th className="p-3">Developer downloads (npm), 30 days</th><th className="p-3">Registry plugins</th></tr>
                                 </thead>
                                 <tbody className="divide-y divide-stone-200 text-stone-700">
-                                    <tr><td className="p-3 font-bold">4 Oct 2026</td><td className="p-3">1.0.1</td><td className="p-3">13,326</td><td className="p-3">1,259</td><td className="p-3">365</td><td className="p-3">151,593 (to 1 Oct)</td><td className="p-3">38</td></tr>
-                                    <tr><td className="p-3 font-bold">8 Dec 2026</td><td className="p-3">1.7.1 (7 Dec)</td><td className="p-3">14,770</td><td className="p-3">1,435</td><td className="p-3">291</td><td className="p-3">629,994 (to 7 Dec)</td><td className="p-3">383</td></tr>
-                                    <tr><td className="p-3 font-bold">23 Dec 2026</td><td className="p-3">1.8.0 (14 Dec)</td><td className="p-3">14,929</td><td className="p-3">1,449</td><td className="p-3">300</td><td className="p-3">703,958 (to 21 Dec)</td><td className="p-3">433</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">4 Oct 2026</th><td className="p-3">1.0.1</td><td className="p-3">13,326</td><td className="p-3">1,259</td><td className="p-3">365</td><td className="p-3">151,593 (to 1 Oct)</td><td className="p-3">38</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">8 Dec 2026</th><td className="p-3">1.7.1 (7 Dec)</td><td className="p-3">14,770</td><td className="p-3">1,435</td><td className="p-3">291</td><td className="p-3">629,994 (to 7 Dec)</td><td className="p-3">383</td></tr>
+                                    <tr><th scope="row" className="row-head p-3 font-bold">23 Dec 2026</th><td className="p-3">1.8.0 (14 Dec)</td><td className="p-3">14,929</td><td className="p-3">1,449</td><td className="p-3">300</td><td className="p-3">703,958 (to 21 Dec)</td><td className="p-3">433</td></tr>
                                 </tbody>
                             </table>
                         </div>

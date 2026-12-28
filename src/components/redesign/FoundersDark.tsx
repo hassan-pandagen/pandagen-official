@@ -44,13 +44,13 @@ export default function FoundersDark() {
               <div className="flex items-center gap-5">
                 <Image src={f.image} alt={`${f.first} ${f.last}`} width={96} height={96} className="h-24 w-24 shrink-0 object-cover" />
                 <div><p className="text-xs uppercase tracking-wider" style={{ fontFamily: MONO, color: T.onDarkQuiet }}>{f.title}</p>
-                  <h3 className="mt-2 text-2xl font-semibold">{f.first} {f.last}</h3></div>
+                  <h3 className="mt-2 text-2xl font-semibold">{`${f.first} ${f.last}`}</h3></div>
               </div>
               <p className="mt-5 max-w-[38rem] text-base leading-relaxed" style={{ color: T.onDarkQuiet }}>{f.bio}</p>
               <div className="mt-4 flex flex-wrap gap-5 text-sm">
                 <Link href={f.about} className="underline underline-offset-4">Meet {f.first.split(" ")[0]}</Link>
-                <a href={f.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 underline underline-offset-4">LinkedIn <ArrowUpRight size={15} aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a>
-                {f.github && <a href={f.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 underline underline-offset-4">GitHub <ArrowUpRight size={15} aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a>}
+                <a href={f.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 underline underline-offset-4">LinkedIn <ArrowUpRight size={15} aria-hidden="true" /><span className="sr-only">{` for ${f.first} (opens in a new tab)`}</span></a>
+                {f.github && <a href={f.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 underline underline-offset-4">GitHub <ArrowUpRight size={15} aria-hidden="true" /><span className="sr-only">{` for ${f.first} (opens in a new tab)`}</span></a>}
               </div>
             </li>
           ))}

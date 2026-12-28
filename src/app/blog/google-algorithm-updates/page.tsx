@@ -327,7 +327,7 @@ export default function GoogleAlgorithmUpdatesPage() {
                                         </tr>
                                         {updatesByYear[year].map(u => (
                                             <tr key={`${u.name}-${u.start}`} className="border-t border-stone-200 align-top">
-                                                <td className="px-4 py-3 text-stone-800">{u.name}</td>
+                                                <th scope="row" className="row-head px-4 py-3 text-stone-800 font-normal">{u.name}</th>
                                                 <td className="px-4 py-3">
                                                     <span className={`inline-block rounded-full px-2 py-0.5 text-xs font-semibold ${KIND_CLASS[u.kind] ?? "bg-stone-100 text-stone-600"}`}>
                                                         {KIND_LABEL[u.kind]}

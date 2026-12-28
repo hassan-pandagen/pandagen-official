@@ -581,7 +581,7 @@ body {
 
    Usage:
    1. Add `responsive-stack-table` class to <table>
-   2. First <td> in each row is the card title (displayed full-width, bold on mobile)
+   2. First cell in each row is the card title (displayed full-width, bold on mobile)
    3. All OTHER <td>s need `data-label="Column Name"` matching their <th>
    4. Wrap in a parent div with class `responsive-stack-wrap` to hide the swipe hint
 
@@ -618,8 +618,8 @@ body {
   .responsive-stack-table tbody tr:last-child {
     margin-bottom: 0;
   }
-  /* First td of each row = card title, full width, bold */
-  .responsive-stack-table tr > td:first-child {
+  /* First cell of each row = card title, full width, bold */
+  .responsive-stack-table tbody tr > :is(td, th):first-child {
     display: block;
     padding: 0.875rem 1rem !important;
     background: var(--color-stone-50);
@@ -667,6 +667,13 @@ body {
   .responsive-stack-table tr > td:not(:first-child)::before {
     flex-shrink: 1;
   }
+}
+
+/* The first cell of a row is a heading for screen readers (<th scope="row">), so they can say
+   which row a figure belongs to. It keeps the look of the cells beside it. */
+.row-head {
+  font-family: inherit;
+  text-align: left;
 }
 
 /* ── Every other data table: one rule for the whole site (28 Dec 2026) ──

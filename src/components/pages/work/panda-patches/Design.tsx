@@ -212,8 +212,7 @@ export function PandaPatchesCaseStudyPreview({ faqs = [] }: { faqs?: CaseStudyFa
             </h2>
             <p className="mt-4 max-w-[40rem] text-[14px] leading-[1.55]" style={{ color: T.quiet }}>
               {PAYMENT_INTEGRATION_SCOPE} The owner estimates current tooling at about $55/month (Supabase ~$25, Vercel
-              ~$20, ~$10 for the AI patch generator). That&apos;s an owner estimate, not a reconciled accounting total.{" "}
-              {MIGRATION_PROJECT_DETAILS.pandaPatches.aiGeneratorCost}
+              ~$20, ~$10 for the AI patch generator). That&apos;s an owner estimate, not a reconciled accounting total. {MIGRATION_PROJECT_DETAILS.pandaPatches.aiGeneratorCost}
             </p>
             <div className="mt-4 border-t" style={{ borderColor: T.rule }}>
               {techStack.map((t) => (

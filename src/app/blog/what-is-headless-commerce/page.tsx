@@ -270,14 +270,14 @@ export default function WhatIsHeadlessCommercePage() {
                                 <tr><th className="p-4">Measure</th><th className="p-4">Headless (20 stores)</th><th className="p-4">Theme (24 stores)</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Time for the main part of the home page to show, for real visitors (LCP)</td><td className="p-4">1.48 s (16 stores with data)</td><td className="p-4">1.45 s (20 stores with data)</td></tr>
-                                <tr><td className="p-4 font-bold">Home pages within 2.5 s for real users</td><td className="p-4">16 of 16 with data</td><td className="p-4">19 of 20 with data</td></tr>
-                                <tr><td className="p-4 font-bold">Lighthouse score, home / product</td><td className="p-4">62.5 / 62</td><td className="p-4">72.5 / 65.5</td></tr>
-                                <tr><td className="p-4 font-bold">Lab LCP, home / product</td><td className="p-4">3.5 s / 3.9 s</td><td className="p-4">4.2 s / 4.6 s</td></tr>
-                                <tr><td className="p-4 font-bold">Store&apos;s own JavaScript, home / product</td><td className="p-4">696 KB / 721 KB</td><td className="p-4">439 KB / 477 KB</td></tr>
-                                <tr><td className="p-4 font-bold">Third-party JavaScript, home / product</td><td className="p-4">1,067 KB / 1,056 KB</td><td className="p-4">959 KB / 1,072 KB</td></tr>
-                                <tr><td className="p-4 font-bold">Page weight, home / product</td><td className="p-4">4.8 MB / 3.3 MB</td><td className="p-4">4.8 MB / 4.5 MB</td></tr>
-                                <tr><td className="p-4 font-bold">Product name, price and stock readable by search engines as soon as the page loads (JSON-LD)</td><td className="p-4">16 of 20</td><td className="p-4">20 of 24</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Time for the main part of the home page to show, for real visitors (LCP)</th><td className="p-4">1.48 s (16 stores with data)</td><td className="p-4">1.45 s (20 stores with data)</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Home pages within 2.5 s for real users</th><td className="p-4">16 of 16 with data</td><td className="p-4">19 of 20 with data</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Lighthouse score, home / product</th><td className="p-4">62.5 / 62</td><td className="p-4">72.5 / 65.5</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Lab LCP, home / product</th><td className="p-4">3.5 s / 3.9 s</td><td className="p-4">4.2 s / 4.6 s</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Store&apos;s own JavaScript, home / product</th><td className="p-4">696 KB / 721 KB</td><td className="p-4">439 KB / 477 KB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Third-party JavaScript, home / product</th><td className="p-4">1,067 KB / 1,056 KB</td><td className="p-4">959 KB / 1,072 KB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Page weight, home / product</th><td className="p-4">4.8 MB / 3.3 MB</td><td className="p-4">4.8 MB / 4.5 MB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Product name, price and stock readable by search engines as soon as the page loads (JSON-LD)</th><td className="p-4">16 of 20</td><td className="p-4">20 of 24</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -319,9 +319,9 @@ export default function WhatIsHeadlessCommercePage() {
                                 <tr><th className="p-4">Platform</th><th className="p-4">Who runs the backend</th><th className="p-4">How the storefront connects</th><th className="p-4">What the storefront can reach</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Shopify</td><td className="p-4">Shopify (hosted), including checkout and payments</td><td className="p-4">Storefront API, with Hydrogen (React) or your own stack</td><td className="p-4">Storefront API covers products, collections, prices by country or customer, and carts; ask whether customer logins, checkout and your apps will work with the new storefront before you agree a price</td></tr>
-                                <tr><td className="p-4 font-bold">BigCommerce</td><td className="p-4">BigCommerce (hosted), including checkout and payments</td><td className="p-4">REST and GraphQL Storefront APIs</td><td className="p-4">IDC (June 2024): one connection type (REST) reaches about 100% of features, the other (GraphQL) about 40%, so ask which one your storefront needs. BigCommerce&apos;s docs say the GraphQL Storefront API is read-only for products, and payment handling and storefront tokens need REST</td></tr>
-                                <tr><td className="p-4 font-bold">Medusa</td><td className="p-4">You: a Node.js application, database and providers</td><td className="p-4">Medusa&apos;s own Store API, often with a Next.js storefront</td><td className="p-4">You own the server, so a missing route is code you write rather than a vendor limit</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Shopify</th><td className="p-4">Shopify (hosted), including checkout and payments</td><td className="p-4">Storefront API, with Hydrogen (React) or your own stack</td><td className="p-4">Storefront API covers products, collections, prices by country or customer, and carts; ask whether customer logins, checkout and your apps will work with the new storefront before you agree a price</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">BigCommerce</th><td className="p-4">BigCommerce (hosted), including checkout and payments</td><td className="p-4">REST and GraphQL Storefront APIs</td><td className="p-4">IDC (June 2024): one connection type (REST) reaches about 100% of features, the other (GraphQL) about 40%, so ask which one your storefront needs. BigCommerce&apos;s docs say the GraphQL Storefront API is read-only for products, and payment handling and storefront tokens need REST</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Medusa</th><td className="p-4">You: a Node.js application, database and providers</td><td className="p-4">Medusa&apos;s own Store API, often with a Next.js storefront</td><td className="p-4">You own the server, so a missing route is code you write rather than a vendor limit</td></tr>
                             </tbody>
                         </table>
                     </div>

@@ -269,7 +269,7 @@ export default function MetaCAPISetupCostPage() {
                                     ["Ongoing ownership", "Client takes the alerts after handover", "Monitored, reconciled and maintained under a retainer"],
                                 ].map(([driver, low, high]) => (
                                     <tr key={driver} className="hover:bg-stone-50">
-                                        <td className="p-3 font-medium text-stone-700">{driver}</td>
+                                        <th scope="row" className="row-head p-3 font-medium text-stone-700">{driver}</th>
                                         <td data-label="Cheaper end" className="p-3 text-stone-600">{low}</td>
                                         <td data-label="Expensive end" className="p-3 text-stone-600">{high}</td>
                                     </tr>
@@ -392,7 +392,7 @@ export default function MetaCAPISetupCostPage() {
                                     ["Total", "149", "120", "29"],
                                 ].map(([path, paid, tracked, untracked]) => (
                                     <tr key={path} className="hover:bg-stone-50">
-                                        <td className="p-3 font-medium text-stone-700">{path}</td>
+                                        <th scope="row" className="row-head p-3 font-medium text-stone-700">{path}</th>
                                         <td data-label="Paid orders, all sent and accepted" className="p-3 text-stone-600">{paid}</td>
                                         <td data-label="Carried _fbc, _fbp or UTM" className="p-3 text-stone-600">{tracked}</td>
                                         <td data-label="No _fbc, _fbp or UTM" className="p-3 text-stone-600">{untracked}</td>

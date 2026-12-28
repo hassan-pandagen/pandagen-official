@@ -230,12 +230,12 @@ export default function ElementorSeoPage() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-3 font-semibold">1. One H1, no skipped levels</td><td className="p-3">In Chrome DevTools, run document.querySelectorAll(&apos;h1,h2,h3,h4,h5,h6&apos;) and read the tags in order</td><td className="p-3">The HTML Tag setting on each Heading widget; restyle the size with CSS</td></tr>
-                                <tr><td className="p-3 font-semibold">2. Content in the first HTML</td><td className="p-3">View the page source (Ctrl+U) and search for a sentence and a link from the page</td><td className="p-3">Move text out of sliders, tabs or widgets that load it after the page opens</td></tr>
-                                <tr><td className="p-3 font-semibold">3. SEO plugin active in the editor</td><td className="p-3">Open the page in Elementor and look for your SEO plugin&apos;s panel</td><td className="p-3">Set the title, description and schema there or on the WordPress edit screen, page by page</td></tr>
-                                <tr><td className="p-3 font-semibold">4. Element count by template</td><td className="p-3">Run document.querySelectorAll(&apos;*&apos;).length on each template</td><td className="p-3">Flatten nested containers and drop wrapper widgets</td></tr>
-                                <tr><td className="p-3 font-semibold">5. Builder files on pages that don&apos;t use them</td><td className="p-3">Load a plain text page with the DevTools Network panel open</td><td className="p-3">Elementor&apos;s performance features; remove unused add-on packs</td></tr>
-                                <tr><td className="p-3 font-semibold">6. Elementor Pro version</td><td className="p-3">Plugins screen: 4.2.2 or later</td><td className="p-3">Update; 4.2.2 fixed a critical file upload flaw on 19 August 2026</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">1. One H1, no skipped levels</th><td className="p-3">In Chrome DevTools, run document.querySelectorAll(&apos;h1,h2,h3,h4,h5,h6&apos;) and read the tags in order</td><td className="p-3">The HTML Tag setting on each Heading widget; restyle the size with CSS</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">2. Content in the first HTML</th><td className="p-3">View the page source (Ctrl+U) and search for a sentence and a link from the page</td><td className="p-3">Move text out of sliders, tabs or widgets that load it after the page opens</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">3. SEO plugin active in the editor</th><td className="p-3">Open the page in Elementor and look for your SEO plugin&apos;s panel</td><td className="p-3">Set the title, description and schema there or on the WordPress edit screen, page by page</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">4. Element count by template</th><td className="p-3">Run document.querySelectorAll(&apos;*&apos;).length on each template</td><td className="p-3">Flatten nested containers and drop wrapper widgets</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">5. Builder files on pages that don&apos;t use them</th><td className="p-3">Load a plain text page with the DevTools Network panel open</td><td className="p-3">Elementor&apos;s performance features; remove unused add-on packs</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">6. Elementor Pro version</th><td className="p-3">Plugins screen: 4.2.2 or later</td><td className="p-3">Update; 4.2.2 fixed a critical file upload flaw on 19 August 2026</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -263,20 +263,20 @@ export default function ElementorSeoPage() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-3 font-semibold">Mobile performance score</td><td className="p-3">Median 69; 7 of 29 scored 90 or more, 4 scored under 50 (PageSpeed couldn&apos;t score one site because it couldn&apos;t measure its Speed Index)</td></tr>
-                                <tr><td className="p-3 font-semibold">Largest Contentful Paint (lab)</td><td className="p-3">Median 4.9 seconds; 6 of 30 at 2.5 seconds or faster</td></tr>
-                                <tr><td className="p-3 font-semibold">Total Blocking Time (lab)</td><td className="p-3">Median 114 ms</td></tr>
-                                <tr><td className="p-3 font-semibold">Cumulative Layout Shift (lab)</td><td className="p-3">Median 0.0015; 2 of 30 above 0.1</td></tr>
-                                <tr><td className="p-3 font-semibold">Page elements (DOM)</td><td className="p-3">Median 956; from 194 to 3,240</td></tr>
-                                <tr><td className="p-3 font-semibold">JavaScript transferred</td><td className="p-3">Median 715 KiB</td></tr>
-                                <tr><td className="p-3 font-semibold">Total page weight</td><td className="p-3">Median 3.5 MiB; from 0.2 MiB to 36.2 MiB</td></tr>
-                                <tr><td className="p-3 font-semibold">Headings in the HTML the server sends</td><td className="p-3">30 of 30</td></tr>
-                                <tr><td className="p-3 font-semibold">Links in the HTML the server sends</td><td className="p-3">30 of 30</td></tr>
-                                <tr><td className="p-3 font-semibold">Exactly one H1</td><td className="p-3">16 of 30 (8 had none, 6 had more than one)</td></tr>
-                                <tr><td className="p-3 font-semibold">Skipped a heading level at least once</td><td className="p-3">15 of 30</td></tr>
-                                <tr><td className="p-3 font-semibold">One H1 and no skipped levels</td><td className="p-3">9 of 30</td></tr>
-                                <tr><td className="p-3 font-semibold">Elementor Pro loaded</td><td className="p-3">28 of 30</td></tr>
-                                <tr><td className="p-3 font-semibold">Elementor version (generator tag)</td><td className="p-3">3.20 to 4.4; 5 sites didn&apos;t show one</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Mobile performance score</th><td className="p-3">Median 69; 7 of 29 scored 90 or more, 4 scored under 50 (PageSpeed couldn&apos;t score one site because it couldn&apos;t measure its Speed Index)</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Largest Contentful Paint (lab)</th><td className="p-3">Median 4.9 seconds; 6 of 30 at 2.5 seconds or faster</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Total Blocking Time (lab)</th><td className="p-3">Median 114 ms</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Cumulative Layout Shift (lab)</th><td className="p-3">Median 0.0015; 2 of 30 above 0.1</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Page elements (DOM)</th><td className="p-3">Median 956; from 194 to 3,240</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">JavaScript transferred</th><td className="p-3">Median 715 KiB</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Total page weight</th><td className="p-3">Median 3.5 MiB; from 0.2 MiB to 36.2 MiB</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Headings in the HTML the server sends</th><td className="p-3">30 of 30</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Links in the HTML the server sends</th><td className="p-3">30 of 30</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Exactly one H1</th><td className="p-3">16 of 30 (8 had none, 6 had more than one)</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Skipped a heading level at least once</th><td className="p-3">15 of 30</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">One H1 and no skipped levels</th><td className="p-3">9 of 30</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Elementor Pro loaded</th><td className="p-3">28 of 30</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Elementor version (generator tag)</th><td className="p-3">3.20 to 4.4; 5 sites didn&apos;t show one</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -301,8 +301,7 @@ export default function ElementorSeoPage() {
                     <div data-speakable="true">
                         <BlogText>
                             Most arguments about builders and SEO are about page weight. The other defect visual
-                            builders make easy, and no caching will fix, is{" "}
-                            <BlogHighlight>broken heading hierarchy</BlogHighlight>. In a visual editor you choose a
+                            builders make easy, and no caching will fix, is <BlogHighlight>broken heading hierarchy</BlogHighlight>. In a visual editor you choose a
                             heading by how large it looks, so a designer who wants smaller text picks H4, and the page
                             ships with an outline that reads H1, then H4, then H2. The page looks right and its
                             structure is wrong. In our sample (18 December 2026), only 9 of 30 live Elementor home pages had one H1 and no skipped levels.

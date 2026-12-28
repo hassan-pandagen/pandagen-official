@@ -208,7 +208,7 @@ export default function Page() {
     <p>Both of its plans include every feature, so the plan changes how you pay, not what you get. It is clear about cards: {fact("cprenroll-cards", "its home page")} says it {spec("cprenroll-cards").value}.</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={[`Included on every plan: ${spec("cprenroll-features").value}`, "Public, private, virtual and kiosk classes", "Online booking with deposits and invoices", "Card numbers, eCard codes and expiry dates kept per student", "Apple Wallet and Google Wallet passes"]} />
-    <p><strong>Pricing:</strong> {spec("cprenroll-pricing").value}; {spec("cprenroll-pricing").qualifier} ({fact("cprenroll-pricing", "CPR Enroll pricing")}, checked {asOf("cprenroll-pricing")}).</p>
+    <p><strong>Pricing:</strong>{` ${spec("cprenroll-pricing").value}`}; {spec("cprenroll-pricing").qualifier} ({fact("cprenroll-pricing", "CPR Enroll pricing")}, checked {asOf("cprenroll-pricing")}).</p>
     <p><strong>Best for:</strong> CPR schools that want the full workflow at the lowest base price, especially when students can pay the enrollment fee.</p>
     <p><strong>How it compares:</strong> on Standard, a school that absorbs the fee pays more as online volume grows, and CPR Enroll&apos;s own pricing page says Unlimited+ costs less above about 136 student-paid online enrollments a month. Accounting sync isn&apos;t listed on the pages we read.</p>
 
@@ -217,7 +217,7 @@ export default function Page() {
     <p>Everything is on one plan, so there&apos;s no tier to outgrow. It is open about its limits: {fact("joincpr-cards", "its certification page")} says the certifying body issues its own cards and JoinCPR doesn&apos;t submit rosters to their systems, and {fact("joincpr-integrations", "its integrations page")} says it can&apos;t send your data to other software automatically (no public API, Zapier link or webhooks).</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={["Online registration for individuals and groups", "An embeddable booking widget for your own website", "Corporate training requests, private classes and a client portal", "Email reminders, with texts for students who opt in", "Stripe or Square payments into your own account"]} />
-    <p><strong>Pricing:</strong> {spec("joincpr-price").value}; {spec("joincpr-price").qualifier} ({fact("joincpr-price", "JoinCPR pricing")}, checked {asOf("joincpr-price")}).</p>
+    <p><strong>Pricing:</strong>{` ${spec("joincpr-price").value}`}; {spec("joincpr-price").qualifier} ({fact("joincpr-price", "JoinCPR pricing")}, checked {asOf("joincpr-price")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-joincpr").value} ({fact("g2-joincpr", "G2")}); Capterra, {spec("capterra-joincpr").value} ({fact("capterra-joincpr", "Capterra")}). Checked {asOf("g2-joincpr")}.</p>
     <p><strong>Best for:</strong> independent CPR instructors and small training sites that want one fixed monthly bill.</p>
     <p><strong>How it compares:</strong> JoinCPR&apos;s pricing page lists the lowest flat price of the CPR tools we checked, with no per-enrollment fee. By its own certification and integrations pages, cards come from the certifying body and there&apos;s no accounting connection, so those steps happen outside it.</p>
@@ -227,7 +227,7 @@ export default function Page() {
     <p>{src(review.source, "SoftwareFinder's review")} describes it as cloud software that lets training centers schedule classes, register attendees, take payments and send out certifications.</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={[`${spec("enrollware-ecards").value}`, "Self-enrollment registration pages", "Integrated payments", "Instructor tracking", "Built-in email campaigns and reminders"]} />
-    <p><strong>Pricing:</strong> {spec("enrollware-pricing").value}; {spec("enrollware-pricing").qualifier} ({fact("enrollware-pricing", "Enrollware pricing")}, checked {asOf("enrollware-pricing")}).</p>
+    <p><strong>Pricing:</strong>{` ${spec("enrollware-pricing").value}`}; {spec("enrollware-pricing").qualifier} ({fact("enrollware-pricing", "Enrollware pricing")}, checked {asOf("enrollware-pricing")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-enrollware").value} ({fact("g2-enrollware", "G2")}); Capterra, {spec("capterra-enrollware").value} ({fact("capterra-enrollware", "Capterra")}). Checked {asOf("g2-enrollware")}.</p>
     <p><strong>Best for:</strong> AHA, Red Cross and HSI training centers that issue eCards every week.</p>
     <p><strong>How it compares:</strong> Enrollware builds its pages around CPR and first aid. A phlebotomy or IV therapy school should ask for a demo with one of its own courses and certificates before committing.</p>
@@ -236,7 +236,7 @@ export default function Page() {
     <p>ClassByte is a single-price, CPR-focused training center management system built for centers that also sell training to employers. Its pricing page lists a corporate customer portal and custom-branded student registration pages.</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={["Student card and eCard issuing", "Booking pages with your branding, and short code to paste into your own site", "Stripe or Authorize.net payments", "A corporate customer portal", "Class reminders to instructors and expiring-certification notices"]} />
-    <p><strong>Pricing:</strong> {spec("classbyte-price").value} ({fact("classbyte-price", "ClassByte pricing")}, checked {asOf("classbyte-price")}). Some third-party listings show an older, lower price, so use the vendor&apos;s page.</p>
+    <p><strong>Pricing:</strong>{` ${spec("classbyte-price").value}`} ({fact("classbyte-price", "ClassByte pricing")}, checked {asOf("classbyte-price")}). Some third-party listings show an older, lower price, so use the vendor&apos;s page.</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-classbyte").value} ({fact("g2-classbyte", "G2")}); Capterra, {spec("capterra-classbyte").value} ({fact("capterra-classbyte", "Capterra")}). Checked {asOf("g2-classbyte")}.</p>
     <p><strong>Best for:</strong> CPR training centers with corporate clients.</p>
     <p><strong>How it compares:</strong> {fact("classbyte-integrations", "ClassByte's home page")} lists third-party integrations as coming soon, so plan for exports to your accounts until that ships.</p>
@@ -245,7 +245,7 @@ export default function Page() {
     <p>CourseStorm is a catalog-based course registration platform built for arts, community and continuing education programs with small staff. Its customer list includes continuing education and workforce training programs.</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={["A catalog website and a WordPress plugin or embeddable widget", "Family accounts, rosters and waitlists", "Automated reminders, with text reminders on higher plans", "Attendance tracking and payment plans on the Pro and All Access plans"]} />
-    <p><strong>Pricing:</strong> {spec("coursestorm-pricing").value}; {spec("coursestorm-pricing").qualifier} ({fact("coursestorm-pricing", "CourseStorm pricing")}, checked {asOf("coursestorm-pricing")}).</p>
+    <p><strong>Pricing:</strong>{` ${spec("coursestorm-pricing").value}`}; {spec("coursestorm-pricing").qualifier} ({fact("coursestorm-pricing", "CourseStorm pricing")}, checked {asOf("coursestorm-pricing")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-coursestorm").value} ({fact("g2-coursestorm", "G2")}); Capterra, {spec("capterra-coursestorm").value} ({fact("capterra-coursestorm", "Capterra")}). Checked {asOf("g2-coursestorm")}.</p>
     <p><strong>Best for:</strong> continuing education programs with a broad catalog and small classes.</p>
     <p><strong>How it compares:</strong> the per-registration fee grows with volume. At 100 registrations a month it adds {money(reg100)} over three years on top of the plan. Certificates and accounting sync aren&apos;t listed on its pricing page.</p>
@@ -254,7 +254,7 @@ export default function Page() {
     <p>Regpack is a registration and payments platform built for programs, camps and courses, with payment plans and accounting integrations. {fact("regpack-quickbooks", "Its home page")} lists {spec("regpack-quickbooks").value}, and registration runs on your own website.</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={["Automatic payments, installment plans, a second try when a card is declined, and matching payments to bookings", "Group registration and onboarding forms", "Native QuickBooks, Xero and Sage sync", "Automated payment and deadline reminders", "Attendance on the Expanding plan"]} />
-    <p><strong>Pricing:</strong> {spec("regpack-pricing").value} ({fact("regpack-pricing", "Regpack pricing")}, checked {asOf("regpack-pricing")}).</p>
+    <p><strong>Pricing:</strong>{` ${spec("regpack-pricing").value}`} ({fact("regpack-pricing", "Regpack pricing")}, checked {asOf("regpack-pricing")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-regpack").value} ({fact("g2-regpack", "G2")}); Capterra, {spec("capterra-regpack").value} ({fact("capterra-regpack", "Capterra")}). Checked {asOf("g2-regpack")}.</p>
     <p><strong>Best for:</strong> larger programs that take payment plans and want accounting sync from day one.</p>
     <p><strong>How it compares:</strong> Regpack&apos;s pricing page lists the highest starting price of the tools we checked, billed a year at a time. Its pages we read don&apos;t mention certification cards.</p>
@@ -263,7 +263,7 @@ export default function Page() {
     <p>Bookwhen is a flexible, low-cost online booking system built for businesses, individuals and non-profits running classes, courses and events. It handles single, group, course and family tickets.</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={[spec("bookwhen-features").value, "Payments and discounts from the Lite plan", "Waiting lists, vouchers and passes", "Group, course and family tickets"]} />
-    <p><strong>Pricing:</strong> {spec("bookwhen-pricing").value}; {spec("bookwhen-pricing").qualifier} ({fact("bookwhen-pricing", "Bookwhen pricing")}, checked {asOf("bookwhen-pricing")}).</p>
+    <p><strong>Pricing:</strong>{` ${spec("bookwhen-pricing").value}`}; {spec("bookwhen-pricing").qualifier} ({fact("bookwhen-pricing", "Bookwhen pricing")}, checked {asOf("bookwhen-pricing")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-bookwhen").value} ({fact("g2-bookwhen", "G2")}); Capterra, {spec("capterra-bookwhen").value} ({fact("capterra-bookwhen", "Capterra")}). Checked {asOf("g2-bookwhen")}.</p>
     <p><strong>Best for:</strong> schools that want low-cost bookings and payments on their own website.</p>
     <p><strong>How it compares:</strong> Bookwhen&apos;s pricing page doesn&apos;t list certificates or accounting sync, so ask the vendor before relying on either.</p>
@@ -272,7 +272,7 @@ export default function Page() {
     <p>Acuity Scheduling is a widely used scheduling tool built for businesses that run appointments and group classes. {fact("acuity-classes", "Its class page")} covers {spec("acuity-classes").value}.</p>
     <p><strong>Top features:</strong></p>
     <BlogList items={["One-time or recurring group classes with class limits", "Booking embedded on your existing website", `QuickBooks: "${spec("acuity-quickbooks").value}"`, "Automated text reminders on paid plans above Starter"]} />
-    <p><strong>Pricing:</strong> {spec("acuity-pricing").value}; {spec("acuity-pricing").qualifier} ({fact("acuity-pricing", "Acuity pricing")}, checked {asOf("acuity-pricing")}).</p>
+    <p><strong>Pricing:</strong>{` ${spec("acuity-pricing").value}`}; {spec("acuity-pricing").qualifier} ({fact("acuity-pricing", "Acuity pricing")}, checked {asOf("acuity-pricing")}).</p>
     <p><strong>Reviews:</strong> G2, {spec("g2-acuity").value} ({fact("g2-acuity", "G2")}); Capterra, {spec("capterra-acuity").value} ({fact("capterra-acuity", "Capterra")}). Checked {asOf("g2-acuity")}.</p>
     <p><strong>Best for:</strong> schools that mix one-to-one appointments with recurring group classes.</p>
     <p><strong>How it compares:</strong> Acuity&apos;s class page uses fitness studios, coaches and educators as its examples. Training schools and certification cards aren&apos;t named on the pages we read.</p>
@@ -280,7 +280,7 @@ export default function Page() {
     <h3 id="custom">A custom booking system (PandaCodeGen)</h3>
     <p>A custom booking system is a website and staff portal made for one school&apos;s own courses, certificates and accounts. PandaCodeGen builds them, and this section describes the one we built for A Step Above Medical, a phlebotomy and IV therapy school.</p>
     <p>Their old WordPress site ran on Divi, The Events Calendar, Event Tickets and Ninja Forms. A student filled in an enquiry form, and the team replied by email with a Stripe payment link. Staff made certificates by hand.</p>
-    <p>We rebuilt the website and added a staff portal. It went live on 20 October 2026. {asam.firstMonthResult} {asam.adBudgetNote}</p>
+    <p>We rebuilt the website and added a staff portal. It went live on 20 October 2026. {`${asam.firstMonthResult} ${asam.adBudgetNote}`}</p>
     <p>The owner confirmed each row of this table on 21 October:</p>
     <GuideTable caption="A Step Above Medical before and after, owner-confirmed 21 October 2026" headers={["Job", "Before", "Now"]} rows={[
       ["Booking and payment", "Enquiry form, then a Stripe payment link by email", "Students book a class and pay by Stripe on the website"],

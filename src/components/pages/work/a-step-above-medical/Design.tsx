@@ -20,6 +20,7 @@ import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 import { CLIENT_REVIEWS } from "@/data/reviews";
 import { ASAM_SEARCH_EVIDENCE, ASAM_WEB_SEARCH_COMPARISON } from "@/data/asam-search-evidence";
 import { BODY, DISPLAY, MONO, T } from "@/components/redesign/tokens";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 const details = MIGRATION_PROJECT_DETAILS.aStepAboveMedical;
 
@@ -111,7 +112,7 @@ const BEFORE_AFTER: [string, string, string][] = [
 
 function SectionHeading({ number, label, id, children }: { number: string; label: string; id: string; children: ReactNode }) {
   return <header className={styles.sectionHeading}>
-    <p className={styles.eyebrow}><span>{number}</span> {label}</p>
+    <p className={styles.eyebrow}><span>{number}</span>{` ${label}`}</p>
     <h2 id={id}>{children}</h2>
   </header>;
 }
@@ -278,7 +279,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
               <dl className={styles.searchSamples}>
                 {[ASAM_WEB_SEARCH_COMPARISON.before, ASAM_WEB_SEARCH_COMPARISON.after].map((period, index) => <div key={period.start}>
                   <dt><span>{index === 0 ? "Before relaunch" : "After relaunch"}</span><span>{period.label}</span></dt>
-                  <dd>{period.clicks} <span>clicks</span></dd>
+                  <dd>{`${period.clicks} `}<span>clicks</span></dd>
                 </div>)}
               </dl>
               <figure className={styles.webFigure}>
@@ -299,7 +300,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
               <dl className={styles.searchSamples}>
                 {ASAM_SEARCH_EVIDENCE.aiSamples.map(sample => <div key={sample.date}>
                   <dt><span>Generative AI impressions</span><time dateTime={sample.date}>{sample.label}</time></dt>
-                  <dd>{sample.impressions} <span>impressions</span></dd>
+                  <dd>{`${sample.impressions} `}<span>impressions</span></dd>
                 </div>)}
               </dl>
               <AsamSearchEvidenceFigure />
@@ -317,7 +318,7 @@ export function AStepAboveMedicalStatusPreview({ faqs = aStepAboveMedicalFaqs }:
         <div className={styles.container}>
           <WorkCaseLabel className="mb-3">How it&apos;s built</WorkCaseLabel>
           <h2 id="asam-built-with" className="sr-only">How the system is built</h2>
-          <p className="max-w-[44rem] text-[15px] leading-[1.65]" style={{ color: T.body }}>{TECH_LINE} <a href={details.websiteUrl} target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-4" style={{ color: T.accentText }}>Visit the live website ↗</a></p>
+          <p className="max-w-[44rem] text-[15px] leading-[1.65]" style={{ color: T.body }}>{TECH_LINE} <a href={details.websiteUrl} target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-4" style={{ color: T.accentText }}><ArrowLabel>Visit the live website</ArrowLabel></a></p>
         </div>
       </section>
       {/* 18 Nov 2026, Lance: ad visitors are training businesses, so the practices section is last. */}

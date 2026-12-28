@@ -179,7 +179,7 @@ function Term({ id, question }: { id: string; question: string }) {
           <Hash className="w-4 h-4" />
         </a>
       </h3>
-      <p className="text-stone-600 leading-relaxed text-[15px] md:text-base"><BlogHighlight>{lead}</BlogHighlight> {rest}</p>
+      <p className="text-stone-600 leading-relaxed text-[15px] md:text-base"><BlogHighlight>{lead}</BlogHighlight>{` ${rest}`}</p>
       {example && (
         <div className="mt-4 flex items-start gap-3 rounded-xl bg-cognac/5 border border-cognac/15 px-4 py-3">
           <span className="text-[10px] font-bold uppercase tracking-widest text-cognac shrink-0 pt-1">Example</span>
@@ -318,8 +318,7 @@ export default function GlossaryPage() {
               <BookMarked className="w-3 h-3" /> Glossary
             </div>
             <h1 className="text-4xl md:text-6xl font-bold text-charcoal tracking-tight leading-[1.05] mb-5">
-              AEO Glossary:{" "}
-              <span className="font-serif italic text-cognac">{TERMS.length} AI Search &amp; Web Performance Terms</span>
+              AEO Glossary: <span className="font-serif italic text-cognac">{TERMS.length} AI Search &amp; Web Performance Terms</span>
             </h1>
             <p className="text-lg md:text-xl text-stone-500 leading-relaxed mb-4 max-w-2xl" data-speakable="true">
               AEO (answer engine optimization) is the work of making a page easy for AI answer engines such as ChatGPT, Perplexity and Google&apos;s AI Overviews to find, read and quote. It works alongside normal SEO. This glossary defines {TERMS.length} AI search, rendering, structured data and web performance terms in plain English, with sources.

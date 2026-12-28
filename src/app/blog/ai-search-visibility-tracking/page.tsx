@@ -261,10 +261,10 @@ export default function AiSearchVisibilityTracking() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-600">
-                                <tr className="border-b border-stone-200"><td className="p-3">Top page</td><td className="p-3">3,627</td><td className="p-3">54.1%</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3">Pages 2 to 3</td><td className="p-3">774</td><td className="p-3">11.6%</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3">Pages 4 to 10</td><td className="p-3">1,411</td><td className="p-3">21.1%</td></tr>
-                                <tr><td className="p-3">Remaining 67 pages</td><td className="p-3">888</td><td className="p-3">13.3%</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">Top page</th><td className="p-3">3,627</td><td className="p-3">54.1%</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">Pages 2 to 3</th><td className="p-3">774</td><td className="p-3">11.6%</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">Pages 4 to 10</th><td className="p-3">1,411</td><td className="p-3">21.1%</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">Remaining 67 pages</th><td className="p-3">888</td><td className="p-3">13.3%</td></tr>
                             </tbody>
                         </table>
                     </div>

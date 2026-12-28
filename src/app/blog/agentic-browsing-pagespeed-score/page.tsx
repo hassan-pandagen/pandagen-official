@@ -146,8 +146,7 @@ export default function AgenticBrowsingPage() {
                             <Bot className="w-3 h-3" /> AI Search
                         </div>
                         <h1 className="text-4xl md:text-5xl font-bold text-charcoal leading-tight mb-4">
-                            Lighthouse Agentic Browsing Score:{" "}
-                            <span className="font-serif italic text-cognac">0 of 3 Explained</span>
+                            Lighthouse Agentic Browsing Score: <span className="font-serif italic text-cognac">0 of 3 Explained</span>
                         </h1>
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
                             Agentic browsing is software using a website for a person: reading, clicking and filling in forms. PageSpeed Insights, Google&apos;s free page tester, now shows how ready a page is for that, as a fraction next to Performance. 0 of 3 means the page failed all three main checks. It doesn&apos;t measure rankings, AI answers or sales. Here&apos;s what each check tests and how to fix it.
@@ -211,13 +210,13 @@ export default function AgenticBrowsingPage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-600">
-                                <tr className="border-b border-stone-200"><td className="p-3"><code>agent-accessibility-tree</code></td><td className="p-3">Always</td><td className="p-3">Whether software can read your buttons, links and form fields</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3"><code>cumulative-layout-shift</code></td><td className="p-3">Always</td><td className="p-3">Whether the layout stays still while it loads</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3"><code>llms-txt</code></td><td className="p-3">If you have the file</td><td className="p-3">Whether the file follows the expected format</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3"><code>webmcp-form-coverage</code></td><td className="p-3">If you use WebMCP</td><td className="p-3">Whether your forms are offered to AI assistants as ready-made actions</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3"><code>webmcp-registered-tools</code></td><td className="p-3">If you use WebMCP</td><td className="p-3">Which actions the page offers. Almost nobody has these yet</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3"><code>webmcp-schema-validity</code></td><td className="p-3">If you use WebMCP</td><td className="p-3">Whether each action is described in a valid way</td></tr>
-                                <tr><td className="p-3"><code>ard-schema</code></td><td className="p-3">If you have an ARD file</td><td className="p-3">Whether /.well-known/ard.json, a list of what AI software can use on your site, is valid</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal"><code>agent-accessibility-tree</code></th><td className="p-3">Always</td><td className="p-3">Whether software can read your buttons, links and form fields</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal"><code>cumulative-layout-shift</code></th><td className="p-3">Always</td><td className="p-3">Whether the layout stays still while it loads</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal"><code>llms-txt</code></th><td className="p-3">If you have the file</td><td className="p-3">Whether the file follows the expected format</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal"><code>webmcp-form-coverage</code></th><td className="p-3">If you use WebMCP</td><td className="p-3">Whether your forms are offered to AI assistants as ready-made actions</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal"><code>webmcp-registered-tools</code></th><td className="p-3">If you use WebMCP</td><td className="p-3">Which actions the page offers. Almost nobody has these yet</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal"><code>webmcp-schema-validity</code></th><td className="p-3">If you use WebMCP</td><td className="p-3">Whether each action is described in a valid way</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal"><code>ard-schema</code></th><td className="p-3">If you have an ARD file</td><td className="p-3">Whether /.well-known/ard.json, a list of what AI software can use on your site, is valid</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -246,9 +245,9 @@ export default function AgenticBrowsingPage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-600">
-                                <tr className="border-b border-stone-200"><td className="p-3">WordPress (10)</td><td className="p-3">1 of 10</td><td className="p-3">7 of 10</td><td className="p-3">5 of 7</td><td className="p-3">1 of 10</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3">Wix, Squarespace, Webflow (10)</td><td className="p-3">6 of 10</td><td className="p-3">10 of 10</td><td className="p-3">4 of 4</td><td className="p-3">6 of 10</td></tr>
-                                <tr><td className="p-3">Next.js, Astro, Nuxt (10)</td><td className="p-3">6 of 10</td><td className="p-3">8 of 10</td><td className="p-3">4 of 4</td><td className="p-3">5 of 10</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">WordPress (10)</th><td className="p-3">1 of 10</td><td className="p-3">7 of 10</td><td className="p-3">5 of 7</td><td className="p-3">1 of 10</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">Wix, Squarespace, Webflow (10)</th><td className="p-3">6 of 10</td><td className="p-3">10 of 10</td><td className="p-3">4 of 4</td><td className="p-3">6 of 10</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">Next.js, Astro, Nuxt (10)</th><td className="p-3">6 of 10</td><td className="p-3">8 of 10</td><td className="p-3">4 of 4</td><td className="p-3">5 of 10</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -296,12 +295,12 @@ export default function AgenticBrowsingPage() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-600">
-                                <tr className="border-b border-stone-200"><td className="p-3">Accessibility tree fails on button-name or link-name</td><td className="p-3">Icon buttons or links with no text</td><td className="p-3">Give the button or link a visible name, or ask your developer to add a hidden one (an aria-label)</td><td className="p-3">Re-run, then inspect the element in the DevTools Accessibility pane</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3">Fails on label</td><td className="p-3">A placeholder used as the only label</td><td className="p-3">Add a real label element</td><td className="p-3">Click the label: the field should take focus</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3">Fails on an aria-* rule</td><td className="p-3">The builder or a plugin adding faulty accessibility code (ARIA)</td><td className="p-3">Remove the ARIA, or fix the template</td><td className="p-3">Re-run the report</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3">The page jumps more than Google&apos;s limit (layout shift above 0.1)</td><td className="p-3">Images with no set size, late banners, fonts that change after loading</td><td className="p-3">Set width and height, and leave a gap for anything that loads late</td><td className="p-3">The layout-shift list in PageSpeed Insights</td></tr>
-                                <tr className="border-b border-stone-200"><td className="p-3">llms.txt fails</td><td className="p-3">A file that breaks the format, or a fetch that times out</td><td className="p-3">Publish a short file at the root</td><td className="p-3">Open /llms.txt in a browser</td></tr>
-                                <tr><td className="p-3">WebMCP or ARD &ldquo;not applicable&rdquo;</td><td className="p-3">Not set up, which is normal</td><td className="p-3">Nothing</td><td className="p-3">Ignore for now</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">Accessibility tree fails on button-name or link-name</th><td className="p-3">Icon buttons or links with no text</td><td className="p-3">Give the button or link a visible name, or ask your developer to add a hidden one (an aria-label)</td><td className="p-3">Re-run, then inspect the element in the DevTools Accessibility pane</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">Fails on label</th><td className="p-3">A placeholder used as the only label</td><td className="p-3">Add a real label element</td><td className="p-3">Click the label: the field should take focus</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">Fails on an aria-* rule</th><td className="p-3">The builder or a plugin adding faulty accessibility code (ARIA)</td><td className="p-3">Remove the ARIA, or fix the template</td><td className="p-3">Re-run the report</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">The page jumps more than Google&apos;s limit (layout shift above 0.1)</th><td className="p-3">Images with no set size, late banners, fonts that change after loading</td><td className="p-3">Set width and height, and leave a gap for anything that loads late</td><td className="p-3">The layout-shift list in PageSpeed Insights</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head p-3 font-normal">llms.txt fails</th><td className="p-3">A file that breaks the format, or a fetch that times out</td><td className="p-3">Publish a short file at the root</td><td className="p-3">Open /llms.txt in a browser</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-normal">WebMCP or ARD &ldquo;not applicable&rdquo;</th><td className="p-3">Not set up, which is normal</td><td className="p-3">Nothing</td><td className="p-3">Ignore for now</td></tr>
                             </tbody>
                         </table>
                     </div>

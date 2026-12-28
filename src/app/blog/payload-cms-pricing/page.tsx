@@ -208,8 +208,7 @@ export default function PayloadCmsPricingPage() {
                     <BlogText>
                         Yes. Payload is {license.value}. Payload&apos;s get-started page says you can &ldquo;deploy it
                         anywhere you can run a Node.js app, for free, forever.&rdquo; That includes production, and the
-                        licence has no seat fee. Payload runs inside a Next.js app and stores content in{" "}
-                        {adapters.value}, its officially supported databases. The cost moves to the services it runs on
+                        licence has no seat fee. Payload runs inside a Next.js app and stores content in {adapters.value}, its officially supported databases. The cost moves to the services it runs on
                         and the developer time to build, deploy and upgrade it.
                     </BlogText>
                     <BlogText>
@@ -240,8 +239,7 @@ export default function PayloadCmsPricingPage() {
 
                     <BlogHeader>What does it cost to host Payload each month?</BlogHeader>
                     <BlogText>
-                        Hosting Payload costs {vercelPro.value} on Vercel Pro with Neon&apos;s Free database, or from{" "}
-                        {workersFrom} a month on Cloudflare Workers Paid, before usage. Add file storage if editors
+                        Hosting Payload costs {vercelPro.value} on Vercel Pro with Neon&apos;s Free database, or from {workersFrom} a month on Cloudflare Workers Paid, before usage. Add file storage if editors
                         upload images or documents. These are the two setups Payload offers one-click deploys for, with
                         each provider&apos;s published price as of {asOf("neon-free-plan")}.
                     </BlogText>
@@ -259,7 +257,7 @@ export default function PayloadCmsPricingPage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 {hostingRows.map(([cost, vercel, cloudflare, note]) => (
                                     <tr key={cost}>
-                                        <td className="p-4 font-semibold">{cost}</td>
+                                        <th scope="row" className="row-head p-4 font-semibold">{cost}</th>
                                         <td className="p-4">{vercel}</td>
                                         <td className="p-4">{cloudflare}</td>
                                         <td className="p-4">{note}</td>
@@ -269,13 +267,11 @@ export default function PayloadCmsPricingPage() {
                         </table>
                     </div>
                     <BlogText>
-                        Vercel requires Pro for commercial use: its terms limit the free Hobby plan to{" "}
-                        {hobbyUse.value.toLowerCase()}. Cloudflare&apos;s paid Workers plan starts at {workersFrom} a month.
+                        Vercel requires Pro for commercial use: its terms limit the free Hobby plan to {hobbyUse.value.toLowerCase()}. Cloudflare&apos;s paid Workers plan starts at {workersFrom} a month.
                     </BlogText>
                     <BlogText>
                         Neon&apos;s Free plan has a ceiling. {neonLimits.value.charAt(0).toUpperCase() + neonLimits.value.slice(1)}.
-                        A small site with light traffic can fit; once it doesn&apos;t, Neon&apos;s Launch plan bills{" "}
-                        {neonFree.qualifier?.replace(/^.*Launch usage is /, "")}, with no monthly minimum, and can keep
+                        A small site with light traffic can fit; once it doesn&apos;t, Neon&apos;s Launch plan bills {neonFree.qualifier?.replace(/^.*Launch usage is /, "")}, with no monthly minimum, and can keep
                         the database awake. For what a full site
                         costs to run, domain and email included, see{" "}
                         <Link href="/blog/website-monthly-running-cost" className={sourceLinkClass}>what a website and database cost each month</Link>.
@@ -301,8 +297,7 @@ export default function PayloadCmsPricingPage() {
 
                     <BlogHeader>Updates are part of the price</BlogHeader>
                     <BlogText>
-                        Self-hosting means you, or your developer, apply Payload&apos;s updates. The latest was{" "}
-                        {release.value}. Nobody applies those for you on a self-hosted site. Plan time every month to
+                        Self-hosting means you, or your developer, apply Payload&apos;s updates. The latest was {release.value}. Nobody applies those for you on a self-hosted site. Plan time every month to
                         upgrade and test, or put it in a{" "}
                         <Link href="/services/website-maintenance" className={sourceLinkClass}>website maintenance plan</Link>.
                         A 4.0 beta is also out, so a major upgrade will land on your list at some point.

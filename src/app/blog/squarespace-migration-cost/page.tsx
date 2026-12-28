@@ -234,11 +234,11 @@ export default function SquarespaceMigrationCostPage() {
                                 <tr><th className="p-4">Scope driver</th><th className="p-4">Questions</th><th className="p-4">Evidence</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Templates</td><td className="p-4">How many genuinely different page and component systems?</td><td className="p-4">Annotated route and component inventory</td></tr>
-                                <tr><td className="p-4 font-bold">Content</td><td className="p-4">How much can be transformed versus manually rebuilt?</td><td className="p-4">Field map, sample and exception count</td></tr>
-                                <tr><td className="p-4 font-bold">Features</td><td className="p-4">Which forms, search, scheduling, members or commerce flows must remain?</td><td className="p-4">Accepted requirements and workflow tests</td></tr>
-                                <tr><td className="p-4 font-bold">Integrations</td><td className="p-4">Which APIs, webhooks, tags and external systems are involved?</td><td className="p-4">Data-flow and responsibility map</td></tr>
-                                <tr><td className="p-4 font-bold">Quality</td><td className="p-4">What accessibility, performance, SEO and browser conditions apply?</td><td className="p-4">Acceptance matrix and test profile</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Templates</th><td className="p-4">How many genuinely different page and component systems?</td><td className="p-4">Annotated route and component inventory</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Content</th><td className="p-4">How much can be transformed versus manually rebuilt?</td><td className="p-4">Field map, sample and exception count</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Features</th><td className="p-4">Which forms, search, scheduling, members or commerce flows must remain?</td><td className="p-4">Accepted requirements and workflow tests</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Integrations</th><td className="p-4">Which APIs, webhooks, tags and external systems are involved?</td><td className="p-4">Data-flow and responsibility map</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Quality</th><td className="p-4">What accessibility, performance, SEO and browser conditions apply?</td><td className="p-4">Acceptance matrix and test profile</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -332,10 +332,8 @@ export default function SquarespaceMigrationCostPage() {
 
                     <BlogText>
                         Budget the domain move as its own line, and know the rule before someone quotes it at you as a
-                        penalty. Moving a domain between registrars is free, but{" "}
-                        <strong>ICANN&apos;s transfer policy requires a one-year extension of the registration</strong>,
-                        bought from whichever registrar you are moving to. Squarespace states this in its own words:{" "}
-                        <em>&quot;The transfer is free, but ICANN requires a one-year extension of your domain
+                        penalty. Moving a domain between registrars is free, but <strong>ICANN&apos;s transfer policy requires a one-year extension of the registration</strong>,
+                        bought from whichever registrar you are moving to. Squarespace states this in its own words: <em>&quot;The transfer is free, but ICANN requires a one-year extension of your domain
                         registration, which you&apos;ll purchase through Squarespace.&quot;</em> The two things usually
                         left out of that sentence when it is repeated: <strong>it is an industry rule, not a Squarespace
                         one</strong>, so it applies in whichever direction you move and to whichever registrar you land
@@ -352,8 +350,7 @@ export default function SquarespaceMigrationCostPage() {
                         transfer pricing says only that the cost depends on the TLD and sends you to a live lookup. Its
                         domain transfer page does give a range, $20 to $70 USD depending on the TLD, but that is what
                         Squarespace charges when a domain moves in. When you leave, the extra year is bought from the
-                        registrar you&apos;re moving to, at its price.{" "}
-                        <strong>Price your own TLD at the registrar you are moving to, on the day you move.</strong> A
+                        registrar you&apos;re moving to, at its price. <strong>Price your own TLD at the registrar you are moving to, on the day you move.</strong> A
                         .com and a .io are not the same line item, and a range copied from a summary is not a quote.
                     </BlogText>
 

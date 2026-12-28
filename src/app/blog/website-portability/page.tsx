@@ -490,8 +490,7 @@ export default function WebsitePortabilityPage() {
                         Squarespace had reworded four of the sentences we quote, so those rows now quote the current text.
                     </BlogText>
                     <BlogText>
-                        Each row gets one of three labels. <strong>Exports</strong> means a built-in, documented export covers it.{" "}
-                        <strong>Partly</strong> means an export covers only part of it, or it leaves only by copy and paste, a developer API, a
+                        Each row gets one of three labels. <strong>Exports</strong> means a built-in, documented export covers it. <strong>Partly</strong> means an export covers only part of it, or it leaves only by copy and paste, a developer API, a
                         separate extension or a plan upgrade. <strong>Stays</strong> means the platform documents no supported way to take it
                         somewhere else in a form another platform can run or edit. Where a platform&apos;s pages don&apos;t cover an item, the
                         table says &ldquo;Not covered&rdquo; and leaves it there.
@@ -505,8 +504,7 @@ export default function WebsitePortabilityPage() {
                     <div data-speakable="true">
                         <BlogText>
                             The pattern across the platforms is consistent. Records such as products, customers and orders have documented
-                            exports almost everywhere. The design and the working pages are where platforms differ, and on{" "}
-                            {joinNames(DESIGN_STAYS)} nothing of the design leaves. The last column, set apart, shows what you receive from a
+                            exports almost everywhere. The design and the working pages are where platforms differ, and on {joinNames(DESIGN_STAYS)} nothing of the design leaves. The last column, set apart, shows what you receive from a
                             PandaCodeGen build under our published terms; it isn&apos;t a platform finding. Platform names link to their section.
                         </BlogText>
                     </div>
@@ -597,7 +595,7 @@ export default function WebsitePortabilityPage() {
                         <ul className={p.sourceList}>
                             {ORDER.map((id) => (
                                 <li key={id}>
-                                    <strong>{name(id)}.</strong> {PLATFORMS[id].licence.detail} <q className="italic text-stone-600">{PLATFORMS[id].licence.quote}</q>{" "}
+                                    <strong>{name(id)}.</strong>{` ${PLATFORMS[id].licence.detail} `}<q className="italic text-stone-600">{PLATFORMS[id].licence.quote}</q>{" "}
                                     <a href={PLATFORMS[id].licence.sourceUrl} target="_blank" rel="noopener noreferrer">
                                         Source<span className="sr-only"> for {name(id)} licence terms (opens in a new tab)</span>
                                     </a>
@@ -617,7 +615,7 @@ export default function WebsitePortabilityPage() {
                                 {PLATFORMS[id].note && <BlogText>{PLATFORMS[id].note}</BlogText>}
                                 <PlatformSummary id={id} />
                                 <details className={p.rows}>
-                                    <summary>All {factsFor(id).length} {name(id)} rows, each quoted from {name(id)}&apos;s own pages</summary>
+                                    <summary>{`All ${factsFor(id).length} ${name(id)}`} rows, each quoted from {name(id)}&apos;s own pages</summary>
                                     <PlatformTable id={id} />
                                 </details>
                                 <h3 className="mb-3 mt-8 text-xl font-bold text-charcoal">Before you cancel {name(id)}</h3>

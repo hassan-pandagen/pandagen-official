@@ -4,6 +4,7 @@ import { pandaPatchesAiProof as proof } from "./panda-patches-ai-proof";
 import chart from "./SearchConsoleChartPreview.module.css";
 import s from "@/components/redesign/CommercialPreview.module.css";
 import v from "./ServicesPreview.module.css";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 export default function GoogleAiVisibilityProof() {
   return <section id="visibility" className={s.section}>
@@ -23,9 +24,9 @@ export default function GoogleAiVisibilityProof() {
         <figcaption className={v.caveat} style={{ padding: "0 16px 16px", maxWidth: "none" }}>Our co-founder Imran owns Panda Patches. Search Console rounds the total and counts appearances in Google’s AI results. Visits, enquiries and sales are separate measures. Enlarge the original screenshot to see the trend.</figcaption>
       </figure>
       <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-[14px]">
-        <a className={s.textLink} href={proof.src} target="_blank" rel="noopener noreferrer">View the original screenshot ↗</a>
-        <a className={s.textLink} href="/work/panda-patches">Explore Panda Patches ↗</a>
-        <a className={s.textLink} href={proof.definitionUrl} target="_blank" rel="noopener noreferrer">Google&apos;s report definition ↗<span className="sr-only"> (opens in a new tab)</span></a>
+        <a className={s.textLink} href={proof.src} target="_blank" rel="noopener noreferrer"><ArrowLabel>View the original screenshot</ArrowLabel></a>
+        <a className={s.textLink} href="/work/panda-patches"><ArrowLabel>Explore Panda Patches</ArrowLabel></a>
+        <a className={s.textLink} href={proof.definitionUrl} target="_blank" rel="noopener noreferrer"><ArrowLabel>Google&apos;s report definition</ArrowLabel><span className="sr-only"> (opens in a new tab)</span></a>
       </div>
     </div>
   </section>;

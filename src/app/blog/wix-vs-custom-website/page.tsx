@@ -199,13 +199,13 @@ export default function WixVsCustomWebsitePage() {
                                 <tr><th className="p-4">What to check</th><th className="p-4">Wix</th><th className="p-4">Custom website</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Site export</td><td className="p-4">CSV exports for CMS collections, contacts, products and orders; we found no documented export of the site itself to another host (checked {asOf("wix-product-csv-export")})</td><td className="p-4">Code, content and database you can move</td></tr>
-                                <tr><td className="p-4 font-bold">Product export</td><td className="p-4">{spec("wix-product-csv-export").value} (checked {asOf("wix-product-csv-export")})</td><td className="p-4">Your own product data and images</td></tr>
-                                <tr><td className="p-4 font-bold">URLs</td><td className="p-4">{spec("wix-url-prefixes").value} (checked {asOf("wix-url-prefixes")})</td><td className="p-4">You set every URL pattern</td></tr>
-                                <tr><td className="p-4 font-bold">Account transfer</td><td className="p-4">{spec("wix-free-site-transfer").value} (checked {asOf("wix-free-site-transfer")})</td><td className="p-4">Accounts set up in your name from the start</td></tr>
-                                <tr><td className="p-4 font-bold">Domain</td><td className="p-4">Unlock it, use the code Wix emails, and wait 60 days after a purchase or contact change (checked {asOf("wix-domain-transfer-rules")})</td><td className="p-4">Registered in your name at a registrar you pick</td></tr>
-                                <tr><td className="p-4 font-bold">Business email</td><td className="p-4">Google Workspace moves to Google through Wix Customer Care, and the move can&apos;t be undone (checked {asOf("wix-workspace-transfer")})</td><td className="p-4">Email set up directly with your provider</td></tr>
-                                <tr><td className="p-4 font-bold">Hosting, security and code</td><td className="p-4">Wix hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Site export</th><td className="p-4">CSV exports for CMS collections, contacts, products and orders; we found no documented export of the site itself to another host (checked {asOf("wix-product-csv-export")})</td><td className="p-4">Code, content and database you can move</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Product export</th><td className="p-4">{spec("wix-product-csv-export").value} (checked {asOf("wix-product-csv-export")})</td><td className="p-4">Your own product data and images</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">URLs</th><td className="p-4">{spec("wix-url-prefixes").value} (checked {asOf("wix-url-prefixes")})</td><td className="p-4">You set every URL pattern</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Account transfer</th><td className="p-4">{spec("wix-free-site-transfer").value} (checked {asOf("wix-free-site-transfer")})</td><td className="p-4">Accounts set up in your name from the start</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Domain</th><td className="p-4">Unlock it, use the code Wix emails, and wait 60 days after a purchase or contact change (checked {asOf("wix-domain-transfer-rules")})</td><td className="p-4">Registered in your name at a registrar you pick</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Business email</th><td className="p-4">Google Workspace moves to Google through Wix Customer Care, and the move can&apos;t be undone (checked {asOf("wix-workspace-transfer")})</td><td className="p-4">Email set up directly with your provider</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Hosting, security and code</th><td className="p-4">Wix hosts and updates the platform</td><td className="p-4">You or your developer run them; get the code, accounts and handover notes in your name</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -340,8 +340,7 @@ export default function WixVsCustomWebsitePage() {
                         code repository, domain, accounts and licences.
                     </BlogText>
                     <BlogText>
-                        Checked against Wix&apos;s help center on December 17, 2026: product exports allow{" "}
-                        {spec("wix-product-csv-export").value}, and {spec("wix-free-site-transfer").value}. We unpack what those terms mean in practice in{" "}
+                        Checked against Wix&apos;s help center on December 17, 2026: product exports allow {spec("wix-product-csv-export").value}, and {spec("wix-free-site-transfer").value}. We unpack what those terms mean in practice in{" "}
                         <Link href="/blog/do-you-own-your-website" className={inlineLinkClass}>do you actually own your website</Link>,
                         and set Wix&apos;s exports beside seven other platforms in{" "}
                         <Link href="/blog/website-portability" className={inlineLinkClass}>what each website platform lets you export</Link>.
@@ -350,9 +349,7 @@ export default function WixVsCustomWebsitePage() {
                     <BlogHeader id="headless">Can you keep Wix and still go custom?</BlogHeader>
                     <BlogText>
                         Yes, with Wix Headless. Wix states its {spec("wix-headless-solutions").value} are available
-                        headlessly, so a developer can build a custom front end while Wix keeps the back office. It&apos;s{" "}
-                        {spec("wix-headless-price").value}; {spec("wix-headless-price").qualifier} (checked{" "}
-                        {asOf("wix-headless-price")}). The site still depends on Wix, so this doesn&apos;t solve lock-in. See{" "}
+                        headlessly, so a developer can build a custom front end while Wix keeps the back office. It&apos;s {spec("wix-headless-price").value}; {spec("wix-headless-price").qualifier} (checked {asOf("wix-headless-price")}). The site still depends on Wix, so this doesn&apos;t solve lock-in. See{" "}
                         <Link href="/blog/which-website-builders-can-go-headless" className="text-cognac hover:underline">which website builders can go headless</Link>.
                     </BlogText>
 

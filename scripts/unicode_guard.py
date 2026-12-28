@@ -24,6 +24,10 @@ WHAT IT FLAGS
      hyphen, line and paragraph separators. These break diffs, corrupt search
      snippets and silently skew word counts. The site currently has ZERO of
      these, and this check exists so it stays that way.
+  3. A space that stands alone between two words, as in `{a} {b}`. Chrome leaves
+     it out of what a screen reader gets, so the words are read as one: our
+     founders were "HassanJamal" (found 28 Dec 2026, 400 places). Keep the space
+     in the same piece of text as a word: {`${a} ${b}`}, or `word <b>` on one line.
 
 REPORT-ONLY UNTIL THE BACKLOG IS CLEARED
   Exits 0 while `--strict` is absent, exactly like dupe_prose.py. Turning a
@@ -48,6 +52,11 @@ BUILD = ROOT / ".next" / "server" / "app"
 SCRIPT = re.compile(r"<script.*?</script>", re.S)
 ARIA_HIDDEN = re.compile(r'<[a-z]+[^>]*aria-hidden="true"[^>]*>.*?</[a-z]+>', re.S)
 TAG = re.compile(r"<[^>]+>")
+LONE_SPACE = re.compile(r"<!-- --> (?=<)|(?<=>) <!-- -->(?=[^<\s])")
+# A screen reader names these separately, so a lost space beside them does no harm.
+SEPARATE = set("a br svg img button div p ul ol li input td th table section".split())
+# In the January 2027 title test, so their text stays as it is until that ends.
+TITLE_TEST = {"/blog/top-nextjs-agencies-2026", "/blog/website-migration-cost-2026"}
 
 INVISIBLE = {
     "​": "ZERO WIDTH SPACE",
@@ -69,6 +78,26 @@ def visible_text(html: str) -> str:
     return re.sub(r"\s+", " ", TAG.sub(" ", html))
 
 
+def joined_words(html: str) -> list[str]:
+    html = SCRIPT.sub("", html)
+    found = []
+    for m in LONE_SPACE.finditer(html):
+        before = html[max(0, m.start() - 300):m.start()].replace("<!-- -->", "")
+        after = html[m.end():m.end() + 400].replace("<!-- -->", "")
+        opened = re.match(r"<(\w+)([^>]*)>", after)
+        closed = re.search(r"</(\w+)>$", before)
+        if before.endswith(">") and not closed:  # first thing inside a tag, as in our hidden labels: read correctly
+            continue
+        if opened and (opened[1] in SEPARATE or 'aria-hidden="true"' in opened[2]):
+            continue
+        if closed and (closed[1] in SEPARATE or re.search(r'aria-hidden="true"[^>]*>[^<]*</\w+>$', before)):
+            continue
+        left, right = re.sub(r"^[^<>]*>|<[^>]*>", "", before), TAG.sub("", after)
+        if left and right and not left[-1].isspace() and not right[0].isspace():
+            found.append(f"{left[-30:]}[ ]{right[:30]}")
+    return found
+
+
 def main() -> int:
     strict = "--strict" in sys.argv
     as_json = "--json" in sys.argv
@@ -80,8 +109,13 @@ def main() -> int:
     pages = 0
     for f in sorted(BUILD.rglob("*.html")):
         pages += 1
-        text = visible_text(f.read_text(encoding="utf-8", errors="ignore"))
+        html = f.read_text(encoding="utf-8", errors="ignore")
+        text = visible_text(html)
         page = "/" + f.relative_to(BUILD).as_posix().removesuffix(".html")
+        joined = [] if page in TITLE_TEST else joined_words(html)
+        if joined:
+            findings.append({"page": page, "char": "U+0020", "name": "SPACE LOST TO SCREEN READERS",
+                             "count": len(joined), "invisible": True, "sample": joined[0]})
         for ch, name in {**DASHES, **INVISIBLE}.items():
             n = text.count(ch)
             if not n:
@@ -104,7 +138,7 @@ def main() -> int:
     invisible = sum(f["count"] for f in findings if f["invisible"])
     print(f"unicode_guard: {pages} built pages")
     if not findings:
-        print("  OK - no em dashes or invisible characters in visible text")
+        print("  OK - no em dashes, invisible characters or spaces lost to screen readers")
         return 0
 
     print(f"  {total} occurrences on {len({f['page'] for f in findings})} pages "
@@ -120,7 +154,7 @@ def main() -> int:
         print("\n  INVISIBLE CHARACTERS, fix these first:")
         for f in findings:
             if f["invisible"]:
-                print(f"    {f['count']:>3}  {f['char']} {f['name']}  {f['page']}")
+                print(f"    {f['count']:>3}  {f['char']} {f['name']}  {f['page']}  {f['sample'][:70]}")
     return 1 if strict else 0
 
 

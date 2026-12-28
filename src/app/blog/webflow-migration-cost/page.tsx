@@ -211,10 +211,8 @@ export default function WebflowMigrationCostPage() {
                     <div data-speakable="true">
                         <BlogText>
                             Webflow&apos;s Certified Partners list a median starting price of {money(PARTNERS.all.median)} to
-                            build a site, and half of them list between {money(PARTNERS.all.q1)} and{" "}
-                            {money(PARTNERS.all.q3)}. Agencies list a median of {money(PARTNERS.agency.median)} and
-                            freelancers {money(PARTNERS.freelancer.median)}; partners based in the United States list{" "}
-                            {money(PARTNERS.us.median)} and enterprise-labelled partners {money(PARTNERS.enterprise.median)}.
+                            build a site, and half of them list between {money(PARTNERS.all.q1)} and {money(PARTNERS.all.q3)}. Agencies list a median of {money(PARTNERS.agency.median)} and
+                            freelancers {money(PARTNERS.freelancer.median)}; partners based in the United States list {money(PARTNERS.us.median)} and enterprise-labelled partners {money(PARTNERS.enterprise.median)}.
                             We read all {partnerPrices.partners.toLocaleString("en-US")} listings in Webflow&apos;s{" "}
                             <a href="https://webflow.com/certified-partners/browse" className={sourceLinkClass}>Certified Partner directory</a>{" "}
                             on December 5, 2026.
@@ -243,10 +241,10 @@ export default function WebflowMigrationCostPage() {
                                 <tr><th className="p-4">Tier</th><th className="p-4">Starting point</th><th className="p-4">Potential fit</th><th className="p-4">What can move it</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Up to 7 pages, with limited templates and integrations</td><td className="p-4">Several linked collections, content cleanup, complex forms and custom behavior</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">8 to 20 pages, with structured content</td><td className="p-4">Design change, complex CMS, analytics, localization and integrations</td></tr>
-                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, more than 500 products or more than one language</td><td className="p-4">Commerce, user systems, custom applications, data and governance</td></tr>
-                                <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Requirements outside the standard tiers</td><td className="p-4">Program size, compliance, multiple markets, complex data or ongoing team</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Starter</th><td className="p-4">$1,500</td><td className="p-4">Up to 7 pages, with limited templates and integrations</td><td className="p-4">Several linked collections, content cleanup, complex forms and custom behavior</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Growth</th><td className="p-4">$3,500</td><td className="p-4">8 to 20 pages, with structured content</td><td className="p-4">Design change, complex CMS, analytics, localization and integrations</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Scale</th><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, more than 500 products or more than one language</td><td className="p-4">Commerce, user systems, custom applications, data and governance</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Custom</th><td className="p-4">Scoped separately</td><td className="p-4">Requirements outside the standard tiers</td><td className="p-4">Program size, compliance, multiple markets, complex data or ongoing team</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -506,10 +504,10 @@ export default function WebflowMigrationCostPage() {
                                 <tr><th className="p-4">Model</th><th className="p-4">Useful when</th><th className="p-4">Buyer must own or verify</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Independent specialist</td><td className="p-4">Scope is narrow and internal direction is strong</td><td className="p-4">Design, project management, QA, continuity and release</td></tr>
-                                <tr><td className="p-4 font-bold">Migration studio</td><td className="p-4">A defined site needs accountable end-to-end delivery</td><td className="p-4">Relevant evidence, capacity, terms and handoff</td></tr>
-                                <tr><td className="p-4 font-bold">Full-service agency</td><td className="p-4">Brand, content, marketing and engineering must move together</td><td className="p-4">Named team, workstream coordination and comparable scope</td></tr>
-                                <tr><td className="p-4 font-bold">Internal team</td><td className="p-4">The organization has product, design and engineering capacity</td><td className="p-4">Opportunity cost, migration expertise and launch ownership</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Independent specialist</th><td className="p-4">Scope is narrow and internal direction is strong</td><td className="p-4">Design, project management, QA, continuity and release</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Migration studio</th><td className="p-4">A defined site needs accountable end-to-end delivery</td><td className="p-4">Relevant evidence, capacity, terms and handoff</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Full-service agency</th><td className="p-4">Brand, content, marketing and engineering must move together</td><td className="p-4">Named team, workstream coordination and comparable scope</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Internal team</th><td className="p-4">The organization has product, design and engineering capacity</td><td className="p-4">Opportunity cost, migration expertise and launch ownership</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -564,14 +562,14 @@ export default function WebflowMigrationCostPage() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Platform / hosting</td><td className="p-4">Site plan, plus a workspace seat cost if more than one person edits</td><td className="p-4">Host plan; can start on a free allowance but commercial use usually needs a paid tier</td></tr>
-                                <tr><td className="p-4 font-bold">CMS</td><td className="p-4">Premium is the cheapest plan carrying the full CMS on a custom domain; Basic is described as being for simple sites that do not need a CMS, and the free Starter plan&apos;s limited CMS sits on a webflow.io subdomain</td><td className="p-4">Separate service or self-hosted; priced by documents, seats or usage</td></tr>
-                                <tr><td className="p-4 font-bold">Ecommerce</td><td className="p-4">Plan upgrade where applicable</td><td className="p-4">Commerce backend or payment provider fees, billed separately</td></tr>
-                                <tr><td className="p-4 font-bold">Forms and email</td><td className="p-4">Included from the paid Site plans up; the free plan is capped at 50 submissions</td><td className="p-4">Form handling and transactional email provider</td></tr>
-                                <tr><td className="p-4 font-bold">Bandwidth / builds</td><td className="p-4">Included within plan allowances</td><td className="p-4">Metered above the plan allowance; depends on traffic and build frequency</td></tr>
-                                <tr><td className="p-4 font-bold">Search, analytics, monitoring</td><td className="p-4">Native or third-party add-ons</td><td className="p-4">Chosen per tool; several have usable free tiers</td></tr>
-                                <tr><td className="p-4 font-bold">Maintenance</td><td className="p-4">Platform handles updates and security</td><td className="p-4">Yours or your vendor&apos;s: dependency updates, patching, monitoring</td></tr>
-                                <tr><td className="p-4 font-bold">Exit cost</td><td className="p-4">Export is partial; some features do not come with you</td><td className="p-4">You hold the source, so moving host is a redeploy</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Platform / hosting</th><td className="p-4">Site plan, plus a workspace seat cost if more than one person edits</td><td className="p-4">Host plan; can start on a free allowance but commercial use usually needs a paid tier</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">CMS</th><td className="p-4">Premium is the cheapest plan carrying the full CMS on a custom domain; Basic is described as being for simple sites that do not need a CMS, and the free Starter plan&apos;s limited CMS sits on a webflow.io subdomain</td><td className="p-4">Separate service or self-hosted; priced by documents, seats or usage</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Ecommerce</th><td className="p-4">Plan upgrade where applicable</td><td className="p-4">Commerce backend or payment provider fees, billed separately</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Forms and email</th><td className="p-4">Included from the paid Site plans up; the free plan is capped at 50 submissions</td><td className="p-4">Form handling and transactional email provider</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Bandwidth / builds</th><td className="p-4">Included within plan allowances</td><td className="p-4">Metered above the plan allowance; depends on traffic and build frequency</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Search, analytics, monitoring</th><td className="p-4">Native or third-party add-ons</td><td className="p-4">Chosen per tool; several have usable free tiers</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Maintenance</th><td className="p-4">Platform handles updates and security</td><td className="p-4">Yours or your vendor&apos;s: dependency updates, patching, monitoring</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Exit cost</th><td className="p-4">Export is partial; some features do not come with you</td><td className="p-4">You hold the source, so moving host is a redeploy</td></tr>
                             </tbody>
                         </table>
                     </div>

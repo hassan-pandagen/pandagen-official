@@ -194,7 +194,7 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
           <ul className="my-3 list-disc space-y-2 pl-5 text-sm leading-6">{check.findings.map((finding, index) => <li key={index}>{finding}</li>)}</ul>
 
-          <p className="text-sm leading-6"><strong>Next step:</strong> {check.fix}</p>
+          <p className="text-sm leading-6"><strong>Next step:</strong>{` ${check.fix}`}</p>
 
         </details>)}
 

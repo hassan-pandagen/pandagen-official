@@ -91,7 +91,7 @@ export default function LocalePage({
                 className="mb-4 font-bold tracking-tight text-charcoal"
                 style={{ fontSize: "clamp(2rem, 4vw, 3.5rem)", lineHeight: 1.1, letterSpacing: "-0.025em" }}
               >
-                {content.hero.title}{" "}
+                {`${content.hero.title} `}
                 <span className="font-serif font-normal italic text-cognac">{content.hero.titleAccent}</span>
               </h1>
               <p className="mb-5 max-w-xl text-base font-medium leading-6 text-stone-700 sm:text-lg md:text-xl">
@@ -130,7 +130,7 @@ export default function LocalePage({
               {content.hero.eyebrow}
             </p>
             <h1 className="max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">
-              {content.hero.title}{" "}
+              {`${content.hero.title} `}
               <span className="font-serif font-normal italic text-cognac">{content.hero.titleAccent}</span>
             </h1>
             <p className="mt-5 max-w-3xl text-lg leading-8 text-stone-700 sm:mt-8">{content.hero.lead}</p>
@@ -416,7 +416,7 @@ function HomeContinuity({ block }: { block: HomeContent["continuity"] }) {
         <div className="max-w-xl">
           <p className="text-xs font-bold uppercase tracking-[0.24em] text-[#f2a17c]">{block.eyebrow}</p>
           <h2 className="mt-5 text-4xl font-bold leading-[1.05] tracking-[-0.03em] sm:text-5xl">
-            {block.title}{" "}
+            {`${block.title} `}
             <span className="font-serif font-normal italic text-[#f2a17c]">{block.titleAccent}</span>
           </h2>
           <p className="mt-6 max-w-lg text-base leading-7 text-stone-300 md:text-lg md:leading-8">{block.lead}</p>
@@ -475,7 +475,7 @@ function HomeBuild({ block }: { block: HomeContent["build"] }) {
         <div className="mx-auto max-w-3xl md:text-center">
           <span className="mb-4 block text-xs font-bold uppercase tracking-widest text-cognac">{block.eyebrow}</span>
           <h2 className="text-3xl font-bold leading-tight tracking-tight text-charcoal md:text-5xl">
-            {block.title}{" "}
+            {`${block.title} `}
             <span className="font-serif font-normal italic text-cognac md:block">{block.titleAccent}</span>
           </h2>
           <p className="mt-6 text-lg leading-8 text-stone-700">{block.lead}</p>
@@ -561,7 +561,7 @@ function HomeProcess({ block }: { block: HomeContent["process"] }) {
       <div className="mx-auto max-w-4xl">
         <div className="mb-12 text-center">
           <h2 className="text-3xl font-bold tracking-tight text-charcoal md:text-5xl">
-            {block.title} <span className="font-serif italic text-cognac">{block.titleAccent}</span>
+            {`${block.title} `}<span className="font-serif italic text-cognac">{block.titleAccent}</span>
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-lg text-stone-600">{block.lead}</p>
         </div>
@@ -570,7 +570,7 @@ function HomeProcess({ block }: { block: HomeContent["process"] }) {
           {block.steps.map((step) => (
             <li key={step.number} className="flex flex-col gap-4 rounded-2xl border border-stone-300 bg-white p-7">
               <div className="text-[11px] font-black uppercase tracking-widest text-cognac">
-                {block.stepLabel} {step.number}
+                {`${block.stepLabel} ${step.number}`}
               </div>
               <h3 className="font-serif text-3xl font-bold leading-tight text-charcoal">{step.title}</h3>
               <p className="leading-relaxed text-stone-600">{step.body}</p>
@@ -615,7 +615,7 @@ function HomeFounders({ block }: { block: HomeContent["founders"] }) {
         <div className="mb-12">
           <p className="mb-3 text-xs font-bold uppercase tracking-widest text-cognac">{block.eyebrow}</p>
           <h2 className="mb-4 text-3xl font-bold tracking-tight text-white md:text-5xl">
-            {block.title} <span className="font-serif italic text-cognac">{block.titleAccent}</span>
+            {`${block.title} `}<span className="font-serif italic text-cognac">{block.titleAccent}</span>
           </h2>
           <p className="max-w-2xl text-lg leading-relaxed text-stone-600">{block.lead}</p>
         </div>
@@ -703,7 +703,7 @@ function HomeProof({ block }: { block: HomeContent["proof"] }) {
           <div className="max-w-lg">
             <p className="text-xs font-bold uppercase tracking-[0.22em] text-cognac">{block.eyebrow}</p>
             <h2 className="mt-5 text-3xl font-bold leading-[1.05] tracking-[-0.03em] md:text-5xl">
-              {block.title} <span className="font-serif font-normal italic text-cognac">{block.titleAccent}</span>
+              {`${block.title} `}<span className="font-serif font-normal italic text-cognac">{block.titleAccent}</span>
             </h2>
             <p className="mt-6 text-lg leading-8 text-stone-700">{block.lead}</p>
             <p className="mt-4 text-sm leading-6 text-stone-600">{block.quoteLanguageNote}</p>

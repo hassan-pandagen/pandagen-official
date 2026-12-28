@@ -245,9 +245,7 @@ export default function SlowWordPressGuide() {
                         {/* 8 Oct 2026: the old scale (under 200ms healthy, 200 to 600ms an oversold plan) is in
                             no Google source. Replaced with the two thresholds Google publishes: Lighthouse's
                             600ms server-response flag and web.dev's 0.8s "good" TTFB. */}
-                        Measure the document response on its own before you touch the front end. Most tools call it{" "}
-                        <strong>TTFB, or Time to First Byte</strong>. Read it against Google&apos;s own numbers:{" "}
-                        <strong>Lighthouse and WordPress&apos;s own Site Health check both treat a server response over
+                        Measure the document response on its own before you touch the front end. Most tools call it <strong>TTFB, or Time to First Byte</strong>. Read it against Google&apos;s own numbers: <strong>Lighthouse and WordPress&apos;s own Site Health check both treat a server response over
                         600ms as slow, and web.dev counts a TTFB of 0.8 seconds or less as good. If your server time
                         is regularly above 600ms, make hosting the first thing to fix, not the last.</strong> PageSpeed
                         Insights, WebPageTest and your browser&apos;s network panel all report it, but some include DNS,
@@ -260,9 +258,7 @@ export default function SlowWordPressGuide() {
                         and cron work running in the visitor&apos;s request instead of on a real scheduler.
                     </BlogText>
                     <BlogText>
-                        For the database specifically, list the tables by size. When <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">wp_postmeta</code>{" "}
-                        or <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">wp_options</code> is larger than{" "}
-                        <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">wp_posts</code>, something has been
+                        For the database specifically, list the tables by size. When <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">wp_postmeta</code> or <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">wp_options</code> is larger than <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">wp_posts</code>, something has been
                         accumulating: post revisions, orphaned metadata from a removed plugin, or transients written
                         with no expiry. Check the total size of autoloaded options as well, because those are read on
                         every single request whether the page needs them or not.
@@ -324,9 +320,7 @@ export default function SlowWordPressGuide() {
                         built from plain text and check which builder handles are still requested. Builders also wrap
                         content in nested container markup, which inflates the DOM node count and the style and layout
                         work the browser has to do on every render. You can count the nodes on any page from the
-                        DevTools console with{" "}
-                        <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">document.querySelectorAll(&quot;*&quot;).length</code>{" "}
-                        and compare a builder template against a plain one on the same site.
+                        DevTools console with <code className="rounded bg-stone-100 px-1.5 py-0.5 text-sm">document.querySelectorAll(&quot;*&quot;).length</code> and compare a builder template against a plain one on the same site.
                     </BlogText>
 
                     <h3 id="patterns" className="mb-4 mt-8 text-xl font-bold text-charcoal">Plugin patterns worth checking first</h3>
@@ -348,9 +342,7 @@ export default function SlowWordPressGuide() {
                         <a href="https://wordpress.org/plugins/query-monitor/" target="_blank" rel="nofollow noopener noreferrer" className={inlineLinkClass}>Query Monitor</a>{" "}
                         helps diagnose slow requests on the server. It reports the database
                         queries fired during a single request with the component responsible for each, the hooks that
-                        ran, HTTP API calls made during the request, and the scripts and styles enqueued.{" "}
-                        <strong>The view that answers the question directly groups the database queries by component:</strong>{" "}
-                        it shows which plugin, theme or core component is responsible for the queries in the
+                        ran, HTTP API calls made during the request, and the scripts and styles enqueued. <strong>The view that answers the question directly groups the database queries by component:</strong> it shows which plugin, theme or core component is responsible for the queries in the
                         request you just loaded, which turns &quot;something is slow&quot; into a named row you can act
                         on. Load a representative route with it enabled on staging, read that panel, and you have
                         attribution instead of suspicion. Pair it with the DevTools Coverage panel for the browser side, which shows
@@ -371,9 +363,9 @@ export default function SlowWordPressGuide() {
                                 <tr><th className="p-4">What you measured</th><th className="p-4">Verdict</th><th className="p-4">What to do</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Under ~50ms server time, actively used</td><td className="p-4">Keep</td><td className="p-4">It is earning its place. Leave it alone</td></tr>
-                                <tr><td className="p-4 font-bold">~50 to 200ms, actively used</td><td className="p-4">Replace or scope</td><td className="p-4">Look for a lighter equivalent, or load it only on the routes that need it</td></tr>
-                                <tr><td className="p-4 font-bold">Over ~200ms, or unused for 30 days</td><td className="p-4">Remove</td><td className="p-4">Deactivate, retest, and delete once nothing depends on it</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Under ~50ms server time, actively used</th><td className="p-4">Keep</td><td className="p-4">It is earning its place. Leave it alone</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">~50 to 200ms, actively used</th><td className="p-4">Replace or scope</td><td className="p-4">Look for a lighter equivalent, or load it only on the routes that need it</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Over ~200ms, or unused for 30 days</th><td className="p-4">Remove</td><td className="p-4">Deactivate, retest, and delete once nothing depends on it</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -397,11 +389,11 @@ export default function SlowWordPressGuide() {
                                 <tr><th className="p-4">Overlap to look for</th><th className="p-4">Consolidated outcome</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4">Two SEO plugins active together</td><td className="p-4">One retained and configured, the other exported and fully removed</td></tr>
-                                <tr><td className="p-4">Several form plugins from different eras</td><td className="p-4">One form plugin, with submissions and integrations migrated first</td></tr>
-                                <tr><td className="p-4">Multiple share or social plugins</td><td className="p-4">Share links implemented once in the theme</td></tr>
-                                <tr><td className="p-4">A slider plugin used on one page</td><td className="p-4">A CSS-only carousel or a static image, loaded only on that route</td></tr>
-                                <tr><td className="p-4">A page builder used for one static page</td><td className="p-4">Core blocks, with the builder framework no longer requested there</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Two SEO plugins active together</th><td className="p-4">One retained and configured, the other exported and fully removed</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Several form plugins from different eras</th><td className="p-4">One form plugin, with submissions and integrations migrated first</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">Multiple share or social plugins</th><td className="p-4">Share links implemented once in the theme</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">A slider plugin used on one page</th><td className="p-4">A CSS-only carousel or a static image, loaded only on that route</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-normal">A page builder used for one static page</th><td className="p-4">Core blocks, with the builder framework no longer requested there</td></tr>
                             </tbody>
                         </table>
                     </div>

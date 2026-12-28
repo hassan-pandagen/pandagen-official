@@ -171,7 +171,7 @@ export default function AppBillCalculator() {
 
             <div className="mt-8 rounded-xl border border-cognac/30 bg-white p-5" aria-live="polite">
                 <p className="text-sm font-semibold uppercase tracking-wide text-cognac">Estimated app bill</p>
-                <p className="mt-1 text-3xl font-bold tabular-nums text-charcoal">{usd(bill.monthly)} <span className="text-base font-medium text-stone-600">a month</span></p>
+                <p className="mt-1 text-3xl font-bold tabular-nums text-charcoal">{`${usd(bill.monthly)} `}<span className="text-base font-medium text-stone-600">a month</span></p>
                 <p className="mt-1 text-stone-700 tabular-nums">{usd(bill.yearly)} a year{payYearly ? ", paying yearly where the app offers it" : ""}</p>
                 {bill.gateway.monthly > 0 && (
                     <p className="mt-2 text-sm text-stone-700">Includes {usd(bill.gateway.monthly)} a month of Shopify&apos;s {bill.gateway.rate}% third-party gateway fee.</p>

@@ -187,7 +187,7 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                             to investigate the cause.
                         </BlogText>
 
-                        {preview && <p className="mb-2 text-xs text-stone-500 sm:hidden">Swipe the table sideways to see every column.</p>}
+                        {preview && <p aria-hidden="true" className="mb-2 text-xs text-stone-500 sm:hidden">Swipe the table sideways to see every column.</p>}
                         <div className="my-8 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: Start with the page that feels slow">
                             <table className="w-full min-w-[32rem] border-collapse text-sm">
                                 <caption className="sr-only">
@@ -209,7 +209,7 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                                         ["Fast for you, slow for visitors", "Their phone, connection, location or page may differ from yours. Compare those conditions first.", "Checks 1 and 2"],
                                     ].map(([where, means, start]) => (
                                         <tr key={where} className="border-t border-stone-200 align-top">
-                                            <td className="px-4 py-3 font-semibold text-charcoal">{where}</td>
+                                            <th scope="row" className="row-head px-4 py-3 font-semibold text-charcoal">{where}</th>
                                             <td className="px-4 py-3 text-stone-600">{means}</td>
                                             <td className="px-4 py-3 text-stone-600 whitespace-nowrap">{start}</td>
                                         </tr>
@@ -247,12 +247,12 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                                 <tr><th scope="col" className="p-4">What you see</th><th scope="col" className="p-4">Likely cause</th><th scope="col" className="p-4">Start at</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Blank screen for a second or more</td><td className="p-4">Slow server response, redirects, or scripts and styles that block the page</td><td className="p-4"><a href="#origin-time" className="text-cognac hover:underline">Check 4</a>, then <a href="#javascript-long-tasks" className="text-cognac hover:underline">check 8</a></td></tr>
-                                <tr><td className="p-4 font-bold">Text appears, main image arrives late</td><td className="p-4">The image is too large, or the browser finds it late</td><td className="p-4"><a href="#lcp-element" className="text-cognac hover:underline">Checks 5</a> and <a href="#images-video" className="text-cognac hover:underline">6</a></td></tr>
-                                <tr><td className="p-4 font-bold">Page looks ready but taps do nothing</td><td className="p-4">JavaScript is keeping the phone busy</td><td className="p-4"><a href="#javascript-long-tasks" className="text-cognac hover:underline">Check 8</a>, then <a href="#third-parties" className="text-cognac hover:underline">check 10</a></td></tr>
-                                <tr><td className="p-4 font-bold">Page jumps while you read</td><td className="p-4">Images, banners or fonts load without reserved space</td><td className="p-4"><a href="#stabilize-layout" className="text-cognac hover:underline">Check 9</a></td></tr>
-                                <tr><td className="p-4 font-bold">Fast the second time, slow the first</td><td className="p-4">Your browser is reusing files a new visitor has to download</td><td className="p-4"><a href="#fast-for-you" className="text-cognac hover:underline">Why it seems fast to you</a>, then <a href="#cache-cdn" className="text-cognac hover:underline">check 11</a></td></tr>
-                                <tr><td className="p-4 font-bold">Only product, cart or booking pages are slow</td><td className="p-4">That page has its own scripts, database work or outside services</td><td className="p-4"><a href="#confirm-route" className="text-cognac hover:underline">Check 1</a></td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Blank screen for a second or more</th><td className="p-4">Slow server response, redirects, or scripts and styles that block the page</td><td className="p-4"><a href="#origin-time" className="text-cognac hover:underline">Check 4</a>, then <a href="#javascript-long-tasks" className="text-cognac hover:underline">check 8</a></td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Text appears, main image arrives late</th><td className="p-4">The image is too large, or the browser finds it late</td><td className="p-4"><a href="#lcp-element" className="text-cognac hover:underline">Checks 5</a> and <a href="#images-video" className="text-cognac hover:underline">6</a></td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Page looks ready but taps do nothing</th><td className="p-4">JavaScript is keeping the phone busy</td><td className="p-4"><a href="#javascript-long-tasks" className="text-cognac hover:underline">Check 8</a>, then <a href="#third-parties" className="text-cognac hover:underline">check 10</a></td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Page jumps while you read</th><td className="p-4">Images, banners or fonts load without reserved space</td><td className="p-4"><a href="#stabilize-layout" className="text-cognac hover:underline">Check 9</a></td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Fast the second time, slow the first</th><td className="p-4">Your browser is reusing files a new visitor has to download</td><td className="p-4"><a href="#fast-for-you" className="text-cognac hover:underline">Why it seems fast to you</a>, then <a href="#cache-cdn" className="text-cognac hover:underline">check 11</a></td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Only product, cart or booking pages are slow</th><td className="p-4">That page has its own scripts, database work or outside services</td><td className="p-4"><a href="#confirm-route" className="text-cognac hover:underline">Check 1</a></td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -269,12 +269,12 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                                 <tr><th scope="col" className="p-4">Measurement</th><th scope="col" className="p-4">Mobile</th><th scope="col" className="p-4">Desktop</th><th scope="col" className="p-4">What it tells you</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Performance score</td><td className="p-4">98</td><td className="p-4">100</td><td className="p-4">A lab score from a simulated visit</td></tr>
-                                <tr><td className="p-4 font-bold">Largest Contentful Paint (LCP)</td><td className="p-4">1.7 s</td><td className="p-4">0.6 s</td><td className="p-4">When the main content appeared. Google&apos;s good threshold is 2.5 s</td></tr>
-                                <tr><td className="p-4 font-bold">Total Blocking Time</td><td className="p-4">66 ms</td><td className="p-4">19 ms</td><td className="p-4">How long scripts kept the page from responding while it loaded</td></tr>
-                                <tr><td className="p-4 font-bold">Cumulative Layout Shift</td><td className="p-4">0</td><td className="p-4">0.005</td><td className="p-4">How much the page moved while loading</td></tr>
-                                <tr><td className="p-4 font-bold">Total transferred</td><td className="p-4">819 KB</td><td className="p-4">877 KB</td><td className="p-4">Everything the browser downloaded</td></tr>
-                                <tr><td className="p-4 font-bold">JavaScript</td><td className="p-4">331 KB</td><td className="p-4">355 KB</td><td className="p-4">About 40% of the download, on a page that is mostly text</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Performance score</th><td className="p-4">98</td><td className="p-4">100</td><td className="p-4">A lab score from a simulated visit</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Largest Contentful Paint (LCP)</th><td className="p-4">1.7 s</td><td className="p-4">0.6 s</td><td className="p-4">When the main content appeared. Google&apos;s good threshold is 2.5 s</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Total Blocking Time</th><td className="p-4">66 ms</td><td className="p-4">19 ms</td><td className="p-4">How long scripts kept the page from responding while it loaded</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Cumulative Layout Shift</th><td className="p-4">0</td><td className="p-4">0.005</td><td className="p-4">How much the page moved while loading</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Total transferred</th><td className="p-4">819 KB</td><td className="p-4">877 KB</td><td className="p-4">Everything the browser downloaded</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">JavaScript</th><td className="p-4">331 KB</td><td className="p-4">355 KB</td><td className="p-4">About 40% of the download, on a page that is mostly text</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -489,8 +489,7 @@ function WebsiteSpeedGuideContent({ preview = false }: { preview?: boolean }) {
                     <BlogText>
                         The setting to ask your developer or host about is the <code>Cache-Control</code> header.{" "}
                         <a href="https://web.dev/articles/http-cache" target="_blank" rel="noopener noreferrer" className="text-cognac hover:underline">Google&apos;s guidance</a>{" "}
-                        is one year for files whose name changes whenever their contents do, and{" "}
-                        <code>no-cache</code> for anything the browser should check with the server first, which suits
+                        is one year for files whose name changes whenever their contents do, and <code>no-cache</code> for anything the browser should check with the server first, which suits
                         most HTML pages. Don&apos;t set a long lifetime on files that keep the same name, or visitors
                         can be stuck with the old version.
                     </BlogText>

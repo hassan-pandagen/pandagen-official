@@ -13,6 +13,7 @@ import { caseStudy, requiredMetric } from "@/data/case-study-facts";
 import { BODY, DISPLAY, DISPLAY_SM, MONO, T } from "@/components/redesign/tokens";
 import CaseStudyFaqs, { type CaseStudyFaq } from "@/components/redesign/case-study/CaseStudyFaqs";
 import PandaPatchesCrmWalkthrough from "@/components/redesign/case-study/PandaPatchesCrmWalkthrough";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Enterprise operations platform, redesign preview, 30 Sep 2026. Our own
@@ -118,8 +119,8 @@ export function EnterpriseOpsCaseStudyPreview({ faqs = [] }: { faqs?: CaseStudyF
           business owned by co-founder Imran Raza Ladhani.
         </p>
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-[15px] font-medium" style={{ color: T.accentText }}>
-          <a href="#panda-patches-crm-walkthrough" className="underline underline-offset-4">Explore the CRM screens ↓</a>
-          <Link href="/services/custom-engineering" className="underline underline-offset-4">Custom CRM development services →</Link>
+          <a href="#panda-patches-crm-walkthrough" className="underline underline-offset-4"><ArrowLabel arrow="↓">Explore the CRM screens</ArrowLabel></a>
+          <Link href="/services/custom-engineering" className="underline underline-offset-4"><ArrowLabel arrow="→">Custom CRM development services</ArrowLabel></Link>
         </div>
 
         <WorkCasePreview src="/work/enterprise-ops.png" alt="The Panda Patches custom CRM dashboard for orders, production and payments; customer and revenue figures are blurred" width={1711} height={919} caption="The operations dashboard, customer and revenue figures blurred / Founder-affiliated" />

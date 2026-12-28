@@ -215,10 +215,10 @@ export default function WordPressMigrationCostPage() {
                                 <tr><th className="p-4">Tier</th><th className="p-4">Planning range</th><th className="p-4">Potential fit</th><th className="p-4">Common scope expansion</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, few repeatable templates, a blog if you have one, simple forms</td><td className="p-4">Redesign, custom data, many unique layouts or integrations</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">Broader marketing site of 8 to 20 pages, with defined integrations</td><td className="p-4">Complex search, localization, accounts or workflows</td></tr>
-                                <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, or larger data, commerce or operational scope</td><td className="p-4">Subscriptions, regulated data, multiple systems or markets</td></tr>
-                                <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Application behavior and risk outside a standard website tier</td><td className="p-4">Discovery identifies the appropriate delivery model</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Starter</th><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, few repeatable templates, a blog if you have one, simple forms</td><td className="p-4">Redesign, custom data, many unique layouts or integrations</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Growth</th><td className="p-4">From $3,500</td><td className="p-4">Broader marketing site of 8 to 20 pages, with defined integrations</td><td className="p-4">Complex search, localization, accounts or workflows</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Scale</th><td className="p-4">From $5,000</td><td className="p-4">More than 20 pages, or larger data, commerce or operational scope</td><td className="p-4">Subscriptions, regulated data, multiple systems or markets</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Custom</th><td className="p-4">Scoped separately</td><td className="p-4">Application behavior and risk outside a standard website tier</td><td className="p-4">Discovery identifies the appropriate delivery model</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -533,8 +533,7 @@ export default function WordPressMigrationCostPage() {
 
                     <BlogHeader id="payment">Payment, refund and support</BlogHeader>
                     <BlogText>
-                        A common payment schedule is 30% to start and 70% on delivery. We can agree on another schedule in writing.{" "}
-                        {SIGNED_SCOPE_REFUND} Your bank or payment provider handles settlement, which can take 10 to 12 business days.
+                        A common payment schedule is 30% to start and 70% on delivery. We can agree on another schedule in writing. {SIGNED_SCOPE_REFUND} Your bank or payment provider handles settlement, which can take 10 to 12 business days.
                         Your contract covers changes of mind, exceptions and work in progress. Support for faults after launch usually starts at 15
                         calendar days on Starter and 30 on Growth and Scale. It applies when your signed project terms
                         include it.

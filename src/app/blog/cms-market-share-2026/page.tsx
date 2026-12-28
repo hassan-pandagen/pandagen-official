@@ -168,8 +168,7 @@ export default function CmsMarketShare2026Page() {
                       <div data-article-hero-copy>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[0.16em] text-cognac">Research</p>
                         <h1 className="mb-5 font-serif text-4xl font-medium leading-tight text-charcoal md:text-6xl">
-                            CMS market share, 2015 to 2026:{" "}
-                            <span className="italic text-cognac">WordPress peaked in {year(wp.top.period)}</span>
+                            CMS market share, 2015 to 2026: <span className="italic text-cognac">WordPress peaked in {year(wp.top.period)}</span>
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             WordPress runs {wp.now.value}% of websites that use a known content management system (CMS), the software people use to edit a site, according to W3Techs, which tracks the software websites use, on 22 December 2026. That&apos;s {wp.off} percentage points below its {year(wp.top.period)} peak of {wp.top.value}%. Measured against all websites,

@@ -197,11 +197,11 @@ export default function PageSpeedProcessGuide() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-700">
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Total Blocking Time</td><td className="py-2 pr-4">30%</td><td className="py-2">How long scripts block the page from responding</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Largest Contentful Paint</td><td className="py-2 pr-4">25%</td><td className="py-2">When the biggest image or text block appears</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Cumulative Layout Shift</td><td className="py-2 pr-4">25%</td><td className="py-2">How much the layout jumps while loading</td></tr>
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">First Contentful Paint</td><td className="py-2 pr-4">10%</td><td className="py-2">When the first text or image appears</td></tr>
-                                <tr><td className="py-2 pr-4">Speed Index</td><td className="py-2 pr-4">10%</td><td className="py-2">How quickly the visible page fills in</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">Total Blocking Time</th><td className="py-2 pr-4">30%</td><td className="py-2">How long scripts block the page from responding</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">Largest Contentful Paint</th><td className="py-2 pr-4">25%</td><td className="py-2">When the biggest image or text block appears</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">Cumulative Layout Shift</th><td className="py-2 pr-4">25%</td><td className="py-2">How much the layout jumps while loading</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">First Contentful Paint</th><td className="py-2 pr-4">10%</td><td className="py-2">When the first text or image appears</td></tr>
+                                <tr><th scope="row" className="row-head py-2 pr-4 font-normal">Speed Index</th><td className="py-2 pr-4">10%</td><td className="py-2">How quickly the visible page fills in</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -260,8 +260,8 @@ export default function PageSpeedProcessGuide() {
                                 </tr>
                             </thead>
                             <tbody className="text-stone-700">
-                                <tr className="border-b border-stone-200"><td className="py-2 pr-4">Mobile</td><td className="py-2 pr-4">99</td><td className="py-2 pr-4">1.7 s</td><td className="py-2 pr-4">0 ms</td><td className="py-2 pr-4">0.02</td><td className="py-2">None available</td></tr>
-                                <tr><td className="py-2 pr-4">Desktop</td><td className="py-2 pr-4">100</td><td className="py-2 pr-4">0.5 s</td><td className="py-2 pr-4">10 ms</td><td className="py-2 pr-4">0.005</td><td className="py-2">None available</td></tr>
+                                <tr className="border-b border-stone-200"><th scope="row" className="row-head py-2 pr-4 font-normal">Mobile</th><td className="py-2 pr-4">99</td><td className="py-2 pr-4">1.7 s</td><td className="py-2 pr-4">0 ms</td><td className="py-2 pr-4">0.02</td><td className="py-2">None available</td></tr>
+                                <tr><th scope="row" className="row-head py-2 pr-4 font-normal">Desktop</th><td className="py-2 pr-4">100</td><td className="py-2 pr-4">0.5 s</td><td className="py-2 pr-4">10 ms</td><td className="py-2 pr-4">0.005</td><td className="py-2">None available</td></tr>
                             </tbody>
                         </table>
                     </div>

@@ -462,9 +462,9 @@ export default function MigrateWordPressToNextJSPage() {
                             <table className="w-full text-sm border border-stone-200 rounded-xl overflow-hidden">
                                 <thead className="bg-stone-100 text-left"><tr><th className="p-3">Site size</th><th className="p-3">Starting price and scope</th><th className="p-3">Typical delivery</th></tr></thead>
                                 <tbody>
-                                    <tr className="border-t border-stone-200"><td className="p-3 font-semibold">Up to 7 pages</td><td className="p-3">{fact("Starter")}</td><td className="p-3">{fact("Delivery, Starter")}</td></tr>
-                                    <tr className="border-t border-stone-200"><td className="p-3 font-semibold">8 to 20 pages</td><td className="p-3">{fact("Growth")}</td><td className="p-3">{fact("Delivery, Growth")}</td></tr>
-                                    <tr className="border-t border-stone-200"><td className="p-3 font-semibold">More than 20 pages</td><td className="p-3">{fact("Scale").split(". A small store")[0]}.</td><td className="p-3">{fact("Delivery, Scale").split(".")[0]}.</td></tr>
+                                    <tr className="border-t border-stone-200"><th scope="row" className="row-head p-3 font-semibold">Up to 7 pages</th><td className="p-3">{fact("Starter")}</td><td className="p-3">{fact("Delivery, Starter")}</td></tr>
+                                    <tr className="border-t border-stone-200"><th scope="row" className="row-head p-3 font-semibold">8 to 20 pages</th><td className="p-3">{fact("Growth")}</td><td className="p-3">{fact("Delivery, Growth")}</td></tr>
+                                    <tr className="border-t border-stone-200"><th scope="row" className="row-head p-3 font-semibold">More than 20 pages</th><td className="p-3">{fact("Scale").split(". A small store")[0]}.</td><td className="p-3">{fact("Delivery, Scale").split(".")[0]}.</td></tr>
                                 </tbody>
                             </table>
                         </div>

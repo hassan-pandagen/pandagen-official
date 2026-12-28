@@ -191,12 +191,12 @@ export default function WebflowUserAccountsSunsetPage() {
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-3 font-semibold">Login and sign-up</td><td className="p-3">Site visitors can no longer sign up or log in</td><td className="p-3">Where /log-in and /sign-up send people today</td></tr>
-                                <tr><td className="p-3 font-semibold">Account data</td><td className="p-3">No longer accessible, and not migrated to the CMS</td><td className="p-3">Old CSV exports, Stripe, your CRM and your email platform</td></tr>
-                                <tr><td className="p-3 font-semibold">Gates</td><td className="p-3">Existing gates may still restrict content on the published site</td><td className="p-3">Every formerly gated page, opened logged out on the live site</td></tr>
-                                <tr><td className="p-3 font-semibold">User pages</td><td className="p-3">Stay in the Pages panel; can&apos;t be deleted, only redirected</td><td className="p-3">A 301 redirect for each one (steps below)</td></tr>
-                                <tr><td className="p-3 font-semibold">Stripe</td><td className="p-3">Paid subscriptions (Webflow Ecommerce) stay in your Stripe account and subscribers keep being charged</td><td className="p-3">Each active subscriber against working access</td></tr>
-                                <tr><td className="p-3 font-semibold">APIs and webhooks</td><td className="p-3">No longer available</td><td className="p-3">Every integration that read member data or received member events</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Login and sign-up</th><td className="p-3">Site visitors can no longer sign up or log in</td><td className="p-3">Where /log-in and /sign-up send people today</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Account data</th><td className="p-3">No longer accessible, and not migrated to the CMS</td><td className="p-3">Old CSV exports, Stripe, your CRM and your email platform</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Gates</th><td className="p-3">Existing gates may still restrict content on the published site</td><td className="p-3">Every formerly gated page, opened logged out on the live site</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">User pages</th><td className="p-3">Stay in the Pages panel; can&apos;t be deleted, only redirected</td><td className="p-3">A 301 redirect for each one (steps below)</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">Stripe</th><td className="p-3">Paid subscriptions (Webflow Ecommerce) stay in your Stripe account and subscribers keep being charged</td><td className="p-3">Each active subscriber against working access</td></tr>
+                                <tr><th scope="row" className="row-head p-3 font-semibold">APIs and webhooks</th><td className="p-3">No longer available</td><td className="p-3">Every integration that read member data or received member events</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -389,11 +389,11 @@ export default function WebflowUserAccountsSunsetPage() {
                                 <tr><th className="p-4">Area</th><th className="p-4">Inventory</th><th className="p-4">Acceptance evidence</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Identity</td><td className="p-4">Registration, login, reset, verification, MFA and sessions</td><td className="p-4">Role-based test cases including abuse and error states</td></tr>
-                                <tr><td className="p-4 font-bold">Authorization</td><td className="p-4">Roles, plans, content gates and admin actions</td><td className="p-4">Allowed and denied route and data tests</td></tr>
-                                <tr><td className="p-4 font-bold">Billing</td><td className="p-4">Products, subscriptions, trials, cancellation and refunds</td><td className="p-4">Webhook, entitlement and reconciliation tests</td></tr>
-                                <tr><td className="p-4 font-bold">Data</td><td className="p-4">Profiles, consent, history, retention and deletion</td><td className="p-4">Migration counts, exceptions and deletion tests</td></tr>
-                                <tr><td className="p-4 font-bold">Operations</td><td className="p-4">Support, monitoring, incidents and provider changes</td><td className="p-4">Runbooks, alerts, owners and recovery exercise</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Identity</th><td className="p-4">Registration, login, reset, verification, MFA and sessions</td><td className="p-4">Role-based test cases including abuse and error states</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Authorization</th><td className="p-4">Roles, plans, content gates and admin actions</td><td className="p-4">Allowed and denied route and data tests</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Billing</th><td className="p-4">Products, subscriptions, trials, cancellation and refunds</td><td className="p-4">Webhook, entitlement and reconciliation tests</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Data</th><td className="p-4">Profiles, consent, history, retention and deletion</td><td className="p-4">Migration counts, exceptions and deletion tests</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Operations</th><td className="p-4">Support, monitoring, incidents and provider changes</td><td className="p-4">Runbooks, alerts, owners and recovery exercise</td></tr>
                             </tbody>
                         </table>
                     </div>

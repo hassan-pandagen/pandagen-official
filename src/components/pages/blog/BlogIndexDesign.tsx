@@ -7,6 +7,7 @@ import visual from "@/components/redesign/BlogLibrary.module.css";
 import styles from "@/components/redesign/Editorial.module.css";
 import { blogPosts } from "@/data/blog";
 import { hubs, hubPostIds } from "@/data/hubs";
+import ArrowLabel from "@/components/ui/ArrowLabel";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // Blog index in the redesign. Built by another session as /preview/blog;
@@ -37,7 +38,7 @@ export function BlogIndexDesign({ q, topicSlug }: { q: string; topicSlug?: strin
         <form action="/blog#guides" method="get" className={`${styles.search} ${visual.search}`}>
           {topic && <input type="hidden" name="topic" value={topic.slug} />}
           <div><label htmlFor="guide-search">Search guides</label><input id="guide-search" name="q" type="search" defaultValue={q} placeholder="WordPress, costs, checkout..." /></div>
-          <button type="submit">Search guides &#8594;</button>
+          <button type="submit"><ArrowLabel arrow="→">Search guides</ArrowLabel></button>
         </form>
         <details className={visual.browser} data-topic-browser open>
           <summary>Browse topics{topic ? ` / ${topic.shortLabel}` : ""}</summary>
@@ -48,22 +49,22 @@ export function BlogIndexDesign({ q, topicSlug }: { q: string; topicSlug?: strin
         </details>
       </div></header>
       <section id="guides" className={styles.section} style={{ paddingTop: 0, scrollMarginTop: "7rem" }} aria-label="Guide library"><div className={styles.wrap}>
-        <p className={styles.meta}>{posts.length} {posts.length === 1 ? "guide" : "guides"}{topic ? ` / ${topic.shortLabel}` : ""} · Most recently updated first</p>
-        {topic && <p className="mt-4"><Link className={styles.link} href={`/blog/topic/${topic.slug}`}>Read the {topic.shortLabel} topic overview →</Link></p>}
+        <p className={styles.meta}>{`${posts.length} ${posts.length === 1 ? "guide" : "guides"}`}{topic ? ` / ${topic.shortLabel}` : ""} · Most recently updated first</p>
+        {topic && <p className="mt-4"><Link className={styles.link} href={`/blog/topic/${topic.slug}`}><ArrowLabel arrow="→">Read the {topic.shortLabel} topic overview</ArrowLabel></Link></p>}
         {posts.length === 0 && <div className="py-16"><h2 className={styles.heading}>No matching guides.</h2><p className="mt-4">Try a broader search, or <Link className={styles.link} href="/blog#guides">reset the filters</Link>.</p></div>}
         {posts.length > 0 && <>
           <h2 className={`${visual.sectionTitle} mt-10`}>{q ? "Search results" : topic ? topic.shortLabel : "On the reading list"}</h2>
           {!q && !topic && posts[0] && <Link href={`/blog/${posts[0].id}`} className={visual.featured}>
             <div className={visual.visual}><BlogVisual id={posts[0].id} eager /></div>
             {/* The featured card is dark; the shared eyebrow colour is for paper and read at 1.85:1 on it. */}
-            <div><span className={styles.eyebrow} style={{ color: "#e8763a" }}>Latest guide / {posts[0].category}</span><h3>{posts[0].title}</h3><p>{posts[0].excerpt}</p><span className={visual.read}>Read the guide &#8599; &middot; {posts[0].readTime}</span></div>
+            <div><span className={styles.eyebrow} style={{ color: "#e8763a" }}>Latest guide / {posts[0].category}</span><h3>{posts[0].title}</h3><p>{posts[0].excerpt}</p><span className={visual.read}><ArrowLabel>Read the guide</ArrowLabel> &middot; {posts[0].readTime}</span></div>
           </Link>}
           <ShowMoreGuides className={visual.cards} initial={q || topic ? posts.length : 12}>{(q || topic ? posts : posts.slice(1)).map((p) => <Link key={p.id} href={`/blog/${p.id}`} className={visual.row}>
             <div className={visual.visual}><BlogVisual id={p.id} /></div>
-            <div><span className={styles.meta}>{p.category} &middot; {p.readTime} &middot; {p.lastModified ? `Updated ${p.lastModified}` : p.date}</span><h3>{p.title}</h3><p>{p.excerpt}</p><span className={visual.read}>Read the guide &#8599;</span></div>
+            <div><span className={styles.meta}>{p.category} &middot; {p.readTime} &middot; {p.lastModified ? `Updated ${p.lastModified}` : p.date}</span><h3>{p.title}</h3><p>{p.excerpt}</p><span className={visual.read}><ArrowLabel>Read the guide</ArrowLabel></span></div>
           </Link>)}</ShowMoreGuides>
         </>}
-        <div data-library-policy className="mt-6 md:mt-10"><p className={styles.copy}>Want to understand how we check claims and maintain these guides?</p><Link className={styles.link} href="/editorial-policy">Read our editorial policy →</Link></div>
+        <div data-library-policy className="mt-6 md:mt-10"><p className={styles.copy}>Want to understand how we check claims and maintain these guides?</p><Link className={styles.link} href="/editorial-policy"><ArrowLabel arrow="→">Read our editorial policy</ArrowLabel></Link></div>
       </div></section>
       </main>
     </EditorialTheme>
