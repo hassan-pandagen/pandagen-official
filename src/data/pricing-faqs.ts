@@ -128,7 +128,7 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "Do you build workflow automation?",
-    a: "Yes. We connect forms, CRMs, payments, email and internal tools so routine steps run on their own. We can work with tools like Zapier or n8n, but we usually build automation in code, because it runs faster and you aren't paying per task. One automated workflow starts at $800, and a chatbot for your website at $1,500. Either one usually takes 2 weeks.",
+    a: "Yes. We connect forms, CRMs, payments, email and internal tools so routine steps run on their own. We can work with tools like Zapier or n8n, but we usually build automation in code, because it runs faster and you aren't paying per task. One automated workflow starts at $800, and a chatbot for your website at $1,500. Either one usually takes 2 weeks from your first payment.",
   },
   {
     q: "Do you help with Google Maps and local search?",
