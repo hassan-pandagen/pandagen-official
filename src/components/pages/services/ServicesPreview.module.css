@@ -296,3 +296,6 @@
 /* 28 Dec 2026: two links under a work card touched each other wherever the caption stacks. */
 .workPair .workCaption > a:not(:last-child) { margin-right: 24px; }
 @media (max-width: 760px) { .workCaption > a:not(:last-child) { margin-right: 24px; } }
+
+.pairReview { margin-top: 48px; }
+.pairReview .review { min-height: 0; }

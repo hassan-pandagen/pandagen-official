@@ -1885,7 +1885,7 @@ The 14 service pages from December had one review each. Now each has been throug
 The fact-check scores are low because the reviewer can't open a vendor's page or our own records, so most of the rest were marked "confirm". Each of those was checked against the vendor's page, our records or a published post, then fixed or kept.
 
 What the work turned up, all fixed:
-- Two headings promised more than we can: WooCommerce said "without losing orders or links" and ecommerce "without losing rankings".
+- Three lines promised more than we can: the WooCommerce heading "without losing orders or links", the GoHighLevel heading "Move the site without losing rankings" and the ecommerce opening "without losing the product pages Google already knows".
 - Prices that disagreed between pages: WooCommerce showed two of its four, and a custom checkout had no price. It's from $10,000.
 - The CRM case study said DHL parcels are checked daily. The schedule in the code says every 30 minutes.
 - The GoHighLevel page said contacts move to a new database. They stay in HighLevel unless the client changes CRM.
@@ -1894,6 +1894,7 @@ What the work turned up, all fixed:
 - The redesign page said the written terms set how many review rounds there are. /pricing says three.
 - "Most owners..." lines with nothing behind them, and slogan headings, on several pages.
 - Two answers linked to the page they were on.
+- The WooCommerce page lost its client review when a second project was added, because the layout showed one or the other. The review now sits below both projects and names the one it's about.
 
 Not taken: "bookings, payments or a portal" for the $10,000 system, because the package has all three. One sentence for hosting on every page, because the two in use say different things: whose name it's in, and when it moves. And "from $1,000" for QuickBooks, which the reviewer still had from earlier in the day.
 

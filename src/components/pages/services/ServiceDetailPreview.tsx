@@ -92,6 +92,7 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
   const review = CLIENT_REVIEWS.find(item => item.id === (service.reviewId ?? "marshall-james"));
   if (!review) throw new Error(`Missing review for ${service.slug}`);
   const reviewMatchesProject = Boolean(service.reviewId);
+  const reviewCard = <figure className={v.review}><p className={`${s.eyebrow} ${v.eyebrow}`}>{!reviewMatchesProject ? "A separate client review" : service.secondWork ? `${service.workName}, in the client's own words` : "The client, in their own words"}</p><blockquote>“{review.quote}”</blockquote><figcaption><strong>{review.name}</strong><span>{review.platform} · {review.date}</span><a href={review.href} target="_blank" rel="noopener noreferrer">Read the source ↗</a></figcaption>{reviewMatchesProject && review.outcomes && <p className={v.reviewNote}>{review.outcomes}</p>}</figure>;
   const questions = previewFaqs[service.slug] ?? [];
   const related = service.relatedService;
   // 4 Oct 2026: which platforms the "what you keep" comparison covers on this page.
@@ -175,9 +176,11 @@ export default function ServiceDetailPreview({ service }: { service: ServicePrev
           <Link href={service.secondWork.href} className={v.workImageLink}><EditorScreenshot notes={false} src={service.secondWork.image} alt={service.secondWork.alt} width={1912} height={914} sizes="(min-width: 900px) 40vw, 100vw" /></Link>
           <div className={v.workCaption}><div><p className={`${s.eyebrow} ${v.eyebrow}`}>Project / {service.secondWork.name}</p><p>{service.secondWork.description}</p></div><Link href={service.secondWork.href} className={s.textLink}>Explore {service.secondWork.name} ↗</Link>{service.secondWork.related && <Link href={service.secondWork.related.href} className={s.textLink}>{service.secondWork.related.label} ↗</Link>}</div>
           <EditorPreviewNotes enlargeUnannotated src={service.secondWork.image} alt={service.secondWork.alt} /><p className={v.caveat}>{service.secondWork.caveat}</p>
-        </FadeIn> : <><FadeIn delay={2}><figure className={v.review}><p className={`${s.eyebrow} ${v.eyebrow}`}>{reviewMatchesProject ? "The client, in their own words" : "A separate client review"}</p><blockquote>“{review.quote}”</blockquote><figcaption><strong>{review.name}</strong><span>{review.platform} · {review.date}</span><a href={review.href} target="_blank" rel="noopener noreferrer">Read the source ↗</a></figcaption>{reviewMatchesProject && review.outcomes && <p className={v.reviewNote}>{review.outcomes}</p>}</figure>{!reviewMatchesProject && <p className={v.reviewNote}>This review describes the client&apos;s experience working with us. It is separate from the featured project and does not verify its technical outcomes.</p>}</FadeIn></>}
+        </FadeIn> : <><FadeIn delay={2}>{reviewCard}{!reviewMatchesProject && <p className={v.reviewNote}>This review describes the client&apos;s experience working with us. It is separate from the featured project and does not verify its technical outcomes.</p>}</FadeIn></>}
 
       </div>
+      {/* 28 Dec 2026: with two projects in the grid, the client's own review goes below them. */}
+      {service.secondWork && reviewMatchesProject && <FadeIn className={v.pairReview}>{reviewCard}</FadeIn>}
       {service.changes && <FadeIn>
         <h3 style={{ fontSize: 22, fontWeight: 650, margin: "48px 0 8px" }}>{service.changes.title}</h3>
         {/* Rows stack on phones, so "After" is never off screen. The roles keep it a table for screen readers once CSS changes the display. */}
