@@ -237,7 +237,7 @@ export default function WebsiteMigrationCostPage() {
                             "Has to be rebuilt by hand: the portfolio page and the store pages, because Squarespace's export guide lists portfolio and store pages among the content that doesn't export, plus the layouts and the form.",
                             `Can come across separately: the eight product records. Squarespace's product export guide, read in ${asOf("squarespace-product-csv-export")}, covers ${spec("squarespace-product-csv-export").value}. The images, alt text and reviews are moved by hand.`,
                             "Has to be planned whatever the platform: a redirect for every old URL, especially the 40 blog posts, and a check that each page keeps its title and description.",
-                            "Where it lands with us: 12 pages and a content model for the blog put it in Growth, from $3,500, which covers 8 to 20 pages and a full migration with a redirect map. Eight products don't settle the store's scope on their own: checkout, shipping, tax and any connected services are scoped on the call, and a large catalogue, subscriptions or custom commerce logic would move it to Scale.",
+                            "Where it lands with us: 12 pages put it in Growth, from $3,500, which covers 8 to 20 pages and a full migration with a redirect map. The 40 blog posts don't add to that. Eight products don't settle the store's scope on their own: checkout, shipping, tax and any connected services are scoped on the call, and a large catalogue, subscriptions or custom commerce logic would move it to Scale.",
                         ]}
                     />
                     <InsightBox variant="info" label="Why we publish our tiers and not a market range">

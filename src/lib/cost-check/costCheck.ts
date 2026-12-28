@@ -250,7 +250,7 @@ export function estimateProject(terms: Term[], input: ProjectInput) {
     const includes = term(plan);
     const notes: string[] = [];
     if (input.replacesExistingSite && plan === "Starter")
-        notes.push("This price covers moving a site of up to 7 pages. If yours also has blog posts or products, the written quote says how they move and whether they add to the price.");
+        notes.push("If your old site also has products, the written quote says how they move and whether they add to the price.");
     return {
         plan,
         startsAtUsd: Number(includes.match(/From \$([\d,]+)/)![1].replace(/,/g, "")),

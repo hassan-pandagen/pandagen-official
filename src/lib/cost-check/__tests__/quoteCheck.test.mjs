@@ -82,5 +82,8 @@ test('a project lands on the plan our published terms describe', async () => {
     // Owner, 28 Dec 2026: the $1,500 plan covers moving an old site of up to 7 pages, with its redirects.
     assert.match(plan({ pages: 5 }).includes, /moving it and redirecting its old addresses is included/);
     assert.doesNotMatch(plan({ pages: 5, replacesExistingSite: true }).notes[0], /Growth/);
+    // Owner, 28 Dec 2026: a blog is never part of the website price.
+    assert.match(plan({ pages: 5 }).includes, /A blog doesn\\?'t count towards the 7 pages or change the price/);
+    assert.doesNotMatch(plan({ pages: 5, replacesExistingSite: true }).notes[0], /blog|posts/);
     assert.match(plan({ pages: 3 }).notAQuote, /not a quote/);
 });

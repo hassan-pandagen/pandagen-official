@@ -262,8 +262,8 @@ export default function WebsiteTimelineGuide() {
                     <BlogHeader>Is $1,500 a good price for a website?</BlogHeader>
                     <BlogText>
                         For a custom site of up to 7 pages, {startingPrice('Starter')} is our Starter price, and it
-                        takes 1 to 2 weeks with ready content. It includes a content editor for your words, images and
-                        business details, set up and documented, with training. More pages, a large catalogue or more
+                        takes 1 to 2 weeks with ready content. It includes a content editor for your words, images,
+                        business details and blog posts, set up and documented, with training. More pages, a large catalogue or more
                         than one language move a site into Growth or Scale. Our breakdown of{" "}
                         <Link href="/blog/custom-website-5000-whats-included" className="text-cognac hover:underline font-medium">what a $5,000 custom website includes</Link>{" "}
                         shows the next step up.

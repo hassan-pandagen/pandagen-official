@@ -42,7 +42,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-22",
-        modifiedTime: "2026-12-22",
+        modifiedTime: "2026-12-28",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/wordpress-migration-cost")],
@@ -67,7 +67,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-22",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-28",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -103,7 +103,7 @@ const articleSchema = {
             description,
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             datePublished: "2026-03-22",
-            dateModified: "2026-12-22",
+            dateModified: "2026-12-28",
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             inLanguage: "en-US",
         },
@@ -182,8 +182,8 @@ export default function WordPressMigrationCostPage() {
                         </p>
                         <BlogList
                             items={[
-                                "Starter begins at $1,500 for a small, bounded migration of up to 7 pages.",
-                                "Growth begins at $3,500 for broader content, templates, CMS or integration work.",
+                                "Starter begins at $1,500 for a small, bounded migration of up to 7 pages, with or without a blog.",
+                                "Growth begins at $3,500 for 8 to 20 pages, more page layouts or integration work.",
                                 "Scale begins at $5,000 for larger or more operationally sensitive scope.",
                                 "Bigger stores, apps, regulated data and unusual integrations are priced on their own.",
                                 "Your written quote, not this article, sets the final price, what you get, what counts as done, and what happens if it is not.",
@@ -215,8 +215,8 @@ export default function WordPressMigrationCostPage() {
                                 <tr><th className="p-4">Tier</th><th className="p-4">Planning range</th><th className="p-4">Potential fit</th><th className="p-4">Common scope expansion</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Small site, few repeatable templates, bounded content and forms</td><td className="p-4">Redesign, custom data, many unique layouts or integrations</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">Broader marketing site, CMS, blog and defined integrations</td><td className="p-4">Complex search, localization, accounts or workflows</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Small site, few repeatable templates, a blog if you have one, simple forms</td><td className="p-4">Redesign, custom data, many unique layouts or integrations</td></tr>
+                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">Broader marketing site of 8 to 20 pages, with defined integrations</td><td className="p-4">Complex search, localization, accounts or workflows</td></tr>
                                 <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Larger content, data, commerce or operational scope</td><td className="p-4">Subscriptions, regulated data, multiple systems or markets</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Application behavior and risk outside a standard website tier</td><td className="p-4">Discovery identifies the appropriate delivery model</td></tr>
                             </tbody>
@@ -227,8 +227,8 @@ export default function WordPressMigrationCostPage() {
                     </BlogText>
                     <BlogList
                         items={[
-                            "A six-page site with one contact form starts at Starter: from $1,500, with $450 to start and $1,050 on delivery.",
-                            "A 15-page site with a blog, two page layouts and a list of old addresses to forward starts at Growth: from $3,500, with $1,050 to start and $2,450 on delivery.",
+                            "A six-page site with a blog and one contact form starts at Starter: from $1,500, with $450 to start and $1,050 on delivery.",
+                            "A 15-page site with two page layouts and a list of old addresses to forward starts at Growth: from $3,500, with $1,050 to start and $2,450 on delivery.",
                             "A larger site with product data or a connection to another business system starts at Scale: from $5,000, with $1,500 to start and $3,500 on delivery.",
                         ]}
                     />

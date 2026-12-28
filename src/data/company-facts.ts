@@ -141,7 +141,9 @@ export const COMMERCIAL: readonly Fact[] = [
     // model built for the client's own collections, not through basic editing.
     // 28 Dec 2026, owner: the $1,500 also covers moving an old site of up to 7 pages, with redirects for its
     // old addresses. Growth now differs by page count and content model, not by migration.
-    { label: 'Starter', value: 'From $1,500. Up to 7 pages, with a content editor for your words, images and business details. Set up, documented, and we train you on it. If you already have a site of up to 7 pages, moving it and redirecting its old addresses is included.' },
+    // 28 Dec 2026, owner: a blog is never part of the website price, at any size. The client writes posts in the
+    // same editor; we write them on the Website Care & SEO Plan.
+    { label: 'Starter', value: 'From $1,500. Up to 7 pages, with a content editor for your words, images, business details and blog posts. Set up, documented, and we train you on it. A blog doesn\'t count towards the 7 pages or change the price. If you already have a site of up to 7 pages, moving it and redirecting its old addresses is included.' },
     // 14 Dec 2026, owner: landing page price. Service page: /services/landing-page-design.
     { label: 'Landing page', value: 'From $500. We build one page on your existing site using your design and copy, with one form or booking link. We test it on mobile and desktop and include setup and testing for one conversion on Google Ads or Meta. We quote new copy separately. A standalone site falls under Starter.' },
     // 28 Dec 2026, owner: a fixed $500 to check the code of a site nobody finished, credited if they hire us

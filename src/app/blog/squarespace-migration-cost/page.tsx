@@ -50,7 +50,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-09",
-        modifiedTime: "2026-12-11T00:00:00-05:00",
+        modifiedTime: "2026-12-28T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/squarespace-migration-cost")],
@@ -92,7 +92,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/squarespace-migration-cost"),
             description,
             datePublished: "2026-04-09",
-            dateModified: "2026-12-11T00:00:00-05:00",
+            dateModified: "2026-12-28T00:00:00-05:00",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -163,14 +163,15 @@ export default function SquarespaceMigrationCostPage() {
                         </h1>
                         <p className="text-lg leading-relaxed text-stone-600" data-speakable="true">
                             Our fixed prices start at $1,500 for a small presentation site, $3,500 for a larger
-                            marketing site with a CMS, and $5,000 for stores or sites that connect several systems.
+                            marketing site, and $5,000 for stores or sites that connect several systems. A blog
+                            doesn&apos;t add to any of them.
                             What moves a Squarespace site up a tier is what Squarespace won&apos;t export: store,
                             portfolio, album and index pages aren&apos;t in its export file, and product images
                             don&apos;t come with the product CSV, so those parts are rebuilt by hand. Page count
                             matters less than the kinds of pages you have.
                         </p>
                         <p className="mt-4 text-xs text-stone-500">
-                            Squarespace export rules checked {asOf("squarespace-export-scope")}; pricing and terms checked December 11, 2026.
+                            Squarespace export rules checked {asOf("squarespace-export-scope")}; pricing and terms checked December 28, 2026.
                         </p>
                       </div>
                       <div data-article-hero-screen>
@@ -260,13 +261,18 @@ export default function SquarespaceMigrationCostPage() {
                     </BlogText>
                     <BlogList
                         items={[
-                            "Blog and archive volume. Every post needs a URL decision, a content transformation and a tested redirect, so a long archive is a bigger job than the page count suggests.",
                             "Commerce data. Products, variants, images, inventory, discounts, tax and shipping rules each need a field map and a parity check, and customer or order history brings its own retention and privacy decisions.",
                             "Platform-native features. Squarespace Scheduling, member areas, native forms, email campaigns and portfolio pages have no direct equivalent in a custom stack, so each is a retain, replace or retire decision before it is a build task.",
                             "Design intent. Replicating the current design is a different scope from improving it during the move, and the contract should say which one it is buying.",
                             "Redirect history. A site that has already moved once can carry redirect chains and legacy URLs, so audit what is actually indexed rather than trusting the current sitemap alone.",
                         ]}
                     />
+                    <BlogText>
+                        A blog isn&apos;t on that list. Squarespace&apos;s export carries one blog with its posts, so our
+                        price follows your pages, not your posts. Each post still gets a check after the move, and a
+                        redirect if its address changes. If you&apos;re comparing quotes, ask whether the other company
+                        charges by the post.
+                    </BlogText>
 
                     <BlogHeader>Moving to WordPress, Shopify or custom code</BlogHeader>
                     <BlogText>
@@ -367,7 +373,7 @@ export default function SquarespaceMigrationCostPage() {
                         items={[
                             "A common payment option is 30 percent at onboarding and 70 percent at the delivery milestone, and another written schedule may be agreed.",
                                                         "If we fail to deliver the signed scope, we refund 100% of the fees paid for it and start the refund within 4 to 5 business days.",
-                            "Where your quote includes it, Starter comes with 15 working days of fixes after launch, and Growth and Scale come with 30.",
+                            "Starter comes with 15 calendar days of free support from the day the site goes live, and Growth and Scale come with 30.",
                             "Minor accepted fixes can be included; new or expanded scope follows written change control and agreed pricing.",
                         ]}
                     />

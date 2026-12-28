@@ -517,6 +517,7 @@ const de: Dictionary = {
           "Bis zu 7 individuelle Seiten, mit den im Umfang aufgeführten Templates und Inhaltsverantwortlichkeiten",
           "Umzug Ihrer bisherigen Website mit bis zu 7 Seiten, einschließlich Weiterleitungen von den alten Adressen",
           "Ein Redaktionswerkzeug für Ihre Texte, Bilder und Geschäftsangaben, für Ihre Seiten eingerichtet, dokumentiert und mit Einweisung",
+          "Auf Wunsch mit Blog, ohne Aufpreis: Ihre Beiträge schreiben Sie im selben Redaktionswerkzeug",
           "Next.js-Deployment mit dokumentiertem Repository, dokumentierten Umgebungen und Übergabeverantwortlichkeiten",
           "Lighthouse-Zielwert 90+ auf Mobilgeräten und Desktop für die vereinbarten repräsentativen Seiten",
           "Drei aufgezeichnete Durchläufe vor der Übergabe je vereinbarter Seite und Profil; jeder Durchlauf muss das Ziel erreichen",
@@ -533,7 +534,7 @@ const de: Dictionary = {
         features: [
           "Individuelle Website mit 8 bis 20 Seiten: Leistungsseiten, Fallstudien und Ressourcen",
           "Sanity-CMS-Integration: Ihr Team pflegt Inhalte, ohne Code anzufassen",
-          "Blog-Migration mit URL-Inventur, Weiterleitungskarte, Erhalt der Metadaten und Überwachung nach dem Livegang",
+          "Umzug Ihrer bisherigen Website mit URL-Inventur, Weiterleitungskarte, Erhalt der Metadaten und Überwachung nach dem Livegang",
           "Lighthouse-Zielwert 90+ auf Mobilgeräten und Desktop, mit drei bestandenen Durchläufen je vereinbarter Seite und Profil",
           "Hosting- und Drittanbieterkosten vor der Freigabe aufgeführt",
           `${SUPPORT_CALENDAR_DAYS.upgraded} Kalendertage kostenloser Support ab dem Livegang; der Umfang steht im Angebot`,

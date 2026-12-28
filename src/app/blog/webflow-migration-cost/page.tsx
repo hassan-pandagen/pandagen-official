@@ -243,7 +243,7 @@ export default function WebflowMigrationCostPage() {
                                 <tr><th className="p-4">Tier</th><th className="p-4">Starting point</th><th className="p-4">Potential fit</th><th className="p-4">What can move it</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Small, well-defined migration with limited templates and integrations</td><td className="p-4">CMS, content cleanup, forms and custom behavior</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">$1,500</td><td className="p-4">Small, well-defined migration with limited templates and integrations</td><td className="p-4">Several linked collections, content cleanup, complex forms and custom behavior</td></tr>
                                 <tr><td className="p-4 font-bold">Growth</td><td className="p-4">$3,500</td><td className="p-4">Larger marketing site or migration with structured content</td><td className="p-4">Design change, complex CMS, analytics, localization and integrations</td></tr>
                                 <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Multi-template, integration-heavy or higher-risk migration</td><td className="p-4">Commerce, user systems, custom applications, data and governance</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Requirements outside the standard tiers</td><td className="p-4">Program size, compliance, multiple markets, complex data or ongoing team</td></tr>
@@ -301,10 +301,10 @@ export default function WebflowMigrationCostPage() {
                         In Webflow&apos;s own vocabulary the unit that costs money is the Collection, not the Collection
                         item. A Collection needs its fields defined, its Collection page template built, its Collection
                         lists placed and its reference fields wired to whatever else points at it. That work happens
-                        once. The three hundred posts inside it are data and travel with the import. It is why a blog, a
-                        case-study library and a team directory can cost more between them than four hundred pages
-                        sitting inside any one of them, and why pricing per page measures the wrong thing in both
-                        directions.
+                        once. The three hundred posts inside it are data and travel with the import. It is why a product
+                        catalog, a case-study library and a team directory can cost more between them than four
+                        hundred pages sitting inside any one of them, and why counting every post as a page overstates
+                        the job. A blog on its own doesn&apos;t change our price.
                     </BlogText>
                     <BlogText>
                         Build a route inventory that assigns every URL to a template, content

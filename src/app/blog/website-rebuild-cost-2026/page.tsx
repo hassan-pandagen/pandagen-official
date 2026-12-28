@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-04-19",
-        modifiedTime: "2026-12-23",
+        modifiedTime: "2026-12-28",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/website-rebuild-cost-2026")],
@@ -70,7 +70,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/website-rebuild-cost-2026"),
             description,
             datePublished: "2026-04-19",
-            dateModified: "2026-12-23",
+            dateModified: "2026-12-28",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -194,8 +194,8 @@ export default function WebsiteRebuildCostPage() {
                                 <tr><th className="p-4">PandaCodeGen tier</th><th className="p-4">Price</th><th className="p-4">Potential fit</th></tr>
                             </thead>
                             <tbody className="divide-y divide-stone-200 text-stone-700">
-                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, new design and platform, simple structure, few integrations, with your old addresses redirected</td></tr>
-                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">8 to 20 pages, a CMS (the editor your team uses to change pages), blog migration and a redirect map, a list that sends each old address to its new page</td></tr>
+                                <tr><td className="p-4 font-bold">Starter</td><td className="p-4">From $1,500</td><td className="p-4">Up to 7 pages, plus a blog if you want one. New design and platform, an editor for your team, few integrations, and your old addresses redirected</td></tr>
+                                <tr><td className="p-4 font-bold">Growth</td><td className="p-4">From $3,500</td><td className="p-4">8 to 20 pages, an editor (CMS) set up around your own kinds of content, and a redirect map, a list that sends each old address to its new page</td></tr>
                                 <tr><td className="p-4 font-bold">Scale</td><td className="p-4">From $5,000</td><td className="p-4">Broader systems, integrations, content and launch risk</td></tr>
                                 <tr><td className="p-4 font-bold">Custom</td><td className="p-4">Scoped separately</td><td className="p-4">Applications, commerce, compliance, multiple markets or program governance</td></tr>
                             </tbody>
@@ -387,7 +387,7 @@ export default function WebsiteRebuildCostPage() {
                         <BlogText>
                             First, the like-for-like. Our <strong>Growth</strong> package is the one that matches that
                             description: 8 to 20 custom pages, Sanity CMS so the team edits content without touching
-                            code, blog migration with every URL listed and a redirect map, a 90+ Lighthouse target on
+                            code, your old site and blog moved with every URL listed and a redirect map, a 90+ Lighthouse target on
                             mobile and desktop evidenced by three passing runs per agreed page, third-party costs listed
                             before approval, and 30 calendar days of support. <strong>Our $1,500 Starter is not that
                             job</strong>. It is up to 7 pages, so don&apos;t compare it with a 20-page agency rebuild.

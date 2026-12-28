@@ -517,6 +517,7 @@ const fr: Dictionary = {
           "Jusqu'à 7 pages sur mesure, avec les gabarits et les responsabilités de contenu listés dans le périmètre",
           "Migration de votre site actuel de 7 pages maximum, avec redirection des anciennes adresses",
           "Un éditeur de contenu pour vos textes, vos images et vos coordonnées, configuré pour vos pages, documenté et accompagné d'une formation",
+          "Un blog si vous le souhaitez, sans supplément : vous rédigez vos articles dans le même éditeur",
           "Déploiement Next.js avec dépôt, environnements et responsabilités de remise documentés",
           "Objectif de performance Lighthouse 90+ sur mobile et ordinateur pour les pages représentatives convenues",
           "Trois passages enregistrés avant la livraison par page et profil convenus ; chaque passage doit atteindre l'objectif",
@@ -533,7 +534,7 @@ const fr: Dictionary = {
         features: [
           "Site sur mesure de 8 à 20 pages : pages de service, études de cas et ressources",
           "Intégration du CMS Sanity : votre équipe met à jour les contenus sans toucher au code",
-          "Migration du blog avec inventaire des URL, plan de redirections, conservation des métadonnées et surveillance après mise en ligne",
+          "Migration de votre site actuel avec inventaire des URL, plan de redirections, conservation des métadonnées et surveillance après mise en ligne",
           "Objectif de performance Lighthouse 90+ sur mobile et ordinateur, avec trois passages réussis par page et profil convenus",
           "Coûts d'hébergement et de services tiers listés avant validation",
           `${SUPPORT_CALENDAR_DAYS.upgraded} jours calendaires de support inclus à partir de la mise en ligne ; couverture précisée dans le devis`,

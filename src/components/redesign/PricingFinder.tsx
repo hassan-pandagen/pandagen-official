@@ -18,7 +18,7 @@ const PROJECTS = [
   {
     name: "Moving your website",
     price: "$1,500",
-    body: "Off WordPress, Wix, Squarespace or Shopify, with every page and post mapped and a redirect for every old URL. MC Patches moved off WordPress with us. The price depends on how many pages and posts you have.",
+    body: "Off WordPress, Wix, Squarespace or Shopify, with every page and post mapped and a redirect for every old URL. MC Patches moved off WordPress with us. The price depends on how many pages you have, and blog posts don't add to it.",
   },
 ];
 

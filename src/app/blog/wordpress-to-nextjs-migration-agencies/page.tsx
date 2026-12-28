@@ -31,7 +31,7 @@ export default function Page() {
     <h2>Why are the prices so far apart?</h2>
     <p>Mostly because the work isn&apos;t the same. These four things change a quote the most:</p>
     <ul>
-      <li><strong>Pages and layouts.</strong> Seven pages on two layouts is a different job from 400 posts and a store. INSYNC says its price follows the number of page types, not pages.</li>
+      <li><strong>Pages and layouts.</strong> Seven pages on two layouts is a different job from 40 pages and a store. INSYNC says its price follows the number of page types, not pages.</li>
       <li><strong>Redirects and search data.</strong> Titles, descriptions and old addresses all have to move. <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes">Google&apos;s site move guide</a> asks for a list of old and new addresses with a redirect for each. Ask whether that&apos;s in the price.</li>
       <li><strong>Plugins.</strong> Forms, WooCommerce, memberships and booking plugins don&apos;t come across. Each one is rebuilt, replaced or dropped.</li>
       <li><strong>Care after launch.</strong> Monitoring runs from two weeks to 60 days in the table above. Ask who pays for a fix after that.</li>

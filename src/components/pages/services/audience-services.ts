@@ -493,7 +493,7 @@ export const audienceServices: ServicePreview[] = [
     ],
     detailsTitle: "What we build with Next.js.", detailsIntro: "The written proposal lists the pages, features and accounts for your project.",
     details: [
-      ["Websites", `From ${startingPrice("Starter")} for up to 7 pages, with an editor for your words, photos and business details. ${startingPrice("Growth")} covers 8 to 20 pages. Larger catalogues, subscriptions or a second language start at ${startingPrice("Scale")}. Moving your old site, with redirects for its old addresses, is included.`],
+      ["Websites", `From ${startingPrice("Starter")} for up to 7 pages, with an editor for your words, photos, business details and blog posts. ${startingPrice("Growth")} covers 8 to 20 pages. Larger catalogues, subscriptions or a second language start at ${startingPrice("Scale")}. Moving your old site, with redirects for its old addresses, is included.`],
       ["A website with a business system, from $10,000", "Customers book and pay online, and your staff or customers log in to a portal. Emails go out on their own. We include QuickBooks sync when your workflow needs it."],
       ["Moving to Next.js", "From WordPress, Wix, Squarespace or Webflow. We list every old URL, give each one a permanent redirect to its new page and carry over titles and descriptions."],
       ["Speed at handover", "We aim for 90 or more in Google's Lighthouse test, on mobile and desktop, for the pages named in your quote. We run it three times before handover. It's a lab test, so it doesn't promise rankings or sales."],

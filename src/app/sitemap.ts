@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const routes: RouteConfig[] = [
     // 1. Core Business Pages
-    { path: '', changeFrequency: 'weekly', priority: 1.0 , lastModified: '2026-11-14' },
+    { path: '', changeFrequency: 'weekly', priority: 1.0 , lastModified: '2026-12-28' },
     { path: '/services', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-10-10' },
     { path: '/pricing', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
     { path: '/contact', changeFrequency: 'monthly', priority: 0.7 },
@@ -55,7 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // 3. Platform-Specific Service Pages
     { path: '/services/shopify', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-28' },
     { path: '/services/woocommerce', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
-    { path: '/services/wix', changeFrequency: 'monthly', priority: 0.7 , lastModified: '2026-10-11' },
+    { path: '/services/wix', changeFrequency: 'monthly', priority: 0.7 , lastModified: '2026-12-28' },
     { path: '/services/squarespace', changeFrequency: 'monthly', priority: 0.7 , lastModified: '2026-10-11' },
     { path: '/services/webflow', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
     { path: '/services/gohighlevel', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
