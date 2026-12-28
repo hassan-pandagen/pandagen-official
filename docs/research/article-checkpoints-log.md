@@ -1905,3 +1905,41 @@ Settled by the owner the same evening: a blog is never part of the website price
 Checks on the final build: types, lint, 181 tests, claims, dates, all eight guards, the release check and the SEO check on 192 addresses, all passed. axe at 390 and 1280 px on every service page and /pricing (33 pages) and on nine other changed pages (five posts, the French and German class guides, two case studies): 0 problems. No page we photographed scrolls sideways. The pictures showed two spacing bugs in the shared service page style, both fixed: two links under a work card touched, and the first line under a steps heading sat too close to it. The most alike pair, redesign and Next.js, shares 14.9% of its wording, down from 22.6%.
 
 Check back 6 January (crawled yet?), 27 January and 10 February.
+
+### 28 December 2026: ten more answers from the owner, and CRM prices put right
+
+The owner settled prices, times and support days, and this is where they went.
+
+- One automated workflow starts at $800 and a website chatbot at $1,500. A redesign inside Webflow starts at $1,500.
+- The code check's list comes within 3 business days. An accessibility test of up to five pages or forms takes 5, and so does a $500 landing page. A speed repair takes 1 to 2 weeks. Landing pages and speed repairs come with 15 calendar days of support.
+- A CRM or a portal on its own has no starting price: the client sends the scope and we send the quote. $10,000 is where a website with bookings, payments and a portal starts. Four posts, three FAQ answers, one line on the class booking post, and the search descriptions and price labels of the CRM and backend pages had put $10,000 on a system alone. The two posts that compare costs now use $10,000 and $20,000 as example build prices and say so.
+- A Step Above Medical's booking system and portal took six of the project's ten weeks (8 September to 20 October 2026).
+- We usually write a new site's first two posts at no extra cost, so the client can judge our writing before choosing a monthly plan. The blog itself is set up in the client's editor.
+
+/pricing has two new cards, a workflow and a chatbot, and a line for people who only need a CRM or a portal. Titles and headings are unchanged. Post dates moved on four posts whose answers changed (build or buy, custom software budget, rebuilding an aging system, how long a website takes), on the WordPress service page and on the terms page, whose support clause changed.
+
+| Check | AI page | CRM and backend pages | Two cost posts | Small jobs, Webflow, first posts |
+|---|---|---|---|---|
+| Baseline, 29 Nov to 27 Dec | 1 view, place 10 | 4, place 40, and 9, place 21 | None on either | Landing page, accessibility and take-over: none yet. Webflow 14, place 33 |
+| Next question | How long a build takes, and a typical monthly AI bill: needs the owner | How long it takes: answered with the six weeks | How long a build takes: added, with the six weeks | What the $1,500 Webflow redesign covers: needs the owner |
+| Dealbreakers | Support days and how it's paid: needs the owner | "Do I need a finished document?" No, a short list is enough. A large system can cost more, now said | The $500 plan includes posts and SEO, which a CRM doesn't need. Upkeep alone costs less, now said | Whether the first two posts cost extra. They don't, now said |
+| Entities | Nothing to add | Roles, old data and connections are already on the pages | Yearly contracts and per-person prices are already there | Nothing to add |
+| Fresh angle | Build cost apart from running cost: already its own block | A small table of package against CRM alone: not needed, both pages and /pricing say it in a sentence | "Buy if, build if": already in the post | One table of every small job: the six cards on /pricing do this |
+| Answer paragraphs | Two shortened, price text split in three | Two shortened, price texts split in three | Two rewritten | Two now open with a full sentence |
+| Fact check | 3 points raised, none needed a change | 6 raised, 1 taken: the opening now names the whole package | 8 raised, 2 taken: the five-person line and "as an example" | 7 raised, 1 taken: the ten-week line now names the staff portal |
+| Similarity | Under 10% | 12.9% with each other, 11.6% before | Not service pages, not measured | Under 10% |
+| Reasoning | Each price tied to one named job | Price tied to what the system has to do | With five people, the care plan alone costs as much as Salesforce, so building doesn't pay back | Each time says when the count starts |
+| Own data | Prices agencies publish for a chatbot would make a good data set later | Uses our own project's dates | Vendor list prices, read 15 and 23 December | Uses our own project's dates |
+| Evidence | Prices are the owner's | "Usually costs less" is the owner's, 14 December | Every total worked out again: all correct | Times are the owner's |
+| AI wording scan | One known phrase, "before you commit", kept because it's exact | None | None | None |
+| Can it be quoted alone? | Yes, each answer opens with the price | Yes, each answer opens with how it's priced | Yes | Yes, each answer opens with the time |
+| People first | Says what costs extra | Says when a ready-made CRM is cheaper | Says when not to build | Says what isn't included |
+| Final read | The spending cap line stays: the page already explains how each provider's cap works | Nothing to change | The six weeks now sit beside the ten, "yours depends on its scope" is added, and both posts name the plan's $500 | The landing page sentence was put back, and the first two posts are tied to a new site |
+
+Not taken: "bookings, payments or a portal" for the $10,000 package, because it has all three, and "from $1,000" for QuickBooks, which is out of date. The reviewer also asked for a price range for a small CRM. The owner decided against one, because the scope has to come first.
+
+The cost table in the build or buy post was slightly wider than its column on desktop and cut off the last heading. It fits now.
+
+Checks on the final build: types, lint, 181 tests, claims, dates, all eight guards, the release check and the SEO check on 192 addresses, all passed. axe at 390 and 1280 px on 52 pages (every service page, /pricing, the AI info pages and each post that changed): 0 problems. No page we photographed scrolls sideways. A scan of all 195 built pages found no page that prices a CRM or a portal alone.
+
+Check back 6 January (crawled yet?), 27 January and 10 February.

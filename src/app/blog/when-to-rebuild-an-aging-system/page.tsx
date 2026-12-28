@@ -50,7 +50,7 @@ export default function Page() {
     </ol>
     <p>For example, 15 minutes lost on each of 200 orders is 50 hours a month. At $25 an hour, that&apos;s $1,250 a month. These are made-up numbers to show the sum. Use your own.</p>
     <h2>What does a rebuild cost?</h2>
-    <p>Our business systems, including websites with booking, payments or a portal, start at $10,000, with a fixed price in writing. A repair, a connection or a rebuild of one part can cost less, and we quote it after looking at what you have. When you compare monthly costs, count hosting, updates and fixes. See <Link href="/blog/how-to-budget-for-custom-software">what to put in the budget</Link>, and <Link href="/blog/build-vs-buy-software-2026-cost-comparison">when buying a ready-made tool is cheaper</Link>.</p>
+    <p>Our websites with bookings, payments and a portal start at $10,000. A repair, a connection, a rebuild of one part, or a CRM or portal on its own can cost less. Tell us what it has to do, and we look at what you have and send a fixed price in writing. When you compare monthly costs, count hosting, updates and fixes. See <Link href="/blog/how-to-budget-for-custom-software">what to put in the budget</Link>, and <Link href="/blog/build-vs-buy-software-2026-cost-comparison">when buying a ready-made tool is cheaper</Link>.</p>
     <h2>How do you replace a system without stopping work?</h2>
     <ol>
       <li><strong>Start with one part.</strong> Choose the step that causes the most manual work.</li>

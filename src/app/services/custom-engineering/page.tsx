@@ -12,7 +12,8 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 const path = "/services/custom-engineering";
 // 14 Dec 2026: title leads with the searched phrase ("custom crm development", "crm development services").
 const name = "Custom CRM Development Services & Custom Software";
-const description = "Custom CRM development for small teams from $10,000. We connect customer records, staff tasks and a client portal around the way your team works.";
+// 28 Dec 2026, owner: a CRM on its own has no starting price, so none here.
+const description = "Custom CRM development for small teams. We connect customer records, staff tasks and a client portal. Tell us what it must do and get a fixed price in writing.";
 
 export const metadata: Metadata = {
   title: name,

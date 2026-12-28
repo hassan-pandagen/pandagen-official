@@ -35,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/services/backend-development', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-28' },
 
     // 2. Service Pillars
-    { path: '/services/wordpress', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
+    { path: '/services/wordpress', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-28' },
     { path: '/services/small-business-website-design', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
     { path: '/services/website-redesign', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-28' },
     { path: '/services/nextjs-development', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-28' },

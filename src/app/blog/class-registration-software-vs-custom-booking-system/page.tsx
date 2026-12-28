@@ -387,7 +387,7 @@ export default function Page() {
         If a tool removes that work, the tool wins. If it doesn&apos;t, weigh that figure against a custom build, which is a one-off price plus hosting, database and content editor accounts in your name. In this example, a {systemPrice} build equals about a year and a half of that staff time, before hosting or any monthly plan.</p>
 
     <h2 id="custom-build">What a custom build involves</h2>
-    <p>A custom booking system is a fixed-price project. We agree the scope, price and dates in writing before work starts, and a website with booking, payments or a portal starts at {systemPrice}. {asam.buildTime}
+    <p>A custom booking system is a fixed-price project. We agree the scope, price and dates in writing before work starts, and a website with booking, payments and a portal starts at {systemPrice}. {asam.buildTime}
     </p>
     <p>
         The database, content editor and Google accounts, such as Search Console, are in your name, and the code is yours once you&apos;ve paid in full. Hosting and the database cost from ${systemMonthly} a month, plus your domain and Stripe&apos;s fee on each payment. We list <Link href="/services/training-business-websites#running-costs">each monthly bill for a booking system</Link>. Ongoing care is optional: our Website Care &amp; SEO Plan, from {carePlan}, covers maintenance, fixes and support, with hosting included if you want it.</p>

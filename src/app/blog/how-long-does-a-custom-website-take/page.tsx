@@ -12,6 +12,7 @@ import { BlogAuthor, BlogHeader, BlogList, BlogQuote, BlogText, InsightBox } fro
 import BlogFaq from "@/components/blog/BlogFaq";
 import { blogPosts } from "@/data/blog";
 import { startingPrice } from "@/data/company-facts";
+import { MIGRATION_PROJECT_DETAILS } from "@/data/migration-projects";
 
 const RelatedPosts = dynamicImport(() => import("@/components/ui/RelatedPosts"));
 const CalModalButton = dynamicImport(() => import("@/components/ui/CalModalButton"));
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-06-03",
-        modifiedTime: "2026-12-17",
+        modifiedTime: "2026-12-28",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/how-long-does-a-custom-website-take")],
@@ -66,7 +67,7 @@ const articleSchema = {
             image: ogImageUrlForPath("/blog/how-long-does-a-custom-website-take"),
             description,
             datePublished: "2026-06-03",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-28",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -99,7 +100,7 @@ const articleSchema = {
             description,
             isPartOf: { "@id": "https://www.pandacodegen.com/#website" },
             datePublished: "2026-06-03",
-            dateModified: "2026-12-17",
+            dateModified: "2026-12-28",
             inLanguage: "en-US",
         },
         {
@@ -231,6 +232,11 @@ export default function WebsiteTimelineGuide() {
                             </thead>
                             <tbody>
                                 <tr>
+                                    <td className="border border-stone-300 px-4 py-3 font-medium">Landing page on a site you already have (from {startingPrice('Landing page')})</td>
+                                    <td className="border border-stone-300 px-4 py-3">5 business days</td>
+                                    <td className="border border-stone-300 px-4 py-3">Your design and words being ready</td>
+                                </tr>
+                                <tr>
                                     <td className="border border-stone-300 px-4 py-3 font-medium">Starter, up to 7 pages (from {startingPrice('Starter')})</td>
                                     <td className="border border-stone-300 px-4 py-3">1 to 2 weeks</td>
                                     <td className="border border-stone-300 px-4 py-3">Design back and forth</td>
@@ -275,7 +281,7 @@ export default function WebsiteTimelineGuide() {
                         online bookings and payments, and automatic confirmation, reminder and follow-up emails. It&apos;s
                         paid 30 percent to start, 40 percent when the working system is ready to review, and the last
                         30 percent after the booking system passes a live booking test and the site launches. The
-                        timeline is scoped individually, and the accounts stay in your name; our guide to{" "}
+                        timeline is scoped individually. {MIGRATION_PROJECT_DETAILS.aStepAboveMedical.buildTime} The accounts stay in your name; our guide to{" "}
                         <Link href="/blog/do-you-own-your-website" className="text-cognac hover:underline font-medium">what website ownership covers</Link>{" "}
                         lists what you should hold at handover.
                     </BlogText>
@@ -454,7 +460,7 @@ export default function WebsiteTimelineGuide() {
                         and launch. The accepted contract controls each project.
                     </BlogText>
                     <BlogText>
-                        Starter support is 15 calendar days and Growth or Scale support is 30 calendar days under the
+                        Starter and landing page support is 15 calendar days and Growth or Scale support is 30 calendar days under the
                         agreed coverage and start date. Support does not silently add new features or third-party
                         changes to the original schedule. Our{" "}
                         <Link href="/services/custom-engineering" className="text-cognac hover:underline font-medium">custom engineering service</Link>{" "}

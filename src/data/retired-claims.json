@@ -130,6 +130,26 @@
       "historicalOk": false,
       "source": "src/data/company-facts.ts (COMMERCIAL: Starter)",
       "correctedOn": "2026-12-28"
+    },
+    {
+      "id": "crm-alone-ten-thousand",
+      "vendor": "PandaCodeGen (own pricing)",
+      "retiredAssertion": "A custom CRM, portal or other system on its own starts at $10,000.",
+      "whatChanged": "Owner, 28 Dec 2026: a CRM or portal on its own has no starting price, because the scope has to come first; the client sends the scope and we send the quote. $10,000 is where the full package starts: a website with bookings, payments, automatic emails and a portal. Four posts, three FAQ answers, one line on the class booking post and the search descriptions and price labels of the CRM and backend pages had put $10,000 on a system alone. The two posts that compare costs still use $10,000 as an example build price, and say so.",
+      "pattern": "CRM\\s+from us starts at|custom CRM at our starting price|(?:custom|own|business) systems(?:, including [^.]{0,80},)? start at \\$10,000|first year of our smallest system|for our smallest build|against our starting price|CRM development for small teams from \\$10,000|Complete systems start at|bookings?, payments or a portal,? starts? at|staff or customer logins</Link> from \\$10,000",
+      "historicalOk": false,
+      "source": "src/data/company-facts.ts (COMMERCIAL: CRM or portal on its own)",
+      "correctedOn": "2026-12-28"
+    },
+    {
+      "id": "small-jobs-quoted-only",
+      "vendor": "PandaCodeGen (own pricing)",
+      "retiredAssertion": "Small jobs have no published time or price: the date is in the quote, a Webflow redesign and an AI build are quoted only.",
+      "whatChanged": "Owner, 28 Dec 2026: code check list in 3 business days; accessibility test (up to five pages) and landing page in 5; speed repair 1 to 2 weeks; landing pages and speed repairs with 15 calendar days of support; a redesign inside Webflow from $1,500; one automated workflow from $800 and a website chatbot from $1,500.",
+      "pattern": "redesign inside Webflow is quoted|quote for the code check gives the date|existing site, the date goes in your written quote|site you already have</td><td[^>]*>Quoted with the page|We give you a price after a free written check of the job|We quote the build after a free check",
+      "historicalOk": false,
+      "source": "src/data/company-facts.ts (COMMERCIAL: Landing page, Code check, Accessibility test, Automated workflow, AI chatbot, Speed repair)",
+      "correctedOn": "2026-12-28"
     }
   ]
 }

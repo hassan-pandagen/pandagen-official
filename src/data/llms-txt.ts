@@ -94,10 +94,14 @@ Updated ${PROJECT_PRACTICES_UPDATED.label}. Full buyer answers: ${BASE}/ai-info/
 - Code check for a website nobody finished: ${fact(COMMERCIAL, 'Code check')}
 - Accessibility test: ${fact(COMMERCIAL, 'Accessibility test')}
 - QuickBooks connection to a system you already use: ${fact(COMMERCIAL, 'QuickBooks connection')}
+- One automated workflow: ${fact(COMMERCIAL, 'Automated workflow')}
+- AI chatbot for a website: ${fact(COMMERCIAL, 'AI chatbot')}
+- Speed repair on the site you have: ${fact(COMMERCIAL, 'Speed repair')}
 - Website payment plans and monthly installments: ${fact(COMMERCIAL, 'Installments')}
 - Custom website starting prices: ${customPrices} ${fact(COMMERCIAL, 'Above that range')} WordPress websites start from the same prices. Repairs and focused improvements are quoted to their own scope.
 - Ongoing work is separate from a build and always optional: the Website Care & SEO Plan starts at $500 a month and the SEO + Google Ads Plan at $1,300 a month (ad spend paid to Google directly). No build requires a subscription.
 - Website + operations system: ${COMMERCIAL.find(fact => fact.label === 'Website + operations system')!.value}
+- CRM or portal on its own: ${fact(COMMERCIAL, 'CRM or portal on its own')}
 - WordPress hosting migration: ${WORDPRESS_HOST_MIGRATION}
 - Hosting: ${COMMERCIAL.find(fact => fact.label === 'Hosting')!.value}
 - Post-launch support: ${COMMERCIAL.find(fact => fact.label === 'Post-launch support')!.value}

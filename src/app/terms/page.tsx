@@ -155,7 +155,7 @@ export default function TermsPage() {
           <header className="mb-14">
             <p className="text-sm font-bold uppercase tracking-widest text-cognac">Website notice</p>
             <h1 className="mt-4 text-4xl font-bold tracking-tight md:text-6xl">Website Terms</h1>
-            <p className="mt-4 text-stone-700">Last updated: December 17, 2026</p>
+            <p className="mt-4 text-stone-700">Last updated: December 28, 2026</p>
           </header>
 
           <div className="space-y-7">

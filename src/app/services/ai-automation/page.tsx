@@ -10,7 +10,7 @@ import { previewServiceFaqs } from "@/components/pages/services/preview-faqs";
 
 const path = "/services/ai-automation";
 const name = "AI Automation Agency: Chatbots, Assistants & Workflows";
-const description = "AI automation for small businesses. Get a quote for a website chatbot, an assistant that uses your records or a workflow that sends invoices and reminders.";
+const description = "AI automation for small businesses: a website chatbot from $1,500, an automated workflow from $800, or a staff assistant that answers from your records.";
 
 export const metadata: Metadata = {
   title: name,

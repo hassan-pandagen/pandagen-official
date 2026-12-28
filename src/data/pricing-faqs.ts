@@ -48,7 +48,7 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "Which package should I start with?",
-    a: "Starter begins at $1,500 for up to 7 pages, and you can edit your own words, images and business details. Growth begins at $3,500 for 8 to 20 pages and adds a content model built around your own collections. Scale begins at $5,000 for more than 20 pages, or a large catalogue, subscriptions or custom commerce logic, or more than one language. A blog doesn't count as extra pages or change any of these prices: you write the posts in your editor, or we write them on the Website Care & SEO Plan, from $500 a month. If you're moving an old site, its page count sets the package, and forwarding its old links to the right new pages is included. Anything bigger is quoted after a call. A small store is not automatically Scale: a simple catalogue of a few products starts at Starter. Pick the closest one. Extra pages or features are priced and written into your quote before anything starts. If none of these match what you have, call +1 (302) 773-8982 or email info@pandacodegen.com and we will quote it.",
+    a: "Starter begins at $1,500 for up to 7 pages, and you can edit your own words, images and business details. Growth begins at $3,500 for 8 to 20 pages and adds a content model built around your own collections. Scale begins at $5,000 for more than 20 pages, or a large catalogue, subscriptions or custom commerce logic, or more than one language. A blog doesn't count as extra pages or change any of these prices. We set it up in your editor, and you write the posts. We usually write a new site's first two ourselves, at no extra cost, so you can see what you'd get each month before you decide on our Website Care & SEO Plan, from $500 a month. If you're moving an old site, its page count sets the package, and forwarding its old links to the right new pages is included. Anything bigger is quoted after a call. A small store is not automatically Scale: a simple catalogue of a few products starts at Starter. Pick the closest one. Extra pages or features are priced and written into your quote before anything starts. If none of these match what you have, call +1 (302) 773-8982 or email info@pandacodegen.com and we will quote it.",
   },
   {
     // 28 Dec 2026: goes with the code check and /services/website-takeover.
@@ -101,7 +101,7 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "What determines the quote?",
-    a: "How many pages and posts you have, how much of the design is custom, what the site connects to, whether you need accessibility or compliance work, how many people sign off, and your deadline.",
+    a: "How many pages you have, how much of the design is custom, what the site connects to, whether you need accessibility or compliance work, how many people sign off, and your deadline. Blog posts don't change it.",
   },
   {
     q: "What happens before you quote?",
@@ -128,7 +128,7 @@ export const pricingFaqs: PricingFaq[] = [
   },
   {
     q: "Do you build workflow automation?",
-    a: "Yes. We connect forms, CRMs, payments, email and internal tools so routine steps run on their own. We can work with tools like Zapier or n8n, but we usually build automation in code, because it runs faster and you aren't paying per task.",
+    a: "Yes. We connect forms, CRMs, payments, email and internal tools so routine steps run on their own. We can work with tools like Zapier or n8n, but we usually build automation in code, because it runs faster and you aren't paying per task. One automated workflow starts at $800, and a chatbot for your website at $1,500.",
   },
   {
     q: "Do you help with Google Maps and local search?",

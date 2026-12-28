@@ -8,7 +8,7 @@ export const metadata = stackGuideMetadata(id);
 
 export default function Page() {
   return <StackGuide id={id}>
-    <p><strong>Plan for two costs: building the software, and running it every month after that. Our own systems start at $10,000 to build. Running one costs about $45 a month for the services it uses if you look after it yourself, or from $500 a month for a care plan that includes hosting, updates and fixes.</strong> Ask every company for both numbers before you sign.</p>
+    <p><strong>Plan for two costs: building the software, and running it every month after that. With us, a website with bookings, payments and a portal starts at $10,000 to build, and a CRM or portal on its own is quoted from your scope. Running one costs about $45 a month for the services it uses if you look after it yourself, or from $500 a month for a care plan that includes hosting, updates and fixes.</strong> Ask every company for both numbers before you sign.</p>
     <p>The build price goes up with more screens, more connections to other software such as accounting or payments, more old records to move and more kinds of users, for example staff who see different things from customers. We write down the job with you first, then fix the price.</p>
     <h2>What should the budget include?</h2>
     <p>Budget for six things: the build, moving your old records, hosting and services, bills that grow with use, updates and fixes, and new features.</p>
@@ -21,8 +21,8 @@ export default function Page() {
       ["New features", "When you ask", "Will I get a written price first?"],
     ]} />
     <h2>What does custom software development cost in the first year?</h2>
-    <p>The first year of our smallest system costs $16,000 with our care plan, or $10,540 plus updates if you run it yourself. A bigger system costs more.</p>
-    <GuideTable caption="First-year example at our starting prices, December 2026" headers={["Cost", "With our care plan", "Running it yourself"]} rows={[
+    <p>As an example, a system that costs $10,000 to build comes to $16,000 in its first year with our $500 care plan, or $10,540 plus updates if you run it yourself. Our websites with bookings, payments and a portal start at $10,000, and a bigger one costs more.</p>
+    <GuideTable caption="First-year example for a $10,000 build, December 2026" headers={["Cost", "With our care plan", "Running it yourself"]} rows={[
       ["Build", "$10,000", "$10,000"],
       ["Monthly cost", "$500, hosting included", "About $45 for hosting, database, email and editor"],
       ["12 months of that", "$6,000", "$540"],

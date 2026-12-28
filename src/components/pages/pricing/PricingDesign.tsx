@@ -26,13 +26,15 @@ const tiers = [
   { name: "Scale", summary: "21+ pages or a complex store", note: "A larger or connected build", detail: fact("Scale"), timing: fact("Delivery, Scale") },
 ] as const;
 // Single jobs on a site or system the client already has. Landing page: owner, 14 Dec 2026; the other
-// three: owner, 28 Dec 2026. They sit below the website packages, in smaller type, so a buyer who
+// five: owner, 28 Dec 2026. They sit below the website packages, in smaller type, so a buyer who
 // needs a website isn't pulled towards a $500 job. Prices and terms are read from COMMERCIAL.
 const smallJobs = ([
   ["landing-page", "Landing page", "/services/landing-page-design", "What a landing page includes"],
   ["code-check", "Code check", "/services/website-takeover#code-check", "What the code check covers"],
   ["accessibility-test", "Accessibility test", "/services/website-accessibility", "How we test a website"],
   ["quickbooks-connection", "QuickBooks connection", "/blog/quickbooks-api-integration", "How a QuickBooks connection works"],
+  ["automated-workflow", "Automated workflow", "/services/ai-automation", "What we can automate"],
+  ["ai-chatbot", "AI chatbot", "/services/ai-automation#questions", "Questions about AI chatbots"],
 ] as const).map(([id, name, href, link]) => {
   const price = startingPrice(name);
   const from = fact(name).startsWith("From ");
@@ -115,7 +117,7 @@ export function PricingPreview() {
           21 Nov 2026, Imran's decisions: from $10,000. */}
       <FadeIn className={`${s.tier} ${v.tierAnchor} ${v.systemCard}`} id="systems" style={{ marginTop: 28, padding: "28px 24px" }}>
         <div><span className={s.tag}>Custom workflows and portals</span><h3 className={s.tierName}>Website + operations system</h3></div>
-        <div><p className={s.tierBody}>{systemOffer.replace(`From ${systemPrice}. `, "")} Pay 30 / 40 / 30, with the last 30% after a live booking test.</p><p className={s.tierMeta}><Link href="/work/a-step-above-medical" className={s.textLink}>See the training system we built ↗</Link></p></div>
+        <div><p className={s.tierBody}>{systemOffer.replace(`From ${systemPrice}. `, "")} Pay 30 / 40 / 30, with the last 30% after a live booking test.</p><p className={s.tierBody} style={{ marginTop: 14 }}><strong>Only need a CRM or a portal?</strong> {fact("CRM or portal on its own")}</p><p className={s.tierMeta}><Link href="/work/a-step-above-medical" className={s.textLink}>See the training system we built ↗</Link></p></div>
         <div><p className={s.tierPrice}><PriceAmount value={systemPrice} /></p><p className={s.tierMeta}>Starting price{" "}<br />Final amount in your written quote</p><CalModalButton fallbackHref={CAL_BOOKING_URL} className={s.button}>Book a workflow call</CalModalButton></div>
       </FadeIn>
       <p style={{ maxWidth: 760, marginTop: 28, fontSize: 15, lineHeight: 1.65, color: "#5E5B55" }}>{fact("Above that range")} Delivery ranges overlap; the accepted written terms set your project&apos;s dates, and <Link href="/blog/how-long-does-a-custom-website-take" className={s.textLink}>our timeline guide</Link> shows what moves them. {fact("Payment structure")} <Link href="/services/wordpress" className={s.textLink}>Explore WordPress website builds ↗</Link></p>

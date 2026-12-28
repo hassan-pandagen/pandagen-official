@@ -35,7 +35,7 @@ export const metadata: Metadata = {
         description: "Three-year costs of a custom CRM, HubSpot, Salesforce and HighLevel for ten people, and how to work out your own.",
         type: "article",
         publishedTime: "2026-05-31T00:00:00-05:00",
-        modifiedTime: "2026-12-23T00:00:00-05:00",
+        modifiedTime: "2026-12-28T00:00:00-05:00",
         authors: ["Hassan Jamal"],
         url: "https://www.pandacodegen.com/blog/build-vs-buy-software-2026-cost-comparison",
         images: [ogImageForPath("/blog/build-vs-buy-software-2026-cost-comparison")],
@@ -57,7 +57,7 @@ const articleSchema = {
             "description": "Three-year costs of a custom CRM, HubSpot, Salesforce and HighLevel for ten people, with a sum to run on your own quotes.",
             "image": ogImageUrlForPath("/blog/build-vs-buy-software-2026-cost-comparison"),
             "datePublished": "2026-05-31T00:00:00-05:00",
-            "dateModified": "2026-12-23T00:00:00-05:00",
+            "dateModified": "2026-12-28T00:00:00-05:00",
             "author": {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -100,7 +100,7 @@ const articleSchema = {
             "description": "Three-year costs of a custom CRM, HubSpot, Salesforce and HighLevel for ten people.",
             "isPartOf": { "@id": "https://www.pandacodegen.com/#website" },
             "datePublished": "2026-05-31T00:00:00-05:00",
-            "dateModified": "2026-12-23T00:00:00-05:00",
+            "dateModified": "2026-12-28T00:00:00-05:00",
             "inLanguage": "en-US"
         },
     ]
@@ -127,7 +127,7 @@ export default function BuildVsBuySoftware2026Page() {
                         <p className="text-lg text-stone-600 leading-relaxed mb-6" data-speakable="true">
                             For most small teams, a ready-made CRM is cheaper. Ten people cost about $10,700 over three years
                             on HighLevel, $33,900 on HubSpot Professional and $36,000 on Salesforce Pro Suite. A custom
-                            CRM from us starts at $10,000, plus hosting, updates and fixes. Build one when your team works around the tool
+                            CRM that costs $10,000 to build comes to $28,000 with hosting, updates and fixes. Build one when your team works around the tool
                             every day, not only to save on the monthly fee.
                         </p>
                         <BlogAuthor
@@ -150,10 +150,10 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <BlogHeader id="crm-example">What does each one cost for ten people?</BlogHeader>
                     <BlogText>
-                        Over three years, ten people cost $10,692 on HighLevel, $33,900 on HubSpot Professional and $36,000 on Salesforce Pro Suite. A custom CRM at our starting price costs $28,000 with our care plan.
+                        Over three years, ten people cost $10,692 on HighLevel, $33,900 on HubSpot Professional and $36,000 on Salesforce Pro Suite. A custom CRM that costs $10,000 to build comes to $28,000 with our care plan.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
-                        <table className="w-full min-w-[44rem] border-collapse text-left text-sm">
+                        <table className="w-full min-w-[40rem] border-collapse text-left text-sm">
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th scope="col" className="p-4">Option</th><th scope="col" className="p-4">Each month</th><th scope="col" className="p-4">One-time cost</th><th scope="col" className="p-4">Over three years</th></tr>
                             </thead>
@@ -161,13 +161,13 @@ export default function BuildVsBuySoftware2026Page() {
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>HighLevel Unlimited</strong></th><td className="p-4 align-top">$297, any number of users</td><td className="p-4 align-top">No setup fee listed</td><td className="p-4 align-top"><strong>$10,692</strong></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>HubSpot Sales Hub Professional</strong></th><td className="p-4 align-top">$900 (10 people at $90)</td><td className="p-4 align-top">$1,500 setup help (onboarding)</td><td className="p-4 align-top"><strong>$33,900</strong></td></tr>
                                 <tr><th scope="row" className="p-4 align-top font-bold"><strong>Salesforce Pro Suite</strong></th><td className="p-4 align-top">$1,000 (10 people at $100)</td><td className="p-4 align-top">No setup fee listed</td><td className="p-4 align-top"><strong>$36,000</strong></td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom CRM at our starting price</strong></th><td className="p-4 align-top">$500 with our care plan</td><td className="p-4 align-top">$10,000</td><td className="p-4 align-top"><strong>$28,000</strong></td></tr>
-                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom CRM if it costs twice that</strong></th><td className="p-4 align-top">$500 with our care plan</td><td className="p-4 align-top">$20,000</td><td className="p-4 align-top"><strong>$38,000</strong></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom CRM that costs $10,000 to build</strong></th><td className="p-4 align-top">$500 with our care plan</td><td className="p-4 align-top">$10,000</td><td className="p-4 align-top"><strong>$28,000</strong></td></tr>
+                                <tr><th scope="row" className="p-4 align-top font-bold"><strong>Custom CRM that costs $20,000 to build</strong></th><td className="p-4 align-top">$500 with our care plan</td><td className="p-4 align-top">$20,000</td><td className="p-4 align-top"><strong>$38,000</strong></td></tr>
                             </tbody>
                         </table>
                     </div>
                     <BlogText>
-                        These are list prices. We read <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Salesforce</a> and <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel</a> on December 23, 2026, and <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HubSpot</a> on December 15. They leave out add-ons, texts, calls, extra contacts and setup help. HubSpot and Salesforce give these prices only if you sign for a year, and prices can change when you renew. The $20,000 row keeps the $500 care plan so you can compare, though a larger system can cost more to look after.
+                        These are list prices. We read <a href="https://www.salesforce.com/sales/pricing/" target="_blank" rel="noopener noreferrer" className="text-cognac underline">Salesforce</a> and <a href="https://www.gohighlevel.com/pricing" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HighLevel</a> on December 23, 2026, and <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener noreferrer" className="text-cognac underline">HubSpot</a> on December 15. They leave out add-ons, texts, calls, extra contacts and setup help. HubSpot and Salesforce give these prices only if you sign for a year, and prices can change when you renew. The $10,000 and $20,000 are example build prices, so put your own quote in their place. Both rows use our care plan at its $500 starting price, which includes blog posts and SEO. Upkeep without those costs less, and a larger system can cost more to look after.
                     </BlogText>
                     <BlogText>
                         What the table shows:
@@ -176,10 +176,14 @@ export default function BuildVsBuySoftware2026Page() {
                         <li>If HighLevel does what you need, building your own won&apos;t save money.</li>
                         <li>Against HubSpot or Salesforce, a $10,000 build saves back what you spent in 20 to 25 months with ten people.</li>
                         <li>If the build costs $20,000, buying is cheaper over three years.</li>
-                        <li>With five people, HubSpot costs $17,700 over three years and Salesforce $18,000, against $28,000 for our smallest build with the care plan. Building doesn&apos;t pay back on cost.</li>
+                        <li>With five people, HubSpot costs $17,700 over three years and Salesforce $18,000. Our $500 care plan alone comes to $18,000 over that time, so with the plan, building doesn&apos;t pay back on cost.</li>
                     </ul>
+                    <h3 id="our-price" className="mt-8 mb-3 text-xl font-bold text-charcoal">What does a custom CRM from us cost?</h3>
                     <BlogText>
-                        Our custom systems start at $10,000. The price goes up with the number of jobs the system does, the programs it connects to and the old data we have to move. We give you the build time in the written quote, and the code and accounts are yours once you&apos;ve paid in full. Bigger systems can also cost more than $500 a month to look after. The care plan is optional. Without it, you pay the hosting and arrange your own updates.
+                        We quote it from its scope, so there&apos;s no starting price. Send us the jobs it does, who uses it, the programs it connects to and the old data you want moved, and you get a fixed price and the build time in writing. On its own, a CRM usually costs less than our package of a website with bookings, payments and a customer or staff portal, which starts at $10,000. A large one can cost more. As a guide to time, <Link href="/work/a-step-above-medical" className="text-cognac underline">A Step Above Medical</Link>&apos;s booking system and staff portal took six weeks of a ten-week project. Yours depends on its scope.
+                    </BlogText>
+                    <BlogText>
+                        The code and accounts are yours once you&apos;ve paid in full. Bigger systems can cost more than $500 a month to look after. The care plan is optional. Without it, you pay the hosting and arrange your own updates.
                     </BlogText>
                     <h3 className="mt-8 mb-3 text-xl font-bold text-charcoal">Do the AI features cost extra?</h3>
                     <BlogText>
@@ -237,7 +241,7 @@ export default function BuildVsBuySoftware2026Page() {
 
                     <BlogHeader id="scenarios">How do you work out your own numbers?</BlogHeader>
                     <BlogText>
-                        Put your own quotes into this sum. The example uses HubSpot for ten people against our starting price.
+                        Put your own quotes into this sum. The example uses HubSpot for ten people against a $10,000 build.
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Scrollable table">
                         <table className="w-full min-w-[36rem] border-collapse text-left text-sm">

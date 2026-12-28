@@ -23,7 +23,7 @@ export default function Page() {
       [link("booking-square-price", "Square Appointments"), "Salons and other shops that also take cards in person", "Free, $49 or $149 a month for each location", "Online card fee of 3.3% + 30¢ on the free plan, 2.9% + 30¢ on paid plans"],
       [link("booking-wix-payments", "Wix Bookings"), "Sites already on Wix, including classes", "No extra fee to add it, but you need a paid Wix plan to accept bookings", "Online or in person"],
       ["WordPress booking plugin", "Sites already on WordPress", "Depends on the plugin; many have a free version", "Check which version includes payments"],
-      [<Link key="custom" href="/services/custom-engineering">Custom system</Link>, "Classes, courses, venues or events with their own rules", "From $10,000 with us", "Full payment or deposits, set by your rules"],
+      [<Link key="custom" href="/services/custom-engineering">Custom system</Link>, "Classes, courses, venues or events with their own rules", "From $10,000 with us, including the website and a staff portal", "Full payment or deposits, set by your rules"],
     ]} />
 
     <h3>Do you need a website first?</h3>
