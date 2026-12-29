@@ -320,13 +320,13 @@ export const nonprofitPriceCheck = {
 
 /** Counts from wordpress-move-prices-2026-12. Never name a company behind them. */
 export const wordpressMovePrices = {
-    publish: 37, middle: 3100, lowest: 350, sayPages: 15, eightOrFewer: 8, eightOrFewerMiddle: 2000, keepWordPress: 5,
+    read: 154, publish: 37, middle: 3100, lowest: 350, sayPages: 15, eightOrFewer: 8, eightOrFewerMiddle: 2000, keepWordPress: 5,
     bands: [["Under $1,000", 5], ["$1,000 to $2,499", 7], ["$2,500 to $4,999", 13], ["$5,000 to $9,999", 7], ["$10,000 to $25,000", 4], ["About $64,000", 1]] as [string, number][],
 };
 
 /** Counts from landing-page-prices-2026-12. Never name a company behind them. */
 export const landingPagePrices = {
-    publish: 39, middle: 700, lowest: 30, highest: 6000, wordsIncluded: 13, youSupplyWords: 8, wordsNotStated: 18,
+    read: 129, publish: 39, middle: 700, lowest: 30, highest: 6000, wordsIncluded: 13, youSupplyWords: 8, wordsNotStated: 18,
     bands: [["Under $300", 7], ["$300 to $599", 9], ["$600 to $999", 8], ["$1,000 to $2,499", 10], ["$2,500 to $6,000", 5]] as [string, number][],
 };
 
