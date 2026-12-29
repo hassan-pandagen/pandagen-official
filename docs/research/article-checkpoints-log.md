@@ -1990,7 +1990,7 @@ Check back 6 January (crawled yet?), 27 January and 10 February.
 
 ### 28 December 2026, night: the website chat, asked about 1,100 questions
 
-The owner asked for a check that the chat answers properly. Every answer was read by hand: 262 in the first round, 414 in the full round (one question for every post with an FAQ, every service page and every pricing answer, plus trick questions, follow-ups and five other languages), and the rest as repeats after each fix. Nothing was sent to the live chat, and no answer reached the team's Slack.
+The owner asked for a check that the chat answers properly. Every answer was read one by one, by the AI assistant that ran the test and not by a person: 262 in the first round, 414 in the full round (one question for every post with an FAQ, every service page and every pricing answer, plus trick questions, follow-ups and five other languages), and the rest as repeats after each fix. Nothing was sent to the live chat, and no answer reached the team's Slack.
 
 What was wrong, all fixed:
 

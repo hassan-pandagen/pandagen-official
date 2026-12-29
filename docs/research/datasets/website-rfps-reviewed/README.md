@@ -28,7 +28,7 @@ Counts are out of all 27 unless a smaller base is named. "Unclear" means the doc
 - Scoring criteria published: yes 22, no 4, unclear 1; of the 22, with percentage or point weights 12
 - Number of criteria where published: median 6, min 2, max 13
 - Price weight where weighted (12): median 20%, min 15%, max 60%; values 15, 20 (x8), 25, 30, 60
-- Every published criteria list (22) included cost or value for money (checked by hand)
+- Every published criteria list (22) included cost or value for money (checked one by one)
 - Running or multi-year costs requested: yes 23, no 3, unclear 1
 - Pricing form supplied: 4; response form or capability matrix supplied: 1; either: 4; both: 1
 

@@ -7,7 +7,7 @@ import QuoteCheck from "@/components/tools/QuoteCheck";
 import { checkQuote, webflowMarket, type Market, type OwnPrice, type PriceIndex } from "@/lib/cost-check/costCheck";
 
 // 14 Dec 2026: the quote check widened beyond Webflow. Compares an amount with the prices on the
-// Upwork, Fiverr and Clutch listings we read by hand and the Webflow partner directory. All
+// Upwork, Fiverr and Clutch listings we read and the Webflow partner directory. All
 // figures come from src/data/website-quote-markets.json and webflow-partner-price-index.json.
 
 export const dynamic = "force-static";

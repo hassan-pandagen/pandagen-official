@@ -17,7 +17,7 @@ export const freeTools = [
     href: "/tools/website-quote-check",
     name: "Check a website quote",
     get: `Your amount beside ${quotePrices} listed prices: Upwork and Fiverr packages, Webflow Certified Partner starting prices and Next.js agency minimums. Plus a count of what marketplace listings put in writing.`,
-    data: "Listings we read by hand on 1 and 5 December 2026, and Webflow's partner directory.",
+    data: "Listings we read on 1 and 5 December 2026, and Webflow's partner directory.",
   },
   {
     href: "/tools/website-migration-calculator",

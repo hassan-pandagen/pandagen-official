@@ -206,7 +206,7 @@ export function ownStartingPrice(prices: OwnPrice[], pages: number): OwnPrice {
 }
 
 export const QUOTE_CHECK_LIMITS =
-    "These are prices stated on public listings: small samples we read by hand, plus Webflow's partner directory. " +
+    "These are prices stated on public listings: small samples we read, plus Webflow's partner directory. " +
     "They are not final project costs and cannot say whether a quote is fair: pages, content, integrations and migration work move the price.";
 
 // Project estimate (14 Dec 2026): which of our published plans a project starts on. The plan
