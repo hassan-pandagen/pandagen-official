@@ -1,5 +1,15 @@
 export const editorialCoverage = [
   {
+    id: "cto-sync",
+    publication: "CTO Sync",
+    title: "Build-or-Buy Decisions in Software Engineering",
+    published: "2026-12-29",
+    dateLabel: "December 29, 2026",
+    url: "https://ctosync.com/qa/build-or-buy-decisions-in-software-engineering/#answer7",
+    topic: "Choosing between a ready-made CRM and building your own.",
+    guide: "/blog/build-vs-buy-software-2026-cost-comparison",
+  },
+  {
     id: "tech-magazine",
     publication: "Tech Magazine",
     title: "How Software Teams Reduce Risk From Critical Knowledge Gaps",

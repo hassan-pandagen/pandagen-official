@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const routes: RouteConfig[] = [
     // 1. Core Business Pages
-    { path: '', changeFrequency: 'weekly', priority: 1.0 , lastModified: '2026-12-28' },
+    { path: '', changeFrequency: 'weekly', priority: 1.0 , lastModified: '2026-12-29' },
     { path: '/services', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-10-10' },
     { path: '/pricing', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
     { path: '/contact', changeFrequency: 'monthly', priority: 0.7 },
@@ -83,13 +83,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Confirmed live by the owner on 20 Oct 2026.
     { path: '/work/a-step-above-medical', changeFrequency: 'monthly', priority: 0.5, lastModified: MIGRATION_PROJECT_DETAILS.aStepAboveMedical.contentUpdatedOn },
     { path: '/about', changeFrequency: 'monthly', priority: 0.7 },
-    { path: '/about/hassan', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-08-03' },
+    { path: '/about/hassan', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-12-29' },
     { path: '/about/imran', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-08-03' },
     { path: '/ai-info', changeFrequency: 'monthly', priority: 0.7, lastModified: AI_REFERENCE_UPDATED.iso },
     { path: '/ai-info/pricing-and-guarantees', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-12-28' },
     { path: '/ai-info/migration-services', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-10-10' },
     { path: '/ai-info/case-studies', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-11-19' },
-    { path: '/ai-info/team-and-company', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-12-22' },
+    { path: '/ai-info/team-and-company', changeFrequency: 'monthly', priority: 0.6 , lastModified: '2026-12-29' },
     { path: '/blog', changeFrequency: 'weekly', priority: 0.8, lastModified: '2026-09-19' },
     { path: '/manifesto', changeFrequency: 'monthly', priority: 0.8 },
 

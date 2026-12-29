@@ -98,9 +98,9 @@
   padding-top: clamp(56px, 5vw, 80px) !important;
 }
 
-/* The sticky nav already occupies 88px in flow on founder profiles. */
+/* The sticky nav already occupies 88px in flow on founder profiles, and the row of links under it is 44px tall. */
 .surface[data-kind="profile"] :global(main > section:first-of-type) {
-  padding-top: clamp(32px, 3.5vw, 52px) !important;
+  padding-top: 24px !important;
 }
 
 .surface[data-kind="commercial"] :global(main[data-page="partners"] > section:first-of-type) {
@@ -178,10 +178,6 @@
     padding-top: 55px !important;
   }
 
-  .surface[data-kind="profile"] :global(main > section:first-of-type) {
-    padding-top: 40px !important;
-  }
-
   .surface[data-kind="commercial"] :global(main[data-page="partners"] > section:first-of-type) {
     padding-top: 40px !important;
   }
@@ -236,6 +232,7 @@
 .surface.surface :global(main > section:first-of-type){padding-top:32px!important}
 .surface[data-kind="reference"] :global(main > div:first-of-type > header){padding-top:32px!important}
 .surface[data-kind="reference"] :global(main > article > header){padding-top:32px!important}
+.surface[data-kind="profile"] :global(main > section:first-of-type){padding-top:16px!important}
 }
 
 /* 14 Dec 2026: tool pages put a working form beside the heading, so the heading steps down. */
