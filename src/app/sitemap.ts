@@ -162,7 +162,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
   const localeContentDates: Partial<Record<TranslatedPage, string>> = {
-    home: '2026-12-23',
+    home: '2026-12-29',
     services: '2026-12-23',
     pricing: '2026-12-23',
     about: '2026-12-23',

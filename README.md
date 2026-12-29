@@ -1,8 +1,10 @@
 # PandaCodeGen website
 
-Remediated working copy intended for [PandaCodeGen.com](https://www.pandacodegen.com), built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4. A passive audit check on 21 July 2026 found that the live domain still served the older site; this working copy is not represented as deployed or production-verified.
+The code behind [pandacodegen.com](https://www.pandacodegen.com), the live website of PandaCodeGen, built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4.
 
-This is a private proprietary repository. PandaCodeGen's primary offer is SEO-safe migration for revenue-generating WordPress, Webflow, and GoHighLevel sites, with custom web engineering available when the migration scope requires it. "SEO-safe" describes the migration controls; search engines, not PandaCodeGen, determine rankings.
+PandaCodeGen is a founder-led studio, run by Hassan Jamal and Imran Raza Ladhani. It builds websites and business systems (customer portals, online booking and payments, connected admin workflows), as well as WordPress websites, custom business websites and online stores, and it moves existing sites to a new platform. Search engines decide rankings, not PandaCodeGen.
+
+You can read this code, but it's proprietary: no open-source license is granted.
 
 ## Stack
 
@@ -42,7 +44,7 @@ docs/
   operations/             Performance, release, and incident runbooks
 ```
 
-The `/work` route publishes the evidence standard used before project results are released. Detailed case studies and personal profiles are withheld until the facts, permissions, and owner record are confirmed.
+The `/work` route lists our projects. Client work and founder-owned businesses are labelled separately.
 
 ## Local development
 
@@ -82,24 +84,25 @@ Real-user performance should be evaluated with consented LCP, INP, and CLS distr
 
 ## Offer and published package terms
 
-The primary call to action is **Get your migration plan**. Published package starting points are:
+The first step is a free written check or a 15-minute call. Published prices are starting prices. The written quote gives one fixed price, which changes only if the client approves extra work in writing:
 
 - Starter: from **$1,500**, with 15 calendar days of free post-launch support.
 - Growth: from **$3,500**, with 30 calendar days of free post-launch support.
 - Scale: from **$5,000**, with 30 calendar days of free post-launch support.
+- Website with bookings, payments and a customer or staff portal: from **$10,000**.
 
 Support starts on the day the site goes live. The canonical wording is `POST_LAUNCH_SUPPORT` in `src/data/company-facts.ts`.
 
 Pages, features, integrations, and other additions are discussed and documented in written project terms accepted by both parties. For a straightforward project, that record may be a concise quote or order summary explicitly accepted in email or chat; regulated or complex work may use a detailed signed proposal, SOW, or master agreement. The published package defaults are 30% at onboarding and 70% at the agreed delivery milestone, plus 15 calendar days of free post-launch support for Starter or 30 calendar days for Growth and Scale, starting on launch day. A project may use different written terms.
 
-When the accepted project terms include 100% contracted-scope protection, PandaCodeGen refunds the fees paid under that scope if it fails to deliver the promised deliverables. The project terms define the trigger, verification, cure process, and work-product consequences; this is not a preference or change-of-mind guarantee. A refund that is due or approved is normally initiated within 2-3 business days, while bank or payment-provider settlement may take up to 10-12 business days. The published performance default is a 90+ Lighthouse target on both mobile and desktop for the agreed representative pages, with all three recorded pre-handover runs for each agreed page/profile passing. Only provisions expressly included in the accepted project terms apply to an engagement.
+When the accepted project terms include 100% contracted-scope protection, PandaCodeGen refunds the fees paid under that scope if it fails to deliver the promised deliverables. The project terms define the trigger, verification, cure process, and work-product consequences; this is not a preference or change-of-mind guarantee. A refund that is due or approved is started within 4 to 5 business days, while bank or payment-provider settlement may take up to 10-12 business days. The published performance default is a 90+ Lighthouse target on both mobile and desktop for the agreed representative pages, with all three recorded pre-handover runs for each agreed page/profile passing. Only provisions expressly included in the accepted project terms apply to an engagement.
 
 ## Company and claims status
 
-PandaCodeGen was founded in February 2026. Hassan Jamal is Co-founder and Lead Engineer; Imran Raza Ladhani is Co-founder and Lead Architect. The published mailing address is 12250 S Kirkwood Rd, Apt 1128, Stafford, TX 77477, United States; it is not represented as the registered office.
+PandaCodeGen was founded in February 2026. Hassan Jamal is Co-founder and Lead Engineer; Imran Raza Ladhani is Co-founder and Head of Marketing. Both work remotely from Karachi, Pakistan. The mailing and principal office address is 12250 S Kirkwood Rd, Apt 1128, Stafford, TX 77477, United States; it isn't a staffed office that clients can visit.
 
-**Entity resolved 24 August 2026.** PandaCodeGen is the trading name of **Panda Group Ventures L.L.C.**, formed in Texas. This supersedes the earlier Wyoming formation and the Austin mailing address, and it closes the long-standing `MC Patches LLC d/b/a PandaCodeGen` versus `PandaCodeGen LLC` conflict in the unsigned SOW: neither was the operating entity. MC Patches LLC is the separate, unrelated entity belonging to an independent client, MyCustomPatches. The legal name is stored once in `src/data/company-facts.ts` and every surface reads from there.
+PandaCodeGen is the trading name of **Panda Group Ventures LLC**, a Wyoming company formed on 12 August 2026. The legal name is stored once in `src/data/company-facts.ts` and every surface reads from there.
 
 The delivery/acceptance milestone, cancellation and cure process, support start event, and successful-project ownership/licensing timing must be confirmed for each engagement rather than copied from another client. On a full refund, the client keeps its content, data, brand assets, and client-owned accounts, while it receives no right to use unpaid/refunded custom code; PandaCodeGen retains its reusable tools, templates, and pre-existing code. Detailed case-study metrics, cost baselines, testimonial wording, attribution, and permission records also remain pending reconciliation before publication. These unresolved items are tracked in the [claims register](docs/CLAIMS_REGISTER.md) and must be settled in the accepted project terms where applicable.
 
-The current audit and remediation status is in [docs/audit-2026-07-20/AUDIT_REPORT.md](docs/audit-2026-07-20/AUDIT_REPORT.md). This is a proprietary private repository; no public open-source license is granted. Third-party dependencies and assets retain their own license terms.
+[docs/audit-2026-07-20/AUDIT_REPORT.md](docs/audit-2026-07-20/AUDIT_REPORT.md) describes the older site as it was in July 2026. Third-party dependencies and assets retain their own license terms.

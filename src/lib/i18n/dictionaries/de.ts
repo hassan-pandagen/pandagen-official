@@ -345,7 +345,7 @@ const de: Dictionary = {
         {
           title: "Kein Outsourcing",
           body:
-            "Wir lagern nicht aus. Jede Zeile Code stammt von unseren eigenen Ingenieuren, denselben Personen, mit denen Sie im Erstgespräch sprechen.",
+            "Wir lagern nicht aus. Hassan, mit dem Sie schon im Erstgespräch sprechen, entwickelt Ihre Website mit Unterstützung von KI-Werkzeugen und prüft deren Code vor dem Livegang.",
         },
         {
           title: "Das geistige Eigentum liegt bei Ihnen",
@@ -353,7 +353,7 @@ const de: Dictionary = {
             `Wir übergeben den vollständigen Quellcode. ${HOSTING_POLICY} Ein monatliches Paket ist nicht vorgeschrieben.`,
         },
       ],
-      ctaTitle: "Bereit, mit Ingenieuren statt mit Kundenbetreuung zu arbeiten?",
+      ctaTitle: "Möchten Sie direkt mit dem Ingenieur sprechen, der Ihre Website baut?",
       ctaBody: "Nennen Sie uns Ihre aktuelle Plattform, Ihr größtes Risiko und den angestrebten Zeitplan.",
     },
 
@@ -493,7 +493,7 @@ const de: Dictionary = {
     meta: {
       title: "Preise und Leistungsumfang für Websites | PandaCodeGen",
       description:
-        "WordPress-Websites und individuelle Websites ab 1.500 $. Reparaturen nach Aufwand. Preis und Leistungen vereinbaren wir vorab schriftlich.",
+        "WordPress-Websites und individuelle Websites ab 1.500 $. Reparaturen bieten wir separat an. Preis und Leistungen vereinbaren wir vorab schriftlich.",
     },
     hero: {
       eyebrow: "Vertragliche Klarheit",

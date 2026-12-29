@@ -56,13 +56,13 @@ const fr: Dictionary = {
       "PandaCodeGen crée des sites web et des systèmes de gestion : portails clients, réservation et paiement en ligne, et flux administratifs connectés. Nous créons aussi des sites WordPress lorsque cette solution convient, ainsi que des sites et logiciels sur mesure. Les fondateurs vous accompagnent pour une création, une amélioration ou une migration. Les pages, fonctionnalités, accès, coûts de fonctionnement et étapes de remise sont convenus avant les travaux.",
     sections: [
       {
-        title: "Des semaines, pas des mois",
+        title: "Un calendrier pour votre projet",
         body:
-          "Nous associons des outils de développement assistés par IA à des ingénieurs expérimentés pour livrer des sites de qualité production selon le calendrier inscrit dans les conditions de projet acceptées. L'IA accélère la construction et les tests ; les décisions d'architecture, la recette et la bascule restent tenues par les deux cofondateurs.",
+          "Comptez 1 à 2 semaines pour Starter, 2 à 4 pour Growth et 3 à 6 pour Scale. Vos contenus, les intégrations et vos validations déterminent les dates réelles. Avant de commencer, nous convenons des pages, des fonctionnalités et des étapes de contrôle. Hassan est responsable de la réalisation technique, Imran du positionnement et du parcours client.",
         bullets: [
-          "Claude AI pour le travail d'architecture",
-          "Cursor pour le développement",
-          "Chaînes de tests automatisées avant chaque point de revue",
+          "Périmètre écrit et interlocuteurs fixes",
+          "Étapes vérifiables avant la mise en ligne",
+          "Prise en main de l'éditeur et documentation écrite",
         ],
       },
       {
@@ -101,7 +101,7 @@ const fr: Dictionary = {
       },
       {
         q: "Pourquoi ne pas simplement changer d'hébergeur WordPress ou ajouter un cache ?",
-        a: "Oui. Nous vérifions ce qui pose problème sur votre site : images, hébergement, thème, extensions ou outils connectés. Une amélioration ciblée peut suffire. Nous proposons une migration si elle répond à vos besoins, avec les coûts et les compromis expliqués avant votre décision.",
+        a: "Cela peut être la bonne solution. Nous vérifions ce qui pose problème sur votre site : images, hébergement, thème, extensions ou outils connectés. Si une amélioration ciblée suffit, nous vous la recommandons. Nous proposons une migration si elle répond à vos besoins, avec les coûts et les compromis expliqués avant votre décision.",
       },
     ],
 
@@ -333,9 +333,9 @@ const fr: Dictionary = {
 
     antiAgency: {
       eyebrow: "Le standard d'ingénierie",
-      title: "Nous ne sommes pas une « agence digitale ».",
+      title: "Une seule équipe, un seul point de contact.",
       lead:
-        "Les agences vendent des heures. Nous livrons des résultats d'ingénierie. Nous avons retiré les couches intermédiaires qui font déraper les projets B2B, en délai comme en budget.",
+        "Votre site, son administration, le référencement et la mesure d'audience doivent fonctionner ensemble. Pour les services que vous nous confiez, une seule équipe est responsable. En cas de problème, nous en cherchons la cause, nous vous l'expliquons et nous coordonnons la correction avec les prestataires concernés. Le suivi continu est prévu dans une formule de maintenance ou de référencement.",
       pillars: [
         {
           title: "Des fondateurs, pas des chargés de compte",
@@ -345,7 +345,7 @@ const fr: Dictionary = {
         {
           title: "Aucune sous-traitance",
           body:
-            "Nous ne sous-traitons pas. Chaque ligne de code est écrite par nos ingénieurs, les mêmes personnes que celles présentes à l'échange de cadrage.",
+            "Nous ne sous-traitons pas. Hassan, présent dès l'échange de cadrage, développe votre site avec l'aide d'outils d'IA et relit le code qu'ils produisent avant la mise en ligne.",
         },
         {
           title: "La propriété intellectuelle vous revient",
@@ -353,7 +353,7 @@ const fr: Dictionary = {
             `Nous remettons le code source complet. ${HOSTING_POLICY} Aucune formule mensuelle n'est imposée.`,
         },
       ],
-      ctaTitle: "Prêt à travailler avec des ingénieurs plutôt qu'avec des chargés de compte ?",
+      ctaTitle: "Prêt à parler directement à l'ingénieur qui développera votre site ?",
       ctaBody: "Indiquez votre plateforme actuelle, votre risque principal et le calendrier visé.",
     },
 
