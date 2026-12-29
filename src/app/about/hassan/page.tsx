@@ -106,7 +106,7 @@ export default function HassanProfilePage() {
     <main className="min-h-screen overflow-x-clip bg-paper text-charcoal">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileSchema) }} />
 
-      <section className="border-b border-stone-300 px-6 pb-16 pt-28 md:pb-24 md:pt-40">
+      <section className="border-b border-stone-300 px-6 pb-10 pt-28 md:pb-14 md:pt-40">
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
             <Link href="/about" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-stone-700 hover:text-cognac">
@@ -155,12 +155,12 @@ export default function HassanProfilePage() {
         </div>
       </section>
 
-      <section className="px-6 pt-16 md:pt-24" aria-labelledby="hassan-press">
+      <section className="px-6 pt-10 md:pt-14" aria-labelledby="hassan-press">
         <div className="mx-auto max-w-6xl">
           <h2 id="hassan-press" className="scroll-mt-28 text-3xl font-bold md:text-4xl">Quoted in</h2>
           <EditorialCoverageList />
           <p className="mt-6 max-w-3xl text-sm leading-relaxed">Editors at these publications chose to quote Hassan on software and business decisions. All mentions were unpaid.</p>
-          <div className="mb-16 mt-10 border border-black/15 p-5 md:mb-24 md:p-8">
+          <div className="mb-10 mt-10 border border-black/15 p-5 md:mb-14 md:p-8">
             <h3 className="text-2xl font-bold">Interview with Goodfirms</h3>
             <blockquote className="mt-4 max-w-3xl font-serif text-xl leading-relaxed">
               &ldquo;I think too many businesses assume they need a bigger team to grow. Sometimes the existing team is spending hours managing spreadsheets, updating records, and doing repetitive administrative work.&rdquo;
