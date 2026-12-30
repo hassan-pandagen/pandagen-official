@@ -9,17 +9,20 @@
 // to a fingerprint of (a) its visible markup and (b) its search metadata: JSON-LD,
 // canonical and hreflang links, and the robots meta tag. Other scripts, styles,
 // nonces and hashed /_next/static paths are stripped, because those change on
-// every build even when the page did not. The first version stripped every
+// every build even when the page did not. So is the Vercel release id, which Next
+// puts on <html> and on every image address (30 Dec 2026). The first version stripped every
 // script and link tag, so a JSON-LD-only or canonical-only change went unnoticed
 // (caught in review, 27 Oct 2026).
 //
 // URLs that were in the previous sitemap and are gone now are submitted too, so
 // search engines recrawl them and see the 404 or redirect.
 //
-// With no state file (first run, or GitHub evicted the cache after 7 days without
-// a deploy) there is nothing to compare against. It then submits every URL whose
-// sitemap <lastmod> falls in the last LASTMOD_FALLBACK_DAYS, says so as a CI
-// warning, and records a fresh baseline.
+// The workflow keeps the state file as an artifact of each run. With no state file
+// (first run, or no deploy for 90 days) there is nothing to compare against. It then
+// submits every URL whose sitemap <lastmod> falls in the last LASTMOD_FALLBACK_DAYS,
+// says so as a CI warning, and records a fresh baseline. That fallback is short on
+// purpose: IndexNow asks sites not to send unchanged pages, and until 30 Dec 2026
+// the state was never saved, so every deploy sent 14 days of pages.
 //
 // Usage:
 //   node scripts/indexnow-changed.mjs [--state <file>] [--dry-run]
@@ -32,14 +35,17 @@ import { spawnSync } from "node:child_process";
 const BASE = "https://www.pandacodegen.com";
 const BATCH = 100; // indexnow-ping.mjs accepts at most 100 URLs per run
 const CONCURRENCY = 6;
-const LASTMOD_FALLBACK_DAYS = 14;
+const LASTMOD_FALLBACK_DAYS = 2;
 
 const args = process.argv.slice(2);
 const dryRun = args.includes("--dry-run");
 const stateIndex = args.indexOf("--state");
 const statePath = stateIndex >= 0 ? args[stateIndex + 1] : ".indexnow-state/fingerprints.json";
 
-function fingerprint(html) {
+function fingerprint(page) {
+  const html = page
+    .replace(/\sdata-dpl-id="[^"]*"/gi, "")
+    .replace(/(?:\?|&amp;|&)dpl=dpl_\w+/g, "");
   const seo = [
     ...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi),
     ...html.matchAll(/<link\b[^>]*rel="(?:canonical|alternate)"[^>]*>/gi),
@@ -104,7 +110,7 @@ if (previous) {
 } else {
   const cutoff = Date.now() - LASTMOD_FALLBACK_DAYS * 86_400_000;
   toSubmit = entries.filter(e => e.lastmod && Date.parse(e.lastmod) >= cutoff).map(e => e.url);
-  console.log(`::warning::No previous IndexNow state (first run or evicted cache). Falling back to the ${toSubmit.length} sitemap URL(s) with lastmod in the last ${LASTMOD_FALLBACK_DAYS} days, and recording a new baseline.`);
+  console.log(`::warning::No previous IndexNow state (first run, or the saved copy expired). Falling back to the ${toSubmit.length} sitemap URL(s) with lastmod in the last ${LASTMOD_FALLBACK_DAYS} days, and recording a new baseline.`);
 }
 
 // Keep the old fingerprint for pages that failed to load, so a temporary error

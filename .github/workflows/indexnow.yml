@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  actions: read # to download the previous run's fingerprints
 
 concurrency:
   group: indexnow
@@ -32,13 +33,27 @@ jobs:
         with:
           node-version: 22
 
-      # Each run saves a new cache entry; restore-keys picks up the newest one.
+      # An artifact, not actions/cache: the cache refuses deployment_status events
+      # because they carry no branch, so nothing was ever saved (found 30 Dec 2026).
       - name: Restore previous page fingerprints
-        uses: actions/cache@v4
-        with:
-          path: .indexnow-state
-          key: indexnow-state-${{ github.run_id }}
-          restore-keys: indexnow-state-
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for run in $(gh run list --workflow indexnow.yml --status success --limit 10 --json databaseId --jq '.[].databaseId'); do
+            if gh run download "$run" --name indexnow-state --dir .indexnow-state; then
+              echo "Using the page fingerprints of run $run."
+              break
+            fi
+          done
 
       - name: Submit changed pages
         run: node scripts/indexnow-changed.mjs
+
+      - name: Save page fingerprints for the next run
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow-state
+          path: .indexnow-state/fingerprints.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 90

@@ -26,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes: RouteConfig[] = [
     // 1. Core Business Pages
     { path: '', changeFrequency: 'weekly', priority: 1.0 , lastModified: '2026-12-29' },
-    { path: '/services', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-10-10' },
+    { path: '/services', changeFrequency: 'monthly', priority: 0.9 , lastModified: '2026-12-28' },
     { path: '/pricing', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
     { path: '/contact', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/free-audit', changeFrequency: 'monthly', priority: 0.7 },
@@ -36,7 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // 2. Service Pillars
     { path: '/services/wordpress', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-28' },
-    { path: '/services/small-business-website-design', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-14' },
+    { path: '/services/small-business-website-design', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-28' },
     { path: '/services/website-redesign', changeFrequency: 'monthly', priority: 0.9, lastModified: '2026-12-28' },
     { path: '/services/nextjs-development', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-28' },
     { path: '/services/website-accessibility', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-28' },
@@ -56,7 +56,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/services/shopify', changeFrequency: 'monthly', priority: 0.8, lastModified: '2026-12-28' },
     { path: '/services/woocommerce', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
     { path: '/services/wix', changeFrequency: 'monthly', priority: 0.7 , lastModified: '2026-12-28' },
-    { path: '/services/squarespace', changeFrequency: 'monthly', priority: 0.7 , lastModified: '2026-10-11' },
+    { path: '/services/squarespace', changeFrequency: 'monthly', priority: 0.7 , lastModified: '2026-12-28' },
     { path: '/services/webflow', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
     { path: '/services/gohighlevel', changeFrequency: 'monthly', priority: 0.8 , lastModified: '2026-12-28' },
 
@@ -164,7 +164,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const localeContentDates: Partial<Record<TranslatedPage, string>> = {
     home: '2026-12-29',
     services: '2026-12-23',
-    pricing: '2026-12-23',
+    pricing: '2026-12-28',
     about: '2026-12-23',
     registration: '2026-12-23',
     migration: '2026-12-23',
