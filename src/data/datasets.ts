@@ -87,7 +87,7 @@ export const datasets: DatasetEntry[] = [
         folder: "headless-vs-theme-stores",
         posts: ["what-is-headless-commerce"],
         name: "Headless storefronts vs Shopify theme stores: 44 live stores (8 December 2026)",
-        description: "Home and product pages of 44 live stores (20 headless on Hydrogen or Next.js, 24 Shopify theme stores), sorted by their own HTML and run through PageSpeed Insights on mobile. Candidates came from 676 domains found in 15 showcase searches. Includes the collection script and results.",
+        description: "Home and product pages of 44 live stores (20 headless on Hydrogen or Next.js, 24 Shopify theme stores), sorted by their own HTML and run through PageSpeed Insights on mobile. Candidates came from 676 domains found in 15 showcase searches. One theme store refused the test, so its lab figures are empty. Includes the collection script and results.",
         collected: "2026-12-08",
         variableMeasured: "Storefront type, lab and field speed metrics, and Product JSON-LD in the first HTML response",
         measurementTechnique: "HTML fingerprinting of each store, then PageSpeed Insights (mobile, Lighthouse 13.7.0)",

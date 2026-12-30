@@ -48,7 +48,7 @@ export const metadata: Metadata = {
         description,
         type: "article",
         publishedTime: "2026-03-14",
-        modifiedTime: "2026-12-23",
+        modifiedTime: "2026-12-30",
         authors: ["Hassan Jamal"],
         url: canonicalUrl,
         images: [ogImageForPath("/blog/what-is-headless-commerce")],
@@ -79,7 +79,7 @@ const articleSchema = {
             headline: title,
             description,
             datePublished: "2026-03-14",
-            dateModified: "2026-12-23",
+            dateModified: "2026-12-30",
             author: {
                 "@type": "Person",
                 "@id": "https://www.pandacodegen.com/#/schema/person/hassan",
@@ -116,7 +116,7 @@ const articleSchema = {
             primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrlForPath(`/blog/${postId}`) },
             breadcrumb: { "@id": `${canonicalUrl}#breadcrumb` },
             datePublished: "2026-03-14",
-            dateModified: "2026-12-23",
+            dateModified: "2026-12-30",
             inLanguage: "en-US",
         },
         {
@@ -254,17 +254,18 @@ export default function WhatIsHeadlessCommercePage() {
                         those, the median Largest Contentful Paint was 1.48 seconds for headless and 1.45 seconds for themes.
                     </BlogText>
                     <BlogText>
-                        The lab test differed: headless home pages painted faster (3.5 s against 4.2 s) but scored lower
-                        (62.5 against 72.5). They also shipped more of their own JavaScript, a likely reason, since the
+                        The lab test differed: headless home pages painted faster (3.5 s against 4.3 s) but scored lower
+                        (62.5 against 72). They also shipped more of their own JavaScript, a likely reason, since the
                         Lighthouse score counts script work as well as paint time. On product pages the score gap was
-                        smaller (62 against 65.5).
+                        smaller (62 against 65).
                     </BlogText>
                     <div className="my-6 overflow-x-auto rounded-xl border border-stone-200" tabIndex={0} role="region" aria-label="Table: What we measured on 44 live stores">
                         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                             <caption className="caption-bottom p-3 text-left text-xs text-stone-500">
                                 Medians. Mobile PageSpeed Insights, Lighthouse 13.7.0, one run per page on December 8, 2026. Real-user
                                 figures are Chrome UX Report 75th-percentile LCP, counted only where Google reports the page itself; the
-                                4 stores in each group without that data are left out of both real-user rows.
+                                4 stores in each group without that data are left out of both real-user rows. One theme store&apos;s server
+                                refused the test, so the theme results for score, lab LCP, JavaScript and page weight come from 23 stores.
                             </caption>
                             <thead className="bg-stone-100 text-charcoal">
                                 <tr><th className="p-4">Measure</th><th className="p-4">Headless (20 stores)</th><th className="p-4">Theme (24 stores)</th></tr>
@@ -272,11 +273,11 @@ export default function WhatIsHeadlessCommercePage() {
                             <tbody className="divide-y divide-stone-200 text-stone-700">
                                 <tr><th scope="row" className="row-head p-4 font-bold">Time for the main part of the home page to show, for real visitors (LCP)</th><td className="p-4">1.48 s (16 stores with data)</td><td className="p-4">1.45 s (20 stores with data)</td></tr>
                                 <tr><th scope="row" className="row-head p-4 font-bold">Home pages within 2.5 s for real users</th><td className="p-4">16 of 16 with data</td><td className="p-4">19 of 20 with data</td></tr>
-                                <tr><th scope="row" className="row-head p-4 font-bold">Lighthouse score, home / product</th><td className="p-4">62.5 / 62</td><td className="p-4">72.5 / 65.5</td></tr>
-                                <tr><th scope="row" className="row-head p-4 font-bold">Lab LCP, home / product</th><td className="p-4">3.5 s / 3.9 s</td><td className="p-4">4.2 s / 4.6 s</td></tr>
-                                <tr><th scope="row" className="row-head p-4 font-bold">Store&apos;s own JavaScript, home / product</th><td className="p-4">696 KB / 721 KB</td><td className="p-4">439 KB / 477 KB</td></tr>
-                                <tr><th scope="row" className="row-head p-4 font-bold">Third-party JavaScript, home / product</th><td className="p-4">1,067 KB / 1,056 KB</td><td className="p-4">959 KB / 1,072 KB</td></tr>
-                                <tr><th scope="row" className="row-head p-4 font-bold">Page weight, home / product</th><td className="p-4">4.8 MB / 3.3 MB</td><td className="p-4">4.8 MB / 4.5 MB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Lighthouse score, home / product</th><td className="p-4">62.5 / 62</td><td className="p-4">72 / 65</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Lab LCP, home / product</th><td className="p-4">3.5 s / 3.9 s</td><td className="p-4">4.3 s / 4.7 s</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Store&apos;s own JavaScript, home / product</th><td className="p-4">696 KB / 721 KB</td><td className="p-4">439 KB / 483 KB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Third-party JavaScript, home / product</th><td className="p-4">1,067 KB / 1,056 KB</td><td className="p-4">962 KB / 1,104 KB</td></tr>
+                                <tr><th scope="row" className="row-head p-4 font-bold">Page weight, home / product</th><td className="p-4">4.8 MB / 3.3 MB</td><td className="p-4">5.4 MB / 5.0 MB</td></tr>
                                 <tr><th scope="row" className="row-head p-4 font-bold">Product name, price and stock readable by search engines as soon as the page loads (JSON-LD)</th><td className="p-4">16 of 20</td><td className="p-4">20 of 24</td></tr>
                             </tbody>
                         </table>

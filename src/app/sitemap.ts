@@ -95,7 +95,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Added 6 Dec 2026: the Website Cost Check connector's documentation page.
     { path: '/tools/website-cost-check', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-06' },
-    { path: '/tools/shopify-speed-check', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-14' },
+    { path: '/tools/shopify-speed-check', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-30' },
     { path: '/tools', changeFrequency: 'monthly', priority: 0.7, lastModified: '2026-12-14' },
     { path: '/tools/website-quote-check', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-14' },
     { path: '/tools/website-migration-calculator', changeFrequency: 'monthly', priority: 0.6, lastModified: '2026-12-28' },

@@ -28,7 +28,7 @@ export const freeTools = [
   {
     href: "/tools/shopify-speed-check",
     name: "Test your Shopify store speed",
-    get: `Google's mobile speed score and loading time for that page, next to the middle result of ${benchmark.theme.stores} theme stores and ${benchmark.headless.stores} headless stores, and a list of what to look at first.`,
+    get: `Google's mobile speed score and loading time for that page, next to the middle result of ${benchmark.theme.scored} theme stores and ${benchmark.headless.scored} headless stores, and a list of what to look at first.`,
     data: `${benchmarkStores} live stores we tested on ${benchmark.collectedLabel}.`,
   },
   {

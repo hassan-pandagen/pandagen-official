@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
 const checks = [
   { icon: Gauge, title: "Mobile lab speed", body: "Google's PageSpeed test of the page you enter: the performance score and when the main content appears." },
-  { icon: Store, title: `Compared with ${total} live stores`, body: `Your result beside the middle result of ${benchmark.theme.stores} Shopify theme stores and ${benchmark.headless.stores} headless stores we tested the same way.` },
+  { icon: Store, title: "Compared with live stores", body: `Your result beside the middle result of ${benchmark.theme.scored} Shopify theme stores and ${benchmark.headless.scored} headless stores we tested the same way.` },
   { icon: ListChecks, title: "What to look at first", body: "Technical checks on the page's HTML, with the evidence and a next step for each one that's flagged." },
 ];
 
@@ -42,7 +42,7 @@ const rows = [
 const faqs = [
   {
     q: "What is a normal speed score for a Shopify store?",
-    a: `In our test on ${benchmark.collectedLabel}, the middle Shopify theme store scored ${benchmark.theme.home.score} out of 100 on its home page and ${benchmark.theme.product.score} on a product page, on mobile. That's ${benchmark.theme.stores} stores from design showcase lists, so treat it as a reference point and not a rule for every store.`,
+    a: `In our test on ${benchmark.collectedLabel}, the middle Shopify theme store scored ${benchmark.theme.home.score} out of 100 on its home page and ${benchmark.theme.product.score} on a product page, on mobile. That's ${benchmark.theme.scored} stores from design showcase lists, so treat it as a reference point and not a rule for every store.`,
   },
   {
     q: "Does this test my checkout?",
@@ -142,7 +142,7 @@ export default function ShopifySpeedCheckPage() {
         <div className="mx-auto max-w-5xl">
           <h2 id="method-title" className="text-3xl font-bold md:text-5xl">How we measured the {total} stores.</h2>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-stone-700">
-            On {benchmark.collectedLabel} we collected live stores from design showcase articles and sorted them by their own code: {benchmark.theme.stores} run a Shopify theme and {benchmark.headless.stores} are headless, built on Hydrogen or Next.js. For each store we ran the home page and one product page through Google&apos;s PageSpeed Insights on mobile. The table shows the middle result of each group.
+            On {benchmark.collectedLabel} we collected live stores from design showcase articles and sorted them by their own code: {benchmark.theme.stores} run a Shopify theme and {benchmark.headless.stores} are headless, built on Hydrogen or Next.js. For each store we ran the home page and one product page through Google&apos;s PageSpeed Insights on mobile. The table shows the middle result of each group. One theme store refused the test, so the theme results come from {benchmark.theme.scored} stores.
           </p>
           <div className="mt-8 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: speed results for the stores we measured">
             <table className="w-full max-w-3xl text-left">

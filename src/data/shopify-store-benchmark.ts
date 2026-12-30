@@ -4,14 +4,15 @@
 import dataset from "../../docs/research/datasets/headless-vs-theme-stores/dataset.json";
 
 interface PageMedians { score: number; lcpSeconds: number }
-interface StoreGroup { stores: number; home: PageMedians; product: PageMedians }
+// `scored` is the number of stores behind the medians: one theme store refused the speed test.
+interface StoreGroup { stores: number; scored: number; home: PageMedians; product: PageMedians }
 export interface StoreBenchmark { collectedLabel: string; theme: StoreGroup; headless: StoreGroup }
 
-type RawGroup = { stores: number; home: { median_score: number; median_lab_lcp_s: number }; product: { median_score: number; median_lab_lcp_s: number } };
+type RawGroup = { stores: number; with_lab_results: number; home: { median_score: number; median_lab_lcp_s: number }; product: { median_score: number; median_lab_lcp_s: number } };
 
 function group(raw: RawGroup): StoreGroup {
   const page = (p: RawGroup["home"]): PageMedians => ({ score: p.median_score, lcpSeconds: p.median_lab_lcp_s });
-  return { stores: raw.stores, home: page(raw.home), product: page(raw.product) };
+  return { stores: raw.stores, scored: raw.with_lab_results, home: page(raw.home), product: page(raw.product) };
 }
 
 const summary = dataset.summary;

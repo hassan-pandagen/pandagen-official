@@ -171,7 +171,7 @@ export default function AuditWidget({ benchmark, shopify = false }: { benchmark?
 
       <p className="text-sm leading-6 text-stone-600">These are point-in-time lab measurements, not real-user Core Web Vitals or total load time. {data.pageSpeedAvailable === false && "The lab service did not return measurements; the available technical findings are shown below."}</p>
 
-      {compare && data && <aside className="rounded-xl border border-stone-200 p-4"><h3 className="font-bold">How your store compares</h3><p className="mt-2 text-sm leading-6">We ran {compare.theme.stores} Shopify theme stores and {compare.headless.stores} headless stores through this same mobile lab test on {compare.collectedLabel}. This looks like a {pageType} page, so it sits beside their {pageType} pages.</p>
+      {compare && data && <aside className="rounded-xl border border-stone-200 p-4"><h3 className="font-bold">How your store compares</h3><p className="mt-2 text-sm leading-6">We ran {compare.theme.scored} Shopify theme stores and {compare.headless.scored} headless stores through this same mobile lab test on {compare.collectedLabel}. This looks like a {pageType} page, so it sits beside their {pageType} pages.</p>
 
         <div className="mt-3 overflow-x-auto" tabIndex={0} role="region" aria-label="Table: how your store compares"><table className="w-full text-left text-sm"><thead><tr className="border-b border-stone-200"><th scope="col" className="py-2 pr-3 font-semibold">Page</th><th scope="col" className="py-2 pr-3 font-semibold">Performance</th><th scope="col" className="py-2 font-semibold">Main content appears (LCP)</th></tr></thead><tbody>
 

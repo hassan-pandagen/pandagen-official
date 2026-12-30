@@ -15,6 +15,7 @@
   },
   "headless": {
    "stores": 20,
+   "with_lab_results": 20,
    "by_storefront": {
     "hydrogen": 11,
     "next": 9
@@ -41,25 +42,26 @@
   },
   "theme": {
    "stores": 24,
+   "with_lab_results": 23,
    "by_storefront": {
     "theme": 24
    },
    "product_schema_in_first_html": 20,
    "home": {
-    "median_score": 72.5,
-    "median_lab_lcp_s": 4.2,
-    "median_page_mb": 4.8,
-    "median_own_js_kb": 438.6,
-    "median_third_party_js_kb": 958.9,
+    "median_score": 72,
+    "median_lab_lcp_s": 4.3,
+    "median_page_mb": 5.4,
+    "median_own_js_kb": 438.9,
+    "median_third_party_js_kb": 961.7,
     "field_lcp_p75_s_median": 1.6,
     "with_field_data": 22
    },
    "product": {
-    "median_score": 65.5,
-    "median_lab_lcp_s": 4.6,
-    "median_page_mb": 4.5,
-    "median_own_js_kb": 477.2,
-    "median_third_party_js_kb": 1071.7,
+    "median_score": 65,
+    "median_lab_lcp_s": 4.7,
+    "median_page_mb": 5.0,
+    "median_own_js_kb": 482.7,
+    "median_third_party_js_kb": 1104.3,
     "field_lcp_p75_s_median": 1.3,
     "with_field_data": 22
    }
@@ -824,27 +826,28 @@
    "id": "T36",
    "storefront": "theme",
    "home": {
-    "performance_score": 100,
-    "lab_lcp_ms": 788,
-    "page_bytes": 5857,
-    "own_js_bytes": 0,
-    "third_party_js_bytes": 0,
+    "performance_score": null,
+    "lab_lcp_ms": null,
+    "page_bytes": null,
+    "own_js_bytes": null,
+    "third_party_js_bytes": null,
     "field_lcp_p75_ms": 1481,
     "field_scope": "page",
     "lighthouse_version": "13.7.0"
    },
    "product": {
-    "performance_score": 100,
-    "lab_lcp_ms": 788,
-    "page_bytes": 5851,
-    "own_js_bytes": 0,
-    "third_party_js_bytes": 0,
+    "performance_score": null,
+    "lab_lcp_ms": null,
+    "page_bytes": null,
+    "own_js_bytes": null,
+    "third_party_js_bytes": null,
     "field_lcp_p75_ms": 1606,
     "field_scope": "page",
     "lighthouse_version": "13.7.0"
    },
    "product_schema_in_first_html": true,
-   "fetched": "2026-12-08"
+   "fetched": "2026-12-08",
+   "lab_note": "The store's server refused the PageSpeed test (error 403), so its lab figures are left out."
   },
   {
    "id": "T37",

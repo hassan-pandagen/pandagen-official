@@ -2306,7 +2306,7 @@ export const blogPosts: BlogPost[] = [
     role: "Co-founder, Lead Engineer",
     featured: true,
     illustrationType: 'sales',
-    lastModified: "2026-12-23",
+    lastModified: "2026-12-30",
     faqs: [
       { question: "What is headless commerce in simple terms?", answer: "The shop your customers see is one application, and your products, carts and orders run on another system, such as Shopify. APIs pass information between the two. You can design the front however you like, but you also have to look after it." },
       { question: "What are the benefits of headless commerce?", answer: "Design freedom, one set of products across a website, an app and shop screens, a separate editor for content, and more control over how pages load. Each one has a cost, mainly a second application to update, test and pay for." },

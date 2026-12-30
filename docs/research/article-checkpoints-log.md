@@ -2048,3 +2048,21 @@ Nobody has tested our own site with a screen reader yet. The owner tested A Step
 **Store sizes.** The owner asked for the usual meaning of a "large catalogue". No standard body defines it, and 500 products comes up most. So: up to 50 products from $1,500, 51 to 500 from $3,500, more than 500 from $5,000. Products, not sizes or colors. Subscriptions and custom commerce logic still start at $5,000, and a custom checkout, portal or order system at $10,000. The migration calculator uses the same numbers.
 
 Short price corrections, so the full checks were not run again on these posts: custom-website-5000-whats-included, how-long-does-a-custom-website-take, how-much-does-a-website-cost, product-catalog-website-without-cart, shopify-vs-custom-website, squarespace-migration-cost, webflow-migration-cost, wix-migration-cost, woocommerce-low-conversion-rate, woocommerce-migration-cost, woocommerce-vs-custom-website, wordpress-to-nextjs-migration-agencies.
+
+## 30 December 2026: one store's test result taken out of the headless study
+
+While we were getting our speed data ready to share, one row looked wrong: a store page that weighed 5.9 KB and scored 100. Theme store T36's server refuses Google's PageSpeed test (error 403), so both of its rows measured the refusal page and not the store. We tested both pages again today and got the same refusal.
+
+T36's lab figures are now empty in `docs/research/datasets/headless-vs-theme-stores/`, and `collect.py` drops a store that refuses the test. The store stays in the study, because its real-shopper times come from Google's Chrome data and its product details from our own request.
+
+| Theme stores, home / product | Before (24 stores) | Now (23 stores) |
+|---|---|---|
+| Lighthouse score | 72.5 / 65.5 | 72 / 65 |
+| Lab LCP | 4.2 s / 4.6 s | 4.3 s / 4.7 s |
+| Own JavaScript | 439 KB / 477 KB | 439 KB / 483 KB |
+| Third-party JavaScript | 959 KB / 1,072 KB | 962 KB / 1,104 KB |
+| Page weight | 4.8 MB / 4.5 MB | 5.4 MB / 5.0 MB |
+
+Changed on the site: the text, table and note in `what-is-headless-commerce`, the speed check at `/tools/shopify-speed-check` and the result box it shows, the free tools list, the data set's description and the CSV download. The study's conclusions are the same. We tested the 14 next lightest pages again and none was a refusal page. No other speed study here has a page that small.
+
+This is a correction to published numbers, so the full checks were not run again on the post.

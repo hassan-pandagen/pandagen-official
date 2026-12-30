@@ -80,6 +80,9 @@ def candidates():
 
 def measure(url, own):
     data = psi(url); lh = data['lighthouseResult']; au = lh['audits']
+    refused = [w for w in lh.get('runWarnings') or [] if 'Status code' in w]
+    if refused:  # the server sent an error page, so every figure would describe that page and not the store
+        raise ValueError(refused[0])
     own_js = third_js = 0
     for r in au.get('network-requests', {}).get('details', {}).get('items', []):
         if r.get('resourceType') != 'Script':
@@ -142,7 +145,7 @@ def main():
     summary = {'collected': time.strftime('%Y-%m-%d'), 'selection': dict(tally), 'found': {k: len(v) for k, v in groups.items()}}
     for g, sel in (('headless', lambda r: r['storefront'] != 'theme'), ('theme', lambda r: r['storefront'] == 'theme')):
         rs = [r for r in rows if sel(r)]
-        summary[g] = {'stores': len(rs), 'by_storefront': dict(Counter(r['storefront'] for r in rs)),
+        summary[g] = {'stores': len(rs), 'with_lab_results': len(rs), 'by_storefront': dict(Counter(r['storefront'] for r in rs)),
                       'product_schema_in_first_html': sum(r['product_schema_in_first_html'] for r in rs)}
         for page in ('home', 'product'):
             summary[g][page] = {'median_score': med([r[page]['performance_score'] for r in rs]),
