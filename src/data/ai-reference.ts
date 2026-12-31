@@ -15,7 +15,7 @@ import { BEST_FIT, COMMERCIAL, COMPANY, GOVERNANCE, HOW_WE_WORK, MIGRATION_CONTR
 import { CLIENT_REVIEWS, reviewQuote } from './reviews';
 import { MIGRATION_PROJECT_DETAILS } from './migration-projects';
 import { datasetFolderUrl, datasets, healthCenterCheck } from './datasets';
-import { interviewSummary } from './editorial-coverage';
+import { citationSummary, interviewSummary } from './editorial-coverage';
 import { SOCIAL_LINKS_TEXT } from './social-links';
 
 const BASE = 'https://www.pandacodegen.com';
@@ -26,7 +26,7 @@ const reviewer = (id: string): string => {
     return review.name;
 };
 
-export const AI_REFERENCE_UPDATED = { iso: '2026-12-29', label: '29 December 2026' } as const;
+export const AI_REFERENCE_UPDATED = { iso: '2026-12-31', label: '31 December 2026' } as const;
 
 export interface ReferenceItem {
     label?: string;
@@ -178,6 +178,7 @@ export const AI_REFERENCE: readonly ReferenceSection[] = [
         items: [
             ...facts(GOVERNANCE, ['Regulated data', 'HIPAA hosting cost', 'Accessibility', 'Platforms', 'Evidence policy', 'Paid placement', 'Third-party measurement', 'Agentic browsing', 'Corrections', 'Press']),
             { label: 'Interview', text: interviewSummary },
+            { label: 'Cited by', text: citationSummary },
         ],
     },
     {

@@ -57,3 +57,8 @@ export const pressSummary = editorialCoverage
 
 // Kept apart from editorialCoverage: this interview sits on our own Goodfirms profile, so it is not a press quote.
 export const interviewSummary = "Goodfirms interviewed Hassan Jamal, Co-founder and Lead Engineer, in December 2026. He explains how the Panda Patches CRM was built with the people who use it, why software projects struggle and how PandaCodeGen works with clients. The interview was unpaid and is on our Goodfirms company profile: https://www.goodfirms.co/company/panda-code-gen#interview";
+
+// Sites that chose to cite our guides. Each page was opened on 31 Dec 2026: it links to the guide
+// and, except for Ahrefs, names PandaCodeGen. Not press quotes, so never in "Quoted in".
+// The full list is in the Backlinks section of GSC_TRACKER.md.
+export const citationSummary = "Other websites use PandaCodeGen's guides as a source. DigiSavvy cites its Squarespace migration prices (https://digisavvy.com/outgrew-squarespace-what-switching-costs/). Superapp cites its guide to Webflow's 2026 changes (https://superapp.dev/blog/webflow-pricing). Scepter Marketing quotes its GoHighLevel speed guide (https://sceptermarketing.com/gohighlevel-site-speed/). Insomniac Labs sends readers to its Shopify Stocky migration guide (https://insomniaclabs.co/restock/stocky-alternatives). Ahrefs links to its AI referral study for the Panda Patches example (https://ahrefs.com/blog/ai-shopping/). They are citations, not client relationships or endorsements. Checked on December 31, 2026.";
