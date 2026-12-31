@@ -679,6 +679,86 @@ Track which posts are outperforming so we write more like them.
 
 ## Backlinks
 
+Updated 31 December 2026 from Google Search Console and Ahrefs. A script then opened the linking pages on the same day.
+
+### How it grew (Search Console, Links)
+
+| Date | Linking sites | Links |
+|------|---------------|-------|
+| Jun 8, 2026 | 8 | 86 |
+| Sep 17, 2026 | 22 | 249 |
+| Oct 18, 2026 | 27 | 346 |
+| Nov 3, 2026 | 32 | 546 |
+| Nov 24, 2026 | 41 | 620 |
+| Dec 14, 2026 | 53 | 617 |
+| Dec 24, 2026 | 56 | 633 |
+| Dec 31, 2026 | 54 | 683 |
+
+The number of sites matters more than the number of links. 558 of the 683 links come from four sites we built or run, where the credit repeats on many pages. On September 17 only one article of ours had outside links. On December 31 Google listed links to 12 blog posts.
+
+### Best links: articles that cite our posts
+
+46 sites link from an article with a normal link (no nofollow, ugc or sponsored), confirmed on the live page. They point to 25 different pages, plus the homepage.
+
+| Our page | Sites that cite it |
+|----------|--------------------|
+| /blog/website-migration-cost-2026 | [digisavvy.com](https://digisavvy.com/outgrew-squarespace-what-switching-costs/), [dardo.studio](https://dardo.studio/en/blog/website-migration-cost/), [webflowforge.com](https://webflowforge.com/wordpress-to-webflow-migration), [hyberx.com](https://hyberx.com/blog/ai-website-builder-vs-web-design-agency-2026.html), [excedoiq.com](https://excedoiq.com/website-migration-cost/), [demanddesigner.com](https://demanddesigner.com/blog-index/how-much-does-it-cost-to-leave-webflow) |
+| /blog/ai-referral-revenue-2026 | [ahrefs.com](https://ahrefs.com/blog/ai-shopping/), [startupvoyager.com](https://startupvoyager.com/how-much-revenue-can-ai-traffic-generate/), [fyys.fans](https://fyys.fans/posts/1000895), [comergent.ai](https://comergent.ai/blog/chatgpt-vs-claude-vs-perplexity-vs-gemini/), [bouche-a-ia.fr](https://bouche-a-ia.fr/cas-usage/boutiques-en-ligne) |
+| /blog/webflow-migration-cost | [skywwward.com](https://skywwward.com/blog/webflow-vs-framer-b2b-saas-marketing-sites), [excedoiq.com](https://excedoiq.com/website-migration-cost/), [beqi.co](https://beqi.co/blog/webflow-migration-cost) |
+| /blog/website-portability | [busybeesolutions.co.uk](https://busybeesolutions.co.uk/guides/should-i-build-my-website-with-ai/), [itselephant.co](https://itselephant.co/blog/business-website-hosting-types-compared), [apollos.ph](https://apollos.ph/guides/custom-website-vs-template) |
+| /blog/wordpress-migration-cost | [mohitgoyal.in](https://mohitgoyal.in/blog/wordpress-to-nextjs-migration-cost), [getupd8.com](https://getupd8.com/wordpress-conversion-cost), [startdigitalnomad.com](https://startdigitalnomad.com/hub/rebuild-website-business) |
+| /blog/is-wix-bad-for-seo | [autorankenterprise.com](https://autorankenterprise.com/blog/wix-seo), [zippyseo.net](https://zippyseo.net/blog/how-to-set-up-seo-blog-automatically) |
+| /blog/leaving-webflow-2026 | [superapp.dev](https://superapp.dev/blog/webflow-pricing), [datadraft.in](https://datadraft.in/blog/is-webflow-worth-it/) |
+| /blog/shopify-app-costs-real-monthly-bill | [farabiulder.com](https://farabiulder.com/blog/shopify-app-cost-audit), [yivo.ai](https://yivo.ai/blog/shopify-monthly-cost/) |
+| /blog/top-nextjs-agencies-2026 | [antransolutions.com](https://antransolutions.com/en/guides/website-cost-vietnam), [dawloom.com](https://dawloom.com/blog/best-nextjs-agencies-for-saas/) |
+| /blog/webflow-user-accounts-sunset-date-2026 | [readdy.ai](https://readdy.ai/blog/webflow-vs-readdy), [zeroic.in](https://zeroic.in/blog/bubble-vs-webflow-vs-custom-code) |
+| /blog/wix-too-slow | [useepisode.com](https://useepisode.com/blog/wix-editor-lag-why-marketing-teams-are-switching-to-episode), [ibanidigital.com](https://ibanidigital.com/wix-vs-pagina-web-profesional) |
+| /blog/elementor-kills-seo | [wpessentialshub.com](https://wpessentialshub.com/page-builder-seo/) |
+| /blog/fix-meta-ad-tracking-2026 | [od-solution.com](https://od-solution.com/blog/last-click-roas-luegt-server-side) |
+| /blog/gohighlevel-website-speed | [sceptermarketing.com](https://sceptermarketing.com/gohighlevel-site-speed/) |
+| /blog/how-website-speed-affects-seo | [submitmysaas.com](https://submitmysaas.com/blog/technical-seo-optimization) |
+| /blog/nextjs-hosting-zero-cost | [meant.space](https://meant.space/blog/nextjs-vs-wordpress-business-website) |
+| /blog/shopify-headless | [pocketsquare.io](https://pocketsquare.io/blog/best-headless-commerce-platform/) |
+| /blog/shopify-stocky-sunset-date-2026 | [insomniaclabs.co](https://insomniaclabs.co/restock/stocky-alternatives) |
+| /blog/squarespace-migration-cost | [promptablesites.com](https://promptablesites.com/guides/leaving-squarespace/) |
+| /blog/web-accessibility-statistics-2026 | [thestateofplay.ai](https://thestateofplay.ai/practice/accessibility-auditing-and-remediation) |
+| /blog/what-is-headless-commerce | [storeownertips.com](https://storeownertips.com/glossary/json-web-token-jwt/) |
+| /blog/will-migrating-hurt-my-seo | [echobyteglobal.com](https://echobyteglobal.com/website-migration-checklist) |
+| /blog/wordpress-plugins-destroy-speed | [developersdex.com](https://developersdex.com/custom-web-design-and-development/) |
+| /blog/wordpress-vs-nextjs | [dr-webstudio.com](https://dr-webstudio.com/en/blog/next-js-vs-wordpress-which-one-is-right-for-your-business) |
+| /services/wordpress-migration | [greeto.studio](https://greeto.studio/blog/best-wordpress-to-nextjs-migration-services) |
+| Homepage | [wixranked.com](https://wixranked.com/wix-seo/) |
+
+The strongest is the Ahrefs blog (December 22, 2026, Ahrefs rating 92). It names Panda Patches and links to our AI referral post. It doesn't name PandaCodeGen.
+
+### Press that quotes Hassan Jamal
+
+All five link to the homepage with a normal link.
+
+| Date | Publication |
+|------|-------------|
+| Dec 29, 2026 | [CTO Sync](https://ctosync.com/qa/build-or-buy-decisions-in-software-engineering/#answer7) |
+| Nov 18, 2026 | [Tech Magazine](https://techmagazine.io/qa/how-software-teams-reduce-risk-from-critical-knowledge-gaps/#answer12) |
+| Nov 5, 2026 | [TechBullion](https://techbullion.com/16-keys-to-successful-resource-allocation-in-software-projects/) |
+| Oct 20, 2026 | [CIO Grid](https://ciogrid.com/qa/how-it-leaders-decide-when-to-modernize-aging-systems/) |
+| May 29, 2026 | [Woman's World](https://www.womansworld.com/life/money/land-no-experience-remote-jobs-ai-training-that-pay) (AOL carries a copy with a nofollow link) |
+
+### Profiles and listings
+
+- **Normal link:** Selected Firms, Delphi, vai.me, Vercel Community (our own post), and the Website Cost Check listings on Tedix, Yavio and the Keenethics app store.
+- **Nofollow or ugc, still useful for people and AI tools:** Goodfirms, DesignRush, G2, Crunchbase, Wikidata, F6S, Indie Hackers, Connectively, Brandfetch, GitHub, Contra.
+- **Client sites:** A Step Above Medical, Panda Patches (founder-owned), Emblematic Studio, Ladies 4 Jesus and NorthDeck. Footer credits are nofollow.
+
+### Keep these links working
+
+- Don't change or remove the address of any page in the table without a redirect.
+- Two links use old addresses that redirect, so keep both redirects: `/blog/webflow-migration-50-to-100-pages` and `/blog/wordpress-plugins-destroy-speed`.
+- Next update: January 30, 2027.
+
+### Earlier log (March to June 2026)
+
+The "Dofollow" labels here were written at the time and weren't all checked. Goodfirms is nofollow, and the Sanity profile no longer exists.
+
 | Date | Platform | Type | URL | Status |
 |------|----------|------|-----|--------|
 | Mar 15, 2026 | Dev.to | Dofollow (canonical) | headless-commerce cross-post | Published |
