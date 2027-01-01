@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 import { blogPosts } from '@/data/blog'
 import { MIGRATION_PROJECT_DETAILS } from '@/data/migration-projects'
 import { hubs, hubPostIds } from '@/data/hubs'
-import { translatedPages, routes as localeRoutes, type TranslatedPage } from '@/lib/i18n/config'
+import { localeContentDates, translatedPages, routes as localeRoutes, type TranslatedPage } from '@/lib/i18n/config'
 import { AI_REFERENCE_UPDATED } from '@/data/ai-reference'
 
 type RouteConfig = {
@@ -159,17 +159,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     pricing: 0.7,
     contact: 0.6,
     about: 0.6,
-  }
-
-  const localeContentDates: Partial<Record<TranslatedPage, string>> = {
-    home: '2026-12-29',
-    services: '2026-12-23',
-    pricing: '2026-12-28',
-    about: '2026-12-23',
-    registration: '2026-12-23',
-    migration: '2026-12-23',
-    headless: '2026-12-23',
-    training: '2026-12-23',
   }
 
   const localeEntries = translatedPages.flatMap((page) =>

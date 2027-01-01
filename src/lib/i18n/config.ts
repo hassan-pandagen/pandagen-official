@@ -66,6 +66,18 @@ export type DetailPage = keyof typeof detailRoutes;
 export type TranslatedPage = LocalizedPage | DetailPage;
 export const translatedPages = [...localizedPages, ...(Object.keys(detailRoutes) as DetailPage[])];
 
+/** When each French and German page's content last really changed. Used by the sitemap and the articles' structured data. */
+export const localeContentDates: Partial<Record<TranslatedPage, string>> = {
+  home: "2026-12-29",
+  services: "2026-12-23",
+  pricing: "2026-12-28",
+  about: "2026-12-23",
+  registration: "2026-12-23",
+  migration: "2026-12-23",
+  headless: "2026-12-23",
+  training: "2026-12-23",
+};
+
 export const routes: Record<TranslatedPage, Record<Locale, string>> = {
   ...detailRoutes,
   home: { en: "/", fr: "/fr", de: "/de" },

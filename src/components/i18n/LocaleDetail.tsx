@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { alternatesFor, localeTags, routes, urlFor, type DetailPage } from "@/lib/i18n/config";
+import { alternatesFor, localeContentDates, localeTags, routes, urlFor, type DetailPage } from "@/lib/i18n/config";
 import { details } from "@/lib/i18n/details";
 import { getDictionary, type TranslatedLocale } from "@/lib/i18n/dictionaries";
 import { ogImageForPath } from "@/lib/seo/og";
 import { LocaleFooter, LocaleHeader } from "./LocalePage";
+
+// All six French and German articles went up on the same day.
+const PUBLISHED = "2026-12-23";
 
 export function detailMetadata(locale: TranslatedLocale, page: DetailPage): Metadata {
   const { title, description } = details[locale][page];
@@ -35,7 +38,7 @@ export default function LocaleDetail({ locale, page }: { locale: TranslatedLocal
     url: urlFor(page, locale),
     ...(page === "training"
       ? { provider: { "@type": "Organization", name: "PandaCodeGen", url: urlFor("home", locale) } }
-      : { headline: title, inLanguage: localeTags[locale], author: { "@type": "Organization", name: "PandaCodeGen", url: urlFor("about", locale) } }),
+      : { headline: title, datePublished: PUBLISHED, dateModified: localeContentDates[page], inLanguage: localeTags[locale], author: { "@type": "Organization", name: "PandaCodeGen", url: urlFor("about", locale) } }),
   };
 
   return (
