@@ -1,0 +1,425 @@
+id,teaches,group,signUp,onlinePaymentOrBooking,bookingTools,dollarAmountOnSite,websiteBuilder
+1,Firearms,Security guard and firearms,"cart, payment link or pay button, no booking system",true,,true,GoDaddy
+2,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs",booking or scheduling system,true,Wix Bookings,true,Wix
+3,Massage therapy,Massage,booking or scheduling system,true,Mindbody,true,WordPress
+4,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+5,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Wix
+6,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,WordPress
+7,Forklift,"CDL, welding, HVAC and other trades","phone, email or address only",false,,true,WordPress
+8,Lash extensions,Lash extensions and permanent makeup,"form or appointment request, no way to pay found",false,,false,Other or not recognised
+9,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,Other or not recognised
+10,CPR and first aid,"CPR, first aid and EMT",booking or scheduling system,true,Wix Bookings,true,Wix
+11,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,true,Squarespace
+12,Dog grooming,"Dog grooming, cooking, bartending and tax","form or appointment request, no way to pay found",false,,false,Wix
+13,Medical assistant,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Other or not recognised
+14,Tax and bookkeeping,"Dog grooming, cooking, bartending and tax","form or appointment request, no way to pay found",false,,true,WordPress
+15,Security guard,Security guard and firearms,"form or appointment request, no way to pay found",false,,true,WordPress
+16,Security guard,Security guard and firearms,"cart, payment link or pay button, no booking system",true,,true,WordPress
+17,Barber,"Barber, cosmetology, esthetician and nails",booking or scheduling system,true,Wix Bookings,true,Wix
+18,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,false,Wix
+19,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,WordPress
+20,Truck driving (CDL),"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+21,IV therapy,IV therapy and injectables,booking or scheduling system,true,Enrollware,false,WordPress
+22,Electrician,"CDL, welding, HVAC and other trades",booking or scheduling system,true,Other,true,Squarespace
+23,EMT,"CPR, first aid and EMT",booking or scheduling system,true,Enrollware,false,Other or not recognised
+24,Nail technician,"Barber, cosmetology, esthetician and nails","cart, payment link or pay button, no booking system",true,,true,Wix
+25,Lash extensions,Lash extensions and permanent makeup,booking or scheduling system,true,Booksy,false,Wix
+26,Cosmetology,"Barber, cosmetology, esthetician and nails","cart, payment link or pay button, no booking system",true,,true,GoDaddy
+27,Driving school,Driving schools,booking or scheduling system,true,Other,true,Other or not recognised
+28,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+29,Pharmacy technician,"CNA, home health, phlebotomy and other healthcare jobs","phone, email or address only",false,,true,Other or not recognised
+30,Insurance,"Real estate, insurance and home inspection","form or appointment request, no way to pay found",false,,false,Other or not recognised
+31,Electrician,"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,true,Squarespace
+32,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,Other or not recognised
+33,EMT,"CPR, first aid and EMT",booking or scheduling system,true,The Events Calendar tickets,true,WordPress
+34,Cooking,"Dog grooming, cooking, bartending and tax","phone, email or address only",false,,false,Other or not recognised
+35,CNA,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+36,Welding,"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,true,Squarespace
+37,Insurance,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,WordPress
+38,CPR and first aid,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,true,WordPress
+39,Barber,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,Wix
+40,Insurance,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+41,Driving school,Driving schools,booking or scheduling system,true,Other,true,WordPress
+42,Driving school,Driving schools,booking or scheduling system,true,Other,true,Other or not recognised
+43,Lash extensions,Lash extensions and permanent makeup,booking or scheduling system,true,Wix Bookings,true,Wix
+44,Barber,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,Squarespace
+45,Barber,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,Other or not recognised
+46,Massage therapy,Massage,"cart, payment link or pay button, no booking system",true,,true,GoDaddy
+47,EMT,"CPR, first aid and EMT","form or appointment request, no way to pay found",false,,false,Wix
+48,Truck driving (CDL),"CDL, welding, HVAC and other trades","phone, email or address only",false,,true,Other or not recognised
+49,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,Other or not recognised
+50,Pharmacy technician,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Other or not recognised
+51,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,WordPress
+52,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,GoDaddy
+53,IV therapy,IV therapy and injectables,booking or scheduling system,true,Enrollware; Other,true,WordPress
+54,Firearms,Security guard and firearms,"phone, email or address only",false,,true,Wix
+55,Esthetician,"Barber, cosmetology, esthetician and nails","cart, payment link or pay button, no booking system",true,,true,Wix
+56,Pharmacy technician,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Other or not recognised
+57,CPR and first aid,"CPR, first aid and EMT","form or appointment request, no way to pay found",false,,true,WordPress
+58,OSHA safety,"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,true,WordPress
+59,Barber,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,Wix
+60,IV therapy,IV therapy and injectables,"form or appointment request, no way to pay found",false,,true,Other or not recognised
+61,EMT,"CPR, first aid and EMT",booking or scheduling system,true,Enrollware,true,WordPress
+62,Aesthetic injector,IV therapy and injectables,"form or appointment request, no way to pay found",false,,false,WordPress
+63,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,WordPress
+64,Flight school,Flight schools,booking or scheduling system,true,Acuity; Amelia,false,Squarespace
+65,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,WordPress
+66,Lash extensions,Lash extensions and permanent makeup,booking or scheduling system,true,Wix Bookings,true,Wix
+67,Real estate,"Real estate, insurance and home inspection","form or appointment request, no way to pay found",false,,true,Wix
+68,Heavy equipment,"CDL, welding, HVAC and other trades","phone, email or address only",false,,false,Other or not recognised
+69,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,Wix
+70,CPR and first aid,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,true,WordPress
+71,Insurance,"Real estate, insurance and home inspection","form or appointment request, no way to pay found",false,,true,WordPress
+72,Truck driving (CDL),"CDL, welding, HVAC and other trades","phone, email or address only",false,,false,GoDaddy
+73,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,true,Wix
+74,EMT,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,false,WordPress
+75,Forklift,"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,true,Wix
+76,Esthetician,"Barber, cosmetology, esthetician and nails","phone, email or address only",false,,true,Other or not recognised
+77,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+78,Cosmetology,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,WordPress
+79,Cosmetology,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,Other or not recognised
+80,Dental assistant,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,WordPress
+81,Truck driving (CDL),"CDL, welding, HVAC and other trades","phone, email or address only",false,,false,Other or not recognised
+82,Flight school,Flight schools,booking or scheduling system,true,Flight Schedule Pro or Flight Circle,false,Wix
+83,HVAC,"CDL, welding, HVAC and other trades",booking or scheduling system,true,Eventbrite,true,WordPress
+84,EMT,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,true,Squarespace
+85,Barber,"Barber, cosmetology, esthetician and nails","cart, payment link or pay button, no booking system",true,,true,WordPress
+86,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+87,Permanent makeup,Lash extensions and permanent makeup,booking or scheduling system,true,Other,true,WordPress
+88,CPR and first aid,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,true,WordPress
+89,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,false,Other or not recognised
+90,Heavy equipment,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,Other or not recognised
+91,Nail technician,"Barber, cosmetology, esthetician and nails","cart, payment link or pay button, no booking system",true,,true,WordPress
+92,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+93,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,WordPress
+94,IV therapy,IV therapy and injectables,booking or scheduling system,true,Wix Bookings,true,Wix
+95,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,true,Other or not recognised
+96,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","phone, email or address only",false,,false,Other or not recognised
+97,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,WordPress
+98,Truck driving (CDL),"CDL, welding, HVAC and other trades","phone, email or address only",false,,true,Squarespace
+99,Dental assistant,"CNA, home health, phlebotomy and other healthcare jobs","phone, email or address only",false,,false,Other or not recognised
+100,Bartending,"Dog grooming, cooking, bartending and tax","cart, payment link or pay button, no booking system",true,,true,WordPress
+101,Firearms,Security guard and firearms,"cart, payment link or pay button, no booking system",true,,true,WordPress
+102,CPR and first aid,"CPR, first aid and EMT","form or appointment request, no way to pay found",false,,true,Squarespace
+103,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,WordPress
+104,Bartending,"Dog grooming, cooking, bartending and tax","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+105,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Other or not recognised
+106,OSHA safety,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,Other or not recognised
+107,Esthetician,"Barber, cosmetology, esthetician and nails",booking or scheduling system,true,Other,true,WordPress
+108,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,Other or not recognised
+109,Medical assistant,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,Squarespace
+110,Permanent makeup,Lash extensions and permanent makeup,booking or scheduling system,true,Eventbrite; Mindbody,true,WordPress
+111,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,true,GoDaddy
+112,IV therapy,IV therapy and injectables,"form or appointment request, no way to pay found",false,,false,Other or not recognised
+113,Security guard,Security guard and firearms,"form or appointment request, no way to pay found",false,,false,Other or not recognised
+114,CNA,"CNA, home health, phlebotomy and other healthcare jobs",booking or scheduling system,true,Enrollware; Other,true,Wix
+115,IV therapy,IV therapy and injectables,"cart, payment link or pay button, no booking system",true,,false,WordPress
+116,CPR and first aid,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,true,WordPress
+117,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Other or not recognised
+118,Cosmetology,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,WordPress
+119,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,WordPress
+120,Flight school,Flight schools,"phone, email or address only",false,,false,WordPress
+121,CPR and first aid,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,true,WordPress
+122,Dog grooming,"Dog grooming, cooking, bartending and tax","form or appointment request, no way to pay found",false,,false,Other or not recognised
+123,Dog grooming,"Dog grooming, cooking, bartending and tax","form or appointment request, no way to pay found",false,,false,WordPress
+124,Aesthetic injector,IV therapy and injectables,"cart, payment link or pay button, no booking system",true,,false,Wix
+125,Driving school,Driving schools,"phone, email or address only",false,,true,Other or not recognised
+126,Forklift,"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+127,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,Wix
+128,Esthetician,"Barber, cosmetology, esthetician and nails",booking or scheduling system,true,Wix Bookings,true,Wix
+129,IV therapy,IV therapy and injectables,"form or appointment request, no way to pay found",false,,true,Other or not recognised
+130,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+131,Truck driving (CDL),"CDL, welding, HVAC and other trades",booking or scheduling system,true,Other,true,WordPress
+132,Dental assistant,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,false,WordPress
+133,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,true,WordPress
+134,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+135,Lash extensions,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+136,Permanent makeup,Lash extensions and permanent makeup,"form or appointment request, no way to pay found",false,,true,Other or not recognised
+137,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,Other or not recognised
+138,CNA,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,Wix
+139,CNA,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,WordPress
+140,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,Wix
+141,Security guard,Security guard and firearms,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+142,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+143,Lash extensions,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,false,GoDaddy
+144,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+145,Cooking,"Dog grooming, cooking, bartending and tax",booking or scheduling system,true,FareHarbor,true,WordPress
+146,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Wix
+147,IV therapy,IV therapy and injectables,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+148,CNA,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,WordPress
+149,CPR and first aid,"CPR, first aid and EMT",booking or scheduling system,true,Enrollware,true,Other or not recognised
+150,Lash extensions,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+151,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,true,WordPress
+152,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,true,WordPress
+153,Esthetician,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,WordPress
+154,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs",booking or scheduling system,true,Other,true,GoDaddy
+155,CPR and first aid,"CPR, first aid and EMT",booking or scheduling system,true,Acuity,true,Other or not recognised
+156,Cosmetology,"Barber, cosmetology, esthetician and nails",booking or scheduling system,true,Wix Bookings,false,Wix
+157,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,false,Other or not recognised
+158,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,WordPress
+159,Flight school,Flight schools,booking or scheduling system,true,Flight Schedule Pro or Flight Circle,true,Other or not recognised
+160,Flight school,Flight schools,"phone, email or address only",false,,false,Other or not recognised
+161,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs",booking or scheduling system,true,Wix Bookings,true,Wix
+162,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,WordPress
+163,Home inspection,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+164,Flight school,Flight schools,"cart, payment link or pay button, no booking system",true,,false,WordPress
+165,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Other or not recognised
+166,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,false,GoDaddy
+167,Permanent makeup,Lash extensions and permanent makeup,booking or scheduling system,true,GlossGenius,true,WordPress
+168,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,GoDaddy
+169,Truck driving (CDL),"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,false,WordPress
+170,Flight school,Flight schools,"phone, email or address only",false,,false,WordPress
+171,Barber,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,GoDaddy
+172,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,Squarespace
+173,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,true,WordPress
+174,Permanent makeup,Lash extensions and permanent makeup,booking or scheduling system,true,Acuity; Bookly,false,WordPress
+175,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,Wix
+176,Home inspection,"Real estate, insurance and home inspection",booking or scheduling system,true,Other,false,Other or not recognised
+177,Insurance,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,false,WordPress
+178,Dog grooming,"Dog grooming, cooking, bartending and tax","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+179,CPR and first aid,"CPR, first aid and EMT",booking or scheduling system,true,Acuity,true,WordPress
+180,Forklift,"CDL, welding, HVAC and other trades",booking or scheduling system,true,Eventbrite,true,WordPress
+181,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,false,Other or not recognised
+182,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","phone, email or address only",false,,true,WordPress
+183,Pharmacy technician,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,Other or not recognised
+184,Flight school,Flight schools,"phone, email or address only",false,,false,Squarespace
+185,Driving school,Driving schools,"phone, email or address only",false,,true,Other or not recognised
+186,Dental assistant,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Other or not recognised
+187,CPR and first aid,"CPR, first aid and EMT","phone, email or address only",false,,false,WordPress
+188,Cooking,"Dog grooming, cooking, bartending and tax",booking or scheduling system,true,FareHarbor,true,WordPress
+189,Driving school,Driving schools,"phone, email or address only",false,,true,Other or not recognised
+190,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,false,WordPress
+191,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,Wix
+192,Flight school,Flight schools,booking or scheduling system,true,Other,true,Other or not recognised
+193,CNA,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,Wix
+194,Barber,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,Wix
+195,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,false,WordPress
+196,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,true,Other or not recognised
+197,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,false,Squarespace
+198,Heavy equipment,"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,true,WordPress
+199,CNA,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,GoDaddy
+200,Massage therapy,Massage,"phone, email or address only",false,,true,Wix
+201,EMT,"CPR, first aid and EMT",booking or scheduling system,true,Other,false,WordPress
+202,Pharmacy technician,"CNA, home health, phlebotomy and other healthcare jobs",booking or scheduling system,true,Wix Bookings,true,Wix
+203,Flight school,Flight schools,booking or scheduling system,true,Flight Schedule Pro or Flight Circle,true,WordPress
+204,CNA,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,Wix
+205,CNA,"CNA, home health, phlebotomy and other healthcare jobs",booking or scheduling system,true,Enrollware; Event Espresso,true,WordPress
+206,Dental assistant,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+207,Electrician,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,Wix
+208,Bartending,"Dog grooming, cooking, bartending and tax","form or appointment request, no way to pay found",false,,true,Wix
+209,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+210,CPR and first aid,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,false,GoDaddy
+211,Flight school,Flight schools,booking or scheduling system,true,Flight Schedule Pro or Flight Circle,true,WordPress
+212,Nail technician,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,WordPress
+213,CPR and first aid,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+214,Security guard,Security guard and firearms,"phone, email or address only",false,,true,Other or not recognised
+215,CPR and first aid,"CPR, first aid and EMT",booking or scheduling system,true,Other,false,Other or not recognised
+216,IV therapy,IV therapy and injectables,"cart, payment link or pay button, no booking system",true,,false,WordPress
+217,Electrician,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+218,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs",booking or scheduling system,true,Wix Bookings,true,Wix
+219,CPR and first aid,"CPR, first aid and EMT",booking or scheduling system,true,Acuity,false,Squarespace
+220,Truck driving (CDL),"CDL, welding, HVAC and other trades","phone, email or address only",false,,true,Wix
+221,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,Other or not recognised
+222,IV therapy,IV therapy and injectables,booking or scheduling system,true,Wix Bookings,true,Wix
+223,Dog grooming,"Dog grooming, cooking, bartending and tax","phone, email or address only",false,,true,Other or not recognised
+224,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,false,GoDaddy
+225,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,false,GoDaddy
+226,Cosmetology,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,WordPress
+227,Barber,"Barber, cosmetology, esthetician and nails","phone, email or address only",false,,true,Other or not recognised
+228,Permanent makeup,Lash extensions and permanent makeup,booking or scheduling system,true,Square Appointments,true,Other or not recognised
+229,Barber,"Barber, cosmetology, esthetician and nails","cart, payment link or pay button, no booking system",true,,true,Squarespace
+230,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,true,WordPress
+231,Massage therapy,Massage,"form or appointment request, no way to pay found",false,,false,Squarespace
+232,Lash extensions,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,true,Wix
+233,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,false,Wix
+234,Welding,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,WordPress
+235,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,true,Other or not recognised
+236,Esthetician,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,Wix
+237,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,Other or not recognised
+238,IV therapy,IV therapy and injectables,booking or scheduling system,true,Bookly,true,WordPress
+239,Esthetician,"Barber, cosmetology, esthetician and nails",booking or scheduling system,true,Mindbody; The Events Calendar tickets,true,WordPress
+240,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+241,Lash extensions,Lash extensions and permanent makeup,booking or scheduling system,true,Bookly,true,WordPress
+242,Permanent makeup,Lash extensions and permanent makeup,"phone, email or address only",false,,true,Squarespace
+243,Medical assistant,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Other or not recognised
+244,Firearms,Security guard and firearms,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+245,Lash extensions,Lash extensions and permanent makeup,"form or appointment request, no way to pay found",false,,true,Other or not recognised
+246,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+247,Permanent makeup,Lash extensions and permanent makeup,booking or scheduling system,true,Acuity; Other,true,Squarespace
+248,CNA,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+249,Driving school,Driving schools,"phone, email or address only",false,,true,Other or not recognised
+250,Massage therapy,Massage,booking or scheduling system,true,Vagaro,true,WordPress
+251,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,GoDaddy
+252,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs",booking or scheduling system,true,Other,true,WordPress
+253,Dental assistant,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,WordPress
+254,Pharmacy technician,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+255,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,Other or not recognised
+256,CNA,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,WordPress
+257,CNA,"CNA, home health, phlebotomy and other healthcare jobs","phone, email or address only",false,,true,WordPress
+258,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,WordPress
+259,EMT,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,true,WordPress
+260,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+261,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,true,Squarespace
+262,EMT,"CPR, first aid and EMT","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+263,Cooking,"Dog grooming, cooking, bartending and tax","cart, payment link or pay button, no booking system",true,,true,WordPress
+264,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+265,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,WordPress
+266,Dog grooming,"Dog grooming, cooking, bartending and tax",booking or scheduling system,true,Other,true,Other or not recognised
+267,Nail technician,"Barber, cosmetology, esthetician and nails","cart, payment link or pay button, no booking system",true,,true,WordPress
+268,Massage therapy,Massage,booking or scheduling system,true,Acuity; Mindbody,true,WordPress
+269,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,WordPress
+270,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,WordPress
+271,Massage therapy,Massage,"cart, payment link or pay button, no booking system",true,,true,WordPress
+272,Esthetician,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,WordPress
+273,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+274,Driving school,Driving schools,booking or scheduling system,true,Other,true,Other or not recognised
+275,Massage therapy,Massage,"cart, payment link or pay button, no booking system",true,,true,Wix
+276,Dog grooming,"Dog grooming, cooking, bartending and tax",booking or scheduling system,true,Other,false,Wix
+277,CPR and first aid,"CPR, first aid and EMT",booking or scheduling system,true,SimplyBook,true,Other or not recognised
+278,Truck driving (CDL),"CDL, welding, HVAC and other trades",booking or scheduling system,true,Other,true,WordPress
+279,Barber,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,WordPress
+280,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,Other or not recognised
+281,Cosmetology,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,WordPress
+282,Truck driving (CDL),"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,false,WordPress
+283,Barber,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,Other or not recognised
+284,Heavy equipment,"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,false,WordPress
+285,Driving school,Driving schools,booking or scheduling system,true,Other,true,Squarespace
+286,IV therapy,IV therapy and injectables,"cart, payment link or pay button, no booking system",true,,true,WordPress
+287,Forklift,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,GoDaddy
+288,Flight school,Flight schools,"phone, email or address only",false,,false,WordPress
+289,Security guard,Security guard and firearms,"form or appointment request, no way to pay found",false,,false,Wix
+290,Flight school,Flight schools,booking or scheduling system,true,Flight Schedule Pro or Flight Circle,true,WordPress
+291,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,true,Squarespace
+292,Aesthetic injector,IV therapy and injectables,"form or appointment request, no way to pay found",false,,false,Squarespace
+293,IV therapy,IV therapy and injectables,booking or scheduling system,true,Enrollware,true,Other or not recognised
+294,Firearms,Security guard and firearms,booking or scheduling system,true,Other,true,WordPress
+295,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,false,Wix
+296,HVAC,"CDL, welding, HVAC and other trades",booking or scheduling system,true,Acuity,false,Squarespace
+297,Forklift,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,WordPress
+298,Flight school,Flight schools,"phone, email or address only",false,,true,WordPress
+299,Massage therapy,Massage,booking or scheduling system,true,Corsizio,true,WordPress
+300,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,Other or not recognised
+301,Massage therapy,Massage,"form or appointment request, no way to pay found",false,,true,WordPress
+302,Firearms,Security guard and firearms,booking or scheduling system,true,Amelia; Eventbrite,true,WordPress
+303,Home inspection,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,WordPress
+304,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+305,Pharmacy technician,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+306,Lash extensions,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,true,Wix
+307,Real estate,"Real estate, insurance and home inspection","phone, email or address only",false,,false,WordPress
+308,Massage therapy,Massage,booking or scheduling system,true,Acuity,true,Wix
+309,Security guard,Security guard and firearms,"cart, payment link or pay button, no booking system",true,,true,Wix
+310,Dog grooming,"Dog grooming, cooking, bartending and tax","form or appointment request, no way to pay found",false,,true,Squarespace
+311,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+312,Security guard,Security guard and firearms,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+313,Firearms,Security guard and firearms,booking or scheduling system,true,Wix Bookings,true,Wix
+314,Flight school,Flight schools,booking or scheduling system,true,Flight Schedule Pro or Flight Circle,true,Other or not recognised
+315,Medical assistant,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+316,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+317,Insurance,"Real estate, insurance and home inspection",booking or scheduling system,true,Other,true,Other or not recognised
+318,Barber,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,Other or not recognised
+319,Nail technician,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,WordPress
+320,Flight school,Flight schools,"phone, email or address only",false,,false,Other or not recognised
+321,Cosmetology,"Barber, cosmetology, esthetician and nails","phone, email or address only",false,,false,Other or not recognised
+322,Permanent makeup,Lash extensions and permanent makeup,booking or scheduling system,true,Vagaro,true,GoDaddy
+323,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","phone, email or address only",false,,false,Wix
+324,CNA,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,WordPress
+325,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,false,WordPress
+326,Cosmetology,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,Other or not recognised
+327,Cooking,"Dog grooming, cooking, bartending and tax","cart, payment link or pay button, no booking system",true,,true,Squarespace
+328,CNA,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+329,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+330,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,false,Wix
+331,Aesthetic injector,IV therapy and injectables,"form or appointment request, no way to pay found",false,,true,WordPress
+332,Electrician,"CDL, welding, HVAC and other trades","phone, email or address only",false,,true,Squarespace
+333,Massage therapy,Massage,"form or appointment request, no way to pay found",false,,true,WordPress
+334,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,true,WordPress
+335,Security guard,Security guard and firearms,"form or appointment request, no way to pay found",false,,false,Other or not recognised
+336,Driving school,Driving schools,booking or scheduling system,true,Wix Bookings,true,Wix
+337,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,false,WordPress
+338,Pharmacy technician,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+339,OSHA safety,"CDL, welding, HVAC and other trades","phone, email or address only",false,,true,WordPress
+340,Lash extensions,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+341,Heavy equipment,"CDL, welding, HVAC and other trades",booking or scheduling system,true,Enrollware,false,WordPress
+342,CPR and first aid,"CPR, first aid and EMT","form or appointment request, no way to pay found",false,,false,WordPress
+343,IV therapy,IV therapy and injectables,"form or appointment request, no way to pay found",false,,true,WordPress
+344,Forklift,"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,true,Squarespace
+345,Permanent makeup,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,false,Squarespace
+346,Medical assistant,"CNA, home health, phlebotomy and other healthcare jobs",booking or scheduling system,true,Wix Bookings,true,Wix
+347,Home inspection,"Real estate, insurance and home inspection","form or appointment request, no way to pay found",false,,true,WordPress
+348,Esthetician,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,Other or not recognised
+349,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,false,GoDaddy
+350,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+351,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,false,Wix
+352,Driving school,Driving schools,booking or scheduling system,true,Bookly,true,WordPress
+353,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,true,WordPress
+354,Insurance,"Real estate, insurance and home inspection","form or appointment request, no way to pay found",false,,true,WordPress
+355,Driving school,Driving schools,booking or scheduling system,true,Event Espresso,true,WordPress
+356,Truck driving (CDL),"CDL, welding, HVAC and other trades",booking or scheduling system,true,Driving school software,true,Other or not recognised
+357,Truck driving (CDL),"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,false,GoDaddy
+358,Permanent makeup,Lash extensions and permanent makeup,booking or scheduling system,true,Square Appointments,true,GoDaddy
+359,Real estate,"Real estate, insurance and home inspection","cart, payment link or pay button, no booking system",true,,true,WordPress
+360,OSHA safety,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,WordPress
+361,Cosmetology,"Barber, cosmetology, esthetician and nails",booking or scheduling system,true,Other,true,Other or not recognised
+362,Real estate,"Real estate, insurance and home inspection","form or appointment request, no way to pay found",false,,false,Squarespace
+363,Security guard,Security guard and firearms,"form or appointment request, no way to pay found",false,,true,WordPress
+364,Home health aide,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,GoDaddy
+365,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,true,WordPress
+366,Tax and bookkeeping,"Dog grooming, cooking, bartending and tax","form or appointment request, no way to pay found",false,,false,Other or not recognised
+367,Cooking,"Dog grooming, cooking, bartending and tax","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+368,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,false,Wix
+369,Flight school,Flight schools,booking or scheduling system,true,Flight Schedule Pro or Flight Circle,false,WordPress
+370,Driving school,Driving schools,"form or appointment request, no way to pay found",false,,false,WordPress
+371,Cooking,"Dog grooming, cooking, bartending and tax","cart, payment link or pay button, no booking system",true,,true,Squarespace
+372,Aesthetic injector,IV therapy and injectables,"phone, email or address only",false,,true,Other or not recognised
+373,Flight school,Flight schools,booking or scheduling system,true,Flight Schedule Pro or Flight Circle,true,Other or not recognised
+374,EMT,"CPR, first aid and EMT",booking or scheduling system,true,Amelia,true,WordPress
+375,CPR and first aid,"CPR, first aid and EMT","form or appointment request, no way to pay found",false,,true,GoDaddy
+376,IV therapy,IV therapy and injectables,booking or scheduling system,true,Acuity,true,GoDaddy
+377,Lash extensions,Lash extensions and permanent makeup,booking or scheduling system,true,Square Appointments,true,WordPress
+378,Pharmacy technician,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+379,Dog grooming,"Dog grooming, cooking, bartending and tax",booking or scheduling system,true,Wix Bookings,true,Wix
+380,Security guard,Security guard and firearms,"cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+381,Barber,"Barber, cosmetology, esthetician and nails",booking or scheduling system,true,Ticket Tailor,true,Other or not recognised
+382,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,true,Other or not recognised
+383,Truck driving (CDL),"CDL, welding, HVAC and other trades",booking or scheduling system,true,Other,false,WordPress
+384,Medical assistant,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,true,Other or not recognised
+385,Flight school,Flight schools,"cart, payment link or pay button, no booking system",true,,true,WordPress
+386,Firearms,Security guard and firearms,"cart, payment link or pay button, no booking system",true,,false,GoDaddy
+387,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","form or appointment request, no way to pay found",false,,false,Other or not recognised
+388,Lash extensions,Lash extensions and permanent makeup,booking or scheduling system,true,Vagaro,true,Other or not recognised
+389,Massage therapy,Massage,booking or scheduling system,true,Mindbody,true,GoDaddy
+390,Forklift,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,GoDaddy
+391,Driving school,Driving schools,"cart, payment link or pay button, no booking system",true,,true,Wix
+392,EMT,"CPR, first aid and EMT",booking or scheduling system,true,Enrollware,false,WordPress
+393,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+394,Forklift,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,Other or not recognised
+395,Massage therapy,Massage,"cart, payment link or pay button, no booking system",true,,true,Squarespace
+396,Esthetician,"Barber, cosmetology, esthetician and nails","cart, payment link or pay button, no booking system",true,,true,Other or not recognised
+397,Lash extensions,Lash extensions and permanent makeup,"form or appointment request, no way to pay found",false,,true,Wix
+398,Cosmetology,"Barber, cosmetology, esthetician and nails",booking or scheduling system,true,Wix Bookings,true,Wix
+399,Aesthetic injector,IV therapy and injectables,"cart, payment link or pay button, no booking system",true,,true,WordPress
+400,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+401,Aesthetic injector,IV therapy and injectables,booking or scheduling system,true,Vagaro,false,GoDaddy
+402,Permanent makeup,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,true,WordPress
+403,CNA,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+404,Aesthetic injector,IV therapy and injectables,"cart, payment link or pay button, no booking system",true,,true,WordPress
+405,IV therapy,IV therapy and injectables,"form or appointment request, no way to pay found",false,,true,Squarespace
+406,Lash extensions,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,true,Squarespace
+407,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,WordPress
+408,HVAC,"CDL, welding, HVAC and other trades","cart, payment link or pay button, no booking system",true,,false,WordPress
+409,EMT,"CPR, first aid and EMT",booking or scheduling system,true,The Events Calendar tickets,true,WordPress
+410,Flight school,Flight schools,"form or appointment request, no way to pay found",false,,true,Squarespace
+411,Cosmetology,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,true,WordPress
+412,Cosmetology,"Barber, cosmetology, esthetician and nails","form or appointment request, no way to pay found",false,,false,WordPress
+413,Flight school,Flight schools,booking or scheduling system,true,Flight Schedule Pro or Flight Circle,true,Other or not recognised
+414,Permanent makeup,Lash extensions and permanent makeup,"cart, payment link or pay button, no booking system",true,,true,WordPress
+415,Welding,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,Wix
+416,Massage therapy,Massage,"form or appointment request, no way to pay found",false,,true,WordPress
+417,Flight school,Flight schools,"phone, email or address only",false,,false,WordPress
+418,Security guard,Security guard and firearms,"form or appointment request, no way to pay found",false,,false,Other or not recognised
+419,Phlebotomy,"CNA, home health, phlebotomy and other healthcare jobs","cart, payment link or pay button, no booking system",true,,true,WordPress
+420,Welding,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,Wix
+421,CPR and first aid,"CPR, first aid and EMT","form or appointment request, no way to pay found",false,,true,GoDaddy
+422,Truck driving (CDL),"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,false,WordPress
+423,HVAC,"CDL, welding, HVAC and other trades","form or appointment request, no way to pay found",false,,true,Other or not recognised
+424,IV therapy,IV therapy and injectables,booking or scheduling system,true,Other,false,WordPress

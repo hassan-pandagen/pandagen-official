@@ -3435,6 +3435,42 @@
       "verifiedAt": "2026-12-28",
       "reviewDays": 90,
       "source": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes"
+    },
+    "stripe-payment-links": {
+      "vendor": "Stripe",
+      "label": "Payment Links",
+      "value": "a payment page you share as a link or a button",
+      "qualifier": "made in the Stripe Dashboard, no website or code needed; Stripe sends receipts",
+      "verifiedAt": "2027-01-01",
+      "reviewDays": 90,
+      "source": "https://docs.stripe.com/payment-links"
+    },
+    "stripe-payment-link-limit": {
+      "vendor": "Stripe",
+      "label": "Limit on a payment link",
+      "value": "a set number of completed payments",
+      "qualifier": "the link then stops taking payments and shows a message; the page doesn't say a place is held during checkout",
+      "verifiedAt": "2027-01-01",
+      "reviewDays": 90,
+      "source": "https://docs.stripe.com/payment-links/customize"
+    },
+    "ca-enrollment-agreement": {
+      "vendor": "California Bureau for Private Postsecondary Education",
+      "label": "Enrolling a student at a regulated private school",
+      "value": "a student enrolls only by signing an enrollment agreement",
+      "qualifier": "Education Code 94902, 94920 and 94874(f), Act as amended 1 January 2026; the $250 refund rule in 94920 covers schools outside federal student aid; schools with no degrees and total charges of $2,500 or less with no state or federal aid are exempt, and the bureau may adjust that amount",
+      "verifiedAt": "2027-01-01",
+      "reviewDays": 180,
+      "source": "https://www.bppe.ca.gov/lawsregs/ppe_act.pdf"
+    },
+    "tx-career-school-refund": {
+      "vendor": "State of Texas",
+      "label": "Cancelling a career school enrollment",
+      "value": "full refund within 72 hours of signing",
+      "qualifier": "Education Code 132.061, read on a copy of the statute marked verified in May 2025; weekends and legal holidays don't count; programs of 40 hours or less, seminars and workshops are exempt from the 72-hour rule",
+      "verifiedAt": "2027-01-01",
+      "reviewDays": 180,
+      "source": "https://texas.public.law/statutes/tex._educ._code_section_132.061"
     }
   }
 }

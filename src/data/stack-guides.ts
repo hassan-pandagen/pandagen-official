@@ -1,5 +1,6 @@
 import type { BlogPost } from "./blog";
-import { startingPrice } from "./company-facts";
+import { COMMERCIAL, startingPrice } from "./company-facts";
+import { trainingSchoolSignups as schoolCheck } from "./datasets";
 import { amount, asOf, spec } from "./spec-facts";
 
 // 8 Oct 2026: rewritten before launch from the skill-pack audit and the owner's own answers
@@ -33,6 +34,8 @@ const sgIntro = spec("siteground-startup-intro");
 const sgRenewal = spec("siteground-startup-renewal");
 const bhIntro = spec("bluehost-starter-intro");
 const bhRenewal = spec("bluehost-starter-renewal");
+const schoolNoPayment = schoolCheck.form + schoolCheck.contactOnly;
+const schoolSystemPrice = COMMERCIAL.find(f => f.label === "Website + operations system")!.value.match(/From (\$[\d,]+)/)![1];
 const quickbooksFree = amount("intuit-api-builder", "credits").toLocaleString("en-US");
 
 export const stackGuidePosts: StackGuidePost[] = [
@@ -250,6 +253,24 @@ export const stackGuidePosts: StackGuidePost[] = [
       { question: "What happens if the connection stops?", answer: "It should wait and tell you. The sync we built for A Step Above Medical keeps track of what it has sent. If the login lapses, the staff portal shows a notice, unsent payments wait, and they go across once someone signs in to QuickBooks again. Other builds differ, so ask whoever builds yours." },
       { question: "Who owns a custom QuickBooks sync?", answer: "You do, if we build it. The code, design files and accounts are yours once you've paid in full, and the Intuit developer account is in your business's name from the start. Hosting is the exception if you take it with our care plan. With any other seller, check the contract before you pay." },
       { question: "Can AI tools such as ChatGPT connect to QuickBooks?", answer: `Yes, if you use QuickBooks Online in the US. You can connect ChatGPT or Claude, then ask about your finances, run reports and prepare invoices. By default, Claude asks for your approval before it changes anything. Intuit also has a beta tool, called an MCP server, for other AI tools you choose. Checked in ${asOf("intuit-chatgpt-connection")}.` },
+    ],
+  },
+  {
+    // 1 Jan 2027: our count of how US training schools take sign-ups (training-school-signups-2027-01).
+    // State rules and Stripe's limit read the same day, spec-facts.json. Never name a school.
+    ...byline, id: "how-training-schools-take-signups-and-payments", title: `We Found No Way to Pay Online at ${schoolNoPayment} of ${schoolCheck.schools} Training Schools`,
+    date: "Jan 1", published: "2027-01-01", lastModified: "2027-01-01", eyebrow: "Training schools / Our data",
+    excerpt: `We checked ${schoolCheck.schools} US training school websites. See which kinds of school take payment online, when a form makes sense, and what to fix first.`,
+    category: "Guide", readTime: "8 min", illustrationType: "cost", cardStat: `${schoolNoPayment} of ${schoolCheck.schools}`, cardStatLabel: "Training schools with no online payment found",
+    faqs: [
+      { question: "How many US training schools let students pay or book online?", answer: `On 1 January 2027, ${schoolCheck.schools - schoolNoPayment} of the ${schoolCheck.schools} US training school websites we checked (${Math.round(((schoolCheck.schools - schoolNoPayment) / schoolCheck.schools) * 100)}%) had a way to pay or book online. That counts ${schoolCheck.paysOnline} with a cart, payment link or pay button and ${schoolCheck.booking} with a booking system, although some of those only sell a book or reserve a campus tour. On the other ${schoolNoPayment} we found no way to pay. These are schools Google showed us, and not a random sample.` },
+      { question: "Can I take payment for a class without a booking system?", answer: "Yes. Make a payment link for one class date and put it on the course page you have now. Students pay on the payment company's own page, so you don't need a new website. In Stripe you can limit how many people can pay, so the link stops when the class is full. You still have to keep the class list, send reminders and move people to another date yourself." },
+      { question: "Should a training school ask for a deposit or the full fee?", answer: "For a longer or more expensive course we'd start with a deposit, because it holds the seat and asks less of someone who found you today. For a short, low-priced class, take the full fee. State your refund rule beside the button, and check what your state says about refunds first." },
+      { question: "Can students pay for a course in installments online?", answer: "Yes. The simplest way is a deposit online and the rest before class. That's how the system we built for A Step Above Medical works: students pay in full or leave a deposit, and staff can see what each one still owes, even if the balance is paid in cash. Without a system, note the balance in your class list and send a second payment link for it. For a program that lasts months, agree the payment plan in writing first." },
+      { question: "Does a student have to sign an enrollment agreement before paying?", answer: `It depends on your state and your program. In California, a student at a regulated private school enrolls by signing an enrollment agreement, and has to get the catalog and fact sheet before signing. In Texas, a career school student who cancels within 72 hours of signing gets a full refund. California leaves out some low-cost programs, and Texas some short ones. Checked in ${asOf("ca-enrollment-agreement")}; ask your regulator.` },
+      { question: "Is a contact form bad for a training school?", answer: "No. Keep it for people with questions, a grant or an employer paying. It can cost you students when it's the only way in, because someone who's ready to book tonight has to wait for your reply." },
+      { question: "How much does a custom class booking system cost?", answer: `Ours starts at ${schoolSystemPrice}, including the website, online bookings and payments, automatic emails and a staff portal. The one we built for A Step Above Medical took ten weeks, from the first version of the home page to launch. Most small schools should try a payment link or a ready-made tool first.` },
+      { question: "Can I see which schools you checked?", answer: "No, we don't name them. The data on GitHub shows what each school teaches, how it takes sign-ups, which booking tool it uses and what its website is built with. You can use it with a credit to PandaCodeGen." },
     ],
   },
 ];

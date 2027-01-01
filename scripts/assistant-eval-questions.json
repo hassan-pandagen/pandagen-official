@@ -664,6 +664,17 @@
    }
   },
   {
+   "id": "blog-how-training-schools-take-signups-and-payments",
+   "group": "blog",
+   "turns": [
+    "How many training schools let students pay online?"
+   ],
+   "expect": {
+    "answered": true,
+    "source": "/blog/how-training-schools-take-signups-and-payments"
+   }
+  },
+  {
    "id": "blog-sanity-pricing",
    "group": "blog",
    "turns": [

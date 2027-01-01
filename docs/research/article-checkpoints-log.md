@@ -2066,3 +2066,35 @@ T36's lab figures are now empty in `docs/research/datasets/headless-vs-theme-sto
 Changed on the site: the text, table and note in `what-is-headless-commerce`, the speed check at `/tools/shopify-speed-check` and the result box it shows, the free tools list, the data set's description and the CSV download. The study's conclusions are the same. We tested the 14 next lightest pages again and none was a refusal page. No other speed study here has a page that small.
 
 This is a correction to published numbers, so the full checks were not run again on the post.
+
+## 1 January 2027: new post and data set on how training schools take sign-ups
+
+`/blog/how-training-schools-take-signups-and-payments`, "We Found No Way to Pay Online at 197 of 424 Training Schools". The owner asked for the check before running ads to training schools, then said yes to a post. It counts as a new post, which the January pause allows. No existing post changed.
+
+**What it's built on.** Our own count of 424 US training school websites, read on 1 January 2027: 98 with a booking system, 129 with a cart, payment link or pay button, 158 with a form or appointment request, 39 with only a phone number, email or address. Data, rules and limits are in `docs/research/datasets/training-school-signups-2027-01/`, without school names. A script read the pages, and every school with no payment found was opened in a browser. 43 doubtful ones were settled from their enroll and booking pages.
+
+**Who it's for.** A school owner, mostly from an ad, a partner or an AI answer. Search demand is small (seodata, US searches a month): course registration software 110, student enrollment software 90, class booking system 90, student registration system 40, online enrollment system 30.
+
+**Sources read.** California's Private Postsecondary Education Act as amended on 1 January 2026 (sections 94902, 94920 and 94874), Texas Education Code 132.061, and Stripe's pages on payment links, limits and prices.
+
+| Check | What it found | What we did |
+|---|---|---|
+| Next question | Installments, what happens after a cancellation, and how to get a signature before payment | An installments answer, a cancellation line in step 1, and the e-signature step. A guide for each state would be its own post |
+| Dealbreakers | Does it need a new website, who sees the card number, what the free check covers, who tracks the balance | All answered. We say the check doesn't cover state rules |
+| Entities | Enrollment agreement, WIOA, e-signature and refunds were thin or missing | Added. Waitlists are in the class registration guide. Chargebacks left out: nothing we read covers them |
+| Fresh angle | The state rules that apply when the pay button is online. A second idea, labels that let AI agents use a form | The first is in the post. The second isn't a small school's problem |
+| Answer paragraphs | Five openings didn't name their subject, and one began with the background | Rewritten, answer first |
+| Fact check | 28 claims, 17 marked down. "At most 227" was wrong, because pages behind a form or a login would have been missed. "Healthcare school" was wider than the group we counted | Both corrected. The state rules and client facts it couldn't open were already checked against the law and our records |
+| Similarity | The class registration guide compares tools and the booking guide covers any business. Neither has data on schools | No overlap to fix. This post links to both |
+| Data set idea | This is the data set | Published with the post |
+| Evidence | We didn't measure sales | The post says so, and the calculator uses the reader's own numbers |
+| AI wording scan | 1 phrase in 2,900 words | It's a plain sentence, so it stays |
+| Passive voice | Four sentences hid who acts | Rewritten |
+| Can it be quoted alone? | "30%" and "without it" had no subject | Fixed |
+| People first | A line selling a landing page sat in the middle of the advice | Cut. One offer is left, at the end |
+| Headline | First title, "How 424 US Training Schools Take Sign-Ups and Payments": 6 out of 10, because it hid the finding | The new one got 8 |
+| Reasoning | Numbers without a "so what" | Compare your kind of school with the 46%, look up three schools near you, ask a tool whether it charges for every booking |
+
+The second opinion on the changed lines found one contradiction, "beauty schools" beside lash schools. Fixed.
+
+Check back 30 January with the weekly run.

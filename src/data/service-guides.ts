@@ -59,6 +59,7 @@ export const serviceGuides: Record<string, { title: string; href: string }[]> = 
     { title: "Budget for the build and monthly costs", href: "/blog/how-to-budget-for-custom-software" },
     { title: "Online booking for a small business website", href: "/blog/online-booking-small-business-website" },
     { title: "Class registration software or a custom booking system", href: "/blog/class-registration-software-vs-custom-booking-system" },
+    { title: "How US training schools take sign-ups and payments", href: "/blog/how-training-schools-take-signups-and-payments" },
     { title: "Connecting payments to QuickBooks: cost and limits", href: "/blog/quickbooks-api-integration" },
     { title: "Sanity vs Supabase: CMS, backend or both", href: "/blog/sanity-vs-supabase" },
     { title: "What a website and database cost each month", href: "/blog/website-monthly-running-cost" },

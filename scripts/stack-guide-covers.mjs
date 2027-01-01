@@ -23,6 +23,8 @@ const covers = {
   "supabase-vercel-cost": ["public/work/a-step-above-medical-portal-exports.png", "left top"],
   // 27 Dec 2026: drawn for this post, with made-up details and no QuickBooks logo.
   "quickbooks-api-integration": ["assets/blog-photo-sources/payment-to-receipt.webp", "centre"],
+  // 1 Jan 2027: drawn for this post, with made-up details.
+  "how-training-schools-take-signups-and-payments": ["assets/blog-photo-sources/form-to-class-date.webp", "centre"],
 };
 const only = process.argv[2]; // optional: make one cover, e.g. node scripts/stack-guide-covers.mjs quickbooks-api-integration
 for (const [id, [source, position, region]] of Object.entries(covers)) {

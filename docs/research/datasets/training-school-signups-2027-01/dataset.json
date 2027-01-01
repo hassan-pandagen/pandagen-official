@@ -1,0 +1,4692 @@
+{
+ "collected": "2027-01-01",
+ "country": "United States",
+ "license": "CC BY 4.0, PandaCodeGen",
+ "schools": 424,
+ "statesAtLeast": 38,
+ "bookingSystem": 98,
+ "paysOnlineNoBookingSystem": 129,
+ "formNoPaymentFound": 158,
+ "phoneEmailOrAddressOnly": 39,
+ "byGroup": [
+  {
+   "group": "CDL, welding, HVAC and other trades",
+   "schools": 72,
+   "noOnlinePaymentFound": 50,
+   "bookingSystem": 9
+  },
+  {
+   "group": "Barber, cosmetology, esthetician and nails",
+   "schools": 42,
+   "noOnlinePaymentFound": 26,
+   "bookingSystem": 8
+  },
+  {
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "schools": 72,
+   "noOnlinePaymentFound": 36,
+   "bookingSystem": 9
+  },
+  {
+   "group": "Security guard and firearms",
+   "schools": 20,
+   "noOnlinePaymentFound": 8,
+   "bookingSystem": 3
+  },
+  {
+   "group": "Flight schools",
+   "schools": 32,
+   "noOnlinePaymentFound": 19,
+   "bookingSystem": 11
+  },
+  {
+   "group": "Driving schools",
+   "schools": 34,
+   "noOnlinePaymentFound": 16,
+   "bookingSystem": 8
+  },
+  {
+   "group": "IV therapy and injectables",
+   "schools": 25,
+   "noOnlinePaymentFound": 9,
+   "bookingSystem": 9
+  },
+  {
+   "group": "Real estate, insurance and home inspection",
+   "schools": 30,
+   "noOnlinePaymentFound": 7,
+   "bookingSystem": 2
+  },
+  {
+   "group": "Lash extensions and permanent makeup",
+   "schools": 29,
+   "noOnlinePaymentFound": 5,
+   "bookingSystem": 14
+  },
+  {
+   "group": "CPR, first aid and EMT",
+   "schools": 32,
+   "noOnlinePaymentFound": 7,
+   "bookingSystem": 14
+  },
+  {
+   "group": "Massage",
+   "schools": 15,
+   "noOnlinePaymentFound": 5,
+   "bookingSystem": 6
+  },
+  {
+   "group": "Dog grooming, cooking, bartending and tax",
+   "schools": 21,
+   "noOnlinePaymentFound": 9,
+   "bookingSystem": 5
+  }
+ ],
+ "searches": [
+  "CDL truck driving school Boston MA",
+  "CDL truck driving school Denver CO",
+  "CDL truck driving school Houston TX",
+  "CDL truck driving school Indianapolis IN",
+  "CDL truck driving school Orlando FL",
+  "CDL truck driving school Richmond VA",
+  "CNA training school Boise ID",
+  "CNA training school Charlotte NC",
+  "CNA training school Raleigh NC",
+  "CNA training school San Diego CA",
+  "CPR and first aid certification classes Buffalo NY",
+  "CPR and first aid certification classes New Orleans LA",
+  "CPR and first aid certification classes San Antonio TX",
+  "CPR and first aid certification classes Tucson AZ",
+  "EMT training school Boston MA",
+  "EMT training school Denver CO",
+  "EMT training school Orlando FL",
+  "EMT training school Richmond VA",
+  "EMT training school Sacramento CA",
+  "HVAC training school Fort Worth TX",
+  "HVAC training school Indianapolis IN",
+  "HVAC training school Jackson MS",
+  "HVAC training school Newark NJ",
+  "HVAC training school Tampa FL",
+  "IV therapy certification training Des Moines IA",
+  "IV therapy certification training Jacksonville FL",
+  "IV therapy certification training Louisville KY",
+  "IV therapy certification training Miami FL",
+  "OSHA safety training center Brooklyn NY",
+  "OSHA safety training center Columbia SC",
+  "OSHA safety training center Houston TX",
+  "OSHA safety training center Seattle WA",
+  "barber school Chicago IL",
+  "barber school Detroit MI",
+  "barber school Los Angeles CA",
+  "barber school Minneapolis MN",
+  "barber school Spokane WA",
+  "bartending school Birmingham AL",
+  "bartending school Knoxville TN",
+  "bartending school Miami FL",
+  "bartending school Nashville TN",
+  "botox injection training academy Cincinnati OH",
+  "botox injection training academy Los Angeles CA",
+  "botox injection training academy Oklahoma City OK",
+  "botox injection training academy Philadelphia PA",
+  "botox injection training academy Savannah GA",
+  "concealed carry class firearms training Boston MA",
+  "concealed carry class firearms training Denver CO",
+  "concealed carry class firearms training Orlando FL",
+  "concealed carry class firearms training Richmond VA",
+  "cosmetology school Charlotte NC",
+  "cosmetology school Columbus OH",
+  "cosmetology school Fresno CA",
+  "cosmetology school Kansas City MO",
+  "cosmetology school Portland OR",
+  "culinary cooking school classes Columbus OH",
+  "culinary cooking school classes Fresno CA",
+  "culinary cooking school classes Kansas City MO",
+  "culinary cooking school classes Portland OR",
+  "dental assistant school Birmingham AL",
+  "dental assistant school Knoxville TN",
+  "dental assistant school Miami FL",
+  "dental assistant school Nashville TN",
+  "dog grooming school Detroit MI",
+  "dog grooming school Hartford CT",
+  "dog grooming school Phoenix AZ",
+  "dog grooming school Virginia Beach VA",
+  "driving school Birmingham AL",
+  "driving school Chicago IL",
+  "driving school Knoxville TN",
+  "driving school Miami FL",
+  "driving school Nashville TN",
+  "electrician trade school Cincinnati OH",
+  "electrician trade school Oklahoma City OK",
+  "electrician trade school Philadelphia PA",
+  "electrician trade school Savannah GA",
+  "esthetician school Brooklyn NY",
+  "esthetician school Columbia SC",
+  "esthetician school Seattle WA",
+  "eyelash extension training Atlanta GA",
+  "eyelash extension training academy Boise ID",
+  "eyelash extension training academy Charlotte NC",
+  "eyelash extension training academy Raleigh NC",
+  "eyelash extension training academy San Diego CA",
+  "flight school Fort Worth TX",
+  "flight school Indianapolis IN",
+  "flight school Jackson MS",
+  "flight school Phoenix AZ",
+  "flight school Tampa FL",
+  "forklift certification training Chicago IL",
+  "forklift certification training Los Angeles CA",
+  "forklift certification training Minneapolis MN",
+  "forklift certification training Spokane WA",
+  "heavy equipment operator training school Columbus OH",
+  "heavy equipment operator training school Fresno CA",
+  "heavy equipment operator training school Kansas City MO",
+  "heavy equipment operator training school Portland OR",
+  "home health aide training school Cleveland OH",
+  "home health aide training school Fort Worth TX",
+  "home health aide training school Indianapolis IN",
+  "home health aide training school Jackson MS",
+  "home health aide training school Tampa FL",
+  "home inspector training school Des Moines IA",
+  "home inspector training school Jacksonville FL",
+  "home inspector training school Louisville KY",
+  "home inspector training school Omaha NE",
+  "insurance license school Albuquerque NM",
+  "insurance license school Little Rock AR",
+  "insurance license school Milwaukee WI",
+  "insurance license school Sacramento CA",
+  "massage therapy school Buffalo NY",
+  "massage therapy school New Orleans LA",
+  "massage therapy school Portland OR",
+  "massage therapy school San Antonio TX",
+  "massage therapy school Tucson AZ",
+  "medical assistant school Albuquerque NM",
+  "medical assistant school Little Rock AR",
+  "medical assistant school Milwaukee WI",
+  "medical assistant school Sacramento CA",
+  "nail technician school Des Moines IA",
+  "nail technician school Jacksonville FL",
+  "nail technician school Louisville KY",
+  "nail technician school Omaha NE",
+  "permanent makeup microblading training academy Albuquerque NM",
+  "permanent makeup microblading training academy Little Rock AR",
+  "permanent makeup microblading training academy Milwaukee WI",
+  "permanent makeup microblading training academy Sacramento CA",
+  "permanent makeup training academy Las Vegas NV",
+  "pharmacy technician training school Detroit MI",
+  "pharmacy technician training school Hartford CT",
+  "pharmacy technician training school Phoenix AZ",
+  "pharmacy technician training school Virginia Beach VA",
+  "phlebotomy training school Brooklyn NY",
+  "phlebotomy training school Columbia SC",
+  "phlebotomy training school Houston TX",
+  "phlebotomy training school Seattle WA",
+  "real estate license school Boise ID",
+  "real estate license school Charlotte NC",
+  "real estate license school Raleigh NC",
+  "real estate license school San Diego CA",
+  "security guard training school Buffalo NY",
+  "security guard training school Houston TX",
+  "security guard training school New Orleans LA",
+  "security guard training school San Antonio TX",
+  "security guard training school Tucson AZ",
+  "tax preparer bookkeeping training school Chicago IL",
+  "tax preparer bookkeeping training school Los Angeles CA",
+  "tax preparer bookkeeping training school Spokane WA",
+  "welding school Detroit MI",
+  "welding school Hartford CT",
+  "welding school Phoenix AZ",
+  "welding school Tulsa OK",
+  "welding school Virginia Beach VA",
+  "yoga teacher training school Cincinnati OH",
+  "yoga teacher training school Oklahoma City OK",
+  "yoga teacher training school Philadelphia PA",
+  "yoga teacher training school Savannah GA"
+ ],
+ "rows": [
+  {
+   "id": 1,
+   "teaches": "Firearms",
+   "group": "Security guard and firearms",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 2,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 3,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Mindbody"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 4,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 5,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 6,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 7,
+   "teaches": "Forklift",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 8,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 9,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 10,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 11,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 12,
+   "teaches": "Dog grooming",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 13,
+   "teaches": "Medical assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 14,
+   "teaches": "Tax and bookkeeping",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 15,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 16,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 17,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 18,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 19,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 20,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 21,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 22,
+   "teaches": "Electrician",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 23,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 24,
+   "teaches": "Nail technician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 25,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Booksy"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 26,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 27,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 28,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 29,
+   "teaches": "Pharmacy technician",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 30,
+   "teaches": "Insurance",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 31,
+   "teaches": "Electrician",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 32,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 33,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "The Events Calendar tickets"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 34,
+   "teaches": "Cooking",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 35,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 36,
+   "teaches": "Welding",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 37,
+   "teaches": "Insurance",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 38,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 39,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 40,
+   "teaches": "Insurance",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 41,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 42,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 43,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 44,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 45,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 46,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 47,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 48,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 49,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 50,
+   "teaches": "Pharmacy technician",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 51,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 52,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 53,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware",
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 54,
+   "teaches": "Firearms",
+   "group": "Security guard and firearms",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 55,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 56,
+   "teaches": "Pharmacy technician",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 57,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 58,
+   "teaches": "OSHA safety",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 59,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 60,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 61,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 62,
+   "teaches": "Aesthetic injector",
+   "group": "IV therapy and injectables",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 63,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 64,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity",
+    "Amelia"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 65,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 66,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 67,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 68,
+   "teaches": "Heavy equipment",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 69,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 70,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 71,
+   "teaches": "Insurance",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 72,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 73,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 74,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 75,
+   "teaches": "Forklift",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 76,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 77,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 78,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 79,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 80,
+   "teaches": "Dental assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 81,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 82,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Flight Schedule Pro or Flight Circle"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 83,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Eventbrite"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 84,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 85,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 86,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 87,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 88,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 89,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 90,
+   "teaches": "Heavy equipment",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 91,
+   "teaches": "Nail technician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 92,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 93,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 94,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 95,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 96,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 97,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 98,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 99,
+   "teaches": "Dental assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 100,
+   "teaches": "Bartending",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 101,
+   "teaches": "Firearms",
+   "group": "Security guard and firearms",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 102,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 103,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 104,
+   "teaches": "Bartending",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 105,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 106,
+   "teaches": "OSHA safety",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 107,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 108,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 109,
+   "teaches": "Medical assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 110,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Eventbrite",
+    "Mindbody"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 111,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 112,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 113,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 114,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware",
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 115,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 116,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 117,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 118,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 119,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 120,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 121,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 122,
+   "teaches": "Dog grooming",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 123,
+   "teaches": "Dog grooming",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 124,
+   "teaches": "Aesthetic injector",
+   "group": "IV therapy and injectables",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 125,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 126,
+   "teaches": "Forklift",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 127,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 128,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 129,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 130,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 131,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 132,
+   "teaches": "Dental assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 133,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 134,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 135,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 136,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 137,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 138,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 139,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 140,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 141,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 142,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 143,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 144,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 145,
+   "teaches": "Cooking",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "FareHarbor"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 146,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 147,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 148,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 149,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 150,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 151,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 152,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 153,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 154,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 155,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 156,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 157,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 158,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 159,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Flight Schedule Pro or Flight Circle"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 160,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 161,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 162,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 163,
+   "teaches": "Home inspection",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 164,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 165,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 166,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 167,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "GlossGenius"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 168,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 169,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 170,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 171,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 172,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 173,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 174,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity",
+    "Bookly"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 175,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 176,
+   "teaches": "Home inspection",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 177,
+   "teaches": "Insurance",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 178,
+   "teaches": "Dog grooming",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 179,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 180,
+   "teaches": "Forklift",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Eventbrite"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 181,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 182,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 183,
+   "teaches": "Pharmacy technician",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 184,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 185,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 186,
+   "teaches": "Dental assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 187,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 188,
+   "teaches": "Cooking",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "FareHarbor"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 189,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 190,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 191,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 192,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 193,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 194,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 195,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 196,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 197,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 198,
+   "teaches": "Heavy equipment",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 199,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 200,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 201,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 202,
+   "teaches": "Pharmacy technician",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 203,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Flight Schedule Pro or Flight Circle"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 204,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 205,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware",
+    "Event Espresso"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 206,
+   "teaches": "Dental assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 207,
+   "teaches": "Electrician",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 208,
+   "teaches": "Bartending",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 209,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 210,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 211,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Flight Schedule Pro or Flight Circle"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 212,
+   "teaches": "Nail technician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 213,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 214,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 215,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 216,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 217,
+   "teaches": "Electrician",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 218,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 219,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 220,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 221,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 222,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 223,
+   "teaches": "Dog grooming",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 224,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 225,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 226,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 227,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 228,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Square Appointments"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 229,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 230,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 231,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 232,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 233,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 234,
+   "teaches": "Welding",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 235,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 236,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 237,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 238,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Bookly"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 239,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Mindbody",
+    "The Events Calendar tickets"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 240,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 241,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Bookly"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 242,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 243,
+   "teaches": "Medical assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 244,
+   "teaches": "Firearms",
+   "group": "Security guard and firearms",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 245,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 246,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 247,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity",
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 248,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 249,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 250,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Vagaro"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 251,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 252,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 253,
+   "teaches": "Dental assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 254,
+   "teaches": "Pharmacy technician",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 255,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 256,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 257,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 258,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 259,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 260,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 261,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 262,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 263,
+   "teaches": "Cooking",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 264,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 265,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 266,
+   "teaches": "Dog grooming",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 267,
+   "teaches": "Nail technician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 268,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity",
+    "Mindbody"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 269,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 270,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 271,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 272,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 273,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 274,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 275,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 276,
+   "teaches": "Dog grooming",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 277,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "SimplyBook"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 278,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 279,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 280,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 281,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 282,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 283,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 284,
+   "teaches": "Heavy equipment",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 285,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 286,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 287,
+   "teaches": "Forklift",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 288,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 289,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 290,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Flight Schedule Pro or Flight Circle"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 291,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 292,
+   "teaches": "Aesthetic injector",
+   "group": "IV therapy and injectables",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 293,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 294,
+   "teaches": "Firearms",
+   "group": "Security guard and firearms",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 295,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 296,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 297,
+   "teaches": "Forklift",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 298,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 299,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Corsizio"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 300,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 301,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 302,
+   "teaches": "Firearms",
+   "group": "Security guard and firearms",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Amelia",
+    "Eventbrite"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 303,
+   "teaches": "Home inspection",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 304,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 305,
+   "teaches": "Pharmacy technician",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 306,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 307,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 308,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 309,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 310,
+   "teaches": "Dog grooming",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 311,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 312,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 313,
+   "teaches": "Firearms",
+   "group": "Security guard and firearms",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 314,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Flight Schedule Pro or Flight Circle"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 315,
+   "teaches": "Medical assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 316,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 317,
+   "teaches": "Insurance",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 318,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 319,
+   "teaches": "Nail technician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 320,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 321,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 322,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Vagaro"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 323,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 324,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 325,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 326,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 327,
+   "teaches": "Cooking",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 328,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 329,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 330,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 331,
+   "teaches": "Aesthetic injector",
+   "group": "IV therapy and injectables",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 332,
+   "teaches": "Electrician",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 333,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 334,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 335,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 336,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 337,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 338,
+   "teaches": "Pharmacy technician",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 339,
+   "teaches": "OSHA safety",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 340,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 341,
+   "teaches": "Heavy equipment",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 342,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 343,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 344,
+   "teaches": "Forklift",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 345,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 346,
+   "teaches": "Medical assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 347,
+   "teaches": "Home inspection",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 348,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 349,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 350,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 351,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 352,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Bookly"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 353,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 354,
+   "teaches": "Insurance",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 355,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Event Espresso"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 356,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Driving school software"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 357,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 358,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Square Appointments"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 359,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 360,
+   "teaches": "OSHA safety",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 361,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 362,
+   "teaches": "Real estate",
+   "group": "Real estate, insurance and home inspection",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 363,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 364,
+   "teaches": "Home health aide",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 365,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 366,
+   "teaches": "Tax and bookkeeping",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 367,
+   "teaches": "Cooking",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 368,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 369,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Flight Schedule Pro or Flight Circle"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 370,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 371,
+   "teaches": "Cooking",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 372,
+   "teaches": "Aesthetic injector",
+   "group": "IV therapy and injectables",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 373,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Flight Schedule Pro or Flight Circle"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 374,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Amelia"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 375,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 376,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Acuity"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 377,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Square Appointments"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 378,
+   "teaches": "Pharmacy technician",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 379,
+   "teaches": "Dog grooming",
+   "group": "Dog grooming, cooking, bartending and tax",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 380,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 381,
+   "teaches": "Barber",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Ticket Tailor"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 382,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 383,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 384,
+   "teaches": "Medical assistant",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 385,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 386,
+   "teaches": "Firearms",
+   "group": "Security guard and firearms",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 387,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 388,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Vagaro"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 389,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Mindbody"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 390,
+   "teaches": "Forklift",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 391,
+   "teaches": "Driving school",
+   "group": "Driving schools",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 392,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Enrollware"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 393,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 394,
+   "teaches": "Forklift",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 395,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 396,
+   "teaches": "Esthetician",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 397,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 398,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Wix Bookings"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 399,
+   "teaches": "Aesthetic injector",
+   "group": "IV therapy and injectables",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 400,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 401,
+   "teaches": "Aesthetic injector",
+   "group": "IV therapy and injectables",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Vagaro"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 402,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 403,
+   "teaches": "CNA",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 404,
+   "teaches": "Aesthetic injector",
+   "group": "IV therapy and injectables",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 405,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 406,
+   "teaches": "Lash extensions",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 407,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 408,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 409,
+   "teaches": "EMT",
+   "group": "CPR, first aid and EMT",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "The Events Calendar tickets"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 410,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Squarespace"
+  },
+  {
+   "id": 411,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 412,
+   "teaches": "Cosmetology",
+   "group": "Barber, cosmetology, esthetician and nails",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 413,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Flight Schedule Pro or Flight Circle"
+   ],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 414,
+   "teaches": "Permanent makeup",
+   "group": "Lash extensions and permanent makeup",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 415,
+   "teaches": "Welding",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 416,
+   "teaches": "Massage therapy",
+   "group": "Massage",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 417,
+   "teaches": "Flight school",
+   "group": "Flight schools",
+   "signUp": "phone, email or address only",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 418,
+   "teaches": "Security guard",
+   "group": "Security guard and firearms",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 419,
+   "teaches": "Phlebotomy",
+   "group": "CNA, home health, phlebotomy and other healthcare jobs",
+   "signUp": "cart, payment link or pay button, no booking system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 420,
+   "teaches": "Welding",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "Wix"
+  },
+  {
+   "id": 421,
+   "teaches": "CPR and first aid",
+   "group": "CPR, first aid and EMT",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "GoDaddy"
+  },
+  {
+   "id": 422,
+   "teaches": "Truck driving (CDL)",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  },
+  {
+   "id": 423,
+   "teaches": "HVAC",
+   "group": "CDL, welding, HVAC and other trades",
+   "signUp": "form or appointment request, no way to pay found",
+   "onlinePaymentOrBooking": false,
+   "bookingTools": [],
+   "dollarAmountOnSite": true,
+   "websiteBuilder": "Other or not recognised"
+  },
+  {
+   "id": 424,
+   "teaches": "IV therapy",
+   "group": "IV therapy and injectables",
+   "signUp": "booking or scheduling system",
+   "onlinePaymentOrBooking": true,
+   "bookingTools": [
+    "Other"
+   ],
+   "dollarAmountOnSite": false,
+   "websiteBuilder": "WordPress"
+  }
+ ]
+}

@@ -36,6 +36,7 @@ const titleFocus: Record<string, string> = {
   "supabase-vercel-cost": "as You Grow",
   "class-registration-software-vs-custom-booking-system": "Training Schools",
   "quickbooks-api-integration": "Free Option",
+  "how-training-schools-take-signups-and-payments": "No Way to Pay Online",
 };
 
 export function stackGuideMetadata(id: string): Metadata {

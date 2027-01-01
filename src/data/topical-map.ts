@@ -392,6 +392,8 @@ export const clusters: Cluster[] = [
       // 27 Dec 2026: what a QuickBooks connection costs. It sits here so its cards show the booking and
       // build-or-buy guides; the custom hub filled them with content editor posts.
       'quickbooks-api-integration',
+      // 1 Jan 2027: how US training schools take sign-ups and money, with our own count.
+      'how-training-schools-take-signups-and-payments',
       // 18 Dec 2026: free RFP template for buyers about to collect quotes.
       'website-rfp-template',
     ],

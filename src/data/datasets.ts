@@ -304,6 +304,18 @@ export const datasets: DatasetEntry[] = [
         format: "application/json",
         keywords: ["landing page cost", "landing page pricing", "landing page design"],
     },
+    {
+        folder: "training-school-signups-2027-01",
+        posts: ["how-training-schools-take-signups-and-payments"],
+        name: "How 424 US training schools take sign-ups and payments (1 January 2027)",
+        description: "What the websites of 424 US training schools offer a student who wants to join a class, read on 1 January 2027. 98 have a booking or scheduling system, 129 have a cart, payment link or pay button, 158 have a form with no way to pay found, and 39 give only a phone number, email or address. One row per website with what the school teaches, the booking tool and the website builder. School names are removed. Includes the searches and the list of signals.",
+        collected: "2027-01-01",
+        variableMeasured: "Sign-up method, booking tool, online payment found, dollar amount shown and website builder per school website",
+        measurementTechnique: "157 US Google Maps and local searches; up to nine pages per website read by script, then every website with no payment found opened in a headless browser",
+        file: "schools.csv",
+        format: "text/csv",
+        keywords: ["training schools", "online enrollment", "class booking system", "online payment"],
+    },
 ];
 
 /** Counts from website-account-recovery-rules-2026-12, shown on /services/website-takeover. */
@@ -328,6 +340,26 @@ export const wordpressMovePrices = {
 export const landingPagePrices = {
     read: 129, publish: 39, middle: 700, lowest: 30, highest: 6000, wordsIncluded: 13, youSupplyWords: 8, wordsNotStated: 18,
     bands: [["Under $300", 7], ["$300 to $599", 9], ["$600 to $999", 8], ["$1,000 to $2,499", 10], ["$2,500 to $6,000", 5]] as [string, number][],
+};
+
+/** Counts from training-school-signups-2027-01. Never name a school behind them. Kinds: name, schools, no payment found, booking system. */
+export const trainingSchoolSignups = {
+    schools: 424, booking: 98, paysOnline: 129, form: 158, contactOnly: 39, states: 38, searches: 157, searchKinds: 35,
+    tools: [["Wix Bookings", 17], ["Enrollware", 10], ["Acuity Scheduling", 10], ["Flight Schedule Pro or Flight Circle", 9]] as [string, number][],
+    kinds: [
+        ["CDL, welding, HVAC and other trades", 72, 50, 9],
+        ["Barber, cosmetology, esthetician and nails", 42, 26, 8],
+        ["Flight schools", 32, 19, 11],
+        ["CNA, home health, phlebotomy and other healthcare jobs", 72, 36, 9],
+        ["Driving schools", 34, 16, 8],
+        ["Dog grooming, cooking, bartending and tax", 21, 9, 5],
+        ["Security guard and firearms", 20, 8, 3],
+        ["IV therapy and injectables", 25, 9, 9],
+        ["Massage", 15, 5, 6],
+        ["Real estate, insurance and home inspection", 30, 7, 2],
+        ["CPR, first aid and EMT", 32, 7, 14],
+        ["Lash extensions and permanent makeup", 29, 5, 14],
+    ] as [string, number, number, number][],
 };
 
 export const datasetFolderUrl = (folder: string) => `${REPO}/tree/main/docs/research/datasets/${folder}`;
