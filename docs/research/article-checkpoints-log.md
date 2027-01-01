@@ -2083,15 +2083,15 @@ This is a correction to published numbers, so the full checks were not run again
 | Dealbreakers | Does it need a new website, who sees the card number, what the free check covers, who tracks the balance | All answered. We say the check doesn't cover state rules |
 | Entities | Enrollment agreement, WIOA, e-signature and refunds were thin or missing | Added. Waitlists are in the class registration guide. Chargebacks left out: nothing we read covers them |
 | Fresh angle | The state rules that apply when the pay button is online. A second idea, labels that let AI agents use a form | The first is in the post. The second isn't a small school's problem |
-| Answer paragraphs | Five openings didn't name their subject, and one began with the background | Rewritten, answer first |
+| Answer paragraphs | Five openings didn't name their subject. A second pass on its own, ten answers one by one, found six more that leaned on the question or the page | All rewritten, answer first |
 | Fact check | 28 claims, 17 marked down. "At most 227" was wrong, because pages behind a form or a login would have been missed. "Healthcare school" was wider than the group we counted | Both corrected. The state rules and client facts it couldn't open were already checked against the law and our records |
-| Similarity | The class registration guide compares tools and the booking guide covers any business. Neither has data on schools | No overlap to fix. This post links to both |
+| Similarity | Measured: at most 3.8% of this post's five-word runs are in another post (the class registration guide). In Search Console, that guide gets nearly all our school searches (4,767 views since September 2025, place 25.8, no clicks), and they're about software. None of our pages shows for payment links or deposits | A new post, not a section in a 7,300-word guide. The reviewer agreed. This post keeps "registration software" out of its title, headings and opening. After 30 January, one link from the guide to this post |
 | Data set idea | This is the data set | Published with the post |
 | Evidence | We didn't measure sales | The post says so, and the calculator uses the reader's own numbers |
 | AI wording scan | 1 phrase in 2,900 words | It's a plain sentence, so it stays |
 | Passive voice | Four sentences hid who acts | Rewritten |
-| Can it be quoted alone? | "30%" and "without it" had no subject | Fixed |
-| People first | A line selling a landing page sat in the middle of the advice | Cut. One offer is left, at the end |
+| Can it be quoted alone? | "30%" and "without it" had no subject. Two limits were repeated three and four times | Fixed, and each limit is now said at most twice on the page |
+| People first | A line selling a landing page sat in the middle of the advice, and a reader had to look up who the state regulator is | The line is cut, and the two regulators are named. 11 of 12 on content, 4 of 4 on expertise, 5 of 5 on people first, no red flags. The missing point: we didn't compare it with pages that rank, because it has no main search |
 | Headline | First title, "How 424 US Training Schools Take Sign-Ups and Payments": 6 out of 10, because it hid the finding | The new one got 8 |
 | Reasoning | Numbers without a "so what" | Compare your kind of school with the 46%, look up three schools near you, ask a tool whether it charges for every booking |
 

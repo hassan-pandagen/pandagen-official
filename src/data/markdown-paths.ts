@@ -12,6 +12,7 @@ export const MARKDOWN_BLOG_SLUGS = [
   "wordpress-migration-cost", "wix-migration-cost", "squarespace-migration-cost", "webflow-migration-cost",
   "woocommerce-migration-cost", "custom-website-5000-whats-included", "cheap-web-developer",
   "class-registration-software-vs-custom-booking-system", "quickbooks-api-integration",
+  "how-training-schools-take-signups-and-payments",
 ] as const;
 
 export const MARKDOWN_PATHS: ReadonlySet<string> = new Set([

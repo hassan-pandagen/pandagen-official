@@ -38,7 +38,7 @@ export default function Page() {
     <p>We didn&apos;t ask any school about its sales, so we can&apos;t tell you what a form costs them. There&apos;s <a href="#your-numbers">a calculator below</a> for your own numbers.</p>
 
     <h2 id="how-schools-take-signups">How do training schools take sign-ups?</h2>
-    <p>Of the {check.schools} US training schools we checked, {pct(check.booking, check.schools)} have an online booking system. Another {pct(check.paysOnline, check.schools)} have a cart, a payment link or a pay button. The rest ask for a form, a call or a visit.</p>
+    <p>Of the {check.schools} US training schools we checked, {pct(check.booking, check.schools)} have an online booking system, and {pct(check.paysOnline, check.schools)} have a cart, a payment link or a pay button without one. The other {pct(noPayment, check.schools)} ask for a form, a call or a visit, and we found no way to pay online.</p>
     <GuideTable caption={`How ${check.schools} US training schools take sign-ups online, 1 January 2027`} headers={["What the website offers", "Schools", "Share"]} rows={[
       ["A booking or scheduling system", String(check.booking), pct(check.booking, check.schools)],
       ["A cart, payment link or pay button, and no booking system", String(check.paysOnline), pct(check.paysOnline, check.schools)],
@@ -49,11 +49,11 @@ export default function Page() {
     <p>The booking tools we could name most often were {check.tools.slice(0, -1).map(([tool, n]) => `${tool} (${n})`).join(", ")} and {check.tools.at(-1)![0]} ({check.tools.at(-1)![1]}). If you compare tools, ask each one whether it charges for every booking.</p>
 
     <h2 id="by-kind">Which kinds of school don&apos;t take payment online?</h2>
-    <p>Trade, hair and nail, and flight schools most often had no way to pay online: {trades[2]} of {trades[1]} trade schools, {beauty[2]} of {beauty[1]} barber, cosmetology, skin and nail schools and {flight[2]} of {flight[1]} flight schools. Lash, CPR and real estate schools usually had one.</p>
+    <p>Trade, barber and beauty, and flight schools are the least likely to take payment online. We found no way to pay at {trades[2]} of {trades[1]} trade schools, {beauty[2]} of {beauty[1]} barber, cosmetology, skin and nail schools and {flight[2]} of {flight[1]} flight schools. Lash, CPR and real estate schools usually had a way to pay or book.</p>
     <GuideTable caption="Schools with no online payment and with a booking system, out of those checked, by what they teach" headers={["What they teach", "No way to pay online", "Booking system"]} rows={
       check.kinds.map(([name, schools, none, booking]) => [name, `${none} of ${schools} (${pct(none, schools)})`, `${booking} (${pct(booking, schools)})`])
     } />
-    <p>Find your kind of school and compare it with the {pct(noPayment, check.schools)} for all of them. Some of these groups are small, so read them as a count of the schools we found, and not as an estimate for the whole country.</p>
+    <p>Find your kind of school and compare it with the {pct(noPayment, check.schools)} for all of them. Some of these groups are small, so a few more schools could move their percentage a lot.</p>
     <p>If you teach CNA, home health or phlebotomy, {care[2]} of the {care[1]} schools we checked in that group had no online payment. Look up the three schools nearest to you and see which ones let a student pay tonight. If none do, you&apos;d be the only one nearby who does.</p>
 
     <h2 id="why-a-form">When does a form make sense?</h2>
@@ -69,11 +69,11 @@ export default function Page() {
       [fact("ca-enrollment-agreement", "California"), "The student enrolls by signing an enrollment agreement. They must get your catalog and fact sheet before they sign", "At schools outside federal student aid, a refund of what they paid, less a deposit or application fee of up to $250, until the first class or the seventh day after enrolling, whichever is later", "Schools with no degrees whose programs cost $2,500 or less in total, with no state or federal student aid"],
       [fact("tx-career-school-refund", "Texas"), "The student signs an enrollment contract, and that starts a 72-hour cancellation period", "A student who cancels within 72 hours of signing gets a full refund. Weekends and legal holidays don't count", "Programs of 40 hours or less, seminars and workshops"],
     ]} />
-    <p>These apply to career schools the state regulates, and other states have their own. We read Texas&apos;s law on a site that last verified its copy in May 2025. This isn&apos;t legal advice, so ask your regulator what has to happen before you take money.</p>
+    <p>These apply to career schools the state regulates, and other states have their own. In California the regulator is the Bureau for Private Postsecondary Education, and in Texas it&apos;s the Texas Workforce Commission. We read the Texas law on Public.Law, which last verified its copy in May 2025. This isn&apos;t legal advice.</p>
     <p>You can follow rules like these and still take sign-ups online. Show the documents, take the signature, then take the payment, in that order. A payment link isn&apos;t made for signing a contract, so send the agreement through an e-signature tool, which collects signatures online, and the link after it. If you have to approve people first, send the link the moment you say yes.</p>
 
     <h2 id="your-numbers">What does a sign-up form cost your school?</h2>
-    <p>A form can cost you two things: staff time on each enquiry, and students who were ready to book but didn&apos;t wait for a reply. Nobody outside your school can tell you the second number. Count last month&apos;s enquiries and how many of them paid, then put both in.</p>
+    <p>A form can cost you two things: staff time on each enquiry, and students who were ready to book but didn&apos;t wait for a reply. Nobody outside your school can tell you the second number. Count last month&apos;s enquiries and how many of them paid, then put both numbers in the calculator.</p>
     <SignupCostCalculator systemPrice={systemAmount} />
     <p>In the example, {example.enquiries} people ask for a place and {example.booked} book a {usd(example.price)} course. That leaves {sum.notBooked} people and at most {usd(sum.ceiling)} a month. Staff spend {sum.hours} hours on replies. If you only win back one of the {sum.notBooked}, that&apos;s {usd(example.price)} a month, and a payment link is the sensible spend. A {systemPrice} system would need {sum.extraBookings} extra bookings just to match its price.</p>
     <h3>What happened when one school switched?</h3>
@@ -90,7 +90,7 @@ export default function Page() {
     <p>Square and PayPal have payment links too. Whichever you use, test it on one small class. The limit you set in Stripe counts finished payments, and Stripe&apos;s page doesn&apos;t say that a seat is held while someone is still typing their card number. So decide what you&apos;d do if two people pay for the last seat at the same moment, such as adding a chair or moving one to the next date.</p>
 
     <h2 id="first-steps">What should you fix first?</h2>
-    <p>Start with the class students ask about most, and change one thing at a time.</p>
+    <p>Fix the page for the class students ask about most. Show its dates and full price, then add a deposit link for one date. Change one thing at a time.</p>
     <ol>
       <li>Put the next three dates, the full price and what&apos;s included on the course page. Say when a class is full, and what happens if someone cancels or wants another date.</li>
       <li>Ask your regulator, if you have one, what the student must sign or read before paying.</li>
@@ -103,7 +103,7 @@ export default function Page() {
     <h2 id="how-we-checked">How we checked, and what this can&apos;t tell you</h2>
     <p>We ran {check.searches} Google Maps and local searches, such as &ldquo;CNA training school Charlotte NC&rdquo;, across {check.searchKinds} kinds of school, which the table above puts into {check.kinds.length} groups. A script read up to nine pages of each website and looked for booking tools, payment links, carts and forms. It also noted the website builder and whether a dollar amount was shown. We then opened every school with no payment found in a real browser, because some pay buttons only appear once a page has loaded. Where the evidence was thin, we opened the school&apos;s enroll and booking pages too.</p>
     <ul>
-      <li>These are schools Google showed us in {check.states} states, and not a random sample.</li>
+      <li>These are schools Google showed us in at least {check.states} states, and not a random sample.</li>
       <li>We left out colleges, yoga studios, dealers and schools whose website we couldn&apos;t find or read. We also left out A Step Above Medical, because it&apos;s our client.</li>
       <li>We&apos;d miss a payment page that only opens after a form is sent, or behind a login.</li>
       <li>A few websites didn&apos;t load in the browser, so for those we used what the script read.</li>

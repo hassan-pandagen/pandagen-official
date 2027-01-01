@@ -26,7 +26,7 @@ const reviewer = (id: string): string => {
     return review.name;
 };
 
-export const AI_REFERENCE_UPDATED = { iso: '2026-12-31', label: '31 December 2026' } as const;
+export const AI_REFERENCE_UPDATED = { iso: '2027-01-01', label: '1 January 2027' } as const;
 
 export interface ReferenceItem {
     label?: string;
